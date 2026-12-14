@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "WhatsApp All",
+      "bundleIdentifier": "net.whatsapp.WhatsApp",
+      "developerName": "WhatsApp Inc.",
+      "subtitle": "WhatsApp with Watusi, Stalky, ContactSync & OnlineNotify",
+      "localizedDescription": "WhatsApp All is an enhanced build of WhatsApp that bundles four powerful companion tools into one app: Watusi, Stalky, ContactSync, and OnlineNotify. It keeps everything you expect from WhatsApp messaging and calling while adding deep customization, contact syncing, and online-activity insights that the standard app does not offer.\n\nWatusi unlocks a wide range of privacy and personalization options, letting you fine-tune how your presence, read receipts, and typing status appear to others, along with interface tweaks and extra controls for everyday chats. Stalky adds detailed online-activity tracking so you can see when contacts come online and go offline, while OnlineNotify delivers alerts for those status changes. ContactSync helps keep your address book and WhatsApp contacts aligned so nothing gets lost between devices.\n\nSimply sign in with any account to activate the bundled features. Whether you want more control over your privacy settings, better awareness of contact activity, or a more personalized messaging experience, WhatsApp All brings these enhancements together in a single, easy-to-use app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05024.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05028.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05025.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05027.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05029.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05026.jpg"
+      ],
+      "category": "Social",
+      "version": "26.44.72",
+      "versionDate": "2026-12-14T08:29:07.902+00:00",
+      "versionDescription": "Version 26.44.72 bundles Watusi, Stalky, ContactSync, and OnlineNotify into a single WhatsApp build. Sign in with any account to activate the included enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05030.ipa",
+      "size": 178293588,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "26.44.72",
+          "date": "2026-12-14T08:29:07.902+00:00",
+          "localizedDescription": "Version 26.44.72 bundles Watusi, Stalky, ContactSync, and OnlineNotify into a single WhatsApp build. Sign in with any account to activate the included enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05030.ipa",
+          "size": 178293588,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "YouTube YTKillerPlus",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Google",
