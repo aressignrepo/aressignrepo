@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "TurboScan: Document Scanner",
+      "bundleIdentifier": "com.novosoft.TurboScanFree",
+      "developerName": "Piksoft Inc.",
+      "subtitle": "Full-featured document scanner with all premium features unlocked",
+      "localizedDescription": "TurboScan turns your iPhone into a powerful scanner for documents, receipts, books, photos, whiteboards, and more. This enhanced build unlocks all premium features, giving you full access to advanced scanning capabilities without any limitations.\n\nWith all premium features unlocked, you can quickly and accurately scan multipage documents in high-quality PDFs or JPEGs, name and organize them, and send them anywhere. The app uses advanced algorithms to detect document edges, straighten them, eliminate shadows, and set perfect contrast for black on white text. Color and photo modes are also available.\n\nEnjoy the complete TurboScan experience with no restrictions, including the ability to shoot with volume buttons and compatibility with iPhone Duo.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03069.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03074.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03070.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03071.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03072.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03076.jpg"
+      ],
+      "category": "Productivity",
+      "version": "3.4.3",
+      "versionDate": "2026-12-14T08:00:55.735+00:00",
+      "versionDescription": "All premium features unlocked. Shoot with volume buttons, compatibility with iPhone Duo, and smaller fixes and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03083.ipa",
+      "size": 4755376,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "3.4.3",
+          "date": "2026-12-14T08:00:55.735+00:00",
+          "localizedDescription": "All premium features unlocked. Shoot with volume buttons, compatibility with iPhone Duo, and smaller fixes and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03083.ipa",
+          "size": 4755376,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Cleansmith: Photo Cleaner",
       "bundleIdentifier": "com.jpspso.Delete-photos",
       "developerName": "Monocraft",
