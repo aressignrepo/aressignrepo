@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Football League 2027",
+      "bundleIdentifier": "com.football.soccer.league",
+      "developerName": "Mobile Soccer",
+      "subtitle": "Unlimited coins mod for Football League 2027",
+      "localizedDescription": "Football League 2027 brings a fresh mobile soccer experience with officially licensed Manchester City FC, a stunning new UI, new music and commentary, an all-new stadium, and upgraded gameplay with new techniques and celebrations. Play online or offline, build your dream team, or make your own name in Player Career.\n\nThis enhanced build includes a coin mod that makes your coins increase instead of decrease, so you can unlock players, items, and upgrades without running out of currency. Enjoy the game with unlimited spending power.\n\nTake the field with new gameplay techniques, refreshed multi-language commentary, and an updated player database. Express yourself with new celebrations and animations in an all-new stadium atmosphere.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09111.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09115.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09114.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09113.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09116.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09112.jpg"
+      ],
+      "category": "Games",
+      "version": "0.2.25",
+      "versionDate": "2026-12-14T23:45:30.931+00:00",
+      "versionDescription": "Coin mod included: coins increase instead of decrease. Updated player database and new stadiums added.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09117.ipa",
+      "size": 507786597,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.2.25",
+          "date": "2026-12-14T23:45:30.931+00:00",
+          "localizedDescription": "Coin mod included: coins increase instead of decrease. Updated player database and new stadiums added.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09117.ipa",
+          "size": 507786597,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Cramped Room of Death",
       "bundleIdentifier": "org.nxnative.01002a3017de2000",
       "developerName": "NXNative",
@@ -31210,38 +31242,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02614.ipa",
           "size": 86770845,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "rPlayer: VR & 3D Video Player",
-      "bundleIdentifier": "com.wangyuehuan.vrtef",
-      "developerName": "Yuehuan Wang",
-      "subtitle": "Unlocked VR & 3D video player with all premium features",
-      "localizedDescription": "rPlayer is a professional VR, 3D, and panoramic media player that turns your phone into a private big-screen cinema. This enhanced build unlocks all premium features, giving you full access to immersive viewing modes, advanced controls, and every format support without restrictions.\n\nEnjoy one-tap 2D-to-3D conversion, 180° and 360° panoramic playback with gyroscope tracking, and VR headset mode with stereo split-screen. Virtual big-screen scenes like cinema, living room, and outdoor environments make you feel like you're in a real theater. Control playback hands-free with gaze, head nod, or head pointer, and use gestures or a gamepad for convenience.\n\nAll premium capabilities are unlocked in this version, including IPD calibration, fisheye mode adjustments, and network playback via SMB. Experience the full power of rPlayer with no limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02603.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02601.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02606.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02605.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02602.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02604.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "8.1.3",
-      "versionDate": "2026-12-14T07:57:28.82+00:00",
-      "versionDescription": "Unlocked all premium features. Includes IPD calibration view, fisheye IPD adjustment, SMB crash fix, and other minor improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02610.ipa",
-      "size": 58647695,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "8.1.3",
-          "date": "2026-12-14T07:57:28.82+00:00",
-          "localizedDescription": "Unlocked all premium features. Includes IPD calibration view, fisheye IPD adjustment, SMB crash fix, and other minor improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02610.ipa",
-          "size": 58647695,
-          "minOSVersion": "15.0"
         }
       ]
     }
