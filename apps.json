@@ -12,35 +12,6 @@
   },
   "apps": [
     {
-      "name": "Dopamine",
-      "bundleIdentifier": "com.opa334.Dopamine",
-      "developerName": "opa334",
-      "subtitle": "Jailbreak tool for iOS 15.0–17.3.1 on A14–A17 Pro devices",
-      "localizedDescription": "Dopamine is a jailbreak tool that unlocks your device, giving you full control over iOS customization, tweaks, and system-level modifications. This build supports iOS 15.0 through 17.3.1 on a wide range of A14, A15, A16, and A17 Pro devices, including iPhone 12 through iPhone 15 Pro Max and select iPads and Macs with M1 or M2 chips.\n\nWith Dopamine, you can install jailbreak tweaks, themes, and utilities to enhance your device beyond stock limitations. It provides a semi-untethered jailbreak experience, allowing you to re-jailbreak after reboot with ease. The tool is designed for stability and compatibility across the listed firmware and hardware combinations.\n\nThis version includes support for additional iOS versions up to 18.7.1 and 26.0–26.0.1 on older A8–A13 devices, expanding the range of compatible hardware from iPhone 6 through iPhone 11 Pro Max and second-generation iPhone SE.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00499.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00500.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00501.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.0.12",
-      "versionDate": "2026-12-14T07:28:27.857+00:00",
-      "versionDescription": "This build adds support for iOS 15.0–17.3.1 on A14–A17 Pro devices and extends compatibility to iOS 15.0–18.7.1 and 26.0–26.0.1 on older A8–A13 hardware.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00503.ipa",
-      "size": 55420784,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.0.12",
-          "date": "2026-12-14T07:28:27.857+00:00",
-          "localizedDescription": "This build adds support for iOS 15.0–17.3.1 on A14–A17 Pro devices and extends compatibility to iOS 15.0–18.7.1 and 26.0–26.0.1 on older A8–A13 hardware.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00503.ipa",
-          "size": 55420784,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
       "name": "Relaxin",
       "bundleIdentifier": "com.aapl.relaxin",
       "developerName": "Relaxin Team",
