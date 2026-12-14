@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Oaken",
+      "bundleIdentifier": "org.nxnative.0100b20016186000",
+      "developerName": "Nintendo Switch Port",
+      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
+      "localizedDescription": "Oaken is a turn-based tactical roguelike game where you guide a spirit through a mystical world, battling corrupted forces in grid-based combat. This build is a Nintendo Switch game port designed to run on iPhone 16 and newer devices, requiring iOS 26 or later.\n\nExperience the full game with its atmospheric soundtrack, strategic deck-building mechanics, and challenging encounters. The port brings the complete Nintendo Switch experience to supported iPhones, with no additional modifications or tweaks included.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09092.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-14T23:35:17.498+00:00",
+      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09093.ipa",
+      "size": 875049056,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-14T23:35:17.498+00:00",
+          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09093.ipa",
+          "size": 875049056,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Bat Boy",
       "bundleIdentifier": "org.nxnative.01008a7018472000",
       "developerName": "Nintendo Switch Port",
@@ -31236,38 +31262,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02517.ipa",
           "size": 117987195,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Windy.app — Wind, Tides, Radar",
-      "bundleIdentifier": "co.windyapp.Windy",
-      "developerName": "Windy Weather World Inc",
-      "subtitle": "Unlocked weather features for wind, tides, and radar",
-      "localizedDescription": "Windy.app is a comprehensive weather forecast app designed for surfers, kitesurfers, windsurfers, sailors, fishermen, and other wind sports enthusiasts. This enhanced build unlocks premium features, giving you full access to advanced weather monitoring tools without restrictions.\n\nWith all premium features unlocked, you can enjoy detailed wind reports, accurate wind compass, wind meter, wind gusts, and wind directions. Set up wind alerts to receive push notifications for storms and tornado warnings. Access weather history from 2012 to 2024 to plan your trips, and view local forecasts from NOAA with temperature, humidity, wind speed, and precipitation data.\n\nAdditionally, this version includes tide charts on the map and bite forecasts by fish species on the spot page, making it an essential tool for outdoor and marine activities.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02369.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02370.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02367.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02368.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02371.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02372.jpg"
-      ],
-      "category": "Utilities",
-      "version": "15.9.2",
-      "versionDate": "2026-12-14T07:57:11.889+00:00",
-      "versionDescription": "Unlocked premium features for full weather monitoring. Includes tide charts on the map and bite forecasts by fish species.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02373.ipa",
-      "size": 236227396,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "15.9.2",
-          "date": "2026-12-14T07:57:11.889+00:00",
-          "localizedDescription": "Unlocked premium features for full weather monitoring. Includes tide charts on the map and bite forecasts by fish species.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02373.ipa",
-          "size": 236227396,
-          "minOSVersion": "16.0"
         }
       ]
     }
