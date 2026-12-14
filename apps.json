@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "IPTV Smarters Player PRO",
+      "bundleIdentifier": "com.livecam.iptv",
+      "developerName": "Paul Kenneth",
+      "subtitle": "Unlocked IPTV player with M3U, Xtream & EPG support",
+      "localizedDescription": "IPTV Smarters Player PRO transforms the OTT/IPTV experience, letting you stream live TV, movies, sports, and shows across all your devices. This enhanced build unlocks premium features, giving you full access without restrictions.\n\nEnjoy a robust built-in player with support for M3U and Xtream-Codes playlists, Chromecast and Airplay, multi-protocol streaming (FTP, HTTP, MMS, RSS/Atom, RTMP), and EPG. Save favorites and keep a viewing history for quick access.\n\nAll premium capabilities are unlocked in this version, so you can organize and watch your digital content effortlessly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02250.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02251.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02252.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02253.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02254.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02255.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.6",
+      "versionDate": "2026-12-14T07:55:13.835+00:00",
+      "versionDescription": "Premium features unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02260.ipa",
+      "size": 78171682,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "2.6",
+          "date": "2026-12-14T07:55:13.835+00:00",
+          "localizedDescription": "Premium features unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02260.ipa",
+          "size": 78171682,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Maple Calculator: Math Solver",
       "bundleIdentifier": "com.maplesoft.companion",
       "developerName": "Maplesoft",
