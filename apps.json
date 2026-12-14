@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Creepy Tale: Ingrid Penance",
+      "bundleIdentifier": "org.nxnative.010023201b184000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch horror adventure ported for iPhone 16 and newer",
+      "localizedDescription": "Creepy Tale: Ingrid Penance is a dark, hand-drawn horror adventure game. This build is a Nintendo Switch port that runs on iPhone 16 and newer devices and requires iOS 26 or later.\n\nExplore a grim fairy-tale world, solve environmental puzzles, and survive unsettling encounters in a story-driven experience. The port preserves the original Switch gameplay and atmosphere for supported iPhones.\n\nCompatibility is limited to iPhone 16 and newer models running iOS 26 or higher. No additional tweaks or modifications are included in this build.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09088.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T23:26:08.639+00:00",
+      "versionDescription": "Initial 1.0.0 port of Creepy Tale: Ingrid Penance for iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09089.ipa",
+      "size": 434580082,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T23:26:08.639+00:00",
+          "localizedDescription": "Initial 1.0.0 port of Creepy Tale: Ingrid Penance for iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09089.ipa",
+          "size": 434580082,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "High Sea Saga DX",
       "bundleIdentifier": "org.nxnative.010077801a942000",
       "developerName": "Kairosoft",
@@ -31248,38 +31274,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02559.ipa",
           "size": 11908653,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Voice Teleprompter for Video",
-      "bundleIdentifier": "com.yastrebova.prompter",
-      "developerName": "Evgeniya Yastrebova",
-      "subtitle": "Unlocked premium teleprompter with script overlay for video",
-      "localizedDescription": "Voice Teleprompter for Video turns your iPhone or iPad into a powerful teleprompter and autocue script reader, helping you maintain eye contact and deliver your message naturally while recording. This enhanced build unlocks all premium features, giving you full access to the complete teleprompter experience without restrictions.\n\nWith the unlocked features, you can use the lens-first teleprompter mode to place your script directly above the camera for a more personal and confident delivery. Adjust the visible script area, switch to the movable script panel, and position or resize it over the camera preview. Create and organize scripts by writing in the app, pasting text from anywhere, or sharing text into Prompter, with live word count and estimated reading time.\n\nEnjoy a seamless recording workflow with all premium capabilities available, making it easier than ever to produce professional videos with perfect script delivery.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02547.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02546.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02551.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02549.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02548.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02550.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.7.9",
-      "versionDate": "2026-12-14T07:56:59.968+00:00",
-      "versionDescription": "Unlocked all premium features for a complete teleprompter experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02552.ipa",
-      "size": 19726658,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "1.7.9",
-          "date": "2026-12-14T07:56:59.968+00:00",
-          "localizedDescription": "Unlocked all premium features for a complete teleprompter experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02552.ipa",
-          "size": 19726658,
-          "minOSVersion": "16.4"
         }
       ]
     }
