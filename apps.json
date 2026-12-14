@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Idle Slayer: Addictive Clicker",
+      "bundleIdentifier": "com.PabloLeban.IdleSlayer",
+      "developerName": "Pablo Leban",
+      "subtitle": "Idle clicker RPG with unlimited gems and endless progression",
+      "localizedDescription": "Idle Slayer is an addictive idle clicker RPG where your hero battles monsters, earns coins, and ascends to become unstoppable. This enhanced build includes a mod that gives you an unlimited supply of gems, so you can power up faster and enjoy the game without worrying about running out of premium currency.\n\nDive into endless progression with a massive skill tree, powerful gear, and hundreds of upgrades, quests, and achievements. Every ascension makes you stronger, and every choice reshapes your journey. Explore epic worlds, defeat deadly bosses, and watch your power grow even while you're away.\n\nWith unlimited gems, you can unlock boosts, accelerate your progress, and customize your build freely. Whether you're actively slaying or idling, this version lets you focus on the fun of constant growth and discovery.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07806.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07809.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07807.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07811.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07810.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07808.jpg"
+      ],
+      "category": "Games",
+      "version": "7.4.0",
+      "versionDate": "2026-12-14T09:30:21.185+00:00",
+      "versionDescription": "Version 7.4.0 includes the unlimited gems mod and general bug fixes for a smoother idle experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07818.ipa",
+      "size": 126500621,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.4.0",
+          "date": "2026-12-14T09:30:21.185+00:00",
+          "localizedDescription": "Version 7.4.0 includes the unlimited gems mod and general bug fixes for a smoother idle experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07818.ipa",
+          "size": 126500621,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "DC Worlds Collide Strategy RPG",
       "bundleIdentifier": "com.wb.dc.dcwc",
       "developerName": "Warner Bros.",
@@ -31700,38 +31732,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00895.ipa",
           "size": 38806915,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Double Camera",
-      "bundleIdentifier": "com.dayworks.double",
-      "developerName": "Applorium Ltd",
-      "subtitle": "Record front and back cameras simultaneously, Pro unlocked",
-      "localizedDescription": "Double Camera lets you record with your front and back cameras at the same time, capturing your reaction and the moment in one take. This enhanced build unlocks all Pro features, giving you unlimited videos, every layout, and all editing tools without restrictions.\n\nChoose from side-by-side, top-and-bottom, or picture-in-picture layouts, drag videos into place, and swap cameras with a single tap. Customize border colors, widths, and background colors, with video stabilization on both cameras for smooth footage.\n\nPerfect for reaction videos, vlogs, travel content, interviews, and storytelling. Save directly to Photos and share anywhere.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00868.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00871.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00869.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00872.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00873.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00870.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.0.7",
-      "versionDate": "2026-12-14T07:42:26.827+00:00",
-      "versionDescription": "Pro features unlocked for unlimited recording and full customization.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00881.ipa",
-      "size": 39872151,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "1.0.7",
-          "date": "2026-12-14T07:42:26.827+00:00",
-          "localizedDescription": "Pro features unlocked for unlimited recording and full customization.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00881.ipa",
-          "size": 39872151,
-          "minOSVersion": "17.6"
         }
       ]
     }
