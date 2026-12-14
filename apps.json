@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "TikTok ASJ",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "developerName": "TikTok Ltd.",
+      "subtitle": "Ad-free TikTok with region spoofing, skip suggestions & more",
+      "localizedDescription": "TikTok is the global platform for short videos, LIVE streams, and shopping. This enhanced build, TikTok ASJ, removes ads and adds powerful customization options so you can enjoy a cleaner, more private experience.\n\nWith TikTok ASJ, you can change your content region to discover videos from other areas, skip suggested accounts, hide LIVE streams, and open links directly on follow. It also hides safety warnings and sensitive content alerts, giving you a smoother browsing experience. All these tweaks are built into the app, so you can enjoy TikTok without interruptions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05089.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05090.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05094.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05092.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05091.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05093.jpg"
+      ],
+      "category": "Social",
+      "version": "47.0.0",
+      "versionDate": "2026-12-14T08:31:55.964+00:00",
+      "versionDescription": "Initial release of TikTok ASJ based on TikTok 47.0.0, featuring ad removal, region spoofing, and multiple feed customizations.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05095.ipa",
+      "size": 491121749,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "47.0.0",
+          "date": "2026-12-14T08:31:55.964+00:00",
+          "localizedDescription": "Initial release of TikTok ASJ based on TikTok 47.0.0, featuring ad removal, region spoofing, and multiple feed customizations.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05095.ipa",
+          "size": 491121749,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Jodel LRD",
       "bundleIdentifier": "com.go-tellm.tellm",
       "developerName": "The Jodel Venture GmbH",
