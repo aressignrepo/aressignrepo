@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Osamh Movies",
+      "bundleIdentifier": "com.osamh.movies",
+      "developerName": "Osamh",
+      "subtitle": "Ad-free movies and series streaming",
+      "localizedDescription": "Osamh Movies is a streaming app for watching movies and TV series on your iPhone or iPad. This enhanced build removes advertisements so you can browse and watch without interruptions.\n\nEnjoy a clean, ad-free viewing experience with no pop-ups or banner ads blocking your screen. The app is optimized for iOS 12.0 and later, making it compatible with a wide range of devices.\n\nThis version includes the core movie and series streaming features with all ads stripped out for uninterrupted playback.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08909.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "4.0.4",
+      "versionDate": "2026-12-14T21:32:34.686+00:00",
+      "versionDescription": "Version 4.0.4 removes all advertisements for an uninterrupted movie and series streaming experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08910.ipa",
+      "size": 48586186,
+      "minOSVersion": "12.0",
+      "versions": [
+        {
+          "version": "4.0.4",
+          "date": "2026-12-14T21:32:34.686+00:00",
+          "localizedDescription": "Version 4.0.4 removes all advertisements for an uninterrupted movie and series streaming experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08910.ipa",
+          "size": 48586186,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
       "name": "Gardenscapes - KamoHacks",
       "bundleIdentifier": "com.playrix.gardenscapes-m3-ios",
       "developerName": "Playrix",
@@ -31425,38 +31451,6 @@
           "localizedDescription": "Unlocked all premium features for full access.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02214.ipa",
           "size": 133375425,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Themelia: Theme & Widget",
-      "bundleIdentifier": "com.widgetopia.themes.wallpapers.icons",
-      "developerName": "WOOHOO LIMITED",
-      "subtitle": "Unlocked premium themes, widgets & wallpapers",
-      "localizedDescription": "Themelia lets you transform your Home Screen with over 5,000 themes, 9,000 wallpapers, and 12,000 widgets covering iOS 26 styles, sports, movies, music, anime, aesthetics, K-pop, cartoons, comics, and more. This enhanced build unlocks premium features in advance, so you can access all paid content without tapping any purchase buttons.\n\nEnjoy full access to every theme pack, widget, and wallpaper collection. Mix and match from the complete library to create a personalized Home Screen with battery status, date displays, weather forecasts, and other useful widgets. New free themes, widgets, and wallpapers are added daily, and you can quickly apply themes and app icons with easy setup.\n\nAll premium content is pre-unlocked, giving you the freedom to explore and customize your device without limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02049.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02048.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02051.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02053.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02052.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02050.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.17.1",
-      "versionDate": "2026-12-14T07:54:17.701+00:00",
-      "versionDescription": "Premium features are unlocked in advance, so you can enjoy all paid themes, widgets, and wallpapers without any purchase.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02061.ipa",
-      "size": 277599463,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.17.1",
-          "date": "2026-12-14T07:54:17.701+00:00",
-          "localizedDescription": "Premium features are unlocked in advance, so you can enjoy all paid themes, widgets, and wallpapers without any purchase.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02061.ipa",
-          "size": 277599463,
           "minOSVersion": "15.0"
         }
       ]
