@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Sandream",
+      "bundleIdentifier": "org.nxnative.0100172019e30000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
+      "localizedDescription": "Sandream is a Nintendo Switch game brought to iPhone as a standalone IPA. This build is specifically adapted for iPhone 16 and newer models and requires iOS 26 or later to run.\n\nNo additional tweaks or modifications are injected into this package. It delivers the original game experience directly on supported devices, with the same core gameplay and content as the Switch release.\n\nMake sure your device meets the iPhone 16 or newer hardware requirement and is running iOS 26 or above before installing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09109.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.178",
+      "versionDate": "2026-12-14T23:43:07.047+00:00",
+      "versionDescription": "Version 1.178 of Sandream for iPhone 16 and newer devices, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09110.ipa",
+      "size": 242250846,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.178",
+          "date": "2026-12-14T23:43:07.047+00:00",
+          "localizedDescription": "Version 1.178 of Sandream for iPhone 16 and newer devices, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09110.ipa",
+          "size": 242250846,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Elite Auto Brasil: Moto Grau",
       "bundleIdentifier": "com.SoltyGames.EliteAutoBrasil",
       "developerName": "SOLTY GAMES LTDA",
@@ -31221,38 +31247,6 @@
           "localizedDescription": "Premium features unlocked for full access to all speed camera alerts and offline detection.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02480.ipa",
           "size": 163959351,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Video to MP3 Converter Studio",
-      "bundleIdentifier": "com.apphouse.videotoaudio",
-      "developerName": "Adeeb Haddad",
-      "subtitle": "Ad-free video to MP3 converter with ringtone maker",
-      "localizedDescription": "Video to MP3 Converter Studio turns your videos into MP3 audio for offline listening and lets you create custom iPhone ringtones from your favorite clips. This enhanced build removes all advertisements, so you can convert, trim, and save audio without interruptions.\n\nThe app supports batch conversion, audio-only or video+audio saving, and importing from Photos, Files, iCloud Drive, Dropbox, and OneDrive. You can trim audio and video, preview clips, add fade-in or fade-out, and use the built-in guide to set ringtones via GarageBand.\n\nWith ads removed, the entire workflow is smoother and distraction-free, making it easy to replay concerts, listen to recorded classes with the screen locked, or turn any moment into a personal ringtone.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02593.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02595.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02596.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02597.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02594.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02598.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.9",
-      "versionDate": "2026-12-14T07:57:22.502+00:00",
-      "versionDescription": "Advertisements removed for a cleaner conversion experience. Includes the latest import screen improvements and fixes for MP3 conversion and trimmed video saving.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02600.ipa",
-      "size": 37548369,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.9",
-          "date": "2026-12-14T07:57:22.502+00:00",
-          "localizedDescription": "Advertisements removed for a cleaner conversion experience. Includes the latest import screen improvements and fixes for MP3 conversion and trimmed video saving.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02600.ipa",
-          "size": 37548369,
           "minOSVersion": "15.0"
         }
       ]
