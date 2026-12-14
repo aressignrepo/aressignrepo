@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "YouTube Plus",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Google",
+      "subtitle": "Ad-free YouTube with downloads, PiP & SponsorBlock",
+      "localizedDescription": "YouTube Plus is an enhanced version of the official YouTube app, packed with powerful tweaks and unlocked features. This build includes YTLite and VolumeBoost, giving you complete control over your viewing experience without ads or limitations.\n\nWith YTLite, you can download videos, audio (with track selection), thumbnails, posts, and profile pictures directly to your device. Copy video, comment, and post information with ease. Customize the interface by removing feed elements, reordering tabs, enabling OLED mode, or using Shorts-only mode. Adjust player settings with gestures, default quality, and preferred audio track. Save, load, and restore your settings, and clear cache automatically on startup. Built-in SponsorBlock skips sponsored segments automatically.\n\nVolumeBoost enhances audio output for a louder, clearer listening experience. Enjoy all these features in a clean, ad-free environment.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08945.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08950.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08949.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08948.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08947.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08946.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "21.47.6",
+      "versionDate": "2026-12-14T21:42:40.029+00:00",
+      "versionDescription": "Added YTLite and VolumeBoost tweaks. Includes download capabilities, SponsorBlock, interface customization, and audio enhancement.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08951.ipa",
+      "size": 155400454,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "21.47.6",
+          "date": "2026-12-14T21:42:40.029+00:00",
+          "localizedDescription": "Added YTLite and VolumeBoost tweaks. Includes download capabilities, SponsorBlock, interface customization, and audio enhancement.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08951.ipa",
+          "size": 155400454,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Anime Stars",
       "bundleIdentifier": "com.animex.otakuvault",
       "developerName": "Salman Ela",
@@ -31395,38 +31427,6 @@
           "localizedDescription": "Unlocked premium features for full access to all training programs and tools.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02248.ipa",
           "size": 52202395,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Learn Japanese - HeyJapan",
-      "bundleIdentifier": "com.eup.heyjapan",
-      "developerName": "Linh Nguyen",
-      "subtitle": "Unlocked premium features for ad-free Japanese learning",
-      "localizedDescription": "Learn Japanese - HeyJapan is a beginner-friendly app that helps you master Hiragana, Katakana, Kanji, and essential vocabulary through bite-sized daily lessons. This enhanced build unlocks premium features, giving you full access to all learning content without restrictions.\n\nWith the premium features unlocked, you can enjoy an ad-free experience and access all lessons, practice exercises, and review tools. Simply tap on a purchase option and cancel to activate the unlocked content, as noted in the source. This makes it easier to stay consistent and build a daily learning habit.\n\nThe app includes in-depth alphabet guides, vocabulary notebooks, and interactive practice for speaking, writing, and quizzes. Whether you're learning for anime, travel, or personal growth, this version removes barriers so you can focus entirely on your Japanese studies.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02181.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02180.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02182.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02184.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02183.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02185.jpg"
-      ],
-      "category": "Education",
-      "version": "2.6.0",
-      "versionDate": "2026-12-14T07:54:40.348+00:00",
-      "versionDescription": "Unlocked premium features for full access to all lessons and tools. Enjoy an ad-free experience and enhanced learning.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02186.ipa",
-      "size": 147660527,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.6.0",
-          "date": "2026-12-14T07:54:40.348+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all lessons and tools. Enjoy an ad-free experience and enhanced learning.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02186.ipa",
-          "size": 147660527,
           "minOSVersion": "15.0"
         }
       ]
