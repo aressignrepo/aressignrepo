@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Find Hidden Objects: Sherlock",
+      "bundleIdentifier": "com.g5e.bookspg",
+      "developerName": "G5 Entertainment AB",
+      "subtitle": "Unlimited coins, crystals, energy, tools, and no ads!",
+      "localizedDescription": "Find Hidden Objects: Sherlock is a hidden object and match-3 puzzle game where you join Sherlock Holmes and Dr. Watson to restore the original plots of classic novels. This enhanced build comes with a powerful set of mods that give you unlimited resources and remove restrictions, letting you enjoy the mystery without grinding or waiting.\n\nAll premium currencies and tools are maxed out for effortless progress: up to 65,000,000 coins and crystals, a constant supply of 9,999 energy, and 50,000 of every hidden object tool (magnifiers, compasses, watches, pens, lanterns, and lights). Match-3 boosters are also unlimited with 50,000 of each, plus extra moves, and you get 6,000 of every start booster including microscopes, easels, colored balls, and power discharges. Buffs never run out while active, the timer can be frozen in hidden object scenes, and wrong-tap penalties are removed. Forced ads are blocked, though you can still watch optional videos for rewards.\n\nExplore beautifully crafted scenes, solve engaging puzzles, and uncover the truth behind the twisted tales with all the advantages of this tweaked version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07449.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07450.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07452.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07454.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07451.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07453.jpg"
+      ],
+      "category": "Games",
+      "version": "1.78.7700",
+      "versionDate": "2026-12-14T09:25:52.43+00:00",
+      "versionDescription": "This version includes unlimited coins, crystals, energy, tools, and boosters, plus ad-blocking and timer freeze for a smoother detective adventure.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07456.ipa",
+      "size": 615278257,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.78.7700",
+          "date": "2026-12-14T09:25:52.43+00:00",
+          "localizedDescription": "This version includes unlimited coins, crystals, energy, tools, and boosters, plus ad-blocking and timer freeze for a smoother detective adventure.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07456.ipa",
+          "size": 615278257,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Sand Loop: Color Sort Puzzle",
       "bundleIdentifier": "com.pc.sand.loop",
       "developerName": "Voodoo",
@@ -31700,38 +31732,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00616.ipa",
           "size": 43237911,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Mizan Al-Nabt",
-      "bundleIdentifier": "com.nabati.NabatiMeter",
-      "developerName": "Mohammed Alharbi",
-      "subtitle": "Unlocked Nabati poetry meter tool with full premium features",
-      "localizedDescription": "Mizan Al-Nabt is a precise tool for identifying Nabati poetry meters and performing prosodic scansion of verses. This enhanced build unlocks the full premium features, giving you complete access to all meters, patterns, and analysis tools without subscription restrictions.\n\nWrite your verse in any format you prefer: naturally written with full or partial diacritics, prosodic scansion, using taf'il names, or in numeric pattern. The app then provides the meter name and variant, the taf'il and numeric pattern, letter-by-letter scansion, and a matching example from Nabati poetry rules.\n\nIt covers Nabati meters and their variants including Mas-houb, Hilali, Sakhri, Rajaz, Ramal, Hazaj, Mutaqarib, Mutadarik, Hajini, Nabati Madid, Nabati Mumtad, and more — over 119 variants. The app accurately supports Nabati prosody rules such as rhyme and rawiy, zihafat, solar and lunar 'al' lam, shadda, tanween, and vowel letters. All verse analysis is performed entirely on your device, so your texts never leave your phone.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00638.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00639.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00640.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00644.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00641.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00642.jpg"
-      ],
-      "category": "Education",
-      "version": "2.5",
-      "versionDate": "2026-12-14T07:39:04.432+00:00",
-      "versionDescription": "Unlocked premium features for full access to all Nabati poetry meter tools and analysis.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00645.ipa",
-      "size": 10214604,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2.5",
-          "date": "2026-12-14T07:39:04.432+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all Nabati poetry meter tools and analysis.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00645.ipa",
-          "size": 10214604,
-          "minOSVersion": "16.0"
         }
       ]
     }
