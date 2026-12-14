@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PhotoSync – transfer photos",
+      "bundleIdentifier": "com.touchbyte.PhotoSync",
+      "developerName": "touchbyte GmbH",
+      "subtitle": "Unlocked premium features for photo transfer",
+      "localizedDescription": "PhotoSync lets you transfer and backup photos and videos between your iPhone, iPad, computer, and other devices over Wi-Fi. This enhanced build unlocks premium features, giving you full access to advanced transfer and backup capabilities without restrictions.\n\nWith the unlocked features, you can transfer an unlimited number of photos and videos in full resolution, preserving HEIC, RAW, and all metadata including EXIF and GPS. Automatically organize files into folders by recording date, media type, album name, and metadata, and customize file names to suit your workflow.\n\nStay independent of the cloud and iTunes with direct transfers to Windows PC, Mac, and Linux. Enjoy reliable and secure software with no limitations, making it easy to manage your photo library across all your devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00621.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00618.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00623.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00619.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00622.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00620.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.11",
+      "versionDate": "2026-12-14T07:39:01.363+00:00",
+      "versionDescription": "Unlocked premium features for unlimited photo and video transfers.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00624.ipa",
+      "size": 45071912,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.11",
+          "date": "2026-12-14T07:39:01.363+00:00",
+          "localizedDescription": "Unlocked premium features for unlimited photo and video transfers.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00624.ipa",
+          "size": 45071912,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Mathematics: Formulas & Quiz",
       "bundleIdentifier": "com.masterapps.math.mathematics",
       "developerName": "Carlo Terracciano",
