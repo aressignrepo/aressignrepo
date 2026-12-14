@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "GPS Tracks",
+      "bundleIdentifier": "com.dmorneault.gpstracks",
+      "developerName": "David Morneault",
+      "subtitle": "Track routes offline with all premium features unlocked",
+      "localizedDescription": "GPS Tracks is a powerful offline navigation and route tracking app for hiking, biking, walking, running, and other outdoor activities. This enhanced build unlocks all premium features, giving you full access to advanced mapping, waypoint management, and tracking tools without any restrictions.\n\nWith all features unlocked, you can explore without limits. Store favorite destinations, navigate to waypoints, and track your outdoor adventures even without an internet connection. The app includes 3D terrain map views, custom waypoint icons, track video export, and detailed statistics to help you analyze your routes.\n\nWhether you are a photographer needing location data, a hunter or fisherman storing specific spots, or an outdoor enthusiast tracking every mile, GPS Tracks provides the tools you need. Enjoy the complete experience with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02801.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02800.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02804.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02803.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02799.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02802.jpg"
+      ],
+      "category": "Utilities",
+      "version": "5.2.2",
+      "versionDate": "2026-12-14T07:59:21.209+00:00",
+      "versionDescription": "This version unlocks all premium features, providing full access to advanced tracking, mapping, and customization tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02805.ipa",
+      "size": 104048033,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "5.2.2",
+          "date": "2026-12-14T07:59:21.209+00:00",
+          "localizedDescription": "This version unlocks all premium features, providing full access to advanced tracking, mapping, and customization tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02805.ipa",
+          "size": 104048033,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "EllaSalaty - Prayer Times & Qibla",
       "bundleIdentifier": "ELLASAlatyAppFree",
       "developerName": "Ismail Alhmoud",
