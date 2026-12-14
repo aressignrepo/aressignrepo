@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Hunter's Haven",
+      "bundleIdentifier": "com.gamincat.huntershaven",
+      "developerName": "GAMINCAT, INC.",
+      "subtitle": "Unlimited money, god mode & max damage in this hunting RPG",
+      "localizedDescription": "Hunter's Haven is a fantasy adventure that blends monster hunting with tavern management. Venture into the wild, hunt monsters for ingredients, cook delicious dishes, serve customers, and grow your tavern into a thriving business. This enhanced build comes with powerful modifications that make every hunt and upgrade effortless.\n\nWith unlimited money, you can instantly purchase all tavern upgrades, equipment, and items without grinding. God mode ensures you never die during hunts or exploration, letting you face even the toughest monsters fearlessly. Max damage turns every attack into a one-hit kill, so you can defeat enemies instantly and gather resources at lightning speed.\n\nEnjoy the full Hunter's Haven experience with these tweaks: unlimited currency, invincibility, and maximum damage. Build your dream tavern, explore new lands, and become the ultimate hunter without any limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07235.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07240.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07236.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07239.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07237.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07238.jpg"
+      ],
+      "category": "Games",
+      "version": "1.4.0",
+      "versionDate": "2026-12-14T09:17:00.189+00:00",
+      "versionDescription": "Version 1.4.0 includes unlimited money, god mode, and max damage modifications for effortless hunting and tavern management.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07241.ipa",
+      "size": 122168536,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-14T09:17:00.189+00:00",
+          "localizedDescription": "Version 1.4.0 includes unlimited money, god mode, and max damage modifications for effortless hunting and tavern management.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07241.ipa",
+          "size": 122168536,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Castle Crush: Clash Cards Game",
       "bundleIdentifier": "com.fungames.epiccardgamebeta",
       "developerName": "Wildlife Studios",
@@ -31666,38 +31698,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00158.ipa",
           "size": 28960530,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Coffee & Beyond",
-      "bundleIdentifier": "com.hadi.CoffeeAndBeyond",
-      "developerName": "App-Tech",
-      "subtitle": "Coffee fortune-telling with unlimited coins via mod menu",
-      "localizedDescription": "Coffee & Beyond is a social coffee fortune-telling app where you can share your cup and get readings from others. This enhanced build includes a mod menu that lets you purchase unlimited coins for free, unlocking premium features and instant readings without any cost.\n\nWith the mod menu activated, you can get unlimited coins to use for automatic coffee fortune telling, sharing cups, viewing other users' cups, and accessing social media features. Enjoy the full experience without limitations.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00145.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00146.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00147.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00148.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00149.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00150.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "3.0.30",
-      "versionDate": "2026-12-14T06:47:14.786+00:00",
-      "versionDescription": "Includes mod menu for unlimited coins. Base version 3.0.30 with live video reading and premium features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00151.ipa",
-      "size": 52027262,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.0.30",
-          "date": "2026-12-14T06:47:14.786+00:00",
-          "localizedDescription": "Includes mod menu for unlimited coins. Base version 3.0.30 with live video reading and premium features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00151.ipa",
-          "size": 52027262,
-          "minOSVersion": "15.0"
         }
       ]
     }
