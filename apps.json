@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Tower And Bows",
+      "bundleIdentifier": "com.Jaems.TowerAndBows",
+      "developerName": "Jisu Im",
+      "subtitle": "Unlimited gems, gold, god mode & critical damage",
+      "localizedDescription": "Tower And Bows is an old-school hack-and-slash action RPG where you play as an archer climbing 13 monster-filled towers. This enhanced build comes with a powerful mod menu that unlocks unlimited resources and combat advantages, letting you focus on the thrill of ranged combat without grinding.\n\nThe mod includes unlimited gems and gold, so you can freely upgrade gear and abilities. God mode makes you invincible, and critical damage is always active, with multi-critical hits for devastating attacks. Enjoy the full RPG experience with auto-aim and manual aim, hundreds of gear pieces, and endlessly scaling difficulty, now with the freedom to play your way.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06076.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06071.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06073.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06075.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06074.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06072.jpg"
+      ],
+      "category": "Games",
+      "version": "1.50280",
+      "versionDate": "2026-12-14T08:57:51.989+00:00",
+      "versionDescription": "Initial release of the modded version with unlimited gems, gold, god mode, and critical damage.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06089.ipa",
+      "size": 181913682,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.50280",
+          "date": "2026-12-14T08:57:51.989+00:00",
+          "localizedDescription": "Initial release of the modded version with unlimited gems, gold, god mode, and critical damage.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06089.ipa",
+          "size": 181913682,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Yaksha Hunter: Yokai Idle RPG",
+      "bundleIdentifier": "com.kokokopam.yachakiyugi",
+      "developerName": "Dongseong Yi",
+      "subtitle": "Idle Yokai RPG with damage, defense & gold multipliers",
+      "localizedDescription": "Yaksha Hunter: Yokai Idle RPG is a pixel-art idle adventure where a small Yaksha chases the Ghost King through 26 chapters of Korean folklore. Your hero walks, fights, and collects gold automatically, so progress continues even while you are away. This enhanced build adds a set of gameplay multipliers that let you push through stages faster and grow your power more quickly.\n\nThe tweaked version includes a damage multiplier that boosts your attack output, a defense multiplier that increases damage reduction, and an attack speed multiplier that accelerates the pace of combat. A movement speed multiplier lets your Yaksha travel faster between encounters, and a currency multiplier doubles the gold you earn from battles. Together these adjustments make idle grinding smoother and more rewarding without changing the core auto-battle loop.\n\nAll the original content remains intact, including regional soundtracks, illustrated story chapters, stage and region bosses, elite monsters, and the Samsara replay system. Whether you are returning to the game or starting fresh, the multipliers help you experience more of the journey with less waiting.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06146.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06147.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06148.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06151.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06149.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06150.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.4",
+      "versionDate": "2026-12-14T08:57:51.977+00:00",
+      "versionDescription": "Version 1.1.4 includes the Winter Solstice outfit preview, improved shop recommendations, a new power-up result screen, next goals for Pact allies, returning player goals, and owned outfit markers in the Season Pass. This build also adds damage, defense, attack speed, movement speed, and currency multipliers.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06152.ipa",
+      "size": 201197571,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1.4",
+          "date": "2026-12-14T08:57:51.977+00:00",
+          "localizedDescription": "Version 1.1.4 includes the Winter Solstice outfit preview, improved shop recommendations, a new power-up result screen, next goals for Pact allies, returning player goals, and owned outfit markers in the Season Pass. This build also adds damage, defense, attack speed, movement speed, and currency multipliers.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06152.ipa",
+          "size": 201197571,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Dune!",
       "bundleIdentifier": "io.voodoo.dune",
       "developerName": "Voodoo",
