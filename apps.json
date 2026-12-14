@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dubai+",
+      "bundleIdentifier": "com.endavomedia.dmiondemand",
+      "developerName": "Dubai Media Incorporated (DMI)",
+      "subtitle": "Ad-free streaming of movies, series, and dubbed shows",
+      "localizedDescription": "Dubai+ is a leading Middle Eastern entertainment platform offering a vast library of original Arabic productions, exclusive movies and series, and live sports broadcasts. This enhanced version removes all advertisements, providing uninterrupted viewing of series, films, and dubbed content.\n\nEnjoy a seamless streaming experience with no ad interruptions. Watch your favorite dramas, action, comedy, and romance titles from a library of over 30,000 hours, including content before it airs on TV. The ad-free modification ensures that every episode and movie plays smoothly without commercial breaks.\n\nThis build includes the core Dubai+ experience with all ads removed, allowing you to focus on the entertainment. Dive into exclusive original productions and live events without any distractions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08475.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08478.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08474.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08477.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08476.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08479.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "10.9.1",
+      "versionDate": "2026-12-14T19:26:23.143+00:00",
+      "versionDescription": "This version includes the removal of all advertisements for an uninterrupted viewing experience. Performance enhancements and bug fixes from the latest update are also included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08480.ipa",
+      "size": 67396176,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "10.9.1",
+          "date": "2026-12-14T19:26:23.143+00:00",
+          "localizedDescription": "This version includes the removal of all advertisements for an uninterrupted viewing experience. Performance enhancements and bug fixes from the latest update are also included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08480.ipa",
+          "size": 67396176,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Apes TD",
       "bundleIdentifier": "com.veryo.apestd",
       "developerName": "Veryo",
@@ -31695,38 +31727,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01569.ipa",
           "size": 63700608,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "English Conversation Practice",
-      "bundleIdentifier": "com.funbox.EnglishConversationPractice",
-      "developerName": "Dao Cao Thi",
-      "subtitle": "Unlocked premium English conversation practice app",
-      "localizedDescription": "English Conversation Practice is a helpful app for practicing English conversation for everyone. With many English conversations categorized by different levels, you can strengthen your English listening and speaking skills perfectly. This enhanced build unlocks premium features, giving you full access to all learning resources without any purchase required.\n\nThe app includes many useful resources for real-life situations and examination preparation. You can find everything you need for learning English: English Conversation, Listening, Speaking, English Idioms and Phrases, Vocabulary, Single Sentences, Short Stories, Essays, English Grammar, Daily News, Games and Tests, IELTS, TOEIC, and more. Most content in the app has audio support.\n\nWith premium features unlocked, you can enjoy all conversations, practice tools, and learning materials without restrictions. Learning English has never been so simple.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01549.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01553.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01551.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01550.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01552.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01554.jpg"
-      ],
-      "category": "Education",
-      "version": "4.4.63",
-      "versionDate": "2026-12-14T07:48:23.103+00:00",
-      "versionDescription": "Premium features unlocked in this version. Enjoy full access to all English conversation practice content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01555.ipa",
-      "size": 43437503,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.4.63",
-          "date": "2026-12-14T07:48:23.103+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Enjoy full access to all English conversation practice content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01555.ipa",
-          "size": 43437503,
-          "minOSVersion": "15.0"
         }
       ]
     }
