@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Facebook Sy",
+      "bundleIdentifier": "com.facebook.Facebook",
+      "developerName": "Meta Platforms, Inc.",
+      "subtitle": "Facebook with video & story downloads, copy text, and more",
+      "localizedDescription": "Facebook Sy is an enhanced version of the Facebook app that adds powerful download and customization features. With this tweaked build, you can save videos and stories directly to your device in multiple qualities, copy post text with a long press, and disable auto-advance for stories.\n\nThe app includes a built-in downloader for videos and stories, allowing you to choose from different resolutions. You can also quickly copy text from any post by simply long-pressing it. Additionally, the auto-advance feature for stories can be turned off, giving you more control over your viewing experience.\n\nAll standard Facebook features are included, such as browsing your feed, joining groups, watching reels, and connecting with friends. This modded version is perfect for users who want to save content and customize their Facebook experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05050.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05051.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05055.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05052.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05053.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05054.jpg"
+      ],
+      "category": "Social",
+      "version": "586.0.0",
+      "versionDate": "2026-12-14T08:29:55.202+00:00",
+      "versionDescription": "Initial release of Facebook Sy based on Facebook version 586.0.0. Includes video and story downloads, text copying, and story auto-advance toggle.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05058.ipa",
+      "size": 249433163,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "586.0.0",
+          "date": "2026-12-14T08:29:55.202+00:00",
+          "localizedDescription": "Initial release of Facebook Sy based on Facebook version 586.0.0. Includes video and story downloads, text copying, and story auto-advance toggle.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05058.ipa",
+          "size": 249433163,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "Beegram",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Instagram with Ghost Mode, 4K downloads & no ads",
+      "localizedDescription": "Beegram is an enhanced Instagram experience that adds powerful privacy and media tools on top of the familiar social app. This build includes a Ghost Mode that lets you read messages and chats without triggering the Seen indicator, and view Stories anonymously without the owner knowing.\n\nDownload photos, videos, and Reels in high quality up to 4K directly to your device, and browse your Feed and Stories completely ad-free with all sponsored posts removed. You can also read messages that were deleted after being sent, reveal hidden tags and mentions in posts and Stories, and use AI-powered auto-replies that keep working even when your screen is locked. Additional privacy controls let you hide your online status and fine-tune how you appear to others.\n\nAll the core Instagram features you know are still here — Reels, Stories, Notes, group chats, and personalized discovery — now with extra control over your privacy and media.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04954.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04959.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04958.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04957.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04955.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04956.jpg"
+      ],
+      "category": "Social",
+      "version": "457.0.0",
+      "versionDate": "2026-12-14T08:29:53.145+00:00",
+      "versionDescription": "Initial release of Beegram based on Instagram 457.0.0, featuring Ghost Mode, 4K media downloads, ad-free browsing, deleted message recovery, hidden tag reveal, AI auto-replies, and additional privacy controls.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04978.ipa",
+      "size": 431141931,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "457.0.0",
+          "date": "2026-12-14T08:29:53.145+00:00",
+          "localizedDescription": "Initial release of Beegram based on Instagram 457.0.0, featuring Ghost Mode, 4K media downloads, ad-free browsing, deleted message recovery, hidden tag reveal, AI auto-replies, and additional privacy controls.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04978.ipa",
+          "size": 431141931,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "RyukGram",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "Instagram, Inc.",
