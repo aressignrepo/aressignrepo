@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Defend the Kingdom from Bed",
+      "bundleIdentifier": "com.njgames.kingdom",
+      "developerName": "SeungPyo Ko",
+      "subtitle": "Idle RPG with damage, defense, speed multipliers & no ads",
+      "localizedDescription": "Defend the Kingdom from Bed is an idle fantasy RPG where your knights keep fighting even while you're away. A titan has stolen the kingdom's treasure, and your heroes set out to chase it down while you recruit, build formations, and battle across endless fields. This enhanced build adds a set of gameplay multipliers and removes ads so you can focus on progression.\n\nIncluded in this version are a damage multiplier to boost your knights' attack power, a defense multiplier to increase damage resistance and survivability, an attack speed multiplier to speed up combat animations and strike frequency, and a movement speed multiplier to cross arenas and dungeons faster. Video ads are also removed, so play sessions stay uninterrupted.\n\nRecruit from 45 heroes ranging from Normal to Legendary, including Korean-style heroes like Damul, Bari, and Gangnim, and Chinese-style heroes such as Bai Long and Hong Lian. Build your formation, collect offline rewards for up to 12 hours, and travel from the Kingdom Plains through the Elven Woods, Blossom Village, Pirate Harbor, Northern Snowfield, and Cursed Ruins all the way to Lv.5000.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07106.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07103.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07104.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07108.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07107.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07105.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.18",
+      "versionDate": "2026-12-14T09:16:32.79+00:00",
+      "versionDescription": "Version 1.0.18 includes damage, defense, attack speed, and movement speed multipliers, plus an ad-free experience. The base game adds calmer onboarding guides and lets returning players collect rewards first without interruptions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07109.ipa",
+      "size": 499488877,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.18",
+          "date": "2026-12-14T09:16:32.79+00:00",
+          "localizedDescription": "Version 1.0.18 includes damage, defense, attack speed, and movement speed multipliers, plus an ad-free experience. The base game adds calmer onboarding guides and lets returning players collect rewards first without interruptions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07109.ipa",
+          "size": 499488877,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Zoo Life: Animal Park Game",
       "bundleIdentifier": "com.sparklingsociety.zoolifeanimalparkgame",
       "developerName": "Sparkling Society Games B.V.",
@@ -31665,37 +31697,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00137.ipa",
           "size": 36226519,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "PDFMaker: JPG to PDF converter",
-      "bundleIdentifier": "com.jarustudios.pdfmaker",
-      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
-      "subtitle": "Unlocked premium PDF tools: scan, merge, split, OCR & more",
-      "localizedDescription": "PDFMaker is a powerful PDF scanner and toolkit that lets you create PDF files from photos or existing images. This enhanced build unlocks all premium features, so you can use the complete set of tools without any purchase or subscription.\n\nWith the premium features unlocked, you can rename PDF files, merge multiple PDFs into one, split a PDF into separate files, reorder pages, rotate individual pages or the whole document, extract text using OCR, export pages as images, compress PDF files, convert websites to PDF, protect PDFs with passwords, and unlock password-protected PDFs. All processing happens offline on your device for maximum privacy.\n\nThis version includes the latest AI Insights feature, which provides instant summaries and key insights from your PDF documents, all processed locally on your device.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00120.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00121.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00122.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00123.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00124.png"
-      ],
-      "category": "Productivity",
-      "version": "2.6.316",
-      "versionDate": "2026-12-14T06:44:36.572+00:00",
-      "versionDescription": "Unlocked all premium features. Includes AI Insights for offline PDF summaries and key insights, plus bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00125.ipa",
-      "size": 7395779,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "2.6.316",
-          "date": "2026-12-14T06:44:36.572+00:00",
-          "localizedDescription": "Unlocked all premium features. Includes AI Insights for offline PDF summaries and key insights, plus bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00125.ipa",
-          "size": 7395779,
-          "minOSVersion": "15.6"
         }
       ]
     }
