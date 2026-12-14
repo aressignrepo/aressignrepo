@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Guidus One",
+      "bundleIdentifier": "com.izzle.go",
+      "developerName": "izzle Inc.",
+      "subtitle": "Enhanced roguelike RPG with damage, defense, currency boosts & no ads",
+      "localizedDescription": "Guidus One is a real-time, grid-based pixel roguelike action RPG where you explore ever-changing dungeons, master strategic combat, and lead a roster of unique heroes to reclaim the Royal Palace. This enhanced build adds powerful gameplay multipliers and removes ads for a smoother adventure.\n\nWith the included tweaks, you can boost your attack power with a damage multiplier, increase your survivability with a defense multiplier, and earn resources faster with a currency multiplier. All ads are removed, so you can enjoy uninterrupted dungeon crawling.\n\nCombine buffs, level-ups, and classes to create your own build, discover new hero combinations, and take on the challenges of the dungeon with these added advantages.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08741.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08745.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08742.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08746.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08743.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08744.jpg"
+      ],
+      "category": "Games",
+      "version": "1.5.3",
+      "versionDate": "2026-12-14T20:52:47.955+00:00",
+      "versionDescription": "Enhanced build with damage, defense, and currency multipliers, plus ad removal for uninterrupted gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08747.ipa",
+      "size": 238871168,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.5.3",
+          "date": "2026-12-14T20:52:47.955+00:00",
+          "localizedDescription": "Enhanced build with damage, defense, and currency multipliers, plus ad removal for uninterrupted gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08747.ipa",
+          "size": 238871168,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Nado Play",
       "bundleIdentifier": "devplayer.Nado-Play",
       "developerName": "Nado Play",
@@ -31517,38 +31549,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02006.ipa",
           "size": 27211341,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Bookvo: English Books",
-      "bundleIdentifier": "com.mmt.bookvo",
-      "developerName": "Bohdan Synytsia",
-      "subtitle": "Unlocked premium English reading & learning features",
-      "localizedDescription": "Bookvo helps you learn English through books, stories, news, and videos, turning every text into an interactive lesson. This enhanced build unlocks premium features so you can enjoy the full learning experience without restrictions.\n\nTap any word or phrase to see its translation, meaning, and pronunciation. Ask AI to explain sentences, idioms, and grammar with examples. Read books sorted by level from A1 to C2, listen to audio synced with the text, and learn from videos with interactive tools.\n\nAll premium capabilities are unlocked, including personalized recommendations, importing your own books, and using every Bookvo tool without limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01966.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01967.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01964.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01963.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01969.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01965.jpg"
-      ],
-      "category": "Education",
-      "version": "8.0.2",
-      "versionDate": "2026-12-14T07:52:10.449+00:00",
-      "versionDescription": "Premium features unlocked in this version. Enjoy the full Bookvo learning experience without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01977.ipa",
-      "size": 36664478,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "8.0.2",
-          "date": "2026-12-14T07:52:10.449+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Enjoy the full Bookvo learning experience without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01977.ipa",
-          "size": 36664478,
-          "minOSVersion": "15.0"
         }
       ]
     }
