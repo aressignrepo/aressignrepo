@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Dumbbell Workouts: FitKeeper",
+      "bundleIdentifier": "com.fitkeeperapps.fitkeeper",
+      "developerName": "FitKeeperApps",
+      "subtitle": "Unlocked premium features for smarter muscle and fat loss training",
+      "localizedDescription": "Join more than 500,000 athletes already training with FitKeeper. Discover the fastest and most effective way to gain muscle, lose fat and push your limits with every workout. With FitKeeper, you'll turn every workout into a personal challenge, breaking records and reaching your best version of yourself.\n\nThis enhanced build unlocks premium features, giving you full access to all training tools without restrictions. Enjoy the complete library of video exercises, dozens of research-based training plans for muscle gain, strength and fat loss, and personalized progress tracking.\n\nTrain smarter with automatic personal best alerts, weekly streak motivation, and adaptive sessions that fit your schedule, equipment and preferences. Download it now and transform your way of training.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03636.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03639.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03635.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03640.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03638.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03637.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.9.10",
+      "versionDate": "2026-12-14T08:07:22.851+00:00",
+      "versionDescription": "Premium features unlocked for full access to all training plans and tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03647.ipa",
+      "size": 67345530,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.9.10",
+          "date": "2026-12-14T08:07:22.851+00:00",
+          "localizedDescription": "Premium features unlocked for full access to all training plans and tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03647.ipa",
+          "size": 67345530,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Bearable - Symptom Tracker",
+      "bundleIdentifier": "co.codeleap.bearable",
+      "developerName": "Bearable Ltd",
+      "subtitle": "Unlocked premium symptom tracking & health insights",
+      "localizedDescription": "Bearable is a comprehensive symptom tracker that helps you understand what makes your symptoms, pain, migraine, and mental health better or worse. This enhanced build unlocks premium features, giving you full access to advanced tracking and insights without restrictions.\n\nWith premium unlocked, you can log your daily activity, symptoms, mood, medication, and habits, and Bearable will show correlations to help you identify triggers. If the premium features do not activate immediately, simply close the app from the background and reopen it.\n\nTake control of your health with detailed tracking, personalized insights, and a user-friendly interface designed to make symptom management easier.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03667.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03662.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03664.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03663.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03665.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03666.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.0.620",
+      "versionDate": "2026-12-14T08:07:22.063+00:00",
+      "versionDescription": "Premium features unlocked. If premium does not activate, close the app from the background and reopen it.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03669.ipa",
+      "size": 66148451,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "1.0.620",
+          "date": "2026-12-14T08:07:22.063+00:00",
+          "localizedDescription": "Premium features unlocked. If premium does not activate, close the app from the background and reopen it.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03669.ipa",
+          "size": 66148451,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Steps Air: Step & Walk Tracker",
       "bundleIdentifier": "co.airapps.steps",
       "developerName": "Air Apps Systems",
