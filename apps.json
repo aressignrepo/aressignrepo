@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Final Fantasy VI",
+      "bundleIdentifier": "org.nxnative.0100aa001415e000",
+      "developerName": "Square Enix",
+      "subtitle": "Classic RPG on iPhone 16 and newer with iOS 26+",
+      "localizedDescription": "Final Fantasy VI brings the legendary role-playing adventure to iPhone, featuring the complete story, iconic characters, and classic turn-based combat. This build is a Nintendo Switch game port that runs on iPhone 16 and newer models and requires iOS 26 or later.\n\nExperience the full game with all core content intact, including the expansive world, character customization through Magicite, and the memorable soundtrack. No additional tweaks or modifications are included; this is the standard game experience optimized for the specified devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09120.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T23:50:42.13+00:00",
+      "versionDescription": "Initial release of Final Fantasy VI for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09121.ipa",
+      "size": 1348938449,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T23:50:42.13+00:00",
+          "localizedDescription": "Initial release of Final Fantasy VI for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09121.ipa",
+          "size": 1348938449,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Granny - KamoHacks",
       "bundleIdentifier": "com.dvloper.granny",
       "developerName": "KamoHacks",
@@ -31210,38 +31236,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02635.ipa",
           "size": 12950597,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "MoneyCoach AI Budget Planner",
-      "bundleIdentifier": "com.duuro.moneyCoach",
-      "developerName": "MoneyCoach UG",
-      "subtitle": "Unlocked premium budget planner with smart budgets & sync",
-      "localizedDescription": "MoneyCoach is a budget planner, money tracker and financial planner that helps you build healthy spending habits and reduce financial stress. This enhanced build unlocks premium features so you can monitor your daily expenses and access the full power of financial mindfulness from the start.\n\nWith premium unlocked, you get Individual Smart Budgets that can save you up to $2,000 every year, personalized budgets, smart goals, real-time net worth tracking, and Family Sync to share your data with a partner using different Apple IDs.\n\nTrack your spending, develop better financial skills, and take control of your money with all premium capabilities available immediately.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02539.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02543.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02544.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02542.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02540.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02541.jpg"
-      ],
-      "category": "Finance",
-      "version": "14.1.1",
-      "versionDate": "2026-12-14T07:57:29.636+00:00",
-      "versionDescription": "Unlocked premium features for full access to smart budgets, family sync, and advanced financial tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02545.ipa",
-      "size": 132466608,
-      "minOSVersion": "18.6",
-      "versions": [
-        {
-          "version": "14.1.1",
-          "date": "2026-12-14T07:57:29.636+00:00",
-          "localizedDescription": "Unlocked premium features for full access to smart budgets, family sync, and advanced financial tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02545.ipa",
-          "size": 132466608,
-          "minOSVersion": "18.6"
         }
       ]
     }
