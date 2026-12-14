@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Squishmallows Match",
+      "bundleIdentifier": "com.eastsidegames.squishmallows",
+      "developerName": "Zaibatsu Interactive",
+      "subtitle": "Match-3 puzzle with auto-win and unlimited lives",
+      "localizedDescription": "Squishmallows Match is a relaxing match-3 puzzle game where you collect adorable Squishmallows by solving fun challenges. This enhanced build includes a built-in mod menu that lets you activate auto-win and unlimited lives, making every level a breeze.\n\nWith auto-win enabled, puzzles complete themselves so you can quickly unlock rare Squishmallows and expand your collection without frustration. The unlimited lives feature (set to 0) removes all waiting, letting you play as much as you want without interruptions. Enjoy the cozy world of Squishmallows with these powerful tweaks that put the focus on collecting and customizing your squad.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05664.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05668.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05665.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05666.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05669.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05667.jpg"
+      ],
+      "category": "Games",
+      "version": "1.17.0",
+      "versionDate": "2026-12-14T08:49:52.281+00:00",
+      "versionDescription": "Initial release of the tweaked version with auto-win and unlimited lives features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05670.ipa",
+      "size": 265452345,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.17.0",
+          "date": "2026-12-14T08:49:52.281+00:00",
+          "localizedDescription": "Initial release of the tweaked version with auto-win and unlimited lives features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05670.ipa",
+          "size": 265452345,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Magic Tiles 3: Piano Game",
       "bundleIdentifier": "com.amanotes.magictiles",
       "developerName": "Amanotes Pte. Ltd.",
