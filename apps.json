@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dead Town - KamoHacks",
+      "bundleIdentifier": "com.TreeObit.FpsZombieShooter",
+      "developerName": "Haroon Ahmad",
+      "subtitle": "FPS zombie shooter with god mode, one hit kill, infinite ammo & more",
+      "localizedDescription": "Dead Town is a first-person zombie shooter set in a cursed carnival overrun by the undead. Fight through story missions, survive endless horde waves, and rescue trapped survivors. This enhanced build adds powerful gameplay tweaks to give you the ultimate advantage against the zombie horde.\n\nWith the included mod menu, you can activate Never Die to stay alive through every encounter, One Hit Kill to take down enemies instantly, Infinite Ammo so you never run dry, No Recoil for steady aim, Infinite Stamina to keep moving without fatigue, and Unlimited Resources to maintain a full supply of in-game items.\n\nExperience the carnival horror with smooth touch controls and multiple modes including Story, Horde, and Survival. Whether you're clearing the funhouse or holding your ground against endless waves, these enhancements let you play your way and dominate the undead.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08639.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08637.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08638.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08636.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08634.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08635.jpg"
+      ],
+      "category": "Games",
+      "version": "0.1",
+      "versionDate": "2026-12-14T20:16:36.145+00:00",
+      "versionDescription": "Enhanced build with god mode, one hit kill, infinite ammo, no recoil, infinite stamina, and unlimited resources.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08640.ipa",
+      "size": 441147261,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.1",
+          "date": "2026-12-14T20:16:36.145+00:00",
+          "localizedDescription": "Enhanced build with god mode, one hit kill, infinite ammo, no recoil, infinite stamina, and unlimited resources.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08640.ipa",
+          "size": 441147261,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Sega Football",
       "bundleIdentifier": "com.segafootball.app",
       "developerName": "Sega Football",
@@ -31589,38 +31621,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01757.ipa",
           "size": 49681084,
           "minOSVersion": "17.4"
-        }
-      ]
-    },
-    {
-      "name": "Copy Text On Screen",
-      "bundleIdentifier": "rishi.ocr.copy.text.on.screen.recognition",
-      "developerName": "Govarthani Rajesh",
-      "subtitle": "Unlocked premium OCR text extraction from screenshots and images",
-      "localizedDescription": "Copy Text On Screen uses advanced OCR technology to extract text and words from screenshots and images with high accuracy. This enhanced build unlocks premium features, giving you full access to all capabilities without restrictions.\n\nYou can share a screenshot from any app, including social media platforms, and instantly copy the recognized text to your clipboard. The app also supports extracting text from photos, translating recognized text in over 100 languages, and reading extracted text aloud with text-to-speech.\n\nWith premium features unlocked, you can enjoy seamless text extraction, translation, and sharing without limitations, making it easier to capture and use text from any visual content on your device.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01798.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01801.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01800.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01799.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01802.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01803.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.6.2",
-      "versionDate": "2026-12-14T07:50:16.466+00:00",
-      "versionDescription": "Unlocked premium features for full access to OCR text extraction, translation, and text-to-speech capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01806.ipa",
-      "size": 48323193,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "1.6.2",
-          "date": "2026-12-14T07:50:16.466+00:00",
-          "localizedDescription": "Unlocked premium features for full access to OCR text extraction, translation, and text-to-speech capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01806.ipa",
-          "size": 48323193,
-          "minOSVersion": "15.6"
         }
       ]
     }
