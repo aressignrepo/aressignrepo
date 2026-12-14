@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Economy Master - Students",
+      "bundleIdentifier": "com.masterapps.economyMaster",
+      "developerName": "Carlo Terracciano",
+      "subtitle": "Unlocked economics study app with full premium features",
+      "localizedDescription": "Economy Master is a comprehensive study companion for business economics and political economy, designed for high school and university students. This enhanced build unlocks all premium features, giving you unrestricted access to the complete economics curriculum, advanced calculators, and interactive study tools without any limitations.\n\nDive into a full range of topics including business economics, corporate finance, accounting, marketing, and human resources. The app provides theory, quizzes, mind maps, and flashcards for every subject, along with powerful calculators for break-even analysis, ROE/ROI/ROS, NPV/IRR, and cash flow. All content is fully unlocked, so you can study at your own pace and master every concept.\n\nWith this version, you also get the latest improvements: weekly study tips, test date reminders, a faster scanner for economics questions, and local time notifications. Enjoy a seamless, ad-free learning experience with all features available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00598.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00600.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00599.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00601.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00602.jpg"
+      ],
+      "category": "Education",
+      "version": "1.9.1",
+      "versionDate": "2026-12-14T07:38:52.953+00:00",
+      "versionDescription": "Unlocked all premium features. Includes weekly study tips, test date reminders, faster scanner, local time notifications, and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00603.ipa",
+      "size": 45479801,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "1.9.1",
+          "date": "2026-12-14T07:38:52.953+00:00",
+          "localizedDescription": "Unlocked all premium features. Includes weekly study tips, test date reminders, faster scanner, local time notifications, and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00603.ipa",
+          "size": 45479801,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "Analisi Grammaticale Master",
       "bundleIdentifier": "com.terracciano.grammar.master",
       "developerName": "Carlo Terracciano",
