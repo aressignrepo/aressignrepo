@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "West - Film & Effects",
+      "bundleIdentifier": "andrew.sawyer.West",
+      "developerName": "TheStudio, LLC",
+      "subtitle": "Unlocked Pro camera & editor with all effects and presets",
+      "localizedDescription": "West is a camera and editor built for making everyday moments special. This enhanced build unlocks West Pro, giving you full access to all presets, effects, controls, and features without any subscription or in-app purchases.\n\nCapture photos and videos directly in West or import from your library. Each image uses layers of effects to create the final look, and these layers can be saved as presets for quick application. Enjoy handcrafted color presets, unique on-device generated film grain and texture, plus creative effects like light leaks, bloom, threshold, dither, vibrance, and more.\n\nWith Pro unlocked, you can freely use every premium effect, save and reorder favorite presets, and take full control of your edits. No ads, no paywalls, just the complete West experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00923.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00926.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00928.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00927.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00925.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00924.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "26.0.0",
+      "versionDate": "2026-12-14T07:43:05.603+00:00",
+      "versionDescription": "Unlocked West Pro with all premium effects and presets. Includes new Dither and Vibrance effects, improved light leak controls, halation rendering, and grain blending.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00935.ipa",
+      "size": 148230716,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "26.0.0",
+          "date": "2026-12-14T07:43:05.603+00:00",
+          "localizedDescription": "Unlocked West Pro with all premium effects and presets. Includes new Dither and Vibrance effects, improved light leak controls, halation rendering, and grain blending.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00935.ipa",
+          "size": 148230716,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Habit Tracker - HabitKit",
       "bundleIdentifier": "com.roehl.habitkit",
       "developerName": "Sebastian Roehl",
