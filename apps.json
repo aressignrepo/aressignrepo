@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Knit Out",
+      "bundleIdentifier": "com.sbg.knitout",
+      "developerName": "Rollic Games",
+      "subtitle": "Unlimited money, time & free purchases unlocked",
+      "localizedDescription": "Knit Out is a relaxing puzzle game where you untangle colorful knots and match ropes to bobbins. This enhanced version comes with a mod menu that gives you 9 million coins, unlimited time, and free in-app purchases, so you can enjoy the game without limits.\n\nTo activate the mods, open the mod menu, enable the features you want, then close and reopen the game. Once activated, you'll have plenty of coins to spend, no time pressure, and the ability to make in-app purchases for free. Dive into hundreds of intricate puzzles with a vibrant palette and satisfying animations, now with all the resources you need to progress quickly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06338.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06337.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06347.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06335.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06334.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06336.jpg"
+      ],
+      "category": "Games",
+      "version": "1.44.1",
+      "versionDate": "2026-12-14T09:02:19.179+00:00",
+      "versionDescription": "Enhanced with a mod menu that provides 9 million coins, unlimited time, and free in-app purchases. Activate the mods in the menu, then restart the game to apply.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06359.ipa",
+      "size": 281341087,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.44.1",
+          "date": "2026-12-14T09:02:19.179+00:00",
+          "localizedDescription": "Enhanced with a mod menu that provides 9 million coins, unlimited time, and free in-app purchases. Activate the mods in the menu, then restart the game to apply.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06359.ipa",
+          "size": 281341087,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Music Star - Life Simulator",
       "bundleIdentifier": "chimpanzee.2022.Music-Superstar",
       "developerName": "Chimpanzee, LLC",
