@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Anime Land",
+      "bundleIdentifier": "com.anime.animeRiftApp",
+      "developerName": "Anime Land",
+      "subtitle": "Ad-free anime streaming with movies and series",
+      "localizedDescription": "Anime Land is a dedicated streaming app for anime fans, offering a wide collection of anime series and movies. This enhanced build removes all advertisements, giving you an uninterrupted viewing experience from start to finish.\n\nEnjoy browsing and watching your favorite anime titles without any pop-ups, banners, or video ads. The app provides a clean, distraction-free interface so you can focus on the content you love. With ad-free playback, you can stream episodes and films smoothly without interruptions.\n\nThis version includes the core Anime Land experience with all ads removed, making it ideal for binge-watching your favorite series and discovering new titles.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08866.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08867.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08868.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08870.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08869.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "3.10.0",
+      "versionDate": "2026-12-14T21:28:31.986+00:00",
+      "versionDescription": "Version 3.10.0 includes ad-free viewing for all anime series and movies, ensuring an uninterrupted streaming experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08871.ipa",
+      "size": 34096352,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.10.0",
+          "date": "2026-12-14T21:28:31.986+00:00",
+          "localizedDescription": "Version 3.10.0 includes ad-free viewing for all anime series and movies, ensuring an uninterrupted streaming experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08871.ipa",
+          "size": 34096352,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Animal Revolt Battle Simulator",
       "bundleIdentifier": "com.vdimension.animalrevoltbattlesimulator",
       "developerName": "VDimension Ltd",
@@ -31432,38 +31463,6 @@
           "localizedDescription": "Unlocked all premium features for full access to brain training games and personalized programs.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01874.ipa",
           "size": 477065111,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Merge PDF - Combine PDF",
-      "bundleIdentifier": "com.tr.merge.joinpdf.app",
-      "developerName": "Talha Rehman",
-      "subtitle": "Merge, split, compress & convert PDFs with all premium features unlocked.",
-      "localizedDescription": "Merge PDF - Combine PDF is a complete PDF toolkit that lets you merge, split, compress, convert, and rearrange PDF documents with ease. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions or in-app purchases.\n\nWith the premium features unlocked, you can combine multiple PDFs into one file, extract specific pages, reorder pages, compress large files, and convert PDFs to other formats. The app includes a clean interface with light and dark modes, secure file handling, and fast processing for students, professionals, and everyday users.\n\nThis version removes all limitations, so you can manage your PDFs efficiently without interruptions. Enjoy the complete PDF management experience with no ads and no paywalls.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02220.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02217.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02218.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02219.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02216.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02215.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.5.1",
-      "versionDate": "2026-12-14T07:54:02.048+00:00",
-      "versionDescription": "Premium features unlocked. Bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02221.ipa",
-      "size": 14524964,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.5.1",
-          "date": "2026-12-14T07:54:02.048+00:00",
-          "localizedDescription": "Premium features unlocked. Bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02221.ipa",
-          "size": 14524964,
           "minOSVersion": "17.0"
         }
       ]
