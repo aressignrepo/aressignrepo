@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "TurkMood Player",
+      "bundleIdentifier": "urlx.my.turkmood",
+      "developerName": "Mahmoud Muhammed",
+      "subtitle": "Unlocked premium IPTV media player with full control",
+      "localizedDescription": "TurkMood Player is a sleek and powerful media player that gives you full control over your digital content. This enhanced build unlocks all premium features, so you can enjoy an ad-free experience and unrestricted access to every capability without any limitations.\n\nStream global IPTV feeds with high performance, organize your playlists automatically by genre or channel type, and enjoy seamless compatibility with any supported IPTV service provider. The unlocked version removes ads and opens up all premium tools for a smooth, high-quality viewing experience.\n\nManage and sync your playlists across devices with ease, and take advantage of the intuitive interface designed for speed and stability. Your favorite content is always just a tap away.",
+      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00346.jpg",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00347.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00348.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00349.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.0.14",
+      "versionDate": "2026-12-14T07:14:19.907+00:00",
+      "versionDescription": "Unlocked premium features and removed ads for an unrestricted viewing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00350.ipa",
+      "size": 16924796,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.14",
+          "date": "2026-12-14T07:14:19.907+00:00",
+          "localizedDescription": "Unlocked premium features and removed ads for an unrestricted viewing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00350.ipa",
+          "size": 16924796,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Masroofi: Zakat & Budget",
       "bundleIdentifier": "com.rkeboffice.masroofi",
       "developerName": "RKEB OFFICE COMMERCIAL",
