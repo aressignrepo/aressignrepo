@@ -12,6 +12,68 @@
   },
   "apps": [
     {
+      "name": "StepsApp Pedometer",
+      "bundleIdentifier": "com.gunthermarktl.stepapp",
+      "developerName": "StepsApp GmbH",
+      "subtitle": "Unlocked Pro step counter with goals, streaks & challenges",
+      "localizedDescription": "StepsApp turns your iPhone into a sleek and efficient step counter without any extra hardware. Just put your phone in your pocket and start walking. Set your goals, count your steps, and burn calories.\n\nThis enhanced build unlocks all premium features, giving you full access to advanced analytics, workout tracking with heart rate zones, challenges with friends and coworkers, leaderboards, groups, and more.\n\nJoin the world's largest walking community and stay motivated with streaks, awards, and beautiful charts. Track your activity automatically, sync with Apple Health, and enjoy Apple Watch support, widgets, dark mode, and customizable icons.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03884.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03886.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03889.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03885.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03888.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03887.jpg"
+      ],
+      "category": "Utilities",
+      "version": "8.15.9",
+      "versionDate": "2026-12-14T08:09:37.294+00:00",
+      "versionDescription": "Unlocked Pro features and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03893.ipa",
+      "size": 179867746,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.15.9",
+          "date": "2026-12-14T08:09:37.294+00:00",
+          "localizedDescription": "Unlocked Pro features and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03893.ipa",
+          "size": 179867746,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Taller App - by Growth Hack",
+      "bundleIdentifier": "com.heightmax",
+      "developerName": "Salman Shah",
+      "subtitle": "Personalized height growth tips with unlocked premium features",
+      "localizedDescription": "Taller App - by Growth Hack provides personalized tips based on your height and age to help you grow more confident and taller. This enhanced build unlocks all premium features, giving you full access to custom growth plans, AI calorie tracking, and goal setting without any paywall restrictions.\n\nWith the premium features unlocked, you can enter your weight and height to receive a custom plan focused on increasing your chances of becoming taller. Take photos of your meals and the app will estimate protein, fat, and calories needed for growth. Stay consistent with diet, sleep, and exercise logging to maximize your potential.\n\nGrowth Hack analyzes your data and gives you simple, actionable goals like sleeping 8 hours per night. The app also includes tips to help you look taller with little effort, making it a comprehensive tool for anyone seeking height improvement.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03934.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03937.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03933.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03935.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.6.0",
+      "versionDate": "2026-12-14T08:09:37.163+00:00",
+      "versionDescription": "Unlocked premium features for full access to personalized growth plans and AI tracking.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03951.ipa",
+      "size": 17630905,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-14T08:09:37.163+00:00",
+          "localizedDescription": "Unlocked premium features for full access to personalized growth plans and AI tracking.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03951.ipa",
+          "size": 17630905,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Daily Workouts - Home Fitness",
       "bundleIdentifier": "com.danielmiller.dailyworkoutfree",
       "developerName": "Daily Workout Apps, LLC",
