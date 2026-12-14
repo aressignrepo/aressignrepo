@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "fGet - File Manager & Browser",
+      "bundleIdentifier": "com.penguinbit.fastdownload",
+      "developerName": "Alfredo Spadafina",
+      "subtitle": "Ad-free file manager and downloader with accelerated downloads",
+      "localizedDescription": "fGet is a versatile file manager and downloader that lets you view, organize, and manage any file on your device. This enhanced build removes all advertisements, giving you a clean, uninterrupted experience while downloading files from the internet.\n\nWith fGet, you can accelerate downloads using multiple threads, monitor background downloads with live activities, and manage multiple downloads with pause and resume support. The built-in web browser includes ad and pop-up blocking options, and you can easily share files over Wi-Fi, extract archives like Zip, 7zip, and Rar, compress files into zip archives, and extract audio from video files.\n\nThis version is fully compatible with iTunes file sharing and the Files app, making it a powerful all-in-one tool for your file management needs.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00235.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00236.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00237.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00238.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00239.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00240.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.8.0",
+      "versionDate": "2026-12-14T06:56:42.354+00:00",
+      "versionDescription": "This version includes smarter download threads and balancing, support for mirror links, and UX improvements. Ads have been removed for a cleaner experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00241.ipa",
+      "size": 16928565,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-14T06:56:42.354+00:00",
+          "localizedDescription": "This version includes smarter download threads and balancing, support for mirror links, and UX improvements. Ads have been removed for a cleaner experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00241.ipa",
+          "size": 16928565,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Lens Scan: Identify Anything",
       "bundleIdentifier": "com.identifai.production",
       "developerName": "EvenEdge",
