@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "OBDeleven – OBD2 Car Scanner",
+      "bundleIdentifier": "com.voltasit.obdeleven.ios.basic",
+      "developerName": "OBDeleven UAB",
+      "subtitle": "Premium unlocked: read/clear fault codes, live data & more",
+      "localizedDescription": "OBDeleven is a comprehensive OBD2 car scanner and diagnostics companion for drivers. This enhanced build unlocks the Premium features, giving you full access to advanced vehicle diagnostics without a subscription. Read and clear fault codes, monitor live engine data, and access essential vehicle information directly from your iPhone.\n\nWith Premium activated, you can perform in-depth scans, view real-time metrics such as engine speed, temperature, and load, and retrieve detailed vehicle information. The app works with OBDeleven 3 and ELM327 devices, supporting basic OBD2 diagnostics as well as advanced coding and customization when paired with OBDeleven 3 hardware.\n\nNote: Some options in the app settings may cause crashes on certain iOS versions. This build is intended for personal use and requires a compatible OBD2 adapter for full functionality.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08248.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08253.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08252.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08250.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08251.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08249.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.17.0",
+      "versionDate": "2026-12-14T17:13:48.269+00:00",
+      "versionDescription": "Version 2.17.0 includes Premium feature activation, enabling full access to advanced diagnostics, live data monitoring, and vehicle information without a subscription.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08254.ipa",
+      "size": 109242453,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.17.0",
+          "date": "2026-12-14T17:13:48.269+00:00",
+          "localizedDescription": "Version 2.17.0 includes Premium feature activation, enabling full access to advanced diagnostics, live data monitoring, and vehicle information without a subscription.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08254.ipa",
+          "size": 109242453,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Code Runner AI Compiler & IDE",
       "bundleIdentifier": "com.markodevcic.code-runner",
       "developerName": "Cloudbit d.o.o.",
@@ -31706,38 +31738,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01340.ipa",
           "size": 38631410,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Karteto: Vocabulary Flashcards",
-      "bundleIdentifier": "com.karteto.application",
-      "developerName": "karteto LLC",
-      "subtitle": "Unlocked premium vocabulary flashcards for 100+ languages",
-      "localizedDescription": "Karteto is a powerful vocabulary builder and flashcard maker that helps you learn new languages fast, fun, and easy. This enhanced build unlocks premium features, giving you full access to all interactive flashcards and learning tools without restrictions.\n\nPractice vocabulary in over 100 languages, including Spanish, English, Korean, Japanese, French, German, Hebrew, Chinese, Russian, and Arabic. The app adapts to your learning style and keeps every lesson engaging and motivating.\n\nWith all premium features unlocked, you can enjoy deeper meanings, natural examples, and supercharged dictionaries to make real progress faster.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01288.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01293.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01289.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01292.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01291.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01290.jpg"
-      ],
-      "category": "Education",
-      "version": "0.11.10",
-      "versionDate": "2026-12-14T07:45:53.397+00:00",
-      "versionDescription": "Unlocked premium features for full access to all vocabulary flashcards and learning tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01294.ipa",
-      "size": 48405865,
-      "minOSVersion": "14.0",
-      "versions": [
-        {
-          "version": "0.11.10",
-          "date": "2026-12-14T07:45:53.397+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all vocabulary flashcards and learning tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01294.ipa",
-          "size": 48405865,
-          "minOSVersion": "14.0"
         }
       ]
     }
