@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Notes Writer: PDF, Quiz, Docs",
+      "bundleIdentifier": "com.kairoos.noteswriterfree",
+      "developerName": "Kairoos Solutions SL",
+      "subtitle": "Unlocked premium features for notes, PDFs, quizzes & docs",
+      "localizedDescription": "Notes Writer brings handwriting, PDFs, voice, documents and AI together on iPad and iPhone. Take notes in class, mark up a contract, record a meeting or plan a thesis, and keep it all in one place that is easy to search and share.\n\nThis enhanced build unlocks premium features so you can enjoy the full Notes Writer experience without restrictions. All paid capabilities are available after a simple purchase and cancellation flow, giving you access to advanced tools for note-taking, PDF annotation, quizzes, and document management.\n\nWrite with Apple Pencil using pens, pencils, markers, fountain pens and watercolor brushes, and refine with the lasso, ruler and shapes. Mix handwriting, typed text, images, stickers and audio on one page. Choose blank, ruled, Cornell, planner, music or graph paper. Search your handwriting, check its spelling, or convert it to text, math or LaTeX. Record lectures while you write, then search the transcript. Hide key facts under Tape, reveal them one by one and turn them into flashcards.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01301.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01303.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01302.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01305.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01306.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01304.jpg"
+      ],
+      "category": "Productivity",
+      "version": "27.2.2",
+      "versionDate": "2026-12-14T07:48:28.007+00:00",
+      "versionDescription": "Premium features unlocked in this build. Enjoy the full Notes Writer experience with all paid capabilities available.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01308.ipa",
+      "size": 349858317,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "27.2.2",
+          "date": "2026-12-14T07:48:28.007+00:00",
+          "localizedDescription": "Premium features unlocked in this build. Enjoy the full Notes Writer experience with all paid capabilities available.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01308.ipa",
+          "size": 349858317,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Buddy: Budget Planner App",
+      "bundleIdentifier": "com.iPwners.Plonkan",
+      "developerName": "Buddy Budgeting AB",
+      "subtitle": "Unlocked premium budget planner with expense tracking",
+      "localizedDescription": "Buddy helps you set up a budget and keep track of your expenses, either by yourself or together with your loved ones. This enhanced build unlocks premium features so you can access all budgeting tools without restrictions.\n\nWith the premium features unlocked, you can create detailed budgets, connect your bank to import transactions automatically, get a beautiful overview of your spending, income, and savings, and use the split feature to settle shared expenses fairly. Take control of your finance today with full access to all capabilities.\n\nEnjoy an ad-free experience and all the advanced tools Buddy has to offer, making it easier than ever to manage your money and stay on top of your financial goals.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01503.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01500.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01504.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01502.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01501.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01505.jpg"
+      ],
+      "category": "Finance",
+      "version": "13.56",
+      "versionDate": "2026-12-14T07:48:27.352+00:00",
+      "versionDescription": "Premium features unlocked in this version. Includes all budgeting tools and bank connection capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01512.ipa",
+      "size": 162822107,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "13.56",
+          "date": "2026-12-14T07:48:27.352+00:00",
+          "localizedDescription": "Premium features unlocked in this version. Includes all budgeting tools and bank connection capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01512.ipa",
+          "size": 162822107,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Nutrinaut: AI Recovery Coach",
       "bundleIdentifier": "berton.united.nutrinaut",
       "developerName": "Origin Labs s.r.o.",
