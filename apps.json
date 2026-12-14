@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Smarters Pro",
+      "bundleIdentifier": "com.techsmarters.smarterspro",
+      "developerName": "Tech Smarters Private Limited",
+      "subtitle": "IPTV player with unlocked premium features",
+      "localizedDescription": "Smarters Pro is a powerful media player for streaming live TV, movies, and series through your IPTV subscriptions. This enhanced build unlocks all premium features, giving you full access to every capability without restrictions.\n\nWith Smarters Pro, you can load M3U and JSON playlists from local storage or remote sources, enjoy high-quality playback with advanced codecs, and personalize your viewing experience. The unlocked version removes all limitations, so you can explore all features freely, including EPG reminders, playlist management, cast info, and cast search.\n\nWhether you're watching live channels or on-demand content, Smarters Pro delivers a smooth, reliable, and feature-rich IPTV experience on your iOS device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08402.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08405.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08404.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08406.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08403.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.6.7",
+      "versionDate": "2026-12-14T19:10:18.074+00:00",
+      "versionDescription": "Version 2.6.7 includes all premium features unlocked, along with EPG reminders, all playlists support, cast info, cast search, and minor bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08407.ipa",
+      "size": 75374578,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "2.6.7",
+          "date": "2026-12-14T19:10:18.074+00:00",
+          "localizedDescription": "Version 2.6.7 includes all premium features unlocked, along with EPG reminders, all playlists support, cast info, cast search, and minor bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08407.ipa",
+          "size": 75374578,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "Yalla Shoot - Live Scores",
       "bundleIdentifier": "com.yalla-shoot.Yalla",
       "developerName": "Tareq Abed",
@@ -31709,38 +31740,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01527.ipa",
           "size": 19674329,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Adobe Scan: PDF & Doc Scanner",
-      "bundleIdentifier": "com.adobe.scan.ios",
-      "developerName": "Adobe Inc.",
-      "subtitle": "Unlocked premium features for scanning, OCR, and PDF tools",
-      "localizedDescription": "Adobe Scan turns your iPhone into a powerful PDF and document scanner, letting you capture paper documents, whiteboards, and handwritten notes and convert them into clean, searchable digital files. This enhanced build unlocks premium features so you can access advanced scanning, editing, and export tools without restrictions.\n\nWith the premium features unlocked, you can use the Digitize tool to transform handwritten notes and whiteboards into editable, searchable documents that look digitally created. Enjoy the Magic eraser to automatically remove thumbs, shadows, stains, and creases for professional-looking scans. High-speed scan lets you bulk scan documents and turn stacks into PDFs in seconds, while the Extract pages tool helps you choose exactly the pages you need from any multi-page scan.\n\nAdditional unlocked capabilities include advanced OCR for accurate text recognition, the ability to combine multiple scans into a single PDF, and enhanced export options. All premium features are available without a subscription, giving you a complete document scanning and PDF management solution on your device.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01317.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01315.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01316.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01314.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01319.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01318.jpg"
-      ],
-      "category": "Productivity",
-      "version": "26.12.09",
-      "versionDate": "2026-12-14T07:47:33.537+00:00",
-      "versionDescription": "Premium features unlocked. Tap purchase and then cancel to activate.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01326.ipa",
-      "size": 255957150,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "26.12.09",
-          "date": "2026-12-14T07:47:33.537+00:00",
-          "localizedDescription": "Premium features unlocked. Tap purchase and then cancel to activate.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01326.ipa",
-          "size": 255957150,
-          "minOSVersion": "18.0"
         }
       ]
     }
