@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dhahabi: Gold Price & Zakat",
+      "bundleIdentifier": "com.dhahabi.app",
+      "developerName": "RKEB OFFICE COMMERCIAL",
+      "subtitle": "Gold, silver & zakat calculator with unlocked premium features",
+      "localizedDescription": "Dhahabi brings gold and silver prices, your gold portfolio, and a zakat calculator together in one app. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nTrack live gold prices per gram for every karat and silver in your preferred currency, view daily changes and charts, log your gold pieces to see market value and profit or loss, and calculate zakat on gold, silver, and cash with nisab thresholds. The zakat calculator includes worn jewellery guidance, Hijri hawl reminders, and zakat al-fitr support.\n\nNo ads and no forced sign-in. All features are available immediately in this unlocked version.",
+      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00332.jpg",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00333.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00334.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00335.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00336.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00337.jpg"
+      ],
+      "category": "Finance",
+      "version": "2.5.0",
+      "versionDate": "2026-12-14T07:12:58.214+00:00",
+      "versionDescription": "Unlocked premium features. Includes gold prices per mithqal, Egyptian pound support, and general improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00338.ipa",
+      "size": 28962202,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-14T07:12:58.214+00:00",
+          "localizedDescription": "Unlocked premium features. Includes gold prices per mithqal, Egyptian pound support, and general improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00338.ipa",
+          "size": 28962202,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Psychology: Theories & Quiz",
       "bundleIdentifier": "com.masterapps.psychologyMaster",
       "developerName": "Carlo Terracciano",
