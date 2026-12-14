@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Printer app ®",
+      "bundleIdentifier": "com.smmservice.printer",
+      "developerName": "SMM service, s.r.o.",
+      "subtitle": "Bluetooth printing with premium features unlocked",
+      "localizedDescription": "Printer app is a versatile printing solution for iOS that lets you print documents, photos, web pages, and files in formats like PDF, XLSX, and DOCX directly from your device. This enhanced build unlocks premium features, including Bluetooth printing support for compatible printers, so you can print wirelessly without additional purchases.\n\nAll printed files are stored securely on your device, and you can organize them in grid or list view with filtering options. The app also supports creating text documents and printing from iCloud files and full-size web pages, making it a complete mobile printing tool.\n\nIf the unlocked features do not appear immediately, simply close the app from the background and reopen it to activate the premium capabilities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01087.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01082.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01085.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01083.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01086.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01084.jpg"
+      ],
+      "category": "Productivity",
+      "version": "2.0.1",
+      "versionDate": "2026-12-14T07:44:23.147+00:00",
+      "versionDescription": "Unlocked premium features including Bluetooth printing. If features do not appear, close the app from background and reopen.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01088.ipa",
+      "size": 111620093,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-14T07:44:23.147+00:00",
+          "localizedDescription": "Unlocked premium features including Bluetooth printing. If features do not appear, close the app from background and reopen.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01088.ipa",
+          "size": 111620093,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Safety Photo+Video Vault",
       "bundleIdentifier": "com.eightythree.SafetyPhotoFree",
       "developerName": "Sixbytes PLT",
