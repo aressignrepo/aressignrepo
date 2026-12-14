@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Acrobat Reader: PDF Editor",
+      "bundleIdentifier": "com.adobe.Adobe-Reader",
+      "developerName": "Adobe Inc.",
+      "subtitle": "Unlocked Adobe Studio with premium PDF tools",
+      "localizedDescription": "Adobe Acrobat Reader is the world's most trusted PDF reader, editor, and maker. This enhanced build unlocks Adobe Studio features, allowing you to sign in with any account and access premium PDF tools without a subscription. Converting tools are also enabled for TrollStore users on iOS 15 and above.\n\nWith Adobe Studio unlocked, you can create PDFs from photos and files, edit text, convert PDFs to Word, Excel, or PowerPoint, combine PDFs into one file, and reorder pages. The tweaked version includes injected modifications that activate these premium capabilities, giving you a full-featured PDF editor on your iPhone or iPad.\n\nPlease note that Adobe Cloud storage is server-sided and not available in this build. Avoid saving files to Adobe Cloud to prevent crashes. For TrollStore installation, follow the recommended steps: install the App Store version, sign in, then force install this IPA over it without deleting the original app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08817.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08818.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08822.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08821.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08819.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08820.jpg"
+      ],
+      "category": "Productivity",
+      "version": "26.10.51",
+      "versionDate": "2026-12-14T21:10:25.499+00:00",
+      "versionDescription": "Unlocked Adobe Studio features and enabled converting tools for TrollStore users. iOS 15+ required.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08823.ipa",
+      "size": 298218452,
+      "minOSVersion": "18.3",
+      "versions": [
+        {
+          "version": "26.10.51",
+          "date": "2026-12-14T21:10:25.499+00:00",
+          "localizedDescription": "Unlocked Adobe Studio features and enabled converting tools for TrollStore users. iOS 15+ required.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08823.ipa",
+          "size": 298218452,
+          "minOSVersion": "18.3"
+        }
+      ]
+    },
+    {
       "name": "Anime Slayer Pro",
       "bundleIdentifier": "com.animemax.slayr",
       "developerName": "Hanane Aassila",
@@ -31481,38 +31513,6 @@
           "localizedDescription": "Premium features unlocked. If subscription is not active, restart the app to apply.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02087.ipa",
           "size": 72965161,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Ai Website Maker: Watermelon",
-      "bundleIdentifier": "com.watermelon.to",
-      "developerName": "JoyInApps pty ltd",
-      "subtitle": "AI website builder with all premium features unlocked",
-      "localizedDescription": "Watermelon is an AI-powered website maker that helps anyone create a professional website for their business in under sixty seconds. This enhanced build unlocks all premium features, giving you full access to AI site design, layout maker, AI image selection, copywriting, and lead capture forms without any restrictions.\n\nWith the premium features unlocked, you can generate complete websites with lead-converting copy and beautiful images directly from your iPhone. No laptop, design, or website building skills are needed. Simply provide a few details about your business, and the AI engine will craft a unique website that explains your value proposition using expertly written content.\n\nPerfect for solo business starters, entrepreneurs, and creators. Your website can also be used as your link in bio. All premium capabilities are available immediately in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02103.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02104.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02107.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02105.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02108.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02106.jpg"
-      ],
-      "category": "Productivity",
-      "version": "2.1.2",
-      "versionDate": "2026-12-14T07:53:10.637+00:00",
-      "versionDescription": "Premium features unlocked for full access to AI website creation tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02109.ipa",
-      "size": 45550056,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.1.2",
-          "date": "2026-12-14T07:53:10.637+00:00",
-          "localizedDescription": "Premium features unlocked for full access to AI website creation tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02109.ipa",
-          "size": 45550056,
           "minOSVersion": "15.0"
         }
       ]
