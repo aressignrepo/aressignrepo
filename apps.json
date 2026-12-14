@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Notability: AI Notes & Study",
+      "bundleIdentifier": "com.gingerlabs.Notability",
+      "developerName": "Ginger Labs",
+      "subtitle": "Unlocked premium note-taking with AI, audio, and annotation tools",
+      "localizedDescription": "Notability is the award-winning note-taking app loved by millions, combining handwriting, typing, audio recording, and document annotation in one powerful workspace. This enhanced build unlocks premium features so you can focus on learning and working without limitations.\n\nEnjoy full access to advanced tools including AI-powered note assistance, unlimited note editing, audio recording and playback synced to your notes, and complete PDF annotation capabilities. Organize your ideas with customizable folders and subjects, and mark up documents, textbooks, and lecture slides with digital ink, highlighters, and text tools.\n\nWith all premium features opened, you can capture meetings, record lectures, and keep every idea clear, searchable, and ready when you need it. No subscription required for the full experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01795.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01792.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01794.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01793.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01796.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01797.jpg"
+      ],
+      "category": "Productivity",
+      "version": "16.16",
+      "versionDate": "2026-12-14T07:51:45.002+00:00",
+      "versionDescription": "This version unlocks premium features for a complete note-taking experience. Enjoy AI assistance, audio sync, and full annotation tools without subscription limits.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01805.ipa",
+      "size": 246639566,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "16.16",
+          "date": "2026-12-14T07:51:45.002+00:00",
+          "localizedDescription": "This version unlocks premium features for a complete note-taking experience. Enjoy AI assistance, audio sync, and full annotation tools without subscription limits.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01805.ipa",
+          "size": 246639566,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Vibe Cam - Moments Never Fade",
       "bundleIdentifier": "linsen.camera.app",
       "developerName": "Sen Lin",
