@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "IPTV: Smarters Player Lite",
+      "bundleIdentifier": "com.aidynamics.iptv",
+      "developerName": "AI DYNAMICS",
+      "subtitle": "Unlocked IPTV player with premium features enabled",
+      "localizedDescription": "IPTV: Smarters Player Lite is a versatile media player that turns your device into a personal entertainment hub for IPTV streams and local media. This enhanced build unlocks the premium features, giving you full access to all advanced capabilities without needing a subscription.\n\nWith this tweaked version, all Pro features are enabled, including unlimited playlists, advanced playback controls, and an ad-free experience. You can organize your channels and playlists, enjoy live streams, and play a wide range of formats such as m3u, mp4, mov, and avi. The intuitive interface and smart search make it easy to find and enjoy your content.\n\nPlease note that this app is a playback tool only and does not provide or endorse any content. You must supply your own playlists and streams.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08998.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09002.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09000.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08999.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09001.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09003.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.6",
+      "versionDate": "2026-12-14T21:58:29.767+00:00",
+      "versionDescription": "Version 1.6 includes performance improvements, player page enhancements, and a fix for adding playlists. Premium features are unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09004.ipa",
+      "size": 25370504,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-12-14T21:58:29.767+00:00",
+          "localizedDescription": "Version 1.6 includes performance improvements, player page enhancements, and a fix for adding playlists. Premium features are unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09004.ipa",
+          "size": 25370504,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Moflex: Movies & Series",
       "bundleIdentifier": "com.entertainment.moflex",
       "developerName": "Moflex",
@@ -31360,38 +31392,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02300.ipa",
           "size": 59274662,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Endel: Focus & Sleep Sounds",
-      "bundleIdentifier": "com.endel.endel",
-      "developerName": "Endel",
-      "subtitle": "Unlocked premium AI soundscapes for focus, sleep & relaxation",
-      "localizedDescription": "Endel creates AI-powered soundscapes designed to support focus, relaxation, and sleep. Backed by science and enjoyed by millions worldwide, Endel uses patented core AI technology to generate personalized sound environments based on your location, environment, and heart rate.\n\nThis enhanced build unlocks all premium features, giving you full access to every soundscape without restrictions. Enjoy Focus, Sleep, Relax, and Move modes with all customization options and personalized sound generation enabled.\n\nExperience the complete Endel library with no limitations, allowing you to reconnect with your circadian rhythm and optimize your daily routine through the power of sound.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02242.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02244.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02243.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02247.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02245.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02246.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "4.49.343",
-      "versionDate": "2026-12-14T07:55:23.474+00:00",
-      "versionDescription": "Unlocked all premium features for full access to AI-powered soundscapes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02249.ipa",
-      "size": 174994362,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "4.49.343",
-          "date": "2026-12-14T07:55:23.474+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to AI-powered soundscapes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02249.ipa",
-          "size": 174994362,
-          "minOSVersion": "26.0"
         }
       ]
     }
