@@ -12,6 +12,69 @@
   },
   "apps": [
     {
+      "name": "FluPlayer-CrystalClear",
+      "bundleIdentifier": "com.fluplayer.crystalclear",
+      "developerName": "MRK SOFTWARE TECHNOLOGIES,INC",
+      "subtitle": "Ad-free local video player with easy import and 4K playback",
+      "localizedDescription": "FluPlayer-CrystalClear is a powerful local video player that lets you import videos from your device and enjoy them in high definition. This enhanced build removes all ads, giving you an uninterrupted viewing experience from the moment you open the app.\n\nImport videos effortlessly using the system file manager with just one click. The app supports a wide range of formats including MP4, MKV, AVI, and more, so you never have to worry about compatibility. Enjoy crisp 4K playback with smooth performance and rich sound.\n\nYour imported videos are automatically organized into a smart library for easy browsing and management. With no ads and full format support, this version is perfect for anyone who wants a clean, reliable local video player.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01368.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01369.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01370.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01372.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01371.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.5.1",
+      "versionDate": "2026-12-14T07:46:09.918+00:00",
+      "versionDescription": "This version removes all ads for an uninterrupted viewing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01375.ipa",
+      "size": 57132502,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-14T07:46:09.918+00:00",
+          "localizedDescription": "This version removes all ads for an uninterrupted viewing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01375.ipa",
+          "size": 57132502,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
+      "name": "PDF Air - Editor and Converter",
+      "bundleIdentifier": "co.airapps.pdf",
+      "developerName": "Air Apps Systems",
+      "subtitle": "Unlocked PDF editor with all premium features enabled",
+      "localizedDescription": "PDF Air is a powerful PDF editor and document manager that lets you edit, sign, convert, and manage PDF files instantly. This enhanced build unlocks all premium features, giving you full access to every editing tool without restrictions.\n\nWith the premium features unlocked, you can freely edit PDF files, add text, erase content, fill out forms, highlight text, and apply your digital signature. Convert images or scans into PDFs, manage files effortlessly, and personalize your experience with new theme options.\n\nEnjoy a fully optimized experience built for iOS 27, with bug fixes for smoother and more stable performance. No printing required – just quick, paperless document handling.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01341.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01342.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01347.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01344.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01343.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01345.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2026.11.8",
+      "versionDate": "2026-12-14T07:46:03.216+00:00",
+      "versionDescription": "Premium features unlocked. Includes iOS 27 optimization, new theme options, and bug fixes for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01348.ipa",
+      "size": 45630985,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "2026.11.8",
+          "date": "2026-12-14T07:46:03.216+00:00",
+          "localizedDescription": "Premium features unlocked. Includes iOS 27 optimization, new theme options, and bug fixes for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01348.ipa",
+          "size": 45630985,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "KeyLifts: 5/3/1 Workout Logger",
       "bundleIdentifier": "org.borrowedcache.ultimate531",
       "developerName": "Strongomatic, LLC",
