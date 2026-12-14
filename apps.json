@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "The Kingdom: Medieval Tales",
+      "bundleIdentifier": "com.stratospheregames.The.Kingdom.Medieval.Tales.Strategy.Building.Games",
+      "developerName": "BoomBit, Inc.",
+      "subtitle": "Medieval city builder with damage, defense & god mode",
+      "localizedDescription": "The Kingdom: Medieval Tales is a cozy yet deep life simulation RPG where you build a thriving medieval town, guide unique settlers, and shape their stories of love, struggle, and discovery. This enhanced build includes a powerful mod menu that gives you direct control over combat and survival, making it easier to defend your settlement and progress through the game.\n\nThe mod menu adds three key cheats: a damage multiplier to boost your attacks, a defense multiplier to strengthen your settlers, and a never-die mode that keeps your characters alive no matter what. These options let you focus on building and storytelling without the constant threat of failure, or simply enjoy a more relaxed experience as you expand your kingdom.\n\nWhether you're designing homes, managing relationships, or defending against dangers beyond the walls, this version puts the power in your hands. Build your dream settlement and write your own legend with these unlocked advantages.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06776.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06777.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06774.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06778.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06779.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06775.jpg"
+      ],
+      "category": "Games",
+      "version": "1.3.2",
+      "versionDate": "2026-12-14T09:15:57.89+00:00",
+      "versionDescription": "Version 1.3.2 includes the mod menu with damage multiplier, defense multiplier, and never-die mode for enhanced gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06781.ipa",
+      "size": 1125600619,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-12-14T09:15:57.89+00:00",
+          "localizedDescription": "Version 1.3.2 includes the mod menu with damage multiplier, defense multiplier, and never-die mode for enhanced gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06781.ipa",
+          "size": 1125600619,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "TheoTown: City Simulator",
       "bundleIdentifier": "io.blueflower.theotown.aios",
       "developerName": "blueflower GmbH",
@@ -31664,38 +31696,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00112.ipa",
           "size": 21082588,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Price Tracker: AnyTracker",
-      "bundleIdentifier": "com.shervinkoushan.anytracker",
-      "developerName": "Shervin Koushan",
-      "subtitle": "Track prices & web changes with premium features unlocked",
-      "localizedDescription": "AnyTracker is a powerful web monitoring app that tracks text, numbers, and prices on websites like Amazon, eBay, and Walmart. This enhanced build unlocks premium features so you can monitor any website with advanced tracking options and receive timely notifications without limitations.\n\nWith premium features unlocked, you can track price drops, stock changes, and text updates with configurable intervals down to 5 minutes. Set tailored notifications for specific changes, such as when a product price drops by a certain amount. Monitor stocks, crypto, and currencies with fresh financial data, all in a user-friendly interface designed for iOS.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00099.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00100.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00101.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00102.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00103.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00104.png"
-      ],
-      "category": "Shopping",
-      "version": "5.2.10",
-      "versionDate": "2026-12-14T06:42:34.25+00:00",
-      "versionDescription": "Premium features unlocked in this build.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00105.ipa",
-      "size": 53823622,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "5.2.10",
-          "date": "2026-12-14T06:42:34.25+00:00",
-          "localizedDescription": "Premium features unlocked in this build.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00105.ipa",
-          "size": 53823622,
-          "minOSVersion": "16.0"
         }
       ]
     }
