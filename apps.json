@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Castle Crush: Clash Cards Game",
+      "bundleIdentifier": "com.fungames.epiccardgamebeta",
+      "developerName": "Wildlife Studios",
+      "subtitle": "Unlimited Mana mod for epic card battles",
+      "localizedDescription": "Castle Crush is a real-time strategy card game where you duel players worldwide, collect and upgrade powerful troops and spells, and destroy enemy castles to climb the global rankings. This enhanced build includes a tweak that gives you unlimited mana, allowing you to deploy cards without resource constraints.\n\nWith unlimited mana, you can freely summon your strongest warriors and cast spells continuously, giving you a significant advantage in every match. Build your ultimate deck, experiment with different strategies, and overwhelm opponents with relentless attacks. Collect chests, unlock legendary cards, and progress faster than ever.\n\nEnjoy the core gameplay with this modded version that removes mana limitations, making every battle more intense and rewarding.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07142.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07138.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07146.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07148.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07147.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07140.jpg"
+      ],
+      "category": "Games",
+      "version": "6.8.3",
+      "versionDate": "2026-12-14T09:16:56.352+00:00",
+      "versionDescription": "Version 6.8.3 includes unlimited mana modification and general bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07161.ipa",
+      "size": 239358970,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "6.8.3",
+          "date": "2026-12-14T09:16:56.352+00:00",
+          "localizedDescription": "Version 6.8.3 includes unlimited mana modification and general bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07161.ipa",
+          "size": 239358970,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Sling Kong",
       "bundleIdentifier": "com.protostar.sling",
       "developerName": "Protostar",
@@ -31665,38 +31697,6 @@
           "localizedDescription": "Includes mod menu for unlimited coins. Base version 3.0.30 with live video reading and premium features.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00151.ipa",
           "size": 52027262,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Tachimanga",
-      "bundleIdentifier": "com.mangacrush.ios",
-      "developerName": "Tekbrio LLC",
-      "subtitle": "Manga reader with unlocked premium features",
-      "localizedDescription": "Tachimanga is a manga reader that supports ZIP/CBZ and EPUB formats, as well as reading from Komga self-hosted servers. This enhanced build unlocks premium features, giving you full access to all capabilities without restrictions. If features do not activate immediately, close the app from the background and reopen it.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00138.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00139.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00140.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00141.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00142.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00143.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "5.6",
-      "versionDate": "2026-12-14T06:46:34.256+00:00",
-      "versionDescription": "Unlocked premium features. If features do not activate, close the app from the background and reopen it.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00144.ipa",
-      "size": 122662208,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.6",
-          "date": "2026-12-14T06:46:34.256+00:00",
-          "localizedDescription": "Unlocked premium features. If features do not activate, close the app from the background and reopen it.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00144.ipa",
-          "size": 122662208,
           "minOSVersion": "15.0"
         }
       ]
