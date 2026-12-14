@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Pennies: Budget & Bill Tracker",
+      "bundleIdentifier": "com.magneticzero.pennies",
+      "developerName": "The App Shop, Inc.",
+      "subtitle": "Track spending, save money, and unlock all premium features.",
+      "localizedDescription": "Pennies is an award-winning budgeting app that helps you track your spending and save money with a simple, intuitive interface. This enhanced build unlocks all premium features, giving you full access to every budgeting tool without restrictions.\n\nWith all features unlocked, you can set budgets, monitor daily spending, and receive smart insights that help you make better financial decisions. The app tells you exactly how much you can spend today and adjusts automatically if you spend less, encouraging smarter saving habits.\n\nEnjoy a seamless experience across iPhone, iPad, and Apple Watch, with no ads or paywalls. Take control of your finances and start saving more effectively with Pennies.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01684.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01681.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01682.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01686.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01683.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01685.jpg"
+      ],
+      "category": "Finance",
+      "version": "6.7.0",
+      "versionDate": "2026-12-14T07:49:04.369+00:00",
+      "versionDescription": "Unlocked all premium features for full access to budgeting tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01687.ipa",
+      "size": 44479230,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "6.7.0",
+          "date": "2026-12-14T07:49:04.369+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to budgeting tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01687.ipa",
+          "size": 44479230,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Aloha Browser – Private VPN",
       "bundleIdentifier": "com.alohabrowser.alohabrowser",
       "developerName": "Aloha Mobile",
