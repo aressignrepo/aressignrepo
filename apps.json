@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "JodelPlus",
+      "bundleIdentifier": "com.go-tellm.tellm",
+      "developerName": "The Jodel Venture GmbH",
+      "subtitle": "Enhanced Jodel with media saving, location spoofing & more",
+      "localizedDescription": "JodelPlus is a modified version of the Jodel hyperlocal community app, packed with extra features that enhance your experience. This tweaked build includes a range of improvements such as saving images, uploading from your album, changing your location, and copy-paste functionality. It also adds confirmation prompts for votes and replies, screenshot protection, and support for UUID unban codes. JodelPlus is automatically activated, and karma points are boosted automatically.\n\nWith JodelPlus, you can enjoy all the core Jodel features—connecting with people nearby, sharing thoughts, and discovering local happenings—plus these powerful enhancements. The mod gives you more control over your interactions and privacy, making it easier to save content, manage your location, and protect your screen from captures. Whether you're a casual user or a power user, JodelPlus offers a smoother and more feature-rich experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05225.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05223.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05221.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05224.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05222.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05226.jpg"
+      ],
+      "category": "Social",
+      "version": "7.168",
+      "versionDate": "2026-12-14T08:32:00.094+00:00",
+      "versionDescription": "Updated to version 7.168 with all JodelPlus features included and automatically activated.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05233.ipa",
+      "size": 83105061,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.168",
+          "date": "2026-12-14T08:32:00.094+00:00",
+          "localizedDescription": "Updated to version 7.168 with all JodelPlus features included and automatically activated.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05233.ipa",
+          "size": 83105061,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "TikTok ASJ",
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "developerName": "TikTok Ltd.",
