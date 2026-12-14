@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "KPop Idol Queens Production",
+      "bundleIdentifier": "sunbeesoft.queensidol.com",
+      "developerName": "kim junghyun",
+      "subtitle": "Idol simulation with no stress and no fatigue mods",
+      "localizedDescription": "KPop Idol Queens Production is a realistic idol management simulation where you recruit trainees, train them like a real K-pop agency, and grow your company into a global entertainment powerhouse. This enhanced build includes gameplay tweaks that remove stress and fatigue, letting you focus on producing your idols without the usual pressure.\n\nThe modded version keeps the full experience intact, including 3D stage performances, sub-unit formation, and a deep training system for vocals, dance, and acting. With the no-stress and no-fatigue adjustments, you can schedule activities freely and build your idols' talents and charms without worrying about exhaustion or tension.\n\nManage your agency as a business executive, expand internationally, and aim to produce million-selling artists. Whether you are recruiting new trainees or watching your idols shine on stage in 3D, this build offers a smoother, more relaxed path to stardom.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06706.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06707.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06710.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06709.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06708.jpg"
+      ],
+      "category": "Games",
+      "version": "7.22",
+      "versionDate": "2026-12-14T09:21:14.044+00:00",
+      "versionDescription": "Updated to version 7.22 with the no-stress and no-fatigue gameplay tweaks included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06717.ipa",
+      "size": 1881838403,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.22",
+          "date": "2026-12-14T09:21:14.044+00:00",
+          "localizedDescription": "Updated to version 7.22 with the no-stress and no-fatigue gameplay tweaks included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06717.ipa",
+          "size": 1881838403,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "The Chase - World Tour",
       "bundleIdentifier": "com.barnstormgames.chasewtus",
       "developerName": "Barnstorm Games",
@@ -31667,38 +31698,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00331.ipa",
           "size": 43332106,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "KeyReach",
-      "bundleIdentifier": "dev.keyreach.beta",
-      "developerName": "KeyReach",
-      "subtitle": "Arabic and English keyboard for iPhone",
-      "localizedDescription": "KeyReach is a keyboard for iPhone that supports both Arabic and English languages. This build provides a clean, straightforward typing experience with dual-language input, making it easy to switch between Arabic and English while typing. The keyboard is designed to work seamlessly across apps on iOS 17 and later.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00318.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00319.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00320.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00321.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00322.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00323.png"
-      ],
-      "category": "Utilities",
-      "version": "1.0",
-      "versionDate": "2026-12-14T07:11:42.108+00:00",
-      "versionDescription": "Initial release of KeyReach with Arabic and English keyboard support.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00324.ipa",
-      "size": 2556926,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-14T07:11:42.108+00:00",
-          "localizedDescription": "Initial release of KeyReach with Arabic and English keyboard support.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00324.ipa",
-          "size": 2556926,
-          "minOSVersion": "17.0"
         }
       ]
     }
