@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Balance: Meditation & Sleep",
+      "bundleIdentifier": "com.elevateapp.kamino.kamino",
+      "developerName": "The Mind Company",
+      "subtitle": "Personalized meditation coach with premium features unlocked",
+      "localizedDescription": "Balance is your personal meditation coach that creates daily guided meditations tailored to your experience, goals, and preferences. This enhanced build unlocks premium features, giving you full access to the complete meditation library and personalized programs without restrictions.\n\nSimply sign in with any account, close the app, and reopen it to activate the unlocked premium experience. Enjoy all the personalized meditation plans, sleep sounds, and stress-relief sessions designed to help you build a consistent mindfulness practice.\n\nWith thousands of audio files, Balance assembles a unique meditation every day based on your feedback, helping you improve focus, reduce stress, and sleep better.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02755.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02757.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02760.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02759.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02758.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02756.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.216.0",
+      "versionDate": "2026-12-14T07:59:38.704+00:00",
+      "versionDescription": "Premium features unlocked. Sign in with any account, close the app, and reopen to activate.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02779.ipa",
+      "size": 129590286,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.216.0",
+          "date": "2026-12-14T07:59:38.704+00:00",
+          "localizedDescription": "Premium features unlocked. Sign in with any account, close the app, and reopen to activate.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02779.ipa",
+          "size": 129590286,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Countdowns: Widgets & Timer",
       "bundleIdentifier": "com.shayesapps.countdownApp",
       "developerName": "Shayes Apps LLC",
