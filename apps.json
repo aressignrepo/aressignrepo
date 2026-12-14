@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Teleprompter.com",
+      "bundleIdentifier": "matekovacs.Teleprompter",
+      "developerName": "Teleprompter LLC",
+      "subtitle": "Professional teleprompter with premium features unlocked",
+      "localizedDescription": "Teleprompter.com is a professional teleprompting app trusted by millions of content creators, public speakers, educators, and businesses. This enhanced build unlocks premium features, giving you full access to advanced tools for script preparation and on-screen display without limitations.\n\nWith premium features unlocked, you can write and edit scripts directly in the app, import TXT, Word, and PDF files from your favorite cloud services, and store unlimited scripts securely. Enjoy advanced teleprompting controls including VoiceGlide voice-activated scrolling, automatic subtitle generation, and rich text formatting with bold, italic, underline, and outline options. The app fully supports iPhone, iPhone Duo, iPad, and Mac, with smooth script scrolling, easy video recording, and flawless live streaming.\n\nThis version includes all premium capabilities, ensuring a seamless teleprompting experience for professional video production and presentations.",
+      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00351.jpg",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00352.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00353.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00354.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00355.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00356.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "13.4.1",
+      "versionDate": "2026-12-14T07:15:02.694+00:00",
+      "versionDescription": "Premium features unlocked for full access to advanced teleprompting tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00357.ipa",
+      "size": 52383274,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "13.4.1",
+          "date": "2026-12-14T07:15:02.694+00:00",
+          "localizedDescription": "Premium features unlocked for full access to advanced teleprompting tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00357.ipa",
+          "size": 52383274,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "TurkMood Player",
       "bundleIdentifier": "urlx.my.turkmood",
       "developerName": "Mahmoud Muhammed",
