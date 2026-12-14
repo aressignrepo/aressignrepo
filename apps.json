@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Gym Workout Planner & Gym Log",
+      "bundleIdentifier": "com.leapfitness.gym",
+      "developerName": "Leap Health",
+      "subtitle": "Unlocked premium features for personalized gym workouts",
+      "localizedDescription": "Gym Workout Planner & Gym Log helps you build muscle, endurance, and strength with expertly designed sets, reps, and weight routines that adapt to your goals and available equipment. This enhanced build unlocks premium features, giving you full access to advanced workout planning and logging tools without restrictions.\n\nWith all premium features unlocked, you can enjoy customized classic routines, 1RM calculations, and comprehensive workout logging to track your progress. The app guides beginners and experienced lifters alike, adjusting weights and routines to maximize results and push your limits.\n\nTake control of your fitness journey with a powerful gym companion that adapts to your needs, whether you're just starting out or chasing advanced challenges.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04074.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04076.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04075.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04078.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04077.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04079.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.3.7",
+      "versionDate": "2026-12-14T08:11:20.207+00:00",
+      "versionDescription": "Premium features unlocked in this version.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04094.ipa",
+      "size": 62992832,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.3.7",
+          "date": "2026-12-14T08:11:20.207+00:00",
+          "localizedDescription": "Premium features unlocked in this version.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04094.ipa",
+          "size": 62992832,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "StatMuse",
+      "bundleIdentifier": "com.statmuse.convo",
+      "developerName": "StatMuse Inc.",
+      "subtitle": "Ad-free AI sports stats, scores, records & fantasy answers",
+      "localizedDescription": "StatMuse delivers instant answers to trillions of sports questions, powered by artificial intelligence and deep historical data. This enhanced build removes all advertisements, letting you search stats, scores, records, bios, betting lines, fantasy insights, and more without interruptions.\n\nExplore comprehensive coverage across the NBA, NFL, MLB, NHL, college football, PGA, and European football. From live scores to inaugural seasons, StatMuse combines world-class data with beautiful visuals to answer any sports query instantly.\n\nEnjoy a clean, ad-free experience with all core features intact, making it easier than ever to dive into the numbers behind your favorite teams and players.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04091.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04089.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04092.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04088.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04090.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04093.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.5.7",
+      "versionDate": "2026-12-14T08:11:19.686+00:00",
+      "versionDescription": "This version removes all advertisements for an uninterrupted StatMuse experience. Includes performance improvements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04114.ipa",
+      "size": 49768360,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "3.5.7",
+          "date": "2026-12-14T08:11:19.686+00:00",
+          "localizedDescription": "This version removes all advertisements for an uninterrupted StatMuse experience. Includes performance improvements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04114.ipa",
+          "size": 49768360,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Easy Fast Tracker: FastMinder",
       "bundleIdentifier": "com.funnmedia.fastminder",
       "developerName": "Funn Media, LLC",
