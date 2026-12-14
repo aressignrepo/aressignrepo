@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PictureThis - Plant Identifier",
+      "bundleIdentifier": "cn.danatech.xingseus",
+      "developerName": "Glority Global Group Ltd.",
+      "subtitle": "Unlock premium plant ID, diagnosis & care features",
+      "localizedDescription": "PictureThis identifies millions of plants daily with over 98% accuracy, making plant care simple and accessible. This enhanced build unlocks premium features so you can enjoy the full plant identification and care experience without restrictions.\n\nTake a photo of any plant to instantly get its name and detailed information from a database of over 400,000 species. Diagnose sick plants with a photo and receive treatment advice, like having a plant doctor on call. Access advanced care guides, watering reminders, and expert tips to keep your plants thriving.\n\nAll premium capabilities are unlocked in this version, giving you complete access to accurate identification, disease diagnosis, and personalized plant care tools.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01274.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01278.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01279.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01275.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01276.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01277.jpg"
+      ],
+      "category": "Education",
+      "version": "5.79.0",
+      "versionDate": "2026-12-14T07:46:12.596+00:00",
+      "versionDescription": "Premium features unlocked. Enjoy full access to plant identification, disease diagnosis, and care tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01280.ipa",
+      "size": 123883917,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "5.79.0",
+          "date": "2026-12-14T07:46:12.596+00:00",
+          "localizedDescription": "Premium features unlocked. Enjoy full access to plant identification, disease diagnosis, and care tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01280.ipa",
+          "size": 123883917,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "FluPlayer-CrystalClear",
       "bundleIdentifier": "com.fluplayer.crystalclear",
       "developerName": "MRK SOFTWARE TECHNOLOGIES,INC",
