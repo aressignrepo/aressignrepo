@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Btolat - Live Scores & News",
+      "bundleIdentifier": "com.btolat.app",
+      "developerName": "Content Ventures",
+      "subtitle": "Ad-free football scores, news, and match coverage",
+      "localizedDescription": "Btolat keeps you up to date with the latest football news and live scores, offering comprehensive coverage of more than 55 Arab, local, European, and international competitions. This enhanced build removes all advertisements, so you can follow matches, goals, summaries, and highlights without interruptions.\n\nStay informed with real-time updates on your favorite teams and leagues, including the Egyptian Premier League, Saudi Pro League, English Premier League, La Liga, UEFA Champions League, and more. The app delivers instant notifications for goals, match start and end, and red cards, with full control over each alert type.\n\nEnjoy a cleaner, faster experience with no ads, letting you focus on the action and the latest football news from around the world.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01557.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01560.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01556.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01561.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01559.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01558.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.3.6",
+      "versionDate": "2026-12-14T07:48:10.906+00:00",
+      "versionDescription": "This version removes all advertisements for an uninterrupted football experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01568.ipa",
+      "size": 23187977,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "3.3.6",
+          "date": "2026-12-14T07:48:10.906+00:00",
+          "localizedDescription": "This version removes all advertisements for an uninterrupted football experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01568.ipa",
+          "size": 23187977,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Pilot Pro",
       "bundleIdentifier": "pilotpro",
       "developerName": "Pilot Pro",
