@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "unc0ver",
+      "bundleIdentifier": "science.xnu.undecimus",
+      "developerName": "unc0ver Team",
+      "subtitle": "Jailbreak tool for iOS 11.0 - 14.8",
+      "localizedDescription": "unc0ver is a powerful jailbreak tool that enables you to gain full control over your iOS device. This version supports iOS 11.0 through 14.8, allowing you to install tweaks, themes, and customizations not available on stock iOS.\n\nWith unc0ver, you can unlock system-level modifications, remove restrictions, and personalize your device to suit your needs. The tool is designed to be user-friendly, providing a straightforward jailbreak process for compatible devices.\n\nPlease note that jailbreaking may void your warranty and can introduce security risks. Proceed with caution and ensure you understand the implications before using this tool.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00495.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00493.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00494.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00497.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00496.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00498.jpg"
+      ],
+      "category": "Utilities",
+      "version": "8.1.0",
+      "versionDate": "2026-12-14T07:28:33.83+00:00",
+      "versionDescription": "This version includes support for iOS 11.0 through 14.8, providing a stable jailbreak experience with improved reliability and performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00502.ipa",
+      "size": 54475719,
+      "minOSVersion": "11.0",
+      "versions": [
+        {
+          "version": "8.1.0",
+          "date": "2026-12-14T07:28:33.83+00:00",
+          "localizedDescription": "This version includes support for iOS 11.0 through 14.8, providing a stable jailbreak experience with improved reliability and performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00502.ipa",
+          "size": 54475719,
+          "minOSVersion": "11.0"
+        }
+      ]
+    },
+    {
       "name": "Dopamine",
       "bundleIdentifier": "com.opa334.Dopamine",
       "developerName": "opa334",
