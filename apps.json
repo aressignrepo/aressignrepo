@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Pinterest",
+      "bundleIdentifier": "pinterest",
+      "developerName": "Pinterest, Inc.",
+      "subtitle": "Ad-free Pinterest with endless inspiration and ideas",
+      "localizedDescription": "Pinterest is a place of endless possibilities, and this enhanced build removes all advertisements for a cleaner, uninterrupted browsing experience. Discover everyday inspiration, shop styles you love, and try something new without distractions.\n\nCreate boards, save Pins, and make collages of all your inspiration. Unlock billions of ideas, from fashion tips and easy recipes to DIY projects and fresh ways to redo your space. With ads removed, you can focus entirely on the content that matters to you.\n\nEnjoy a smoother, more immersive Pinterest experience with no ad interruptions while exploring, saving, and organizing your favorite ideas.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01420.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01417.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01419.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01421.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01418.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01422.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "14.47",
+      "versionDate": "2026-12-14T07:47:42.608+00:00",
+      "versionDescription": "This version removes all advertisements for a cleaner Pinterest experience. Enjoy uninterrupted browsing and discovery.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01424.ipa",
+      "size": 192711284,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "14.47",
+          "date": "2026-12-14T07:47:42.608+00:00",
+          "localizedDescription": "This version removes all advertisements for a cleaner Pinterest experience. Enjoy uninterrupted browsing and discovery.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01424.ipa",
+          "size": 192711284,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Citizen Calculator App #1 Calc",
       "bundleIdentifier": "com.manufacturingbiss.realcitizencalculator",
       "developerName": "Liger Infotech",
