@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "FlexiCalc Editable Calculator",
+      "bundleIdentifier": "com.flexicalc.app",
+      "developerName": "Yanjun Wu",
+      "subtitle": "Editable calculator canvas with unlocked premium features",
+      "localizedDescription": "FlexiCalc combines a calculator with a free-form canvas, turning calculations into an intuitive, visual workspace like taking notes. This enhanced build unlocks all premium features, giving you full access to the app's advanced capabilities without restrictions.\n\nBuilt for scenarios requiring constant tweaking, step-by-step projection, and comparing options, FlexiCalc lets you change one key number and all linked results update automatically. From mortgage calculations and investment projections to shopping discounts, business quotes, and reverse calculations, handle it all on a single canvas.\n\nWith live linked calculations, you can continue calculating from existing results just like Excel. Edit a source number and downstream steps update automatically, and inspect upstream sources and downstream uses with the reference checker. The free-form canvas lets you freely drag numbers, operators, text, and full expressions anywhere, and add labels like \"tax rate\" or \"discount\" to make figures intuitive.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02283.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02281.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02279.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02280.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02278.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02282.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.0.10",
+      "versionDate": "2026-12-14T07:55:02.219+00:00",
+      "versionDescription": "Unlocked all premium features for full access to FlexiCalc's editable calculator canvas.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02301.ipa",
+      "size": 30595014,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "2.0.10",
+          "date": "2026-12-14T07:55:02.219+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to FlexiCalc's editable calculator canvas.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02301.ipa",
+          "size": 30595014,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "ProCCD - Digital Film Camera",
+      "bundleIdentifier": "com.yengshine.proccd",
+      "developerName": "Yaling Zha",
+      "subtitle": "Unlocked premium features for vintage film camera effects",
+      "localizedDescription": "ProCCD is an analog digital film camera application and carousel collage maker that recreates the classic look of digital cameras and vintage film-inspired retro filters. This enhanced build unlocks premium features, allowing you to access all paid filters, effects, and tools without restrictions. Simply tap purchase and then cancel to activate the unlocked content.\n\nEnjoy over 40 vintage film cameras, digital cameras, and VHS camcorders, including 2000S, 2014, INST E, INST W, Booth, MG330, F100, and BIGSHOT. Create Instagram carousel posts, stories, and photo and video collage templates with ease. The unlocked version provides full access to all premium filters and editing capabilities, giving you complete creative freedom.\n\nAdditionally, this build includes the latest features such as double exposure shooting with SX70, canvas management in Carousel, animations for elements, and text brush for freehand drawing. All premium features are available without any subscription or in-app purchases.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02115.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02113.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02110.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02111.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02112.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02114.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "7.3",
+      "versionDate": "2026-12-14T07:54:58.595+00:00",
+      "versionDescription": "Unlocked premium features. Tap purchase and then cancel to activate all paid filters and tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02122.ipa",
+      "size": 259074489,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.3",
+          "date": "2026-12-14T07:54:58.595+00:00",
+          "localizedDescription": "Unlocked premium features. Tap purchase and then cancel to activate all paid filters and tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02122.ipa",
+          "size": 259074489,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Genius Sign: PDF doc signature",
       "bundleIdentifier": "com.thegrizzlylabs.GeniusSign",
       "developerName": "The Grizzly Labs",
