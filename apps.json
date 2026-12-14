@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Upflix - Streaming Tracker",
+      "bundleIdentifier": "com.douglas.upflix",
+      "developerName": "Douglas Alves",
+      "subtitle": "Ad-free streaming tracker for new movies and series",
+      "localizedDescription": "Upflix is a streaming companion that alerts you as soon as new movies and series arrive on your favorite platforms. This enhanced build removes all advertisements, so you can browse release calendars and discover what premiered today without interruptions.\n\nSimply tap the purchase option and cancel to dismiss any prompt and enjoy the app completely ad-free. Upflix helps you stop endless scrolling by showing what is new on Netflix, Disney+, Prime Video, Max, Hulu, and more, with smart review summaries and clear availability information. Please note that Upflix is an informational guide and does not stream or host movies.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08383.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08385.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08384.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08386.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08381.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08382.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "3.16.4",
+      "versionDate": "2026-12-14T19:04:14.371+00:00",
+      "versionDescription": "Version 3.16.4 includes an ad-free build with bug fixes, refreshed interface screens, and improved compatibility with the latest iPhone models.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08387.ipa",
+      "size": 62607165,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.16.4",
+          "date": "2026-12-14T19:04:14.371+00:00",
+          "localizedDescription": "Version 3.16.4 includes an ad-free build with bug fixes, refreshed interface screens, and improved compatibility with the latest iPhone models.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08387.ipa",
+          "size": 62607165,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AlOula",
       "bundleIdentifier": "com.aloula",
       "developerName": "Saudi Broadcasting Corporation (SBC)",
@@ -31709,38 +31741,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01416.ipa",
           "size": 149423666,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Scanner Air - Scan Documents",
-      "bundleIdentifier": "co.airapps.scannerapp",
-      "developerName": "Air Apps Systems",
-      "subtitle": "Unlocked premium document scanner with all features",
-      "localizedDescription": "Scanner Air turns your iPhone into a powerful document scanner and mobile office. Scan, sign, edit, and convert documents anywhere with just a few taps. This enhanced build unlocks all premium features so you can digitize and share files without limitations.\n\nEnjoy the full document scanner experience with no restrictions. Scan contracts, receipts, notes, and IDs, then convert them to high-quality PDFs. Edit documents with built-in tools to crop, rotate, and enhance scans, and use image-to-text conversion for easy text extraction.\n\nAll premium capabilities are unlocked in this version, giving you complete access to professional scanning, editing, and conversion tools without any paywalls.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01437.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01438.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01436.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01439.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01440.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01441.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2026.11.8",
-      "versionDate": "2026-12-14T07:47:18.808+00:00",
-      "versionDescription": "This build unlocks all premium features for Scanner Air, giving you full access to scanning, editing, and conversion tools without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01449.ipa",
-      "size": 137922706,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "2026.11.8",
-          "date": "2026-12-14T07:47:18.808+00:00",
-          "localizedDescription": "This build unlocks all premium features for Scanner Air, giving you full access to scanning, editing, and conversion tools without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01449.ipa",
-          "size": 137922706,
-          "minOSVersion": "16.6"
         }
       ]
     }
