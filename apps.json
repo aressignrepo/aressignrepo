@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "KeyLifts: 5/3/1 Workout Logger",
+      "bundleIdentifier": "org.borrowedcache.ultimate531",
+      "developerName": "Strongomatic, LLC",
+      "subtitle": "Unlocked premium features for 5/3/1 workout logging",
+      "localizedDescription": "KeyLifts plans and logs your 5/3/1, nSuns LP, GZCLP and Boring But Big workouts. Enter your training maxes once and walk into the gym knowing every set and every weight. No spreadsheet, no math. This enhanced build unlocks premium features, giving you full access to all advanced tools without restrictions.\n\nWith premium features unlocked, you can choose from 150+ strength templates, including Wendler 5/3/1 variations, nSuns LP, GZCL, Candito 6 Week, and Smolov Jr. Every set is calculated automatically, with working sets and warm-up sets derived from your training max, weights rounded to your chosen plates, and alerts for new personal records. Build your own program from scratch or edit any template to fit your week.\n\nEnjoy a seamless workout logging experience with all premium capabilities enabled, including advanced program customization, detailed progress tracking, and Apple Watch integration improvements.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01328.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01329.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01332.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01330.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01333.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01331.jpg"
+      ],
+      "category": "Utilities",
+      "version": "5.24.0",
+      "versionDate": "2026-12-14T07:46:02.26+00:00",
+      "versionDescription": "Premium features unlocked. Includes improvements to the Apple Watch app and UI enhancements for Duo.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01340.ipa",
+      "size": 38631410,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "5.24.0",
+          "date": "2026-12-14T07:46:02.26+00:00",
+          "localizedDescription": "Premium features unlocked. Includes improvements to the Apple Watch app and UI enhancements for Duo.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01340.ipa",
+          "size": 38631410,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Karteto: Vocabulary Flashcards",
       "bundleIdentifier": "com.karteto.application",
       "developerName": "karteto LLC",
