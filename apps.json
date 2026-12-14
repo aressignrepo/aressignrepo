@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Krmzi - Turkish Drama Series",
+      "bundleIdentifier": "com.eshek.qrmzi",
+      "developerName": "Inmaculada Perez Ortega",
+      "subtitle": "Turkish drama streaming with all premium features unlocked",
+      "localizedDescription": "Krmzi is a streamlined entertainment app built for discovering and watching Turkish drama series, movies, and shows. This enhanced build comes with all premium features unlocked, giving you full access to the complete catalog without restrictions.\n\nEnjoy a modern dark interface designed for comfortable browsing, organized categories that make it easy to find new content, and the ability to save favorites for quick access later. The app is lightweight and fast, built for smooth daily use on iPhone.\n\nAll premium perks are open in this version, so you can explore every section, category, and feature freely. Remote settings support helps keep the experience improving over time.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08540.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08541.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08539.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08543.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08542.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "6",
+      "versionDate": "2026-12-14T19:40:15.412+00:00",
+      "versionDescription": "Version 6 includes bug fixes and unlocks all premium features for unrestricted access to the full Turkish drama catalog.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08544.ipa",
+      "size": 18378205,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6",
+          "date": "2026-12-14T19:40:15.412+00:00",
+          "localizedDescription": "Version 6 includes bug fixes and unlocks all premium features for unrestricted access to the full Turkish drama catalog.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08544.ipa",
+          "size": 18378205,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Hay TV Original",
       "bundleIdentifier": "com.haytv.back",
       "developerName": "Hay TV",
@@ -31682,38 +31713,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01547.ipa",
           "size": 130586419,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Hidden Spy Camera Finder Pro",
-      "bundleIdentifier": "com.dreamteamapps.spycam",
-      "developerName": "DREAMTEAM APPS sp. z o.o.",
-      "subtitle": "Find hidden cameras & suspicious devices with one tap. Pro unlocked.",
-      "localizedDescription": "Hidden Spy Camera Finder Pro helps you scan for suspicious devices on your current network and find them all with just one tap. This enhanced build unlocks all Pro features, giving you full access to advanced scanning tools without any subscription or purchase required.\n\nWith the Pro features unlocked, you can use the WiFi scanner and Bluetooth scanner to detect hidden cameras, listening devices, and other suspicious hardware in hotels, conference rooms, bathrooms, and other private spaces. The app also includes exclusive guides and recommendations to help you stay safe and protect your privacy.\n\nAll premium capabilities are available immediately after installation, with no ads or paywalls. Simply open the app, run a scan, and review the results to identify potential threats on your network.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01614.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01612.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01613.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01615.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01617.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01616.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.0.7",
-      "versionDate": "2026-12-14T07:48:51.712+00:00",
-      "versionDescription": "Pro features unlocked. Improved stability and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01618.ipa",
-      "size": 47291670,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2.0.7",
-          "date": "2026-12-14T07:48:51.712+00:00",
-          "localizedDescription": "Pro features unlocked. Improved stability and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01618.ipa",
-          "size": 47291670,
-          "minOSVersion": "16.0"
         }
       ]
     }
