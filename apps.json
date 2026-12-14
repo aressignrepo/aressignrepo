@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Vaco TV",
+      "bundleIdentifier": "com.vacotv.app",
+      "developerName": "Vaco TV",
+      "subtitle": "Ad-free sports channels with encrypted streams unlocked",
+      "localizedDescription": "Vaco TV is a streaming app for watching live sports channels on your iPhone or iPad. This enhanced build removes all advertisements and unlocks access to encrypted sports channels that are normally restricted.\n\nTo access the unlocked encrypted sports channels, simply enter the code 22455 when prompted. The app runs without any ad interruptions, giving you a clean and uninterrupted viewing experience for live sports and events.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08759.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.6",
+      "versionDate": "2026-12-14T20:56:20.859+00:00",
+      "versionDescription": "Version 1.6 includes ad removal and unlocks encrypted sports channels. Enter code 22455 to activate access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08760.ipa",
+      "size": 21349106,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-12-14T20:56:20.859+00:00",
+          "localizedDescription": "Version 1.6 includes ad removal and unlocks encrypted sports channels. Enter code 22455 to activate access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08760.ipa",
+          "size": 21349106,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Idle Gnome Garden: Farm Tycoon",
       "bundleIdentifier": "com.unimob.idle.cat.farm",
       "developerName": "Unimob",
@@ -31511,38 +31537,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01944.ipa",
           "size": 97255225,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Image & Video Compressor, PDF",
-      "bundleIdentifier": "com.theblackholecompany.ImageCompressor1",
-      "developerName": "Youssef Ismaili",
-      "subtitle": "Unlocked compressor for photos, videos & PDFs on iPhone",
-      "localizedDescription": "Compressor shrinks photos, videos, and PDFs directly on your iPhone without making them look worse, so files fit in emails, pass upload limits, and stop filling up storage. This enhanced build unlocks all premium features, giving you full access to every compression tool with no restrictions.\n\nWith the unlocked version, you can compress photos using smart quality, fit files to exact sizes down to the KB, resize to specific dimensions, and convert HEIC to JPG, PNG, HEIC, or PDF. Videos can be compressed with selectable quality, resolution from 4K down to 480p, and H.264 or HEVC codecs. PDFs are shrunk while keeping text sharp and pages in order.\n\nBatch compression supports up to 50 photos at once, and you can save smaller copies while optionally deleting the originals to free up space. All pro features are available immediately without any paywalls or ads.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01986.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01987.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01991.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01990.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01989.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01988.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.0.3",
-      "versionDate": "2026-12-14T07:52:18.324+00:00",
-      "versionDescription": "Unlocked all premium features. Includes fixes for video compression interruptions and background compression improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01998.ipa",
-      "size": 82890363,
-      "minOSVersion": "17",
-      "versions": [
-        {
-          "version": "2.0.3",
-          "date": "2026-12-14T07:52:18.324+00:00",
-          "localizedDescription": "Unlocked all premium features. Includes fixes for video compression interruptions and background compression improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01998.ipa",
-          "size": 82890363,
-          "minOSVersion": "17"
         }
       ]
     }
