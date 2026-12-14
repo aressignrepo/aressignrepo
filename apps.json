@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Dazz Cam - Vintage Camera",
+      "bundleIdentifier": "dazz.camera.vintagecamera",
+      "developerName": "DAZZ PTE. LTD.",
+      "subtitle": "Unlocked vintage camera with all premium features",
+      "localizedDescription": "Dazz Cam brings the authentic look of classic film cameras to your iPhone, letting you capture stunning vintage photos and videos with a single tap. This enhanced build unlocks all premium features, giving you full access to every retro film format, digital camera profile, and creative tool without any restrictions.\n\nExplore a wide range of vintage film styles inspired by 135 film, 120 film, toy cameras, slide film, half-frame cameras, instant cameras, 3D film photography, and disposable cameras. You can also shoot retro videos in 8mm and 16mm formats, and enjoy modern digital profiles like compact and CCD camera looks. All filters, effects, and advanced shooting modes are fully unlocked in this version.\n\nWith the premium features opened, you can experiment freely with every camera simulation, adjust settings to match your creative vision, and save your favorite looks without limitations. Whether you are a photography enthusiast or just love the nostalgic feel of film, Dazz Cam gives you the complete vintage experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00778.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00781.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00780.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00783.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00779.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00782.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.18.2",
+      "versionDate": "2026-12-14T07:41:14.556+00:00",
+      "versionDescription": "Unlocked all premium features. Includes RAW 9 decoder for improved noise control and color accuracy in low light, UI improvements for larger screens, and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00784.ipa",
+      "size": 119482918,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.18.2",
+          "date": "2026-12-14T07:41:14.556+00:00",
+          "localizedDescription": "Unlocked all premium features. Includes RAW 9 decoder for improved noise control and color accuracy in low light, UI improvements for larger screens, and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00784.ipa",
+          "size": 119482918,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "GBA Emulator - Retro Games Hub",
+      "bundleIdentifier": "com.cooldev.gba.emulator.gameboy",
+      "developerName": "Vi Le",
+      "subtitle": "Play GB, GBC & GBA classics with all features unlocked",
+      "localizedDescription": "GBA Emulator - Retro Games Hub is a powerful and reliable emulator for iPhone that lets you play your favorite classic games from GB, GBC, and GBA, including popular arcade hits. This enhanced build unlocks all premium features so you can enjoy the full retro gaming experience without restrictions.\n\nWith all features unlocked, you get access to save states, fast forward, customizable on-screen controls, and smooth performance on both older devices and the latest models. Import your legally owned game files directly from your iPhone and play immediately.\n\nRelive your favorite RPG adventures and classic titles exactly as you remember them, with accurate emulation and optional iCloud backup for your save states across all your devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00694.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00695.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00699.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00698.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00697.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00696.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.2.6",
+      "versionDate": "2026-12-14T07:41:13.34+00:00",
+      "versionDescription": "All features unlocked for the full retro gaming experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00700.ipa",
+      "size": 226380424,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "1.2.6",
+          "date": "2026-12-14T07:41:13.34+00:00",
+          "localizedDescription": "All features unlocked for the full retro gaming experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00700.ipa",
+          "size": 226380424,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "MealPrepPro Planner & Recipes",
       "bundleIdentifier": "com.nibbleapps.MealPrepPro",
       "developerName": "Nibble Apps Ltd",
