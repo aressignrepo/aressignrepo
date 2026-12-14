@@ -12,6 +12,64 @@
   },
   "apps": [
     {
+      "name": "YouTube uYou",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Google",
+      "subtitle": "Ad-free YouTube with downloads, PiP & no-dislike return",
+      "localizedDescription": "YouTube is the world's largest video platform, and this enhanced build includes the uYou tweak, which unlocks premium features without needing a license. Enjoy an ad-free experience, download videos and audio for offline playback, and watch in picture-in-picture mode outside the app.\n\nThe tweak also removes the resolution cap so you can watch in the highest quality available, and it brings back the dislike count on videos. Everything else works just like the official app, so you can browse, subscribe, and watch as usual, but with these extra capabilities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05331.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05328.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05332.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05329.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05333.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05330.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "20.44.2",
+      "versionDate": "2026-12-14T08:33:17.421+00:00",
+      "versionDescription": "Updated to YouTube version 20.44.2 with uYou tweak included. Enjoy ad-free viewing, downloads, PiP, and more.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05334.ipa",
+      "size": 140048728,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "20.44.2",
+          "date": "2026-12-14T08:33:17.421+00:00",
+          "localizedDescription": "Updated to YouTube version 20.44.2 with uYou tweak included. Enjoy ad-free viewing, downloads, PiP, and more.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05334.ipa",
+          "size": 140048728,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "InSaver - Save Reel & Video",
+      "bundleIdentifier": "com.ye.igram",
+      "developerName": "Ye",
+      "subtitle": "Save Instagram reels and videos with unlocked premium features",
+      "localizedDescription": "InSaver is a utility app that lets you download videos and reels from Instagram directly to your device. This enhanced build comes with all premium features unlocked, so you can save content without restrictions.\n\nWith InSaver, you can easily save Instagram reels, videos, and other media. The app includes stability fixes to ensure smooth performance. All features are available without any in-app purchases or subscriptions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05379.jpg",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "1.0.4",
+      "versionDate": "2026-12-14T08:33:09.633+00:00",
+      "versionDescription": "Version 1.0.4 includes all premium features unlocked and stability improvements for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05381.ipa",
+      "size": 52302934,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-14T08:33:09.633+00:00",
+          "localizedDescription": "Version 1.0.4 includes all premium features unlocked and stability improvements for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05381.ipa",
+          "size": 52302934,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Tube X - Without Ads",
       "bundleIdentifier": "app.tubex.tube",
       "developerName": "Tube X",
