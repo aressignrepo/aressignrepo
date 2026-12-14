@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "RyukGram",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Instagram with Ghost Mode, media downloads & no ads",
+      "localizedDescription": "RyukGram is an enhanced build of Instagram that adds powerful privacy and media tools on top of the familiar photo and video sharing experience. Browse your feed, stories, and Reels while staying invisible with Ghost Mode, which lets you read messages and view stories without triggering seen receipts.\n\nDownload photos, videos, and Reels in high quality up to 4K directly to your device, and enjoy a completely ad-free feed with all sponsored posts removed. You can also read messages that were deleted by the sender and reveal hidden tags and mentions in posts and stories. Additional privacy controls let you hide your online status, and AI-powered auto-replies can respond to messages even while your screen is locked.\n\nAll the core Instagram features remain intact, including Reels, Stories, Notes, group chats, and personalized content discovery, now with extra control over your privacy and media.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04927.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04928.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04929.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04932.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04930.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04931.jpg"
+      ],
+      "category": "Social",
+      "version": "458.0.0",
+      "versionDate": "2026-12-14T08:29:51.718+00:00",
+      "versionDescription": "Initial release of RyukGram based on Instagram 458.0.0, featuring Ghost Mode, high-quality media downloads, ad-free browsing, deleted message recovery, hidden tag reveal, AI auto-replies, and extra privacy controls.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04939.ipa",
+      "size": 411543488,
+      "minOSVersion": "16.3",
+      "versions": [
+        {
+          "version": "458.0.0",
+          "date": "2026-12-14T08:29:51.718+00:00",
+          "localizedDescription": "Initial release of RyukGram based on Instagram 458.0.0, featuring Ghost Mode, high-quality media downloads, ad-free browsing, deleted message recovery, hidden tag reveal, AI auto-replies, and extra privacy controls.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04939.ipa",
+          "size": 411543488,
+          "minOSVersion": "16.3"
+        }
+      ]
+    },
+    {
+      "name": "Instagram Sparkle",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Ad-free Instagram with downloads, private gallery & more",
+      "localizedDescription": "Instagram Sparkle is a tweaked version of Instagram that enhances your social media experience with powerful media downloading, a private gallery, advanced editing tools, and much more. This build includes the Sparkle tweak, giving you features that the official app doesn't offer.\n\nDownload photos and videos from Feed, Reels, Stories, DMs, Instants, and comments with a single tap. The advanced download manager supports queues, retries, duplicate detection, and adjustable concurrent downloads, with high-quality DASH video and audio merging via FFmpegKit. All saved media goes to a secure Private Gallery with folders, search, metadata, and password or biometric protection. You can also import media from Files, edit metadata, and browse saved Instants by user.\n\nSparkle also brings built-in editing tools to trim videos, extract frames, or keep audio only; an image editor with crop, pan/zoom, rotate, and flip; and fully customizable action buttons across Feed, Reels, Stories, DMs, Instants, and profiles. Keep deleted messages and interactions with a browsable log, hide conversations with passcode or biometric lock, get activity notifications for online status and typing, use a fake location on the Friends Map, analyze your profile with follower insights, and enjoy per-account settings for a personalized experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04933.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04934.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04935.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04937.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04938.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04936.jpg"
+      ],
+      "category": "Social",
+      "version": "458.0.0",
+      "versionDate": "2026-12-14T08:29:51.096+00:00",
+      "versionDescription": "Initial release of Instagram Sparkle based on Instagram version 458.0.0. Includes all Sparkle tweak features such as media downloading, private gallery, editing tools, customizable action buttons, deleted message retention, hidden chats, activity notifications, fake location, and profile analyzer.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04940.ipa",
+      "size": 406327739,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "458.0.0",
+          "date": "2026-12-14T08:29:51.096+00:00",
+          "localizedDescription": "Initial release of Instagram Sparkle based on Instagram version 458.0.0. Includes all Sparkle tweak features such as media downloading, private gallery, editing tools, customizable action buttons, deleted message retention, hidden chats, activity notifications, fake location, and profile analyzer.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04940.ipa",
+          "size": 406327739,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "SC Memories Importer",
       "bundleIdentifier": "co.mimv.Memories-Downloader",
       "developerName": "i4islam",
