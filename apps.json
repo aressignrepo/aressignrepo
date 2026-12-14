@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Anime Starz",
+      "bundleIdentifier": "com.anime.starztrivia",
+      "developerName": "Anime Starz",
+      "subtitle": "Lifetime unlocked anime streaming with all qualities",
+      "localizedDescription": "Anime Starz is an anime streaming app that lets you watch and download your favorite series. This enhanced build comes with a lifetime activation already applied, so you can enjoy the full experience without any subscription or in-app purchase.\n\nAll viewing qualities are unlocked, giving you access to every available resolution for streaming. All download qualities are also open, allowing you to save episodes in the quality of your choice for offline viewing. No tweaks or dylibs are injected; the modifications are applied directly to the app's premium status.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08693.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "16.0",
+      "versionDate": "2026-12-14T20:28:21.921+00:00",
+      "versionDescription": "Version 16.0 includes lifetime activation with all streaming and download qualities unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08694.ipa",
+      "size": 28237857,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "16.0",
+          "date": "2026-12-14T20:28:21.921+00:00",
+          "localizedDescription": "Version 16.0 includes lifetime activation with all streaming and download qualities unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08694.ipa",
+          "size": 28237857,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "X - KamoHacks",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "KamoHacks",
@@ -31557,38 +31583,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01804.ipa",
           "size": 248169067,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "DataCamp: Learn AI/Python/Code",
-      "bundleIdentifier": "com.datacamp",
-      "developerName": "Datacamp",
-      "subtitle": "Unlocked premium features for AI, Python, and data skills",
-      "localizedDescription": "DataCamp is a leading platform for learning data science, AI, Python, SQL, R, and more through interactive courses and real-world projects. This enhanced build unlocks premium features, giving you full access to the entire course library, hands-on exercises, and certification paths without restrictions.\n\nWith all premium features unlocked, you can dive into expert-led AI training, data engineering, data analysis, and coding tutorials. Learn at your own pace with interactive lessons, real-world projects, and industry-recognized certifications. Whether you're a beginner or advancing your tech career, this version removes paywalls so you can focus entirely on building in-demand skills.\n\nEnjoy an ad-free learning experience and access all premium content, including advanced courses, projects, and assessments, directly from your device.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01915.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01911.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01910.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01917.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01916.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01912.jpg"
-      ],
-      "category": "Education",
-      "version": "169.0.0",
-      "versionDate": "2026-12-14T07:51:31.452+00:00",
-      "versionDescription": "Premium features unlocked for full access to all courses and content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01928.ipa",
-      "size": 47219831,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "169.0.0",
-          "date": "2026-12-14T07:51:31.452+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all courses and content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01928.ipa",
-          "size": 47219831,
-          "minOSVersion": "16.4"
         }
       ]
     }
