@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Liftoff - Ranked Gym Workouts",
+      "bundleIdentifier": "com.gymbros.app",
+      "developerName": "Liftoff Labs Inc.",
+      "subtitle": "Unlocked premium features for ranked gym workouts",
+      "localizedDescription": "Liftoff is a gamified workout tracker that ranks your gym performance, provides feedback on over 600 exercises, and lets you compete with friends. This enhanced build unlocks premium features so you can access the full experience without restrictions.\n\nWith the premium features unlocked, you can enjoy advanced tracking, personalized workout plans, weekly schedules, and deeper insights into your progress. Compete on global leaderboards, join community challenges, and stay motivated with streaks and accountability tools.\n\nTake your fitness journey to the next level with all the tools Liftoff has to offer, now fully accessible in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03689.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03693.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03692.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03690.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03694.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03691.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.18.8",
+      "versionDate": "2026-12-14T08:08:03.938+00:00",
+      "versionDescription": "Unlocked premium features for full access to ranked workouts, custom plans, and community features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03697.ipa",
+      "size": 129765457,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "2.18.8",
+          "date": "2026-12-14T08:08:03.938+00:00",
+          "localizedDescription": "Unlocked premium features for full access to ranked workouts, custom plans, and community features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03697.ipa",
+          "size": 129765457,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "Boxing Training: Bag Workouts",
+      "bundleIdentifier": "com.opentechiz.heavybagpro",
+      "developerName": "Solid Solutions OU",
+      "subtitle": "Unlocked boxing bag workouts with pro features",
+      "localizedDescription": "Boxing Training: Bag Workouts is your virtual coach for punching bag and shadow boxing training, designed for fighters at every level. This enhanced build unlocks all premium features, giving you full access to hundreds of combos, professional fighter expertise, and guided workouts without restrictions.\n\nWith the pro features unlocked, you can enjoy unlimited training sessions, advanced techniques, and personalized routines that keep you motivated and improving. Whether you are a beginner learning the basics or a seasoned fighter looking for new challenges, this app provides the inspiration and direction you need for effective solo training.\n\nTrain at home or in the gym with confidence, knowing you have a complete boxing coach in your pocket. No subscriptions or hidden paywalls—just pure boxing training unlocked for you.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03776.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03775.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03778.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03779.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03780.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03777.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.6.8",
+      "versionDate": "2026-12-14T08:08:03.209+00:00",
+      "versionDescription": "Unlocked all premium features for full access to boxing training content.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03781.ipa",
+      "size": 24393615,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "2.6.8",
+          "date": "2026-12-14T08:08:03.209+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to boxing training content.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03781.ipa",
+          "size": 24393615,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Runna: Running Plans & Coach",
       "bundleIdentifier": "com.runbuddy.prod",
       "developerName": "Strava, Inc.",
