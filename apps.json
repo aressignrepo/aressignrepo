@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "WarShip Go: Monster Wave",
+      "bundleIdentifier": "com.TeamSparta.battleshipgo",
+      "developerName": "Teamsparta Inc.",
+      "subtitle": "Modded naval defense with unlimited resources and max damage",
+      "localizedDescription": "WarShip Go: Monster Wave is a fast-paced naval defense game where you command a warship against relentless waves of monsters. This enhanced build includes a powerful mod menu that removes resource limits and gives you the upper hand in every battle.\n\nThe mod includes unlimited currency and resources, so you never need to worry about running out of supplies. Max damage ensures your attacks hit harder, while no-death mode keeps your warship afloat. You can also adjust enemy speed to control the pace of the fight. Use these features responsibly to avoid any account issues.\n\nDive into the action with real-time combat, strategic choices, and endless enemy waves. Whether you're holding the line or turning the tide, this modded version lets you experience the game with greater freedom and power.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06142.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06144.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06143.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06141.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06139.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06140.jpg"
+      ],
+      "category": "Games",
+      "version": "0.0.45",
+      "versionDate": "2026-12-14T08:57:27.96+00:00",
+      "versionDescription": "Initial modded release based on version 0.0.45, featuring unlimited resources, max damage, no death, and enemy speed control.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06145.ipa",
+      "size": 210021586,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.0.45",
+          "date": "2026-12-14T08:57:27.96+00:00",
+          "localizedDescription": "Initial modded release based on version 0.0.45, featuring unlimited resources, max damage, no death, and enemy speed control.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06145.ipa",
+          "size": 210021586,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Tank Defense: Merge Attack",
       "bundleIdentifier": "com.psvios.tankdefense.mergeattack",
       "developerName": "Liudmyla Petryshyn",
