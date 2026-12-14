@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Little Farm Story: Idle Tycoon",
+      "bundleIdentifier": "com.littlefarm.story",
+      "developerName": "SayGames LTD",
+      "subtitle": "Idle farming tycoon with unlimited bag and free rewards",
+      "localizedDescription": "Little Farm Story: Idle Tycoon is a charming arcade-style farming simulator where you build and customize your own farm, grow crops, open workshops, and expand your land. This enhanced build includes powerful modifications that make farming even more relaxing and rewarding.\n\nWith this tweaked version, your bag capacity is unlimited, so you can collect and store as many resources as you want without worrying about space. You also get an infinite number of free daily claims, allowing you to collect rewards as often as you like. Additionally, workers no longer consume any resources and never die, so your farm runs smoothly without interruptions.\n\nEnjoy a stress-free farming experience with these quality-of-life improvements that let you focus on growing your farm empire.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06442.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06441.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06446.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06443.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06444.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06445.jpg"
+      ],
+      "category": "Games",
+      "version": "1.23.1",
+      "versionDate": "2026-12-14T09:03:48.698+00:00",
+      "versionDescription": "Enhanced version 1.23.1 with unlimited bag capacity, infinite free daily claims, and workers that require no resources and never die.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06459.ipa",
+      "size": 405451819,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.23.1",
+          "date": "2026-12-14T09:03:48.698+00:00",
+          "localizedDescription": "Enhanced version 1.23.1 with unlimited bag capacity, infinite free daily claims, and workers that require no resources and never die.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06459.ipa",
+          "size": 405451819,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "TideWild: Adventure RPG & PvP",
       "bundleIdentifier": "com.ghostbytegames.tidewild",
       "developerName": "roman zaikin",
