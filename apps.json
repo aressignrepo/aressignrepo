@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Yacyn TV",
+      "bundleIdentifier": "com.tv.timeline",
+      "developerName": "Yacyn TV",
+      "subtitle": "Ad-free sports results and encrypted TV channels",
+      "localizedDescription": "Yacyn TV is a streaming app for watching sports match results and encrypted TV channels. This enhanced build removes all advertisements, giving you an uninterrupted viewing experience from start to finish.\n\nWith ads stripped out, you can browse and watch match results and premium channels without pop-ups, banners, or video interruptions. The interface stays clean and responsive, making it easy to find the content you want and start watching right away.\n\nThis version is designed for users who want a smoother, distraction-free way to follow sports scores and access encrypted channels on iPhone and iPad.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08788.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.2",
+      "versionDate": "2026-12-14T21:02:20.929+00:00",
+      "versionDescription": "Version 1.2 delivers an ad-free experience for watching match results and encrypted channels, with improved stability and performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08789.ipa",
+      "size": 4308756,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-14T21:02:20.929+00:00",
+          "localizedDescription": "Version 1.2 delivers an ad-free experience for watching match results and encrypted channels, with improved stability and performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08789.ipa",
+          "size": 4308756,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "SAS 4 - KamoHacks",
       "bundleIdentifier": "com.ninjakiwi.sasza4",
       "developerName": "KamoHacks",
@@ -31504,38 +31530,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01929.ipa",
           "size": 193118312,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "DAZE CAM - Vintage Camera",
-      "bundleIdentifier": "com.darrenasaro.DAZE35",
-      "developerName": "Half Tab Inc.",
-      "subtitle": "Professional vintage camera with premium features unlocked",
-      "localizedDescription": "DAZE CAM is a camera and editor that gives you the power to create images and videos that look indistinguishable from those taken with real vintage digital and film cameras. This enhanced build unlocks all premium features, giving you full access to the professional camera tools and filters without restrictions.\n\nEnjoy the complete set of built-in presets based on digital, disposable, polaroid, and professional film cameras, along with the ability to craft your perfect look by creating your own. The powerful editor lets you make adjustments to photos and videos with color, light, and other fine-tuning controls.\n\nWith all premium features unlocked, you can capture authentic vintage-style photos and videos, use portrait mode with flash and depth blurring, and share your presets with anyone via a link.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02022.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02021.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02025.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02024.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02023.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02026.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.5.0",
-      "versionDate": "2026-12-14T07:52:29.114+00:00",
-      "versionDescription": "Premium features unlocked for full access to all camera tools and filters.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02027.ipa",
-      "size": 35767775,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "3.5.0",
-          "date": "2026-12-14T07:52:29.114+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all camera tools and filters.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02027.ipa",
-          "size": 35767775,
-          "minOSVersion": "17.0"
         }
       ]
     }
