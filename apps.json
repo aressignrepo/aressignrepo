@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Forest Island",
+      "bundleIdentifier": "com.Nanali.ForestIsland.ios",
+      "developerName": "Nanali Inc.",
+      "subtitle": "Unlimited coins and ad-free relaxing forest game",
+      "localizedDescription": "Forest Island is a relaxing idle game where you grow a peaceful forest and care for adorable animals. This enhanced build removes all ads and gives you unlimited coins that increase instead of decrease, so you can build and decorate without limits.\n\nEnjoy a stress-free experience with no interruptions and endless resources. Adopt cute animals, expand your island, and watch your forest thrive with the freedom to play at your own pace. The unlimited coins let you unlock everything quickly and enjoy the game without grinding.\n\nPerfect for animal and nature lovers, Forest Island offers a calming escape with beautiful visuals and soothing gameplay. This tweaked version ensures you can fully immerse yourself in the serene world without any restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07816.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07815.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07813.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07812.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07817.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07814.jpg"
+      ],
+      "category": "Games",
+      "version": "4.1.0",
+      "versionDate": "2026-12-14T09:31:04.649+00:00",
+      "versionDescription": "Version 4.1.0 includes unlimited coins and ad-free gameplay. Enjoy new animal friends and events without any interruptions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07819.ipa",
+      "size": 306822132,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.1.0",
+          "date": "2026-12-14T09:31:04.649+00:00",
+          "localizedDescription": "Version 4.1.0 includes unlimited coins and ad-free gameplay. Enjoy new animal friends and events without any interruptions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07819.ipa",
+          "size": 306822132,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "The Battle Cats",
       "bundleIdentifier": "jp.co.ponos.battlecatsen",
       "developerName": "ponos corporation",
@@ -31702,38 +31734,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00943.ipa",
           "size": 99105858,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Learn Arabic Reading for Kids",
-      "bundleIdentifier": "com.noorletters.app",
-      "developerName": "Najla Yahya",
-      "subtitle": "Unlocked Arabic reading lessons for kids with Noor",
-      "localizedDescription": "Learn Arabic Reading for Kids, also known as Noor Letters, helps children learn to read Arabic step by step. Noor, a friendly guide, talks to your child in Arabic through every lesson, from recognizing letters to blending sounds, reading words, and enjoying stories. This enhanced build unlocks all premium features, giving your child full access to the complete learning path without restrictions.\n\nThe app covers Arabic letters and their sounds, harakat including fatha, kasra, damma, sukoon, madd, shadda, and tanween, blending sounds to build words, and reading words fluently. With all features unlocked, your child can progress through every stage and enjoy stories designed to reinforce reading skills.\n\nPlease note that the entire app, including menus, is in Arabic, making it ideal for families who speak Arabic at home.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00801.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00802.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00799.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00803.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00800.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00804.jpg"
-      ],
-      "category": "Education",
-      "version": "2.0.23",
-      "versionDate": "2026-12-14T07:42:58.845+00:00",
-      "versionDescription": "Unlocked all premium features for complete access to Arabic reading lessons.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00805.ipa",
-      "size": 499832190,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "2.0.23",
-          "date": "2026-12-14T07:42:58.845+00:00",
-          "localizedDescription": "Unlocked all premium features for complete access to Arabic reading lessons.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00805.ipa",
-          "size": 499832190,
-          "minOSVersion": "15.6"
         }
       ]
     }
