@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Virtual Staging AI - Stager",
+      "bundleIdentifier": "ai.reimage.staging",
+      "developerName": "REIMAGE AI INC.",
+      "subtitle": "AI virtual staging with all premium features unlocked",
+      "localizedDescription": "Virtual Staging AI is the ultimate solution for real estate professionals who want to transform empty properties into fully staged, photorealistic showcases. Designed for realtors, agents, and interior designers, it turns vacant rooms into buyer-ready spaces in seconds using advanced AI. This enhanced build unlocks all premium features, so you can stage unlimited properties without restrictions. Simply sign in with your Google account to access everything.\n\nWith all features unlocked, you can virtually stage entire houses, individual rooms, and outdoor spaces without costly furniture rentals or manual design software. Upload photos of empty spaces and let the AI furnish them with realistic, high-quality interiors. The app eliminates the need for physical staging, saving you time and money while delivering stunning results that help properties sell faster.\n\nEnjoy a streamlined workflow with quick actions, intuitive controls, and fast processing. Whether you're preparing listings, creating marketing materials, or impressing clients, Virtual Staging AI gives you professional-grade staging power right on your iPhone or iPad.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05483.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05486.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05484.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05491.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05485.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05488.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.0.5",
+      "versionDate": "2026-12-14T08:36:18.601+00:00",
+      "versionDescription": "Version 2.0.5 includes UI/UX improvements, an updated quick action system, and bug fixes. All premium features are unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05506.ipa",
+      "size": 137986476,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2026-12-14T08:36:18.601+00:00",
+          "localizedDescription": "Version 2.0.5 includes UI/UX improvements, an updated quick action system, and bug fixes. All premium features are unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05506.ipa",
+          "size": 137986476,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Tenmin - Language Learning",
+      "bundleIdentifier": "ai.tenmin.ios",
+      "developerName": "Viktor Shen",
+      "subtitle": "AI language tutor with all premium features unlocked",
+      "localizedDescription": "Tenmin is your personal AI language tutor, designed to help you master a new language through natural, human-like conversations. This enhanced build unlocks all premium features, giving you full access to every lesson, scenario, and tool without restrictions. Simply sign in with your Google account to start learning.\n\nWith the unlocked version, you can practice speaking live with an AI tutor that adapts to your needs, use the interactive whiteboard for visual vocabulary and lesson plans, correct your pronunciation, roleplay real-life scenarios, discuss trending news, and more. Whether you're learning English, French, Korean, or any other language, Tenmin makes immersive language learning fun and effective.\n\nAll premium content is available immediately, including advanced conversation practice, personalized feedback, and dynamic whiteboard lessons. Enjoy a seamless learning experience with no paywalls or limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05480.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05476.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05474.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05475.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05478.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05477.jpg"
+      ],
+      "category": "Education",
+      "version": "0.2.15",
+      "versionDate": "2026-12-14T08:36:17.546+00:00",
+      "versionDescription": "Enhanced version with all premium features unlocked. Sign in with Google to access the full language learning experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05498.ipa",
+      "size": 73376187,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "0.2.15",
+          "date": "2026-12-14T08:36:17.546+00:00",
+          "localizedDescription": "Enhanced version with all premium features unlocked. Sign in with Google to access the full language learning experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05498.ipa",
+          "size": 73376187,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Miqat AI: Smart Fajr Alarm",
       "bundleIdentifier": "com.hamzasaas.miqat",
       "developerName": "GOLDEN HANDS CENTER LLC",
