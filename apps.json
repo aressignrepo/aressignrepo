@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Hourly Kana: Learn Japanese",
+      "bundleIdentifier": "com.radish.kana",
+      "developerName": "Radish Retail, LLC",
+      "subtitle": "Learn Japanese from your Lock Screen with all features unlocked",
+      "localizedDescription": "Hourly Kana helps you learn Japanese from your Lock Screen with widgets and scheduled reminders, building from hiragana and katakana to kanji and JLPT vocabulary. This enhanced build unlocks all premium features, so you can access the complete learning experience without restrictions.\n\nSimply tap Restore Purchases to activate the unlocked features. Enjoy full access to all lessons, drills, and vocabulary sets, including JLPT N5–N1 content, handwriting practice, listening drills, and personal flashcards. No ads or paywalls interrupt your study flow.\n\nWith all features unlocked, you can set your own pace, use quiet hours, and make the most of every word that appears throughout your day.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01841.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01845.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01842.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01846.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01844.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01843.jpg"
+      ],
+      "category": "Education",
+      "version": "5.0.3",
+      "versionDate": "2026-12-14T07:51:16.856+00:00",
+      "versionDescription": "This build unlocks all premium features. Tap Restore Purchases to access the full learning experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01853.ipa",
+      "size": 175116695,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "5.0.3",
+          "date": "2026-12-14T07:51:16.856+00:00",
+          "localizedDescription": "This build unlocks all premium features. Tap Restore Purchases to access the full learning experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01853.ipa",
+          "size": 175116695,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Flight Tracker +",
       "bundleIdentifier": "com.iaftt.flightplusfree",
       "developerName": "Impala Studios",
