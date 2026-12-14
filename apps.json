@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Hooked Inc: Fishing Games",
+      "bundleIdentifier": "com.lionstudios.hookedinc",
+      "developerName": "Lion Studios",
+      "subtitle": "Free in-app purchases and unlimited fun in this fishing idle game",
+      "localizedDescription": "Hooked Inc: Fishing Games is an addictive idle clicker where you swipe to catch fish, earn money, and build your fishing empire. This enhanced version includes a free store feature that lets you make in-app purchases without being charged, effectively unlocking premium content for free.\n\nDive into the deep sea, hire crew members, buy legendary items, and upgrade your boat to explore new regions. With the free store modification, you can acquire gems, boosts, and other paid items at no cost, accelerating your progress and helping you become the ultimate fishing legend.\n\nExperience the thrill of catching the Big One and dominating the waters. Whether you're a casual player or a dedicated angler, this tweaked build offers a smoother, more rewarding journey through the open seas.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07535.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07534.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07538.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07536.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07537.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07539.jpg"
+      ],
+      "category": "Games",
+      "version": "3.3.4",
+      "versionDate": "2026-12-14T09:25:01.362+00:00",
+      "versionDescription": "Version 3.3.4 includes the free store modification, allowing you to make in-app purchases for free. Enjoy the game with all premium content unlocked!",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07546.ipa",
+      "size": 112745729,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.3.4",
+          "date": "2026-12-14T09:25:01.362+00:00",
+          "localizedDescription": "Version 3.3.4 includes the free store modification, allowing you to make in-app purchases for free. Enjoy the game with all premium content unlocked!",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07546.ipa",
+          "size": 112745729,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Airport Simulator: Plane City",
       "bundleIdentifier": "com.playrion.airportmanager",
       "developerName": "Playrion",
@@ -31699,38 +31731,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00597.ipa",
           "size": 43516788,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "My Study Life - School Planner",
-      "bundleIdentifier": "com.mystudylife.app",
-      "developerName": "My Study Life, Ltd.",
-      "subtitle": "Unlocked premium student planner with schedules, tasks & AI",
-      "localizedDescription": "My Study Life is a trusted student planner used by millions to organize classes, homework, exams, and grades in one place. This enhanced build unlocks premium features so you can enjoy the full experience without restrictions.\n\nWith all premium features unlocked, you can take advantage of advanced planning tools, AI-powered study assistance, and personalized organization features that help you stay on top of your academic life. Manage rotating schedules, track assignments, and prepare for exams with ease.\n\nThis version includes the latest improvements such as Term Rewind, parent connection benefits, QR code web login, faster schedule setup with Scout, and a smoother onboarding experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00521.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00523.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00526.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00525.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00524.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00522.jpg"
-      ],
-      "category": "Education",
-      "version": "9.0.9",
-      "versionDate": "2026-12-14T07:38:43.374+00:00",
-      "versionDescription": "Unlocked premium features. Includes Term Rewind, parent connection with 7 days of MyStudyLife+ free, QR code web login, improved Scout schedule setup, and a new onboarding experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00527.ipa",
-      "size": 71036023,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "9.0.9",
-          "date": "2026-12-14T07:38:43.374+00:00",
-          "localizedDescription": "Unlocked premium features. Includes Term Rewind, parent connection with 7 days of MyStudyLife+ free, QR code web login, improved Scout schedule setup, and a new onboarding experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00527.ipa",
-          "size": 71036023,
-          "minOSVersion": "17.0"
         }
       ]
     }
