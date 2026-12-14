@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Forja",
+      "bundleIdentifier": "ma.snrt.forja.ios.app",
+      "developerName": "SOCIETE NATIONALE DE RADIODIFFUSION ET DE TELEVISION",
+      "subtitle": "Ad-free Moroccan movies, series, and theater streaming",
+      "localizedDescription": "Forja is the official video-on-demand platform from SNRT, dedicated to Moroccan productions including series, films, theater plays, and documentaries. This enhanced build removes advertisements so you can watch your favorite Moroccan content without interruptions.\n\nEnjoy a cleaner, uninterrupted viewing experience across the entire catalog. All ad breaks have been stripped from playback, letting you binge series and explore the full library of Moroccan entertainment seamlessly on your iPhone or iPad.\n\nThe app offers an immersive and authentic experience for fans of Moroccan video content, accessible anytime from any connected device. Dive into a unique cultural catalog with no ads getting in the way.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08361.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08363.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08362.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08364.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08365.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08360.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.44",
+      "versionDate": "2026-12-14T18:58:11.593+00:00",
+      "versionDescription": "Version 1.44 delivers an ad-free viewing experience for all Moroccan series and movies, along with general playback stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08366.ipa",
+      "size": 30033787,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "1.44",
+          "date": "2026-12-14T18:58:11.593+00:00",
+          "localizedDescription": "Version 1.44 delivers an ad-free viewing experience for all Moroccan series and movies, along with general playback stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08366.ipa",
+          "size": 30033787,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Originals for Netflix",
       "bundleIdentifier": "net.handya.Original-Release",
       "developerName": "Digital Tools Ltd",
@@ -31709,38 +31741,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01199.ipa",
           "size": 288890341,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Duolingo: Learn Languages",
-      "bundleIdentifier": "com.duolingo.DuolingoMobile",
-      "developerName": "Duolingo",
-      "subtitle": "Learn 40+ languages with unlocked premium features",
-      "localizedDescription": "Duolingo is the fun, free app for learning 40+ languages through quick, bite-sized lessons. Practice speaking, reading, listening and writing to build your vocabulary and grammar skills. This enhanced build unlocks premium features, giving you access to the full Duolingo experience without restrictions.\n\nWith all premium features unlocked, you can enjoy an ad-free learning environment, unlimited hearts so you never get stuck, and access to all lessons and challenges without waiting. Learn Spanish, French, Japanese, Korean, Chinese, Italian, German, English and more, plus chess, with the world's most downloaded education app.\n\nDesigned by learning experts and loved by hundreds of millions worldwide, Duolingo makes learning effective and fun. Prepare for real conversations and level up your skills with this fully unlocked version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01391.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01390.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01392.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01394.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01393.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01395.jpg"
-      ],
-      "category": "Education",
-      "version": "7.151.1",
-      "versionDate": "2026-12-14T07:46:54.038+00:00",
-      "versionDescription": "This version unlocks premium features for an enhanced learning experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01396.ipa",
-      "size": 203124980,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "7.151.1",
-          "date": "2026-12-14T07:46:54.038+00:00",
-          "localizedDescription": "This version unlocks premium features for an enhanced learning experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01396.ipa",
-          "size": 203124980,
-          "minOSVersion": "18.0"
         }
       ]
     }
