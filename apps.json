@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "ACInstagram",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Instagram with downloads, privacy locks & no ads",
+      "localizedDescription": "ACInstagram is an enhanced version of Instagram that adds powerful download and privacy tools on top of the familiar social experience. Built for users who want more control, this tweaked build lets you save photos, videos, audio, and even voice messages directly from the app.\n\nKey enhancements include the ability to download videos, images, audio messages, and voice notes from direct messages, as well as animated images from comments. You can view photos in DMs without limits and disable read receipts for messages. The app also removes ads and suggested content for a cleaner feed. Additional options let you copy comments, usernames, bios, and links, and enable confirmation prompts for actions like following, liking comments, adding to favorites, liking videos, and sending comments. You can lock your direct messages with a passcode and keep deleted messages visible. The download-from-Reels issue has also been fixed for a smoother experience.\n\nAll these features are integrated seamlessly into the Instagram interface, giving you a more private and convenient way to use the app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05241.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05242.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05243.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05245.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05246.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05244.jpg"
+      ],
+      "category": "Social",
+      "version": "405.1.0",
+      "versionDate": "2026-12-14T08:33:23.926+00:00",
+      "versionDescription": "Initial release of ACInstagram based on Instagram 405.1.0. Includes download enhancements, privacy controls, ad removal, and fixes for Reels downloads.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05248.ipa",
+      "size": 209777800,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "405.1.0",
+          "date": "2026-12-14T08:33:23.926+00:00",
+          "localizedDescription": "Initial release of ACInstagram based on Instagram 405.1.0. Includes download enhancements, privacy controls, ad removal, and fixes for Reels downloads.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05248.ipa",
+          "size": 209777800,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Instagram DL Crack",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "Instagram, Inc.",
