@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "ArabiaWeather",
+      "bundleIdentifier": "com.arabiaweather.arabiaweather",
+      "developerName": "ArabiaWeather Inc.",
+      "subtitle": "Ad-free weather forecasts for the Arab world and beyond",
+      "localizedDescription": "ArabiaWeather delivers accurate weather forecasts for the Arab world and every corner of the globe, available in Arabic and English. This enhanced build removes all advertisements, providing a clean and uninterrupted weather experience.\n\nStay informed with hourly forecasts, personalized lifestyle recommendations, and community features. Plan your day with confidence, whether facing rain, snow, storms, or hurricanes, all without ad distractions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03242.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03243.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03246.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03244.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03241.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03247.jpg"
+      ],
+      "category": "Utilities",
+      "version": "6.0.16",
+      "versionDate": "2026-12-14T08:02:58.602+00:00",
+      "versionDescription": "Ad-free version with enhancements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03254.ipa",
+      "size": 48089388,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "6.0.16",
+          "date": "2026-12-14T08:02:58.602+00:00",
+          "localizedDescription": "Ad-free version with enhancements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03254.ipa",
+          "size": 48089388,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "StudyWillow: AI School Planner",
       "bundleIdentifier": "com.studywillow.app",
       "developerName": "Zainab Saleem",
