@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Learn German: News by Readle",
+      "bundleIdentifier": "com.polynomad.hello.german",
+      "developerName": "A-Type Technologies",
+      "subtitle": "Unlocked premium German learning with daily news stories",
+      "localizedDescription": "Learn German with real news and stories at your level, from A1 beginner to C1. This enhanced build unlocks all premium features so you can access the full library of 2,000+ German stories, daily new content, tap-to-translate dictionary, grammar quizzes, and flashcards without restrictions.\n\nEnjoy an ad-free learning experience with all levels and topics available. Tap any word for instant English translation and explanation, check your understanding with quizzes, and save new words as flashcards. New stories are added every day, covering news, travel, culture, science, technology, and more, all rewritten for your level and recorded by native German speakers.\n\nMake steady progress with just 5 minutes a day. The unlocked premium features let you fully immerse yourself in German reading and listening practice, with performance improvements for a smooth learning journey.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02117.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02116.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02118.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02121.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02119.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02120.jpg"
+      ],
+      "category": "Education",
+      "version": "4.9.5",
+      "versionDate": "2026-12-14T07:53:00.527+00:00",
+      "versionDescription": "Unlocked premium features for full access to all German learning content. Includes performance improvements for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02129.ipa",
+      "size": 27508443,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.9.5",
+          "date": "2026-12-14T07:53:00.527+00:00",
+          "localizedDescription": "Unlocked premium features for full access to all German learning content. Includes performance improvements for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02129.ipa",
+          "size": 27508443,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Resume Builder - CV Engineer",
       "bundleIdentifier": "resume.builder.ios.cv.engineer",
       "developerName": "First Pick Ltd",
