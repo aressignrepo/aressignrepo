@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Instagram Regram",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Enhanced Instagram with privacy tools, downloads & more",
+      "localizedDescription": "Instagram Regram is a modified version of Instagram that adds powerful privacy and convenience features on top of the familiar photo and video sharing experience. This enhanced build lets you browse, chat, and share while giving you more control over your content and interactions.\n\nWith Regram, you can keep deleted messages, read direct messages without the sender knowing, hide your typing indicator in chats, and stop stories from automatically advancing to the next one. You can also view and download profile pictures, copy text from captions, comments, bios, and usernames, and enjoy many other tweaks designed to improve your everyday Instagram use.\n\nSimply log in with any account to start using the enhanced features. If some options are not active right away, change the app language in the tool's settings to refresh them.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04941.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04942.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04944.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04943.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04945.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04946.jpg"
+      ],
+      "category": "Social",
+      "version": "457.0.0",
+      "versionDate": "2026-12-14T08:29:37.415+00:00",
+      "versionDescription": "Initial release of Instagram Regram based on Instagram version 457.0.0. Includes privacy enhancements, message retention, profile picture downloads, and text copying tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04953.ipa",
+      "size": 381977245,
+      "minOSVersion": "16.3",
+      "versions": [
+        {
+          "version": "457.0.0",
+          "date": "2026-12-14T08:29:37.415+00:00",
+          "localizedDescription": "Initial release of Instagram Regram based on Instagram version 457.0.0. Includes privacy enhancements, message retention, profile picture downloads, and text copying tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04953.ipa",
+          "size": 381977245,
+          "minOSVersion": "16.3"
+        }
+      ]
+    },
+    {
+      "name": "Threads Sy",
+      "bundleIdentifier": "com.burbn.barcelona",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Threads with video downloader, audio export & app lock",
+      "localizedDescription": "Threads Sy is an enhanced version of the Threads social app that lets you download videos directly from posts, export audio from any thread, and lock the app with a passcode for added privacy. It builds on the core Threads experience of sharing thoughts, joining conversations, and discovering what's trending.\n\nThis tweaked build adds practical tools not found in the standard app. A download button appears inside videos so you can save them to your device. You can also extract and export audio from any post that contains sound. For extra security, the app can be locked with a passcode, keeping your private conversations and activity away from prying eyes.\n\nAll the original Threads features remain intact, including text and image posts, polls, ghost posts, replies, and community discovery. Whether you're saving inspiration or keeping your threads private, Threads Sy gives you more control over your experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05039.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05043.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05041.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05040.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05038.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05042.jpg"
+      ],
+      "category": "Social",
+      "version": "454.0.0",
+      "versionDate": "2026-12-14T08:29:33.116+00:00",
+      "versionDescription": "Initial release of Threads Sy based on Threads version 454.0.0, featuring video downloads, audio export, and passcode lock.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05056.ipa",
+      "size": 123718880,
+      "minOSVersion": "16.3",
+      "versions": [
+        {
+          "version": "454.0.0",
+          "date": "2026-12-14T08:29:33.116+00:00",
+          "localizedDescription": "Initial release of Threads Sy based on Threads version 454.0.0, featuring video downloads, audio export, and passcode lock.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05056.ipa",
+          "size": 123718880,
+          "minOSVersion": "16.3"
+        }
+      ]
+    },
+    {
       "name": "Instagram DL",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "Instagram, Inc.",
