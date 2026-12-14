@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "TurkMood Player",
+      "bundleIdentifier": "urlx.my.turkmood",
+      "developerName": "Mahmoud Muhammed",
+      "subtitle": "IPTV player with premium features unlocked",
+      "localizedDescription": "TurkMood Player is a sleek and powerful media player designed to give you full control over your digital content. Whether you're streaming global IPTV feeds or organizing personal playlists, TurkMood provides a seamless, high-quality viewing experience. This enhanced build comes with all premium features activated, unlocking the full potential of the app without any restrictions.\n\nWith premium unlocked, you can enjoy an ad-free viewing experience and access to all subscription-based capabilities. The app allows you to aggregate and manage your IPTV links in one intuitive interface, automatically categorizing your playlists by genre or channel type for easy navigation. It offers full compatibility with any supported IPTV service provider, ensuring your favorite content is always just a tap away.\n\nKey features include global connectivity for streaming content using IPTV links with high performance, smart organization of playlists, and cross-device sync for sharing and managing your playlists. This version removes all limitations, giving you complete access to every feature the app has to offer.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08187.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08188.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08189.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08190.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.0.14",
+      "versionDate": "2026-12-14T17:07:03.129+00:00",
+      "versionDescription": "Version 1.0.14 includes all premium features activated, providing an ad-free experience and full access to IPTV subscription playback.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08191.ipa",
+      "size": 16548690,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.14",
+          "date": "2026-12-14T17:07:03.129+00:00",
+          "localizedDescription": "Version 1.0.14 includes all premium features activated, providing an ad-free experience and full access to IPTV subscription playback.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08191.ipa",
+          "size": 16548690,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Summary - AI Note Taker",
       "bundleIdentifier": "io.labhouse.audioapp",
       "developerName": "Labhouse Mobile",
@@ -31704,38 +31734,6 @@
           "localizedDescription": "Premium features unlocked for unlimited ad-free weather tracking. Includes new theme options and performance improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01130.ipa",
           "size": 179698988,
-          "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Dictionary Air - English Vocab",
-      "bundleIdentifier": "co.airapps.dictionary",
-      "developerName": "Air Apps Systems",
-      "subtitle": "Unlocked English dictionary with all premium features",
-      "localizedDescription": "Dictionary Air is a comprehensive English dictionary that lets you instantly look up definitions, synonyms, meanings, and usage examples for any English word. This enhanced build unlocks all premium features, giving you full access to the complete dictionary experience without restrictions.\n\nWith the premium features unlocked, you can enjoy detailed word definitions, pronunciation guides with voice support, and an extensive database of synonyms and antonyms to expand your vocabulary. The app is designed for students, professionals, and language enthusiasts who want to master English more effectively.\n\nThis version also includes the latest optimizations for iOS 27, new theme options to personalize your interface, and bug fixes for a smoother, more stable experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01221.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01224.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01223.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01222.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01226.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01225.jpg"
-      ],
-      "category": "Education",
-      "version": "2026.11.7",
-      "versionDate": "2026-12-14T07:45:28.445+00:00",
-      "versionDescription": "Premium features unlocked. Includes iOS 27 optimization, new themes, and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01227.ipa",
-      "size": 59097801,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "2026.11.7",
-          "date": "2026-12-14T07:45:28.445+00:00",
-          "localizedDescription": "Premium features unlocked. Includes iOS 27 optimization, new themes, and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01227.ipa",
-          "size": 59097801,
           "minOSVersion": "16.6"
         }
       ]
