@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Daily Workouts - Home Fitness",
+      "bundleIdentifier": "com.danielmiller.dailyworkoutfree",
+      "developerName": "Daily Workout Apps, LLC",
+      "subtitle": "Unlocked premium features for home fitness workouts",
+      "localizedDescription": "Daily Workouts is your personal trainer at home, offering guided video workouts that build strength, burn fat, and fit into any schedule. This enhanced build unlocks premium features, giving you full access to all workout content and advanced tools without restrictions.\n\nWith the premium features unlocked, you can enjoy the complete library of 100+ guided workouts ranging from 5 to 30 minutes, covering core, upper body, lower body, cardio, full body, stretching, and Pilates. The 390+ exercise video library is fully available to help you check your form and follow along at your own pace.\n\nAdditionally, all four fitness challenges, including the 12-Day Core Challenge, are accessible, along with any other premium content typically locked behind a subscription. No gym or equipment is needed for most workouts, making it easy to stay fit at home.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03789.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03792.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03791.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03790.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03794.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03793.jpg"
+      ],
+      "category": "Utilities",
+      "version": "8.8.0",
+      "versionDate": "2026-12-14T08:09:34.158+00:00",
+      "versionDescription": "Premium features unlocked for full access to all workouts and exercise videos.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03813.ipa",
+      "size": 171955835,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "8.8.0",
+          "date": "2026-12-14T08:09:34.158+00:00",
+          "localizedDescription": "Premium features unlocked for full access to all workouts and exercise videos.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03813.ipa",
+          "size": 171955835,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Zing AI: Home & Gym Workouts",
       "bundleIdentifier": "com.coach.zing",
       "developerName": "Zing Coach Inc.",
