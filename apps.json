@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MHz Choice: International TV",
+      "bundleIdentifier": "com.VHX.mhzchoice",
+      "developerName": "KLMT LLC",
+      "subtitle": "International TV & movies with premium features unlocked",
+      "localizedDescription": "MHz Choice brings you the best international television and film, with exclusive access to popular crime, mystery, and drama series from around the world. This enhanced build unlocks the premium subscription features, giving you full access to the entire catalog without needing to purchase a subscription.\n\nEnjoy ad-free streaming of compelling global programming from more than 30 countries, presented in the original language with easy-to-follow English subtitles. All premium content is unlocked, so you can watch all series and movies immediately upon opening the app. The unlock is achieved through a purchase-and-cancel method, leaving all features accessible.\n\nThis version includes the complete Topic streaming catalog alongside MHz Choice's curated selection, offering a robust library of international entertainment on your iPhone or iPad.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08433.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08432.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08436.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08435.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08431.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08434.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "10.700.1",
+      "versionDate": "2026-12-14T19:20:20.238+00:00",
+      "versionDescription": "Version 10.700.1 includes premium features unlocked via purchase-and-cancel method, providing full access to all content.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08437.ipa",
+      "size": 51195268,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "10.700.1",
+          "date": "2026-12-14T19:20:20.238+00:00",
+          "localizedDescription": "Version 10.700.1 includes premium features unlocked via purchase-and-cancel method, providing full access to all content.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08437.ipa",
+          "size": 51195268,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "What2WatchAI: Movie Tracker",
       "bundleIdentifier": "com.what2watchai.movieapp",
       "developerName": "Block Browser",
@@ -31702,38 +31734,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01492.ipa",
           "size": 58729833,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Cam&Cam - Security camera",
-      "bundleIdentifier": "com.camcam.camcam",
-      "developerName": "Have a nice day",
-      "subtitle": "Unlocked premium features for remote video monitoring",
-      "localizedDescription": "Cam&Cam turns two iOS devices into a smart video monitoring system, letting you stream live video from anywhere over Wi-Fi, 3G, LTE, 4G, or 5G. This enhanced build unlocks premium features, so you can access all capabilities without a subscription. Simply tap purchase and then cancel to activate the unlocked features.\n\nWith the premium features unlocked, you can monitor your home, car, garage, office, baby, or pets remotely. Use your iPhone or iPad as an IP camera or portable Wi-Fi camera with no extra hardware. The app works across different networks, so you can stay connected from anywhere in the world.\n\nNo complicated setup is required. Just install, connect, and start monitoring. This version also includes the latest stability improvements and bug fixes for a smoother experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01479.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01484.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01483.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01480.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01482.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01481.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.9.22",
-      "versionDate": "2026-12-14T07:47:57.071+00:00",
-      "versionDescription": "Unlocked premium features for full access. Includes fixes for offline camera notifications, save video switch, iOS 16 button layout, and text clipping on permission and subscription screens.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01485.ipa",
-      "size": 63655112,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "4.9.22",
-          "date": "2026-12-14T07:47:57.071+00:00",
-          "localizedDescription": "Unlocked premium features for full access. Includes fixes for offline camera notifications, save video switch, iOS 16 button layout, and text clipping on permission and subscription screens.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01485.ipa",
-          "size": 63655112,
-          "minOSVersion": "13.0"
         }
       ]
     }
