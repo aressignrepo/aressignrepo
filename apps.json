@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Magic Tiles 3: Piano Game",
+      "bundleIdentifier": "com.amanotes.magictiles",
+      "developerName": "Amanotes Pte. Ltd.",
+      "subtitle": "VIP features unlocked in this enhanced piano game",
+      "localizedDescription": "Magic Tiles 3 is a popular rhythm game where you tap tiles to the beat of hit songs across pop, rap, EDM, jazz, and more. This enhanced build unlocks VIP features, giving you access to premium content and exclusive perks without restrictions.\n\nWith VIP unlocked, you can enjoy additional songs, special instruments, and other premium benefits that are normally locked behind a paywall. The game includes over 1000 songs, online multiplayer battles, weekly tournaments, and band mode with multiple instruments.\n\nThis version is tweaked to provide a smoother experience with all VIP features enabled, letting you focus on the music and gameplay.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02302.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02305.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02306.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02304.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02303.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02307.jpg"
+      ],
+      "category": "Games",
+      "version": "13.115.008",
+      "versionDate": "2026-12-14T07:57:10.72+00:00",
+      "versionDescription": "VIP features have been unlocked in this version for an enhanced gameplay experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02316.ipa",
+      "size": 261128671,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "13.115.008",
+          "date": "2026-12-14T07:57:10.72+00:00",
+          "localizedDescription": "VIP features have been unlocked in this version for an enhanced gameplay experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02316.ipa",
+          "size": 261128671,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
+      "name": "Device Info Toolkit: Benchmark",
+      "bundleIdentifier": "br.com.deviceinfo",
+      "developerName": "Jonata Oliveira",
+      "subtitle": "Unlocked device info, benchmark, and hardware test tools",
+      "localizedDescription": "Device Info Toolkit: Benchmark gives you a complete look inside your iPhone or iPad, with live chip details, over 100 specs, a precise benchmark, hardware tests, and network tools. This enhanced build unlocks the premium features so you can access every tool without any additional purchase or subscription.\n\nThe unlocked version includes the full benchmark suite with CPU single-core and multi-core, GPU, memory, and storage tests in about 45 seconds. You also get all hardware tests for screen, touch, speaker, microphone, and vibration, plus network tools like upload speed, real ping, DNS, WHOIS, ports, HTTP, and TLS. Compass, level, search, and widgets are all available.\n\nEverything is included with no ads and no limitations. Just install and start exploring your device's performance and health right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02556.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02555.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02553.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02557.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02554.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02558.jpg"
+      ],
+      "category": "Developer Tools",
+      "version": "3.0.0",
+      "versionDate": "2026-12-14T07:57:01.696+00:00",
+      "versionDescription": "Premium features unlocked in this build. All benchmark, hardware test, and network tools are available without purchase.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02559.ipa",
+      "size": 11908653,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-14T07:57:01.696+00:00",
+          "localizedDescription": "Premium features unlocked in this build. All benchmark, hardware test, and network tools are available without purchase.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02559.ipa",
+          "size": 11908653,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Voice Teleprompter for Video",
       "bundleIdentifier": "com.yastrebova.prompter",
       "developerName": "Evgeniya Yastrebova",
