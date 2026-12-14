@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Zest: Meal Planner & Recipes",
+      "bundleIdentifier": "co.zestapp.mobile",
+      "developerName": "Culi, Inc.",
+      "subtitle": "Unlocked cooking education with premium recipes and features",
+      "localizedDescription": "Zest integrates mind-blowing cooking education into your daily routine, teaching foundational cooking concepts in under 10 minutes with recipes from former Michelin star chefs. This enhanced build unlocks premium features, giving you full access to the complete learning experience. Simply sign in with your Google account to activate all unlocked content.\n\nExplore step-by-step cooking lessons that explain the how's and why's behind each dish, so you can confidently navigate the kitchen even without a recipe. Enjoy creator pages, shared folders with live updates, and a username generator, all without restrictions.\n\nDiscover new recipes from creators, collaborate in shared folders, and generate short share links. With all premium features unlocked, you can focus on improving your cooking skills and tasting the difference.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03193.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03189.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03190.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03195.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03197.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03186.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "9.18.0",
+      "versionDate": "2026-12-14T08:02:21.064+00:00",
+      "versionDescription": "Unlocked premium features. Sign in with Google to access all content. Includes creator pages, live shared folders, username generator, and shorter share links.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03203.ipa",
+      "size": 79804287,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "9.18.0",
+          "date": "2026-12-14T08:02:21.064+00:00",
+          "localizedDescription": "Unlocked premium features. Sign in with Google to access all content. Includes creator pages, live shared folders, username generator, and shorter share links.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03203.ipa",
+          "size": 79804287,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "CleanUp Now - Free Up Storage",
       "bundleIdentifier": "com.prettyboa.phonecleaner",
       "developerName": "Pretty Boa Media Ltd",
