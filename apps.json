@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "IPTV Player - Opus",
+      "bundleIdentifier": "com.handy.optus",
+      "developerName": "BIEL LLC",
+      "subtitle": "Premium IPTV player with unlocked features and enhanced playback",
+      "localizedDescription": "Opus IPTV Player turns your own IPTV playlist into a clean, fast TV experience on iPhone and iPad. Sign in with your Xtream Codes details or paste an M3U/M3U8 link, and Opus organizes everything into Live TV, Movies, and Series in seconds. This enhanced build unlocks all premium features, giving you full access to the complete IPTV experience without restrictions.\n\nEnjoy Live TV with current program info and a per-channel TV guide, custom EPG (XMLTV) URL support, and Movies and Series with seasons, episodes, cast, ratings, and trailers. The app includes Continue Watching, Favorites, Recently Added, and Popular rows, plus fast search across channels, movies, and series. Picture-in-Picture and background audio let you keep watching while multitasking, and you can select subtitles and audio tracks, adjust aspect ratio, and use the Next Episode button for uninterrupted binge sessions.\n\nManage multiple playlists in one app, protect playlists with a PIN lock, hide and reorder categories, and enjoy a dedicated iPad experience. This version also includes catch-up support for channels with archives, a redesigned player with larger, easier-to-press controls, and improved subtitle and audio connectivity. All premium features are activated, so you can explore everything Opus IPTV has to offer.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08304.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08308.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08307.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08309.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08305.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08306.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.0.3",
+      "versionDate": "2026-12-14T17:19:15.789+00:00",
+      "versionDescription": "Version 2.0.3 includes premium feature activation, catch-up support for channels with archives, a redesigned player with larger controls, and improved subtitle and audio connectivity.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08310.ipa",
+      "size": 87663554,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-14T17:19:15.789+00:00",
+          "localizedDescription": "Version 2.0.3 includes premium feature activation, catch-up support for channels with archives, a redesigned player with larger controls, and improved subtitle and audio connectivity.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08310.ipa",
+          "size": 87663554,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "WallPics - Live Wallpapers 4K",
       "bundleIdentifier": "com.kyragames.AestheticSadWallppapers",
       "developerName": "IgKnight Technologies Ltd",
@@ -31707,38 +31739,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01346.ipa",
           "size": 153595531,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Tripsy: Travel Planner",
-      "bundleIdentifier": "app.tripsy.ios",
-      "developerName": "Tripsy LLC",
-      "subtitle": "Unlocked premium travel planner with smart routes & offline access",
-      "localizedDescription": "Tripsy is a comprehensive travel planner that brings your flights, hotels, activities, reservations, and expenses together in one place. This enhanced build unlocks premium features, giving you full access to all planning tools without restrictions.\n\nPlan day-by-day itineraries with smart routes that show estimated travel times and distances between stops. Set arrival buffers for flights, build multi-stop routes with custom transportation choices, and keep everything synced across your devices. Share your trip plans with family and friends, receive flight alerts, save important documents, and create wishlists of places you want to visit.\n\nWith premium features unlocked, you can enjoy advanced itinerary organization, offline access to your plans, and a seamless travel planning experience from start to finish.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01360.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01356.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01359.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01358.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01361.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01357.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.10.14",
-      "versionDate": "2026-12-14T07:46:35.356+00:00",
-      "versionDescription": "Premium features unlocked. Includes improvements to Smart Import and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01373.ipa",
-      "size": 87426493,
-      "minOSVersion": "18",
-      "versions": [
-        {
-          "version": "3.10.14",
-          "date": "2026-12-14T07:46:35.356+00:00",
-          "localizedDescription": "Premium features unlocked. Includes improvements to Smart Import and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01373.ipa",
-          "size": 87426493,
-          "minOSVersion": "18"
         }
       ]
     }
