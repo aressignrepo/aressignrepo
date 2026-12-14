@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Guardian Hunter: Brawl RPG",
+      "bundleIdentifier": "com.troll.GuardianHunter",
+      "developerName": "TROLLGAMES LLC",
+      "subtitle": "Brawl RPG with damage, defense & speed multipliers",
+      "localizedDescription": "Guardian Hunter: Brawl RPG is a fast-paced action RPG where you build a team of Guardians, summon powerful allies, and battle through Bellia as a Warrior, Mage, or Archer. This enhanced build adds a built-in mod menu that lets you multiply your combat stats and remove skill cooldowns for a smoother, more powerful experience.\n\nThe mod menu includes damage, defense, attack speed, and movement speed multipliers, along with frozen mana and no skill cooldown. These options let you customize your power level while exploring dungeons, taking on bosses, and playing real-time co-op with friends.\n\nExplore the Astanian Temple, challenge the Endless Dungeon, and strengthen your equipment as you progress. Whether you want a relaxed playthrough or a faster grind, the included modifiers give you full control over the pace of battle.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05684.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05686.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05688.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05687.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05685.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05689.jpg"
+      ],
+      "category": "Games",
+      "version": "17.6.2",
+      "versionDate": "2026-12-14T08:48:44.896+00:00",
+      "versionDescription": "Version 17.6.2 includes the mod menu with damage, defense, attack speed, and movement speed multipliers, plus frozen mana and no skill cooldown.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05692.ipa",
+      "size": 65739792,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "17.6.2",
+          "date": "2026-12-14T08:48:44.896+00:00",
+          "localizedDescription": "Version 17.6.2 includes the mod menu with damage, defense, attack speed, and movement speed multipliers, plus frozen mana and no skill cooldown.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05692.ipa",
+          "size": 65739792,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "EGGRYPTO: Hatch! Own! Monster",
       "bundleIdentifier": "com.kyuzan.eggrypto",
       "developerName": "Kyuzan Inc.",
