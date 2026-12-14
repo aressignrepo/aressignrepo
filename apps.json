@@ -12,6 +12,102 @@
   },
   "apps": [
     {
+      "name": "NGL: ask me anything",
+      "bundleIdentifier": "fun.ask",
+      "developerName": "NGL Labs, LLC",
+      "subtitle": "Anonymous Q&A app with Pro features unlocked",
+      "localizedDescription": "NGL lets you share a link and receive anonymous answers and messages from friends directly to your story. This enhanced build unlocks the premium Pro features so you can enjoy the full experience without a subscription.\n\nWith Pro features unlocked, you get exclusive access to Pro games, hints about who sent each message, and early access to new features. Simply share your NGL link, let friends respond, and view all responses in the app. If the unlocked features do not appear immediately, close the app completely and reopen it to refresh your access.\n\nAll standard NGL functionality remains intact, including anonymous messaging and story integration, now with the added benefits of the Pro tier.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05124.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05125.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05127.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05128.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05129.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05126.jpg"
+      ],
+      "category": "Social",
+      "version": "6.2.114",
+      "versionDate": "2026-12-14T08:30:36.156+00:00",
+      "versionDescription": "Updated to version 6.2.114 with Pro features unlocked. If features do not appear, restart the app to activate them.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05142.ipa",
+      "size": 111941635,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "6.2.114",
+          "date": "2026-12-14T08:30:36.156+00:00",
+          "localizedDescription": "Updated to version 6.2.114 with Pro features unlocked. If features do not appear, restart the app to activate them.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05142.ipa",
+          "size": 111941635,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "YouTube Wolf",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Google",
+      "subtitle": "Ad-reduced YouTube with downloads, PiP & background play",
+      "localizedDescription": "YouTube Wolf is an enhanced version of the official YouTube app that brings powerful downloading, playback, and customization tools. Built on YouTube 21.43.5, this tweaked build adds a complete WolfTube download manager, ad reduction with automatic skipping of skippable ads, and a suite of playback controls designed for offline and background listening.\n\nDownload videos in multiple resolutions, save audio-only files for offline listening, and grab high-quality video thumbnails. A built-in download library lets you view title, quality, size, download date, and progress, then play, share, save, or delete files with ease. WolfTube buttons appear on regular videos, Shorts, and channel pages, and you can toggle each button's visibility independently. Copy video titles, descriptions, comments, channel names, IDs, links, and profile descriptions with a single tap, and download profile pictures at the highest available quality.\n\nEnjoy picture-in-picture playback outside the app, continue audio in the background after leaving YouTube, and resume downloaded videos or audio from your last position automatically. Control playback speed from 0.5x to 10x, skip forward or back 15 seconds, and manage downloaded media directly from the Lock Screen with channel name and artwork. Create custom playlists from downloaded audio, pin videos, audio, and playlists to the top of your library, undo playlist deletion within 10 seconds, and export or import a full backup of your WolfTube library including settings, videos, audio, playlists, and pinned items. Search inside your library and playlists, use sequential, repeat, and shuffle modes, and benefit from improved download compatibility with the latest iOS versions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05086.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05083.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05087.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05082.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05084.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05085.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "21.43.5",
+      "versionDate": "2026-12-14T08:30:12.848+00:00",
+      "versionDescription": "Version 21.43.5 introduces a full WolfTube download library with backup and restore, enhanced Lock Screen media controls, custom playlists from downloaded audio, and improved download compatibility with the latest iOS versions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05088.ipa",
+      "size": 154395297,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "21.43.5",
+          "date": "2026-12-14T08:30:12.848+00:00",
+          "localizedDescription": "Version 21.43.5 introduces a full WolfTube download library with backup and restore, enhanced Lock Screen media controls, custom playlists from downloaded audio, and improved download compatibility with the latest iOS versions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05088.ipa",
+          "size": 154395297,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "WhatsApp Business All",
+      "bundleIdentifier": "net.whatsapp.WhatsAppSMB",
+      "developerName": "WhatsApp Inc.",
+      "subtitle": "WhatsApp Business with Watusi, Stalky, ContactSync & OnlineNotify",
+      "localizedDescription": "WhatsApp Business All is an enhanced build of WhatsApp Business that bundles four powerful companion tools into a single app: Watusi, Stalky, ContactSync, and OnlineNotify. It keeps everything you expect from WhatsApp Business, including free messaging and calling, business profiles, labels, quick replies, and away messages, while adding deep customization and insight features on top.\n\nWatusi unlocks a wide range of privacy and personalization options, such as hiding your online status, blue ticks, typing indicators, and read receipts, along with custom themes, chat customizations, and more. Stalky lets you view and save statuses and media discreetly, while ContactSync helps you keep your contacts organized and up to date. OnlineNotify provides detailed online and last-seen activity tracking for your contacts, so you can stay informed about when they are active.\n\nSimply log in with any account to activate all the included features. This build is designed for users who want the full WhatsApp Business experience with extra control, privacy, and insight tools built in.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05097.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05101.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05098.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05096.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05100.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05099.jpg"
+      ],
+      "category": "Social",
+      "version": "26.40.10",
+      "versionDate": "2026-12-14T08:30:12.33+00:00",
+      "versionDescription": "Updated to WhatsApp Business version 26.40.10 with the integrated Watusi, Stalky, ContactSync, and OnlineNotify tools. Log in with any account to activate all included features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05102.ipa",
+      "size": 175122994,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "26.40.10",
+          "date": "2026-12-14T08:30:12.33+00:00",
+          "localizedDescription": "Updated to WhatsApp Business version 26.40.10 with the integrated Watusi, Stalky, ContactSync, and OnlineNotify tools. Log in with any account to activate all included features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05102.ipa",
+          "size": 175122994,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Nicegram: AI for Telegram X",
       "bundleIdentifier": "app.nicegram",
       "developerName": "Appvillis",
