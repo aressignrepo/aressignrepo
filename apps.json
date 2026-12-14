@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "High Sea Saga DX",
+      "bundleIdentifier": "org.nxnative.010077801a942000",
+      "developerName": "Kairosoft",
+      "subtitle": "Nintendo Switch adventure RPG ported for iPhone 16 and newer",
+      "localizedDescription": "High Sea Saga DX is a pirate-themed adventure RPG where you recruit a crew, explore uncharted islands, and battle rival pirates across the high seas. This build is a Nintendo Switch game ported to run on iPhone 16 and newer devices, requiring iOS 26 or later.\n\nSet sail on a grand voyage filled with treasure hunting, ship upgrades, and strategic crew management. Build your base, train your sailors, and take on challenging quests as you rise to become the most legendary pirate captain. The DX edition includes enhanced content and refinements over the original release.\n\nThis IPA is specifically packaged for modern iPhones and delivers the full Nintendo Switch experience on mobile, with no additional tweaks or modifications injected.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09086.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "2.43",
+      "versionDate": "2026-12-14T23:23:15.388+00:00",
+      "versionDescription": "Version 2.43 of High Sea Saga DX, packaged as a Nintendo Switch port for iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09087.ipa",
+      "size": 60604460,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2.43",
+          "date": "2026-12-14T23:23:15.388+00:00",
+          "localizedDescription": "Version 2.43 of High Sea Saga DX, packaged as a Nintendo Switch port for iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09087.ipa",
+          "size": 60604460,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Death or Treat",
       "bundleIdentifier": "org.nxnative.01002aa01b44e000",
       "developerName": "Nintendo Switch Port",
@@ -31254,38 +31280,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02552.ipa",
           "size": 19726658,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Plant Identifier: LeafSnap",
-      "bundleIdentifier": "com.identification.plant",
-      "developerName": "Appixi Interactive Limited",
-      "subtitle": "Identify plants instantly with unlocked premium features",
-      "localizedDescription": "LeafSnap is a powerful plant identification app that lets you instantly recognize plants, flowers, trees, mushrooms, insects, and weeds using advanced AI. Simply take a photo and get accurate results from a vast database of over 400,000 species.\n\nThis enhanced build unlocks all premium features, giving you full access to the complete plant database, disease diagnosis, care reminders, and plant journal without any restrictions. Enjoy an ad-free experience and all the tools you need to explore and care for the natural world around you.\n\nWith the premium features unlocked, you can identify 90% of all known plant and tree species, covering most species you will encounter in every country on Earth. Whether you are a gardener, hiker, or nature enthusiast, LeafSnap provides the comprehensive identification and care tools you need.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02509.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02506.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02504.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02507.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02505.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02508.jpg"
-      ],
-      "category": "Education",
-      "version": "2.85",
-      "versionDate": "2026-12-14T07:56:57.503+00:00",
-      "versionDescription": "This version unlocks all premium features for a complete plant identification experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02510.ipa",
-      "size": 77809435,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.85",
-          "date": "2026-12-14T07:56:57.503+00:00",
-          "localizedDescription": "This version unlocks all premium features for a complete plant identification experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02510.ipa",
-          "size": 77809435,
-          "minOSVersion": "15.0"
         }
       ]
     }
