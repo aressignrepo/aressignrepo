@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Evil Nun - Horror Escape",
+      "bundleIdentifier": "com.keplerians.thenun",
+      "developerName": "KEPLERIANS SL",
+      "subtitle": "God mode, invisible nun, speed boost & unlimited ammo",
+      "localizedDescription": "Evil Nun - Horror Escape is a first-person horror adventure where you are trapped inside Eagle's Junior High School and must escape before Sister Madeline carries out her evil plan. This enhanced build includes a powerful mod menu that makes survival far easier and lets you explore the school without constant fear.\n\nThe mod includes god mode so the nun, the crocodile, and fire can never kill you, and the nun can no longer see you. You also get double movement speed, unlimited mask energy, unlimited bubblegum gun ammo, and unlimited Boots of Haste. Dream Mode is always ready, and ads are removed at all times except when the game first starts.\n\nWith these tweaks you can freely solve puzzles, uncover hidden passages, and experience all ten stories inside the school at your own pace. Whether you want to explore without being caught or simply enjoy the horror atmosphere without the pressure, this version gives you the freedom to play your way.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07516.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07515.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07513.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07514.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07517.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07518.jpg"
+      ],
+      "category": "Games",
+      "version": "2.0.9598",
+      "versionDate": "2026-12-14T09:26:49.173+00:00",
+      "versionDescription": "Updated to version 2.0.9598 with the full mod menu: god mode, invisible nun, 2x speed, unlimited mask energy, unlimited bubblegum ammo, unlimited Boots of Haste, always-ready Dream Mode, and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07525.ipa",
+      "size": 405857659,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.0.9598",
+          "date": "2026-12-14T09:26:49.173+00:00",
+          "localizedDescription": "Updated to version 2.0.9598 with the full mod menu: god mode, invisible nun, 2x speed, unlimited mask energy, unlimited bubblegum ammo, unlimited Boots of Haste, always-ready Dream Mode, and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07525.ipa",
+          "size": 405857659,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Undercover: Word Party Game",
       "bundleIdentifier": "com.jojoyanyanproduction.CatchTheUndercover",
       "developerName": "Nahnu FZC",
@@ -31700,38 +31732,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00692.ipa",
           "size": 62836248,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Kalak",
-      "bundleIdentifier": "gg.kalak",
-      "developerName": "Sadu Studios",
-      "subtitle": "Super subscription unlocked for unlimited quiz fun",
-      "localizedDescription": "Kalak is the perfect app for challenge lovers! Test your knowledge in geography, literature, history, science, and general information across many fun categories. Create your own game with family and friends, add them to your game for a challenge, and enjoy an exciting educational experience. This enhanced build unlocks the Super subscription, giving you full access to all premium features without restrictions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00659.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00662.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00660.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00664.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00663.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00661.jpg"
-      ],
-      "category": "Games",
-      "version": "2.2.0",
-      "versionDate": "2026-12-14T07:39:32.707+00:00",
-      "versionDescription": "Super subscription unlocked. Includes the new Diwaniya mode, an evolution of the previous TV mode with new features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00666.ipa",
-      "size": 48335426,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "2.2.0",
-          "date": "2026-12-14T07:39:32.707+00:00",
-          "localizedDescription": "Super subscription unlocked. Includes the new Diwaniya mode, an evolution of the previous TV mode with new features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00666.ipa",
-          "size": 48335426,
-          "minOSVersion": "16.4"
         }
       ]
     }
