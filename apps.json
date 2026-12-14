@@ -12,6 +12,68 @@
   },
   "apps": [
     {
+      "name": "Find Air - My Device Tracker",
+      "bundleIdentifier": "co.airapps.finderbot",
+      "developerName": "Air Apps Systems",
+      "subtitle": "Find Bluetooth devices with premium features unlocked",
+      "localizedDescription": "Find Air helps you locate lost Bluetooth devices such as AirPods, earbuds, headphones, smartwatches, and more using a precise Bluetooth scanner. This enhanced build unlocks premium features, giving you full access to all tracking capabilities without restrictions.\n\nWith the premium features unlocked, you can track all your Bluetooth devices from a single app, find Apple devices like AirPods, iPhone, iPad, and Apple Watch, and enjoy a simple, intuitive interface. The app is optimized for iOS 27 and includes new theme customization options.\n\nThis version also includes bug fixes for a smoother and more stable experience, ensuring you can quickly locate your devices with precision.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02284.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02285.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02286.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02287.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2026.11.11",
+      "versionDate": "2026-12-14T07:55:25.007+00:00",
+      "versionDescription": "Premium features unlocked. Built for iOS 27 with theme customization and bug fixes for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02300.ipa",
+      "size": 59274662,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "2026.11.11",
+          "date": "2026-12-14T07:55:25.007+00:00",
+          "localizedDescription": "Premium features unlocked. Built for iOS 27 with theme customization and bug fixes for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02300.ipa",
+          "size": 59274662,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
+      "name": "Endel: Focus & Sleep Sounds",
+      "bundleIdentifier": "com.endel.endel",
+      "developerName": "Endel",
+      "subtitle": "Unlocked premium AI soundscapes for focus, sleep & relaxation",
+      "localizedDescription": "Endel creates AI-powered soundscapes designed to support focus, relaxation, and sleep. Backed by science and enjoyed by millions worldwide, Endel uses patented core AI technology to generate personalized sound environments based on your location, environment, and heart rate.\n\nThis enhanced build unlocks all premium features, giving you full access to every soundscape without restrictions. Enjoy Focus, Sleep, Relax, and Move modes with all customization options and personalized sound generation enabled.\n\nExperience the complete Endel library with no limitations, allowing you to reconnect with your circadian rhythm and optimize your daily routine through the power of sound.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02242.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02244.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02243.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02247.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02245.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02246.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "4.49.343",
+      "versionDate": "2026-12-14T07:55:23.474+00:00",
+      "versionDescription": "Unlocked all premium features for full access to AI-powered soundscapes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02249.ipa",
+      "size": 174994362,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "4.49.343",
+          "date": "2026-12-14T07:55:23.474+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to AI-powered soundscapes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02249.ipa",
+          "size": 174994362,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Wallpapers 27: 4K for iPhone",
       "bundleIdentifier": "com.Bundulas.Vilius.wallpaper.ios.project.Wallpaper",
       "developerName": "Vilius Bundulas",
