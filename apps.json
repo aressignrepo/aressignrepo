@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Safety Photo+Video Vault",
+      "bundleIdentifier": "com.eightythree.SafetyPhotoFree",
+      "developerName": "Sixbytes PLT",
+      "subtitle": "Private photo & video vault with premium features unlocked",
+      "localizedDescription": "Safety Photo+Video Vault keeps your private photos and videos separate from your everyday photo library. This enhanced build unlocks premium features so you can hide, lock, and organize personal media without restrictions.\n\nProtect your vault with Face ID, Touch ID, PIN, combination lock, or pattern lock. Create private albums with separate passwords, use a decoy vault for extra privacy, and capture photos and videos directly inside the app. All premium capabilities are unlocked in this version.\n\nEnjoy a fully featured private vault experience with no limitations, including automatic locking, private album protection, and secure media management.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01044.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01039.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01040.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01043.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01041.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01042.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "7.19.0",
+      "versionDate": "2026-12-14T07:44:17.424+00:00",
+      "versionDescription": "Premium features unlocked for full access to private vault capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01046.ipa",
+      "size": 75883679,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.19.0",
+          "date": "2026-12-14T07:44:17.424+00:00",
+          "localizedDescription": "Premium features unlocked for full access to private vault capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01046.ipa",
+          "size": 75883679,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Plant Identifier - Plants Air",
+      "bundleIdentifier": "co.airapps.plants",
+      "developerName": "Air Apps Systems",
+      "subtitle": "Unlocked premium plant identification and care features",
+      "localizedDescription": "Plants Air is your pocket botanist for instantly identifying plants, flowers, trees, and succulents using just your camera or a photo. This enhanced build unlocks premium features so you can explore the plant kingdom without limitations.\n\nWith the premium features opened, you get full access to detailed plant information, care guides, and advanced identification tools. Enjoy a smoother, ad-free experience while discovering flora around you, whether in your garden, on a hike, or at a local park.\n\nBuilt for iOS 27 with new customizable themes and improved stability, this version ensures a beautiful and reliable plant identification experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01096.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01095.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01100.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01098.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01097.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01099.jpg"
+      ],
+      "category": "Education",
+      "version": "2026.11.6",
+      "versionDate": "2026-12-14T07:44:08.607+00:00",
+      "versionDescription": "Premium features unlocked. Includes iOS 27 optimization, new themes, and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01102.ipa",
+      "size": 54457534,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "2026.11.6",
+          "date": "2026-12-14T07:44:08.607+00:00",
+          "localizedDescription": "Premium features unlocked. Includes iOS 27 optimization, new themes, and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01102.ipa",
+          "size": 54457534,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "QR Code Reader, Barcode Scanner",
       "bundleIdentifier": "com.internet-rocks.codescanner",
       "developerName": "Air Apps Systems",
