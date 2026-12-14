@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Documents - File Manager",
+      "bundleIdentifier": "com.readdle.ReaddleDocsIPad",
+      "developerName": "Readdle Technologies Limited",
+      "subtitle": "Full-featured file manager with all premium features unlocked",
+      "localizedDescription": "Documents by Readdle is your file manager, document viewer, PDF editor, and archive extractor for iPhone and iPad. This enhanced build unlocks all premium features, allowing you to sign in with any account and access the complete set of tools without restrictions.\n\nBrowse and organize your files, extract ZIP and RAR archives, edit and sign PDFs, and convert or compress anything — all from one app. With the premium features fully unlocked, you can enjoy advanced PDF editing, cloud integration, and file management capabilities without any limitations.\n\nImport files from your computer, download files directly from the web browser, or work with iCloud, Dropbox, Google Drive, and other cloud drives without downloading them. Create new ZIP archives to compress and share multiple files at once, and compress large files and folders to save storage space.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02123.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02124.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02128.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02125.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02126.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02127.jpg"
+      ],
+      "category": "Productivity",
+      "version": "8.23.2",
+      "versionDate": "2026-12-14T07:55:44.617+00:00",
+      "versionDescription": "All premium features unlocked. Sign in with any account to access the full feature set.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02130.ipa",
+      "size": 327421894,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "8.23.2",
+          "date": "2026-12-14T07:55:44.617+00:00",
+          "localizedDescription": "All premium features unlocked. Sign in with any account to access the full feature set.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02130.ipa",
+          "size": 327421894,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Carly — OBD2 car scanner",
       "bundleIdentifier": "com.iViNi.BMWhatLite2",
       "developerName": "Carly Solutions GmbH Co KG",
