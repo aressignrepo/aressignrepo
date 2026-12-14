@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Shapy: Personal Fitness App",
+      "bundleIdentifier": "com.blake.femalefitness",
+      "developerName": "VGFIT LLC",
+      "subtitle": "Unlocked premium fitness app with personalized workouts and meal plans",
+      "localizedDescription": "Shapy is your ultimate personal fitness companion, available anytime and anywhere—at the gym, office, home, or outdoors. This enhanced build unlocks all premium features, giving you full access to personalized workout programs and customized meal plans designed for weight loss, fat burning, or maintaining a healthy lifestyle.\n\nWith premium features unlocked, you can enjoy diverse workout programs of varying length and intensity, tailored meal plans based on your dietary preferences, and hundreds of recipes with regular additions. The app adapts to your unique needs, acting as a personal trainer that guides you toward your fitness goals.\n\nJoin thousands of satisfied users who have rated Shapy 5 stars. Experience the full potential of the app with all premium capabilities available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04163.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04168.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04167.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04164.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04166.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04165.jpg"
+      ],
+      "category": "Utilities",
+      "version": "10.5.0",
+      "versionDate": "2026-12-14T08:11:49.568+00:00",
+      "versionDescription": "This version unlocks all premium features for a complete fitness experience. Enjoy personalized workouts, meal plans, and recipes without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04169.ipa",
+      "size": 38603534,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "10.5.0",
+          "date": "2026-12-14T08:11:49.568+00:00",
+          "localizedDescription": "This version unlocks all premium features for a complete fitness experience. Enjoy personalized workouts, meal plans, and recipes without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04169.ipa",
+          "size": 38603534,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Fitness & Bodybuilding Pro",
       "bundleIdentifier": "com.vgfit.fitnessvip",
       "developerName": "VGFIT LLC",
