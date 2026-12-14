@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "TDS - Tower Destiny Survive",
+      "bundleIdentifier": "com.playstrom.hero.tower",
+      "developerName": "SayGames LTD",
+      "subtitle": "Tower defense with mod menu, unlimited gold & one-hit kills",
+      "localizedDescription": "TDS - Tower Destiny Survive is a tower defense game where you build and upgrade your fortress to hold off endless waves of zombies. This enhanced build includes a built-in mod menu, accessible from a button below the settings button, that unlocks a range of powerful cheats to make every run easier.\n\nThe mod menu lets you activate unlimited gold, gems, resources, and blueprints so you can construct and upgrade without limits. You can also enable no boss damage, which only activates during boss fights, and no enemy damage to keep your tower safe. For quick clears, the one-hit kill option lets you take down any enemy instantly.\n\nAll features are toggled directly from the in-game mod menu, giving you full control over your survival strategy.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06912.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06911.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06910.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06913.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06909.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06908.jpg"
+      ],
+      "category": "Games",
+      "version": "1.20.0",
+      "versionDate": "2026-12-14T09:11:19.285+00:00",
+      "versionDescription": "Version 1.20.0 includes the mod menu with unlimited gold, gems, resources, blueprints, no boss damage, no enemy damage, and one-hit kill.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06914.ipa",
+      "size": 196545371,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.20.0",
+          "date": "2026-12-14T09:11:19.285+00:00",
+          "localizedDescription": "Version 1.20.0 includes the mod menu with unlimited gold, gems, resources, blueprints, no boss damage, no enemy damage, and one-hit kill.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06914.ipa",
+          "size": 196545371,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "They Are Coming!",
       "bundleIdentifier": "com.luna.theyarecoming",
       "developerName": "Rollic Games",
