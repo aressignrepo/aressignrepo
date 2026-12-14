@@ -12,6 +12,67 @@
   },
   "apps": [
     {
+      "name": "Messenger Flow",
+      "bundleIdentifier": "com.facebook.Messenger",
+      "developerName": "Meta Platforms, Inc.",
+      "subtitle": "Ad-free Messenger with hidden read receipts, story downloads & more",
+      "localizedDescription": "Messenger Flow is an enhanced build of the Messenger app that adds a wide set of privacy and customization tweaks on top of the standard chat and calling experience. This version removes ads and unwanted interface clutter while giving you control over how you appear to others.\n\nWith Flow, you can read messages without triggering read receipts, view stories anonymously, and replay stories as many times as you like. The tweak also adds a built-in story downloader, removes the Stories banner and the People You May Know section, and lets you hide the Stories and Friends tabs entirely. The AI circle is removed, and a confirmation prompt is shown before any call is placed to prevent accidental dialing. The typing indicator can also be disabled for extra privacy.\n\nAll the core Messenger features remain intact, including chats, calls, high-definition photo sharing, and shared albums, so you can stay connected while enjoying a cleaner, more private experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05159.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05161.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05163.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05160.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05162.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05164.jpg"
+      ],
+      "category": "Social",
+      "version": "566.0.0",
+      "versionDate": "2026-12-14T08:30:53.427+00:00",
+      "versionDescription": "Updated to Messenger version 566.0.0 with the Flow tweak, including ad removal, hidden read receipts, anonymous story viewing, story downloads, and interface cleanup options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05171.ipa",
+      "size": 104663273,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "566.0.0",
+          "date": "2026-12-14T08:30:53.427+00:00",
+          "localizedDescription": "Updated to Messenger version 566.0.0 with the Flow tweak, including ad removal, hidden read receipts, anonymous story viewing, story downloads, and interface cleanup options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05171.ipa",
+          "size": 104663273,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "YouTune Music",
+      "bundleIdentifier": "com.lastdevelop.youtunemusic",
+      "developerName": "Last, Inc.",
+      "subtitle": "Ad-free music streaming with 100M+ songs and offline playback",
+      "localizedDescription": "YouTune Music is a full-featured music player that gives you unlimited access to over 100 million songs along with all the essential listening tools. This enhanced build removes all advertisements, so you can enjoy uninterrupted playback from the moment you press play.\n\nInside, you get a complete suite of listening features: a built-in equalizer, background continuous playback, Picture in Picture, offline playback, sleep timer, section (AB) repeat, shuffle and repeat modes, unlimited favorites and playlists, lock screen controls, external display and keyboard support, AirPlay, CarPlay, Shazam song recognition, and music news. The app is also designed for super energy saving and maximum battery life.\n\nWhether you are streaming online or listening offline, this ad-free version keeps the focus on the music with no interruptions and no sponsored content.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05203.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05205.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05204.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "0.8.41",
+      "versionDate": "2026-12-14T08:30:51.31+00:00",
+      "versionDescription": "This version delivers the full YouTune Music experience with all advertisements removed, plus the latest playback and compatibility improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05206.ipa",
+      "size": 10675133,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.8.41",
+          "date": "2026-12-14T08:30:51.31+00:00",
+          "localizedDescription": "This version delivers the full YouTune Music experience with all advertisements removed, plus the latest playback and compatibility improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05206.ipa",
+          "size": 10675133,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "YouTube Sy",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Google",
