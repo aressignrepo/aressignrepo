@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Unpacking+",
+      "bundleIdentifier": "com.humblebundle.unpackingplus",
+      "developerName": "Humble Bundle",
+      "subtitle": "Zen puzzle game about unpacking and arranging a home",
+      "localizedDescription": "Unpacking+ is the award-winning zen puzzle game about the familiar experience of pulling possessions out of boxes and fitting them into a new home. Part block-fitting puzzle and part home decoration, you create a satisfying living space while learning clues about the life you're unpacking. This build is the complete Apple Arcade edition, ready to play without any additional unlocks.\n\nOver the course of eight house moves, you experience a sense of intimacy with a character you never see and a story you're never told. There are no timers, meters, or scores, so you can play at your own pace. Explore domestic environments with all their nooks and crannies as you stack plates, hang towels, and arrange bookshelves, discovering a character's story through the items they keep.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04796.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04797.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04798.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04800.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04799.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04801.jpg"
+      ],
+      "category": "Games",
+      "version": "1.2",
+      "versionDate": "2026-12-14T08:22:08.984+00:00",
+      "versionDescription": "Version 1.2 includes the full Unpacking+ experience with all house moves and items available.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04802.ipa",
+      "size": 340245216,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-14T08:22:08.984+00:00",
+          "localizedDescription": "Version 1.2 includes the full Unpacking+ experience with all house moves and items available.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04802.ipa",
+          "size": 340245216,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Final Fantasy IV (3D Remake)+",
       "bundleIdentifier": "com.square-enix.FinalFantasy4Arcade",
       "developerName": "SQUARE ENIX",
