@@ -12,6 +12,58 @@
   },
   "apps": [
     {
+      "name": "Kashkha Video",
+      "bundleIdentifier": "app.kashkha.video",
+      "developerName": "Kashkha Video",
+      "subtitle": "AI photo editor with cleanup, privacy tools & smart effects",
+      "localizedDescription": "Kashkha Video is a powerful photo editing app that brings professional cleanup, privacy protection, and AI-powered tools to your iPhone. This enhanced build unlocks the full set of editing capabilities so you can remove watermarks, device data, timestamps, and AI tags while keeping the original quality and size. A built-in security scan detects any hidden files or malicious code inside images, and smart privacy features let you blur faces, license plates, and text, detect sensitive information, and verify image authenticity.\n\nWith advanced AI tools, you can remove backgrounds, use the magic eraser, enhance image quality, and expand photos seamlessly. Fine-tune lighting and colors with 13 filters, crop and resize with shape cropping, and apply face beautification. The design suite includes text with all fonts, stickers, drawing, picture-in-picture, frames, and the ability to add your own logo to photos.\n\nCreate collages, generate images from text, and free up storage by removing duplicates, large videos, screenshots, and blurry shots. Everything is processed on your device, and nothing is uploaded, ensuring complete privacy.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01954.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "5.5",
+      "versionDate": "2026-12-14T07:51:52.677+00:00",
+      "versionDescription": "This version includes the full set of cleanup, privacy, AI, and design tools with on-device processing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01956.ipa",
+      "size": 9027385,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "5.5",
+          "date": "2026-12-14T07:51:52.677+00:00",
+          "localizedDescription": "This version includes the full set of cleanup, privacy, AI, and design tools with on-device processing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01956.ipa",
+          "size": 9027385,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Kashkha Photos",
+      "bundleIdentifier": "app.kashkha.photos",
+      "developerName": "Kashkha",
+      "subtitle": "AI photo editor with privacy tools, filters & design",
+      "localizedDescription": "Kashkha Photos is a powerful photo editing and privacy app that runs entirely on your device. This enhanced build includes advanced AI tools, security scanning, and smart editing features without uploading your images anywhere. Clean your photos by removing location data, device info, timestamps, and AI tags while keeping the same quality and size. Detect hidden files or injected code with the security scanner, and protect your privacy with smart face, license plate, and text blurring, sensitive info detection, and image authenticity checks. Use AI to remove backgrounds, erase objects, enhance quality, and expand images. Adjust lighting and colors, apply 13 filters, crop, resize, shape crop, and beautify faces. Design with text in all fonts, stickers, drawing, picture-in-picture, frames, and add your logo. Create collages, generate images from text, and free up storage by removing duplicates, large videos, screenshots, and blurry shots. Everything is processed on your iPhone or iPad, and nothing is uploaded. Requires iOS 15 or later; some AI tools require a newer iOS version and appear automatically if your device supports them.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01955.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.5",
+      "versionDate": "2026-12-14T07:51:52.454+00:00",
+      "versionDescription": "This version includes the full set of privacy, AI, and design tools with on-device processing. No data is uploaded, and all features are available on supported devices.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01957.ipa",
+      "size": 21954363,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.5",
+          "date": "2026-12-14T07:51:52.454+00:00",
+          "localizedDescription": "This version includes the full set of privacy, AI, and design tools with on-device processing. No data is uploaded, and all features are available on supported devices.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01957.ipa",
+          "size": 21954363,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Notability: AI Notes & Study",
       "bundleIdentifier": "com.gingerlabs.Notability",
       "developerName": "Ginger Labs",
