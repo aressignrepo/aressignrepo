@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Joker Sport",
+      "bundleIdentifier": "jokersport.app",
+      "developerName": "Joker Sport",
+      "subtitle": "Ad-free sports streaming with encrypted channels",
+      "localizedDescription": "Joker Sport is a sports streaming app that lets you watch live sports channels on your iPhone or iPad. This enhanced build removes all advertisements for a cleaner, uninterrupted viewing experience.\n\nEnjoy access to encrypted sports channels without the distraction of pop-ups, banners, or video ads. The ad-free modification ensures smoother playback and faster navigation throughout the app, so you can focus on the game.\n\nThis version is designed for sports fans who want reliable, ad-free access to premium sports content on iOS 13.0 and later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08824.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.1.39",
+      "versionDate": "2026-12-14T21:10:33.834+00:00",
+      "versionDescription": "Version 1.1.39 includes ad-free modifications for watching encrypted sports channels without interruptions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08825.ipa",
+      "size": 35697429,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.1.39",
+          "date": "2026-12-14T21:10:33.834+00:00",
+          "localizedDescription": "Version 1.1.39 includes ad-free modifications for watching encrypted sports channels without interruptions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08825.ipa",
+          "size": 35697429,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Acrobat Reader: PDF Editor",
       "bundleIdentifier": "com.adobe.Adobe-Reader",
       "developerName": "Adobe Inc.",
@@ -31482,38 +31508,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01999.ipa",
           "size": 132501265,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "ORG 24: Your Music",
-      "bundleIdentifier": "com.sofeh.ios.musicstudio",
-      "developerName": "Koosha Torkzade",
-      "subtitle": "Unlocked premium music studio with global instruments",
-      "localizedDescription": "ORG 24 turns your iPhone or iPad into a full music production studio and live keyboard workstation. This enhanced build unlocks premium features so you can access thousands of global and local instruments and rhythms without a subscription. If the premium features do not activate immediately, simply close the app and reopen it to apply the unlock.\n\nExplore over 1,000 multi-sampled sounds including pianos, guitars, oud, synths, and strings, all controlled by effects and smart scripts. Enjoy dynamic drum kits, multi-section rhythms, and chord progressions across Arabic, Turkish, Persian, Rock, Pop, Jazz, and more. The low-latency engine provides instant audio feedback for live performance and studio sessions.\n\nRecord like a pro with the multi-track studio, overdubbing, effects, and MP3 export. Quarter-tone tuning supports maqams, oriental scales, and microtonal music across two octaves. MIDI and QWERTY keyboard support lets you connect and customize your workflow.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02076.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02080.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02078.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02077.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02079.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02081.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "2026.12.06",
-      "versionDate": "2026-12-14T07:53:15.647+00:00",
-      "versionDescription": "Premium features unlocked. If subscription is not active, restart the app to apply.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02087.ipa",
-      "size": 72965161,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2026.12.06",
-          "date": "2026-12-14T07:53:15.647+00:00",
-          "localizedDescription": "Premium features unlocked. If subscription is not active, restart the app to apply.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02087.ipa",
-          "size": 72965161,
-          "minOSVersion": "15.0"
         }
       ]
     }
