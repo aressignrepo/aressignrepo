@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Readle: Learn Languages Daily",
+      "bundleIdentifier": "com.langster.languages",
+      "developerName": "A-Type Technologies",
+      "subtitle": "Unlocked premium language learning with daily stories",
+      "localizedDescription": "Readle helps you learn Spanish, French, German, and more through real-world stories instead of boring textbooks. This enhanced build unlocks premium features so you can access all lessons, stories, and learning tools without restrictions.\n\nWith the premium features unlocked, you can enjoy the full library of over 2,000 CEFR-graded news stories, interactive flashcards, quizzes, and vocabulary training. Practice reading, listening, and testing in one place, and track your progress with detailed analytics.\n\nIf the unlocked features do not activate immediately, simply close the app and reopen it to apply the changes.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02173.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02172.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02176.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02174.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02177.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02175.jpg"
+      ],
+      "category": "Education",
+      "version": "3.9.5",
+      "versionDate": "2026-12-14T07:53:43.092+00:00",
+      "versionDescription": "Premium features unlocked. If features do not activate, close and reopen the app.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02179.ipa",
+      "size": 29279027,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.9.5",
+          "date": "2026-12-14T07:53:43.092+00:00",
+          "localizedDescription": "Premium features unlocked. If features do not activate, close and reopen the app.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02179.ipa",
+          "size": 29279027,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "IQ Booster: Brain Games & Test",
       "bundleIdentifier": "hubx.iq.booster",
       "developerName": "HUBX",
