@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Merge PDF - Combine PDF",
+      "bundleIdentifier": "com.tr.merge.joinpdf.app",
+      "developerName": "Talha Rehman",
+      "subtitle": "Merge, split, compress & convert PDFs with all premium features unlocked.",
+      "localizedDescription": "Merge PDF - Combine PDF is a complete PDF toolkit that lets you merge, split, compress, convert, and rearrange PDF documents with ease. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions or in-app purchases.\n\nWith the premium features unlocked, you can combine multiple PDFs into one file, extract specific pages, reorder pages, compress large files, and convert PDFs to other formats. The app includes a clean interface with light and dark modes, secure file handling, and fast processing for students, professionals, and everyday users.\n\nThis version removes all limitations, so you can manage your PDFs efficiently without interruptions. Enjoy the complete PDF management experience with no ads and no paywalls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02220.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02217.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02218.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02219.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02216.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02215.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.5.1",
+      "versionDate": "2026-12-14T07:54:02.048+00:00",
+      "versionDescription": "Premium features unlocked. Bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02221.ipa",
+      "size": 14524964,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-14T07:54:02.048+00:00",
+          "localizedDescription": "Premium features unlocked. Bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02221.ipa",
+          "size": 14524964,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Weather on the Way",
       "bundleIdentifier": "ideastudio.Weather-on-the-Way",
       "developerName": "Piotr Knapczyk",
