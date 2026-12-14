@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Outplayer",
+      "bundleIdentifier": "com.stps.outplayer",
+      "developerName": "Stephen Salerno",
+      "subtitle": "Unlocked premium video player with 4K HDR and spatial audio",
+      "localizedDescription": "Outplayer is a fast, seamless video player for iOS built around speed and simplicity. This enhanced build unlocks the premium Outplayer Advanced features, giving you full access to all advanced capabilities without any purchase. Simply tap Buy and then Cancel to activate the unlocked features.\n\nEnjoy 4K HDR playback with instant real-time seeking, spatial audio with head tracking, and immersive surround sound. Picture in Picture works seamlessly for all videos, and you get fluid gestures, responsive controls, customizable subtitle styling, dual language support, and quick navigation for chapters and playlists.\n\nOutplayer integrates with the Files app to support SMB and external hard drives, and plays any video format worry-free, including MKV, MP4, and more. There are no playback restrictions and no ads.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01309.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01312.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01310.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01311.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2026.14",
+      "versionDate": "2026-12-14T07:45:39.276+00:00",
+      "versionDescription": "Unlocked premium features are now available in this build. Tap Buy and then Cancel to activate Outplayer Advanced.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01313.ipa",
+      "size": 22772187,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2026.14",
+          "date": "2026-12-14T07:45:39.276+00:00",
+          "localizedDescription": "Unlocked premium features are now available in this build. Tap Buy and then Cancel to activate Outplayer Advanced.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01313.ipa",
+          "size": 22772187,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Noteshelf 3: AI Note Taking",
       "bundleIdentifier": "com.fluidtouch.noteshelf3",
       "developerName": "Fluid Touch Pte. Ltd.",
