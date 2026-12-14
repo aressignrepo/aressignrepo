@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Aşk VIP - Turkish Series",
+      "bundleIdentifier": "com.iliasslamine.matrixofmeanings",
+      "developerName": "ILIASS LAMINE",
+      "subtitle": "Turkish drama guide with AI assistant and VIP unlocked",
+      "localizedDescription": "Aşk VIP is your comprehensive guide to Turkish drama, offering a vast, constantly updated database of hundreds of Turkish series with translated and dubbed content. This enhanced build unlocks the VIP features, giving you full access to the AI assistant and an ad-free browsing experience.\n\nThe app lets you browse and explore the latest exclusive series, learn their stories and genres as soon as they are released, and add favorites to your personal list for easy tracking. The smart AI assistant helps you discover the perfect show based on your mood or preferred genre. Enjoy a modern dark mode interface designed for comfortable viewing, with daily automatic updates that keep you informed about new series.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08552.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08556.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08555.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08553.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08554.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.4.0",
+      "versionDate": "2026-12-14T19:42:17.443+00:00",
+      "versionDescription": "This version includes unlocked VIP features, an ad-free experience, and full access to the AI assistant, along with a new splash screen and interface improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08557.ipa",
+      "size": 16660056,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-14T19:42:17.443+00:00",
+          "localizedDescription": "This version includes unlocked VIP features, an ad-free experience, and full access to the AI assistant, along with a new splash screen and interface improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08557.ipa",
+          "size": 16660056,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Castle Busters",
       "bundleIdentifier": "com.epicoro.castleclashers",
       "developerName": "Voodoo",
@@ -31681,38 +31712,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01687.ipa",
           "size": 44479230,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Aloha Browser – Private VPN",
-      "bundleIdentifier": "com.alohabrowser.alohabrowser",
-      "developerName": "Aloha Mobile",
-      "subtitle": "Unlocked premium features for secure, ad-free private browsing",
-      "localizedDescription": "Aloha Browser gives you everything you need to browse privately, block ads and trackers, and download files — all in one app. This enhanced build unlocks premium features, so you can sign in with any account and enjoy the full Aloha experience without restrictions.\n\nWith the built-in free VPN, you can protect your connection on any network using 80+ server locations worldwide, secured with 256-bit AES encryption and DNS leak protection. Ads are removed automatically before they load, making every page faster, cleaner, and distraction-free.\n\nThis version includes all premium capabilities unlocked, giving you unrestricted access to private browsing, ad blocking, and secure VPN features without any additional purchases.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01599.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01597.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01600.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01602.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01601.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01598.jpg"
-      ],
-      "category": "Utilities",
-      "version": "8.14.1",
-      "versionDate": "2026-12-14T07:49:01.254+00:00",
-      "versionDescription": "Premium features are now unlocked in this build. Sign in with any account to access the full Aloha Browser experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01604.ipa",
-      "size": 154394052,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "8.14.1",
-          "date": "2026-12-14T07:49:01.254+00:00",
-          "localizedDescription": "Premium features are now unlocked in this build. Sign in with any account to access the full Aloha Browser experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01604.ipa",
-          "size": 154394052,
-          "minOSVersion": "16.0"
         }
       ]
     }
