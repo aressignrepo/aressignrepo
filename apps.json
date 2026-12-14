@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "iDEB SPORTS",
+      "bundleIdentifier": "com.Ahmed-aldeab.Sport1",
+      "developerName": "Ahmed Aldeab",
+      "subtitle": "Watch encrypted sports channels and movies live",
+      "localizedDescription": "iDEB SPORTS is a streaming app for following encrypted sports channels and watching movies. This build provides direct access to live sports broadcasts and a movie library in a simple interface.\n\nUse iDEB SPORTS to browse available sports channels and movies, then start playback with a single tap. The app is designed for smooth viewing on iPhone and iPad and requires iOS 16.6 or later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09042.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.2",
+      "versionDate": "2026-12-14T22:22:38.906+00:00",
+      "versionDescription": "Version 1.2 includes access to encrypted sports channels and movies with general playback and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09043.ipa",
+      "size": 56813157,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-14T22:22:38.906+00:00",
+          "localizedDescription": "Version 1.2 includes access to encrypted sports channels and movies with general playback and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09043.ipa",
+          "size": 56813157,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Ostora Live",
       "bundleIdentifier": "com.ostora.livescore",
       "developerName": "Vinka Zagorec",
@@ -31316,38 +31342,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02489.ipa",
           "size": 20719297,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Speedometer: Speed Tracker & GPS",
-      "bundleIdentifier": "com.pbstudios.speedometer",
-      "developerName": "PB Studios OU",
-      "subtitle": "Unlocked premium speed tracking, GPS and HUD features",
-      "localizedDescription": "Speedometer: Speed Tracker & GPS turns your iPhone into a powerful driving companion with real-time GPS speed tracking, trip logging, and advanced HUD. This enhanced build unlocks all premium features so you can measure speed, distance, and performance like a pro without restrictions.\n\nEnjoy the full Drag Meter for 0-100 km/h, 60 ft, and 1/4 mile stats, CarPlay support for speed and trip data on your car display, and precise MPH and KMH measurements. All locked capabilities are now open for every ride, whether in a car, on a bike, or on two wheels.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02414.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02413.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02415.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02416.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02417.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02418.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.2.1",
-      "versionDate": "2026-12-14T07:56:07.767+00:00",
-      "versionDescription": "Unlocked all premium features for unlimited speed tracking and performance measurement.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02419.ipa",
-      "size": 45052176,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.2.1",
-          "date": "2026-12-14T07:56:07.767+00:00",
-          "localizedDescription": "Unlocked all premium features for unlimited speed tracking and performance measurement.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02419.ipa",
-          "size": 45052176,
-          "minOSVersion": "17.0"
         }
       ]
     }
