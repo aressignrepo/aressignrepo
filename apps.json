@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "My Berry: Meal Planner",
+      "bundleIdentifier": "com.vaste.foodtracker",
+      "developerName": "VASTE COMPANY LLC",
+      "subtitle": "Unlocked premium meal planning, instant food scanning & smart grocery lists",
+      "localizedDescription": "My Berry is a smart meal planner that builds your weekly menu around your budget, tastes, and favorite foods. This enhanced build unlocks premium features so you can access the full experience without restrictions. Simply tap Restore Purchases to activate all paid capabilities instantly.\n\nWith the unlocked version, you get instant food scanning: take a photo of any meal to identify nutrients and aging factors in seconds. Enjoy personalized weekly meal plans, ready-to-cook recipes, and automatic grocery lists that compare prices across supermarkets to help you save money.\n\nNo complicated planning or endless scrolling. My Berry acts as your personal assistant, turning your preferences into a complete week of meals figured out for you.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03214.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03207.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03230.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03216.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03222.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "1.0.6",
+      "versionDate": "2026-12-14T08:02:39.311+00:00",
+      "versionDescription": "Premium features unlocked. Minor improvements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03248.ipa",
+      "size": 22076124,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-14T08:02:39.311+00:00",
+          "localizedDescription": "Premium features unlocked. Minor improvements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03248.ipa",
+          "size": 22076124,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Zest: Meal Planner & Recipes",
       "bundleIdentifier": "co.zestapp.mobile",
       "developerName": "Culi, Inc.",
