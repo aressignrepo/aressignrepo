@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Guidus One",
+      "bundleIdentifier": "com.izzle.go",
+      "developerName": "izzle Inc.",
+      "subtitle": "Pixel roguelike with damage, defense & coin multipliers",
+      "localizedDescription": "Guidus One is a real-time, grid-based pixel roguelike action RPG where every tile matters. Explore ever-changing dungeons, master strategic combat, and lead a diverse roster of heroes to reclaim the Royal Palace. This enhanced build includes powerful modifiers that make your adventure more rewarding and less interrupted.\n\nEnjoy a damage multiplier to boost your attack power, a defense multiplier to increase your survivability, and a coin multiplier to earn resources faster. All ads have been removed for uninterrupted gameplay, so you can focus on building your hero and conquering the dungeon.\n\nWith these tweaks, you can experiment with builds more freely, progress faster, and dive straight into the action without distractions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07021.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07026.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07022.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07023.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07024.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07025.jpg"
+      ],
+      "category": "Games",
+      "version": "1.5.6",
+      "versionDate": "2026-12-14T09:14:01.396+00:00",
+      "versionDescription": "Updated to version 1.5.6 with damage, defense, and coin multipliers plus ad removal for uninterrupted play.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07033.ipa",
+      "size": 226208310,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.5.6",
+          "date": "2026-12-14T09:14:01.396+00:00",
+          "localizedDescription": "Updated to version 1.5.6 with damage, defense, and coin multipliers plus ad removal for uninterrupted play.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07033.ipa",
+          "size": 226208310,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Farm Cars: Tractor & Truck",
       "bundleIdentifier": "com.gokids.tbagro",
       "developerName": "GoKids!",
