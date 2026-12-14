@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "HI TV",
+      "bundleIdentifier": "com.juquan.hitv",
+      "developerName": "Juquan",
+      "subtitle": "Ad-free movies and series streaming app",
+      "localizedDescription": "HI TV is a streaming app for watching movies and TV series on your iPhone or iPad. This build is ad-free, so you can browse and watch without interruptions.\n\nEnjoy a clean, distraction-free viewing experience with no banner ads, pop-ups, or video ads blocking your content. The app is designed for smooth playback of movies and series, with a simple interface that makes it easy to find something to watch.\n\nThis version requires iOS 10.0 or later and is optimized for both iPhone and iPad.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09014.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.1",
+      "versionDate": "2026-12-14T22:04:37.584+00:00",
+      "versionDescription": "Initial release of HI TV version 1.1, featuring ad-free movie and series streaming.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09015.ipa",
+      "size": 4438248,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-14T22:04:37.584+00:00",
+          "localizedDescription": "Initial release of HI TV version 1.1, featuring ad-free movie and series streaming.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09015.ipa",
+          "size": 4438248,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Anime Cloud X",
       "bundleIdentifier": "com.animecloud.quiz",
       "developerName": "Anime Cloud",
@@ -31358,36 +31384,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02405.ipa",
           "size": 14739733,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Parallel Space ‒ Dual Accounts",
-      "bundleIdentifier": "com.mindateq.parallelspace",
-      "developerName": "AppLiks Sp. z O.O.",
-      "subtitle": "Run multiple accounts of the same app with premium features unlocked",
-      "localizedDescription": "Parallel Space lets you clone and run multiple accounts of the same app simultaneously on your iPhone, keeping all your social media and messaging accounts online at the same time. This enhanced build unlocks premium features, so you can manage unlimited accounts without restrictions.\n\nWith the premium features unlocked, you can easily duplicate apps like WhatsApp, Instagram, Facebook, and more, and switch between accounts without logging in and out. The app also includes privacy protection with password lock to keep your cloned apps secure.\n\nThis version is fully unlocked: simply tap purchase and cancel to activate premium features. Enjoy seamless multi-account management with no ads or limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02396.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02394.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02395.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02397.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.1.1",
-      "versionDate": "2026-12-14T07:55:36.106+00:00",
-      "versionDescription": "Premium features unlocked in this build. Manage all your social accounts in one app with no restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02398.ipa",
-      "size": 17501121,
-      "minOSVersion": "18.6",
-      "versions": [
-        {
-          "version": "1.1.1",
-          "date": "2026-12-14T07:55:36.106+00:00",
-          "localizedDescription": "Premium features unlocked in this build. Manage all your social accounts in one app with no restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02398.ipa",
-          "size": 17501121,
-          "minOSVersion": "18.6"
         }
       ]
     }
