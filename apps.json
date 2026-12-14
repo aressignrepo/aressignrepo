@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Driver: Dash Cam & Trip Log",
+      "bundleIdentifier": "com.trydriver.driver",
+      "developerName": "Driver Technologies Inc.",
+      "subtitle": "Unlocked premium dash cam features for safer driving",
+      "localizedDescription": "Turn your phone into a powerful dual-camera dash cam with Driver. This enhanced build unlocks premium features so you can record trips, back them up to Driver Cloud, and share proof when you need it. Enjoy automatic trip recording, dual camera support on iPhone XS and newer, and AI coaching that flags hard braking, speeding, stop signs, and near-misses.\n\nWith premium features unlocked, you get full access to Clip Capture for saving 1-minute trip clips, DriverScore and trends to track your habits, and Driver Cloud backup with shareable trip links for insurance, work, or family. Pocket Drives let you log trips, speed, and events even when your phone stays in your pocket.\n\nThis version is optimized for iOS 18 and includes all the latest fixes and performance improvements, giving you a seamless dash cam experience without a bulky camera.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03056.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03058.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03067.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03060.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03059.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03057.jpg"
+      ],
+      "category": "Utilities",
+      "version": "7.1.6",
+      "versionDate": "2026-12-14T08:01:28.331+00:00",
+      "versionDescription": "Premium features unlocked for full dash cam recording and trip logging. Includes latest fixes and performance improvements for iOS 18.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03075.ipa",
+      "size": 48345999,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "7.1.6",
+          "date": "2026-12-14T08:01:28.331+00:00",
+          "localizedDescription": "Premium features unlocked for full dash cam recording and trip logging. Includes latest fixes and performance improvements for iOS 18.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03075.ipa",
+          "size": 48345999,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Rootd: Panic Attacks & Anxiety",
+      "bundleIdentifier": "org.reactjs.native.example.rootd",
+      "developerName": "Simply Rooted Media Inc.",
+      "subtitle": "Unlocked premium anxiety & panic attack relief tools",
+      "localizedDescription": "Rootd is a scientifically validated anxiety and panic attack relief app that provides immediate in-the-moment support, guided exercises, and long-term coping strategies. This enhanced build unlocks all premium features, giving you full access to the complete library of breathing exercises, visualizations, lessons, and personalized tools without any subscription or paywall.\n\nWith the premium features unlocked, you can explore the entire Rootd experience, including the deep breathing exercises, panic button, body scan meditations, and the full range of calming visualizations and sounds. The app also includes a comprehensive educational section to help you understand anxiety and build resilience over time.\n\nWhether you are experiencing a panic attack and need immediate guidance, or you want to develop long-term coping skills, this unlocked version of Rootd provides all the tools you need to manage anxiety and find calm.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03029.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03025.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03026.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03030.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03028.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03027.jpg"
+      ],
+      "category": "Utilities",
+      "version": "4.1.26",
+      "versionDate": "2026-12-14T08:01:27.227+00:00",
+      "versionDescription": "This build unlocks all premium features of Rootd, providing full access to anxiety and panic attack relief tools without any subscription.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03031.ipa",
+      "size": 79557633,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "4.1.26",
+          "date": "2026-12-14T08:01:27.227+00:00",
+          "localizedDescription": "This build unlocks all premium features of Rootd, providing full access to anxiety and panic attack relief tools without any subscription.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03031.ipa",
+          "size": 79557633,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Ham & Amateur Radio Toolkit",
       "bundleIdentifier": "amateur.radio.toolkit",
       "developerName": "Shital Gorasiya",
