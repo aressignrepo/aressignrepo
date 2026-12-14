@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Magic Defense: TD",
+      "bundleIdentifier": "com.ObliqueGames.MagicTowerDefense100",
+      "developerName": "OBLIQUE GAMES, Corp.",
+      "subtitle": "Idle defense RPG with no ads, god mode & auto-win",
+      "localizedDescription": "Magic Defense: TD is an idle defense RPG where you summon legendary warriors, collect spirits, and build decks to survive relentless monster waves. This enhanced build removes all ads and unlocks a full set of gameplay modifiers so you can play without limits.\n\nInside this version you get free rewards, no ads, and a mod menu that lets you adjust skill recharge time and damage output. You can also enable never-die mode and auto-kill enemies with freeze, ensuring you always win every battle. These tweaks are designed to make progression faster and more enjoyable while keeping the core defense and roguelike mechanics intact.\n\nEnjoy the classic tower defense and roguelike blend with pinball-style combat, spirit collection, and deck building, now with the freedom to customize your challenge.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06082.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06078.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06079.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06081.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06080.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06077.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.0365",
+      "versionDate": "2026-12-14T08:58:12.718+00:00",
+      "versionDescription": "Initial release of the enhanced build with ad removal, free rewards, and a mod menu featuring skill cooldown, damage, never-die, and auto-kill with freeze.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06090.ipa",
+      "size": 233926558,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.0365",
+          "date": "2026-12-14T08:58:12.718+00:00",
+          "localizedDescription": "Initial release of the enhanced build with ad removal, free rewards, and a mod menu featuring skill cooldown, damage, never-die, and auto-kill with freeze.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06090.ipa",
+          "size": 233926558,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Legend TD: Tower Defense",
       "bundleIdentifier": "com.epic.towerdefense.td.legend",
       "developerName": "Tu Do Anh",
