@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Auto-Battle Got Me Killed",
+      "bundleIdentifier": "com.kgameboys.abgmk",
+      "developerName": "Sehyeon Heo",
+      "subtitle": "Roguelike auto-battler with damage, defense & gold multipliers",
+      "localizedDescription": "Auto-Battle Got Me Killed is a roguelike extraction auto-battler where your character fights on their own and you decide when to push deeper or escape with your loot. This enhanced build adds a set of gameplay modifiers that let you tune the challenge and rewards to your liking.\n\nIncluded in this version are a damage multiplier that boosts your automatic combat power, a defense multiplier that reduces incoming damage from every hit, and a gold multiplier so you earn more coins each run. The x2 speed mode and auto-play are enabled for faster, uninterrupted battles, and ads have been removed so you can keep playing without breaks.\n\nUse these options to experiment with builds, farm gold more efficiently, and survive deeper dungeon floors while still enjoying the core risk-and-reward extraction loop.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07765.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07768.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07764.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07766.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07769.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07767.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.74",
+      "versionDate": "2026-12-14T09:29:09.907+00:00",
+      "versionDescription": "Version 1.0.74 includes damage, defense, and gold multipliers, enabled x2 speed and auto-play, and an ad-free experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07770.ipa",
+      "size": 158216459,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.0.74",
+          "date": "2026-12-14T09:29:09.907+00:00",
+          "localizedDescription": "Version 1.0.74 includes damage, defense, and gold multipliers, enabled x2 speed and auto-play, and an ad-free experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07770.ipa",
+          "size": 158216459,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Merge City: Travel & Story",
       "bundleIdentifier": "com.bigcool.puzzle.merge.city",
       "developerName": "Hangzhou Mengku Technology Co., Ltd.",
@@ -31700,38 +31732,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00840.ipa",
           "size": 67695683,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Quizlet: More than Flashcards",
-      "bundleIdentifier": "com.quizlet.quizlet",
-      "developerName": "Quizlet Inc",
-      "subtitle": "Unlocked premium study tools, ad-free learning",
-      "localizedDescription": "Quizlet helps you turn any material into personalized study tools, from flashcards and study guides to practice tests and audio recordings. This enhanced build unlocks premium features so you can study without interruptions and access advanced tools.\n\nWith the premium features unlocked, you can enjoy an ad-free experience, use advanced study modes, and access all the tools that normally require a subscription. Whether you're preparing for a test, learning a language, or reviewing course material, this version gives you the full Quizlet experience without limitations.\n\nStudy smarter with personalized learning paths, smart grading, and rich content creation tools. All premium capabilities are available right away, making it easier to focus on learning and achieve your goals.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00829.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00830.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00831.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00832.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00833.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00836.jpg"
-      ],
-      "category": "Education",
-      "version": "10.64.1",
-      "versionDate": "2026-12-14T07:41:50.182+00:00",
-      "versionDescription": "Premium features unlocked for an enhanced study experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00839.ipa",
-      "size": 69027326,
-      "minOSVersion": "17",
-      "versions": [
-        {
-          "version": "10.64.1",
-          "date": "2026-12-14T07:41:50.182+00:00",
-          "localizedDescription": "Premium features unlocked for an enhanced study experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00839.ipa",
-          "size": 69027326,
-          "minOSVersion": "17"
         }
       ]
     }
