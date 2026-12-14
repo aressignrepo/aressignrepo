@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Music Star - Life Simulator",
+      "bundleIdentifier": "chimpanzee.2022.Music-Superstar",
+      "developerName": "Chimpanzee, LLC",
+      "subtitle": "Free in-app purchases and iGG menu for your music career",
+      "localizedDescription": "Music Star - Life Simulator is an ad-free music career game where you rise from aspiring singer or rapper to label mogul. Release albums, sign artists, and climb the charts in a detailed life simulation built for music lovers.\n\nThis enhanced build unlocks all in-app purchases for free, letting you access premium content without spending real money. Simply enable the free purchases option from the in-game menu to enjoy the full experience. Additionally, the iGG (iOS God Game) menu has been added, giving you advanced control and customization options to tailor your gameplay.\n\nWith no ads and a rich simulation, you can focus on building your music empire exactly how you want. Whether you're writing hits, managing your label, or discovering new talent, this version removes limitations and puts the power in your hands.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06397.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06401.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06399.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06402.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06398.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06400.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.118",
+      "versionDate": "2026-12-14T09:02:06.481+00:00",
+      "versionDescription": "Version 1.0.118 includes free in-app purchases and the iGG menu for enhanced gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06403.ipa",
+      "size": 165521400,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.118",
+          "date": "2026-12-14T09:02:06.481+00:00",
+          "localizedDescription": "Version 1.0.118 includes free in-app purchases and the iGG menu for enhanced gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06403.ipa",
+          "size": 165521400,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "American Football Superstar",
       "bundleIdentifier": "com.football.rising.star",
       "developerName": "Jun Zhao",
