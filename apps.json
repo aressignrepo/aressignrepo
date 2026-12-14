@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "ArcEmu - Retro Game Emulator",
+      "bundleIdentifier": "com.rdamato.arcadiaemu",
+      "developerName": "Raffaele D'Amato",
+      "subtitle": "Retro game emulator with all consoles unlocked",
+      "localizedDescription": "ArcEmu turns your Apple Watch, iPhone, iPad, or Apple TV into a retro game console. This enhanced build unlocks all in-app purchase consoles, giving you full access to Nintendo 3DS, Nintendo DS, Game Boy Advance, SNES, Sega Mega Drive/Genesis, Master System, Game Gear, SG-1000, Atari 2600, and more without additional payments.\n\nPlay classic games on the go, on your wrist, or on the big screen. Enjoy faster emulation, improved audio, and stable multiplayer with Game Link Cable and Netplay. Sign in to Game Center to play with friends locally or online.\n\nAll ROMs are organized in a single All ROMs page, and you can save your progress with three save state slots per game.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01626.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01628.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01627.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01630.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01629.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01631.jpg"
+      ],
+      "category": "Games",
+      "version": "4.0.1",
+      "versionDate": "2026-12-14T07:48:45.386+00:00",
+      "versionDescription": "Unlocked all in-app purchase consoles. Includes Nintendo 3DS and DS support, faster emulation, improved audio, and stable multiplayer connections.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01632.ipa",
+      "size": 17424379,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "4.0.1",
+          "date": "2026-12-14T07:48:45.386+00:00",
+          "localizedDescription": "Unlocked all in-app purchase consoles. Includes Nintendo 3DS and DS support, faster emulation, improved audio, and stable multiplayer connections.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01632.ipa",
+          "size": 17424379,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Word of the Day - Vocabulary",
+      "bundleIdentifier": "com.wordwordapp.en",
+      "developerName": "Vocabulous US Inc.",
+      "subtitle": "Unlocked premium vocabulary builder with daily words",
+      "localizedDescription": "Word of the Day・Vocabulary helps you build a stronger vocabulary with daily words, games, and quizzes. This enhanced build unlocks premium features so you can read and learn new words every day without restrictions.\n\nAll premium content is unlocked, giving you full access to the vocabulary database, personalized learning plans, and advanced word insights. Enjoy an ad-free experience and all the tools you need to make vocabulary growth a daily habit.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01506.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01509.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01511.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01508.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01507.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01510.jpg"
+      ],
+      "category": "Education",
+      "version": "9.13.16",
+      "versionDate": "2026-12-14T07:48:44.594+00:00",
+      "versionDescription": "Unlocked premium features for daily vocabulary learning.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01513.ipa",
+      "size": 144355276,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "9.13.16",
+          "date": "2026-12-14T07:48:44.594+00:00",
+          "localizedDescription": "Unlocked premium features for daily vocabulary learning.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01513.ipa",
+          "size": 144355276,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Tarteel: AI Quran Memorization",
       "bundleIdentifier": "com.iqraapp.Iqra",
       "developerName": "Tarteel Inc.",
