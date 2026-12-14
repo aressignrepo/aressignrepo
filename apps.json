@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "LivingAlone3",
+      "bundleIdentifier": "com.factory608.LA3",
+      "developerName": "Sora Ryoo",
+      "subtitle": "Life sim with free in-app purchases and premium unlocked",
+      "localizedDescription": "LivingAlone3 is a life simulation game where you start as a student living alone in a small basement rental. You must balance part-time jobs, college tuition, and living expenses while working toward graduation and upgrading your lifestyle. This enhanced build includes free in-app purchases, giving you instant access to all premium content without spending real money.\n\nAll premium purchases are unlocked from the start, so you can enjoy the full game experience immediately. Use buffs from pets and potions to boost your hourly wage and grades, upgrade your furniture to the max, and move from a basement to a grand palace. Enhance your pets, collect items, and manage your dopamine levels as you navigate various events and challenges on your path to independence.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07052.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07050.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07051.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07049.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.242",
+      "versionDate": "2026-12-14T09:13:01.287+00:00",
+      "versionDescription": "Version 1.0.242 includes free in-app purchases, unlocking all premium content instantly. Enjoy the full game without spending real money.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07053.ipa",
+      "size": 57489252,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.242",
+          "date": "2026-12-14T09:13:01.287+00:00",
+          "localizedDescription": "Version 1.0.242 includes free in-app purchases, unlocking all premium content instantly. Enjoy the full game without spending real money.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07053.ipa",
+          "size": 57489252,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Blast Busters: PVP Mob Battles",
       "bundleIdentifier": "com.mob.volley",
       "developerName": "Highcore Labs LLC",
