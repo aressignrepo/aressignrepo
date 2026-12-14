@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Yacine TV",
+      "bundleIdentifier": "com.yazan.player",
+      "developerName": "Yacine TV",
+      "subtitle": "Ad-free sports channels and live TV streaming",
+      "localizedDescription": "Yacine TV is a live TV streaming app focused on sports channels and general entertainment. This enhanced build removes advertisements so you can watch matches and channels without interruptions.\n\nEnjoy ad-free playback across all supported channels, including sports broadcasts. The app keeps the familiar Yacine TV interface while delivering a cleaner, uninterrupted viewing experience on iPhone and iPad.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08659.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.0.1",
+      "versionDate": "2026-12-14T20:22:17.925+00:00",
+      "versionDescription": "Version 1.0.1 delivers an ad-free viewing experience for sports channels and live TV streaming.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08660.ipa",
+      "size": 26130597,
+      "minOSVersion": "12.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-14T20:22:17.925+00:00",
+          "localizedDescription": "Version 1.0.1 delivers an ad-free viewing experience for sports channels and live TV streaming.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08660.ipa",
+          "size": 26130597,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
       "name": "Plants vs. Zombies 2 KamoHacks",
       "bundleIdentifier": "com.popcap.ios.PvZ2",
       "developerName": "PopCap",
@@ -31575,38 +31601,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01853.ipa",
           "size": 175116695,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Flight Tracker +",
-      "bundleIdentifier": "com.iaftt.flightplusfree",
-      "developerName": "Impala Studios",
-      "subtitle": "Track flights worldwide with premium features unlocked",
-      "localizedDescription": "Flight Tracker + helps you track any flight worldwide with real-time updates on delays, cancellations, gate changes, departures, and arrivals. This enhanced build unlocks premium features so you can enjoy the full flight tracking experience without limitations.\n\nWith premium features unlocked, you can access advanced tracking tools, detailed flight information, and comprehensive alerts. Follow flights in real time, see aircraft location, terminal and gate details, and baggage claim information. Stay informed with instant notifications for any changes to your flight status.\n\nWhether you are flying, picking someone up, or following a loved one's journey, this version provides all the tools you need for smooth and reliable flight tracking.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01847.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01849.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01848.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01852.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01850.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01851.jpg"
-      ],
-      "category": "Utilities",
-      "version": "8.8.8",
-      "versionDate": "2026-12-14T07:50:48.147+00:00",
-      "versionDescription": "Premium features unlocked for full access to flight tracking tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01854.ipa",
-      "size": 98021027,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "8.8.8",
-          "date": "2026-12-14T07:50:48.147+00:00",
-          "localizedDescription": "Premium features unlocked for full access to flight tracking tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01854.ipa",
-          "size": 98021027,
-          "minOSVersion": "16.0"
         }
       ]
     }
