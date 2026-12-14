@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sand Loop: Color Sort Puzzle",
+      "bundleIdentifier": "com.pc.sand.loop",
+      "developerName": "Voodoo",
+      "subtitle": "Relaxing sand sort puzzle with unlimited spending",
+      "localizedDescription": "Sand Loop is a calming color-sorting puzzle where you guide buckets along a conveyor to collect every grain of a finished sand artwork. Pour each color into its matching bucket and watch realistic sand physics do the rest. This enhanced build includes a spending boost, letting you enjoy the game without worrying about resource limits.\n\nWork through beautifully designed pictures one color at a time, placing buckets strategically to clear the board. With the included tweak, you can spend freely to unlock and progress more smoothly, making it easy to unwind or take on a quick level on the go. The satisfying sand physics and gentle pacing make it a perfect stress-relief game.\n\nWhether you are a casual player or a puzzle enthusiast, Sand Loop offers a sweet spot between brain teaser and relaxation. Enjoy the enhanced experience with increased spending freedom and dive into hundreds of levels of colorful sand sorting.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07555.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07556.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07554.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07558.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07557.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07559.jpg"
+      ],
+      "category": "Games",
+      "version": "1.20.0",
+      "versionDate": "2026-12-14T09:25:48.554+00:00",
+      "versionDescription": "Version 1.20.0 includes the spending boost tweak for unlimited in-game currency, along with general performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07561.ipa",
+      "size": 210461798,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.20.0",
+          "date": "2026-12-14T09:25:48.554+00:00",
+          "localizedDescription": "Version 1.20.0 includes the spending boost tweak for unlimited in-game currency, along with general performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07561.ipa",
+          "size": 210461798,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Tidy Room!",
       "bundleIdentifier": "com.CircleGames.TidyRoom",
       "developerName": "Circle Games",
@@ -31700,38 +31732,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00645.ipa",
           "size": 10214604,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Prime Zoom: HD Zoom Camera",
-      "bundleIdentifier": "com.primezoom.cameraphoto.video.telescope",
-      "developerName": "Kien Quyet Vu",
-      "subtitle": "Unlocked HD zoom camera with dual camera and auto framing",
-      "localizedDescription": "Prime Zoom gives you a closer look when the standard camera view just isn't enough. This enhanced build unlocks all premium features, so you can enjoy intuitive zoom controls, dual camera support, auto framing, and dedicated photo and video modes without any restrictions.\n\nWith the unlocked features, you can smoothly adjust zoom to bring distant subjects closer, capture photos with grid guides for better composition, and record videos with flexible framing. The dual camera and Center Stage camera functions are fully available, making everyday shooting simple and flexible.\n\nWhether you're photographing landscapes, architecture, nature, travel moments, or everyday scenes, Prime Zoom helps you frame, capture, and record the moments you want without complicated controls.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00569.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00574.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00572.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00571.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00570.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00573.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.0.5",
-      "versionDate": "2026-12-14T07:39:03.369+00:00",
-      "versionDescription": "Unlocked all premium features. Includes dual camera and Center Stage camera functions, bug fixes, and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00576.ipa",
-      "size": 116363649,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.5",
-          "date": "2026-12-14T07:39:03.369+00:00",
-          "localizedDescription": "Unlocked all premium features. Includes dual camera and Center Stage camera functions, bug fixes, and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00576.ipa",
-          "size": 116363649,
-          "minOSVersion": "10.0"
         }
       ]
     }
