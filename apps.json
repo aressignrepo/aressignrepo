@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Last Mage Survivors",
+      "bundleIdentifier": "org.nxnative.010020a01b9c8000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game port for iPhone 16 and iOS 26+",
+      "localizedDescription": "Last Mage Survivors is a Nintendo Switch game ported to run on iPhone 16 and newer devices. This build brings the full game experience to iOS, requiring iOS 26 or later to launch.\n\nThis is an unmodified port of the original game with no additional tweaks or modifications. It is designed specifically for iPhone 16 and above, so older devices are not supported. Enjoy the complete Last Mage Survivors gameplay on your compatible iPhone.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09076.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T23:10:44.328+00:00",
+      "versionDescription": "Initial release of Last Mage Survivors for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09077.ipa",
+      "size": 29802319,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T23:10:44.328+00:00",
+          "localizedDescription": "Initial release of Last Mage Survivors for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09077.ipa",
+          "size": 29802319,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Betomis",
       "bundleIdentifier": "org.nxnative.0100fd201ae92000",
       "developerName": "NXNative",
@@ -31272,38 +31298,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02531.ipa",
           "size": 139527087,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Smart IPTV Player: Live TV",
-      "bundleIdentifier": "com.ahmetselman.IPTV",
-      "developerName": "Ahmet Selman Durak",
-      "subtitle": "IPTV player with unlocked premium features",
-      "localizedDescription": "Smart IPTV Player is a powerful IPTV subscription player that lets you securely log in with your provider credentials and stream live TV channels on your iPhone or iPad. This enhanced build unlocks all premium features, giving you full access to the complete IPTV experience without restrictions.\n\nWith the premium features unlocked, you can create and manage favorite channel lists, filter channels by type, and use custom keyword filters to personalize your channel lineup. The app also includes passcode and Face ID login options for added security, support for 15 languages, and AirPlay functionality so you can cast your streams to a bigger screen.\n\nEnjoy your IPTV service on the go with a clean, ad-free interface and all the advanced tools you need to organize and watch your favorite channels seamlessly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02537.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02536.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02533.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02532.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02535.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02534.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "2.5",
-      "versionDate": "2026-12-14T07:56:53.407+00:00",
-      "versionDescription": "Unlocked all premium features for full access to the IPTV player.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02538.ipa",
-      "size": 56810253,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "2.5",
-          "date": "2026-12-14T07:56:53.407+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to the IPTV player.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02538.ipa",
-          "size": 56810253,
-          "minOSVersion": "16.6"
         }
       ]
     }
