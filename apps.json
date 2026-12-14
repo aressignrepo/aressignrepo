@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sylvi: Language Penpals",
+      "bundleIdentifier": "ai.sylvi.app",
+      "developerName": "Sylvi Ltd",
+      "subtitle": "AI language penpals with tutor-level feedback, unlocked",
+      "localizedDescription": "Sylvi connects you with AI penpals that feel like real native friends, helping you practice languages naturally. This enhanced build unlocks all premium features, giving you full access to tutor-level feedback on every message, unlimited penpal conversations, and all available languages and accents.\n\nWith the premium features unlocked, you can choose penpals with specific accents from French, Spanish, German, Italian, Portuguese, and English. Every message you send is corrected and explained in real time, not just flagged but actually taught, so you learn from your mistakes. Save important words to build your vocabulary and test yourself daily to memorise them.\n\nStay accountable with friends and practice without shyness. The unlocked version removes all limitations, letting you fully immerse yourself in language learning with AI penpals who know you well enough to ask about your day.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01470.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01471.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01473.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01472.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01475.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01474.jpg"
+      ],
+      "category": "Education",
+      "version": "1.25.0",
+      "versionDate": "2026-12-14T07:47:32.416+00:00",
+      "versionDescription": "Unlocked all premium features for unlimited language practice with AI penpals.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01478.ipa",
+      "size": 68598629,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "1.25.0",
+          "date": "2026-12-14T07:47:32.416+00:00",
+          "localizedDescription": "Unlocked all premium features for unlimited language practice with AI penpals.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01478.ipa",
+          "size": 68598629,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Imprint: Visual Micro Learning",
       "bundleIdentifier": "com.polywise.weekly",
       "developerName": "Polywise, Inc.",
