@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Football Legacy",
+      "bundleIdentifier": "mx.cesaralvarez.footballlegacy",
+      "developerName": "Cesar Alvarez",
+      "subtitle": "Soccer career game with double pay, XP and free shop",
+      "localizedDescription": "Football Legacy is a soccer career game where you live a player's entire journey, one play at a time. Aim with the slingshot, strike the ball with precision, and control power and spin to own every shot. This enhanced build adds powerful tweaks that accelerate your progress and let you enjoy the game without grinding.\n\nWith this version, you earn double wages, match rewards, and sponsor payouts, so your finances grow twice as fast. Every match also grants double XP, helping you unlock new positions and skills quickly. Additionally, all shop purchases are free using in-game currency, allowing you to acquire anything you need without spending real money. These modifications are designed to make your career mode more enjoyable and less time-consuming.\n\nExperience the full career mode with contracts, transfers, loans, and free agency. Manage your energy, form, and relationships with the coach, fans, and press. Climb from a small club to the elite and become a legend.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06462.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06466.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06463.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06464.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06467.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06465.jpg"
+      ],
+      "category": "Games",
+      "version": "1.43",
+      "versionDate": "2026-12-14T09:03:52.441+00:00",
+      "versionDescription": "This version includes the enhanced tweaks: double pay, double match XP, and free shop purchases using in-game currency. Enjoy a faster and more rewarding career progression.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06468.ipa",
+      "size": 213427358,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.43",
+          "date": "2026-12-14T09:03:52.441+00:00",
+          "localizedDescription": "This version includes the enhanced tweaks: double pay, double match XP, and free shop purchases using in-game currency. Enjoy a faster and more rewarding career progression.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06468.ipa",
+          "size": 213427358,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Little Farm Story: Idle Tycoon",
+      "bundleIdentifier": "com.littlefarm.story",
+      "developerName": "SayGames LTD",
+      "subtitle": "Build your dream farm with free in-app purchases",
+      "localizedDescription": "Little Farm Story: Idle Tycoon is a charming arcade-style farming simulator where you build, customize, and grow your own farm from a humble plot into a thriving agricultural empire. Plant crops, unlock tools, expand your land, and progress through a delightful story while sharpening your business skills.\n\nThis enhanced build includes a free store feature that lets you make in-app purchases without being charged, then cancel the transaction. That means you can unlock premium items, speed up progress, and enjoy the full farming experience without spending real money. Dive into a world of endless customization and watch your garden blossom.\n\nWith a wide variety of plants, workshops, and buildings, the possibilities are endless. Cater to your customers, clear new land, and keep the money flowing as you turn your small farm into a bustling enterprise. Farming has never been this fun!",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06426.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06425.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06421.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06422.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06424.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06429.jpg"
+      ],
+      "category": "Games",
+      "version": "1.23.1",
+      "versionDate": "2026-12-14T09:03:52.084+00:00",
+      "versionDescription": "Version 1.23.1 includes the free store feature, allowing you to make in-app purchases at no cost by purchasing and then canceling the transaction.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06431.ipa",
+      "size": 404739002,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.23.1",
+          "date": "2026-12-14T09:03:52.084+00:00",
+          "localizedDescription": "Version 1.23.1 includes the free store feature, allowing you to make in-app purchases at no cost by purchasing and then canceling the transaction.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06431.ipa",
+          "size": 404739002,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Little Farm Story: Idle Tycoon",
       "bundleIdentifier": "com.littlefarm.story",
       "developerName": "SayGames LTD",
