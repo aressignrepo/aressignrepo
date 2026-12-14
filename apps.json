@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "What2WatchAI: Movie Tracker",
+      "bundleIdentifier": "com.what2watchai.movieapp",
+      "developerName": "Block Browser",
+      "subtitle": "AI movie picks, swipe taste, watchlist & diary — Pro unlocked",
+      "localizedDescription": "What2WatchAI helps you decide what to watch by matching movies and TV shows to your personal taste with smart AI recommendations. This enhanced build unlocks the app's premium features, so you can use the full recommendation experience without restrictions.\n\nDescribe the mood you're in and the AI chat returns movie cards you can open and save. Swipe right on titles you'd watch and left on ones you'd skip to teach the app your taste, then tap Tonight for a single pick drawn from trending titles and your preferences. Keep a watchlist, mark what you've watched, rate titles, and write short reviews in your viewing diary, with stats showing what you watch most. You can also import your viewing history and share your watchlist with a friend.\n\nThis version includes unlocked premium features, letting you access the complete AI recommendation, watchlist, diary, and personalization tools.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08427.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08428.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08426.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08424.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08425.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08429.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.8",
+      "versionDate": "2026-12-14T19:18:14.17+00:00",
+      "versionDescription": "Version 2.8 with premium features unlocked, including AI recommendations, swipe-based taste matching, watchlist, diary, and stats.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08430.ipa",
+      "size": 28216511,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "2.8",
+          "date": "2026-12-14T19:18:14.17+00:00",
+          "localizedDescription": "Version 2.8 with premium features unlocked, including AI recommendations, swipe-based taste matching, watchlist, diary, and stats.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08430.ipa",
+          "size": 28216511,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Prime IPTV",
       "bundleIdentifier": "com.vgd.primeiptv",
       "developerName": "Vitthalbhai Dankhra",
@@ -31702,38 +31734,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01485.ipa",
           "size": 63655112,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Radio Garden Live",
-      "bundleIdentifier": "com.puckey.radiogarden",
-      "developerName": "Radio Garden B.V.",
-      "subtitle": "Unlocked premium features for ad-free global radio listening",
-      "localizedDescription": "Spin the globe and listen to live radio from thousands of cities and towns around the world. This enhanced build unlocks premium features so you can enjoy the full Radio Garden experience without limitations.\n\nWith premium features unlocked, you get an ad-free listening experience, access to Sleep Time, and other premium perks. Discover music, languages, and local voices from every corner of the planet, save your favorite stations, and explore hand-picked playlists.\n\nTake a Balloon Ride for a surprise drop somewhere on the globe, or browse stations by location. The app is regularly updated with new stations to keep your listening fresh and reliable.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01542.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01540.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01539.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01541.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01545.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01543.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "5.1.0",
-      "versionDate": "2026-12-14T07:47:50.55+00:00",
-      "versionDescription": "Unlocked premium features for an enhanced listening experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01548.ipa",
-      "size": 32294839,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "5.1.0",
-          "date": "2026-12-14T07:47:50.55+00:00",
-          "localizedDescription": "Unlocked premium features for an enhanced listening experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01548.ipa",
-          "size": 32294839,
-          "minOSVersion": "16.0"
         }
       ]
     }
