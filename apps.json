@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "unc0ver",
+      "bundleIdentifier": "science.xnu.undecimus",
+      "developerName": "unc0ver Team",
+      "subtitle": "Jailbreak tool for iOS 11.0 - 14.8",
+      "localizedDescription": "unc0ver is a powerful jailbreak tool that supports iOS 11.0 through 14.8. This build provides a straightforward way to jailbreak compatible devices, unlocking the ability to install tweaks, themes, and other customizations not available on stock iOS.\n\nThis version includes the latest jailbreak exploits and stability improvements for supported firmware. It is designed to be easy to use, with a simple interface and reliable performance across a wide range of devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00512.webp",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "8.1.0",
+      "versionDate": "2026-12-14T07:35:14.848+00:00",
+      "versionDescription": "This version includes the latest jailbreak exploits and stability improvements for iOS 11.0 - 14.8.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00513.ipa",
+      "size": 54475719,
+      "minOSVersion": "11.0",
+      "versions": [
+        {
+          "version": "8.1.0",
+          "date": "2026-12-14T07:35:14.848+00:00",
+          "localizedDescription": "This version includes the latest jailbreak exploits and stability improvements for iOS 11.0 - 14.8.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00513.ipa",
+          "size": 54475719,
+          "minOSVersion": "11.0"
+        }
+      ]
+    },
+    {
       "name": "Relaxin",
       "bundleIdentifier": "com.aapl.relaxin",
       "developerName": "Relaxin Team",
