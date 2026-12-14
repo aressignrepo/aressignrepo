@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Land Builder",
+      "bundleIdentifier": "com.game.perfectlands",
+      "developerName": "SayGames LTD",
+      "subtitle": "Build your world with unlimited resources and no ads",
+      "localizedDescription": "Land Builder is a relaxing puzzle and city-building game where you place hexagonal tiles to expand your world piece by piece. This enhanced version comes with a massive resource boost and an ad-free experience, letting you focus purely on creativity and construction.\n\nStart with 9 million coins, 9 million gems, and 9 million skip tickets already in your account. Use these resources to unlock buildings, speed up progress, and customize your world without grinding. The game also includes a simple method to remove ads: make any in-app purchase and then cancel it to enjoy uninterrupted play.\n\nWhether you're designing coastlines, placing monuments, or growing a bustling metropolis, Land Builder offers hours of soothing entertainment with no limits on what you can create.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07687.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07691.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07692.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07688.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07689.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07690.jpg"
+      ],
+      "category": "Games",
+      "version": "1.27.20",
+      "versionDate": "2026-12-14T09:27:33.984+00:00",
+      "versionDescription": "Updated to version 1.27.20 with unlimited resources and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07693.ipa",
+      "size": 182392686,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.27.20",
+          "date": "2026-12-14T09:27:33.984+00:00",
+          "localizedDescription": "Updated to version 1.27.20 with unlimited resources and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07693.ipa",
+          "size": 182392686,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Heroes vs Hordes: Survival RPG",
       "bundleIdentifier": "com.swiftgames.roguelikesurvival",
       "developerName": "Swift Games GmbH",
@@ -31700,38 +31732,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00818.ipa",
           "size": 36345686,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "BoldVoice: Accent Training",
-      "bundleIdentifier": "com.wellocution.iosapp",
-      "developerName": "Wellocution Inc.",
-      "subtitle": "Unlocked premium accent training with AI feedback",
-      "localizedDescription": "BoldVoice is the top-rated English speaking and pronunciation app, trusted by over 2 million users worldwide. This enhanced build unlocks premium features, giving you full access to Hollywood accent coach lessons, AI-powered pronunciation feedback, and advanced practice tools without restrictions.\n\nWith all premium content unlocked, you can learn from professional accent coaches who train Hollywood actors, record your voice for instant AI analysis, and practice with real-life scenarios and professional conversations. The app provides sound-by-sound analysis, native speaker comparisons, and comprehensive progress tracking to help you achieve clear, confident pronunciation.\n\nPractice just 10 minutes a day to see noticeable improvement in your English accent, whether for presentations, meetings, or interviews. All video tutorials, real-time assessments, and advanced analytics are fully available in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00715.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00716.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00718.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00717.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00720.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00719.jpg"
-      ],
-      "category": "Education",
-      "version": "4.8.8",
-      "versionDate": "2026-12-14T07:40:39.679+00:00",
-      "versionDescription": "Premium features unlocked for full access to accent training and AI feedback.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00721.ipa",
-      "size": 126214456,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "4.8.8",
-          "date": "2026-12-14T07:40:39.679+00:00",
-          "localizedDescription": "Premium features unlocked for full access to accent training and AI feedback.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00721.ipa",
-          "size": 126214456,
-          "minOSVersion": "16.4"
         }
       ]
     }
