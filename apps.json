@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "GOWOD – Mobility & Stretching",
+      "bundleIdentifier": "eu.gowod",
+      "developerName": "Mobility First Group",
+      "subtitle": "Unlocked premium mobility & stretching features",
+      "localizedDescription": "GOWOD is the most advanced mobility app for sports performance, trusted by over 1.7 million athletes. This enhanced build unlocks premium features, giving you full access to personalized mobility protocols, tailored stretching routines, and advanced progress tracking without restrictions.\n\nWith the premium features unlocked, you can test your mobility and flexibility, receive personalized routines for over 50 sports including CrossFit, Running, Triathlon, Hyrox, Trail Running, and Bodybuilding. The app adapts to your weaknesses and specific needs, helping you relieve stress, improve recovery, and enhance daily vitality.\n\nEnjoy measurable progress with real results, including the free mobility test and detailed insights into how your movement impacts athletic performance. No more guesswork—unlock new sensations and unleash your full potential with GOWOD.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00759.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00757.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00760.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00762.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00758.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00761.jpg"
+      ],
+      "category": "Utilities",
+      "version": "5.13.1",
+      "versionDate": "2026-12-14T07:40:20.088+00:00",
+      "versionDescription": "Premium features unlocked in this build. Includes fixes for crash on launch on iOS 16 and iOS 17.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00763.ipa",
+      "size": 58947250,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "5.13.1",
+          "date": "2026-12-14T07:40:20.088+00:00",
+          "localizedDescription": "Premium features unlocked in this build. Includes fixes for crash on launch on iOS 16 and iOS 17.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00763.ipa",
+          "size": 58947250,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Video Lite",
       "bundleIdentifier": "com.videobrowser.ios",
       "developerName": "Video Lite, Inc.",
