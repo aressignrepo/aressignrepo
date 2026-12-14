@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Threads Plus",
+      "bundleIdentifier": "com.burbn.barcelona",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Ad-free Threads with privacy tweaks and custom themes",
+      "localizedDescription": "Threads Plus is an enhanced version of the Threads social app that brings a range of privacy and customization improvements. This build includes tweaks that disable autoplay for videos in the feed, block analytics tracking, and prevent screenshot detection, giving you more control over your experience.\n\nThe mod also lets you open links in an external browser, hide the Instagram button on profiles, and remove suggested accounts from your feed and profile. You can switch between multiple accent colors instantly and access a dedicated settings menu by long-pressing the home tab. All these features are designed to make your Threads experience cleaner and more private.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04850.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04855.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04854.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04853.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04852.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04851.jpg"
+      ],
+      "category": "Social",
+      "version": "458.0.0",
+      "versionDate": "2026-12-14T08:26:21.403+00:00",
+      "versionDescription": "Initial release of Threads Plus based on Threads 458.0.0, featuring privacy enhancements, autoplay control, and theme customization.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04862.ipa",
+      "size": 140618769,
+      "minOSVersion": "16.3",
+      "versions": [
+        {
+          "version": "458.0.0",
+          "date": "2026-12-14T08:26:21.403+00:00",
+          "localizedDescription": "Initial release of Threads Plus based on Threads 458.0.0, featuring privacy enhancements, autoplay control, and theme customization.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04862.ipa",
+          "size": 140618769,
+          "minOSVersion": "16.3"
+        }
+      ]
+    },
+    {
+      "name": "Discord - Talk, Play, Hang Out",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "Discord Inc.",
+      "subtitle": "Discord with plugin and theme support for a customized chat experience",
+      "localizedDescription": "Discord is the go-to place for voice, video, and text chat with friends and communities. This enhanced build adds the ability to install plugins and apply custom themes, giving you more control over how the app looks and works.\n\nWith plugin support, you can extend Discord's functionality beyond the standard experience, while custom themes let you personalize the interface to match your style. Everything else you love about Discord—group chats, low-latency streaming, custom emoji and stickers—remains fully intact.\n\nWhether you're gaming, hanging out, or building a community, this version lets you tailor the app to your preferences with plugins and themes.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04861.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04856.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04857.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04860.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04859.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04858.jpg"
+      ],
+      "category": "Social",
+      "version": "357.1",
+      "versionDate": "2026-12-14T08:26:09.648+00:00",
+      "versionDescription": "This version includes support for installing plugins and adding custom themes to Discord, along with the standard bug fixes and performance improvements from version 357.1.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04863.ipa",
+      "size": 118981141,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "357.1",
+          "date": "2026-12-14T08:26:09.648+00:00",
+          "localizedDescription": "This version includes support for installing plugins and adding custom themes to Discord, along with the standard bug fixes and performance improvements from version 357.1.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04863.ipa",
+          "size": 118981141,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Reddit Deluxe",
       "bundleIdentifier": "com.reddit.Reddit",
       "developerName": "REDDIT, INC.",
