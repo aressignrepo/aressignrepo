@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Rest: Fix Your Sleep For Good",
+      "bundleIdentifier": "com.evolve.helm",
+      "developerName": "Evolve Global, Inc.",
+      "subtitle": "AI sleep coach with all premium features unlocked",
+      "localizedDescription": "Rest is a personalized AI sleep program that helps you build lasting changes through daily education, coaching and support. This enhanced build unlocks all premium features, giving you full access to the complete sleep improvement program without restrictions.\n\nWith premium unlocked, you can track your daily activities, receive personalized AI coaching, and follow a structured program grounded in sleep science. The app learns from your sleep log and daily conversations, adapting education and practical steps to your progress. Enjoy all features designed to help you fall asleep faster and stay asleep through the night.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01033.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01035.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01034.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01036.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01037.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01038.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.214.0",
+      "versionDate": "2026-12-14T07:44:45.945+00:00",
+      "versionDescription": "This version includes the unlocked premium features for full access to the sleep program, along with bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01045.ipa",
+      "size": 131413862,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.214.0",
+          "date": "2026-12-14T07:44:45.945+00:00",
+          "localizedDescription": "This version includes the unlocked premium features for full access to the sleep program, along with bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01045.ipa",
+          "size": 131413862,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Quotes Air - Daily Motivation",
+      "bundleIdentifier": "co.airapps.quotes",
+      "developerName": "Air Apps Systems",
+      "subtitle": "Daily motivational quotes with premium features unlocked",
+      "localizedDescription": "Quotes Air delivers daily motivation and positive affirmations to keep you inspired and uplifted. This enhanced build unlocks premium features, giving you full access to all motivational content without restrictions.\n\nEnjoy an ad-free experience with all premium quotes, daily motivation boosters, and affirmation collections available. Personalize your experience with themes and maintain a positive mindset with regular, inspiring content.\n\nStart each day with powerful quotes that ignite passion and drive, helping you build resilience and stay focused on your goals.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01166.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01165.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01167.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01169.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01170.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01168.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "2026.11.8",
+      "versionDate": "2026-12-14T07:44:45.254+00:00",
+      "versionDescription": "Premium features unlocked for full access to daily motivational quotes and affirmations.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01177.ipa",
+      "size": 50953707,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "2026.11.8",
+          "date": "2026-12-14T07:44:45.254+00:00",
+          "localizedDescription": "Premium features unlocked for full access to daily motivational quotes and affirmations.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01177.ipa",
+          "size": 50953707,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Code Runner AI Compiler & IDE",
       "bundleIdentifier": "com.markodevcic.code-runner",
       "developerName": "Cloudbit d.o.o.",
