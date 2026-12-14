@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "WhatsApp Business Watusi",
+      "bundleIdentifier": "net.whatsapp.WhatsAppSMB",
+      "developerName": "WhatsApp Inc.",
+      "subtitle": "WhatsApp Business with Watusi tweaks unlocked",
+      "localizedDescription": "WhatsApp Business Watusi is an enhanced build of WhatsApp Business that combines the official business messaging tools with the powerful Watusi customization suite. This version comes with the latest Watusi tool fully activated, giving you access to a wide range of privacy, appearance, and productivity tweaks that are not available in the standard app.\n\nWith Watusi unlocked, you can take control of your chats and calls like never before. Enjoy advanced privacy options such as hiding your online status, blue ticks, typing indicators, and more. Customize the look and feel of the app with themes, chat bubbles, and font styles. Manage your conversations more efficiently with features like message filtering, auto-reply, and call blocking. Whether you use WhatsApp Business for work or personal communication, these enhancements help you stay productive and private.\n\nThis build is based on the official WhatsApp Business app, so you retain all the core business features like automated messages, labels, and a professional profile, while enjoying the extra flexibility of Watusi. Please note that using modified clients may violate WhatsApp's terms of service, so use responsibly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05013.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05009.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05008.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05014.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05019.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05015.jpg"
+      ],
+      "category": "Social",
+      "version": "26.46.72",
+      "versionDate": "2026-12-14T08:28:36.545+00:00",
+      "versionDescription": "Updated to WhatsApp Business version 26.46.72 with the latest Watusi tool integrated and activated.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05021.ipa",
+      "size": 191739446,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "26.46.72",
+          "date": "2026-12-14T08:28:36.545+00:00",
+          "localizedDescription": "Updated to WhatsApp Business version 26.46.72 with the latest Watusi tool integrated and activated.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05021.ipa",
+          "size": 191739446,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "WhatsApp Watusi 3",
+      "bundleIdentifier": "net.whatsapp.WhatsApp",
+      "developerName": "WhatsApp Inc.",
+      "subtitle": "WhatsApp with Watusi 3 privacy and customization tweaks",
+      "localizedDescription": "WhatsApp Watusi 3 is an enhanced build of WhatsApp that adds the powerful Watusi 3 tweak, giving you deep control over your privacy and chat experience. Hide your online status, typing indicator, last seen, and even the recording indicator for voice notes, so you can browse and reply without anyone knowing.\n\nThe tweak also lets you keep deleted messages and deleted statuses, set a password lock for the entire app or for individual chats, hide specific chats from the main list, and split long videos into shorter segments for easier sharing. All of these options are managed from a dedicated Watusi settings panel inside the app.\n\nThis build supports backups through the Files app and can deliver notifications even when the app is running in the background. Everything else works just like the WhatsApp you know, with the added flexibility of Watusi 3.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04891.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04894.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04895.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04896.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04892.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04893.jpg"
+      ],
+      "category": "Social",
+      "version": "26.46.72",
+      "versionDate": "2026-12-14T08:28:23.185+00:00",
+      "versionDescription": "Updated to WhatsApp version 26.46.72 with the Watusi 3 tweak included. Enjoy enhanced privacy controls, chat hiding, password protection, and deleted message retention.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04910.ipa",
+      "size": 191310620,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "26.46.72",
+          "date": "2026-12-14T08:28:23.185+00:00",
+          "localizedDescription": "Updated to WhatsApp version 26.46.72 with the Watusi 3 tweak included. Enjoy enhanced privacy controls, chat hiding, password protection, and deleted message retention.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04910.ipa",
+          "size": 191310620,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Telegram Channel Hub",
       "bundleIdentifier": "com.telegramchannelhub.hubapp",
       "developerName": "Daniel Bitton",
