@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Masroofi: Zakat & Budget",
+      "bundleIdentifier": "com.rkeboffice.masroofi",
+      "developerName": "RKEB OFFICE COMMERCIAL",
+      "subtitle": "Arabic-first expense tracker with all premium features unlocked",
+      "localizedDescription": "Masroofi is an Arabic-first expense and budget app that works completely offline, with no account, no bank login, and no ads. This enhanced build unlocks all premium features, giving you unlimited wallets, budgets, goals, installments, and zakat saving without any restrictions.\n\nManage your finances effortlessly by pasting bank SMS messages or using the Shortcuts app for automatic logging. The app parses Saudi, Gulf, and Egyptian bank messages on your device, categorizes transactions, and tracks your spending. With all limits removed, you can create as many wallets and budgets as you need, set financial goals, manage installments, and save for zakat with full flexibility.\n\nEnjoy a clean, ad-free experience designed for Arabic speakers, with complete privacy since all data stays on your phone and no personal information is collected.",
+      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00339.jpg",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00340.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00341.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00342.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00343.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00344.jpg"
+      ],
+      "category": "Finance",
+      "version": "2.0.24",
+      "versionDate": "2026-12-14T07:13:54.073+00:00",
+      "versionDescription": "Unlocked all premium features including unlimited wallets, budgets, goals, installments, and zakat saving. Improved KFH message logging and currency confirmation for auto-logging.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00345.ipa",
+      "size": 40449567,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.24",
+          "date": "2026-12-14T07:13:54.073+00:00",
+          "localizedDescription": "Unlocked all premium features including unlimited wallets, budgets, goals, installments, and zakat saving. Improved KFH message logging and currency confirmation for auto-logging.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00345.ipa",
+          "size": 40449567,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Dhahabi: Gold Price & Zakat",
       "bundleIdentifier": "com.dhahabi.app",
       "developerName": "RKEB OFFICE COMMERCIAL",
