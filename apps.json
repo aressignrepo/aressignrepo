@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Pillars of Dust",
+      "bundleIdentifier": "org.nxnative.010058c016092000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch RPG ported for iPhone 16 and newer",
+      "localizedDescription": "Pillars of Dust is a classic-style role-playing game originally released for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build requires iOS 26 or later and delivers the full adventure without any injected tweaks or modifications.\n\nExplore a handcrafted world, engage in turn-based battles, and follow a story-driven quest in a retro-inspired RPG. The game is presented as-is from the Nintendo Switch version, optimized for modern iPhone hardware running iOS 26 and above.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09068.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T23:03:14.4+00:00",
+      "versionDescription": "Initial release of Pillars of Dust for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09069.ipa",
+      "size": 203417543,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T23:03:14.4+00:00",
+          "localizedDescription": "Initial release of Pillars of Dust for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09069.ipa",
+          "size": 203417543,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Pirates on Target",
       "bundleIdentifier": "org.nxnative.01006d401adbe000",
       "developerName": "NXNative",
@@ -31296,38 +31322,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02524.ipa",
           "size": 13034247,
           "minOSVersion": "13.4"
-        }
-      ]
-    },
-    {
-      "name": "Stoic Journal & Mental Health",
-      "bundleIdentifier": "com.mlobodzinski.Stoic",
-      "developerName": "Stoic App Inc.",
-      "subtitle": "Unlocked premium mental health journaling companion",
-      "localizedDescription": "Stoic is your mental health companion that helps you understand your emotions and provides insights on how to be happier, more productive, and overcome obstacles. This enhanced build unlocks all premium features, giving you full access to the complete journaling experience without restrictions.\n\nWith premium unlocked, you can enjoy unlimited journaling prompts, personalized daily planners, mood tracking, and mental health exercises. All advanced features are available to help you build better habits and reflect on your day with no limitations.\n\nStart your day with morning preparation and end with evening reflection, all while tracking your mood and gaining deeper insights into your emotional well-being.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02380.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02385.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02381.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02383.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02382.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02384.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2026.25",
-      "versionDate": "2026-12-14T07:56:38.51+00:00",
-      "versionDescription": "Premium features unlocked for full access to all journaling and mental health tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02386.ipa",
-      "size": 199806173,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "2026.25",
-          "date": "2026-12-14T07:56:38.51+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all journaling and mental health tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02386.ipa",
-          "size": 199806173,
-          "minOSVersion": "17.0"
         }
       ]
     }
