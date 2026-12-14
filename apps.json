@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Hi TV",
+      "bundleIdentifier": "com.vtih.tsil",
+      "developerName": "Hi TV",
+      "subtitle": "Turkish movies and series with unlocked premium features",
+      "localizedDescription": "Hi TV is a streaming app dedicated to Turkish movies and series, offering a wide collection of dramas, films, and episodic content. This enhanced build unlocks all premium features, giving you full access to the entire library without restrictions.\n\nEnjoy unlimited streaming of Turkish movies and series with all premium perks enabled. The app is designed for smooth playback and easy browsing, so you can discover and watch your favorite Turkish content anytime, anywhere.\n\nAll premium features are unlocked in this version, providing an ad-free and unrestricted viewing experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08593.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.7.0",
+      "versionDate": "2026-12-14T19:56:17.03+00:00",
+      "versionDescription": "Version 1.7.0 includes all premium features unlocked for unrestricted access to Turkish movies and series.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08594.ipa",
+      "size": 28660244,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-14T19:56:17.03+00:00",
+          "localizedDescription": "Version 1.7.0 includes all premium features unlocked for unrestricted access to Turkish movies and series.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08594.ipa",
+          "size": 28660244,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Reel AI - Best AI Drama",
       "bundleIdentifier": "com.enso-ai.reelai",
       "developerName": "Enso AI LLC",
@@ -31655,38 +31681,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01708.ipa",
           "size": 23741704,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Live Translator & AI Chat",
-      "bundleIdentifier": "com.amazinpro.voiceTranslatorTranslatePhoto",
-      "developerName": "AmazinPro",
-      "subtitle": "AI translation with unlocked premium features",
-      "localizedDescription": "Break language barriers with live translation and AI chat in one practical app for travel, study, work, and everyday communication. Translate conversations, signs, photos, and text across more than 50 languages. This enhanced build unlocks premium features so you can use all translation tools without restrictions.\n\nEnjoy live voice translation for two-way conversations, camera translation for signs and menus, photo translation with word lookup, text translation in over 50 languages, and an AI chat assistant to practice languages. Premium features are unlocked, giving you full access to all capabilities without needing to purchase or subscribe.\n\nText-to-speech lets you listen to translations, and the AI chat helps you explore language topics and improve communication. All features are available ad-free and without limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01634.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01636.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01637.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01638.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01635.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01633.jpg"
-      ],
-      "category": "Productivity",
-      "version": "50.1.3",
-      "versionDate": "2026-12-14T07:49:24.121+00:00",
-      "versionDescription": "Premium features unlocked for full access to all translation tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01639.ipa",
-      "size": 70199910,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "50.1.3",
-          "date": "2026-12-14T07:49:24.121+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all translation tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01639.ipa",
-          "size": 70199910,
-          "minOSVersion": "15.6"
         }
       ]
     }
