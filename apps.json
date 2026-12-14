@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "TravelAnimator: Journey Route",
+      "bundleIdentifier": "com.travelanimator.routemap",
+      "developerName": "Lascade",
+      "subtitle": "Unlocked premium features for animated travel route videos",
+      "localizedDescription": "TravelAnimator brings your travel memories to life by turning static photos and routes into stunning animated videos. This enhanced build unlocks all premium features, giving you full access to every template, map style, and export option without restrictions.\n\nCreate interactive travel maps, plot your journey with geotagged photos, and showcase countries collected along the way. With premium unlocked, you can use all templates including Picture Trail and Countries Collected, enjoy faster terrain map loading, and export your animations in high quality without watermarks or limitations.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00092.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00093.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00094.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00095.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00096.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00097.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.0.36",
+      "versionDate": "2026-12-14T06:41:49.973+00:00",
+      "versionDescription": "Premium features unlocked for full access to all templates and export options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00098.ipa",
+      "size": 132206465,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "5.0.36",
+          "date": "2026-12-14T06:41:49.973+00:00",
+          "localizedDescription": "Premium features unlocked for full access to all templates and export options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00098.ipa",
+          "size": 132206465,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Music Tutor Plus",
       "bundleIdentifier": "com.jsplash.musictutor",
       "developerName": "Bijoy Thangaraj",
