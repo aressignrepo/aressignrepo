@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "RepCount - Gym Workout Tracker",
+      "bundleIdentifier": "com.simonpersson.repsapp",
+      "developerName": "Siper Apps AB",
+      "subtitle": "Premium unlocked workout tracker for strength training",
+      "localizedDescription": "RepCount is a powerful workout tracker for strength training, now with Premium features unlocked in this enhanced build. Log weights, reps, bodyweight exercises, timed holds, cardio, and more with no ads and no limits on workouts, routines, or exercises.\n\nThis version activates Premium capabilities, giving you access to advanced charts, personal records, supersets, drop sets, and data export. If Premium does not activate automatically, simply close the app from the background and reopen it to apply the unlock.\n\nTrack your progress with warm-up sets, notes, rest timers, Siri and Shortcuts integration, and Apple Health sync. Perfect for any training program, from 5x5 and upper/lower splits to bodybuilding, calisthenics, or home gym workouts.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03567.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03570.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03568.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03571.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03566.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03569.jpg"
+      ],
+      "category": "Utilities",
+      "version": "10.16.0",
+      "versionDate": "2026-12-14T08:06:56.687+00:00",
+      "versionDescription": "Premium features are unlocked in this build. If Premium does not activate automatically, close the app from the background and reopen it.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03578.ipa",
+      "size": 41419577,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "10.16.0",
+          "date": "2026-12-14T08:06:56.687+00:00",
+          "localizedDescription": "Premium features are unlocked in this build. If Premium does not activate automatically, close the app from the background and reopen it.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03578.ipa",
+          "size": 41419577,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "SoundCloud Plus",
+      "bundleIdentifier": "com.soundcloud.TouchApp",
+      "developerName": "SoundCloud Global Limited & Co KG",
+      "subtitle": "Unlock SoundCloud Go+ and download tracks to Files",
+      "localizedDescription": "SoundCloud is the world's largest music discovery platform, giving you access to over 300 million tracks from 30 million artists across 193 countries. This enhanced build adds a built-in mod menu that unlocks SoundCloud Go+ subscription features, including ad-free listening and offline downloads.\n\nWith the NexaSC tweak integrated, you can activate the Plus subscription directly from the app. Once unlocked, you can download any song by tapping the white download icon during playback. Downloaded tracks are stored within the app and can be exported to the Files app for offline use anywhere.\n\nTo get started, long-press the Home button or tap the messages icon, open NexaSC settings, and enable Unlock Plus Subscription. Then restart the app and enjoy premium features without a paid subscription.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03542.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03543.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03538.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03540.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03541.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03539.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "9.0.0",
+      "versionDate": "2026-12-14T08:05:49.865+00:00",
+      "versionDescription": "This version includes the NexaSC tweak to unlock SoundCloud Go+ and enable song downloads. Follow the in-app instructions to activate the Plus subscription and export tracks to Files.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03550.ipa",
+      "size": 164248079,
+      "minOSVersion": "18.5",
+      "versions": [
+        {
+          "version": "9.0.0",
+          "date": "2026-12-14T08:05:49.865+00:00",
+          "localizedDescription": "This version includes the NexaSC tweak to unlock SoundCloud Go+ and enable song downloads. Follow the in-app instructions to activate the Plus subscription and export tracks to Files.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03550.ipa",
+          "size": 164248079,
+          "minOSVersion": "18.5"
+        }
+      ]
+    },
+    {
       "name": "Andarium",
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "Andarium Team",
