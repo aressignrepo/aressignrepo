@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Live Football TV. Soccer Score",
+      "bundleIdentifier": "com.football.streams",
+      "developerName": "Aleksandr Alekseev",
+      "subtitle": "Ad-free live football streams in HD with all Pro features unlocked",
+      "localizedDescription": "Live Football TV. Soccer Score is a football streaming platform that brings live soccer matches, scores, and league coverage straight to your phone. This enhanced build unlocks the full Pro experience and removes restrictions so you can watch live sports channels in the highest available quality without interruptions.\n\nAll premium features are open in this version, including unrestricted access to live sports channel streams at maximum resolution. The build also includes stability fixes to keep playback smooth during long matches. Enjoy live football from major leagues such as the Europa League, England League, Spain League, France League, Germany League, and more, along with real-time scores and football news.\n\nWhether you follow international leagues or local matches, this tweaked release gives you ad-free, unlocked access to HD football streaming on the go.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09046.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09047.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09050.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09048.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09049.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.5.12",
+      "versionDate": "2026-12-14T22:26:35.44+00:00",
+      "versionDescription": "Version 2.5.12 includes unlocked Pro features, ad-free live sports streaming in HD, and stability fixes for smoother playback.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09051.ipa",
+      "size": 37868734,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.5.12",
+          "date": "2026-12-14T22:26:35.44+00:00",
+          "localizedDescription": "Version 2.5.12 includes unlocked Pro features, ad-free live sports streaming in HD, and stability fixes for smoother playback.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09051.ipa",
+          "size": 37868734,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "OCR Image AI",
       "bundleIdentifier": "io.aifusion.ocrimageai",
       "developerName": "AI Fusion",
@@ -31304,38 +31335,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02454.ipa",
           "size": 53058894,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Forza Live: Soccer & Hockey",
-      "bundleIdentifier": "com.footballaddicts.livescoreaddicts",
-      "developerName": "Forza Football AB",
-      "subtitle": "Unlocked premium features for live soccer & hockey scores",
-      "localizedDescription": "Forza Live brings soccer and hockey together in one app, delivering lightning-fast goal alerts, live scores, and comprehensive coverage of leagues like the Premier League, NHL, MLS, and Champions League. This enhanced build unlocks premium features, giving you full access to all the app's capabilities without restrictions.\n\nWith the premium features unlocked, you can enjoy an ad-free experience, customize notifications for lineups, goals, and final scores, and dive deep into detailed stats, standings, and player pages. Whether you follow the ball or the puck, this version ensures you get every update first, exactly the way you want it.\n\nStay ahead of the game with real-time event feeds, starting lineups, and period-by-period hockey updates. From the world's best women's soccer coverage to over 1450 leagues and cups, this unlocked edition puts the complete Forza Live experience at your fingertips.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02339.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02343.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02341.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02340.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02342.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02344.jpg"
-      ],
-      "category": "Utilities",
-      "version": "8.0.1",
-      "versionDate": "2026-12-14T07:56:21.075+00:00",
-      "versionDescription": "Premium features unlocked in this build. Enjoy the complete Forza Live experience with no restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02351.ipa",
-      "size": 156311099,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "8.0.1",
-          "date": "2026-12-14T07:56:21.075+00:00",
-          "localizedDescription": "Premium features unlocked in this build. Enjoy the complete Forza Live experience with no restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02351.ipa",
-          "size": 156311099,
-          "minOSVersion": "17.0"
         }
       ]
     }
