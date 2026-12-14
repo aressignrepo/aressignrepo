@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Supershift - Shift Calendar",
+      "bundleIdentifier": "io.erna",
+      "developerName": "Supershift GmbH",
+      "subtitle": "Unlock Pro features with a simple purchase cancel trick",
+      "localizedDescription": "Supershift is the world's most downloaded shift calendar app, built for nurses, doctors, paramedics, police, firefighters, factory workers, retail staff, and transport crew. This enhanced build unlocks the Pro version using a simple purchase cancel trick: tap to buy the Pro version, then cancel when the purchase popup appears to activate premium features without payment.\n\nWith Pro unlocked, you get full access to advanced scheduling tools, multiple shifts per day, custom emojis and colors, and all premium customization options. No account or internet required—your schedule stays private on your device.\n\nEnjoy a cleaner, faster shift planning experience with all Pro features enabled, including detailed calendar views, event styling, and dark mode color styles.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01722.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01724.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01723.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01721.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01726.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01725.jpg"
+      ],
+      "category": "Productivity",
+      "version": "2026.49",
+      "versionDate": "2026-12-14T07:49:29.842+00:00",
+      "versionDescription": "Pro features unlocked via purchase cancel trick. Includes customizable calendar, outlined events, new Muted dark mode style, and public holidays for 207 additional countries.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01735.ipa",
+      "size": 64637218,
+      "minOSVersion": "18",
+      "versions": [
+        {
+          "version": "2026.49",
+          "date": "2026-12-14T07:49:29.842+00:00",
+          "localizedDescription": "Pro features unlocked via purchase cancel trick. Includes customizable calendar, outlined events, new Muted dark mode style, and public holidays for 207 additional countries.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01735.ipa",
+          "size": 64637218,
+          "minOSVersion": "18"
+        }
+      ]
+    },
+    {
       "name": "Electrical Calculations",
       "bundleIdentifier": "it.Ettore.Electrical-Calculations-FREE",
       "developerName": "Egal Net di Ettore Gallina",
