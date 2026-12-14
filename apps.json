@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Hi TV: Movies & TV Shows AI",
+      "bundleIdentifier": "com.recaa.ninio.aps",
+      "developerName": "Recaa Ninio",
+      "subtitle": "Ad-free streaming for movies and TV shows",
+      "localizedDescription": "Hi TV is an AI-powered entertainment app for discovering and watching movies and TV shows. This enhanced build removes advertisements so you can browse and stream without interruptions.\n\nEnjoy a cleaner, faster viewing experience with all ad content stripped out. The app's core movie and TV show discovery features remain fully accessible, letting you find and watch content without pop-ups or banner ads getting in the way.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08990.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "3.0",
+      "versionDate": "2026-12-14T21:52:29.318+00:00",
+      "versionDescription": "Version 3.0 delivers an ad-free experience for watching movies and TV shows, removing all advertisements from the app.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08991.ipa",
+      "size": 11800087,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-14T21:52:29.318+00:00",
+          "localizedDescription": "Version 3.0 delivers an ad-free experience for watching movies and TV shows, removing all advertisements from the app.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08991.ipa",
+          "size": 11800087,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "DRAGON BALL LEGENDS - KamoHacks",
       "bundleIdentifier": "jp.co.bandainamcoent.BNEI0334",
       "developerName": "Bandai Namco Entertainment Inc.",
@@ -31383,38 +31409,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02277.ipa",
           "size": 42427498,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Watermark Maker - Text on Photos",
-      "bundleIdentifier": "com.ahmetserdarkaradeniz.Batch-Watermarker",
-      "developerName": "RAY INFORMATICS YAZILIM TEKNOLOJI MEDYA DANISMANLIK VE EGITIM TICARET LIMITED SIRKETI",
-      "subtitle": "Unlocked premium watermark tools for photos and videos",
-      "localizedDescription": "Watermark Maker lets you add text, image, or QR code watermarks to multiple photos and videos with just a few taps. This enhanced build unlocks all premium features, giving you full access to advanced watermarking tools without restrictions.\n\nCreate custom watermarks to protect your brand, copyright, and content. Adjust opacity, position, size, and rotation, apply batch processing, and use exclusive templates and fonts. Ideal for photographers, entrepreneurs, artists, and content creators.\n\nEnjoy an ad-free experience with all pro capabilities unlocked, including high-resolution export and unlimited watermark designs.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02345.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02346.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02349.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02347.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02350.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02348.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2.0.1",
-      "versionDate": "2026-12-14T07:55:07.26+00:00",
-      "versionDescription": "Premium features unlocked for full access to all watermarking tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02352.ipa",
-      "size": 16245564,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "2.0.1",
-          "date": "2026-12-14T07:55:07.26+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all watermarking tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02352.ipa",
-          "size": 16245564,
-          "minOSVersion": "17.6"
         }
       ]
     }
