@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Mockview - Mockup Generator",
+      "bundleIdentifier": "com.kavsoft.MockviewApp",
+      "developerName": "Balaji Venkatesh",
+      "subtitle": "Unlocked premium mockup generator for Apple device frames",
+      "localizedDescription": "Mockview wraps your screenshots and screen recordings in realistic Apple device frames such as iPhone, iPad, Mac, and Apple Watch. This enhanced build unlocks premium features so you can create polished app demos, presentations, and App Store assets without limitations.\n\nWith all premium features unlocked, you get full access to the device library, video mockups, keyframe animations, 3D mockups, and advanced customization options. Personalize your mockups with bezels, custom backgrounds, shadows, and more, and arrange multiple device mockups on a single artboard.\n\nPerfect for developers, designers, and marketers who need professional-looking visuals for social media, app listings, or client presentations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03484.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03480.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03477.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03481.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03506.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03487.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.0.5",
+      "versionDate": "2026-12-14T08:05:17.933+00:00",
+      "versionDescription": "Premium features unlocked. Includes iPhone Duo support, updated layout, and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03525.ipa",
+      "size": 109845898,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "5.0.5",
+          "date": "2026-12-14T08:05:17.933+00:00",
+          "localizedDescription": "Premium features unlocked. Includes iPhone Duo support, updated layout, and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03525.ipa",
+          "size": 109845898,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "OsmAnd Maps Travel & Navigate",
       "bundleIdentifier": "net.osmand.maps",
       "developerName": "OsmAND B.V.",
