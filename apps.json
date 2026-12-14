@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "HiTV - Films & Series",
+      "bundleIdentifier": "com.funniesmedia.cqfn",
+      "developerName": "Funnies Media",
+      "subtitle": "Ad-free movies and series with subtitles",
+      "localizedDescription": "HiTV is a streaming app for watching movies and TV series with subtitles. This enhanced build removes advertisements so you can browse and watch without interruptions.\n\nEnjoy a cleaner viewing experience with ad-free playback and subtitle support for films and series. The app is designed for simple navigation and smooth streaming on iOS devices.\n\nThis version focuses on uninterrupted entertainment, letting you follow movies and shows with subtitles and no ad breaks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09027.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T22:12:35.171+00:00",
+      "versionDescription": "Initial release of HiTV 1.0.0 featuring ad-free streaming for movies and series with subtitle support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09028.ipa",
+      "size": 22399427,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T22:12:35.171+00:00",
+          "localizedDescription": "Initial release of HiTV 1.0.0 featuring ad-free streaming for movies and series with subtitle support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09028.ipa",
+          "size": 22399427,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "TV Box: Movies & Live TV Guide",
       "bundleIdentifier": "cloud.neuronest.tvbox",
       "developerName": "Neuronest",
@@ -31340,38 +31366,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02366.ipa",
           "size": 83120405,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Tiny Decisions: Spin Wheel",
-      "bundleIdentifier": "com.nixwang.decision",
-      "developerName": "Hangzhou Tangsuan Network Technology Co., Ltd.",
-      "subtitle": "Unlocked premium features for random questions and choices",
-      "localizedDescription": "Tiny Decisions helps you make quick choices by spinning a custom wheel, generating random numbers, or flipping a coin. This enhanced build unlocks premium features, giving you full access to advanced tools for random questions, answers, and selection between options without restrictions.\n\nWith all premium features opened, you can create unlimited custom wheels, adjust weighted options, hide weights for a clean look, enable no-repeat mode for fair draws, and use the finger picker for group decisions. The unlocked version removes limitations, making it perfect for party games, giveaways, classroom picks, and everyday indecision.\n\nEnjoy a seamless experience with no paywalls, letting you explore every feature freely and make decisions faster and more fun.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02353.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02355.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02357.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02358.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02354.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02356.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "26.15.1",
-      "versionDate": "2026-12-14T07:55:46.606+00:00",
-      "versionDescription": "This version unlocks all premium features, providing full access to random question and answer tools, custom wheels, weighted options, and more without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02365.ipa",
-      "size": 108592590,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "26.15.1",
-          "date": "2026-12-14T07:55:46.606+00:00",
-          "localizedDescription": "This version unlocks all premium features, providing full access to random question and answer tools, custom wheels, weighted options, and more without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02365.ipa",
-          "size": 108592590,
-          "minOSVersion": "17.0"
         }
       ]
     }
