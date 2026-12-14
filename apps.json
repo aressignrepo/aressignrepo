@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AmaZeus: Merge & Shoot",
+      "bundleIdentifier": "com.merge.shooter",
+      "developerName": "Geisha Tokyo Inc.",
+      "subtitle": "Unlimited energy, max attack, invincible hero & more",
+      "localizedDescription": "AmaZeus: Merge & Shoot is a fast-paced merge shooter where you combine weapons and skills to defend the world from relentless monster waves. This enhanced build includes a powerful set of gameplay modifiers that make every battle easier and more rewarding.\n\nWith unlimited energy you can play as long as you want without waiting. Your hero has invincible health and maximum attack power, while enemies deal zero damage. The last wave always triggers the final battle, and AKF rewards are collected automatically so you never miss loot. These tweaks let you focus on merging, experimenting with skill combinations, and progressing through stages at your own pace.\n\nWhether you want to test new strategies or simply enjoy the game without limits, this version gives you the upper hand in every fight.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06453.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06458.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06455.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06456.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06457.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06454.jpg"
+      ],
+      "category": "Games",
+      "version": "1.4.64",
+      "versionDate": "2026-12-14T09:04:41.202+00:00",
+      "versionDescription": "Enhanced version 1.4.64 with unlimited energy, invincible hero, max attack, zero enemy damage, guaranteed final wave, and automatic AKF reward collection.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06461.ipa",
+      "size": 425529524,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.4.64",
+          "date": "2026-12-14T09:04:41.202+00:00",
+          "localizedDescription": "Enhanced version 1.4.64 with unlimited energy, invincible hero, max attack, zero enemy damage, guaranteed final wave, and automatic AKF reward collection.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06461.ipa",
+          "size": 425529524,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Dungeon Store",
       "bundleIdentifier": "com.EnterBase.DungeonStore",
       "developerName": "Shun Nishida",
