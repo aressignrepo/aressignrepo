@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Underdark: Defense",
+      "bundleIdentifier": "com.FreeDust.UnderDark",
+      "developerName": "SeungHo Chung",
+      "subtitle": "Tower defense with damage, defense & reward multipliers",
+      "localizedDescription": "Underdark: Defense is a one-handed tower defense game where you protect the Eternal Flame from endless waves of dark forces. Place towers, pick growth buffs, and command unique heroes to hold the line.\n\nThis enhanced build includes a mod menu with powerful multipliers. Enable damage and defense multipliers to strengthen your towers and heroes, and turn on the reward multiplier to speed up progression (disable it once you have enough). The final wave is always available, and all ads are removed for uninterrupted play.\n\nCustomize your defense strategy, level up your guardians, and enjoy a smoother, faster, and ad-free experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05821.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05816.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05820.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05818.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05819.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05817.jpg"
+      ],
+      "category": "Games",
+      "version": "3.5.9",
+      "versionDate": "2026-12-14T08:52:31.92+00:00",
+      "versionDescription": "Version 3.5.9 includes the mod menu with damage, defense, and reward multipliers, always-available final wave, and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05822.ipa",
+      "size": 224341729,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.5.9",
+          "date": "2026-12-14T08:52:31.92+00:00",
+          "localizedDescription": "Version 3.5.9 includes the mod menu with damage, defense, and reward multipliers, always-available final wave, and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05822.ipa",
+          "size": 224341729,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Drone Strike: Gunship War",
       "bundleIdentifier": "com.drone.strike.gunshipwar",
       "developerName": "VNGGames",
