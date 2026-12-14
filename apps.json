@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Paint by Number Coloring Game",
+      "bundleIdentifier": "com.paint.bynumber",
+      "developerName": "Oakever Games",
+      "subtitle": "Free in-app purchases unlocked for endless coloring",
+      "localizedDescription": "Paint by Number is a relaxing coloring and puzzle game with over 30,000 artworks from top artists worldwide. This enhanced build unlocks the in-app store for free: simply tap to purchase any item and cancel the payment prompt to receive it at no cost.\n\nEnjoy unlimited access to premium artwork packs, special brushes, and other paid content without spending anything. The game retains its full coloring experience with easy number-guided painting across categories like fantasy, nature, and animals.\n\nThis version includes the free store unlock, allowing you to expand your creative library effortlessly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06693.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06694.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06695.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06692.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06696.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06697.jpg"
+      ],
+      "category": "Games",
+      "version": "5.1.19",
+      "versionDate": "2026-12-14T09:06:54.547+00:00",
+      "versionDescription": "Version 5.1.19 includes the free store unlock, letting you obtain in-app purchases at no cost by tapping buy and canceling the prompt.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06698.ipa",
+      "size": 112558817,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.1.19",
+          "date": "2026-12-14T09:06:54.547+00:00",
+          "localizedDescription": "Version 5.1.19 includes the free store unlock, letting you obtain in-app purchases at no cost by tapping buy and canceling the prompt.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06698.ipa",
+          "size": 112558817,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Godus",
+      "bundleIdentifier": "com.mobage.ww.a1913.godusios",
+      "developerName": "22Cans",
+      "subtitle": "Play God with frozen resources and unlimited diamonds",
+      "localizedDescription": "Godus is a captivating god game where you shape the world, nurture followers, and guide civilization from primitive ages to modern times. This enhanced build includes powerful modifications that let you enjoy the experience without resource constraints.\n\nWith frozen resources, your supplies remain stable and never deplete, allowing you to build and expand freely. Additionally, you have unlimited diamonds, giving you access to premium content and speeding up progress. These tweaks let you focus on the creative and strategic aspects of godhood without worrying about resource management.\n\nShape landscapes, cast miracles, and watch your followers thrive in a fully simulated world. Whether you're sculpting rivers or unleashing meteors, this version ensures your divine power is never limited by resources.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06643.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06644.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06646.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06648.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06647.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06645.jpg"
+      ],
+      "category": "Games",
+      "version": "1.29054",
+      "versionDate": "2026-12-14T09:06:31.497+00:00",
+      "versionDescription": "Enhanced with frozen resources and unlimited diamonds for a smoother, unrestricted god game experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06655.ipa",
+      "size": 186375898,
+      "minOSVersion": "13",
+      "versions": [
+        {
+          "version": "1.29054",
+          "date": "2026-12-14T09:06:31.497+00:00",
+          "localizedDescription": "Enhanced with frozen resources and unlimited diamonds for a smoother, unrestricted god game experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06655.ipa",
+          "size": 186375898,
+          "minOSVersion": "13"
+        }
+      ]
+    },
+    {
       "name": "Endless Wander - Roguelike RPG",
       "bundleIdentifier": "com.FirstPickStudios.Endless-Wander",
       "developerName": "First Pick Studios",
