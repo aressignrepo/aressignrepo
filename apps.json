@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Progress: Goal & Habit Tracker",
+      "bundleIdentifier": "com.shayesapps.progress",
+      "developerName": "Shayes Apps LLC",
+      "subtitle": "Unlocked premium goal and habit tracking features",
+      "localizedDescription": "Progress helps you set and track any goal you can count, from savings and books to miles and workouts. This enhanced build unlocks premium features so you can fully manage your goals and habits without limitations.\n\nWith all premium features unlocked, you can access goal forecasts, due dates, daily pace, trends and history, widgets, quick actions, and goals that reset automatically. Track your progress with detailed charts and stay on top of your targets with ease.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00106.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00107.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00108.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00109.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00110.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00111.jpg"
+      ],
+      "category": "Productivity",
+      "version": "9.0.1",
+      "versionDate": "2026-12-14T06:43:05.135+00:00",
+      "versionDescription": "Unlocked premium features for full goal and habit tracking.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00112.ipa",
+      "size": 21082588,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "9.0.1",
+          "date": "2026-12-14T06:43:05.135+00:00",
+          "localizedDescription": "Unlocked premium features for full goal and habit tracking.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00112.ipa",
+          "size": 21082588,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Price Tracker: AnyTracker",
       "bundleIdentifier": "com.shervinkoushan.anytracker",
       "developerName": "Shervin Koushan",
