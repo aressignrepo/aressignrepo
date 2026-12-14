@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "OneFootball Live Soccer scores",
+      "bundleIdentifier": "de.motain.iliga",
+      "developerName": "Onefootball GmbH",
+      "subtitle": "Ad-free live soccer scores, stats, news & highlights",
+      "localizedDescription": "OneFootball is your go-to app for live soccer scores, match details, stats, news, and video highlights from leagues like the Premier League, LaLiga, UEFA Champions League, MLS, and Liga MX. This enhanced build removes all advertisements, giving you a clean, uninterrupted experience while following your favorite teams and players.\n\nWith this ad-free version, you can dive straight into live match tickers, in-depth team and player profiles, breaking news, transfer rumors, and exclusive content without any distractions. Stay on top of every goal, fixture, and headline as the season unfolds.\n\nWhether you're tracking the race for the MLS title, following Barcelona or Real Madrid, or keeping up with your local club, OneFootball delivers everything you need in one place.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02563.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02560.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02561.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02562.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02564.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02565.jpg"
+      ],
+      "category": "Utilities",
+      "version": "16.214",
+      "versionDate": "2026-12-14T07:57:33.279+00:00",
+      "versionDescription": "This build removes all advertisements for an uninterrupted soccer experience. Includes the latest app version with minor bug fixes and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02566.ipa",
+      "size": 123357419,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "16.214",
+          "date": "2026-12-14T07:57:33.279+00:00",
+          "localizedDescription": "This build removes all advertisements for an uninterrupted soccer experience. Includes the latest app version with minor bug fixes and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02566.ipa",
+          "size": 123357419,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Video Summariser for YouTube",
+      "bundleIdentifier": "video.summary.ai",
+      "developerName": "Vista Mobile",
+      "subtitle": "AI video summaries with unlocked premium features",
+      "localizedDescription": "Turn any long YouTube video into a clear summary in seconds. Paste a link and get key points, chapter-by-chapter notes, and a full transcript before the intro is even over. This enhanced build unlocks all premium features so you can enjoy the complete experience without restrictions.\n\nWith premium features unlocked, you get AI summaries in seconds, tap-to-jump timestamps that link back to the exact second in the video, key moments and chapters, full transcripts, natural text-to-speech reading, summaries in your own language, and a history of saved summaries with time saved. Share and copy summaries to friends, notes apps, or study groups.\n\nNo more scrubbing through long videos for the one thing you actually needed. The app reads the video's own captions for more accurate key points and chapters, and the clean design makes navigating summaries effortless.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02629.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02630.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02628.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02632.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02633.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02631.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.4.0",
+      "versionDate": "2026-12-14T07:57:33.057+00:00",
+      "versionDescription": "Premium features unlocked in this build. Summaries now read the video's own captions for more accurate key points and chapters, with a new Transcript tab and tap-to-jump chapter times.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02635.ipa",
+      "size": 12950597,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-14T07:57:33.057+00:00",
+          "localizedDescription": "Premium features unlocked in this build. Summaries now read the video's own captions for more accurate key points and chapters, with a new Transcript tab and tap-to-jump chapter times.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02635.ipa",
+          "size": 12950597,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "MoneyCoach AI Budget Planner",
       "bundleIdentifier": "com.duuro.moneyCoach",
       "developerName": "MoneyCoach UG",
