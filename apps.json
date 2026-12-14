@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Nekograms+",
+      "bundleIdentifier": "com.HungrySky.NekogramsPlus",
+      "developerName": "Hungry Sky Pty Ltd",
+      "subtitle": "Adorable cat puzzle game with seasonal events",
+      "localizedDescription": "Nekograms+ is a charming puzzle game where you help adorable cats find the perfect spot to nap. Slide and arrange cat tiles on the grid so every kitty has a cozy cushion, solving increasingly clever logic puzzles. This build includes the full Fall 2026 seasonal update, adding three limited-time events and new achievements to earn.\n\nCelebrate autumn with the Mushroom Forest event in September, where falling leaves decorate your daily stroll and playing a Daily Puzzle unlocks the Autumn Leaves achievement. In October, Spooksville brings ghostly cats to a graveyard, with Candy Collector and Goosebumps achievements to discover. November's Harvest Feast invites you to gather around the table and earn the Pumpkin Pie achievement. Play a Daily Puzzle during each Fall event to collect the seasonal Fall Badge.\n\nWith its relaxing atmosphere, cute feline stars, and brain-teasing puzzles, Nekograms+ is perfect for quick sessions or long cozy play. The Fall update also includes bug fixes and improvements for a smoother experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04687.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04684.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04689.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04686.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04685.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04688.jpg"
+      ],
+      "category": "Games",
+      "version": "1.14.1",
+      "versionDate": "2026-12-14T08:19:01.2+00:00",
+      "versionDescription": "Fall 2026 update adds three seasonal events (Mushroom Forest, Spooksville, Harvest Feast), new achievements, and the Fall Badge, plus bug fixes and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04690.ipa",
+      "size": 219833327,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.14.1",
+          "date": "2026-12-14T08:19:01.2+00:00",
+          "localizedDescription": "Fall 2026 update adds three seasonal events (Mushroom Forest, Spooksville, Harvest Feast), new achievements, and the Fall Badge, plus bug fixes and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04690.ipa",
+          "size": 219833327,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Bleak Sword",
       "bundleIdentifier": "com.devolver.bleaksword",
       "developerName": "Devolver",
