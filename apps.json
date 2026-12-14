@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Who: Premium True Caller ID",
+      "bundleIdentifier": "com.highlandlaps.who-spam",
+      "developerName": "RD LABS LLC",
+      "subtitle": "Premium caller ID with spam blocking and unlocked features",
+      "localizedDescription": "Who: Premium True Caller ID helps you identify every caller, block nuisance calls and texts, and look up unknown numbers in seconds. This enhanced build unlocks premium features so you can enjoy the full caller ID and spam protection experience without subscription restrictions.\n\nWith machine learning and millions of community reports, the app keeps your phone safe and quiet. The unlocked version provides advanced spam blocking, caller identification, and access to premium tools that normally require a paid subscription, giving you complete control over incoming calls and messages.\n\nActivate the app in Settings > Phone > Call Blocking & Identification to start using the enhanced caller ID and spam blocking features immediately.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00945.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00946.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00944.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00947.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00949.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00948.jpg"
+      ],
+      "category": "Utilities",
+      "version": "14.0.1",
+      "versionDate": "2026-12-14T07:44:57.091+00:00",
+      "versionDescription": "Premium features unlocked in this version. Enjoy full caller ID and spam blocking without subscription.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00950.ipa",
+      "size": 237051948,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "14.0.1",
+          "date": "2026-12-14T07:44:57.091+00:00",
+          "localizedDescription": "Premium features unlocked in this version. Enjoy full caller ID and spam blocking without subscription.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00950.ipa",
+          "size": 237051948,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "IPTV Player - Opus",
       "bundleIdentifier": "com.handy.optus",
       "developerName": "BIEL LLC",
