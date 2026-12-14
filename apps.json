@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "TikTok DL",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "developerName": "TikTok Ltd.",
+      "subtitle": "Ad-free TikTok with watermark-free downloads & 240-char comments",
+      "localizedDescription": "TikTok DL is an enhanced version of TikTok that lets you download every video and photo without a watermark, removes ads, and unlocks a wide range of customization and privacy features. This build includes the DLTikTok tweak, giving you more control over your feed, comments, and downloads.\n\nWith TikTok DL you can increase comment length to 240 characters, change the content region, view video creation dates, and see the total number of videos on any user's profile. The app can automatically go to the next video after the current one ends, hide interface buttons, save profile pictures, and play muted videos with sound. Links open directly in Safari, the app can launch on the Following feed instead of For You, and you can copy descriptions, usernames, and bios. Additional options include always showing the progress bar, preventing video loops, locking the app with Face ID or passcode, always showing the Watched button, and a Picture-in-Picture mode.\n\nAll these features are built into the app, giving you a more private, ad-free, and customizable TikTok experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04971.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04974.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04976.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04972.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04975.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04973.jpg"
+      ],
+      "category": "Social",
+      "version": "48.0.0",
+      "versionDate": "2026-12-14T08:30:58.575+00:00",
+      "versionDescription": "Initial release of TikTok DL based on TikTok 48.0.0, featuring watermark-free downloads, ad removal, extended comments, region change, and many customization options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04981.ipa",
+      "size": 539505310,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "48.0.0",
+          "date": "2026-12-14T08:30:58.575+00:00",
+          "localizedDescription": "Initial release of TikTok DL based on TikTok 48.0.0, featuring watermark-free downloads, ad removal, extended comments, region change, and many customization options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04981.ipa",
+          "size": 539505310,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Snapchat",
+      "bundleIdentifier": "com.toyopagroup.picaboo",
+      "developerName": "Snap, Inc.",
+      "subtitle": "Snapchat 14.27.0 clean IPA for sideloading",
+      "localizedDescription": "Snapchat is a fast and fun way to share the moment with your friends and family. This is a clean, unmodified IPA of Snapchat version 14.27.0, provided for sideloading and testing purposes. It contains no injected tweaks or modifications.\n\nUse this build to install Snapchat on compatible devices running iOS 15.0 or later. All standard Snapchat features are included: snapping photos and videos, Lenses and Filters, Chat, Stories, Spotlight, and more. No additional features or unlocks are present in this package.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05103.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05104.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05107.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05105.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05108.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05106.jpg"
+      ],
+      "category": "Social",
+      "version": "14.27.0",
+      "versionDate": "2026-12-14T08:30:55.178+00:00",
+      "versionDescription": "Clean build of Snapchat version 14.27.0 with no modifications.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05109.ipa",
+      "size": 173551278,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "14.27.0",
+          "date": "2026-12-14T08:30:55.178+00:00",
+          "localizedDescription": "Clean build of Snapchat version 14.27.0 with no modifications.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05109.ipa",
+          "size": 173551278,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Messenger Flow",
       "bundleIdentifier": "com.facebook.Messenger",
       "developerName": "Meta Platforms, Inc.",
