@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MySwimPro: #1 Swim Workout App",
+      "bundleIdentifier": "com.myswimpro.apps.MySwimPro",
+      "developerName": "MySwimPro, Inc.",
+      "subtitle": "Premium swim training unlocked with personalized workouts",
+      "localizedDescription": "MySwimPro is a personalized swim training app that helps you swim faster with custom workouts, training plans, and detailed tracking. This enhanced build unlocks all premium features, giving you full access to every plan, workout, and coaching tool without a subscription.\n\nWith premium activated, you can enjoy unlimited training plans for speed, endurance, weight loss, triathlon, and open water. Get a fresh Workout of the Day every day, smart intervals that adapt as you improve, and coach chat for personalized advice. Track your pool and open water swims with Apple Watch, monitor distance, pace, strokes, splits, SWOLF, and heart rate, and follow technique drills and dryland workouts for strength and mobility.\n\nThis version includes all premium content unlocked, so you can train with every feature available from the start. Simply create a new account to begin your swim training journey.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08234.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08235.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08236.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08239.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08238.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08237.jpg"
+      ],
+      "category": "Utilities",
+      "version": "9.11.2",
+      "versionDate": "2026-12-14T17:09:57.946+00:00",
+      "versionDescription": "Version 9.11.2 includes premium features activated and general performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08240.ipa",
+      "size": 66466087,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "9.11.2",
+          "date": "2026-12-14T17:09:57.946+00:00",
+          "localizedDescription": "Version 9.11.2 includes premium features activated and general performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08240.ipa",
+          "size": 66466087,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Lyfta Gym & Workout Tracker",
       "bundleIdentifier": "com.lyftaios",
       "developerName": "Lindberg Development AS",
@@ -31706,38 +31738,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01307.ipa",
           "size": 26673796,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "CorrectMe Grammar AI Keyboard",
-      "bundleIdentifier": "com.MateKovacs.EnglishCheckerLite",
-      "developerName": "Teleprompter LLC",
-      "subtitle": "AI grammar keyboard with Pro features unlocked",
-      "localizedDescription": "CorrectMe Grammar AI Keyboard is an intelligent keyboard that fixes grammar, translates, paraphrases, and rewrites text directly in any app without copying and pasting. This enhanced build unlocks the premium features so you can use the full AI-powered keyboard experience without restrictions.\n\nWith Pro features unlocked, you can access advanced AI actions on the keyboard, including grammar correction with visible changes, tone adjustment, paraphrasing, translation, and custom prompts. Dictation is also available, letting you speak and have your words appear as text in multiple languages.\n\nThe keyboard supports autocorrect and suggestions in two languages simultaneously, emoji search, customizable themes, and a personal photo keyboard. It works across all your apps, making it easy to write clearly and confidently everywhere.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01323.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01320.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01322.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01325.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01324.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01321.jpg"
-      ],
-      "category": "Productivity",
-      "version": "6.0.3",
-      "versionDate": "2026-12-14T07:45:43.35+00:00",
-      "versionDescription": "Pro features unlocked in this build. Enjoy the full AI keyboard experience without limitations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01327.ipa",
-      "size": 19455754,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "6.0.3",
-          "date": "2026-12-14T07:45:43.35+00:00",
-          "localizedDescription": "Pro features unlocked in this build. Enjoy the full AI keyboard experience without limitations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01327.ipa",
-          "size": 19455754,
-          "minOSVersion": "17.0"
         }
       ]
     }
