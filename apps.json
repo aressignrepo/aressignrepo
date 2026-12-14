@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "NoPing",
+      "bundleIdentifier": "com.noping.gaming.vpn",
+      "developerName": "1ncrivel Sistemas",
+      "subtitle": "High-performance ping reduction with unlocked premium features",
+      "localizedDescription": "NoPing is a high-performance latency reduction tool that uses multi-route solutions to minimize ping, correct packet loss, and prevent disconnects. This enhanced build unlocks premium features, giving you full access to all advanced routing and optimization capabilities without restrictions.\n\nWith the premium features unlocked, you can enjoy maximum ping reduction, automatic selection of the best routes, and stable connections for gaming and other latency-sensitive applications. The app works like an internet GPS, deviating from problematic routes to ensure the shortest possible ping.\n\nExperience smoother gameplay and more reliable connections with all the benefits of NoPing's premium tier included in this version.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00187.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00188.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00189.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00190.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00191.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.1.46",
+      "versionDate": "2026-12-14T06:51:32.748+00:00",
+      "versionDescription": "This version includes unlocked premium features for full access to NoPing's latency reduction capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00192.ipa",
+      "size": 46526519,
+      "minOSVersion": "16.3",
+      "versions": [
+        {
+          "version": "2.1.46",
+          "date": "2026-12-14T06:51:32.748+00:00",
+          "localizedDescription": "This version includes unlocked premium features for full access to NoPing's latency reduction capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00192.ipa",
+          "size": 46526519,
+          "minOSVersion": "16.3"
+        }
+      ]
+    },
+    {
       "name": "Busuu: Language Learning App",
       "bundleIdentifier": "com.busuu.english.app",
       "developerName": "Busuu Limited",
