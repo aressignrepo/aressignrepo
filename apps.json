@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "No Limit Drag Racing 2",
+      "bundleIdentifier": "com.battlecreek.nolimit2",
+      "developerName": "Battle Creek Games, LLC",
+      "subtitle": "Drag racing with unlimited gold, cash & VIP enabled",
+      "localizedDescription": "No Limit Drag Racing 2 is a realistic drag racing simulation with a physics engine built on real drag racing. This enhanced build unlocks unlimited gold and cash, and enables VIP status from the start, so you can upgrade, tune, and customize your cars without grinding.\n\nEnjoy full car customization with paint, wraps, and decals, advanced tuning for gearing, suspension, and timing, plus dyno testing. Compete on global leaderboards and battle real players worldwide in multiplayer races. With unlimited resources and VIP enabled, you can build your dream garage and dominate the track right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07174.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07173.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07172.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07175.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07176.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07171.jpg"
+      ],
+      "category": "Games",
+      "version": "2.33.3",
+      "versionDate": "2026-12-14T09:23:49.309+00:00",
+      "versionDescription": "Enhanced version with unlimited gold, unlimited cash, and VIP enabled. Based on version 2.33.3 with dealership redesign, background vehicle downloads, championship tweaks, and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07180.ipa",
+      "size": 1103044821,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.33.3",
+          "date": "2026-12-14T09:23:49.309+00:00",
+          "localizedDescription": "Enhanced version with unlimited gold, unlimited cash, and VIP enabled. Based on version 2.33.3 with dealership redesign, background vehicle downloads, championship tweaks, and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07180.ipa",
+          "size": 1103044821,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Tom and Jerry Blast",
       "bundleIdentifier": "com.steer.tomjerryblast",
       "developerName": "Steer Studios",
@@ -31698,32 +31730,6 @@
           "localizedDescription": "Premium features unlocked. Includes save new and changed passwords from Safari and apps, strong password suggestions, and improved AutoFill reliability.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00534.ipa",
           "size": 28495079,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Dopamine",
-      "bundleIdentifier": "com.opa334.Dopamine",
-      "developerName": "opa334",
-      "subtitle": "Semi-untethered jailbreak for iOS 15.0 - 17.3.1",
-      "localizedDescription": "Dopamine is a semi-untethered jailbreak tool for iOS 15.0 through 17.3.1 on A14-A17 Pro devices, and iOS 15.0 through 18.7.1 plus 26.0 to 26.0.1 on A8-A13 devices. This build provides a clean, reliable jailbreak experience with no injected tweaks or modifications, delivering the official Dopamine jailbreak as intended.\n\nIt supports a wide range of iPhones and iPads, including iPhone 12 through iPhone 15 Pro Max, iPad Pro 11-inch (3rd and 4th generation), iPad Pro 12.9-inch (5th and 6th generation), and various M1/M2 Macs. The tool is designed to be user-friendly, allowing you to jailbreak your device and install package managers like Sileo or Zebra to customize your iOS experience.\n\nDopamine is actively maintained and updated to support the latest compatible iOS versions, ensuring stability and security for your jailbroken device.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00510.jpg",
-      "screenshotURLs": [],
-      "category": "Utilities",
-      "version": "3.0.12",
-      "versionDate": "2026-12-14T07:35:16.995+00:00",
-      "versionDescription": "Dopamine 3.0.12 includes support for iOS 15.0 through 17.3.1 on A14-A17 Pro devices, and iOS 15.0 through 18.7.1 plus 26.0 to 26.0.1 on A8-A13 devices. This version provides a stable semi-untethered jailbreak experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00511.ipa",
-      "size": 55420784,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.0.12",
-          "date": "2026-12-14T07:35:16.995+00:00",
-          "localizedDescription": "Dopamine 3.0.12 includes support for iOS 15.0 through 17.3.1 on A14-A17 Pro devices, and iOS 15.0 through 18.7.1 plus 26.0 to 26.0.1 on A8-A13 devices. This version provides a stable semi-untethered jailbreak experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00511.ipa",
-          "size": 55420784,
           "minOSVersion": "15.0"
         }
       ]
