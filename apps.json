@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Granny - KamoHacks",
+      "bundleIdentifier": "com.dvloper.granny",
+      "developerName": "KamoHacks",
+      "subtitle": "Horror escape with ESP, freeze, and blind Granny mods",
+      "localizedDescription": "Granny is a tense horror escape game where you must sneak out of a locked house while avoiding a terrifying pursuer who hears every sound. This enhanced KamoHacks build adds powerful mod features that give you a major advantage, making it easier to explore, locate key items, and survive.\n\nThe mod includes ESP Granny, which lets you see Granny through walls at all times, and ESP Items to instantly locate all interactive objects needed to escape. You can also freeze Granny in place to temporarily immobilize threats, and blind Granny so she won't attack or detect you, allowing you to move freely without fear.\n\nWith these tweaks, you can focus on solving puzzles and finding your way out without the constant pressure of being caught. The original five-day survival challenge remains, but now you have the tools to outsmart Granny at every turn.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09122.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09127.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09125.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09124.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09123.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09126.jpg"
+      ],
+      "category": "Games",
+      "version": "1.8.6",
+      "versionDate": "2026-12-14T23:49:14.835+00:00",
+      "versionDescription": "Added ESP Granny, ESP Items, Freeze Granny, and Blind Granny mod features for enhanced gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09128.ipa",
+      "size": 435650074,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.8.6",
+          "date": "2026-12-14T23:49:14.835+00:00",
+          "localizedDescription": "Added ESP Granny, ESP Items, Freeze Granny, and Blind Granny mod features for enhanced gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09128.ipa",
+          "size": 435650074,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Football League 2027",
       "bundleIdentifier": "com.football.soccer.league",
       "developerName": "Mobile Soccer",
@@ -31210,38 +31242,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02545.ipa",
           "size": 132466608,
           "minOSVersion": "18.6"
-        }
-      ]
-    },
-    {
-      "name": "Game Maps IRL",
-      "bundleIdentifier": "com.retryapps.game.maps.irl",
-      "developerName": "Retry Apps Software Limited Company",
-      "subtitle": "Unlocked game-style maps with all premium features",
-      "localizedDescription": "Game Maps IRL transforms everyday navigation into a thrilling adventure by reimagining your current location in the distinctive styles of classic game maps. This enhanced build unlocks all premium features, giving you full access to every stylized map design and navigation option without restrictions.\n\nExplore the world through iconic game-inspired maps, enjoy the best turn-by-turn navigation experience on Apple CarPlay, and personalize your journey by saving your home location for quick access. The unlocked features ensure you can switch between all available map styles and enjoy a seamless, ad-free navigation experience.\n\nWhether you're exploring a new city or just driving to work, Game Maps IRL makes navigation fun and immersive with its unique game map aesthetics.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02608.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02607.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02611.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02613.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02609.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02612.jpg"
-      ],
-      "category": "Games",
-      "version": "2.8",
-      "versionDate": "2026-12-14T07:57:29.296+00:00",
-      "versionDescription": "Unlocked all premium features and map styles. Includes Snowfall Mode, bug fixes, and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02614.ipa",
-      "size": 86770845,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "2.8",
-          "date": "2026-12-14T07:57:29.296+00:00",
-          "localizedDescription": "Unlocked all premium features and map styles. Includes Snowfall Mode, bug fixes, and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02614.ipa",
-          "size": 86770845,
-          "minOSVersion": "15.1"
         }
       ]
     }
