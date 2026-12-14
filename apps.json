@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Double Camera",
+      "bundleIdentifier": "com.dayworks.double",
+      "developerName": "Applorium Ltd",
+      "subtitle": "Record front and back cameras simultaneously, Pro unlocked",
+      "localizedDescription": "Double Camera lets you record with your front and back cameras at the same time, capturing your reaction and the moment in one take. This enhanced build unlocks all Pro features, giving you unlimited videos, every layout, and all editing tools without restrictions.\n\nChoose from side-by-side, top-and-bottom, or picture-in-picture layouts, drag videos into place, and swap cameras with a single tap. Customize border colors, widths, and background colors, with video stabilization on both cameras for smooth footage.\n\nPerfect for reaction videos, vlogs, travel content, interviews, and storytelling. Save directly to Photos and share anywhere.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00868.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00871.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00869.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00872.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00873.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00870.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.7",
+      "versionDate": "2026-12-14T07:42:26.827+00:00",
+      "versionDescription": "Pro features unlocked for unlimited recording and full customization.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00881.ipa",
+      "size": 39872151,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-12-14T07:42:26.827+00:00",
+          "localizedDescription": "Pro features unlocked for unlimited recording and full customization.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00881.ipa",
+          "size": 39872151,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "SUFLER.PRO",
       "bundleIdentifier": "pro.sufler.teleprompter",
       "developerName": "Andrey Potapov",
