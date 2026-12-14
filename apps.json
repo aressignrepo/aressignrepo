@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MUSL",
+      "bundleIdentifier": "com.musl.fit",
+      "developerName": "Esam Safouq",
+      "subtitle": "Unlocked premium health & fitness plans, tracking and tools",
+      "localizedDescription": "MUSL is your ultimate companion for achieving your health and fitness goals. This enhanced build unlocks all premium features, giving you full access to smart workout plans, nutrition tracking, progress monitoring, and more without any purchase required.\n\nEnjoy 30-day and 90-day workout programs for all fitness levels, accurate calorie counting, and detailed progress tracking for workouts, achievements, and streaks. Reminders and notifications help you stay consistent on your journey.\n\nWith a clean, user-friendly interface and motivating colors, MUSL helps you stay focused and enjoy your fitness journey. Your health and fitness start with one simple step.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04098.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04101.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04097.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04096.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04099.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04100.jpg"
+      ],
+      "category": "Utilities",
+      "version": "23",
+      "versionDate": "2026-12-14T08:11:03.349+00:00",
+      "versionDescription": "Unlocked premium features. Includes smart workout plans, nutrition tracking, progress tracking, and reminders.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04115.ipa",
+      "size": 24260321,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "23",
+          "date": "2026-12-14T08:11:03.349+00:00",
+          "localizedDescription": "Unlocked premium features. Includes smart workout plans, nutrition tracking, progress tracking, and reminders.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04115.ipa",
+          "size": 24260321,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "30 Day Fitness at Home",
       "bundleIdentifier": "com.abishkking.30dayfitness",
       "developerName": "Leap Health",
