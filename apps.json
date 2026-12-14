@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MealPrepPro Planner & Recipes",
+      "bundleIdentifier": "com.nibbleapps.MealPrepPro",
+      "developerName": "Nibble Apps Ltd",
+      "subtitle": "Unlocked premium meal planning, recipes & grocery lists",
+      "localizedDescription": "MealPrepPro is a smart meal planner that adapts to your schedule, food preferences and goals, helping you prep healthy meals in advance and save time and money. This enhanced build unlocks all premium features so you can fully customize your meal plans, access every recipe, and manage grocery shopping without restrictions.\n\nWith premium unlocked, you can personalize plans to your allergies, dislikes and food preferences, choose from high-protein, low-carb, custom macros, vegan, Mediterranean and more, and add your partner or family to stay on track together. The smart grocery list consolidates exactly what you need and organizes everything by aisle for effortless shopping.\n\nSimply tap restore purchases to activate the unlocked features and enjoy the complete MealPrepPro experience with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00729.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00733.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00734.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00730.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00731.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00732.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "4.6",
+      "versionDate": "2026-12-14T07:41:11.062+00:00",
+      "versionDescription": "Premium features unlocked in this version. Tap restore purchases to access all personalized meal plans, recipes, and smart grocery lists.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00735.ipa",
+      "size": 160042457,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "4.6",
+          "date": "2026-12-14T07:41:11.062+00:00",
+          "localizedDescription": "Premium features unlocked in this version. Tap restore purchases to access all personalized meal plans, recipes, and smart grocery lists.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00735.ipa",
+          "size": 160042457,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Private Camera & PiP: NoCam",
       "bundleIdentifier": "com.ucargiray.DarkCamera",
       "developerName": "Ahmet Giray Ucar",
