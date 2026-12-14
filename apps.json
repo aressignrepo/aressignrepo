@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Steps Air: Step & Walk Tracker",
+      "bundleIdentifier": "co.airapps.steps",
+      "developerName": "Air Apps Systems",
+      "subtitle": "Unlocked premium step tracker with daily activity insights",
+      "localizedDescription": "Steps Air is your personal walking coach and step tracker that automatically counts your daily steps, calories burned, and walking distance. This enhanced build unlocks premium features so you can access all advanced tracking tools without restrictions.\n\nWith the premium features unlocked, you can enjoy personalized walking plans, detailed progress tracking, and all activity insights in one clean interface. The app works indoors and outdoors, helping you stay motivated and achieve your fitness goals.\n\nTrack your steps, estimate calories, monitor distance, and celebrate your achievements with a fully unlocked experience designed to support a healthier lifestyle.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03614.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03617.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03616.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03615.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03618.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03619.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "2026.11.6",
+      "versionDate": "2026-12-14T08:07:17.37+00:00",
+      "versionDescription": "Premium features unlocked in this build. Enjoy full access to all tracking tools and personalized plans.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03626.ipa",
+      "size": 48841692,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "2026.11.6",
+          "date": "2026-12-14T08:07:17.37+00:00",
+          "localizedDescription": "Premium features unlocked in this build. Enjoy full access to all tracking tools and personalized plans.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03626.ipa",
+          "size": 48841692,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "mobiSCORE Today Match Table",
       "bundleIdentifier": "com.winjii.mobiscores",
       "developerName": "REMAH DIGITAL SOFTWARE LLC",
