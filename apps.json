@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Anatomy Learning - 3D Atlas",
+      "bundleIdentifier": "com.3dmedicalou.anatomylearningapp",
+      "developerName": "3DMedical OU",
+      "subtitle": "Unlocked full 3D anatomy atlas with all premium features",
+      "localizedDescription": "Anatomy Learning is an interactive 3D atlas of human anatomy for students of medicine, nursing, physiotherapy and dentistry. This enhanced build unlocks all premium features, giving you full access to the complete 3D model and every labeled structure without any purchase required.\n\nExplore over 6,000 labeled anatomical points on a real 3D model that works offline. Rotate and zoom to any angle, peel away layers to reveal underlying structures, and study interactive muscle and joint animations. Cross-sectional anatomy for radiology and over 500 labeled quizzes are also fully unlocked.\n\nAll anatomical systems can be toggled independently, and the atlas is organized by both systems and regions including head and neck, trunk, upper limb and lower limb. No internet connection is needed, so you can study anywhere.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00221.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00222.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00223.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00224.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00225.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00226.jpg"
+      ],
+      "category": "Education",
+      "version": "5.0.585",
+      "versionDate": "2026-12-14T06:55:30.576+00:00",
+      "versionDescription": "Unlocked all premium features. Minor bug fixes included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00227.ipa",
+      "size": 91960569,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.0.585",
+          "date": "2026-12-14T06:55:30.576+00:00",
+          "localizedDescription": "Unlocked all premium features. Minor bug fixes included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00227.ipa",
+          "size": 91960569,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Wolow - Wake on LAN",
       "bundleIdentifier": "com.wolow",
       "developerName": "Jack Baker",
