@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "OP TCG Dex: Card Scanner",
+      "bundleIdentifier": "com.optcgdex.optcgdex",
+      "developerName": "Friedrich Fort Nicolas",
+      "subtitle": "Premium unlocked One Piece TCG companion with scanner, decks & prices",
+      "localizedDescription": "OP TCG Dex is the complete One Piece Trading Card Game companion app for players, collectors, traders, and deck builders. This enhanced build unlocks premium features, giving you full access to advanced tools after signing in with a Google account.\n\nSearch and filter any card by name, number, set, color, cost, power, counter, rarity, and more. Use the built-in card scanner to instantly recognize cards and speed up collection updates, deck checks, and match preparation. Build and manage decks, track your collection, organize digital vaults, and check real-time card prices from multiple marketplaces.\n\nPremium features are fully activated in this version, allowing you to enjoy the complete experience without restrictions. Battle with friends offline and keep all your card data organized in one powerful app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01814.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01815.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01816.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01818.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01817.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01819.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "4.10.0",
+      "versionDate": "2026-12-14T07:50:24.266+00:00",
+      "versionDescription": "Premium features are now unlocked in this build. Sign in with a Google account to access all advanced tools and enjoy the complete OP TCG Dex experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01826.ipa",
+      "size": 43268504,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "4.10.0",
+          "date": "2026-12-14T07:50:24.266+00:00",
+          "localizedDescription": "Premium features are now unlocked in this build. Sign in with a Google account to access all advanced tools and enjoy the complete OP TCG Dex experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01826.ipa",
+          "size": 43268504,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Cheatsheet: Sticky Note Widget",
       "bundleIdentifier": "com.overdesigned.Cheatsheet",
       "developerName": "Overdesigned, LLC",
