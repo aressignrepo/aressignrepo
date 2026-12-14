@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PDF Scanner: Scan Photo to PDF",
+      "bundleIdentifier": "com.prettyboa.pdfscanner",
+      "developerName": "Pretty Boa Media Ltd",
+      "subtitle": "Unlocked premium PDF scanner with all features enabled",
+      "localizedDescription": "PDF Scanner turns your iPhone into a portable document scanner, letting you capture photos and convert them into clean, shareable PDF files. This enhanced build unlocks all premium features, so you can scan, save, and share documents without any subscription or paywall restrictions.\n\nWith the premium features fully unlocked, you can scan receipts, business cards, passports, driver's licenses, and any official document with ease. The app works just like a photocopier in your pocket, delivering high-quality scans that are ready to share or archive immediately.\n\nEnjoy unlimited access to all scanning tools and export options, with no ads or limitations. Whether you need to track expenses, organize contacts, or digitize important paperwork, this unlocked version gives you the complete PDF scanning experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01266.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01267.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01268.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01271.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01270.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01269.jpg"
+      ],
+      "category": "Productivity",
+      "version": "4.6",
+      "versionDate": "2026-12-14T07:45:17.258+00:00",
+      "versionDescription": "Unlocked all premium features for full access without subscription.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01273.ipa",
+      "size": 45262960,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "4.6",
+          "date": "2026-12-14T07:45:17.258+00:00",
+          "localizedDescription": "Unlocked all premium features for full access without subscription.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01273.ipa",
+          "size": 45262960,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "Galatea: Audio Stories & Books",
       "bundleIdentifier": "org.reactjs.native.Inkitt.App.Colt",
       "developerName": "Inkitt",
