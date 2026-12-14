@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Plato: Fun Multiplayer Games",
+      "bundleIdentifier": "com.platoapp.Plato",
+      "developerName": "Plato Team Inc",
+      "subtitle": "Play 50+ multiplayer games with chat, no ads",
+      "localizedDescription": "Plato is a social gaming platform that combines over 50 multiplayer games with real-time chat, so you can play and connect with friends and new people. This build is a clean, unmodified version of the app, intended for testing and replication purposes only. It does not include any tweaks, mods, or unlocked features beyond what the official app provides.\n\nEnjoy popular games like Ocho (Crazy Eights), Pool, Bowling, and many more, all without ads or pay-to-win mechanics. Chat with friends, personalize your profile and group chat themes, and jump into quick matches anytime. The app prioritizes privacy and does not collect unnecessary data.\n\nThis release matches the official 7.11.0 version and is suitable for those who need a stock IPA for testing or archival. No additional modifications have been applied.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07249.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07253.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07248.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07250.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07252.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07251.jpg"
+      ],
+      "category": "Games",
+      "version": "7.11.0",
+      "versionDate": "2026-12-14T09:18:36.702+00:00",
+      "versionDescription": "This is a clean, unmodified build of Plato version 7.11.0, provided for testing and replication purposes only. It includes no additional tweaks or modifications.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07255.ipa",
+      "size": 273591416,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "7.11.0",
+          "date": "2026-12-14T09:18:36.702+00:00",
+          "localizedDescription": "This is a clean, unmodified build of Plato version 7.11.0, provided for testing and replication purposes only. It includes no additional tweaks or modifications.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07255.ipa",
+          "size": 273591416,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Jurassic World Alive: Dino RPG",
       "bundleIdentifier": "com.ludia.jw2",
       "developerName": "Ludia Games inc.",
@@ -31667,38 +31699,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00220.ipa",
           "size": 30269679,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "MP3 Converter - Audio Extractor",
-      "bundleIdentifier": "com.hemin.mp42mp3",
-      "developerName": "HappyTimes Tech Co., Ltd.",
-      "subtitle": "Unlocked Pro features for ad-free video to MP3 conversion",
-      "localizedDescription": "MP3 Converter - Audio Extractor converts any video to MP3 audio and saves it on your phone so you can listen to it anytime and anywhere. This enhanced build unlocks all Pro features, including ad removal, unlimited time limits, richer import and export modes, and additional format support, so you can enjoy the full experience without restrictions.\n\nWith the Pro features unlocked, you can convert videos to MP3 quickly and easily, supporting most video and audio formats. The app includes multiple audio clippers and splicers, intelligent denoising, audio post-processing such as voice removal, equalizer, bass enhancement, and automatic gain, as well as the ability to quickly set ringtones and share your MP3 files via other apps.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00207.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00208.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00209.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00210.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00211.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00212.png"
-      ],
-      "category": "Music & Audio",
-      "version": "6.17",
-      "versionDate": "2026-12-14T06:54:11.754+00:00",
-      "versionDescription": "Unlocked Pro features for ad-free, unlimited video to MP3 conversion.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00213.ipa",
-      "size": 77376216,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "6.17",
-          "date": "2026-12-14T06:54:11.754+00:00",
-          "localizedDescription": "Unlocked Pro features for ad-free, unlimited video to MP3 conversion.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00213.ipa",
-          "size": 77376216,
-          "minOSVersion": "15.6"
         }
       ]
     }
