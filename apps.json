@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Fairyland - Merge & Match",
+      "bundleIdentifier": "com.mergematch.fairyland",
+      "developerName": "Chengcheng Yao",
+      "subtitle": "Merge & match puzzle with auto-win, gems, coins & 99 moves",
+      "localizedDescription": "Fairyland - Merge & Match is a magical merge and match-3 puzzle adventure where you restore an enchanted garden, collect mystical resources, and uncover secrets hidden in cursed land. This enhanced build includes a built-in mod menu that gives you powerful advantages right from the start.\n\nThe tweaked version unlocks auto-win for every level, unlimited gems and coins, and a generous 99 moves per puzzle so you can clear boards effortlessly. Whether you want to relax and enjoy the story or breeze through challenging stages, these modifications let you play at your own pace without grinding.\n\nDive into a world of talking birds, rare plants, and charming spirits. Merge items, solve match-3 puzzles, and watch your garden bloom with the help of the included enhancements.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06237.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06235.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06236.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06240.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06239.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06238.jpg"
+      ],
+      "category": "Games",
+      "version": "2.8.0",
+      "versionDate": "2026-12-14T08:59:51.046+00:00",
+      "versionDescription": "Version 2.8.0 includes the mod menu with auto-win, unlimited gems and coins, and 99 moves. Improved merge gameplay and bug fixes from the base game.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06243.ipa",
+      "size": 192944118,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.8.0",
+          "date": "2026-12-14T08:59:51.046+00:00",
+          "localizedDescription": "Version 2.8.0 includes the mod menu with auto-win, unlimited gems and coins, and 99 moves. Improved merge gameplay and bug fixes from the base game.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06243.ipa",
+          "size": 192944118,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Just a Rock",
       "bundleIdentifier": "io.heseri.rock",
       "developerName": "Heseri Games Inc",
