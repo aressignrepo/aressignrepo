@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Drama Slayer TV",
+      "bundleIdentifier": "com.drama.games.tv",
+      "developerName": "Drama Slayer",
+      "subtitle": "Stream movies and series with premium features unlocked",
+      "localizedDescription": "Drama Slayer TV is a streaming app for watching movies and TV series. This enhanced build unlocks all premium features, giving you full access to the entire library without restrictions.\n\nEnjoy unlimited streaming of movies and series with all premium perks enabled. The app has been optimized for stability with crash fixes applied, ensuring smooth playback on iOS 10.0 and later. All premium features are open, so you can browse and watch without any paywalls or limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08613.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "10",
+      "versionDate": "2026-12-14T20:02:22.206+00:00",
+      "versionDescription": "Version 10 includes all premium features unlocked, along with crash fixes for a smoother streaming experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08614.ipa",
+      "size": 29499258,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "10",
+          "date": "2026-12-14T20:02:22.206+00:00",
+          "localizedDescription": "Version 10 includes all premium features unlocked, along with crash fixes for a smoother streaming experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08614.ipa",
+          "size": 29499258,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Soaps2Day",
       "bundleIdentifier": "com.chengzu.book",
       "developerName": "Soaps2Day",
@@ -31637,38 +31663,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01603.ipa",
           "size": 199188421,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "TextEdit - Text Editor",
-      "bundleIdentifier": "com.studio5.texteditplus",
-      "developerName": "Kairoos Solutions SL",
-      "subtitle": "Unlocked premium text editor with Markdown, LaTeX & AI",
-      "localizedDescription": "TextEdit is a clean, lightweight text editor for iPhone and iPad that supports TXT, RTF, RTFD, Markdown, and LaTeX files. This enhanced build unlocks premium features so you can write, edit, and format documents without restrictions.\n\nEnjoy full access to advanced capabilities including Markdown and LaTeX support, PDF markup with highlights and notes, and an AI assistant built directly into your document. Work seamlessly with files from iCloud Drive, Files, and other cloud storage, and organize your documents in folders and subfolders.\n\nWith all premium features unlocked, you can focus on your writing in a distraction-free environment and take advantage of the complete toolset without any limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01514.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01515.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01516.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01518.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01517.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01519.jpg"
-      ],
-      "category": "Productivity",
-      "version": "7.1.5",
-      "versionDate": "2026-12-14T07:49:35.63+00:00",
-      "versionDescription": "Premium features unlocked in this version. Fully optimized for the latest iOS with major UI/UX improvements and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01520.ipa",
-      "size": 270151435,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "7.1.5",
-          "date": "2026-12-14T07:49:35.63+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Fully optimized for the latest iOS with major UI/UX improvements and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01520.ipa",
-          "size": 270151435,
-          "minOSVersion": "26.0"
         }
       ]
     }
