@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Swiftgram: Telegram Mod",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "developerName": "Akentech Ltd",
+      "subtitle": "Modded Telegram with privacy tools, unlimited accounts & more",
+      "localizedDescription": "Swiftgram is a modified Telegram client that puts privacy and unlimited features first. This build includes all the latest Telegram updates plus a range of enhancements not found in the official app, such as support for unlimited accounts, ad-free experience, and advanced privacy controls. A hidden developer menu is also available: long-press the \"Ask a Question\" button in the Settings tab to access additional tweak options.\n\nKey modifications include the ability to add as many accounts as you want for free, restore active sessions without SMS codes, and filter out spam and promotional messages. You also get a formatting panel for quick text styling, free voice-to-text transcription, real-time chat translation, and controls to hide stories or disable swipe-to-record. The Apple Watch companion lets you send and receive text and voice messages right from your wrist.\n\nThis version is fully open source and focuses on giving you more control over your Telegram experience with no limits and no ads.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05117.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05119.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05118.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05121.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05120.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05122.jpg"
+      ],
+      "category": "Social",
+      "version": "12.9.4",
+      "versionDate": "2026-12-14T08:30:04.155+00:00",
+      "versionDescription": "Updated to version 12.9.4 with the latest Telegram features and improvements. Includes all mod features such as unlimited accounts, privacy enhancements, and the hidden developer menu.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05123.ipa",
+      "size": 83266812,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "12.9.4",
+          "date": "2026-12-14T08:30:04.155+00:00",
+          "localizedDescription": "Updated to version 12.9.4 with the latest Telegram features and improvements. Includes all mod features such as unlimited accounts, privacy enhancements, and the hidden developer menu.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05123.ipa",
+          "size": 83266812,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Facebook Sy",
       "bundleIdentifier": "com.facebook.Facebook",
       "developerName": "Meta Platforms, Inc.",
