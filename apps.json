@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Price Tracker: AnyTracker",
+      "bundleIdentifier": "com.shervinkoushan.anytracker",
+      "developerName": "Shervin Koushan",
+      "subtitle": "Track prices & web changes with premium features unlocked",
+      "localizedDescription": "AnyTracker is a powerful web monitoring app that tracks text, numbers, and prices on websites like Amazon, eBay, and Walmart. This enhanced build unlocks premium features so you can monitor any website with advanced tracking options and receive timely notifications without limitations.\n\nWith premium features unlocked, you can track price drops, stock changes, and text updates with configurable intervals down to 5 minutes. Set tailored notifications for specific changes, such as when a product price drops by a certain amount. Monitor stocks, crypto, and currencies with fresh financial data, all in a user-friendly interface designed for iOS.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00099.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00100.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00101.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00102.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00103.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00104.png"
+      ],
+      "category": "Shopping",
+      "version": "5.2.10",
+      "versionDate": "2026-12-14T06:42:34.25+00:00",
+      "versionDescription": "Premium features unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00105.ipa",
+      "size": 53823622,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "5.2.10",
+          "date": "2026-12-14T06:42:34.25+00:00",
+          "localizedDescription": "Premium features unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00105.ipa",
+          "size": 53823622,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "TravelAnimator: Journey Route",
       "bundleIdentifier": "com.travelanimator.routemap",
       "developerName": "Lascade",
