@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Al Joker",
+      "bundleIdentifier": "joker.app",
+      "developerName": "Al Joker",
+      "subtitle": "Ad-free movies, series, and live channels",
+      "localizedDescription": "Al Joker is a streaming app for watching movies, TV series, and live channels in one place. This enhanced build removes advertisements so you can browse and watch without interruptions.\n\nInjected ad-blocking tweaks strip out banner and interstitial ads, while the alert-suppression tweak keeps pop-ups and update prompts out of your way. The result is a cleaner, faster viewing experience with uninterrupted playback across movies, series, and channels.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08711.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.0.40",
+      "versionDate": "2026-12-14T20:34:34.524+00:00",
+      "versionDescription": "Version 1.0.40 delivers an ad-free experience with all advertisements and pop-up alerts removed for uninterrupted movie, series, and channel streaming.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08712.ipa",
+      "size": 45200886,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.40",
+          "date": "2026-12-14T20:34:34.524+00:00",
+          "localizedDescription": "Version 1.0.40 delivers an ad-free experience with all advertisements and pop-up alerts removed for uninterrupted movie, series, and channel streaming.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08712.ipa",
+          "size": 45200886,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Mosai DisCover",
       "bundleIdentifier": "com.qiafang.player",
       "developerName": "Qiafang",
@@ -31545,38 +31571,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01937.ipa",
           "size": 10321092,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Flightradar24 | Flight Tracker",
-      "bundleIdentifier": "se.resenatverket.FlightRadar24-Free",
-      "developerName": "Flightradar24 AB",
-      "subtitle": "Unlocked premium flight tracking with all features enabled",
-      "localizedDescription": "Flightradar24 is the world's most popular flight tracker, letting you watch aircraft move in real-time on a detailed map, identify planes overhead, and explore flight details like route, speed, altitude, and aircraft photos. This enhanced build unlocks all premium features, so you can enjoy the complete flight-tracking experience without restrictions.\n\nWith premium features fully unlocked, you get access to advanced tools such as extended flight history, detailed weather layers, and more. Simply sign in with any account to activate the unlocked capabilities and start exploring the skies like a pro.\n\nTrack flights worldwide, view 3D cockpit perspectives, and get real-time alerts—all with the full feature set available in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01820.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01822.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01824.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01821.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01823.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01825.jpg"
-      ],
-      "category": "Utilities",
-      "version": "11.17.0",
-      "versionDate": "2026-12-14T07:51:37.459+00:00",
-      "versionDescription": "This version unlocks all premium features. Sign in with any account to enjoy the full flight-tracking experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01827.ipa",
-      "size": 227622616,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "11.17.0",
-          "date": "2026-12-14T07:51:37.459+00:00",
-          "localizedDescription": "This version unlocks all premium features. Sign in with any account to enjoy the full flight-tracking experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01827.ipa",
-          "size": 227622616,
-          "minOSVersion": "16.0"
         }
       ]
     }
