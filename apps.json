@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Triple Fantasy",
+      "bundleIdentifier": "com.Gameplete.CardFantasy",
+      "developerName": "Jamnamu Inc.",
+      "subtitle": "Damage & Defense Multipliers for Triple Fantasy",
+      "localizedDescription": "Triple Fantasy is a pixel-style collectible card RPG where you combine three cards to unleash powerful attacks and outsmart opponents in turn-based battles. This enhanced build includes damage and defense multipliers, giving you a significant advantage in every fight.\n\nThe mod menu allows you to toggle damage multiplier and defense multiplier, making your heroes hit harder while taking less damage. Whether you're clearing story stages or competing in the arena, these tweaks help you progress faster and dominate the competition.\n\nEnjoy the core game with over 300 pixel heroes to collect, elemental tactics, and strategic card combos, now with the added power of customizable multipliers.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06383.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06393.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06384.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06391.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06382.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06385.jpg"
+      ],
+      "category": "Games",
+      "version": "7.115.1",
+      "versionDate": "2026-12-14T09:02:35.292+00:00",
+      "versionDescription": "Initial release of the tweaked version with damage and defense multipliers.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06396.ipa",
+      "size": 342486127,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.115.1",
+          "date": "2026-12-14T09:02:35.292+00:00",
+          "localizedDescription": "Initial release of the tweaked version with damage and defense multipliers.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06396.ipa",
+          "size": 342486127,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Spec Ops: Pocket Shooter",
+      "bundleIdentifier": "com.specops.shooter",
+      "developerName": "FURYLION LLC FZ",
+      "subtitle": "Modded shooter with unlimited coins, god mode & no ads",
+      "localizedDescription": "Spec Ops: Pocket Shooter is a fast-paced portrait 2D extraction shooter where you clear gang-held buildings floor by floor, rescue hostages, grab loot, and reach the chopper before time runs out. This enhanced build adds a powerful mod menu that changes how you play every run.\n\nThe mod menu includes unlimited coin generation to boost your balance, increased damage for stronger hits against enemies, and a no-death mode that protects your soldier from all damage. You can also eliminate all enemies in the area at once, instantly win the current stage or round, and skip all ads that interrupt gameplay. These options let you progress faster, experiment with loadouts, and focus on the action without grinding or interruptions.\n\nAll core features remain intact, including room-by-room combat, boss fights, upgrade cards, armory progression, and timed extraction. Whether you want a relaxed power fantasy or a quick way to push through chapters, this tweaked version gives you the tools to play your way.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06344.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06339.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06340.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06343.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06342.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06341.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.4",
+      "versionDate": "2026-12-14T09:02:34.859+00:00",
+      "versionDescription": "Version 1.0.4 includes the mod menu with unlimited coins, increased damage, no-death mode, enemy elimination, instant win, and ad skipping. Core gameplay and progression systems remain unchanged.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06357.ipa",
+      "size": 284950253,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-14T09:02:34.859+00:00",
+          "localizedDescription": "Version 1.0.4 includes the mod menu with unlimited coins, increased damage, no-death mode, enemy elimination, instant win, and ad skipping. Core gameplay and progression systems remain unchanged.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06357.ipa",
+          "size": 284950253,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Merge Sweets",
       "bundleIdentifier": "com.spcomes.emerge",
       "developerName": "Springcomes Co., Ltd.",
