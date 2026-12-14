@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Desert Maps: Navigator Offline",
+      "bundleIdentifier": "desert.maps.navigator.gps",
+      "developerName": "Rachid Smet",
+      "subtitle": "Offline desert navigation with premium features unlocked",
+      "localizedDescription": "Desert Maps is your ideal companion for exploring deserts and remote areas, providing reliable offline navigation without internet or mobile coverage. This enhanced build comes with premium features unlocked in advance, giving you full access to all the tools needed for safe and confident desert travel.\n\nEnjoy a smooth and integrated navigation experience that replaces traditional GPS devices. The app works efficiently in both deserts and cities, helping you stay on track with detailed maps and essential information. With all premium capabilities already enabled, you can explore freely without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01138.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01137.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01141.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01139.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01140.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2026.12.06",
+      "versionDate": "2026-12-14T07:45:22.692+00:00",
+      "versionDescription": "Premium features unlocked. Includes rain forecast every 3 hours and spring, water, and satellite detection.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01148.ipa",
+      "size": 135829172,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2026.12.06",
+          "date": "2026-12-14T07:45:22.692+00:00",
+          "localizedDescription": "Premium features unlocked. Includes rain forecast every 3 hours and spring, water, and satellite detection.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01148.ipa",
+          "size": 135829172,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Time's Up! — Visual Timer",
       "bundleIdentifier": "com.overdesigned.TimesUpTimer",
       "developerName": "Overdesigned, LLC",
