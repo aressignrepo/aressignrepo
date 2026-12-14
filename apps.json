@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MD Clock - Flip Clock",
+      "bundleIdentifier": "tech.miidii.MDClock",
+      "developerName": "MD Studio",
+      "subtitle": "Unlocked premium features for the award-winning flip clock",
+      "localizedDescription": "MD Clock is a beautifully crafted clock app designed to accompany you while studying, working, and living. This enhanced build unlocks all premium features, giving you full access to every theme, widget, and customization option without any subscription or additional purchases.\n\nEnjoy all 24 exquisite themes, full Liquid Glass design adaptation, rich widgets with custom app logos, perfect StandBy support, multiple timers, chimes, and alarms, plus refined animations and sound effects. Every detail is polished to provide a seamless and elegant timekeeping experience.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00290.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00291.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00292.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00293.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00294.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00295.png"
+      ],
+      "category": "Lifestyle",
+      "version": "2.79",
+      "versionDate": "2026-12-14T07:04:03.27+00:00",
+      "versionDescription": "Unlocked all premium features for a complete experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00296.ipa",
+      "size": 286046160,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.79",
+          "date": "2026-12-14T07:04:03.27+00:00",
+          "localizedDescription": "Unlocked all premium features for a complete experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00296.ipa",
+          "size": 286046160,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "LingoDeer - Learn Languages",
       "bundleIdentifier": "com.lingodeer",
       "developerName": "LingoDeer Co, Ltd.",
