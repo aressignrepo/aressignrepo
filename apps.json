@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Turkish Drama",
+      "bundleIdentifier": "com.turkishDrama.rm",
+      "developerName": "Turkish Drama",
+      "subtitle": "Watch Turkish movies and series ad-free",
+      "localizedDescription": "Turkish Drama is a streaming app for watching Turkish movies and TV series. This enhanced build removes all advertisements, giving you uninterrupted playback from start to finish.\n\nEnjoy a clean, ad-free viewing experience with no pop-ups, banners, or video ads interrupting your favorite Turkish dramas and films. The app is lightweight and compatible with iOS 10.0 and later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08792.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.0",
+      "versionDate": "2026-12-14T21:04:22.64+00:00",
+      "versionDescription": "Initial release of the ad-free Turkish Drama app, featuring Turkish movies and series with all advertisements removed.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08793.ipa",
+      "size": 3973884,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-14T21:04:22.64+00:00",
+          "localizedDescription": "Initial release of the ad-free Turkish Drama app, featuring Turkish movies and series with all advertisements removed.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08793.ipa",
+          "size": 3973884,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Alto's Odyssey",
       "bundleIdentifier": "com.snowman.altos-odyssey",
       "developerName": "KamoHacks",
@@ -31492,38 +31518,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02129.ipa",
           "size": 27508443,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Resume Builder - CV Engineer",
-      "bundleIdentifier": "resume.builder.ios.cv.engineer",
-      "developerName": "First Pick Ltd",
-      "subtitle": "AI resume builder with Pro features unlocked",
-      "localizedDescription": "CV Engineer is a free AI resume builder and CV maker app that helps you create an ATS-optimized resume and improve your writing with AI. This enhanced build unlocks Pro features, giving you full access to premium tools without restrictions.\n\nWith Pro features unlocked, you can use all professional resume templates, AI writing assistance, and CV checking tools. Create the perfect CV with recruiter-designed templates, examples, and step-by-step advice for every section. Download your resume as a PDF and impress employers with a polished, professional document.\n\nThe app is suitable for students, graduates, career changers, and professionals in every industry. It includes resume examples written by a former executive recruiter and has been downloaded over 6 million times.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02038.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02035.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02036.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02037.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02039.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02040.jpg"
-      ],
-      "category": "Productivity",
-      "version": "10.82",
-      "versionDate": "2026-12-14T07:52:37.727+00:00",
-      "versionDescription": "Pro features unlocked for full access to premium resume tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02041.ipa",
-      "size": 26976154,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "10.82",
-          "date": "2026-12-14T07:52:37.727+00:00",
-          "localizedDescription": "Pro features unlocked for full access to premium resume tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02041.ipa",
-          "size": 26976154,
-          "minOSVersion": "18.0"
         }
       ]
     }
