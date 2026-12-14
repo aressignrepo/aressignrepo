@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Idle Defenders: Military TD",
+      "bundleIdentifier": "com.payge.idledefenders",
+      "developerName": "Konstantin Popov",
+      "subtitle": "Military TD with damage, defense & god mode mods",
+      "localizedDescription": "Idle Defenders: Military TD is a strategy game where you command living military units instead of static towers. Deploy infantry squads, snipers, tanks, and drone swarms, position your troops, and watch them fight in auto-battler style while roguelike card upgrades reshape your tactics between waves. This enhanced build adds a full set of gameplay modifiers so you can play exactly the way you want.\n\nThe mod menu includes a damage multiplier and a defense multiplier to scale your army's power, a no-death toggle that keeps your units alive, and a one-hit kill option that lets you eliminate enemies instantly. You can also enable auto-win to clear waves automatically and freeze enemies to stop them in their tracks. These toggles are designed for players who want to experiment, speed through progression, or simply enjoy the chaos of an overpowered defense.\n\nAll core features of the original game remain intact, including troop deployment, roguelike card upgrades, and wave-based combat. The added modifiers are optional and can be combined for a customized experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07082.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07083.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07085.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07084.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07087.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07086.jpg"
+      ],
+      "category": "Games",
+      "version": "0.9.0",
+      "versionDate": "2026-12-14T09:14:22.12+00:00",
+      "versionDescription": "Version 0.9.0 includes the mod menu with damage and defense multipliers, no-death, one-hit kill, auto-win, and enemy freeze options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07100.ipa",
+      "size": 125905259,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.9.0",
+          "date": "2026-12-14T09:14:22.12+00:00",
+          "localizedDescription": "Version 0.9.0 includes the mod menu with damage and defense multipliers, no-death, one-hit kill, auto-win, and enemy freeze options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07100.ipa",
+          "size": 125905259,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Kamnyang Knight : Idle RPG",
       "bundleIdentifier": "com.cloverdy.cat",
       "developerName": "Cloverdy",
