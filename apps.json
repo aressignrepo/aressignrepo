@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "IP Scanner & WiFi Analyzer",
+      "bundleIdentifier": "com.senolc.network-monitor",
+      "developerName": "Senol Cagir",
+      "subtitle": "Network scanner with unlocked premium features",
+      "localizedDescription": "NetScan is a comprehensive network toolkit for iPhone and iPad. This enhanced build unlocks premium features, giving you full access to advanced network scanning and analysis tools without restrictions. Scan your Wi-Fi to see every connected device, test your internet speed and ping, find slow spots with an AR Wi-Fi heatmap, and troubleshoot connection issues using port scan, traceroute, DNS, and Whois.\n\nWith premium features unlocked, you can use the security report, receive new device alerts, access scan history, export results, and use Wake-on-LAN. The IP Scanner finds devices with clearer names and types, shows detailed device information, and includes a widget and Siri shortcut. Network Info provides connection status at a glance, local and public IP, DNS, VPN, IPv6, and a shareable report.\n\nAdditional tools include a speed test for download, upload, ping, and jitter, a ping test with live latency chart and packet loss, DNS benchmark to find the fastest server, and an instant usage monitor. All premium capabilities are available without any subscription or in-app purchases.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00152.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00153.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00154.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00155.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00156.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00157.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.2.9",
+      "versionDate": "2026-12-14T06:47:49.442+00:00",
+      "versionDescription": "Premium features unlocked for full network scanning and analysis.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00158.ipa",
+      "size": 28960530,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.2.9",
+          "date": "2026-12-14T06:47:49.442+00:00",
+          "localizedDescription": "Premium features unlocked for full network scanning and analysis.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00158.ipa",
+          "size": 28960530,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Coffee & Beyond",
       "bundleIdentifier": "com.hadi.CoffeeAndBeyond",
       "developerName": "App-Tech",
