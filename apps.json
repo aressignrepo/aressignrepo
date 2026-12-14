@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Smart IPTV Player: Live TV",
+      "bundleIdentifier": "com.ahmetselman.IPTV",
+      "developerName": "Ahmet Selman Durak",
+      "subtitle": "IPTV player with unlocked premium features",
+      "localizedDescription": "Smart IPTV Player is a powerful IPTV subscription player that lets you securely log in with your provider credentials and stream live TV channels on your iPhone or iPad. This enhanced build unlocks all premium features, giving you full access to the complete IPTV experience without restrictions.\n\nWith the premium features unlocked, you can create and manage favorite channel lists, filter channels by type, and use custom keyword filters to personalize your channel lineup. The app also includes passcode and Face ID login options for added security, support for 15 languages, and AirPlay functionality so you can cast your streams to a bigger screen.\n\nEnjoy your IPTV service on the go with a clean, ad-free interface and all the advanced tools you need to organize and watch your favorite channels seamlessly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02537.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02536.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02533.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02532.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02535.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02534.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.5",
+      "versionDate": "2026-12-14T07:56:53.407+00:00",
+      "versionDescription": "Unlocked all premium features for full access to the IPTV player.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02538.ipa",
+      "size": 56810253,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "2.5",
+          "date": "2026-12-14T07:56:53.407+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to the IPTV player.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02538.ipa",
+          "size": 56810253,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Floraya: Emotional Support",
       "bundleIdentifier": "digital.euforia",
       "developerName": "Euforia Mental Health Apps LTD",
