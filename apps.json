@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Aeterna Loop",
+      "bundleIdentifier": "com.yesgames.aeternaloop",
+      "developerName": "Yes Games Co., Ltd.",
+      "subtitle": "Tactical idle RPG with damage, defense & speed mods",
+      "localizedDescription": "Aeterna Loop is a tactical idle RPG where every loop rewrites the rules, forcing you to adapt your strategy across shifting combat rules, reward pacing, and enemy patterns in nine connected Worldlines. This enhanced build adds a powerful mod menu that gives you direct control over combat, letting you push further and faster than ever before.\n\nThe mod menu includes a damage multiplier to boost your attack power, a defense multiplier to reduce incoming damage, and a no-death mode for complete immunity. You can also freeze enemies to stop them in their tracks, increase your movement speed for faster navigation, and instantly eliminate all enemies on screen. Skill cooldowns can be removed so you can use abilities without waiting, and ads are fully removed for uninterrupted play.\n\nWhether you want to experiment with different team compositions or simply progress through the Worldlines at your own pace, these tweaks let you tailor the challenge to your liking while enjoying the core tactical idle gameplay.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05779.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.2.8",
+      "versionDate": "2026-12-14T08:52:52.97+00:00",
+      "versionDescription": "Version 1.2.8 includes the full mod menu with damage and defense multipliers, no-death mode, enemy freeze, speed boost, instant enemy elimination, no skill cooldowns, and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05786.ipa",
+      "size": 402404367,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.2.8",
+          "date": "2026-12-14T08:52:52.97+00:00",
+          "localizedDescription": "Version 1.2.8 includes the full mod menu with damage and defense multipliers, no-death mode, enemy freeze, speed boost, instant enemy elimination, no skill cooldowns, and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05786.ipa",
+          "size": 402404367,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Underdark: Defense",
       "bundleIdentifier": "com.FreeDust.UnderDark",
       "developerName": "SeungHo Chung",
