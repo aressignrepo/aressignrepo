@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Radio Garden Live",
+      "bundleIdentifier": "com.puckey.radiogarden",
+      "developerName": "Radio Garden B.V.",
+      "subtitle": "Unlocked premium features for ad-free global radio listening",
+      "localizedDescription": "Spin the globe and listen to live radio from thousands of cities and towns around the world. This enhanced build unlocks premium features so you can enjoy the full Radio Garden experience without limitations.\n\nWith premium features unlocked, you get an ad-free listening experience, access to Sleep Time, and other premium perks. Discover music, languages, and local voices from every corner of the planet, save your favorite stations, and explore hand-picked playlists.\n\nTake a Balloon Ride for a surprise drop somewhere on the globe, or browse stations by location. The app is regularly updated with new stations to keep your listening fresh and reliable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01542.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01540.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01539.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01541.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01545.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01543.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "5.1.0",
+      "versionDate": "2026-12-14T07:47:50.55+00:00",
+      "versionDescription": "Unlocked premium features for an enhanced listening experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01548.ipa",
+      "size": 32294839,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "5.1.0",
+          "date": "2026-12-14T07:47:50.55+00:00",
+          "localizedDescription": "Unlocked premium features for an enhanced listening experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01548.ipa",
+          "size": 32294839,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "JOY Emulator: PS2 DS Wii GBA",
       "bundleIdentifier": "org.fantasy.joy",
       "developerName": "Emulator Lab",
