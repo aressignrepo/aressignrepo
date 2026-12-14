@@ -12,6 +12,68 @@
   },
   "apps": [
     {
+      "name": "PDF Converter - Photo to PDF",
+      "bundleIdentifier": "app.pdf.converter.design",
+      "developerName": "Cacao Mobile",
+      "subtitle": "Convert photos and docs to PDF with premium features unlocked",
+      "localizedDescription": "PDF Converter makes it fast and easy to convert photos, images, Word documents, presentations, and more into clean PDF files. This enhanced build unlocks premium features so you can access all conversion tools without limitations. Simply tap restore purchases to activate the full experience.\n\nWith premium unlocked, you can batch convert multiple files at once, manage your documents in a convenient library, and enjoy fast, secure conversion that is over 1000 times quicker than browser-based tools. All your files stay private and protected.\n\nDownload this unlocked version and boost your productivity today with unlimited PDF creation and conversion.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03562.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03554.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03561.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03560.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03556.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03563.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.0.79",
+      "versionDate": "2026-12-14T08:05:40.773+00:00",
+      "versionDescription": "Premium features unlocked. Improved conversion from doc to PDF.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03565.ipa",
+      "size": 89872911,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.79",
+          "date": "2026-12-14T08:05:40.773+00:00",
+          "localizedDescription": "Premium features unlocked. Improved conversion from doc to PDF.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03565.ipa",
+          "size": 89872911,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "MonokaiToolkit Pro",
+      "bundleIdentifier": "com.monokaitoolkit.pro",
+      "developerName": "Anh Nhan Nguyen",
+      "subtitle": "Unlocked social media toolkit with all premium tools enabled",
+      "localizedDescription": "MonokaiToolkit Pro brings social account tools together in one place. This enhanced build unlocks all premium features so you can use every tool without restrictions.\n\nAccess account security checks, profile insights, friend history, tools for friends, followers, groups and pages, story browsing, photo tools, scheduled posts, automatic replies, Locket uploads, and official TikTok link previews. All premium tools are unlocked and ready to use.\n\nSign in to the relevant service to use account-based tools. Available information and actions depend on your account and service access. MonokaiToolkit Pro is independent and is not affiliated with or endorsed by Meta, Facebook, Threads, TikTok or Locket.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03547.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03549.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03548.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03546.jpg"
+      ],
+      "category": "Utilities",
+      "version": "19.0.4",
+      "versionDate": "2026-12-14T08:05:36.192+00:00",
+      "versionDescription": "Premium features unlocked. Includes stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03551.ipa",
+      "size": 41598360,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "19.0.4",
+          "date": "2026-12-14T08:05:36.192+00:00",
+          "localizedDescription": "Premium features unlocked. Includes stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03551.ipa",
+          "size": 41598360,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Toolbox & Calculator - BoltBox",
       "bundleIdentifier": "com.senolc.PowerTools",
       "developerName": "Senol Cagir",
