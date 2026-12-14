@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Amikin Legends: Magic RPG",
+      "bundleIdentifier": "com.heliogames.amikin.survival",
+      "developerName": "Helio Games",
+      "subtitle": "Modded magic RPG with damage multiplier, god mode & more",
+      "localizedDescription": "Amikin Legends: Magic RPG is a fantasy action RPG where you catch magical creatures, wield elemental spells, and transform into legendary beasts. This enhanced build includes a powerful mod menu that gives you an edge in every battle.\n\nThe mod menu features a damage multiplier to overpower enemies, god mode so you never die, a speed multiplier for faster movement and combat, unlimited weapon durability, split hack for dividing items or resources, and a max level option that grants experience points instantly. These tweaks let you explore the world of Amiterra without limits.\n\nWhether you're collecting rare Amikins or facing tough bosses, these enhancements make every adventure smoother and more enjoyable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07946.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07947.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07945.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07948.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07949.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07950.jpg"
+      ],
+      "category": "Games",
+      "version": "3.0.1",
+      "versionDate": "2026-12-14T09:34:35.028+00:00",
+      "versionDescription": "Initial release of the modded version 3.0.1 with damage multiplier, god mode, speed multiplier, unlimited weapon durability, split hack, and max level.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07951.ipa",
+      "size": 583660182,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "3.0.1",
+          "date": "2026-12-14T09:34:35.028+00:00",
+          "localizedDescription": "Initial release of the modded version 3.0.1 with damage multiplier, god mode, speed multiplier, unlimited weapon durability, split hack, and max level.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07951.ipa",
+          "size": 583660182,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Archer Castle: AFK Idle RPG",
       "bundleIdentifier": "com.springgames.archercastle",
       "developerName": "SPRING GAMES",
@@ -31703,38 +31735,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01109.ipa",
           "size": 89251758,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Stitch It: Long Screenshots",
-      "bundleIdentifier": "com.stitchitapp.Stitch-It",
-      "developerName": "Thirty Seven Inc.",
-      "subtitle": "Unlocked Pro features for long screenshot stitching",
-      "localizedDescription": "Stitch It lets you combine multiple screenshots into one long, seamless image. This enhanced build unlocks all Pro features, including Scrollshot, so you can turn scrolling screen recordings into long screenshots without any restrictions.\n\nWith the Pro features unlocked, you can import images from your Photo Library, arrange them vertically or horizontally, and use Auto Stitch to automatically detect overlaps between screenshots. Fine-tune each join, crop precisely to remove repeated sections, and hide private details with solid-color redaction tools.\n\nAll image editing is processed on your device, keeping your data private. Simply tap purchase and cancel to activate the unlocked features in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01188.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01186.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01189.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01187.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01190.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01191.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.4.9",
-      "versionDate": "2026-12-14T07:44:46.8+00:00",
-      "versionDescription": "Unlocked Pro features in this version. Bug fixes and improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01192.ipa",
-      "size": 33343426,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.4.9",
-          "date": "2026-12-14T07:44:46.8+00:00",
-          "localizedDescription": "Unlocked Pro features in this version. Bug fixes and improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01192.ipa",
-          "size": 33343426,
-          "minOSVersion": "15.0"
         }
       ]
     }
