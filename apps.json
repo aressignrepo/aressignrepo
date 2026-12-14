@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Wide",
+      "bundleIdentifier": "com.ims.wide-khaliji",
+      "developerName": "Interactive Media Solution LLC",
+      "subtitle": "Ad-free Arabic movies, series & live TV streaming",
+      "localizedDescription": "Wide is the Arabic entertainment portal for streaming movies, TV series, and live TV channels in high definition. This enhanced build removes advertisements so you can enjoy uninterrupted playback of premium Khaliji and Arabic content.\n\nWatch your favorite movies, series, and live channels anytime, anywhere on your iPhone or iPad. The ad-free experience lets you browse and stream without intrusive interruptions, making it easier to discover and enjoy the full catalog of Arabic entertainment.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09058.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09060.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09059.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09062.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09061.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09063.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.1.169",
+      "versionDate": "2026-12-14T22:30:37.552+00:00",
+      "versionDescription": "This version includes ad-free viewing for movies, series, and live TV, along with general performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09064.ipa",
+      "size": 33705984,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.169",
+          "date": "2026-12-14T22:30:37.552+00:00",
+          "localizedDescription": "This version includes ad-free viewing for movies, series, and live TV, along with general performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09064.ipa",
+          "size": 33705984,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "APTV",
       "bundleIdentifier": "com.kimen.aptvpro",
       "developerName": "Suzhou Xiying Guangnian Technology Co., Ltd",
@@ -31302,38 +31334,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02461.ipa",
           "size": 31098563,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "RainViewer: Live Weather Radar",
-      "bundleIdentifier": "com.lucky-apps.RainViewer",
-      "developerName": "MeteoLab Inc.",
-      "subtitle": "Unlocked premium weather radar with live rain alerts",
-      "localizedDescription": "RainViewer provides live weather radar, nowcasting, rain alerts, hyperlocal forecasts, and hurricane tracking to help you see, understand, and act on rain before it changes. This enhanced build unlocks premium features, giving you full access to advanced radar tools and real-time precipitation data without restrictions.\n\nWith the premium features unlocked, you can enjoy minute-by-minute rain intensity charts, detailed hourly and daily rainfall totals, and a radar map that adapts to every pose. The app also includes a hurricane tracker and satellite data when radar coverage is unavailable, ensuring you always have the most accurate weather information.\n\nStay ahead of changing weather with hyperlocal forecasts and instant alerts. Whether you are tracking a storm or planning your day, RainViewer delivers precise, up-to-the-minute weather intelligence directly to your device.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02445.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02446.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02441.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02442.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02444.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02443.jpg"
-      ],
-      "category": "Utilities",
-      "version": "9.1",
-      "versionDate": "2026-12-14T07:56:28.946+00:00",
-      "versionDescription": "Premium features unlocked for full access to live weather radar and advanced forecasting tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02453.ipa",
-      "size": 36349654,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "9.1",
-          "date": "2026-12-14T07:56:28.946+00:00",
-          "localizedDescription": "Premium features unlocked for full access to live weather radar and advanced forecasting tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02453.ipa",
-          "size": 36349654,
-          "minOSVersion": "10.0"
         }
       ]
     }
