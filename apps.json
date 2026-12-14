@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Hoop Land",
+      "bundleIdentifier": "com.koalitygame.hoopland",
+      "developerName": "Koality Game LLC",
+      "subtitle": "Retro hoops sim with free in-app purchases unlocked",
+      "localizedDescription": "Hoop Land is a 2D basketball simulation inspired by classic retro hoops games, letting you play, spectate, or simulate every game in a deep sandbox where college and professional leagues blend into each season. This enhanced build unlocks all in-app purchases for free, giving you immediate access to premium content without spending anything.\n\nDive into Career Mode to create your own player, choose a college, build relationships, declare for the draft, and chase awards on your way to becoming the greatest of all time. Enjoy ankle-breaking moves, spin moves, step-backs, alley-oops, and chase-down blocks, all governed by true 3D rim and ball physics for unpredictable action. With free IAPs unlocked, you can enjoy the full experience right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06797.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06796.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06799.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06800.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06798.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06801.jpg"
+      ],
+      "category": "Games",
+      "version": "1.20.1",
+      "versionDate": "2026-12-14T09:08:39.907+00:00",
+      "versionDescription": "This version includes the latest gameplay improvements and fixes, with all in-app purchases unlocked for free.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06808.ipa",
+      "size": 95206691,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.20.1",
+          "date": "2026-12-14T09:08:39.907+00:00",
+          "localizedDescription": "This version includes the latest gameplay improvements and fixes, with all in-app purchases unlocked for free.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06808.ipa",
+          "size": 95206691,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Househunt: Fun With Real Homes",
       "bundleIdentifier": "com.closingtheory.housemap",
       "developerName": "Closing Theory Studios, Inc.",
