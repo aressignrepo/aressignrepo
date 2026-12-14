@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "iLovePDF - PDF Editor & Scan",
+      "bundleIdentifier": "com.ilovepdf.www",
+      "developerName": "iLovePDF",
+      "subtitle": "Unlocked premium PDF tools: edit, convert, scan & sign",
+      "localizedDescription": "iLovePDF is a powerful PDF editor and scanner that lets you read, convert, annotate, and sign PDFs right from your iPhone or iPad. This enhanced build unlocks premium features, giving you full access to all tools without restrictions. Simply log in with any account, exit the app, and reopen it to activate the unlocked capabilities.\n\nWith the premium features unlocked, you can enjoy advanced PDF editing, high-quality document scanning with OCR, and seamless conversion between PDF and Office formats. Annotate, highlight, and add notes to your documents, extract images, and manage multipage PDFs with ease. The app also includes translation tools to read PDFs side-by-side or create new translated documents.\n\nBoost your productivity with every tool you need to work on the go, now fully accessible in this tweaked version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02202.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02203.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02201.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02206.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02204.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02205.jpg"
+      ],
+      "category": "Productivity",
+      "version": "4.4.0",
+      "versionDate": "2026-12-14T07:54:32.651+00:00",
+      "versionDescription": "Unlocked premium features for full access to all PDF tools. Log in with any account, exit, and reopen to activate.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02207.ipa",
+      "size": 125336517,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "4.4.0",
+          "date": "2026-12-14T07:54:32.651+00:00",
+          "localizedDescription": "Unlocked premium features for full access to all PDF tools. Log in with any account, exit, and reopen to activate.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02207.ipa",
+          "size": 125336517,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Deepstash: Smarter Every Day!",
       "bundleIdentifier": "com.deepstash.application",
       "developerName": "Brainstash, Inc",
