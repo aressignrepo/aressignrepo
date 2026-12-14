@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "YouTube YTLite",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Google",
+      "subtitle": "Ad-free YouTube with downloads, PiP, and custom UI",
+      "localizedDescription": "YouTube YTLite is an enhanced build of the official YouTube app that adds a wide range of customization and convenience features on top of the standard video experience. This modified version includes built-in downloading, interface tweaks, and player improvements that are not available in the stock app.\n\nWith YTLite you can download videos, images, Reels, and audio directly from the app. The interface can be customized by removing or adding elements, and dark mode is fully supported. The video player has been adjusted for a better viewing experience, and additional options are available inside the YouTube Plus settings menu. Injected enhancements also include picture-in-picture support, high-resolution playback options, a dislike counter, and quality controls.\n\nAll features are accessible through the in-app settings, allowing you to tailor the app to your preferences. This build is based on YouTube version 21.24.3 and requires iOS 16.0 or later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05185.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05183.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05180.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05182.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05184.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05181.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "21.24.3",
+      "versionDate": "2026-12-14T08:31:15.641+00:00",
+      "versionDescription": "Initial release of YouTube YTLite based on version 21.24.3. Includes downloading, interface customization, player tweaks, and extra settings.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05186.ipa",
+      "size": 145001700,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "21.24.3",
+          "date": "2026-12-14T08:31:15.641+00:00",
+          "localizedDescription": "Initial release of YouTube YTLite based on version 21.24.3. Includes downloading, interface customization, player tweaks, and extra settings.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05186.ipa",
+          "size": 145001700,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "YouTube LRD",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Google",
