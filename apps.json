@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Flight Tracker +",
+      "bundleIdentifier": "com.iaftt.flightplusfree",
+      "developerName": "Impala Studios",
+      "subtitle": "Track flights worldwide with premium features unlocked",
+      "localizedDescription": "Flight Tracker + helps you track any flight worldwide with real-time updates on delays, cancellations, gate changes, departures, and arrivals. This enhanced build unlocks premium features so you can enjoy the full flight tracking experience without limitations.\n\nWith premium features unlocked, you can access advanced tracking tools, detailed flight information, and comprehensive alerts. Follow flights in real time, see aircraft location, terminal and gate details, and baggage claim information. Stay informed with instant notifications for any changes to your flight status.\n\nWhether you are flying, picking someone up, or following a loved one's journey, this version provides all the tools you need for smooth and reliable flight tracking.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01847.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01849.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01848.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01852.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01850.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01851.jpg"
+      ],
+      "category": "Utilities",
+      "version": "8.8.8",
+      "versionDate": "2026-12-14T07:50:48.147+00:00",
+      "versionDescription": "Premium features unlocked for full access to flight tracking tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01854.ipa",
+      "size": 98021027,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "8.8.8",
+          "date": "2026-12-14T07:50:48.147+00:00",
+          "localizedDescription": "Premium features unlocked for full access to flight tracking tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01854.ipa",
+          "size": 98021027,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Infuse",
+      "bundleIdentifier": "com.firecore.infuse",
+      "developerName": "Firecore, LLC",
+      "subtitle": "Unlocked Pro features for the ultimate video player",
+      "localizedDescription": "Infuse is a powerful video player that lets you watch almost any video format on your iPhone, iPad, Apple TV, Mac, and Vision without converting files. This enhanced build unlocks Pro features, giving you access to the full premium experience at no cost. Enjoy silky-smooth playback, support for HDR, HDR10+, Dolby Vision, and Dolby and DTS audio, plus streaming from Mac, PC, NAS, Plex, Emby, Jellyfin, and cloud services like Dropbox, Google Drive, OneDrive, and more.\n\nWith Pro features unlocked, you can take advantage of advanced capabilities such as Trakt sync, AirPlay and Google Cast support, and unmatched subtitle options. The tweaked version includes InfusePlus and blatantsPatch to ensure all premium functionality is available without restrictions. Stream from other devices, browse your media library with a gorgeous interface, and enjoy precise controls for the best viewing experience.\n\nThis build is optimized for iOS 18 and above, delivering a seamless and feature-rich video playback experience. Whether you're watching locally stored files or streaming from your favorite cloud service, Infuse with unlocked Pro features has you covered.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01833.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01834.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01837.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01838.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01836.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01835.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "8.5.12",
+      "versionDate": "2026-12-14T07:50:46.342+00:00",
+      "versionDescription": "Unlocked Pro features with InfusePlus and blatantsPatch tweaks. Enjoy the full premium video player experience without limitations.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01840.ipa",
+      "size": 102640137,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "8.5.12",
+          "date": "2026-12-14T07:50:46.342+00:00",
+          "localizedDescription": "Unlocked Pro features with InfusePlus and blatantsPatch tweaks. Enjoy the full premium video player experience without limitations.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01840.ipa",
+          "size": 102640137,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Ringtones for iPhone: RingTune",
       "bundleIdentifier": "com.ringtonesapp",
       "developerName": "Ringtones LP",
