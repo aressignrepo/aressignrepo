@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Candle Knight",
+      "bundleIdentifier": "com.TrueSoft.CandleKnight",
+      "developerName": "Youngdal Kim",
+      "subtitle": "Action RPG with damage, defense multipliers & immortality",
+      "localizedDescription": "Candle Knight is a thrilling action RPG where you become the last flame of hope in a darkened world. Battle corrupted monsters, swap weapons on the fly, and purify the land with intuitive controls. This enhanced build includes powerful gameplay modifiers that let you tailor the challenge to your liking.\n\nUnlock the full potential of your knight with three game-changing cheats: a damage multiplier to double your attack power, a defense multiplier to reduce incoming damage, and an immortality mode that makes you invincible. Whether you want to breeze through stages or experiment with different combat styles, these tweaks give you complete control over your adventure.\n\nExplore 16 unique candles, each with their own weapons and skills, and embark on endless purification journeys. With these enhancements, you can focus on the story and strategy without the frustration of defeat.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07854.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07855.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07858.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07856.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07859.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07857.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.5",
+      "versionDate": "2026-12-14T09:32:02.708+00:00",
+      "versionDescription": "Initial release of Candle Knight v1.1.5 with damage, defense, and immortality modifiers.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07860.ipa",
+      "size": 344434746,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1.5",
+          "date": "2026-12-14T09:32:02.708+00:00",
+          "localizedDescription": "Initial release of Candle Knight v1.1.5 with damage, defense, and immortality modifiers.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07860.ipa",
+          "size": 344434746,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "True Skate",
       "bundleIdentifier": "com.trueaxis.skate",
       "developerName": "True Axis",
@@ -31701,38 +31733,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01081.ipa",
           "size": 36572752,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Plagiarism Checker : Detect AI",
-      "bundleIdentifier": "com.plagiarismchecker.plagiarismremover",
-      "developerName": "talha rehman",
-      "subtitle": "Unlocked plagiarism checker with AI detection and reports",
-      "localizedDescription": "Plagiarism Checker : Detect AI helps students, teachers, and professionals ensure originality by scanning text against millions of online sources. This enhanced build unlocks all premium features, giving you full access to advanced plagiarism detection, AI-generated content detection, and detailed reports without restrictions.\n\nWith the premium features unlocked, you can instantly check documents for copied content, receive AI-powered suggestions to rephrase plagiarized sections, and generate comprehensive plagiarism reports. The app also detects AI-written text, helping you maintain integrity in academic and professional work.\n\nEnjoy a fast, reliable, and user-friendly experience with no feature limitations. Scan, detect, and clean your content with ease using this fully unlocked version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00999.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01000.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01002.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01003.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01001.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01004.jpg"
-      ],
-      "category": "Education",
-      "version": "1.7.2",
-      "versionDate": "2026-12-14T07:43:34.215+00:00",
-      "versionDescription": "Premium features unlocked for full access to plagiarism and AI detection tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01005.ipa",
-      "size": 54839429,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "1.7.2",
-          "date": "2026-12-14T07:43:34.215+00:00",
-          "localizedDescription": "Premium features unlocked for full access to plagiarism and AI detection tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01005.ipa",
-          "size": 54839429,
-          "minOSVersion": "15.5"
         }
       ]
     }
