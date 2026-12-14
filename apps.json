@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Solitaire Associations Journey",
+      "bundleIdentifier": "com.hitappsgames.wordsolitaire",
+      "developerName": "Hitapps Games LTD",
+      "subtitle": "Ad-free word solitaire with unlimited coins, jokers, hints & moves",
+      "localizedDescription": "Solitaire Associations Journey is a fresh twist on classic solitaire that blends relaxing card mechanics with clever word association puzzles. Sort word cards, discover hidden connections, and group them into the right categories across hundreds of engaging levels.\n\nThis enhanced build removes all advertisements and unlocks unlimited coins, unlimited wild jokers, unlimited undo, unlimited hints, and unlimited moves. You can play through every puzzle without interruptions, experiment freely with different card combinations, and never get stuck thanks to endless hints and undos.\n\nWhether you enjoy word games, brain teasers, or classic solitaire, this version lets you focus entirely on the logic and satisfaction of solving each association puzzle at your own pace.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08318.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08320.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08322.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08321.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08323.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08319.jpg"
+      ],
+      "category": "Games",
+      "version": "1.29.0",
+      "versionDate": "2026-12-14T18:15:36.203+00:00",
+      "versionDescription": "Version 1.29.0 includes new content and improvements. This build also features all ads removed and unlimited coins, wild jokers, undo, hints, and moves.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08324.ipa",
+      "size": 186361350,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.29.0",
+          "date": "2026-12-14T18:15:36.203+00:00",
+          "localizedDescription": "Version 1.29.0 includes new content and improvements. This build also features all ads removed and unlimited coins, wild jokers, undo, hints, and moves.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08324.ipa",
+          "size": 186361350,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Lyfta Gym & Workout Tracker",
       "bundleIdentifier": "com.lyftaios",
       "developerName": "Lindberg Development AS",
@@ -31707,38 +31739,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01355.ipa",
           "size": 165268875,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Piano",
-      "bundleIdentifier": "com.impalastudios.pianofree",
-      "developerName": "Impala Studios",
-      "subtitle": "Learn piano easily with unlocked premium features",
-      "localizedDescription": "Learn to play the piano easily with this intuitive app. Tap the keyboard tiles to play trending songs, master different instruments, and record and share your own musical beats. This enhanced build unlocks premium features so you can enjoy the full experience without restrictions.\n\nExplore interactive gameplay that builds your timing and confidence, or switch to a realistic keyboard to experiment with chords, melodies, and your own musical ideas. The app offers a smooth, responsive playing experience with intuitive touch controls, clean visuals, and a simple layout, perfect for beginners and casual players alike.\n\nWith all premium features unlocked, you can dive into the complete song library, access advanced recording tools, and share your creations with friends. Enjoy a seamless, ad-free piano learning journey.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01397.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01401.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01399.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01398.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01400.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01402.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "2.27.3",
-      "versionDate": "2026-12-14T07:46:44.072+00:00",
-      "versionDescription": "Unlocked premium features for full access to songs, recording, and sharing.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01403.ipa",
-      "size": 106932041,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2.27.3",
-          "date": "2026-12-14T07:46:44.072+00:00",
-          "localizedDescription": "Unlocked premium features for full access to songs, recording, and sharing.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01403.ipa",
-          "size": 106932041,
-          "minOSVersion": "16.0"
         }
       ]
     }
