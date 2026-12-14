@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Colony Flow!",
+      "bundleIdentifier": "com.abi.colony.flow",
+      "developerName": "ABI GLOBAL LTD.",
+      "subtitle": "Relaxing ant colony puzzle with no ads and frozen resources",
+      "localizedDescription": "Colony Flow! is a relaxing ant colony puzzle where every tiny ant has a job to do. Tap a box, watch the workers pour out, and send them marching up to the pixel picture to carry colorful blocks back to the nest, one busy trip at a time. This enhanced build removes forced ad interruptions and freezes your coins, lives, and boosters so you can focus on solving puzzles without resource drain.\n\nEach level gives you a stack of ant boxes and just five open slots. Tap a box and it slides into a slot, releasing a swarm of ants in that color — they'll haul away every matching block in the picture. Clear a box and the slot frees up for the next one. That's where the thinking starts. Open a color that has nothing left to carry and that slot stays clogged. Fill all five and your colony grinds to a halt. Read the picture, count what's left, and choose your boxes in the right order to keep the ants flowing.\n\nWith automatic ad removal and frozen currencies, you can enjoy uninterrupted puzzle solving and never worry about running out of lives or boosters. Command your colony, clear levels at your own pace, and experience the game the way it was meant to be played.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06894.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06895.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06898.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06897.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06899.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06896.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.62",
+      "versionDate": "2026-12-14T09:12:14.438+00:00",
+      "versionDescription": "Enhanced version with automatic ad removal and frozen coins, lives, and boosters. Includes the latest Medal Mission and Colony Pass event plus performance improvements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06900.ipa",
+      "size": 295986408,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1.62",
+          "date": "2026-12-14T09:12:14.438+00:00",
+          "localizedDescription": "Enhanced version with automatic ad removal and frozen coins, lives, and boosters. Includes the latest Medal Mission and Colony Pass event plus performance improvements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06900.ipa",
+          "size": 295986408,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "PewDiePie's Tuber Simulator",
       "bundleIdentifier": "com.outerminds.tubular",
       "developerName": "Outerminds Inc.",
