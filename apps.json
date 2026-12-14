@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "PDF Editor Pro",
+      "bundleIdentifier": "com.smmservice.pdfeditor",
+      "developerName": "SMM Service",
+      "subtitle": "Edit, sign, and annotate PDFs with all premium features unlocked.",
+      "localizedDescription": "PDF Editor Pro is a powerful tool for viewing, editing, annotating, and signing PDF documents on your iPhone or iPad. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without any restrictions.\n\nWith all features unlocked, you can scan paper documents into high-quality PDFs, annotate files with sticky notes and drawing tools, highlight text, fill out forms, and sign documents using your finger or Apple Pencil. The app also includes a built-in translator, Live Text selection, and an AI chat assistant for quick file insights.\n\nEnjoy a seamless PDF workflow with automatic crop tools, perspective transformation, and color adjustments for scanned documents. Whether you're managing business contracts or personal files, PDF Editor Pro provides everything you need in one ad-free, fully unlocked package.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02589.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02590.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02592.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02588.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02591.jpg"
+      ],
+      "category": "Productivity",
+      "version": "3.6.0",
+      "versionDate": "2026-12-14T07:57:55.198+00:00",
+      "versionDescription": "All premium features unlocked. Includes PDF translation, Live Text selection, AI chat, new handwriting fonts, and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02599.ipa",
+      "size": 100146240,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.6.0",
+          "date": "2026-12-14T07:57:55.198+00:00",
+          "localizedDescription": "All premium features unlocked. Includes PDF translation, Live Text selection, AI chat, new handwriting fonts, and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02599.ipa",
+          "size": 100146240,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Vocadaily - Daily Vocabulary",
       "bundleIdentifier": "com.davidtranwd.vocabulary",
       "developerName": "nam tran",
