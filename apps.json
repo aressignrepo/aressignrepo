@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "5 Minute Ab Workout",
+      "bundleIdentifier": "uk.co.olsonapps.5Abs",
+      "developerName": "Olson Applications Limited",
+      "subtitle": "Unlocked premium ab workouts in 5-minute guided sessions",
+      "localizedDescription": "5 Minute Ab Workout is an abdominal and core exercise app for iPhone and iPad that guides you through short, effective home workouts using crunches, planks, and other bodyweight exercises. This enhanced build unlocks all premium features, giving you full access to every workout session without any subscription or purchase required.\n\nAll sessions include timed rest periods and specific exercises to ensure each workout takes no more than five minutes. You can follow clear voice cues and automatic exercise transitions, with adjustable difficulty levels to match your fitness level. The app supports 22 languages for both the interface and workout instructions.\n\nWith the premium features unlocked, you can enjoy the complete workout library, adaptive targets based on your previous results, and animated demonstrations for every exercise. Build a consistent core routine with no ads or paywalls interrupting your training.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03844.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03848.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03849.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03847.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03846.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03845.jpg"
+      ],
+      "category": "Utilities",
+      "version": "9.1.0",
+      "versionDate": "2026-12-14T08:09:01.709+00:00",
+      "versionDescription": "Unlocked all premium features for full access to every workout session.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03851.ipa",
+      "size": 55201331,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "9.1.0",
+          "date": "2026-12-14T08:09:01.709+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to every workout session.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03851.ipa",
+          "size": 55201331,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Fitness AI Gym Workout Planner",
+      "bundleIdentifier": "com.jakemor.firness-ai",
+      "developerName": "FitnessAI Inc.",
+      "subtitle": "AI-powered gym & home workouts with premium unlocked",
+      "localizedDescription": "Fitness AI Gym Workout Planner is an AI-driven training app that builds personalized workout plans for the gym or home, adjusting sets, reps, and weights to help you build muscle, get toned, or lose weight. This enhanced build unlocks premium features so you can access the full AI coaching experience without restrictions.\n\nWith premium unlocked, you get complete access to advanced training algorithms, progressive overload optimizations, high-rep toning modes, and full exercise tracking. The app adapts to your available equipment and fitness goals, making it easy to follow world-class training regimens at home or in the gym.\n\nEnjoy an ad-free experience and all pro features enabled from the start, so you can focus entirely on your workouts and results.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03795.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03796.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03800.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03797.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03799.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03798.jpg"
+      ],
+      "category": "Utilities",
+      "version": "26.1",
+      "versionDate": "2026-12-14T08:08:59.139+00:00",
+      "versionDescription": "Premium features unlocked in this build. Includes all AI coaching tools and tracking capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03814.ipa",
+      "size": 107200162,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "26.1",
+          "date": "2026-12-14T08:08:59.139+00:00",
+          "localizedDescription": "Premium features unlocked in this build. Includes all AI coaching tools and tracking capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03814.ipa",
+          "size": 107200162,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Live Score: Football Result",
       "bundleIdentifier": "live.score.football.result.live",
       "developerName": "InfinityBridgeLimited",
