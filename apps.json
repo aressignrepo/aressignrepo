@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Fastic: Weight Loss & Fasting",
+      "bundleIdentifier": "de.fastic.app",
+      "developerName": "HealthVida GmbH & Co. KG.",
+      "subtitle": "Unlocked fasting & nutrition app for your lifestyle",
+      "localizedDescription": "Start your weight loss journey with Fastic, the app that tailors fasting and nutrition to fit your lifestyle and goals. This enhanced build unlocks premium features so you can access personalized health experiences without restrictions.\n\nEnjoy full access to advanced fasting plans, high-protein recipes, smart tracking, and matching courses. The unlocked features help you achieve your ideal weight naturally and sustainably, with tools designed to support muscle maintenance and fat burning.\n\nDive into a personalized health experience where achieving your ideal weight feels natural and sustainable. Fastic is your key to a healthier you, blending seamlessly with your preferences and aspirations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03658.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03656.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03661.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03657.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03660.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03659.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.275.0",
+      "versionDate": "2026-12-14T08:07:35.951+00:00",
+      "versionDescription": "Unlocked premium features for full access to personalized fasting and nutrition tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03668.ipa",
+      "size": 105877319,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.275.0",
+          "date": "2026-12-14T08:07:35.951+00:00",
+          "localizedDescription": "Unlocked premium features for full access to personalized fasting and nutrition tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03668.ipa",
+          "size": 105877319,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Lyfta: Gym & Workout Tracker",
       "bundleIdentifier": "com.lyftaios",
       "developerName": "Lindberg Development AS",
