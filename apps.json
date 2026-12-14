@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Relive: Hike & Ride Memories",
+      "bundleIdentifier": "cc.relive.reliveapp",
+      "developerName": "Relive B.V.",
+      "subtitle": "Unlocked premium features for 3D activity videos",
+      "localizedDescription": "Relive lets millions of runners, cyclists, hikers, skiers, and adventurers turn their outdoor activities into stunning 3D video stories. This enhanced build unlocks premium features so you can enjoy the full experience without restrictions. Simply log in with your Google account to access all unlocked capabilities.\n\nWith the premium features unlocked, you can create and share more detailed 3D videos of your routes, include photos from your adventures, and view highlights like maximum speed and elevation. The tweaks remove limitations, giving you access to advanced video customization and sharing options that are normally reserved for paid subscribers.\n\nTrack your activities with your phone or sync from other apps like Apple Health and Suunto, then turn your data into beautiful, shareable stories. Whether you're running, riding, hiking, or skiing, Relive makes your memories look incredible.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03759.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03763.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03761.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03764.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03762.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03760.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "6.26.0",
+      "versionDate": "2026-12-14T08:08:39.21+00:00",
+      "versionDescription": "Premium features unlocked in this build. Log in with your Google account to access all enhanced capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03772.ipa",
+      "size": 89236537,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "6.26.0",
+          "date": "2026-12-14T08:08:39.21+00:00",
+          "localizedDescription": "Premium features unlocked in this build. Log in with your Google account to access all enhanced capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03772.ipa",
+          "size": 89236537,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Hevy - Workout Tracker Gym Log",
+      "bundleIdentifier": "com.hevyapp.hevy",
+      "developerName": "Hevy Studios S.L.",
+      "subtitle": "Unlocked premium workout tracker with all Pro features",
+      "localizedDescription": "Hevy is a powerful workout tracker and gym log trusted by millions of lifters. This enhanced build unlocks premium features, giving you full access to advanced training tools without restrictions.\n\nWith all Pro features unlocked, you can enjoy Hevy Trainer coaching, which builds a personalized program based on your experience, goals, equipment, and preferences. Track your progress, follow any split, and access a large library of exercises with high-quality videos and step-by-step instructions.\n\nLog every set, monitor volume and personal records, and share your progress with friends. The app is ad-free and includes Apple Watch support, smooth 120Hz animations, and all integrations in one place.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03685.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03683.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03684.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03687.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03686.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03688.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.5.0",
+      "versionDate": "2026-12-14T08:08:33.259+00:00",
+      "versionDescription": "Unlocked premium features for full access to Hevy Pro tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03696.ipa",
+      "size": 145654138,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "3.5.0",
+          "date": "2026-12-14T08:08:33.259+00:00",
+          "localizedDescription": "Unlocked premium features for full access to Hevy Pro tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03696.ipa",
+          "size": 145654138,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "YouCan",
       "bundleIdentifier": "com.tonedllc.youcan",
       "developerName": "Toned LLC",
