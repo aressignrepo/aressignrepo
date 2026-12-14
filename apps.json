@@ -12,6 +12,102 @@
   },
   "apps": [
     {
+      "name": "AdGuard Home Remote",
+      "bundleIdentifier": "adguardhome.remote.app",
+      "developerName": "RocketScience IT",
+      "subtitle": "Manage AdGuard Home remotely with all premium features unlocked",
+      "localizedDescription": "Monitor and manage your AdGuard Home from your iPhone, iPad, Mac, Apple Watch, and Apple TV. This enhanced build unlocks all premium features, giving you full remote control over protection, filtering, and network activity without any restrictions.\n\nWith the premium features unlocked, you can access the complete dashboard, detailed query logs, and advanced controls. Simply tap Restore Purchases to activate all features instantly. Enjoy seamless management of Protection, Rule Filtering, Safe Browsing, Parental Filtering, and Safe Search from anywhere.\n\nStay on top of your DNS activity with searchable and filterable query logs, detailed charts, and real-time insights. Use Home Screen widgets, Lock Screen widgets, Live Activities, and Siri Shortcuts for quick access and control.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03289.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03291.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03285.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03283.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03290.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03288.jpg"
+      ],
+      "category": "Utilities",
+      "version": "9.7",
+      "versionDate": "2026-12-14T08:02:46.886+00:00",
+      "versionDescription": "Unlocked all premium features. Tap Restore Purchases to activate. Includes upstream DNS server display in Query Log and improved support for AdGuard Home v1.0.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03295.ipa",
+      "size": 37845253,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "9.7",
+          "date": "2026-12-14T08:02:46.886+00:00",
+          "localizedDescription": "Unlocked all premium features. Tap Restore Purchases to activate. Includes upstream DNS server display in Query Log and improved support for AdGuard Home v1.0.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03295.ipa",
+          "size": 37845253,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "HeyChina: Learn Chinese",
+      "bundleIdentifier": "com.eup.heychina",
+      "developerName": "Linh Nguyen",
+      "subtitle": "Learn Chinese with Premium unlocked for full access",
+      "localizedDescription": "HeyChina makes learning Chinese fun and simple, guiding you from zero to real communication with methodical lessons, vocabulary practice, pronunciation training, and character recognition in just minutes a day. This enhanced build unlocks Premium, giving you full access to all lessons and features without restrictions.\n\nWith Premium activated, you can enjoy the complete learning path without interruptions, including all advanced lessons, practice exercises, and skill-building tools for listening, speaking, reading, and writing. Your progress is tracked automatically, and you can learn offline with downloaded lessons.\n\nWhether you are a complete beginner or looking to improve, HeyChina helps you build confidence in Chinese through structured daily practice and personalized assessment.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03284.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03286.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03293.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03287.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03292.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03294.jpg"
+      ],
+      "category": "Education",
+      "version": "2.6.58",
+      "versionDate": "2026-12-14T08:02:46.734+00:00",
+      "versionDescription": "Premium unlocked for full access to all lessons and features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03296.ipa",
+      "size": 43353971,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "2.6.58",
+          "date": "2026-12-14T08:02:46.734+00:00",
+          "localizedDescription": "Premium unlocked for full access to all lessons and features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03296.ipa",
+          "size": 43353971,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "Weather+",
+      "bundleIdentifier": "com.itwcalculator.weatherplusfree",
+      "developerName": "Impala Studios",
+      "subtitle": "Ad-free weather with premium video backgrounds unlocked",
+      "localizedDescription": "Weather+ delivers detailed weather forecasts with beautiful video backgrounds that change based on your local conditions. This enhanced build unlocks premium features, giving you a completely ad-free experience and full access to all weather videos without a subscription.\n\nEnjoy daily and 3-hourly forecasts, humidity, precipitation, pressure, wind details, visibility, and customizable forecast layouts. The app includes animated flip clock, weather widgets, split view multitasking, and full Apple Watch support, all with premium features unlocked for free.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03184.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03196.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03182.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03191.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03183.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03192.jpg"
+      ],
+      "category": "Utilities",
+      "version": "4.18.23",
+      "versionDate": "2026-12-14T08:02:41.794+00:00",
+      "versionDescription": "Premium features unlocked, including ad-free experience and full access to all weather videos.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03204.ipa",
+      "size": 100022671,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.18.23",
+          "date": "2026-12-14T08:02:41.794+00:00",
+          "localizedDescription": "Premium features unlocked, including ad-free experience and full access to all weather videos.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03204.ipa",
+          "size": 100022671,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "My Berry: Meal Planner",
       "bundleIdentifier": "com.vaste.foodtracker",
       "developerName": "VASTE COMPANY LLC",
