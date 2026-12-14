@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "WhatsApp Watusi N",
+      "bundleIdentifier": "net.whatsapp.WhatsApp",
+      "developerName": "WhatsApp Inc.",
+      "subtitle": "Enhanced WhatsApp with Watusi tweaks and unlocked features",
+      "localizedDescription": "WhatsApp Watusi N is a modified version of WhatsApp that integrates the latest Watusi tweak, offering enhanced customization and privacy controls. This build includes the full Watusi feature set, unlocked and activated, allowing you to personalize your messaging experience beyond the standard app.\n\nWith Watusi, you can enjoy advanced options such as hiding your online status, disabling read receipts, customizing the interface, and much more. The tweak also provides tools to manage your privacy, appearance, and chat behavior, giving you greater control over how you use WhatsApp.\n\nThis version is pre-activated, so you can access all Watusi features without additional steps. Experience WhatsApp with expanded functionality and a tailored interface that puts you in charge.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04913.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04915.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04918.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04917.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04914.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04916.jpg"
+      ],
+      "category": "Social",
+      "version": "26.46.74",
+      "versionDate": "2026-12-14T08:28:01.375+00:00",
+      "versionDescription": "Updated to WhatsApp version 26.46.74 with the latest Watusi tweak integrated and activated.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04919.ipa",
+      "size": 182959658,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "26.46.74",
+          "date": "2026-12-14T08:28:01.375+00:00",
+          "localizedDescription": "Updated to WhatsApp version 26.46.74 with the latest Watusi tweak integrated and activated.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04919.ipa",
+          "size": 182959658,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "Telegram Messenger",
+      "bundleIdentifier": "ph.telegra.Telegraph",
+      "developerName": "Telegram FZ-LLC",
+      "subtitle": "Enhanced Telegram with Lead toolkit and extra features",
+      "localizedDescription": "Telegram Messenger is a fast, secure, and cloud-synced messaging app that lets you chat, share media, and stay connected across all your devices. This enhanced build includes the Lead toolkit, which adds a range of powerful customization and utility features not found in the standard version.\n\nTo unlock the full potential of this modded version, simply go to Settings and comment on the phrase \"Ask a Question\" to activate the hidden features. Once enabled, you can enjoy an expanded set of tools designed to improve your messaging experience, including additional privacy options, interface tweaks, and more.\n\nWith this build, you get all the core benefits of Telegram—unlimited file sharing, secret chats, and cross-device sync—plus the exclusive enhancements from the Lead toolkit, giving you greater control and flexibility in how you use the app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04904.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04906.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04909.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04908.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04905.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04907.jpg"
+      ],
+      "category": "Social",
+      "version": "13.5",
+      "versionDate": "2026-12-14T08:27:40.112+00:00",
+      "versionDescription": "Updated to version 13.5 with the Lead toolkit included. Activate extra features by commenting \"Ask a Question\" in Settings.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04912.ipa",
+      "size": 129615058,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "13.5",
+          "date": "2026-12-14T08:27:40.112+00:00",
+          "localizedDescription": "Updated to version 13.5 with the Lead toolkit included. Activate extra features by commenting \"Ask a Question\" in Settings.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04912.ipa",
+          "size": 129615058,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Instagram LRD",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "Instagram, Inc.",
