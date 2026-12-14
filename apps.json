@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Prime Zoom: HD Zoom Camera",
+      "bundleIdentifier": "com.primezoom.cameraphoto.video.telescope",
+      "developerName": "Kien Quyet Vu",
+      "subtitle": "Unlocked HD zoom camera with dual camera and auto framing",
+      "localizedDescription": "Prime Zoom gives you a closer look when the standard camera view just isn't enough. This enhanced build unlocks all premium features, so you can enjoy intuitive zoom controls, dual camera support, auto framing, and dedicated photo and video modes without any restrictions.\n\nWith the unlocked features, you can smoothly adjust zoom to bring distant subjects closer, capture photos with grid guides for better composition, and record videos with flexible framing. The dual camera and Center Stage camera functions are fully available, making everyday shooting simple and flexible.\n\nWhether you're photographing landscapes, architecture, nature, travel moments, or everyday scenes, Prime Zoom helps you frame, capture, and record the moments you want without complicated controls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00569.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00574.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00572.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00571.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00570.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00573.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.0.5",
+      "versionDate": "2026-12-14T07:39:03.369+00:00",
+      "versionDescription": "Unlocked all premium features. Includes dual camera and Center Stage camera functions, bug fixes, and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00576.ipa",
+      "size": 116363649,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-14T07:39:03.369+00:00",
+          "localizedDescription": "Unlocked all premium features. Includes dual camera and Center Stage camera functions, bug fixes, and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00576.ipa",
+          "size": 116363649,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "PhotoSync – transfer photos",
       "bundleIdentifier": "com.touchbyte.PhotoSync",
       "developerName": "touchbyte GmbH",
