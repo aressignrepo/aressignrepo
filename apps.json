@@ -12,6 +12,88 @@
   },
   "apps": [
     {
+      "name": "Tube X - Without Ads",
+      "bundleIdentifier": "app.tubex.tube",
+      "developerName": "Tube X",
+      "subtitle": "Ad-free YouTube viewing with a clean, distraction-free player",
+      "localizedDescription": "Tube X is a streamlined YouTube client that lets you watch videos without interruptions. This enhanced build removes advertisements entirely, so you can enjoy your favorite content, music videos, tutorials, and more without pre-roll, mid-roll, or banner ads.\n\nThe app provides a clean, distraction-free viewing experience with a familiar interface. Simply open Tube X, search for any video, and watch it instantly with no ad breaks. The ad-free modification is applied throughout the app, ensuring uninterrupted playback whether you're browsing trending videos, watching subscriptions, or exploring new channels.\n\nThis version is ideal for users who want a simple, no-frills YouTube viewer focused on pure video enjoyment. No account required, no ads, just the content you want to watch.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05350.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.7.5",
+      "versionDate": "2026-12-14T08:33:08.967+00:00",
+      "versionDescription": "Initial release of Tube X version 1.7.5 with full ad-blocking for uninterrupted YouTube playback.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05351.ipa",
+      "size": 41429749,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.7.5",
+          "date": "2026-12-14T08:33:08.967+00:00",
+          "localizedDescription": "Initial release of Tube X version 1.7.5 with full ad-blocking for uninterrupted YouTube playback.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05351.ipa",
+          "size": 41429749,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "TicDown: Tic Video Saver",
+      "bundleIdentifier": "com.mercan.tik-bookmarker-app",
+      "developerName": "Meryem Ercan",
+      "subtitle": "Save TikTok videos with all premium features unlocked",
+      "localizedDescription": "TicDown is a powerful tool for saving and organizing your favorite TikTok videos and content. This enhanced version comes with all premium features unlocked, giving you full access to the app's capabilities without any restrictions.\n\nWith TicDown, you can easily download videos from TikTok and build unlimited collections to keep your content organized. Save images, videos, and websites, and access them anytime you want. The unlocked premium features ensure you can enjoy the app to its fullest, with no limitations on collections or saves.\n\nExperience the convenience of having all your saved content in one place, with a clean and intuitive interface. Whether you're collecting ideas, inspiration, or just want to keep your favorite videos handy, TicDown makes it simple and efficient.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05358.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05359.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05360.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05361.jpg"
+      ],
+      "category": "Social",
+      "version": "1.2.7",
+      "versionDate": "2026-12-14T08:33:08.674+00:00",
+      "versionDescription": "Version 1.2.7 includes all premium features unlocked and general bug fixes for improved performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05363.ipa",
+      "size": 70920238,
+      "minOSVersion": "13.1",
+      "versions": [
+        {
+          "version": "1.2.7",
+          "date": "2026-12-14T08:33:08.674+00:00",
+          "localizedDescription": "Version 1.2.7 includes all premium features unlocked and general bug fixes for improved performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05363.ipa",
+          "size": 70920238,
+          "minOSVersion": "13.1"
+        }
+      ]
+    },
+    {
+      "name": "Tweetset",
+      "bundleIdentifier": "com.fantageek.Tweetset",
+      "developerName": "Fantageek",
+      "subtitle": "Schedule tweets on Twitter with all premium features unlocked",
+      "localizedDescription": "Tweetset is a social media utility that lets you schedule and organize your tweets on Twitter. This enhanced build comes with all premium features unlocked, so you can plan your posts without restrictions.\n\nUse Tweetset to queue up tweets in advance, set a timetable for your content, and keep your Twitter timeline active even when you are busy. The unlocked version removes limitations, giving you full access to scheduling tools and management options. Stability fixes are also included to ensure smooth performance on your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05378.jpg",
+      "screenshotURLs": [],
+      "category": "Social",
+      "version": "1.1.0",
+      "versionDate": "2026-12-14T08:33:03.326+00:00",
+      "versionDescription": "Initial release of Tweetset 1.1.0 with all premium features unlocked and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05380.ipa",
+      "size": 7770233,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-14T08:33:03.326+00:00",
+          "localizedDescription": "Initial release of Tweetset 1.1.0 with all premium features unlocked and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05380.ipa",
+          "size": 7770233,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AppSeen - Online Tracker",
       "bundleIdentifier": "walog.whatstat.whats.apptracker.whatsappear",
       "developerName": "YILDIRIM KULOGLU",
