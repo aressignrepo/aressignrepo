@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Central Save: Bookmark Manager",
+      "bundleIdentifier": "com.centralSave",
+      "developerName": "Adrien Cens",
+      "subtitle": "Unlocked bookmark manager with AI summaries and full features",
+      "localizedDescription": "Central Save turns the posts you save into things you actually do. This enhanced build unlocks the full feature set, giving you unrestricted access to the bookmark manager, AI-powered video summaries, and organization tools without limitations.\n\nSave recipes, places, workouts, and ideas from TikTok, Instagram, YouTube, Pinterest, and most other apps in one tap. The AI watches videos for you and delivers key points, full transcripts, and ready-to-use summaries. Organize everything into collections with tags and comments, then search your entire library across iPhone, iPad, and Mac.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00553.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00549.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00554.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00552.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00550.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00551.jpg"
+      ],
+      "category": "Productivity",
+      "version": "3.2.1",
+      "versionDate": "2026-12-14T07:38:32.061+00:00",
+      "versionDescription": "Unlocked full features and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00555.ipa",
+      "size": 48289208,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.2.1",
+          "date": "2026-12-14T07:38:32.061+00:00",
+          "localizedDescription": "Unlocked full features and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00555.ipa",
+          "size": 48289208,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Kutubji: Arabic Books & Novels",
       "bundleIdentifier": "com.moawiya.BookApp",
       "developerName": "Moawiya Thaher",
