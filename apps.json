@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Match Valley",
+      "bundleIdentifier": "com.talemonster.matchvalley",
+      "developerName": "TaleMonster Games",
+      "subtitle": "Match-3 puzzle with unlimited coins, lives & boosts",
+      "localizedDescription": "Match Valley is a whimsical match-3 puzzle adventure where you match items to summon and upgrade heroes, defend your castle from quirky enemies, and explore enchanting valleys. This enhanced build removes the grind so you can focus on the fun.\n\nThe modded version includes unlimited coins, lives, potions, and boosters, plus zero-cost upgrades. That means you can unlock and power up heroes instantly, use boosters freely, and keep playing without waiting for lives to refill. Every move still counts strategically, but you'll never be held back by resources.\n\nEnjoy the full adventure offline, experiment with different hero combinations, and breeze through episodes with all the perks unlocked from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06515.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06516.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06511.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06512.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06513.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06514.jpg"
+      ],
+      "category": "Games",
+      "version": "4369",
+      "versionDate": "2026-12-14T09:04:44.317+00:00",
+      "versionDescription": "Updated to version 4369 with unlimited coins, lives, potions, boosters, and free upgrades included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06517.ipa",
+      "size": 189920508,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "4369",
+          "date": "2026-12-14T09:04:44.317+00:00",
+          "localizedDescription": "Updated to version 4369 with unlimited coins, lives, potions, boosters, and free upgrades included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06517.ipa",
+          "size": 189920508,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "AmaZeus: Merge & Shoot",
       "bundleIdentifier": "com.merge.shooter",
       "developerName": "Geisha Tokyo Inc.",
