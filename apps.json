@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Drama Live",
+      "bundleIdentifier": "com.yacine.tv",
+      "developerName": "Yacine",
+      "subtitle": "Stream live sports channels and follow match results",
+      "localizedDescription": "Drama Live is an entertainment app for streaming live sports channels and following match results in real time. This build provides direct access to sports broadcasts and live score updates in a simple, easy-to-use interface.\n\nUse Drama Live to watch live sports channels and stay up to date with match results as they happen. The app is designed for quick navigation to live events and scores, making it easy to follow your favorite teams and competitions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08981.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "2.3.0",
+      "versionDate": "2026-12-14T21:50:44.4+00:00",
+      "versionDescription": "Version 2.3.0 includes live sports channel streaming and real-time match result tracking.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08982.ipa",
+      "size": 36983540,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-14T21:50:44.4+00:00",
+          "localizedDescription": "Version 2.3.0 includes live sports channel streaming and real-time match result tracking.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08982.ipa",
+          "size": 36983540,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Buz TV Football & Sports Score",
       "bundleIdentifier": "com.cldscoreapp.liveones",
       "developerName": "Buz Sports",
@@ -31390,38 +31416,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02122.ipa",
           "size": 259074489,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Genius Sign: PDF doc signature",
-      "bundleIdentifier": "com.thegrizzlylabs.GeniusSign",
-      "developerName": "The Grizzly Labs",
-      "subtitle": "Sign, date, and annotate PDFs with all premium features unlocked",
-      "localizedDescription": "Genius Sign is the best app to sign, date, and annotate your documents. This enhanced build unlocks all premium features, giving you full access to every signing and annotation tool without restrictions.\n\nImport any PDF or document, draw your signature with your finger, or scan your handwritten signature for a realistic rendering. Add text, dates, checkmarks, and other annotations with ease. The app includes smart technologies like Sign Here to automatically detect signature fields, saving you time and paper.\n\nWith all premium features unlocked, you can export documents wherever you need, use repeat signatures, and enjoy a seamless workflow for contracts, forms, and agreements.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02309.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02311.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02308.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02313.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02310.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02312.jpg"
-      ],
-      "category": "Productivity",
-      "version": "2.24",
-      "versionDate": "2026-12-14T07:54:56.789+00:00",
-      "versionDescription": "Unlocked all premium features for full access to signing and annotation tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02317.ipa",
-      "size": 21485142,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "2.24",
-          "date": "2026-12-14T07:54:56.789+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to signing and annotation tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02317.ipa",
-          "size": 21485142,
-          "minOSVersion": "17.0"
         }
       ]
     }
