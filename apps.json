@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Mujtahid for Qudrat",
+      "bundleIdentifier": "com.mazen.flutterquiz",
+      "developerName": "Mazen Alahmadi",
+      "subtitle": "Unlocked premium features for Qudrat test prep and practice",
+      "localizedDescription": "Mujtahid is your ideal companion for achieving top scores on the Qudrat (GAT) exam through realistic simulations, continuously updated content, and precise step-by-step performance analysis. This enhanced build unlocks all premium features, giving you full access to every tool and resource without restrictions.\n\nWith the premium features unlocked, you can enjoy carefully selected recent question collections covering verbal and quantitative sections with continuous updates, realistic mock tests with instant results and comprehensive analysis to help you understand your mistakes and strengthen weak areas, simplified explanations and smart notes that enhance understanding before memorization, and an advanced analytics dashboard showing your progress, average solving time, and strengths and weaknesses.\n\nAdditionally, you get access to training groups and voice discussions to interact with peers and share solving methods, a motivational system with rewards to help you stay consistent with your training plan, and flexible training experiences that fit any schedule—short quizzes or full simulations according to your timetable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01642.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01644.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01643.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01641.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01640.jpg"
+      ],
+      "category": "Education",
+      "version": "2.8.9",
+      "versionDate": "2026-12-14T07:48:50.48+00:00",
+      "versionDescription": "General improvements and unlocked premium features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01651.ipa",
+      "size": 53127946,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.8.9",
+          "date": "2026-12-14T07:48:50.48+00:00",
+          "localizedDescription": "General improvements and unlocked premium features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01651.ipa",
+          "size": 53127946,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "ArcEmu - Retro Game Emulator",
       "bundleIdentifier": "com.rdamato.arcadiaemu",
       "developerName": "Raffaele D'Amato",
