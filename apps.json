@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AlOula",
+      "bundleIdentifier": "com.aloula",
+      "developerName": "Saudi Broadcasting Corporation (SBC)",
+      "subtitle": "Ad-free streaming of movies, series, and live TV",
+      "localizedDescription": "AlOula is a video-on-demand streaming service offering a wide library of Arabic movies, series, drama productions, game shows, cooking programs, entertainment, social talk shows, and news. This enhanced build removes advertisements, giving you uninterrupted access to all content.\n\nEnjoy ad-free playback across the entire catalog, including Egyptian, Saudi, and Gulf series, as well as live streaming of six TV channels: SBC, KSA, Zikrayat, AlIkhbariya, AlSana AlNabawiya, and AlKuran AlKarim. The app supports multiple profiles, personalized content preferences, and keeps your favorite shows organized in one place. Catch up on the latest episodes from TV broadcasts anytime, on any device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08375.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08378.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08376.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08374.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08379.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08377.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "7.9",
+      "versionDate": "2026-12-14T19:02:10.153+00:00",
+      "versionDescription": "Version 7.9 includes ad-free viewing and general performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08380.ipa",
+      "size": 28893688,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "7.9",
+          "date": "2026-12-14T19:02:10.153+00:00",
+          "localizedDescription": "Version 7.9 includes ad-free viewing and general performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08380.ipa",
+          "size": 28893688,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "IPTV Streamer Pro",
       "bundleIdentifier": "com.iptvstreamer.ios",
       "developerName": "HOLD-APPS - FZCO",
@@ -31709,38 +31741,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01449.ipa",
           "size": 137922706,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Spreeder - Speed Reading",
-      "bundleIdentifier": "com.er.ur.NewSpreeder.ios",
-      "developerName": "eReflect",
-      "subtitle": "Unlock premium speed reading courses and exercises",
-      "localizedDescription": "Elevate your reading skills with Spreeder! Unleash the power of speed reading and absorb knowledge faster than ever. This enhanced build unlocks all premium features, giving you full access to guided reading courses, advanced exercises, and the complete content library without any subscription limits.\n\nWith premium unlocked, you can enjoy structured courses for all levels, daily speed reading exercises, and a vast library of articles and books. Set personalized reading goals and track your progress as you master the art of reading at lightning speed.\n\nSimply tap restore purchases to activate all premium features instantly. No ads, no restrictions, just pure speed reading mastery.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01451.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01452.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01453.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01455.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01456.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01454.jpg"
-      ],
-      "category": "Education",
-      "version": "2026.12.1",
-      "versionDate": "2026-12-14T07:47:08.435+00:00",
-      "versionDescription": "Premium features unlocked. Tap restore purchases to activate.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01463.ipa",
-      "size": 21786241,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2026.12.1",
-          "date": "2026-12-14T07:47:08.435+00:00",
-          "localizedDescription": "Premium features unlocked. Tap restore purchases to activate.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01463.ipa",
-          "size": 21786241,
-          "minOSVersion": "15.0"
         }
       ]
     }
