@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Hole.io - Original Hole Game",
+      "bundleIdentifier": "com.nguyenvh.holeio",
+      "developerName": "Voodoo",
+      "subtitle": "Eat the world with unlimited coins and free in-app purchases",
+      "localizedDescription": "Hole.io is the wildly satisfying eat-the-world game where you start as a tiny black hole and grow big enough to swallow entire cities. This enhanced build includes unlimited coins and free in-app purchases, so you can unlock everything without grinding.\n\nUse the built-in iGMenu toggle to activate free in-app purchases and earn unlimited coins as you play. Swallow cars, lampposts, hot dogs, and even giant skyscrapers across busy New York, a pirate cove, or a sci-fi metropolis. The bigger you get, the louder the crunch.\n\nEasy to learn and instantly satisfying, Hole.io is perfect for short bursts of relaxing fun. Tap, glide, and watch the city crumble into your black hole with no pressure and no stress.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06483.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06484.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06486.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06485.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06488.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06487.jpg"
+      ],
+      "category": "Games",
+      "version": "2.60.2",
+      "versionDate": "2026-12-14T09:04:56.294+00:00",
+      "versionDescription": "Version 2.60.2 includes unlimited coins and free in-app purchases via the iGMenu toggle, along with bug fixes and technical improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06489.ipa",
+      "size": 235775039,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.60.2",
+          "date": "2026-12-14T09:04:56.294+00:00",
+          "localizedDescription": "Version 2.60.2 includes unlimited coins and free in-app purchases via the iGMenu toggle, along with bug fixes and technical improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06489.ipa",
+          "size": 235775039,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Cashier 3D",
+      "bundleIdentifier": "com.nanotribe.games.cashier3d",
+      "developerName": "Rollic Games",
+      "subtitle": "Run your own supermarket and become the ultimate cashier",
+      "localizedDescription": "Cashier 3D is a supermarket simulation game where you step into the role of a cashier and store manager. Scan items, handle payments, and keep your customers happy as you grow your retail empire. This enhanced build includes a built-in tweak that fixes bugs and improves overall stability, so you can enjoy a smoother checkout experience.\n\nThe game lets you manage your own store, stock shelves with a variety of products, and upgrade your market to attract more shoppers. With the included bug fixes, you'll encounter fewer interruptions and can focus on becoming the richest cashier in town. Whether you're serving customers at the register or expanding your supermarket, Cashier 3D delivers fast-paced fun.\n\nKey features include realistic cashier tasks, store customization, and progressive upgrades. The tweak ensures a more polished performance, making your journey to retail success even more enjoyable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06532.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06534.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06533.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06535.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06536.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06537.jpg"
+      ],
+      "category": "Games",
+      "version": "63.18.1",
+      "versionDate": "2026-12-14T09:04:56.212+00:00",
+      "versionDescription": "This version includes bug fixes and performance improvements for a smoother gameplay experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06538.ipa",
+      "size": 168446476,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "63.18.1",
+          "date": "2026-12-14T09:04:56.212+00:00",
+          "localizedDescription": "This version includes bug fixes and performance improvements for a smoother gameplay experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06538.ipa",
+          "size": 168446476,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Ammo Assembly",
       "bundleIdentifier": "com.HotChiliGames.AmmoAssembly",
       "developerName": "Yso Corp",
