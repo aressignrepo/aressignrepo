@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Noori - Arabic Kids Books & Stories",
+      "bundleIdentifier": "co.noory.books",
+      "developerName": "Noory",
+      "subtitle": "Unlocked premium features in Arabic children's story library",
+      "localizedDescription": "Noori is a digital Arabic library offering a wide range of stories and audiobooks for children, combining fun and learning in a safe, trusted environment. This enhanced build unlocks premium features, giving you full access to the library's content without restrictions.\n\nWith the premium features unlocked, you can enjoy all stories and books without needing a subscription. Simply tap purchase and then cancel to activate the unlocked features. Explore thousands of diverse stories including educational, moral, and bedtime stories, with content available in multiple languages to expand your child's horizons and imagination.\n\nStart now and make learning time a fun experience for your child with Noori's unlocked premium library.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02657.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02658.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02659.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02662.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02661.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02660.jpg"
+      ],
+      "category": "Education",
+      "version": "2026.11.21",
+      "versionDate": "2026-12-14T07:58:03.714+00:00",
+      "versionDescription": "Unlocked premium features for full access to the library. Enjoy all stories and books without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02663.ipa",
+      "size": 26710904,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "2026.11.21",
+          "date": "2026-12-14T07:58:03.714+00:00",
+          "localizedDescription": "Unlocked premium features for full access to the library. Enjoy all stories and books without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02663.ipa",
+          "size": 26710904,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "EXIF Metadata Editor & IPTC",
       "bundleIdentifier": "com.andrespizabuckmann.MetadataEditor",
       "developerName": "Andres Piza Buckmann",
