@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Reel TV - Watch Short Drama",
+      "bundleIdentifier": "watch.drama.short.tv",
+      "developerName": "Reel TV",
+      "subtitle": "Premium unlocked short drama streaming with all features",
+      "localizedDescription": "Reel TV is a streaming app for watching short dramas, movies, and series. This enhanced build unlocks the premium features, giving you full access to the entire library without restrictions.\n\nAll premium perks are enabled, so you can enjoy unlimited viewing of short dramas and series with no paywalls or locked episodes. The app is designed for quick, vertical-format storytelling, making it easy to binge episodes on the go.\n\nThis version includes the exclusive unlocked feature set, providing a complete and unrestricted viewing experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08847.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "2.0.51",
+      "versionDate": "2026-12-14T21:22:29.925+00:00",
+      "versionDescription": "Version 2.0.51 includes the exclusive unlocked premium features for unrestricted access to all short dramas and series.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08848.ipa",
+      "size": 45530717,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "2.0.51",
+          "date": "2026-12-14T21:22:29.925+00:00",
+          "localizedDescription": "Version 2.0.51 includes the exclusive unlocked premium features for unrestricted access to all short dramas and series.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08848.ipa",
+          "size": 45530717,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Yacine",
       "bundleIdentifier": "com.retimo",
       "developerName": "Yacine",
@@ -31451,38 +31477,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02179.ipa",
           "size": 29279027,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "IQ Booster: Brain Games & Test",
-      "bundleIdentifier": "hubx.iq.booster",
-      "developerName": "HUBX",
-      "subtitle": "Unlock all premium brain training features and games",
-      "localizedDescription": "IQ Booster helps you train memory, focus, math, language, and logic with quick daily brain games. This enhanced build unlocks all premium features so you can access the complete training experience without restrictions.\n\nEnjoy the full Weekly Training Map, all daily puzzles, and every brain game across all five skill categories. Track your progress, maintain streaks, and unlock achievements with all premium content available from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02089.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02091.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02092.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02090.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02093.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02094.jpg"
-      ],
-      "category": "Education",
-      "version": "2.0.1",
-      "versionDate": "2026-12-14T07:53:35.11+00:00",
-      "versionDescription": "Unlocked all premium features for the complete brain training experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02095.ipa",
-      "size": 114895879,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2.0.1",
-          "date": "2026-12-14T07:53:35.11+00:00",
-          "localizedDescription": "Unlocked all premium features for the complete brain training experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02095.ipa",
-          "size": 114895879,
-          "minOSVersion": "16.0"
         }
       ]
     }
