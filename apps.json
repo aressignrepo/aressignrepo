@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "MH IPTV Player",
+      "bundleIdentifier": "com.mh.iptvplayer",
+      "developerName": "MH",
+      "subtitle": "Ad-free IPTV player for movies and series",
+      "localizedDescription": "MH IPTV Player is a media streaming app for watching movies and TV series. This enhanced build removes all advertisements so you can browse and stream without interruptions.\n\nAccess the full library using the provided login code 1518. The app is designed for smooth playback on iOS 13.0 and later, with a clean interface for finding and watching your favorite content. No ads are shown anywhere in the app, giving you an uninterrupted viewing experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08837.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.0.21",
+      "versionDate": "2026-12-14T21:16:28.956+00:00",
+      "versionDescription": "Initial release of MH IPTV Player version 1.0.21 with ad-free viewing and access code 1518 for movies and series.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08838.ipa",
+      "size": 36624434,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.0.21",
+          "date": "2026-12-14T21:16:28.956+00:00",
+          "localizedDescription": "Initial release of MH IPTV Player version 1.0.21 with ad-free viewing and access code 1518 for movies and series.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08838.ipa",
+          "size": 36624434,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Turkish Cinema",
       "bundleIdentifier": "com.osamh.turkishcinemaa",
       "developerName": "Osamh",
@@ -31463,38 +31489,6 @@
           "localizedDescription": "This version unlocks premium features for full access to screen time control and insights.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02102.ipa",
           "size": 86968335,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Vibe Cleaner - Manage Photo",
-      "bundleIdentifier": "com.airshape.cleaner",
-      "developerName": "AirShape",
-      "subtitle": "Unlocked photo & contact cleaner with all premium features",
-      "localizedDescription": "Vibe Cleaner is the ultimate solution to manage your photos and contacts, helping you declutter your device with just a few taps. This enhanced build unlocks all premium features, giving you full access to powerful tools for organizing your gallery and contacts without any limitations.\n\nWith the unlocked version, you can delete duplicate and similar photos, merge contacts, and compress large videos effortlessly. The smart scan feature quickly identifies unnecessary files, allowing you to free up space and keep your media organized. Enjoy a streamlined experience with no ads or restrictions, making it easier than ever to regain control over your device's storage.\n\nTake advantage of the full potential of Vibe Cleaner with all premium capabilities available from the start. Whether you're cleaning up your photo library or managing your contacts, this version provides a seamless and efficient way to simplify your digital life.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02137.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02140.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02139.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02141.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02142.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02138.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.44.0",
-      "versionDate": "2026-12-14T07:53:23.353+00:00",
-      "versionDescription": "Unlocked all premium features for full access to photo and contact management tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02144.ipa",
-      "size": 39704415,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.44.0",
-          "date": "2026-12-14T07:53:23.353+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to photo and contact management tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02144.ipa",
-          "size": 39704415,
           "minOSVersion": "17.0"
         }
       ]
