@@ -12,6 +12,102 @@
   },
   "apps": [
     {
+      "name": "Telegram Channel Hub",
+      "bundleIdentifier": "com.telegramchannelhub.hubapp",
+      "developerName": "Daniel Bitton",
+      "subtitle": "Unlocked premium: browse & join top Telegram channels",
+      "localizedDescription": "Telegram Channel Hub is your gateway to discovering the best trending channels, groups, and stickers on Telegram. This enhanced build comes with all premium features unlocked, giving you full access to browse thousands of channels and groups and join them with a single tap. You can also explore a huge collection of stickers and add them directly to your Telegram app.\n\nWith the unlocked version, you can freely search and filter by categories such as News, Sports, Entertainment, Trending, and more. The app makes it effortless to find exactly what you're looking for, whether it's a community to join or stickers to spice up your chats. All features are available without any restrictions, so you can make the most of your Telegram experience.\n\nEnjoy a seamless way to discover and connect with the Telegram community, all in one place.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05031.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05035.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05033.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05036.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05032.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05034.jpg"
+      ],
+      "category": "Social",
+      "version": "1.3.11",
+      "versionDate": "2026-12-14T08:28:22.504+00:00",
+      "versionDescription": "Version 1.3.11 includes bug fixes and performance improvements, with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05037.ipa",
+      "size": 28913880,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.3.11",
+          "date": "2026-12-14T08:28:22.504+00:00",
+          "localizedDescription": "Version 1.3.11 includes bug fixes and performance improvements, with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05037.ipa",
+          "size": 28913880,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "YouTube Plus",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Google",
+      "subtitle": "Ad-free YouTube with PiP, downloads, and quality controls",
+      "localizedDescription": "YouTube Plus is an enhanced version of the official YouTube app that brings a wide range of tweaks and improvements for a better viewing experience. This build includes popular modifications like YouPiP for picture-in-picture, YTLite for interface enhancements, and YouQuality for manual video quality selection, along with several other useful additions.\n\nWith YouTube Plus, you can enjoy ad-free viewing, background playback, and direct downloads of videos and Shorts. The tweak also adds convenient features such as a mute button, screen lock button, stable volume preference when loading media, removal of tracking identifiers from share links, and embedding thumbnails in downloaded videos. Additionally, it restores the dislike count and provides advanced settings for playback fixes and HDR support.\n\nWhether you want to customize your YouTube experience or simply remove annoyances, YouTube Plus offers a comprehensive set of enhancements while keeping the familiar YouTube interface.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04965.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04967.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04966.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04968.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04969.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04970.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "21.49.5",
+      "versionDate": "2026-12-14T08:28:22.062+00:00",
+      "versionDescription": "Updated to version 21.49.5 with new features including mute button, screen lock button, stable volume preference, removal of tracking IDs from share links, direct Shorts downloads from previews, and embedded thumbnails in downloaded videos. Also includes playback fixes and HDR support via settings.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04980.ipa",
+      "size": 173634302,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "21.49.5",
+          "date": "2026-12-14T08:28:22.062+00:00",
+          "localizedDescription": "Updated to version 21.49.5 with new features including mute button, screen lock button, stable volume preference, removal of tracking IDs from share links, direct Shorts downloads from previews, and embedded thumbnails in downloaded videos. Also includes playback fixes and HDR support via settings.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04980.ipa",
+          "size": 173634302,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "YouTube YTKACE",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Google",
+      "subtitle": "Ad-free YouTube with downloads, PiP & background play",
+      "localizedDescription": "YouTube is the world's largest video platform, and this enhanced YTKACE build takes it further with a full suite of tweaks. Enjoy completely ad-free viewing, download videos, audio, and Shorts in multiple qualities, and keep playback going in the background or in Picture-in-Picture.\n\nThe YTKACE tool tab stores all your downloads right inside YouTube, with the option to save them to your Photos app. You can also copy text from descriptions, titles, posts, and comments, open links directly in Safari, auto-replay videos when they end, and download images from posts. Recommended videos are removed for a cleaner feed, and Shorts auto-advance so you can keep scrolling effortlessly.\n\nAdditional injected tweaks include volume boost and a low-contrast mode for more comfortable viewing. Everything is designed to make your YouTube experience faster, cleaner, and more flexible.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04951.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04947.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04948.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04949.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04950.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04952.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "21.49.5",
+      "versionDate": "2026-12-14T08:28:14.419+00:00",
+      "versionDescription": "Updated to YouTube version 21.49.5 with the full YTKACE tweak suite, including ad blocking, downloads, background play, PiP, and more.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04977.ipa",
+      "size": 156876785,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "21.49.5",
+          "date": "2026-12-14T08:28:14.419+00:00",
+          "localizedDescription": "Updated to YouTube version 21.49.5 with the full YTKACE tweak suite, including ad blocking, downloads, background play, PiP, and more.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04977.ipa",
+          "size": 156876785,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "WhatsApp Business Watusi 3",
       "bundleIdentifier": "net.whatsapp.WhatsAppSMB",
       "developerName": "WhatsApp Inc.",
