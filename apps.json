@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "NeoServer SSH Mosh Terminal",
+      "bundleIdentifier": "com.neo.NeoMan",
+      "developerName": "Space-Time Transformation Technology Co., Ltd.",
+      "subtitle": "Unlocked premium SSH, Mosh, SFTP & server management",
+      "localizedDescription": "NeoServer manages your servers over SSH without requiring extra software. This enhanced build unlocks premium features, giving you full access to terminal remote connections, multi-server script execution, container management, SFTP file management, and performance data viewing.\n\nEnjoy advanced capabilities including post-quantum SSH key exchange with ML-KEM, Mosh connectivity across network changes, fast session recovery with tmux and zellij, ZMODEM file transfer, and support for Claude Code with direct paste or upload of images, videos, and files. Authentication options include password, private key, 2FA, and SSH agent forwarding, along with jump server, failover, and Socks5 proxy support.\n\nAdditional unlocked features include automatic shell initialization scripts, a built-in special keyboard, copy and paste quick actions, command completion, AI chat with attachment card previews and LaTeX math rendering, on-device OCR, a Share-menu extension for SFTP uploads, and a rebuilt terminal list with search, drag-to-reorder, and batch actions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01950.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01948.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01951.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01949.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01952.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01947.jpg"
+      ],
+      "category": "Developer Tools",
+      "version": "9.0.1",
+      "versionDate": "2026-12-14T07:51:56.639+00:00",
+      "versionDescription": "Unlocked premium features for full SSH, Mosh, SFTP, and server management capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01953.ipa",
+      "size": 30605996,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "9.0.1",
+          "date": "2026-12-14T07:51:56.639+00:00",
+          "localizedDescription": "Unlocked premium features for full SSH, Mosh, SFTP, and server management capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01953.ipa",
+          "size": 30605996,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Kashkha Video",
       "bundleIdentifier": "app.kashkha.video",
       "developerName": "Kashkha Video",
