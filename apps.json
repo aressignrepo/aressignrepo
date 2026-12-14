@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Nuvio Streaming",
+      "bundleIdentifier": "com.nuvio.app",
+      "developerName": "Nuvio",
+      "subtitle": "Stream movies and series on your iPhone and iPad",
+      "localizedDescription": "Nuvio Streaming is a media app designed for watching movies and TV series on iPhone and iPad. This beta build provides a streamlined way to browse and enjoy film and series content in one place.\n\nVersion 0.6.0-beta.11 focuses on the core streaming experience for movies and series. The app requires iOS 15.1 or later and is intended for users who want a simple, dedicated hub for their film and television viewing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09016.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "0.6.0-beta.11",
+      "versionDate": "2026-12-14T22:06:38.066+00:00",
+      "versionDescription": "Beta 0.6.0-beta.11 of Nuvio Streaming, focused on the movies and series viewing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09017.ipa",
+      "size": 30354345,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "0.6.0-beta.11",
+          "date": "2026-12-14T22:06:38.066+00:00",
+          "localizedDescription": "Beta 0.6.0-beta.11 of Nuvio Streaming, focused on the movies and series viewing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09017.ipa",
+          "size": 30354345,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "HI TV",
       "bundleIdentifier": "com.juquan.hitv",
       "developerName": "Juquan",
@@ -31352,38 +31378,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02013.ipa",
           "size": 369317368,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Currency Rates: FX Converter",
-      "bundleIdentifier": "br.com.currencyconvert",
-      "developerName": "Jonata Oliveira",
-      "subtitle": "Unlocked premium currency converter with offline rates",
-      "localizedDescription": "Currency Rates: FX Converter is a fast, clean currency converter that works even without internet. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nType an amount once and see it in every currency you follow. Check today's exchange rate, how it changed since yesterday, and where it has been over the last year. Rates are saved on your phone, so the converter keeps working on a plane, abroad without roaming, or anywhere the signal drops.\n\nWith premium unlocked, you can enjoy about 300 currencies including crypto and precious metals, detailed charts for 7 days to 1 year, offline access to previously viewed charts, home screen and lock screen widgets, and daily or weekly rate alerts.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02402.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02401.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02399.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02404.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02403.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02400.jpg"
-      ],
-      "category": "Finance",
-      "version": "2.0.0",
-      "versionDate": "2026-12-14T07:55:39.971+00:00",
-      "versionDescription": "Unlocked all premium features for full access to offline rates, charts, widgets, and alerts.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02405.ipa",
-      "size": 14739733,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "2.0.0",
-          "date": "2026-12-14T07:55:39.971+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to offline rates, charts, widgets, and alerts.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02405.ipa",
-          "size": 14739733,
-          "minOSVersion": "17.0"
         }
       ]
     }
