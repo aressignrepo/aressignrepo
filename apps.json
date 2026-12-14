@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Ksign",
+      "bundleIdentifier": "nya.asami.ksign",
+      "developerName": "Asami",
+      "subtitle": "Install and manage apps with certificate pairs",
+      "localizedDescription": "Ksign is a powerful utility that lets you install and manage applications directly on your device using certificate pairs and various installation techniques. This build is fully functional and relies on its built-in features to enable app installation without needing a computer or jailbreak.\n\nThe app provides a streamlined way to handle multiple apps within a single interface, making it easy to sign and install IPA files on the go. It supports different signing methods and certificate management, ensuring compatibility with a wide range of devices and iOS versions.\n\nWith Ksign, you can take control of your app installations, manage certificates, and keep your apps up to date, all from one convenient place.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00505.jpg",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "1.5.1",
+      "versionDate": "2026-12-14T07:34:52.617+00:00",
+      "versionDescription": "This version includes improvements to app installation stability and certificate handling.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00507.ipa",
+      "size": 16266416,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-14T07:34:52.617+00:00",
+          "localizedDescription": "This version includes improvements to app installation stability and certificate handling.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00507.ipa",
+          "size": 16266416,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Feather",
       "bundleIdentifier": "thewonderofyou.Feather",
       "developerName": "Feather Team",
