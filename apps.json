@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Muvy: Movie & TV Show Tracker",
+      "bundleIdentifier": "com.hasanaydins.muvy",
+      "developerName": "Hasan Aydin",
+      "subtitle": "Ad-free movie & TV tracker with all Pro features unlocked",
+      "localizedDescription": "Muvy is a TV show tracker and movie diary that lets you check off every episode, log every film, and always know what to watch next. This enhanced build unlocks all premium features, giving you full access to everything Muvy offers without restrictions.\n\nWith all features unlocked, you can import your watch history from TV Time, Trakt, Letterboxd, IMDb, and other popular trackers. Enjoy IMDb and TMDB scores on every title, explore keywords and curated collections, access the parents guide, pin up to 9 favorites per shelf, combine any two filters as often as you like, and create 9-poster share cards. You can also hide titles already in your library while browsing, track rewatches, keep your watching streak alive, and see upcoming episodes and releases in your calendar. Continue Watching and Upcoming widgets are available on your Home Screen.\n\nMuvy does not stream video; your streaming apps handle playback. Use it on iPhone, iPad, Android, and the web with one account.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08409.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08410.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08408.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08412.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08411.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08413.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.4.1",
+      "versionDate": "2026-12-14T19:12:42.854+00:00",
+      "versionDescription": "Version 1.4.1 includes all premium features unlocked, ad-free usage, and the latest improvements to tracking, discovery, and widgets.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08414.ipa",
+      "size": 47428058,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-14T19:12:42.854+00:00",
+          "localizedDescription": "Version 1.4.1 includes all premium features unlocked, ad-free usage, and the latest improvements to tracking, discovery, and widgets.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08414.ipa",
+          "size": 47428058,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Smarters Pro",
       "bundleIdentifier": "com.techsmarters.smarterspro",
       "developerName": "Tech Smarters Private Limited",
@@ -31708,38 +31740,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01424.ipa",
           "size": 192711284,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Citizen Calculator App #1 Calc",
-      "bundleIdentifier": "com.manufacturingbiss.realcitizencalculator",
-      "developerName": "Liger Infotech",
-      "subtitle": "Elegant GST & tax calculator with premium features unlocked",
-      "localizedDescription": "Citizen Calculator App #1 Calc is a stylish and modern calculator designed for everyday math, business, and tax calculations. This enhanced build unlocks premium features, giving you full access to the GST and tax calculator tools without restrictions.\n\nThe app includes a dedicated GST calculator and tax calculator with an elegant, contemporary interface. You can easily perform fundamental math operations, add or deduct GST/tax, use memory keys, calculate grand totals, apply markups, and convert distance and area measurements. All premium capabilities are unlocked for a complete calculating experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01522.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01525.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01523.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01526.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01521.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01524.jpg"
-      ],
-      "category": "Finance",
-      "version": "3.7",
-      "versionDate": "2026-12-14T07:47:37.704+00:00",
-      "versionDescription": "Premium features unlocked. Includes UI improvements and bug fixes for better performance.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01527.ipa",
-      "size": 19674329,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.7",
-          "date": "2026-12-14T07:47:37.704+00:00",
-          "localizedDescription": "Premium features unlocked. Includes UI improvements and bug fixes for better performance.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01527.ipa",
-          "size": 19674329,
-          "minOSVersion": "15.0"
         }
       ]
     }
