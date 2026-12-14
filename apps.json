@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Vardian",
+      "bundleIdentifier": "com.redveilone.vardian",
+      "developerName": "Redveil One",
+      "subtitle": "Modded action RPG with damage, defense & speed multipliers",
+      "localizedDescription": "Vardian is an action RPG where you battle through dungeons and towers, upgrading your hero and taking on increasingly powerful enemies. This enhanced build includes a built-in mod menu that lets you adjust core combat values on the fly, making it easier to progress and experiment with different playstyles.\n\nThe mod menu adds a damage multiplier to boost your attack power, a defense multiplier to reduce incoming damage, an attack speed multiplier for faster strikes in combat, and a movement speed multiplier to traverse dungeons more quickly. It also includes a no-aim mode that lets you play without interruption, giving you more freedom during fights.\n\nWhether you want to speed through content or simply enjoy a more forgiving experience, these tweaks are designed to be toggled as needed, so you can tailor the challenge to your preference.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05693.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.31.0",
+      "versionDate": "2026-12-14T08:50:58.668+00:00",
+      "versionDescription": "Initial release of the modded build for Vardian version 1.31.0, featuring damage, defense, attack speed, and movement speed multipliers, plus a no-aim mode.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05694.ipa",
+      "size": 439418481,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.31.0",
+          "date": "2026-12-14T08:50:58.668+00:00",
+          "localizedDescription": "Initial release of the modded build for Vardian version 1.31.0, featuring damage, defense, attack speed, and movement speed multipliers, plus a no-aim mode.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05694.ipa",
+          "size": 439418481,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Idle Berserker: Legend of Kali",
       "bundleIdentifier": "com.a1gamesstudio.berserker",
       "developerName": "A1Games",
