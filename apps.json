@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Language Learning: Pingo AI",
+      "bundleIdentifier": "com.picoai.languageapp",
+      "developerName": "Pingo AI, Inc.",
+      "subtitle": "Premium unlocked AI language learning with voice chat",
+      "localizedDescription": "Pingo AI is an AI-powered language learning app that lets you practice real conversations by speaking naturally. This enhanced build unlocks all Premium features, giving you full access to the complete learning experience without restrictions.\n\nWith Premium activated, you can engage in unlimited voice conversations with the AI tutor across 25+ languages, receive instant feedback on your pronunciation and grammar, and learn practical vocabulary you will actually use. The app is designed to simulate real-life scenarios, from ordering at a café to discussing your favorite shows, helping you build confidence and fluency faster.\n\nThis version includes the full Premium feature set, allowing you to explore every lesson, conversation mode, and language course available in the app. Whether you are a beginner or looking to refine your skills, Pingo AI provides a personalized and interactive way to master a new language.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08207.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08208.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08211.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08210.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08209.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08206.jpg"
+      ],
+      "category": "Education",
+      "version": "5.4.11",
+      "versionDate": "2026-12-14T17:08:58.686+00:00",
+      "versionDescription": "Version 5.4.11 includes Premium feature activation and general bug fixes for an improved conversation experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08218.ipa",
+      "size": 41429076,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "5.4.11",
+          "date": "2026-12-14T17:08:58.686+00:00",
+          "localizedDescription": "Version 5.4.11 includes Premium feature activation and general bug fixes for an improved conversation experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08218.ipa",
+          "size": 41429076,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Athkari (Adhkari): Athkar & Dua",
       "bundleIdentifier": "com.mbh.athkari",
       "developerName": "MBH LTD",
@@ -31704,38 +31736,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00861.ipa",
           "size": 563888628,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Speak: Language Learning",
-      "bundleIdentifier": "com.selabs.speak-v2",
-      "developerName": "Speakeasy Labs",
-      "subtitle": "Unlocked premium AI language learning with speaking practice",
-      "localizedDescription": "Speak is an AI-powered language learning app focused on improving your speaking abilities through real-life conversations and instant feedback. This enhanced build unlocks premium features so you can access the full learning experience without restrictions. If features do not activate immediately, close the app from the background and reopen it.\n\nWith premium unlocked, you can enjoy immersive speaking practice sessions, adaptive lessons built around real speaking, and audio-first roleplay that feels like a natural conversation. The advanced AI analyzes your speech to provide valuable feedback on pronunciation, intonation, and fluency, helping you gain confidence in Spanish, Korean, Japanese, Chinese, English, French, or Italian.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01242.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01243.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01240.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01241.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01244.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01245.jpg"
-      ],
-      "category": "Education",
-      "version": "4.78.0",
-      "versionDate": "2026-12-14T07:45:35.686+00:00",
-      "versionDescription": "Premium features unlocked in this version. If features do not activate, close the app from the background and reopen it.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01246.ipa",
-      "size": 118979786,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "4.78.0",
-          "date": "2026-12-14T07:45:35.686+00:00",
-          "localizedDescription": "Premium features unlocked in this version. If features do not activate, close the app from the background and reopen it.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01246.ipa",
-          "size": 118979786,
-          "minOSVersion": "16.0"
         }
       ]
     }
