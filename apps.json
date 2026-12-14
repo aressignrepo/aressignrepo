@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "X (Twitter) DL",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "X Corp.",
+      "subtitle": "Ad-free X with video downloads, privacy & hidden tabs",
+      "localizedDescription": "X (formerly Twitter) is the social network where you follow breaking news, live events, and trending conversations as they happen. This enhanced build adds a full media downloader and a set of privacy and quality-of-life tweaks on top of the standard X experience, so you can save content and browse with fewer interruptions.\n\nDownload videos from public and private accounts in multiple quality options, and save voice tweets as video files. The app removes ads from your timeline, lets you confirm before following, liking, or unliking, and lets you view accounts that have blocked you. Preview audio can be controlled, videos no longer loop automatically after finishing, and the typing indicator in direct messages can be disabled. Links open directly in Safari, and the whole app can be locked behind Face ID or a passcode for extra privacy.\n\nSeveral hidden features are also enabled, including the Garage tab and voice messages in direct messages, giving you a more complete and customizable X experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05147.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05145.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05148.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05149.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05150.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05146.jpg"
+      ],
+      "category": "Social",
+      "version": "12.29",
+      "versionDate": "2026-12-14T08:31:25.63+00:00",
+      "versionDescription": "Version 12.29 includes the full media downloader, ad removal, privacy controls, app lock, and hidden feature unlocks such as the Garage tab and voice messages in DMs.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05151.ipa",
+      "size": 257693323,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "12.29",
+          "date": "2026-12-14T08:31:25.63+00:00",
+          "localizedDescription": "Version 12.29 includes the full media downloader, ad removal, privacy controls, app lock, and hidden feature unlocks such as the Garage tab and voice messages in DMs.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05151.ipa",
+          "size": 257693323,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Jodel Sy",
+      "bundleIdentifier": "com.go-tellm.tellm",
+      "developerName": "The Jodel Venture GmbH",
+      "subtitle": "Ad-free Jodel with Jodel Plus, UUID tools & more",
+      "localizedDescription": "Jodel is a hyperlocal community app that lets you connect with people nearby, share thoughts, ask questions, and discover what's happening around you in real time. This enhanced build, Jodel Sy, removes ads and adds a suite of powerful tweaks to give you more control and flexibility.\n\nWith Jodel Sy, you can enjoy an ad-free experience, copy and paste any text in posts, and remove the blur from images. The tweak also includes location spoofing, the ability to view and change your UUID, and a confirmation prompt before executing any command. You can save images directly from the in-app button, upload photos from your gallery, and unlock Jodel Plus features. Additionally, the tweak spoofs your karma count to 999999 and disables screenshot protection, allowing you to capture and share content freely.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05219.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05216.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05215.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05214.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05218.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05217.jpg"
+      ],
+      "category": "Social",
+      "version": "7.168",
+      "versionDate": "2026-12-14T08:31:17.634+00:00",
+      "versionDescription": "Initial release of Jodel Sy based on Jodel version 7.168, featuring ad removal, Jodel Plus unlock, UUID tools, location spoofing, and more.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05220.ipa",
+      "size": 56425934,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "7.168",
+          "date": "2026-12-14T08:31:17.634+00:00",
+          "localizedDescription": "Initial release of Jodel Sy based on Jodel version 7.168, featuring ad removal, Jodel Plus unlock, UUID tools, location spoofing, and more.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05220.ipa",
+          "size": 56425934,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "YouTube YTLite",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Google",
