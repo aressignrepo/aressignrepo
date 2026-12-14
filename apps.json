@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Draft Showdown",
+      "bundleIdentifier": "com.questlab.draftwar",
+      "developerName": "Voodoo",
+      "subtitle": "Unlimited resources, never die & one-hit kills",
+      "localizedDescription": "Draft Showdown is a fast-paced strategy game where you draft a squad and watch them clash in real-time auto-combat. This enhanced build includes powerful modifications that give you a major advantage: unlimited resources, immortality, and one-hit kills.\n\nWith unlimited resources, you can draft and upgrade without restrictions. Never die means your units are invincible, and one-hit kills let you eliminate enemies instantly. These tweaks make every match a breeze and let you experiment freely with different strategies.\n\nEnjoy the core gameplay with a twist that puts you in control. Draft your team, outsmart opponents, and dominate the battlefield with these unlocked advantages.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06281.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06279.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06282.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06280.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06283.jpg"
+      ],
+      "category": "Games",
+      "version": "2.0.0",
+      "versionDate": "2026-12-14T09:01:04.443+00:00",
+      "versionDescription": "Version 2.0.0 includes unlimited resources, immortality, and one-hit kills for an enhanced gameplay experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06284.ipa",
+      "size": 222391758,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-14T09:01:04.443+00:00",
+          "localizedDescription": "Version 2.0.0 includes unlimited resources, immortality, and one-hit kills for an enhanced gameplay experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06284.ipa",
+          "size": 222391758,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Sled Surfers",
       "bundleIdentifier": "com.sled.surfers.game",
       "developerName": "Crazy Labs",
