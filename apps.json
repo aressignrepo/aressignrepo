@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Nicegram: Dual Telegram x AI",
+      "bundleIdentifier": "app.nicegram",
+      "developerName": "Appvillis",
+      "subtitle": "Modded Telegram with instant translation & unlocked perks",
+      "localizedDescription": "Nicegram is an independent Telegram client that lets you run multiple accounts in one messenger, chat with an AI assistant, and translate conversations on the fly. This enhanced build goes further with unlocked premium features and instant in-chat translation enabled out of the box, so you can read and reply in any language without extra steps.\n\nThe modified version also includes a set of practical extras: a screenshot bypass so your chats stay private, an auto-scroll helper, background process support, and a black screen fix for smoother performance. A dedicated settings panel puts these tweaks within easy reach. To activate the added features, open Settings, tap Nicegram Wallet, create your profile, and tap Continue.\n\nEverything you expect from Nicegram is still here, including multi-account switching, AI-powered summaries and reply drafting, and a built-in translator for incoming and outgoing messages. This build simply removes the friction and adds useful tools on top.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05357.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05354.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05355.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05356.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05353.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05352.jpg"
+      ],
+      "category": "Social",
+      "version": "2.2.4",
+      "versionDate": "2026-12-14T08:33:40.52+00:00",
+      "versionDescription": "Version 2.2.4 includes unlocked features, instant translation, screenshot bypass, auto-scroll, background process support, and a black screen fix. Activate the extras via Settings, Nicegram Wallet, create a profile, and tap Continue.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05362.ipa",
+      "size": 171630382,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.2.4",
+          "date": "2026-12-14T08:33:40.52+00:00",
+          "localizedDescription": "Version 2.2.4 includes unlocked features, instant translation, screenshot bypass, auto-scroll, background process support, and a black screen fix. Activate the extras via Settings, Nicegram Wallet, create a profile, and tap Continue.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05362.ipa",
+          "size": 171630382,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "X",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "X Corp.",
