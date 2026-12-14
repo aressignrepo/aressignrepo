@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Salla: Easy E-Commerce",
+      "bundleIdentifier": "com.emoney.sallacp",
+      "developerName": "Salla App Company for Information Technology",
+      "subtitle": "Manage your Salla store, products, and orders on the go",
+      "localizedDescription": "Salla is a powerful e-commerce platform that lets you launch and manage your online store for free in minutes. This enhanced build provides the original Salla app experience, allowing you to add products, track orders, and interact with customers directly from your iPhone or iPad.\n\nWith this version, you can manage your store efficiently with a simple interface, receive instant notifications about order updates, and use built-in marketing tools such as discount coupons and special offers to boost your sales. The app supports the new Salla 4.0 dashboard and offers the option to switch back to the classic dashboard.\n\nWhether you are a new merchant or an experienced seller, Salla gives you the tools to run your e-commerce business smoothly from any device, anytime.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01812.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01807.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01808.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01811.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01810.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01809.jpg"
+      ],
+      "category": "Utilities",
+      "version": "5.4.30",
+      "versionDate": "2026-12-14T07:50:01.854+00:00",
+      "versionDescription": "This version includes support for the new Salla 4.0 dashboard, the ability to switch back to the classic dashboard, and general bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01813.ipa",
+      "size": 21327765,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.4.30",
+          "date": "2026-12-14T07:50:01.854+00:00",
+          "localizedDescription": "This version includes support for the new Salla 4.0 dashboard, the ability to switch back to the classic dashboard, and general bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01813.ipa",
+          "size": 21327765,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "OldRoll - Vintage Film Camera",
       "bundleIdentifier": "com.zijayrate.analogcam",
       "developerName": "Zijie Zhang",
