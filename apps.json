@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "YouTube LRD",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Google",
+      "subtitle": "Ad-free YouTube with background play and downloads",
+      "localizedDescription": "YouTube LRD is an enhanced build of the official YouTube app that removes the most common annoyances and adds useful playback and saving tools. Based on the source notes, this version strips out YouTube's intrusive ads, lets you download videos and save them directly to your Camera Roll, keeps audio playing in the background, and hides suggested video recommendations.\n\nEverything else works like the YouTube you know: browse your home feed, follow subscriptions, search for videos, and watch on iPhone or iPad. The tweaks are applied automatically, so there are no extra menus to configure. Enjoy cleaner playback, offline access to your favorite clips, and uninterrupted listening even when you leave the app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05189.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05190.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05194.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05192.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05193.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05191.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "21.22.4",
+      "versionDate": "2026-12-14T08:31:10.553+00:00",
+      "versionDescription": "Initial release of YouTube LRD based on version 21.22.4, featuring ad removal, video downloads to the Camera Roll, background playback, and removal of suggested videos.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05195.ipa",
+      "size": 130659003,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "21.22.4",
+          "date": "2026-12-14T08:31:10.553+00:00",
+          "localizedDescription": "Initial release of YouTube LRD based on version 21.22.4, featuring ad removal, video downloads to the Camera Roll, background playback, and removal of suggested videos.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05195.ipa",
+          "size": 130659003,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Sonic Dream Team",
       "bundleIdentifier": "com.sega.sdt",
       "developerName": "SEGA",
