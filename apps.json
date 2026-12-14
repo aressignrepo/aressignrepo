@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "DataCamp: Learn AI/Python/Code",
+      "bundleIdentifier": "com.datacamp",
+      "developerName": "Datacamp",
+      "subtitle": "Unlocked premium features for AI, Python, and data skills",
+      "localizedDescription": "DataCamp is a leading platform for learning data science, AI, Python, SQL, R, and more through interactive courses and real-world projects. This enhanced build unlocks premium features, giving you full access to the entire course library, hands-on exercises, and certification paths without restrictions.\n\nWith all premium features unlocked, you can dive into expert-led AI training, data engineering, data analysis, and coding tutorials. Learn at your own pace with interactive lessons, real-world projects, and industry-recognized certifications. Whether you're a beginner or advancing your tech career, this version removes paywalls so you can focus entirely on building in-demand skills.\n\nEnjoy an ad-free learning experience and access all premium content, including advanced courses, projects, and assessments, directly from your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01915.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01911.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01910.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01917.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01916.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01912.jpg"
+      ],
+      "category": "Education",
+      "version": "169.0.0",
+      "versionDate": "2026-12-14T07:51:31.452+00:00",
+      "versionDescription": "Premium features unlocked for full access to all courses and content.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01928.ipa",
+      "size": 47219831,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "169.0.0",
+          "date": "2026-12-14T07:51:31.452+00:00",
+          "localizedDescription": "Premium features unlocked for full access to all courses and content.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01928.ipa",
+          "size": 47219831,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Splash - Impostor Game",
       "bundleIdentifier": "app.cranberry.splash",
       "developerName": "Cranberry Apps",
