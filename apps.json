@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Financial Calculator Ultra",
+      "bundleIdentifier": "com.brianyu.calculatorx",
+      "developerName": "Native",
+      "subtitle": "Unlocked financial calculator with loans, mortgages, GPA, units & BMI",
+      "localizedDescription": "Financial Calculator Ultra is a versatile calculator app that handles everything from basic arithmetic to complex financial tasks. This enhanced build unlocks all premium features, giving you full access to loan and mortgage calculators, GPA calculation, date and unit converters, and BMI tools without any restrictions.\n\nThe app includes multiple modes to adapt to your needs. Calculate loan payments, mortgage amortization, interest rates, and payoff dates. Convert currencies with daily-updated rates, and switch between units for length, area, volume, weight, temperature, speed, data, and fuel economy. Track your GPA, compute BMI, and manage date calculations. All features are fully unlocked in this version.\n\nEnjoy a clean, native interface for iPhone and iPad, with searchable history, tagging, and pinning of past calculations. No ads, no in-app purchases, and no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02751.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02747.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02746.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02749.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02748.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02750.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.1.9",
+      "versionDate": "2026-12-14T07:59:05.804+00:00",
+      "versionDescription": "Unlocked all premium features. Bug fixes and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02754.ipa",
+      "size": 61008189,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2.1.9",
+          "date": "2026-12-14T07:59:05.804+00:00",
+          "localizedDescription": "Unlocked all premium features. Bug fixes and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02754.ipa",
+          "size": 61008189,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Noteful: Notes & PDF Markup",
+      "bundleIdentifier": "com.noteful-technologies.noteful",
+      "developerName": "Noteful Technologies Ltd",
+      "subtitle": "All premium features unlocked for free in this enhanced build.",
+      "localizedDescription": "Noteful is a versatile note-taking and PDF markup app designed for iPad, offering a natural handwriting experience with Apple Pencil support, annotation tools, and document organization. This enhanced build unlocks all premium features, allowing you to access the full suite of tools without any subscription or in-app purchases. Simply tap purchase and cancel to activate the unlocked features.\n\nWith all premium features unlocked, you can enjoy unlimited notebooks, advanced PDF annotation, shape recognition, and the complete set of brushes and customization options. The app includes a custom ink engine for fluid, precise handwriting, support for importing PDFs and Office documents, and the ability to add images, shapes, and typed text to your notes. Whether you are taking class notes, marking up documents, or building a personal knowledge system, this version provides everything you need without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02699.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02700.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02703.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02701.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02702.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02704.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.5.3",
+      "versionDate": "2026-12-14T07:59:03.813+00:00",
+      "versionDescription": "All premium features are unlocked in this version. Tap purchase and cancel to activate the full feature set.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02705.ipa",
+      "size": 101433797,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "1.5.3",
+          "date": "2026-12-14T07:59:03.813+00:00",
+          "localizedDescription": "All premium features are unlocked in this version. Tap purchase and cancel to activate the full feature set.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02705.ipa",
+          "size": 101433797,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Offline Music Player",
       "bundleIdentifier": "com.offlinemusic",
       "developerName": "Md Zakir Hossain",
