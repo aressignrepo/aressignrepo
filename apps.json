@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "KeyReach",
+      "bundleIdentifier": "dev.keyreach.beta",
+      "developerName": "KeyReach",
+      "subtitle": "Arabic and English keyboard for iPhone",
+      "localizedDescription": "KeyReach is a keyboard for iPhone that supports both Arabic and English languages. This build provides a clean, straightforward typing experience with dual-language input, making it easy to switch between Arabic and English while typing. The keyboard is designed to work seamlessly across apps on iOS 17 and later.",
+      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00318.jpg",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00319.png",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00320.png",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00321.png",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00322.png",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00323.png"
+      ],
+      "category": "Utilities",
+      "version": "1.0",
+      "versionDate": "2026-12-14T07:11:42.108+00:00",
+      "versionDescription": "Initial release of KeyReach with Arabic and English keyboard support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00324.ipa",
+      "size": 2556926,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-14T07:11:42.108+00:00",
+          "localizedDescription": "Initial release of KeyReach with Arabic and English keyboard support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00324.ipa",
+          "size": 2556926,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "History Master: Study & Quiz",
       "bundleIdentifier": "com.masterapps.historyMaster",
       "developerName": "Carlo Terracciano",
