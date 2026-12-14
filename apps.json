@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "They Are Coming!",
+      "bundleIdentifier": "com.luna.theyarecoming",
+      "developerName": "Rollic Games",
+      "subtitle": "Tower defense action with a built-in mod menu",
+      "localizedDescription": "They Are Coming! is a fast-paced action game where you build defenses, gather your forces, and defeat every enemy wave that comes your way. This enhanced build includes a built-in mod menu that unlocks advanced options and controls so you can tailor the experience to your playstyle.\n\nThe mod menu is activated by tapping the top-left corner of the screen, giving you quick access to a range of adjustable settings and gameplay controls. Whether you want to fine-tune your strategy or simply explore the game with more flexibility, this version puts extra power right at your fingertips.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06918.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06917.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06919.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06915.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06916.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06920.jpg"
+      ],
+      "category": "Games",
+      "version": "4.28.4",
+      "versionDate": "2026-12-14T09:11:13.984+00:00",
+      "versionDescription": "Version 4.28.4 includes the built-in mod menu with advanced options and controls, along with general gameplay polish for smoother performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06921.ipa",
+      "size": 145289835,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.28.4",
+          "date": "2026-12-14T09:11:13.984+00:00",
+          "localizedDescription": "Version 4.28.4 includes the built-in mod menu with advanced options and controls, along with general gameplay polish for smoother performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06921.ipa",
+          "size": 145289835,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Forge Hero: Idle RPG",
       "bundleIdentifier": "com.purplecow.loothero",
       "developerName": "PurpleCow Games Inc.",
