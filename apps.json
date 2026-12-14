@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Zoo Life: Animal Park Game",
+      "bundleIdentifier": "com.sparklingsociety.zoolifeanimalparkgame",
+      "developerName": "Sparkling Society Games B.V.",
+      "subtitle": "Build your dream zoo with free in-app purchases",
+      "localizedDescription": "Zoo Life: Animal Park Game is a zoo simulation where you build and manage your own animal park, breed cute baby animals, and attract visitors from around the world. This enhanced version includes a free store, allowing you to make in-app purchases without spending real money—simply complete the purchase and cancel to get the items for free.\n\nEnjoy all the core features of the game, including offline play, hundreds of animals to collect, and detailed park customization. With the free store modification, you can unlock premium content, speed up progress, and expand your zoo more easily. Build the best zoo ever and become the ultimate park manager.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07130.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07125.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07124.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07126.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07127.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07129.jpg"
+      ],
+      "category": "Games",
+      "version": "5.10.2",
+      "versionDate": "2026-12-14T09:16:17.145+00:00",
+      "versionDescription": "Version 5.10.2 includes various performance improvements and bug fixes, plus the free store modification for unlimited purchases.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07135.ipa",
+      "size": 253525464,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.10.2",
+          "date": "2026-12-14T09:16:17.145+00:00",
+          "localizedDescription": "Version 5.10.2 includes various performance improvements and bug fixes, plus the free store modification for unlimited purchases.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07135.ipa",
+          "size": 253525464,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Last Animals: Zombie Survival",
       "bundleIdentifier": "com.wishclay.lastanimals",
       "developerName": "WishClay",
@@ -31664,38 +31696,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00125.ipa",
           "size": 7395779,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "PhotoGrid: Video Collage Maker",
-      "bundleIdentifier": "com.YunFang.PhotoGrid",
-      "developerName": "JUPITER PALACE PTE. LTD.",
-      "subtitle": "Unlocked premium collage & video editor with all features",
-      "localizedDescription": "PhotoGrid is a powerful collage maker and video editor for creating stunning social media content. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nEnjoy the complete editing suite including video grids, custom watermarks, AI stickers, and all premium templates. Create professional collages, edit videos with ease, and design eye-catching posts for Instagram, TikTok, Facebook, and more.\n\nWith all features unlocked, you can fully customize your creations with exclusive content, advanced editing options, and watermark-free exports.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00113.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00114.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00115.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00116.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00117.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00118.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "9.3.65",
-      "versionDate": "2026-12-14T06:44:06.697+00:00",
-      "versionDescription": "This version unlocks all premium features for a complete editing experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00119.ipa",
-      "size": 191245103,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "9.3.65",
-          "date": "2026-12-14T06:44:06.697+00:00",
-          "localizedDescription": "This version unlocks all premium features for a complete editing experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00119.ipa",
-          "size": 191245103,
-          "minOSVersion": "15.0"
         }
       ]
     }
