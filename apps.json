@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Chaos Survivors: Merge RPG",
+      "bundleIdentifier": "com.mehmetbir.chaossurvivors",
+      "developerName": "Mehmet Bir",
+      "subtitle": "Merge RPG survival with god mode, max damage & all weapons",
+      "localizedDescription": "Chaos Survivors: Merge RPG blends pixel-art roguelike horde survival with weapon merging, RPG talent trees, and competitive leaderboards. This enhanced build adds a powerful offline mod menu that lets you survive indefinitely, deal maximum damage, and unlock every weapon from the start.\n\nThe mod includes god mode so you never take damage, max damage on every attack, adjustable game speed, max luck for better loot drops, guaranteed 100% critical hit chance, and instant access to all weapons. These options are available only in offline mode, giving you full control over your runs without affecting online play.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05710.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05713.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05712.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05709.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05708.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05711.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.6",
+      "versionDate": "2026-12-14T08:49:21.883+00:00",
+      "versionDescription": "Version 1.0.6 includes the offline mod menu with god mode, max damage, game speed control, max luck, 100% crit chance, and all weapons unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05715.ipa",
+      "size": 74929969,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-14T08:49:21.883+00:00",
+          "localizedDescription": "Version 1.0.6 includes the offline mod menu with god mode, max damage, game speed control, max luck, 100% crit chance, and all weapons unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05715.ipa",
+          "size": 74929969,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "The Thorn Crown: Tower Defense",
+      "bundleIdentifier": "com.hundeo.dornwacht",
+      "developerName": "RINACLA LTD",
+      "subtitle": "Tower defense with unlimited gold, lives & one-hit kills",
+      "localizedDescription": "The Thorn Crown: Tower Defense is a dark fantasy strategy game where you defend the last keep, Dornwacht, from waves of creatures. Build towers, set palisades, and funnel enemies through mazes of your own design. When the line breaks, send your hero into battle alongside three companions, each with their own secrets and fully voiced story in English and German.\n\nThis enhanced build gives you a massive advantage with unlimited gold to construct towers freely, unlimited lives so you never run out of attempts, and immortality for your hero. You can also eliminate enemies with a single hit, freeze them in place at will, and use hero abilities without any cooldown delays. These tweaks let you focus on strategy and story without the grind.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05702.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05706.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05703.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05705.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05707.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05704.jpg"
+      ],
+      "category": "Games",
+      "version": "1.3.0",
+      "versionDate": "2026-12-14T08:49:20.963+00:00",
+      "versionDescription": "Version 1.3.0 includes the enhanced tweaks: unlimited gold, lives, immortality, one-hit kills, enemy freeze, and no cooldowns. Also adds new language support and improved text layout for small iPhones and iPad.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05714.ipa",
+      "size": 91732067,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-14T08:49:20.963+00:00",
+          "localizedDescription": "Version 1.3.0 includes the enhanced tweaks: unlimited gold, lives, immortality, one-hit kills, enemy freeze, and no cooldowns. Also adds new language support and improved text layout for small iPhones and iPad.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05714.ipa",
+          "size": 91732067,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Elemental Adventurer",
       "bundleIdentifier": "com.elementsadventurer.ios",
       "developerName": "SkyRise Digital Pte. Ltd.",
