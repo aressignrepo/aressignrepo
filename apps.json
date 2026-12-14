@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Instagram BH",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Ad-free Instagram with downloads, privacy & message tools",
+      "localizedDescription": "Instagram BH is an enhanced build of Instagram that adds a wide range of privacy, download, and customization features on top of the familiar photo and video sharing experience. Stay connected with friends, explore Reels and Stories, and enjoy the app without intrusive ads.\n\nThis tweaked version includes powerful tools to protect your privacy and save content. Keep deleted messages, hide screenshot alerts, and conceal read receipts, typing status, and last seen. Download photos and videos from the feed and Stories with a long press, save images from private Stories, and view Stories without the other person knowing. You can also see view and like counts, confirm likes, copy post text with a long press, and lock the entire app with a password. More options are available in the tool's settings menu.\n\nAll these enhancements are designed to give you more control over your Instagram experience while keeping the core functionality intact.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05301.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05300.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05302.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05304.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05305.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05303.jpg"
+      ],
+      "category": "Social",
+      "version": "408.1.0",
+      "versionDate": "2026-12-14T08:33:29.429+00:00",
+      "versionDescription": "Updated to Instagram version 408.1.0 with all BH tweaks included, such as ad removal, download options, privacy controls, and app lock.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05306.ipa",
+      "size": 239049866,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "408.1.0",
+          "date": "2026-12-14T08:33:29.429+00:00",
+          "localizedDescription": "Updated to Instagram version 408.1.0 with all BH tweaks included, such as ad removal, download options, privacy controls, and app lock.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05306.ipa",
+          "size": 239049866,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "ACInstagram",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "Instagram, Inc.",
