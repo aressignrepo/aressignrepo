@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Sonic Dream Team",
+      "bundleIdentifier": "com.sega.sdt",
+      "developerName": "SEGA",
+      "subtitle": "Sonic's dream adventure with all characters unlocked",
+      "localizedDescription": "Sonic Dream Team brings Sonic and friends into a surreal dream world where you run, climb, and fly through mind-bending levels to stop Dr. Eggman. This enhanced build gives you immediate access to the full roster of playable characters and unlocks all dream worlds from the start, so you can experience every zone without grinding.\n\nDive into the complete adventure with all six characters available from the beginning, including Sonic, Tails, Knuckles, Amy, Cream, and Rouge. All levels and missions are unlocked, letting you explore every dreamscape at your own pace. The game also includes all cosmetic items and toys unlocked, so you can customize your experience right away.\n\nEnjoy the full Sonic Dream Team experience with no restrictions, featuring the new Sweet Dreams Zone and all content available without additional effort. Whether you're a longtime fan or new to the game, this version lets you jump straight into the action.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04826.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04829.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04827.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04828.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04824.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04825.jpg"
+      ],
+      "category": "Games",
+      "version": "1.10.0",
+      "versionDate": "2026-12-14T08:31:04.766+00:00",
+      "versionDescription": "Version 1.10.0 includes the new Sweet Dreams Zone and adds iPhone Duo support, along with all previously released content.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04830.ipa",
+      "size": 1820889623,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.10.0",
+          "date": "2026-12-14T08:31:04.766+00:00",
+          "localizedDescription": "Version 1.10.0 includes the new Sweet Dreams Zone and adds iPhone Duo support, along with all previously released content.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04830.ipa",
+          "size": 1820889623,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "YouTube Reborn",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Google",
+      "subtitle": "Ad-free YouTube with downloads, PiP & background play",
+      "localizedDescription": "YouTube Reborn is an enhanced version of the official YouTube app that brings a wide range of tweaks and improvements for a better viewing experience. This build removes annoying ads, adds powerful download and playback features, and gives you more control over the interface.\n\nWith YouTube Reborn, you can download videos and save them directly to your Camera Roll, play videos in the background while using other apps, and enjoy Picture-in-Picture mode for multitasking. The tweak also lets you convert videos to audio-only files, and customize the home interface by hiding or showing elements in the bottom tab bar. All these features are designed to make your YouTube experience smoother and more personalized.\n\nWhether you're watching music videos, tutorials, or entertainment, YouTube Reborn enhances every aspect of the app while keeping the familiar YouTube look and feel.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05175.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05173.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05176.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05178.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05174.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05177.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "20.44.2",
+      "versionDate": "2026-12-14T08:30:59.791+00:00",
+      "versionDescription": "Initial release of YouTube Reborn based on YouTube 20.44.2. Includes ad removal, video downloads, background play, PiP, audio conversion, and interface customization.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05179.ipa",
+      "size": 135189634,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "20.44.2",
+          "date": "2026-12-14T08:30:59.791+00:00",
+          "localizedDescription": "Initial release of YouTube Reborn based on YouTube 20.44.2. Includes ad removal, video downloads, background play, PiP, audio conversion, and interface customization.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05179.ipa",
+          "size": 135189634,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "TikTok DL",
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "developerName": "TikTok Ltd.",
