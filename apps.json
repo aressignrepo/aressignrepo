@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Xeno Swarm: Alien Survivors",
+      "bundleIdentifier": "com.tryagaingamestudio.spacelanders",
+      "developerName": "TryAgain Game Studio",
+      "subtitle": "Ad-free alien roguelike shooter with hero stat viewer",
+      "localizedDescription": "Xeno Swarm: Alien Survivors is a hardcore top-down sci-fi roguelike shooter where you command the resistance against an endless alien swarm. This enhanced build removes all advertisements, so you can claim free rewards without interruptions and focus entirely on survival.\n\nA built-in hero status viewer lets you inspect your health points and attack power at any time, giving you a clear edge when drafting skills and planning your next move. Combine hundreds of tactical skills, devastating weapons, and futuristic tech to create game-breaking builds while facing massive alien bosses in intense bullet-hell combat.\n\nExperience a fully voice-acted sci-fi narrative, deep meta-progression, and wave after wave of alien annihilation — now with a cleaner, ad-free flow and real-time hero stat checks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07867.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07870.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07868.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07869.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07872.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07871.jpg"
+      ],
+      "category": "Games",
+      "version": "4.3.11",
+      "versionDate": "2026-12-14T09:32:10.349+00:00",
+      "versionDescription": "This version includes an ad-free experience with free rewards and a hero status viewer for checking health and attack points. Based on version 4.3.11 with improved multiplayer stability and early-level tuning.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07880.ipa",
+      "size": 382588152,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.3.11",
+          "date": "2026-12-14T09:32:10.349+00:00",
+          "localizedDescription": "This version includes an ad-free experience with free rewards and a hero status viewer for checking health and attack points. Based on version 4.3.11 with improved multiplayer stability and early-level tuning.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07880.ipa",
+          "size": 382588152,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Train Empire - Idle Tycoon",
       "bundleIdentifier": "com.nova.train.empire",
       "developerName": "HYPERCELL SIA",
@@ -31701,38 +31733,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01026.ipa",
           "size": 36990801,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Falou - Fast Language Learning",
-      "bundleIdentifier": "com.moymer.falou",
-      "developerName": "Moymer",
-      "subtitle": "Unlocked premium language lessons for fast learning",
-      "localizedDescription": "Falou helps you learn a new language quickly with practical lessons and real conversation practice. This enhanced build unlocks premium features so you can access all lessons and content without restrictions.\n\nWith premium features unlocked, you can dive into all available languages and advanced lessons, improve your pronunciation with interactive exercises, and track your progress without any paywalls. Enjoy a complete language learning experience with no interruptions.\n\nLearn Spanish, French, English, and 20+ other languages with confidence. The app focuses on real-world conversations and pronunciation, making it ideal for travel, work, or personal growth.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00994.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00997.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00993.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00992.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00995.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00996.jpg"
-      ],
-      "category": "Education",
-      "version": "0.0.436",
-      "versionDate": "2026-12-14T07:44:00.169+00:00",
-      "versionDescription": "Premium features unlocked in this version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00998.ipa",
-      "size": 80884148,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "0.0.436",
-          "date": "2026-12-14T07:44:00.169+00:00",
-          "localizedDescription": "Premium features unlocked in this version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00998.ipa",
-          "size": 80884148,
-          "minOSVersion": "15.6"
         }
       ]
     }
