@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "OCR Image AI",
+      "bundleIdentifier": "io.aifusion.ocrimageai",
+      "developerName": "AI Fusion",
+      "subtitle": "Ad-free OCR and movie/series browsing companion",
+      "localizedDescription": "OCR Image AI is a utility app for extracting text from images and browsing foreign movies and series. This enhanced build removes all advertisements for a cleaner, uninterrupted experience.\n\nThe app combines optical character recognition with a curated entertainment browsing section, letting you follow foreign films and TV shows while keeping the interface free of ad interruptions. No injected tweaks or additional modifications are present in this build beyond the ad-free edit.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09044.jpg",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "1.4",
+      "versionDate": "2026-12-14T22:24:32.968+00:00",
+      "versionDescription": "Version 1.4 delivers an ad-free build with foreign movie and series browsing support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09045.ipa",
+      "size": 24705106,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-14T22:24:32.968+00:00",
+          "localizedDescription": "Version 1.4 delivers an ad-free build with foreign movie and series browsing support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09045.ipa",
+          "size": 24705106,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "iDEB SPORTS",
       "bundleIdentifier": "com.Ahmed-aldeab.Sport1",
       "developerName": "Ahmed Aldeab",
@@ -31310,38 +31336,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02351.ipa",
           "size": 156311099,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Dalilak - Saudi Phone Directory",
-      "bundleIdentifier": "com.rommanapps.SuperCall",
-      "developerName": "Romman Smart Applications LLC",
-      "subtitle": "Ad-free Saudi phone directory with caller ID and number search",
-      "localizedDescription": "Dalilak is a smart Saudi phone directory that helps you identify unknown callers and search for phone numbers, names, and businesses across the Arab world. This enhanced build removes all advertisements, giving you a clean and uninterrupted experience while browsing the extensive and regularly updated database of millions of registered numbers.\n\nWith the ad-free modification, you can fully enjoy the app's caller ID feature, which reveals the name of incoming callers even if they are not saved in your contacts. The app also allows you to verify accounts and add personal or business information, contributing to a trusted and secure digital community.\n\nSearch by numbers or names with fast and accurate results, and benefit from a simple, smooth interface designed for easy navigation across all sections.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02482.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02483.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02486.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02484.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02485.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02487.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.37",
-      "versionDate": "2026-12-14T07:56:14.554+00:00",
-      "versionDescription": "This version removes all advertisements for an uninterrupted experience. Includes improvements to search, dark mode support, and stability fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02489.ipa",
-      "size": 20719297,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "4.37",
-          "date": "2026-12-14T07:56:14.554+00:00",
-          "localizedDescription": "This version removes all advertisements for an uninterrupted experience. Includes improvements to search, dark mode support, and stability fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02489.ipa",
-          "size": 20719297,
-          "minOSVersion": "16.0"
         }
       ]
     }
