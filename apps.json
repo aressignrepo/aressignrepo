@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Westland Survival - Cowboy RPG",
+      "bundleIdentifier": "com.heliogames.a1",
+      "developerName": "Helio Games",
+      "subtitle": "Modded cowboy RPG with unlimited energy, items & god mode",
+      "localizedDescription": "Westland Survival is an online Western RPG where you build a ranch, craft gear, tame horses, and survive bandit raids in the Wild West. This enhanced build includes a built-in mod menu that unlocks unlimited resources and combat advantages so you can explore, loot, and build without the usual grind.\n\nThe mod includes unlimited energy with instant refill, all blueprints unlocked, item duplication when splitting stacks, unlimited consumables, and unlimited item durability. A God Mode option makes you invincible, and a one-hit kill / high damage option lets you clear enemies quickly. Note that God Mode and one-hit kill are tied to enemies and are best used carefully for looting. Use of these mods carries a significant ban risk, so it is recommended to try them on a temporary account first.\n\nAll core gameplay remains intact: hunt animals, craft resources, build a stable for your horse, take quests from the sheriff, collect bounties, explore ancient caves, defeat dark spirits, fortify your shelter, and defend your base from bandits. The mod menu simply removes resource limits and combat difficulty so you can focus on building and exploring.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07423.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07428.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07426.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07424.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07425.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07427.jpg"
+      ],
+      "category": "Games",
+      "version": "12.7.0",
+      "versionDate": "2026-12-14T09:26:11.429+00:00",
+      "versionDescription": "Version 12.7.0 includes the mod menu with unlimited energy, all blueprints unlocked, item duplication, unlimited consumables and durability, plus God Mode and one-hit kill options. Use with caution due to ban risk.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07429.ipa",
+      "size": 746990940,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "12.7.0",
+          "date": "2026-12-14T09:26:11.429+00:00",
+          "localizedDescription": "Version 12.7.0 includes the mod menu with unlimited energy, all blueprints unlocked, item duplication, unlimited consumables and durability, plus God Mode and one-hit kill options. Use with caution due to ban risk.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07429.ipa",
+          "size": 746990940,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Counter Zone: FPS Gun Shooter",
       "bundleIdentifier": "com.gemjam.counter.zone.fps.gun.shooter",
       "developerName": "Sealcat LLC",
@@ -31700,38 +31732,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00652.ipa",
           "size": 41849150,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Food Journal Daily",
-      "bundleIdentifier": "com.jojoapps.Food-Diary",
-      "developerName": "JOJO APPS",
-      "subtitle": "Free meal tracker with unlocked premium features",
-      "localizedDescription": "Food Journal Daily is a free meal macro tracker that makes creating your meal journal easier and stress-free. This enhanced build unlocks premium features so you can track daily meals and snacks for current and future weeks without limitations, and consult your food diary calendar from past weeks.\n\nWith the unlocked features, you can link your partner and share your food planning instantly, making it a handy tool for both small and large families to manage their weekly menu calendar and food diary, whether you're on a diet like keto, whole30, or Mediterranean or not.\n\nEnjoy a seamless experience with swipe navigation between weeks, tap to enter meal details, long press to move or swap meals, and define categories for meals—all with the premium capabilities fully unlocked.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00671.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00670.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00669.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00668.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00667.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00672.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.10.9",
-      "versionDate": "2026-12-14T07:39:23.993+00:00",
-      "versionDescription": "Unlocked premium features for full access to partner sharing and advanced meal tracking.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00678.ipa",
-      "size": 26473974,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.10.9",
-          "date": "2026-12-14T07:39:23.993+00:00",
-          "localizedDescription": "Unlocked premium features for full access to partner sharing and advanced meal tracking.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00678.ipa",
-          "size": 26473974,
-          "minOSVersion": "17.0"
         }
       ]
     }
