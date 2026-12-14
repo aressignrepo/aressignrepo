@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Racing Xperience: Driving Sim",
+      "bundleIdentifier": "com.BMZGames.RaceXperience",
+      "developerName": "Beniamin Mazilu",
+      "subtitle": "Free in-app purchases unlocked in this driving simulator",
+      "localizedDescription": "Racing Xperience is a full-featured mobile driving simulator with realistic physics, open-world maps, and a huge garage of over 195 detailed cars and motorcycles. This enhanced build includes a free store tweak: when you tap to purchase any in-app item, simply cancel the payment prompt and the purchase completes at no cost.\n\nEnjoy street and circuit racing, drag racing, drifting, and open-world cruising with friends in multiplayer. Tune performance with engine swaps, brakes, turbo, supercharger, drivetrain, and suspension upgrades, then customize visuals with paint, dynamic liveries, spoilers, over 100 rims, and neon lights. The livery share system lets you save and load designs from your device, and free walking mode lets you explore on foot.\n\nThis version unlocks the in-game store for free, giving you access to cars, upgrades, and customization items without spending real money. All core game modes and multiplayer features remain fully playable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07197.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07196.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07194.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07193.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07195.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07198.jpg"
+      ],
+      "category": "Games",
+      "version": "5.8",
+      "versionDate": "2026-12-14T09:26:28.928+00:00",
+      "versionDescription": "Version 5.8 includes the free store tweak: tap Buy then Cancel to get in-app purchases for free. Also brings friends system (beta), improved drifting, visual glitch fixes, and better motorcycle controller support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07205.ipa",
+      "size": 1543432009,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.8",
+          "date": "2026-12-14T09:26:28.928+00:00",
+          "localizedDescription": "Version 5.8 includes the free store tweak: tap Buy then Cancel to get in-app purchases for free. Also brings friends system (beta), improved drifting, visual glitch fixes, and better motorcycle controller support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07205.ipa",
+          "size": 1543432009,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Westland Survival - Cowboy RPG",
       "bundleIdentifier": "com.heliogames.a1",
       "developerName": "Helio Games",
@@ -31699,38 +31731,6 @@
           "localizedDescription": "Unlocked premium features for a better gaming experience. Dual boost feature is not functional in this version.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00693.ipa",
           "size": 35019983,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Text Scanner - Image to Text",
-      "bundleIdentifier": "com.imagetotext.photototext.textextractor",
-      "developerName": "talha rehman",
-      "subtitle": "Unlocked OCR scanner to extract text from images",
-      "localizedDescription": "Text Scanner・Image to Text turns your phone into a powerful OCR tool that extracts written text from photos, screenshots, documents, and printed pages. This enhanced build unlocks all premium features, giving you full access to advanced image-to-text conversion without restrictions.\n\nWith the unlocked version, you can scan up to 30 images at once, convert pictures to editable text with high accuracy, and easily copy, share, or export the extracted content. The app supports multiple languages and works seamlessly with your camera or existing photos.\n\nEnjoy a smooth, ad-free experience with faster processing and improved text recognition, making it ideal for students, professionals, and anyone who needs quick and reliable text extraction on the go.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00646.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00647.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00651.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00648.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00649.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00650.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.5.5",
-      "versionDate": "2026-12-14T07:39:29.47+00:00",
-      "versionDescription": "Unlocked premium features for full access to image-to-text extraction. Improved OCR accuracy and smoother conversion.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00652.ipa",
-      "size": 41849150,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.5.5",
-          "date": "2026-12-14T07:39:29.47+00:00",
-          "localizedDescription": "Unlocked premium features for full access to image-to-text extraction. Improved OCR accuracy and smoother conversion.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00652.ipa",
-          "size": 41849150,
           "minOSVersion": "15.0"
         }
       ]
