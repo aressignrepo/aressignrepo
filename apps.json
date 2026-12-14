@@ -12,6 +12,100 @@
   },
   "apps": [
     {
+      "name": "FSaver - Video, Story, Reels",
+      "bundleIdentifier": "dk.vinther.katherine.fbsaver",
+      "developerName": "Yordan Spasov",
+      "subtitle": "Save Facebook links, resize photos, generate hashtags, Pro unlocked",
+      "localizedDescription": "FSaver is a productivity companion for Facebook users who want to keep their content organized and polished. This enhanced build unlocks the Pro features, giving you full access to every tool without restrictions. Save Facebook post URLs into custom collections, resize images for perfect profile and cover photos, generate trending hashtags, and enjoy daily inspirational quotes.\n\nThe Pro unlock removes all limitations, so you can create unlimited collections, import images from iCloud Drive, Google Drive, Dropbox, OneDrive, and other cloud services, and use the full image resizer and hashtag generator without any paywalls. The app also includes stability fixes to ensure a smooth experience.\n\nWhether you're a casual user or a social media manager, FSaver helps you stay organized, save valuable content, and enhance your Facebook posting experience effortlessly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05364.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05366.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05365.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05367.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.1",
+      "versionDate": "2026-12-14T08:32:55.592+00:00",
+      "versionDescription": "This version includes the Pro unlock, giving you full access to all features, along with stability fixes for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05368.ipa",
+      "size": 12196856,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-14T08:32:55.592+00:00",
+          "localizedDescription": "This version includes the Pro unlock, giving you full access to all features, along with stability fixes for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05368.ipa",
+          "size": 12196856,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "X Sy",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "X Corp.",
+      "subtitle": "Ad-free X with media downloader, quick save & more",
+      "localizedDescription": "X (formerly Twitter) is the social media app where you follow breaking news, live events, and trending topics as they happen. This enhanced build, X Sy, adds a powerful set of tweaks that improve how you browse, save, and interact with content on X.\n\nWith X Sy, you can download media directly from posts using a button that appears on images and videos, and choose the download quality you prefer. Long-press any image to save it instantly without extra steps. All ads are completely removed from the app, so your timeline stays clean and uninterrupted. Search history is no longer recorded, giving you more privacy. These modifications are built into the app and work seamlessly.\n\nEnjoy a faster, cleaner, and more private X experience with X Sy.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05285.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05286.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05287.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05289.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05288.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05290.jpg"
+      ],
+      "category": "Social",
+      "version": "11.50",
+      "versionDate": "2026-12-14T08:32:46.074+00:00",
+      "versionDescription": "Initial release of X Sy based on X version 11.50. Includes media downloader, quick save, ad removal, and search history hiding.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05292.ipa",
+      "size": 151357562,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "11.50",
+          "date": "2026-12-14T08:32:46.074+00:00",
+          "localizedDescription": "Initial release of X Sy based on X version 11.50. Includes media downloader, quick save, ad removal, and search history hiding.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05292.ipa",
+          "size": 151357562,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "YouTube DL",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Google",
+      "subtitle": "Ad-free YouTube with downloads, PiP & background play",
+      "localizedDescription": "YouTube DL is an enhanced build of the official YouTube app that adds a full media downloader and removes ads across the entire experience. Built on version 21.16.2, this tweaked release lets you save videos, audio, stories, post images, and thumbnails directly from the app, with everything stored in a dedicated DLTube tab inside YouTube.\n\nBeyond downloading, this build strips out all ad types, enables picture-in-picture and background playback, and lets you copy text from descriptions, titles, posts, and comments. Recommended videos are hidden for a cleaner feed, links open directly in Safari, videos automatically replay when finished, and on-screen lyrics can be shown. The create-video button is hidden for a more focused viewing experience.\n\nAll downloaded media is organized in the DLTube tab and can be saved to your Photos app, making it easy to keep and share content offline.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05265.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05267.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05266.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05268.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05269.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05270.jpg"
+      ],
+      "category": "Tweaked & Plus",
+      "version": "21.16.2",
+      "versionDate": "2026-12-14T08:32:46.053+00:00",
+      "versionDescription": "Initial release of YouTube DL based on YouTube 21.16.2, featuring a built-in downloader with DLTube tab, full ad removal, background playback, picture-in-picture, text copying, and feed cleanup options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05271.ipa",
+      "size": 146143840,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "21.16.2",
+          "date": "2026-12-14T08:32:46.053+00:00",
+          "localizedDescription": "Initial release of YouTube DL based on YouTube 21.16.2, featuring a built-in downloader with DLTube tab, full ad removal, background playback, picture-in-picture, text copying, and feed cleanup options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05271.ipa",
+          "size": 146143840,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "SaveTik: Tik Video Saver",
       "bundleIdentifier": "com.threads.saver",
       "developerName": "SaveTik",
