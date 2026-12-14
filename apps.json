@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "Andarium Team",
+      "subtitle": "Run Android on your iPhone with this powerful emulator",
+      "localizedDescription": "Andarium lets you run the Android operating system directly on your iPhone, all from within a single app. This enhanced build brings the full Android experience to your iOS device, allowing you to explore Android apps, games, and system features without needing a separate device.\n\nThis version includes the complete Android runtime environment, optimized for iOS. You can install and use Android applications, customize your Android home screen, and access Android settings just like on a real Android phone. The app is designed to be lightweight and efficient, providing smooth performance for everyday tasks.\n\nPlease note that Andarium is no longer available on the App Store, making this IPA the only way to experience Android emulation on your iPhone. It is compatible with iOS 26.0 and later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02783.jpg",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "1.2",
+      "versionDate": "2026-12-14T08:05:47.232+00:00",
+      "versionDescription": "This version includes the complete Android runtime environment, optimized for iOS. It is no longer available on the App Store, so this IPA provides the only way to run Android on your iPhone.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02784.ipa",
+      "size": 1269242800,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-14T08:05:47.232+00:00",
+          "localizedDescription": "This version includes the complete Android runtime environment, optimized for iOS. It is no longer available on the App Store, so this IPA provides the only way to run Android on your iPhone.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02784.ipa",
+          "size": 1269242800,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "PDF Converter - Photo to PDF",
       "bundleIdentifier": "app.pdf.converter.design",
       "developerName": "Cacao Mobile",
