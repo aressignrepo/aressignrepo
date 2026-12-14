@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Live Now - Live Stream",
+      "bundleIdentifier": "vn.simple-app.live",
+      "developerName": "NABIAPP SOFTWARE SOLUTION COMPANY LIMITED",
+      "subtitle": "Unlocked live streaming for games and sports on mobile",
+      "localizedDescription": "Live Now is a mobile-first live streaming platform designed for broadcasting mobile games and live sports events directly from your phone. This enhanced build unlocks premium features and skips the payment screen, giving you full access to professional streaming tools without restrictions.\n\nStream with landscape and vertical layouts, facecam, floating chat, overlays, and real-time interaction. For sports, use dynamic scoreboards and instant replay. Privacy protection with shield mode prevents accidental exposure of sensitive information during gameplay.\n\nAll premium capabilities are unlocked in this version, including Highlight Studio with customizable intros and outros, ensuring a complete streaming experience without any paywalls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01899.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01901.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01904.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01900.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01902.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01903.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "7.1",
+      "versionDate": "2026-12-14T07:51:33.893+00:00",
+      "versionDescription": "Unlocked premium features and bypassed payment screen. Includes Highlight Studio with customizable intros and outros, plus bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01909.ipa",
+      "size": 138854252,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "7.1",
+          "date": "2026-12-14T07:51:33.893+00:00",
+          "localizedDescription": "Unlocked premium features and bypassed payment screen. Includes Highlight Studio with customizable intros and outros, plus bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01909.ipa",
+          "size": 138854252,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
+      "name": "Phocus: DSLR Portrait Camera",
+      "bundleIdentifier": "com.ahmetserdarkaradeniz.Phocus",
+      "developerName": "RAY INFORMATICS YAZILIM TEKNOLOJI MEDYA DANISMANLIK VE EGITIM TICARET LIMITED SIRKETI",
+      "subtitle": "Pro portrait camera with all premium features unlocked",
+      "localizedDescription": "Phocus is a professional portrait camera and depth editor for iPhone and iPad. This enhanced build unlocks all premium features, so you can access the complete set of lenses, depth tools, and manual controls without any in-app purchases. Simply open the app and start using the full feature set — no need to tap purchase.\n\nEnjoy eight distinct lens characters with live bokeh preview, real-time AI depth for accurate blur, and full manual control over ISO, shutter speed, white balance, and exposure. The depth editor lets you reshape focus and distance on any photo, even those taken without Portrait mode, giving you DSLR-like results with intuitive precision.\n\nAll premium capabilities are pre-activated in this version, providing a seamless professional photography experience without restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01788.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01790.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01786.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01787.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01789.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01785.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.6.3",
+      "versionDate": "2026-12-14T07:51:32.605+00:00",
+      "versionDescription": "All premium features are pre-unlocked in this build. Enjoy the full Phocus experience without any in-app purchases.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01804.ipa",
+      "size": 248169067,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.6.3",
+          "date": "2026-12-14T07:51:32.605+00:00",
+          "localizedDescription": "All premium features are pre-unlocked in this build. Enjoy the full Phocus experience without any in-app purchases.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01804.ipa",
+          "size": 248169067,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "DataCamp: Learn AI/Python/Code",
       "bundleIdentifier": "com.datacamp",
       "developerName": "Datacamp",
