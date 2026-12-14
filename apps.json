@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Analisi Grammaticale Master",
+      "bundleIdentifier": "com.terracciano.grammar.master",
+      "developerName": "Carlo Terracciano",
+      "subtitle": "Unlocked grammar analysis with AI scanner and explanations",
+      "localizedDescription": "Analisi Grammaticale Master helps students analyze any Italian sentence in seconds, providing grammatical notes and explanations for every word. This enhanced build unlocks all premium features, giving you full access to the AI scanner, detailed grammar theory, quizzes, mind maps, and flashcards without restrictions.\n\nSimply take a photo of a sentence or write it by hand, and the AI scanner recognizes the text and completes the grammatical analysis, identifying the category and all characteristics of each word with clear explanations. The app covers nouns, verbs, adjectives, pronouns, and all parts of speech, making it perfect for school study and exam preparation.\n\nWith the unlocked version, you can enjoy the completely renewed, intuitive interface designed for distraction-free studying, along with weekly study tips, personalized reminders for upcoming tests, and a faster scanner for quick analysis.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00590.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00591.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00592.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00595.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00593.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00594.jpg"
+      ],
+      "category": "Education",
+      "version": "4.4.1",
+      "versionDate": "2026-12-14T07:38:45.446+00:00",
+      "versionDescription": "Unlocked premium features for full access to grammar analysis tools, AI scanner, and study resources.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00597.ipa",
+      "size": 43516788,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "4.4.1",
+          "date": "2026-12-14T07:38:45.446+00:00",
+          "localizedDescription": "Unlocked premium features for full access to grammar analysis tools, AI scanner, and study resources.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00597.ipa",
+          "size": 43516788,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "My Study Life - School Planner",
       "bundleIdentifier": "com.mystudylife.app",
       "developerName": "My Study Life, Ltd.",
