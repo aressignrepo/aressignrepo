@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Crash Cat: Zombie Survivor",
+      "bundleIdentifier": "com.cookapps.catsurvivor",
+      "developerName": "PurpleCow Games Inc.",
+      "subtitle": "Zombie survival with god mode, damage & coin multipliers",
+      "localizedDescription": "Crash Cat: Zombie Survivor is a physics-based roguelite where you drive a heavily armed truck through endless zombie hordes. This enhanced build includes a built-in mod menu that makes every run more forgiving and rewarding.\n\nWith the included tweaks you can enable never-die mode to survive every encounter without fear of failure, activate a damage multiplier to double your ramming impact and firepower, and boost your coin earnings to unlock upgrades faster. A coin freeze option lets you lock your current balance to prevent accidental spending. All mods are toggled through the in-game menu, so you can customize your experience on the fly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07989.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07991.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08002.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07997.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07992.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07994.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.39",
+      "versionDate": "2026-12-14T09:33:44.332+00:00",
+      "versionDescription": "Version 1.0.39 includes the mod menu with never-die, damage multiplier, coin multiplier, and coin freeze options. Also adds Stage 8 and Bounty Auto Mode.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08006.ipa",
+      "size": 184478099,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.39",
+          "date": "2026-12-14T09:33:44.332+00:00",
+          "localizedDescription": "Version 1.0.39 includes the mod menu with never-die, damage multiplier, coin multiplier, and coin freeze options. Also adds Stage 8 and Bounty Auto Mode.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08006.ipa",
+          "size": 184478099,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Arrows & Cats: Rescue Puzzle",
       "bundleIdentifier": "com.Nanali.ArrowsAndCats",
       "developerName": "Nanali Inc.",
@@ -31702,38 +31734,6 @@
           "localizedDescription": "Premium features unlocked. Includes iOS 27 optimization, new themes, and bug fixes.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01102.ipa",
           "size": 54457534,
-          "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "QR Code Reader, Barcode Scanner",
-      "bundleIdentifier": "com.internet-rocks.codescanner",
-      "developerName": "Air Apps Systems",
-      "subtitle": "Unlocked QR & barcode scanner with all premium features",
-      "localizedDescription": "QR Code Reader, Barcode Scanner is a smart QR code and barcode scanner built for everyday life. This enhanced build unlocks all premium features, giving you full access to the app's powerful scanning, generation, and inventory tools without restrictions.\n\nScan any QR code or barcode instantly with support for all major formats including QR CODE, EAN13, UPC, ITF14, CODE128, AZTEC, DATAMATRIX, and more. The built-in QR code generator and barcode maker let you create custom codes for websites, contact details, promotions, or business needs. Unlocked features include advanced inventory management, unlimited scan history, and all customization options.\n\nEnjoy an ad-free experience with all premium capabilities enabled. Whether you need to scan a barcode in-store, check a menu, create a custom code, or organize your stock, this unlocked version makes it quick and simple.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01057.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01053.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01058.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01054.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01055.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01056.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2026.11.14",
-      "versionDate": "2026-12-14T07:44:07.297+00:00",
-      "versionDescription": "Unlocked all premium features for a complete ad-free experience. Includes full access to scanning, generation, and inventory tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01060.ipa",
-      "size": 53640728,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "2026.11.14",
-          "date": "2026-12-14T07:44:07.297+00:00",
-          "localizedDescription": "Unlocked all premium features for a complete ad-free experience. Includes full access to scanning, generation, and inventory tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01060.ipa",
-          "size": 53640728,
           "minOSVersion": "16.6"
         }
       ]
