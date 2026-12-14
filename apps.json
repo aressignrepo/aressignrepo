@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "HiyaTV: Turkish Drama Series",
+      "bundleIdentifier": "com.alonso.hiyatv.krmzi",
+      "developerName": "Alonso Urbano Dominguez",
+      "subtitle": "Unlocked premium Turkish drama streaming with all features",
+      "localizedDescription": "HiyaTV is your gateway to Turkish drama series and movies, offering a clean and modern way to discover trending titles, top-rated picks, and stories that match your mood. This enhanced build unlocks all premium features, giving you full access to the entire catalog without restrictions.\n\nWith all features unlocked, you can explore popular and trending Turkish movies and series, search by title, browse categories, and view detailed story summaries, ratings, genres, cast, and release details. Save favorites, build a personal watchlist, track what you've already explored, and get personalized recommendations based on your mood. Use Random Pick when you want something new, and enjoy fun mini-challenges for extra engagement.\n\nNote: If the app does not work properly in your region, enable a VPN for optimal performance.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08528.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08525.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08526.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08527.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "4",
+      "versionDate": "2026-12-14T19:36:14.517+00:00",
+      "versionDescription": "Version 4 includes all premium features unlocked and minor bug fixes for improved stability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08529.ipa",
+      "size": 19065531,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4",
+          "date": "2026-12-14T19:36:14.517+00:00",
+          "localizedDescription": "Version 4 includes all premium features unlocked and minor bug fixes for improved stability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08529.ipa",
+          "size": 19065531,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Car Simulator 2",
       "bundleIdentifier": "com.oppanagames.car.simulator",
       "developerName": "OppanaGames FZC LLC",
@@ -31689,38 +31719,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01513.ipa",
           "size": 144355276,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Tarteel: AI Quran Memorization",
-      "bundleIdentifier": "com.iqraapp.Iqra",
-      "developerName": "Tarteel Inc.",
-      "subtitle": "AI Quran companion with premium features unlocked",
-      "localizedDescription": "Tarteel is the leading AI-powered Quran companion designed to help you memorize, read, and review with confidence. This enhanced build unlocks premium features, giving you full access to advanced tools for your Quran journey.\n\nWith premium unlocked, you can enjoy features like memorization mistake detection, advanced progress tracking, and personalized learning plans without restrictions. The app uses industry-leading AI recognition to listen to your recitation and flag errors instantly, helping you strengthen your Hifz.\n\nWhether you are a student of Hifz or looking to improve daily recitation, Tarteel adapts to your journey with a clean, ad-free experience and all premium capabilities available.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01493.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01495.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01498.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01496.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01494.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01497.jpg"
-      ],
-      "category": "Education",
-      "version": "5.83.7",
-      "versionDate": "2026-12-14T07:48:39.69+00:00",
-      "versionDescription": "Premium features unlocked for full access to AI Quran memorization tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01499.ipa",
-      "size": 137113735,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "5.83.7",
-          "date": "2026-12-14T07:48:39.69+00:00",
-          "localizedDescription": "Premium features unlocked for full access to AI Quran memorization tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01499.ipa",
-          "size": 137113735,
-          "minOSVersion": "15.1"
         }
       ]
     }
