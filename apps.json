@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "ForeFlight Mobile EFB",
+      "bundleIdentifier": "com.foreflight.ForeFlightMobile",
+      "developerName": "ForeFlight",
+      "subtitle": "Unlocked premium flight planning, weather, and EFB features",
+      "localizedDescription": "ForeFlight Mobile EFB is the leading flight app for VFR and IFR pilots, providing comprehensive flight planning, weather, briefing, and filing tools. This enhanced build unlocks premium features, allowing you to access the full suite of capabilities without a subscription. Simply tap purchase and then cancel to activate the unlocked features.\n\nWith this version, you can plan flights using Touch Planning on the Map or the form-based Flights view, generate graphical preflight briefings, and file flight plans directly from the app. Interactive weather layers include animated radar, global satellite, winds aloft, icing, turbulence, and surface observations, giving you critical situational awareness.\n\nAdditional unlocked features include route, altitude, and procedure advisors, professional-grade Navlog printing, and the latest Emergency Glide Mode with TrueGlide for realistic glide range calculations. Requires iOS 16.0 or later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02713.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02714.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02715.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02717.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02718.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02716.jpg"
+      ],
+      "category": "Utilities",
+      "version": "18.9.5",
+      "versionDate": "2026-12-14T07:59:54.996+00:00",
+      "versionDescription": "This version unlocks premium features. Tap purchase and then cancel to activate. Includes Emergency Glide Mode with TrueGlide for realistic glide range based on actual performance and wind speeds.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02719.ipa",
+      "size": 249171740,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "18.9.5",
+          "date": "2026-12-14T07:59:54.996+00:00",
+          "localizedDescription": "This version unlocks premium features. Tap purchase and then cancel to activate. Includes Emergency Glide Mode with TrueGlide for realistic glide range based on actual performance and wind speeds.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02719.ipa",
+          "size": 249171740,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "QR Code Reader & Barcode Scanner",
       "bundleIdentifier": "qr.now.code.reader",
       "developerName": "VISARGERD, S.L.",
