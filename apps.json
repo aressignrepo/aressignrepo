@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Flipper Dunk",
+      "bundleIdentifier": "com.copilotgames.FlipperDunk",
+      "developerName": "Rollic Games",
+      "subtitle": "One-tap basketball with free in-app purchases unlocked",
+      "localizedDescription": "Flipper Dunk is a deceptively simple one-tap basketball game where every tap sends the ball flying toward the hoop. Timing and precision are everything, and one wrong flip ends your streak. This enhanced build includes a free store, letting you claim in-app purchases without paying — just purchase and cancel to unlock the goods.\n\nMaster the satisfying flip-and-dunk mechanic, chain perfect shots to climb the leaderboard, and chase your best streak. The free store removes the usual paywall friction so you can focus on nailing that perfect slam dunk. Easy to learn, hard to master, and endlessly replayable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06824.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06825.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06826.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06829.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06828.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06827.jpg"
+      ],
+      "category": "Games",
+      "version": "3.18.7",
+      "versionDate": "2026-12-14T09:09:19.435+00:00",
+      "versionDescription": "Version 3.18.7 includes the free store modification, allowing in-app purchases to be claimed at no cost. Gameplay polish and stability improvements are also included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06830.ipa",
+      "size": 116709156,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.18.7",
+          "date": "2026-12-14T09:09:19.435+00:00",
+          "localizedDescription": "Version 3.18.7 includes the free store modification, allowing in-app purchases to be claimed at no cost. Gameplay polish and stability improvements are also included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06830.ipa",
+          "size": 116709156,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Tiny Hunter: Hunt & Explore",
       "bundleIdentifier": "com.qiiwi.tinyhunter",
       "developerName": "Qiiwi Games AB",
