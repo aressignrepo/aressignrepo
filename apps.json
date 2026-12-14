@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Call Recorder iCall",
+      "bundleIdentifier": "com.appitate.callrecorder",
+      "developerName": "AppInnovations",
+      "subtitle": "Record calls with all premium features unlocked",
+      "localizedDescription": "Call Recorder iCall lets you record incoming and outgoing phone calls with just a few taps, and access your recordings anytime, anywhere. This enhanced build unlocks all premium features, giving you full access to unlimited call recording, playback, sharing, and management without any restrictions or trial limitations.\n\nWith the premium features unlocked, you can record as many conversations as you need, save and organize your recordings, play them back instantly, and share them with ease. The one-tap interface makes it simple to capture important calls for business, personal, or legal purposes. No ads, no watermarks, and no hidden paywalls—just a complete call recording solution.\n\nWhether you're a business professional, teacher, or anyone who needs to keep accurate records of phone conversations, this unlocked version provides the full functionality of the app without any subscription fees or feature locks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01878.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01879.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01894.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01898.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01880.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01876.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.7.1",
+      "versionDate": "2026-12-14T07:54:37.563+00:00",
+      "versionDescription": "Premium features unlocked for full access to unlimited call recording and management.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01908.ipa",
+      "size": 564257630,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.7.1",
+          "date": "2026-12-14T07:54:37.563+00:00",
+          "localizedDescription": "Premium features unlocked for full access to unlimited call recording and management.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01908.ipa",
+          "size": 564257630,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "WavePad Music and Audio Editor",
+      "bundleIdentifier": "com.nchsoftware.pocketwavepad",
+      "developerName": "NCH Software",
+      "subtitle": "Unlocked pro audio editor with full editing and effects",
+      "localizedDescription": "WavePad Music and Audio Editor is a professional audio and music editing app for recording, editing, and enhancing music, voice, and other audio recordings. This enhanced build unlocks the full set of pro features, so you can access all editing tools and effects without restrictions. Simply tap purchase and then cancel to activate the unlocked features.\n\nWith this version, you get complete access to advanced editing capabilities including cut, copy, paste, insert, trim, and more. Apply professional effects such as amplify, normalize, echo, and noise reduction. Work with multiple files simultaneously and take advantage of auto-trim and voice activation features.\n\nWavePad supports a wide range of audio formats including wave, aiff, vox, gsm, and more, making it suitable for creating ringtones, voice-overs, trimming sound bits, and other audio projects. Whether you are a professional or an at-home enthusiast, this unlocked build provides all the tools you need for high-quality audio editing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02263.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02264.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02265.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02268.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02266.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02267.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "24.63",
+      "versionDate": "2026-12-14T07:54:34.625+00:00",
+      "versionDescription": "Unlocked pro features with purchase bypass. Includes all editing tools and effects.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02270.ipa",
+      "size": 7073675,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "24.63",
+          "date": "2026-12-14T07:54:34.625+00:00",
+          "localizedDescription": "Unlocked pro features with purchase bypass. Includes all editing tools and effects.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02270.ipa",
+          "size": 7073675,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "iLovePDF - PDF Editor & Scan",
       "bundleIdentifier": "com.ilovepdf.www",
       "developerName": "iLovePDF",
