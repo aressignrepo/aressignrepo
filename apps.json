@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Movlix",
+      "bundleIdentifier": "dev-movlix.player",
+      "developerName": "Movlix",
+      "subtitle": "Ad-free movies and series streaming app",
+      "localizedDescription": "Movlix is a streaming app for watching movies and TV series. This build provides an ad-free viewing experience with no interruptions.\n\nWhen you first open the app, enter the access code 2222 to get started. The interface is simple and focused on browsing and playing films and shows without advertisements.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08581.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.1",
+      "versionDate": "2026-12-14T19:48:09.434+00:00",
+      "versionDescription": "Initial release of Movlix 1.1 with ad-free movie and series streaming. Use access code 2222 on first launch.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08582.ipa",
+      "size": 4097627,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-14T19:48:09.434+00:00",
+          "localizedDescription": "Initial release of Movlix 1.1 with ad-free movie and series streaming. Use access code 2222 on first launch.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08582.ipa",
+          "size": 4097627,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Sportiva",
       "bundleIdentifier": "com.tolba.sportiva",
       "developerName": "HAJER NOFAA",
@@ -31674,38 +31700,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01672.ipa",
           "size": 48822874,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Lingvotube: Video Translator",
-      "bundleIdentifier": "com.mmt.lingvotube",
-      "developerName": "Bohdan Synytsia",
-      "subtitle": "Translate video subtitles & captions with unlocked premium features",
-      "localizedDescription": "Lingvotube is a powerful video translator that lets you translate subtitles and closed captions into any language and generate real voiceovers. This enhanced build unlocks premium features, giving you full access to all translation and voiceover capabilities without restrictions.\n\nWith the premium features unlocked, you can instantly translate video captions and subtitles to any language, auto-generate realistic voiceovers from text or captions, and practice speaking, reading, and listening skills while watching videos. Improve your vocabulary and grammar with the best video translator app, now fully unlocked.\n\nEnjoy seamless translation across all supported languages, learn new languages by listening to voiceovers in your favorite languages, and enhance your language learning experience with no limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01688.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01689.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01691.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01690.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01693.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01692.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "5.3.1",
-      "versionDate": "2026-12-14T07:49:11.221+00:00",
-      "versionDescription": "Premium features unlocked for full access to translation and voiceover capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01700.ipa",
-      "size": 32158637,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.3.1",
-          "date": "2026-12-14T07:49:11.221+00:00",
-          "localizedDescription": "Premium features unlocked for full access to translation and voiceover capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01700.ipa",
-          "size": 32158637,
-          "minOSVersion": "15.0"
         }
       ]
     }
