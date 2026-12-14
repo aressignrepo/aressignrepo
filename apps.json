@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Finch: Self-Care Pet",
+      "bundleIdentifier": "com.finch.finch",
+      "developerName": "Finch Care Public Benefit Corporation",
+      "subtitle": "Unlocked self-care pet app with all premium features",
+      "localizedDescription": "Finch is a self-care pet app that helps you feel prepared and positive, one day at a time. This enhanced build unlocks all premium features, giving you full access to the complete self-care experience without restrictions. Take care of your pet by taking care of yourself with a wide variety of personalized self-care exercises.\n\nWith all premium features unlocked, you can enjoy the full range of self-care tools, rewards, and customization options. Complete quick self-care exercises to grow your pet, earn rewards, and improve mental health. People who struggle with stress, mental health, or motivation will find it easier to be mindful with their self-care pet in this fully unlocked version.",
+      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00365.jpg",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00366.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00367.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00368.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00369.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00370.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "3.73.248",
+      "versionDate": "2026-12-14T07:16:46.195+00:00",
+      "versionDescription": "This version unlocks all premium features for a complete self-care experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00371.ipa",
+      "size": 213047941,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "3.73.248",
+          "date": "2026-12-14T07:16:46.195+00:00",
+          "localizedDescription": "This version unlocks all premium features for a complete self-care experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00371.ipa",
+          "size": 213047941,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Paired: Couples & Relationship",
       "bundleIdentifier": "io.betterhalf.app",
       "developerName": "Better Half Limited",
