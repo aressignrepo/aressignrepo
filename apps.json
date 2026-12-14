@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Kora Live",
+      "bundleIdentifier": "com.corner.ap",
+      "developerName": "Kora Live",
+      "subtitle": "Live sports, 24/7 channels, news, and video highlights",
+      "localizedDescription": "Kora Live is a sports and entertainment streaming app that brings live match schedules, 24-hour sports channels, general entertainment channels, news, and video analysis and highlights together in one place. This build also unlocks access to Arabic and foreign movies and series through the built-in video player.\n\nTo open the movies and series section, launch the app, go to the video player section, enter the code 77999, and press Play. The app includes a match schedule, round-the-clock sports channels, a variety of general channels, news updates, and video analysis and summaries, all organized for quick browsing on iPhone and iPad.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08994.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.23",
+      "versionDate": "2026-12-14T21:54:29.677+00:00",
+      "versionDescription": "Version 1.23 includes the match schedule, 24-hour sports and general channels, news, video analysis and highlights, plus unlocked access to Arabic and foreign movies and series via the video player code 77999.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08995.ipa",
+      "size": 10034455,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.23",
+          "date": "2026-12-14T21:54:29.677+00:00",
+          "localizedDescription": "Version 1.23 includes the match schedule, 24-hour sports and general channels, news, video analysis and highlights, plus unlocked access to Arabic and foreign movies and series via the video player code 77999.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08995.ipa",
+          "size": 10034455,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "DB Legends Japan",
       "bundleIdentifier": "jp.co.bandainamcoent.BNEI0333",
       "developerName": "KamoHacks",
@@ -31371,38 +31397,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02379.ipa",
           "size": 20658770,
           "minOSVersion": "17"
-        }
-      ]
-    },
-    {
-      "name": "IPTV Smarters Player PRO",
-      "bundleIdentifier": "com.livecam.iptv",
-      "developerName": "Paul Kenneth",
-      "subtitle": "Unlocked IPTV player with M3U, Xtream & EPG support",
-      "localizedDescription": "IPTV Smarters Player PRO transforms the OTT/IPTV experience, letting you stream live TV, movies, sports, and shows across all your devices. This enhanced build unlocks premium features, giving you full access without restrictions.\n\nEnjoy a robust built-in player with support for M3U and Xtream-Codes playlists, Chromecast and Airplay, multi-protocol streaming (FTP, HTTP, MMS, RSS/Atom, RTMP), and EPG. Save favorites and keep a viewing history for quick access.\n\nAll premium capabilities are unlocked in this version, so you can organize and watch your digital content effortlessly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02250.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02251.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02252.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02253.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02254.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02255.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "2.6",
-      "versionDate": "2026-12-14T07:55:13.835+00:00",
-      "versionDescription": "Premium features unlocked in this build.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02260.ipa",
-      "size": 78171682,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "2.6",
-          "date": "2026-12-14T07:55:13.835+00:00",
-          "localizedDescription": "Premium features unlocked in this build.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02260.ipa",
-          "size": 78171682,
-          "minOSVersion": "18.0"
         }
       ]
     }
