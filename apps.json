@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Spectrum of Soul",
+      "bundleIdentifier": "ru.spectrumofsoul.game",
+      "developerName": "Anna Kefalidi",
+      "subtitle": "Unlock all story paths free in this interactive choice game",
+      "localizedDescription": "Spectrum of Soul is an interactive story game where every choice you make shapes the fate of the characters. This enhanced build removes all paywalls, giving you free access to every story path and premium choice without any payment restrictions.\n\nDive into romantic and dramatic storylines with unique characters who each hold their own secrets. Your decisions drive the plot forward, leading to multiple endings — every story has its own finale. With all premium options unlocked, you can explore every branch and outcome freely, without limits.\n\nExperience the full narrative without spending anything. All story routes are available from the start, so you can follow your curiosity and see where every choice leads.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07750.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07755.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07752.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07751.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07753.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07754.jpg"
+      ],
+      "category": "Games",
+      "version": "1.5.2",
+      "versionDate": "2026-12-14T09:28:52.298+00:00",
+      "versionDescription": "Version 1.5.2 includes free access to all story paths and premium options, along with general bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07762.ipa",
+      "size": 149757067,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "1.5.2",
+          "date": "2026-12-14T09:28:52.298+00:00",
+          "localizedDescription": "Version 1.5.2 includes free access to all story paths and premium options, along with general bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07762.ipa",
+          "size": 149757067,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "Shark Universe: Survival World",
       "bundleIdentifier": "io.supercent.sharkuniverse2",
       "developerName": "Supercent, Inc.",
@@ -31700,38 +31732,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00777.ipa",
           "size": 183202478,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "TeraBox: 1TB Cloud & AI Space",
-      "bundleIdentifier": "com.dubox.drive",
-      "developerName": "FLEXTECH INC.",
-      "subtitle": "1TB free cloud storage with AI tools, unlocked premium features",
-      "localizedDescription": "TeraBox is your personal all-in-one AI assistant with 1024GB of free cloud storage. This enhanced build unlocks premium features, giving you full access to advanced AI tools, smart file management, and seamless sharing without limitations.\n\nEnjoy the complete Tera AI experience: ask anything and get real answers, turn photos into highlight reels and posters, summarize long PDFs, and extract key details from screenshots. AI Study transforms your files into clear notes and quizzes, making learning effortless.\n\nWith all premium features unlocked, you can store, organize, and share large files in seconds, use smart search to find anything instantly, and create stunning photos and videos with AI-powered tools. No ads, no restrictions—just pure productivity.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00764.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00765.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00768.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00766.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00769.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00767.jpg"
-      ],
-      "category": "Productivity",
-      "version": "4.31.0",
-      "versionDate": "2026-12-14T07:41:25.855+00:00",
-      "versionDescription": "Unlocked premium features for full access to AI tools and cloud storage. Enhanced user experience and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00770.ipa",
-      "size": 258218667,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.31.0",
-          "date": "2026-12-14T07:41:25.855+00:00",
-          "localizedDescription": "Unlocked premium features for full access to AI tools and cloud storage. Enhanced user experience and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00770.ipa",
-          "size": 258218667,
-          "minOSVersion": "15.0"
         }
       ]
     }
