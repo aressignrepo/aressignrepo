@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Drag Sim: King Of The Racing 2",
+      "bundleIdentifier": "ro.PitStopGames.KingOfTheRacing2",
+      "developerName": "Calin Tanasa",
+      "subtitle": "Unlimited coins, all IAP packs unlocked, and no ads",
+      "localizedDescription": "Drag Sim: King Of The Racing 2 is the ultimate drag racing simulation where deep customization meets precision driving. Build your dream car, tune it to the limit, and compete to become the undisputed King of Speed. This enhanced build removes the grind and paywalls so you can focus on racing and building.\n\nThis version comes with unlimited coins, all in-app purchase packs unlocked (except the premium membership, which is excluded due to a known game bug), and all ads removed for a clean, uninterrupted experience. You get instant access to the full garage, tuning parts, and customization options without spending or waiting.\n\nChoose from over 100 detailed cars across Muscle, JDM, Classics, Supercars, Hypercars, Electric vehicles, SUVs, and Sports categories. Install 100+ tuning parts including turbo and supercharger kits, NOS, drivetrain conversions, and engine swaps with over 100 unique engines. Customize with 90+ wheel models, visual upgrades, and more. With unlimited resources and no ads, you can build, tune, and race without limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06587.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06586.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06585.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06581.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06583.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06582.jpg"
+      ],
+      "category": "Games",
+      "version": "2.26294",
+      "versionDate": "2026-12-14T09:17:51.647+00:00",
+      "versionDescription": "Enhanced version 2.26294 includes unlimited coins, all IAP packs unlocked (except premium membership), and ad removal. Based on the latest game update with new cars and visual customization options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06593.ipa",
+      "size": 1854156681,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.26294",
+          "date": "2026-12-14T09:17:51.647+00:00",
+          "localizedDescription": "Enhanced version 2.26294 includes unlimited coins, all IAP packs unlocked (except premium membership), and ad removal. Based on the latest game update with new cars and visual customization options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06593.ipa",
+          "size": 1854156681,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Double Money",
       "bundleIdentifier": "com.ksenastranger.moneyx2",
       "developerName": "Voodoo",
@@ -31667,37 +31699,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00199.ipa",
           "size": 172933544,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "NoPing",
-      "bundleIdentifier": "com.noping.gaming.vpn",
-      "developerName": "1ncrivel Sistemas",
-      "subtitle": "High-performance ping reduction with unlocked premium features",
-      "localizedDescription": "NoPing is a high-performance latency reduction tool that uses multi-route solutions to minimize ping, correct packet loss, and prevent disconnects. This enhanced build unlocks premium features, giving you full access to all advanced routing and optimization capabilities without restrictions.\n\nWith the premium features unlocked, you can enjoy maximum ping reduction, automatic selection of the best routes, and stable connections for gaming and other latency-sensitive applications. The app works like an internet GPS, deviating from problematic routes to ensure the shortest possible ping.\n\nExperience smoother gameplay and more reliable connections with all the benefits of NoPing's premium tier included in this version.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00187.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00188.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00189.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00190.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00191.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.1.46",
-      "versionDate": "2026-12-14T06:51:32.748+00:00",
-      "versionDescription": "This version includes unlocked premium features for full access to NoPing's latency reduction capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00192.ipa",
-      "size": 46526519,
-      "minOSVersion": "16.3",
-      "versions": [
-        {
-          "version": "2.1.46",
-          "date": "2026-12-14T06:51:32.748+00:00",
-          "localizedDescription": "This version includes unlocked premium features for full access to NoPing's latency reduction capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00192.ipa",
-          "size": 46526519,
-          "minOSVersion": "16.3"
         }
       ]
     }
