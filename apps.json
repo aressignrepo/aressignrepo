@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "WhatsApp Business Watusi 3",
+      "bundleIdentifier": "net.whatsapp.WhatsAppSMB",
+      "developerName": "WhatsApp Inc.",
+      "subtitle": "WhatsApp Business with Watusi 3 privacy and customization tweaks",
+      "localizedDescription": "WhatsApp Business is the official messaging app for businesses, offering free calls, messaging, and tools like automated replies, labels, and a professional profile. This enhanced build includes the Watusi 3 tweak, adding a wide range of privacy and customization options on top of the standard business features.\n\nWith Watusi 3, you can hide your online status, typing indicator, last seen, and voice note recording status. You can also disable read receipts, set a passcode for the app or individual chats, and keep deleted messages and statuses. Additional options include splitting long videos, hiding chats, and more, all accessible from the tweak settings. The app also supports backup through the Files app and notifications when running in the background.\n\nThis version is designed for users who want more control over their privacy and messaging experience while retaining all the business tools WhatsApp Business provides.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04898.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04902.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04900.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04899.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04901.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04903.jpg"
+      ],
+      "category": "Social",
+      "version": "26.46.72",
+      "versionDate": "2026-12-14T08:28:12.362+00:00",
+      "versionDescription": "Updated to version 26.46.72 with Watusi 3 tweak included, offering enhanced privacy controls and customization options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04911.ipa",
+      "size": 200264621,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "26.46.72",
+          "date": "2026-12-14T08:28:12.362+00:00",
+          "localizedDescription": "Updated to version 26.46.72 with Watusi 3 tweak included, offering enhanced privacy controls and customization options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04911.ipa",
+          "size": 200264621,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "WhatsApp Watusi N",
       "bundleIdentifier": "net.whatsapp.WhatsApp",
       "developerName": "WhatsApp Inc.",
