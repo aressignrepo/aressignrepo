@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Deepstash: Smarter Every Day!",
+      "bundleIdentifier": "com.deepstash.application",
+      "developerName": "Brainstash, Inc",
+      "subtitle": "Unlocked premium features with any account login",
+      "localizedDescription": "Deepstash helps you learn something new in just 5 minutes a day with carefully curated ideas from the world's most popular books, presented through beautiful art and a delightfully focused reading experience. This enhanced build unlocks premium features, so you can simply log in with any account to access the full experience.\n\nWith the premium features unlocked, you can enjoy an ad-free learning environment, unlimited access to curated idea cards, and the ability to save and organize your favorite insights without restrictions. Dive into bite-sized wisdom from bestselling books like Atomic Habits, The Psychology of Money, and Think and Grow Rich, all distilled into simple, memorable insights paired with stunning artwork.\n\nWhether you're looking to build a daily learning habit or explore profound thoughts at a glance, this version removes barriers and lets you focus entirely on becoming the smartest person in the room.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02223.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02227.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02224.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02222.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02226.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02225.jpg"
+      ],
+      "category": "Education",
+      "version": "35.0.0",
+      "versionDate": "2026-12-14T07:54:29.992+00:00",
+      "versionDescription": "Premium features unlocked. Log in with any account to access the full experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02228.ipa",
+      "size": 65713707,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "35.0.0",
+          "date": "2026-12-14T07:54:29.992+00:00",
+          "localizedDescription": "Premium features unlocked. Log in with any account to access the full experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02228.ipa",
+          "size": 65713707,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Universal Remote for Smart TV+",
       "bundleIdentifier": "com.delta.universal.remote",
       "developerName": "Delta Software",
