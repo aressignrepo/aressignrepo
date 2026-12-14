@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Zing AI: Home & Gym Workouts",
+      "bundleIdentifier": "com.coach.zing",
+      "developerName": "Zing Coach Inc.",
+      "subtitle": "AI-powered personalized workouts with premium features unlocked",
+      "localizedDescription": "Zing is the ultimate AI Coach, revolutionizing fitness with AI-powered, personalized workouts designed by top health and fitness experts. This enhanced build unlocks premium features, giving you full access to all advanced AI coaching capabilities without restrictions.\n\nEnjoy the complete Zing experience with all premium features unlocked. The AI Coach engages proactively, suggesting goals, scheduling workouts, and providing real-time form monitoring and feedback. It checks in daily about your energy levels, mood, and sleep, adjusting your workout plan in real-time to ensure continuous improvement.\n\nAccess advanced technologies including Zing Vision, which uses your smartphone's camera to track movements in real-time for detailed technique insights, and AI Body Scan, which analyzes your body composition using your smartphone's camera. All features are fully unlocked for a transformative fitness journey.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03733.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03736.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03734.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03738.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03737.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03735.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.130.0",
+      "versionDate": "2026-12-14T08:09:24.614+00:00",
+      "versionDescription": "Premium features unlocked for full access to all AI coaching capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03745.ipa",
+      "size": 207682942,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.130.0",
+          "date": "2026-12-14T08:09:24.614+00:00",
+          "localizedDescription": "Premium features unlocked for full access to all AI coaching capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03745.ipa",
+          "size": 207682942,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "5 Minute Yoga Workouts",
       "bundleIdentifier": "YOGA5",
       "developerName": "Olson Applications Limited",
