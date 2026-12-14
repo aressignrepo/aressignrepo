@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Originals for Netflix",
+      "bundleIdentifier": "net.handya.Original-Release",
+      "developerName": "Digital Tools Ltd",
+      "subtitle": "Unlocked premium Netflix release tracker with alerts",
+      "localizedDescription": "Originals for Netflix is an informational companion app that helps you keep track of Netflix Original release dates, new season announcements, and production updates. This enhanced build unlocks all premium features, giving you full access to every tracking and notification tool without any restrictions.\n\nWith the premium features unlocked, you can set reminders for your favorite series, receive notifications about new seasons, episodes, and production changes, follow actors to be alerted when they appear in new shows or movies, and use smart subscriptions to help manage your streaming services. You can also track the shows and movies you have watched, monitor your watch progress, and chat with other fans about your favorite titles. This app is an informational tool only and does not stream or play content.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08356.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08355.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08358.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08354.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08353.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08357.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2026.17",
+      "versionDate": "2026-12-14T18:56:03.251+00:00",
+      "versionDescription": "This build unlocks all premium features in Originals for Netflix version 2026.17, including full access to reminders, notifications, actor following, smart subscriptions, watch tracking, and community chat.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08359.ipa",
+      "size": 10485719,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "2026.17",
+          "date": "2026-12-14T18:56:03.251+00:00",
+          "localizedDescription": "This build unlocks all premium features in Originals for Netflix version 2026.17, including full access to reminders, notifications, actor following, smart subscriptions, watch tracking, and community chat.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08359.ipa",
+          "size": 10485719,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "DramaWave - Dramas & Reels",
       "bundleIdentifier": "com.dramabuzz.app",
       "developerName": "SKYWORK AI PTE LTD",
@@ -31709,38 +31741,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01396.ipa",
           "size": 203124980,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Translator Keyboard - Language",
-      "bundleIdentifier": "co.airapps.translatorkeyboard",
-      "developerName": "Air Apps Systems",
-      "subtitle": "Instant translation keyboard with premium features unlocked",
-      "localizedDescription": "Translator Keyboard lets you type and translate instantly in over 60 languages directly from your keyboard. This enhanced build unlocks all premium features, giving you full access to live translation, smart language detection, and seamless multilingual communication without any limitations.\n\nWith the premium features unlocked, you can enjoy an ad-free experience and unrestricted use of all translation tools. Type in your native language and see your messages translated in real time across chat, email, and social media apps. The keyboard integrates smoothly with iOS, making it easy to switch languages and translate on the fly without copy-pasting or leaving your current app.\n\nThis version is optimized for iOS 27 and includes a streamlined setup process for both iPhone and iPad, ensuring a smooth and intuitive experience from the moment you enable the keyboard.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01443.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01442.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01445.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01446.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01444.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01447.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2026.11.12",
-      "versionDate": "2026-12-14T07:46:52.391+00:00",
-      "versionDescription": "Premium features unlocked for full access to all translation tools. Optimized for iOS 27 with a redesigned setup experience for iPhone and iPad.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01450.ipa",
-      "size": 67896052,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "2026.11.12",
-          "date": "2026-12-14T07:46:52.391+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all translation tools. Optimized for iOS 27 with a redesigned setup experience for iPhone and iPad.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01450.ipa",
-          "size": 67896052,
-          "minOSVersion": "16.6"
         }
       ]
     }
