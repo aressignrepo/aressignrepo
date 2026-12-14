@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Tripsy: Travel Planner",
+      "bundleIdentifier": "app.tripsy.ios",
+      "developerName": "Tripsy LLC",
+      "subtitle": "Unlocked premium travel planner with smart routes & offline access",
+      "localizedDescription": "Tripsy is a comprehensive travel planner that brings your flights, hotels, activities, reservations, and expenses together in one place. This enhanced build unlocks premium features, giving you full access to all planning tools without restrictions.\n\nPlan day-by-day itineraries with smart routes that show estimated travel times and distances between stops. Set arrival buffers for flights, build multi-stop routes with custom transportation choices, and keep everything synced across your devices. Share your trip plans with family and friends, receive flight alerts, save important documents, and create wishlists of places you want to visit.\n\nWith premium features unlocked, you can enjoy advanced itinerary organization, offline access to your plans, and a seamless travel planning experience from start to finish.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01360.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01356.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01359.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01358.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01361.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01357.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.10.14",
+      "versionDate": "2026-12-14T07:46:35.356+00:00",
+      "versionDescription": "Premium features unlocked. Includes improvements to Smart Import and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01373.ipa",
+      "size": 87426493,
+      "minOSVersion": "18",
+      "versions": [
+        {
+          "version": "3.10.14",
+          "date": "2026-12-14T07:46:35.356+00:00",
+          "localizedDescription": "Premium features unlocked. Includes improvements to Smart Import and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01373.ipa",
+          "size": 87426493,
+          "minOSVersion": "18"
+        }
+      ]
+    },
+    {
+      "name": "Mondly: Learn 41 Languages",
+      "bundleIdentifier": "com.atistudios.MondlyLanguages",
+      "developerName": "ATi Studios",
+      "subtitle": "Learn 41 languages with premium features unlocked",
+      "localizedDescription": "Mondly makes language learning fun and effective with high-quality content and modern features like a chatbot, hands-free learning, and voice recognition. This enhanced build unlocks premium features so you can practice speaking, reading, listening, and grammar without restrictions.\n\nWith premium unlocked, you get full access to all lessons, daily content, and advanced tools. Test your skills with fluent speakers and enjoy a complete learning experience across 41 languages, including Spanish, French, German, Arabic, Chinese, Japanese, Korean, and many more.\n\nExperience the full power of Mondly with no limitations, making it easier than ever to achieve fluency.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01210.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01209.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01207.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01208.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01211.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01212.jpg"
+      ],
+      "category": "Education",
+      "version": "11.12.0",
+      "versionDate": "2026-12-14T07:46:35.335+00:00",
+      "versionDescription": "This version unlocks premium features for a complete language learning experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01219.ipa",
+      "size": 217336497,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "11.12.0",
+          "date": "2026-12-14T07:46:35.335+00:00",
+          "localizedDescription": "This version unlocks premium features for a complete language learning experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01219.ipa",
+          "size": 217336497,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Super Agent for Safari",
       "bundleIdentifier": "com.agent.super.extension.safari",
       "developerName": "Super Agent, Inc",
