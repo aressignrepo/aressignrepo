@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Oslive Journey",
+      "bundleIdentifier": "com.beuto.jogging",
+      "developerName": "Oslive",
+      "subtitle": "Ad-free movies and series streaming app",
+      "localizedDescription": "Oslive Journey is a streaming app for watching movies and TV series. This build removes advertisements so you can browse and start watching without interruptions.\n\nWhen you open the app, simply wait a few seconds and it will automatically take you to the movies and series section. The interface stays focused on browsing and playback, with no ad banners or pop-ups getting in the way.\n\nThis version is designed for smooth, ad-free access to the movie and series catalog, making it quicker to find something to watch and get straight to playback.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08632.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "2.0",
+      "versionDate": "2026-12-14T20:14:18.067+00:00",
+      "versionDescription": "Version 2.0 removes advertisements and automatically directs users to the movies and series section after a short wait on launch.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08633.ipa",
+      "size": 18113774,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-14T20:14:18.067+00:00",
+          "localizedDescription": "Version 2.0 removes advertisements and automatically directs users to the movies and series section after a short wait on launch.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08633.ipa",
+          "size": 18113774,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Rival Stars Horse Racing",
       "bundleIdentifier": "com.pikpok.hrc.iosstore",
       "developerName": "PikPok",
@@ -31601,38 +31627,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01680.ipa",
           "size": 182130230,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Salla: Easy E-Commerce",
-      "bundleIdentifier": "com.emoney.sallacp",
-      "developerName": "Salla App Company for Information Technology",
-      "subtitle": "Manage your Salla store, products, and orders on the go",
-      "localizedDescription": "Salla is a powerful e-commerce platform that lets you launch and manage your online store for free in minutes. This enhanced build provides the original Salla app experience, allowing you to add products, track orders, and interact with customers directly from your iPhone or iPad.\n\nWith this version, you can manage your store efficiently with a simple interface, receive instant notifications about order updates, and use built-in marketing tools such as discount coupons and special offers to boost your sales. The app supports the new Salla 4.0 dashboard and offers the option to switch back to the classic dashboard.\n\nWhether you are a new merchant or an experienced seller, Salla gives you the tools to run your e-commerce business smoothly from any device, anytime.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01812.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01807.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01808.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01811.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01810.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01809.jpg"
-      ],
-      "category": "Utilities",
-      "version": "5.4.30",
-      "versionDate": "2026-12-14T07:50:01.854+00:00",
-      "versionDescription": "This version includes support for the new Salla 4.0 dashboard, the ability to switch back to the classic dashboard, and general bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01813.ipa",
-      "size": 21327765,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.4.30",
-          "date": "2026-12-14T07:50:01.854+00:00",
-          "localizedDescription": "This version includes support for the new Salla 4.0 dashboard, the ability to switch back to the classic dashboard, and general bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01813.ipa",
-          "size": 21327765,
-          "minOSVersion": "15.0"
         }
       ]
     }
