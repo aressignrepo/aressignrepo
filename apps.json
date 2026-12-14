@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "FotMob - Soccer Live Scores",
+      "bundleIdentifier": "com.mobilefootie.fotmobpro",
+      "developerName": "FotMob AS",
+      "subtitle": "Ad-free live scores, stats, and news for football fans",
+      "localizedDescription": "FotMob keeps you connected to football with live scores, detailed stats, and breaking news from leagues around the world. This enhanced build removes all advertisements, so you can follow matches, check lineups, and browse updates without interruptions.\n\nEnjoy instant goal notifications, personalized alerts for your favorite clubs and players, and in-depth match data including xG and shot maps. The ad-free experience extends across live scores, news feeds, and video highlights, letting you focus on the action.\n\nStay on top of transfer rumors, TV schedules, and weekly Team of the Week selections, all in a clean, distraction-free interface.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01571.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01573.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01570.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01572.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01574.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01575.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1249.0",
+      "versionDate": "2026-12-14T07:48:16.831+00:00",
+      "versionDescription": "This version removes all advertisements for an uninterrupted football experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01576.ipa",
+      "size": 61782511,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "1249.0",
+          "date": "2026-12-14T07:48:16.831+00:00",
+          "localizedDescription": "This version removes all advertisements for an uninterrupted football experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01576.ipa",
+          "size": 61782511,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "Btolat - Live Scores & News",
       "bundleIdentifier": "com.btolat.app",
       "developerName": "Content Ventures",
