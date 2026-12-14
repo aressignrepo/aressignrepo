@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Summary - AI Note Taker",
+      "bundleIdentifier": "io.labhouse.audioapp",
+      "developerName": "Labhouse Mobile",
+      "subtitle": "AI recording, transcription & summaries with premium unlocked",
+      "localizedDescription": "Summary AI is a productivity app that automatically records, transcribes, and summarizes conversations, meetings, interviews, lectures, and podcasts. This enhanced build unlocks the premium features so you can record and summarize audio using AI without restrictions.\n\nPremium features are activated, giving you full access to AI-powered audio recording and summarization. Simply tap to record, and the app generates accurate transcripts with speaker labels and easy-to-read summaries. You can also ask questions about your recordings and get instant answers. If prompted, use the restore purchases option to activate your unlocked features.\n\nWhether you are capturing meeting notes, action items, interviews, or classroom lectures, Summary AI helps you stay present while it handles the note-taking. This version includes the premium unlock and is ready to use on iOS 15.1 and later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08180.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08181.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08183.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08184.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08185.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08182.jpg"
+      ],
+      "category": "Productivity",
+      "version": "2.24.1",
+      "versionDate": "2026-12-14T16:26:24.506+00:00",
+      "versionDescription": "Version 2.24.1 includes premium feature activation for AI audio recording and summarization, along with general performance improvements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08186.ipa",
+      "size": 99911684,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "2.24.1",
+          "date": "2026-12-14T16:26:24.506+00:00",
+          "localizedDescription": "Version 2.24.1 includes premium feature activation for AI audio recording and summarization, along with general performance improvements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08186.ipa",
+          "size": 99911684,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "AdVenture Communist",
       "bundleIdentifier": "com.kongregate.mobile.adventurecommunist",
       "developerName": "Hyper Hippo Publishing Ltd.",
@@ -31704,38 +31736,6 @@
           "localizedDescription": "Premium features unlocked. Includes iOS 27 optimization, new themes, and bug fixes.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01227.ipa",
           "size": 59097801,
-          "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Fonts Air - Custom Keyboard",
-      "bundleIdentifier": "co.airapps.fontbot",
-      "developerName": "Air Apps Systems",
-      "subtitle": "Unlocked Pro fonts keyboard with all premium features",
-      "localizedDescription": "Fonts Air is a custom fonts keyboard that lets you create eye-catching texts, captions, and comments for all popular social media and messaging apps like iMessage, Instagram, TikTok, Snapchat, and more. This enhanced build unlocks all premium features so you can use every font style and customization option without limitations.\n\nWith the Pro features fully unlocked, you get unlimited use of all fonts, 100% ad-free experience, and access to every feature without needing a subscription. The keyboard integrates seamlessly with your favorite apps, allowing you to stand out with unique and creative text styles.\n\nThis version also includes the latest iOS 27 optimizations, new theme color options for personalizing the app interface, and bug fixes for a smoother and more stable experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01229.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01228.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01231.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01230.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01233.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01232.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2026.11.7",
-      "versionDate": "2026-12-14T07:45:23.552+00:00",
-      "versionDescription": "Unlocked all premium features and removed ads. Includes iOS 27 optimizations, new theme colors, and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01234.ipa",
-      "size": 54698564,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "2026.11.7",
-          "date": "2026-12-14T07:45:23.552+00:00",
-          "localizedDescription": "Unlocked all premium features and removed ads. Includes iOS 27 optimizations, new theme colors, and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01234.ipa",
-          "size": 54698564,
           "minOSVersion": "16.6"
         }
       ]
