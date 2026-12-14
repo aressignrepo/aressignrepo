@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Geography Master: Atlas",
+      "bundleIdentifier": "com.masterapps.geographyMaster",
+      "developerName": "Carlo Terracciano",
+      "subtitle": "Unlocked geography study app with full premium features",
+      "localizedDescription": "Geography Master is the complete study app to review geography and ace your tests, from middle school to high school. This enhanced build unlocks all premium features, giving you full access to the entire syllabus with theory, quizzes, flashcards, and mind maps for every topic.\n\nExplore the atlas of 195 countries with complete profiles including flag, capital, population, area, density, continent, currency, languages, and fun facts. Use the interactive illustrated world map to tap a continent and discover all its countries. All premium content and tools are unlocked for unrestricted studying.\n\nStudy actively with concise theory, self-assessment quizzes, flashcards for quick review, and mind maps to lock in concepts. The app covers tools of geography, orientation, coordinates, maps, scale, and more, ensuring you are fully prepared for any test.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00514.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00515.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00519.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00516.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00517.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00518.jpg"
+      ],
+      "category": "Education",
+      "version": "1.4.1",
+      "versionDate": "2026-12-14T07:38:19.581+00:00",
+      "versionDescription": "Unlocked all premium features for full access to the complete geography study content.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00520.ipa",
+      "size": 43425777,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-14T07:38:19.581+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to the complete geography study content.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00520.ipa",
+          "size": 43425777,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "Liso: Password Manager & Vault",
       "bundleIdentifier": "com.liso.app",
       "developerName": "Oliver Martinez",
