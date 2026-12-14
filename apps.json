@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Nuts Screw",
+      "bundleIdentifier": "ItsScrewedNuta",
+      "developerName": "Nuts Screw",
+      "subtitle": "Ad-free movies and series streaming with simple setup",
+      "localizedDescription": "Nuts Screw is a streaming app for watching movies and TV series. This build removes ads so you can browse and watch without interruptions.\n\nTo get started, open the app and tap Play, then go to Settings and tap the Sound button to enable playback. The interface stays simple and focused on getting you to your content quickly.\n\nEnjoy ad-free movie and series streaming with a straightforward setup flow designed for smooth viewing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09029.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "2.0.0",
+      "versionDate": "2026-12-14T22:14:52.981+00:00",
+      "versionDescription": "Version 2.0.0 delivers an ad-free streaming experience for movies and series, with a quick setup using Play followed by the Sound button in Settings.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09030.ipa",
+      "size": 36759580,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-14T22:14:52.981+00:00",
+          "localizedDescription": "Version 2.0.0 delivers an ad-free streaming experience for movies and series, with a quick setup using Play followed by the Sound button in Settings.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09030.ipa",
+          "size": 36759580,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "HiTV - Films & Series",
       "bundleIdentifier": "com.funniesmedia.cqfn",
       "developerName": "Funnies Media",
@@ -31334,38 +31360,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02338.ipa",
           "size": 94067028,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Translator GO: AI Translate",
-      "bundleIdentifier": "mobile.app.tools.translator",
-      "developerName": "MATdev",
-      "subtitle": "AI translator with unlocked premium features for text, photo & voice",
-      "localizedDescription": "Translator GO is an AI-powered translation app that helps you communicate in over 110 languages. This enhanced build unlocks premium features, giving you full access to advanced translation tools without restrictions. If features do not activate automatically, simply tap Restore Purchases to enable them.\n\nTranslate text, photos, voice, and conversations in real time. The unlocked version includes AI translation with natural-sounding results, offline mode for use without internet, and the ability to adjust tone or generate alternative translations. Break language barriers whether you're traveling, studying, working, or chatting with someone in another language.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02363.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02359.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02364.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02360.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02361.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02362.jpg"
-      ],
-      "category": "Productivity",
-      "version": "5.8.7",
-      "versionDate": "2026-12-14T07:55:55.929+00:00",
-      "versionDescription": "Unlocked premium features for full access to AI translation tools. If features do not activate automatically, tap Restore Purchases.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02366.ipa",
-      "size": 83120405,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "5.8.7",
-          "date": "2026-12-14T07:55:55.929+00:00",
-          "localizedDescription": "Unlocked premium features for full access to AI translation tools. If features do not activate automatically, tap Restore Purchases.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02366.ipa",
-          "size": 83120405,
-          "minOSVersion": "15.5"
         }
       ]
     }
