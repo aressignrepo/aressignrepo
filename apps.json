@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MacroFactor Workouts: Tracker",
+      "bundleIdentifier": "com.sbs.train",
+      "developerName": "Stronger By Science Technologies LLC",
+      "subtitle": "Unlocked strength-training tracker with adaptive plans",
+      "localizedDescription": "MacroFactor Workouts is a strength-training workout tracker and planner that helps you build routines, record your lifts, and make progress with a plan that adapts as you train. This enhanced build unlocks all premium features, giving you full access to adaptive workout plans, advanced program generation, and the complete exercise library without restrictions.\n\nWith the unlocked features, you can create personalized strength-training routines based on your goals, fitness level, and available equipment. Your plan adjusts as you make progress, and you can customize workout duration, training density, and exercise preferences between machines and free weights.\n\nTrack your workouts with detailed logging of exercises, weights, and reps. Review your workout history, personal records, training volume, and progress charts. Explore hundreds of strength-training exercises with tips, cues, and technique videos, including over 500 new exercise videos added to the library.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03679.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03677.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03681.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03682.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03678.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03680.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.5.1",
+      "versionDate": "2026-12-14T08:09:08.926+00:00",
+      "versionDescription": "Unlocked all premium features. Includes over 500 new exercise videos, customizable workout duration, training density options, and advanced program generation preferences.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03695.ipa",
+      "size": 258918615,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-14T08:09:08.926+00:00",
+          "localizedDescription": "Unlocked all premium features. Includes over 500 new exercise videos, customizable workout duration, training density options, and advanced program generation preferences.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03695.ipa",
+          "size": 258918615,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Workout for Women: Fit at Home",
       "bundleIdentifier": "com.abishkking.womenworkout",
       "developerName": "Leap Health",
