@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Carly — OBD2 car scanner",
+      "bundleIdentifier": "com.iViNi.BMWhatLite2",
+      "developerName": "Carly Solutions GmbH Co KG",
+      "subtitle": "Unlocked OBD2 diagnostics, live data & repair guides",
+      "localizedDescription": "Carly is the most versatile OBD2 solution, offering diagnostics, engine live data, and guides for car repair and maintenance. This enhanced build unlocks premium features, giving you full access to advanced diagnostics, coding, and maintenance tools without subscription restrictions.\n\nWith all premium features unlocked, you can perform in-depth vehicle diagnostics, view real-time engine data, run emission checks, and access detailed repair and maintenance guides. The app supports Audi, BMW, Ford, Lexus, Mercedes, Mini, Opel, Porsche, Renault, Seat, Skoda, Toyota, VW, and almost all other car brands with an OBD2 port.\n\nTake control of your car's health with comprehensive OBD2 scanning, live data monitoring, and step-by-step repair instructions—all unlocked in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02008.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02009.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02011.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02010.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02007.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02012.jpg"
+      ],
+      "category": "Productivity",
+      "version": "41.26.120118",
+      "versionDate": "2026-12-14T07:55:40.878+00:00",
+      "versionDescription": "Unlocked premium features and removed subscription restrictions. Includes improved diagnostics for VW, Audi, Seat and Skoda models between 2015 and 2022.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02013.ipa",
+      "size": 369317368,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "41.26.120118",
+          "date": "2026-12-14T07:55:40.878+00:00",
+          "localizedDescription": "Unlocked premium features and removed subscription restrictions. Includes improved diagnostics for VW, Audi, Seat and Skoda models between 2015 and 2022.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02013.ipa",
+          "size": 369317368,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Currency Rates: FX Converter",
+      "bundleIdentifier": "br.com.currencyconvert",
+      "developerName": "Jonata Oliveira",
+      "subtitle": "Unlocked premium currency converter with offline rates",
+      "localizedDescription": "Currency Rates: FX Converter is a fast, clean currency converter that works even without internet. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nType an amount once and see it in every currency you follow. Check today's exchange rate, how it changed since yesterday, and where it has been over the last year. Rates are saved on your phone, so the converter keeps working on a plane, abroad without roaming, or anywhere the signal drops.\n\nWith premium unlocked, you can enjoy about 300 currencies including crypto and precious metals, detailed charts for 7 days to 1 year, offline access to previously viewed charts, home screen and lock screen widgets, and daily or weekly rate alerts.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02402.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02401.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02399.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02404.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02403.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02400.jpg"
+      ],
+      "category": "Finance",
+      "version": "2.0.0",
+      "versionDate": "2026-12-14T07:55:39.971+00:00",
+      "versionDescription": "Unlocked all premium features for full access to offline rates, charts, widgets, and alerts.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02405.ipa",
+      "size": 14739733,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-14T07:55:39.971+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to offline rates, charts, widgets, and alerts.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02405.ipa",
+          "size": 14739733,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Parallel Space ‒ Dual Accounts",
       "bundleIdentifier": "com.mindateq.parallelspace",
       "developerName": "AppLiks Sp. z O.O.",
