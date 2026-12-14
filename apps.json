@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PolyFootball",
+      "bundleIdentifier": "com.Miceli.Poly",
+      "developerName": "Kyle Miceli",
+      "subtitle": "Arcade football with no injuries, no fumbles & unlimited tickets",
+      "localizedDescription": "PolyFootball is a fast-paced arcade football game where you build a career, call plays, and chase a championship. This enhanced build adds a set of gameplay tweaks that make every match smoother and more rewarding.\n\nIn this version, injuries are completely disabled, so no player gets hurt in real or simulated games. The ball never slips loose on contact, eliminating fumbles during plays. You also get an unlimited supply of premium tickets, giving you full access to premium rewards without spending anything.\n\nEnjoy the core arcade action with drag-to-throw passing, swipe controls, career mode, and online ranked play, now with these quality-of-life modifications baked in.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05695.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05696.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05697.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05698.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05700.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05699.jpg"
+      ],
+      "category": "Games",
+      "version": "4.9.1",
+      "versionDate": "2026-12-14T08:50:04.496+00:00",
+      "versionDescription": "Updated to version 4.9.1 with no injuries, no fumbles, and unlimited premium tickets included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05701.ipa",
+      "size": 212665051,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.9.1",
+          "date": "2026-12-14T08:50:04.496+00:00",
+          "localizedDescription": "Updated to version 4.9.1 with no injuries, no fumbles, and unlimited premium tickets included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05701.ipa",
+          "size": 212665051,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Block Blast!",
       "bundleIdentifier": "com.blockpuzzle.us.ios",
       "developerName": "Hungry Studio",
