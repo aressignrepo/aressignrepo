@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "IPTV Streamer Pro",
+      "bundleIdentifier": "com.iptvstreamer.ios",
+      "developerName": "HOLD-APPS - FZCO",
+      "subtitle": "Unlocked IPTV player for live TV, movies, and series",
+      "localizedDescription": "IPTV Streamer Pro is a powerful IPTV player that lets you watch live TV channels, movies, and TV shows through your own IPTV subscriptions. This enhanced build comes with all premium features unlocked, giving you full access to the app's advanced capabilities without any restrictions.\n\nTo activate the unlocked features, simply tap Restore Purchases, close the app completely, and reopen it. Once activated, you can import multiple IPTV playlists, create custom channel lists, and enjoy an integrated electronic program guide. The app supports seamless playback across iPhone, iPad, and Mac, with iCloud syncing to keep your playlists and settings consistent across devices. Additional features include AirPlay and Chromecast casting, CarPlay support, and a customizable interface designed for easy navigation.\n\nWhether you're watching sports broadcasts, movies, or series, IPTV Streamer Pro delivers a smooth and convenient viewing experience with all premium functionality available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08372.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08371.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08368.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08367.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08369.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08370.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "4.0.7",
+      "versionDate": "2026-12-14T19:00:16.072+00:00",
+      "versionDescription": "Version 4.0.7 includes all premium features unlocked. Activate by tapping Restore Purchases, then restart the app. Also adds CarPlay support and improved AirPlay and Chromecast casting.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08373.ipa",
+      "size": 63096333,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "4.0.7",
+          "date": "2026-12-14T19:00:16.072+00:00",
+          "localizedDescription": "Version 4.0.7 includes all premium features unlocked. Activate by tapping Restore Purchases, then restart the app. Also adds CarPlay support and improved AirPlay and Chromecast casting.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08373.ipa",
+          "size": 63096333,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Forja",
       "bundleIdentifier": "ma.snrt.forja.ios.app",
       "developerName": "SOCIETE NATIONALE DE RADIODIFFUSION ET DE TELEVISION",
@@ -31709,38 +31741,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01463.ipa",
           "size": 21786241,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Wordpad+: Word Documents & PDF",
-      "bundleIdentifier": "com.kairoos.freeword",
-      "developerName": "Kairoos Solutions SL",
-      "subtitle": "Unlocked premium document editor for DOCX, PDF, notes & more",
-      "localizedDescription": "Wordpad+ is a Microsoft Word-compatible DOCX and PDF editor that helps you write, edit, read, highlight, and manage documents for school, college, work, and everyday life. This enhanced build unlocks premium features so you can create and edit documents without restrictions.\n\nWith the premium features unlocked, you can fully utilize the powerful document editor to create and edit Microsoft Word-compatible DOCX documents, edit RTF, plain-text, and Markdown files, format text with tables, lists, fonts, styles, and colors, and use templates to create professional documents. You can also manage PDFs, take notes, and organize your thoughts seamlessly.\n\nWhether you're a student, educator, writer, medical professional, journalist, scholar, or business professional, Wordpad+ gives you the tools to create and edit notes, annotations, memos, signed PDFs, papers, highlighted PDF textbooks, and more—all with premium capabilities unlocked.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01194.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01193.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01195.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01198.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01196.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01197.jpg"
-      ],
-      "category": "Productivity",
-      "version": "2.1.10",
-      "versionDate": "2026-12-14T07:47:05.783+00:00",
-      "versionDescription": "Premium features unlocked in this build. Fully optimized for the latest iOS and includes major UI/UX improvements and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01199.ipa",
-      "size": 288890341,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "2.1.10",
-          "date": "2026-12-14T07:47:05.783+00:00",
-          "localizedDescription": "Premium features unlocked in this build. Fully optimized for the latest iOS and includes major UI/UX improvements and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01199.ipa",
-          "size": 288890341,
-          "minOSVersion": "26.0"
         }
       ]
     }
