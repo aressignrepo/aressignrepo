@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Learn Japanese - HeyJapan",
+      "bundleIdentifier": "com.eup.heyjapan",
+      "developerName": "Linh Nguyen",
+      "subtitle": "Unlocked premium features for ad-free Japanese learning",
+      "localizedDescription": "Learn Japanese - HeyJapan is a beginner-friendly app that helps you master Hiragana, Katakana, Kanji, and essential vocabulary through bite-sized daily lessons. This enhanced build unlocks premium features, giving you full access to all learning content without restrictions.\n\nWith the premium features unlocked, you can enjoy an ad-free experience and access all lessons, practice exercises, and review tools. Simply tap on a purchase option and cancel to activate the unlocked content, as noted in the source. This makes it easier to stay consistent and build a daily learning habit.\n\nThe app includes in-depth alphabet guides, vocabulary notebooks, and interactive practice for speaking, writing, and quizzes. Whether you're learning for anime, travel, or personal growth, this version removes barriers so you can focus entirely on your Japanese studies.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02181.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02180.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02182.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02184.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02183.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02185.jpg"
+      ],
+      "category": "Education",
+      "version": "2.6.0",
+      "versionDate": "2026-12-14T07:54:40.348+00:00",
+      "versionDescription": "Unlocked premium features for full access to all lessons and tools. Enjoy an ad-free experience and enhanced learning.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02186.ipa",
+      "size": 147660527,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2026-12-14T07:54:40.348+00:00",
+          "localizedDescription": "Unlocked premium features for full access to all lessons and tools. Enjoy an ad-free experience and enhanced learning.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02186.ipa",
+          "size": 147660527,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Flo Cycle & Period Tracker",
+      "bundleIdentifier": "org.iggymedia.periodtracker",
+      "developerName": "FLO HEALTH UK LIMITED",
+      "subtitle": "Unlocked premium period, ovulation & pregnancy tracker",
+      "localizedDescription": "Flo is a science-backed cycle, ovulation, pregnancy, and period tracker used by millions worldwide. This enhanced build unlocks premium features so you can access advanced insights, personalized reports, and exclusive content without a subscription.\n\nWith the premium features unlocked, you can track over 70 symptoms and moods, receive personalized cycle insights, download and share cycle reports with your doctor, and explore pregnancy and perimenopause tracking. The app supports irregular periods and provides detailed predictions for ovulation and fertile windows.\n\nThis version includes all the core tracking tools plus the unlocked premium experience, giving you full access to Flo's comprehensive health features in one convenient package.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02055.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02056.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02057.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02059.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02058.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02060.jpg"
+      ],
+      "category": "Utilities",
+      "version": "10.12.0",
+      "versionDate": "2026-12-14T07:54:39.595+00:00",
+      "versionDescription": "Premium features unlocked in this build. Includes technical improvements for better performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02062.ipa",
+      "size": 229516677,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "10.12.0",
+          "date": "2026-12-14T07:54:39.595+00:00",
+          "localizedDescription": "Premium features unlocked in this build. Includes technical improvements for better performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02062.ipa",
+          "size": 229516677,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Call Recorder iCall",
       "bundleIdentifier": "com.appitate.callrecorder",
       "developerName": "AppInnovations",
