@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Revolver Rush",
+      "bundleIdentifier": "revolver.rush",
+      "developerName": "Rollic Games",
+      "subtitle": "Action runner with free in-app purchases unlocked",
+      "localizedDescription": "Revolver Rush is a fast-paced action runner where you shoot obstacles, blast through gates, and dodge threats while sprinting through chaotic levels. This enhanced build includes a free store tweak, letting you make in-app purchases without being charged.\n\nUse the free store to grab ammo packs, weapon upgrades, and other boosts at no cost. Simply complete a purchase and cancel the payment prompt to receive the items instantly. All the core gameplay remains intact: tap to shoot, collect ammo, upgrade your revolver, and race to the finish line with sharp reflexes and precision.\n\nWhether you are dodging enemy traps or breaking down locked doors, every run tests your timing and accuracy. With the free purchase tweak, you can upgrade your firepower faster and enjoy the game without spending real money.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06721.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06722.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06724.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06719.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06720.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06723.jpg"
+      ],
+      "category": "Games",
+      "version": "5.13.8",
+      "versionDate": "2026-12-14T09:08:51.737+00:00",
+      "versionDescription": "Version 5.13.8 includes the free store tweak, allowing you to obtain in-app purchases without being charged. Gameplay remains unchanged with smooth performance and responsive controls.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06731.ipa",
+      "size": 171509977,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.13.8",
+          "date": "2026-12-14T09:08:51.737+00:00",
+          "localizedDescription": "Version 5.13.8 includes the free store tweak, allowing you to obtain in-app purchases without being charged. Gameplay remains unchanged with smooth performance and responsive controls.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06731.ipa",
+          "size": 171509977,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Hoop Land",
       "bundleIdentifier": "com.koalitygame.hoopland",
       "developerName": "Koality Game LLC",
