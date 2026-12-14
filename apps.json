@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Coffee & Beyond",
+      "bundleIdentifier": "com.hadi.CoffeeAndBeyond",
+      "developerName": "App-Tech",
+      "subtitle": "Coffee fortune-telling with unlimited coins via mod menu",
+      "localizedDescription": "Coffee & Beyond is a social coffee fortune-telling app where you can share your cup and get readings from others. This enhanced build includes a mod menu that lets you purchase unlimited coins for free, unlocking premium features and instant readings without any cost.\n\nWith the mod menu activated, you can get unlimited coins to use for automatic coffee fortune telling, sharing cups, viewing other users' cups, and accessing social media features. Enjoy the full experience without limitations.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00145.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00146.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00147.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00148.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00149.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00150.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "3.0.30",
+      "versionDate": "2026-12-14T06:47:14.786+00:00",
+      "versionDescription": "Includes mod menu for unlimited coins. Base version 3.0.30 with live video reading and premium features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00151.ipa",
+      "size": 52027262,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.0.30",
+          "date": "2026-12-14T06:47:14.786+00:00",
+          "localizedDescription": "Includes mod menu for unlimited coins. Base version 3.0.30 with live video reading and premium features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00151.ipa",
+          "size": 52027262,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Tachimanga",
       "bundleIdentifier": "com.mangacrush.ios",
       "developerName": "Tekbrio LLC",
