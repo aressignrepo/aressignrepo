@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "FF IV: THE AFTER YEARS+",
+      "bundleIdentifier": "com.square-enix.FF4AYArcade",
+      "developerName": "SQUARE ENIX",
+      "subtitle": "Full 3D remake of the epic FF IV sequel",
+      "localizedDescription": "FINAL FANTASY IV: THE AFTER YEARS+ brings the complete 3D remake of the beloved sequel to your device. Set years after the events of FINAL FANTASY IV, this epic tale follows Ceodore, son of Cecil and Rosa, alongside returning classic heroes and new characters. This build delivers the full game experience with no additional modifications, preserving the original adventure as intended by the developers.\n\nDive into ten playable tales that unfold across the world. Begin with Ceodore's Tale, then unlock the stories of six additional characters playable in any order, before concluding with Kain's Tale, The Lunarian's Tale, and The Crystals. Experience the iconic Active Time Battle system with non-stop action, and adapt your strategy as the moon's phases influence combat and abilities.\n\nEnjoy the enhanced 3D visuals, refined controls, and the complete narrative of this classic RPG. Whether you're a longtime fan or new to the series, this edition offers the full journey in one package.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04705.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04706.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04708.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04709.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04710.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04707.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.8",
+      "versionDate": "2026-12-14T08:21:02.183+00:00",
+      "versionDescription": "Now supports analog stick for improved control.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04711.ipa",
+      "size": 487900440,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-12-14T08:21:02.183+00:00",
+          "localizedDescription": "Now supports analog stick for improved control.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04711.ipa",
+          "size": 487900440,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Tiny Wings+",
       "bundleIdentifier": "com.andreasilliger.tinywingsarcade",
       "developerName": "Andreas Illiger",
