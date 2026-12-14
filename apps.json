@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "ES File Explorer",
+      "bundleIdentifier": "com.doglobal.ESFileExplorer",
+      "developerName": "Beijing Xiaoxiong Bowang Technology Co., Ltd.",
+      "subtitle": "Unlocked premium file manager with all features enabled",
+      "localizedDescription": "ES File Explorer is a powerful local and network file management tool that helps you manage files easily. This enhanced build unlocks all premium features, giving you full access to every capability without restrictions.\n\nWith this unlocked version, you can create new directories, rename, move, and delete files, and sort them by name, date, or size. The iPad version supports split screen, picture-in-picture, and drag-and-drop between apps. Transfer files via WiFi between mobile and computer, or use face-to-face fast transfer between phones. Compress and decompress ZIP, RAR, and 7Z files, including support for Chinese passwords. The built-in audio and video player offers double-speed playback (0.5–2.0), background playback, and small window playback.\n\nAll premium features are now available without any additional purchases or ads.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02208.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02211.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02212.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02209.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02213.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02210.jpg"
+      ],
+      "category": "Productivity",
+      "version": "2.9.4",
+      "versionDate": "2026-12-14T07:54:21.12+00:00",
+      "versionDescription": "Unlocked all premium features for full access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02214.ipa",
+      "size": 133375425,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.9.4",
+          "date": "2026-12-14T07:54:21.12+00:00",
+          "localizedDescription": "Unlocked all premium features for full access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02214.ipa",
+          "size": 133375425,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Themelia: Theme & Widget",
       "bundleIdentifier": "com.widgetopia.themes.wallpapers.icons",
       "developerName": "WOOHOO LIMITED",
