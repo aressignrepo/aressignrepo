@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Going Balls",
+      "bundleIdentifier": "com.pronetis.ironballride2",
+      "developerName": "SUPERSONIC STUDIOS LTD",
+      "subtitle": "Roll, balance, and race with unlimited coins and a mod menu",
+      "localizedDescription": "Going Balls is a fast-paced arcade runner where you swipe to steer a rolling ball along narrow sky-high tracks, dodge obstacles, and race to the finish line. This enhanced build adds a coin boost so you can grow your in-game resources right away, plus a developer menu with ten extra options for deeper control over your run.\n\nThe mod menu opens up advanced customization and tuning choices that go beyond the standard game, letting you adjust how you play and experiment with the physics challenge on your own terms. Combined with the added coins, you can unlock new balls and environments faster while enjoying the same addictive balance-based gameplay.\n\nWhether you are chasing high scores or just want a more flexible way to play, this version keeps the core one-swipe controls intact while giving you extra resources and menu tools to tailor the experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06742.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06738.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06744.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06743.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06737.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06740.jpg"
+      ],
+      "category": "Games",
+      "version": "1.4.44",
+      "versionDate": "2026-12-14T09:09:35.122+00:00",
+      "versionDescription": "Version 1.4.44 includes a coin resource boost and a developer menu with ten additional customization options for enhanced play.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06745.ipa",
+      "size": 228178138,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.4.44",
+          "date": "2026-12-14T09:09:35.122+00:00",
+          "localizedDescription": "Version 1.4.44 includes a coin resource boost and a developer menu with ten additional customization options for enhanced play.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06745.ipa",
+          "size": 228178138,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Train Games: Trains Building 2",
       "bundleIdentifier": "com.gokids.trains",
       "developerName": "GoKids!",
