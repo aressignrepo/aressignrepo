@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "The Battle Cats",
+      "bundleIdentifier": "jp.co.ponos.battlecatsen",
+      "developerName": "ponos corporation",
+      "subtitle": "Unlimited money, one-hit kill, and iGameGod included",
+      "localizedDescription": "The Battle Cats is a quirky tower defense game where you command an army of bizarre cats to battle across time and space. This enhanced version includes powerful modifications: unlimited money, one-hit kill against enemies, and the iGameGod menu for additional customization.\n\nWith unlimited money, you can deploy cats without worrying about cost, and one-hit kill lets you defeat any enemy with a single hit. The iGameGod menu provides further options to tailor your experience. Enjoy the game with these tweaks for a more relaxed and fun playthrough.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07885.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07884.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07887.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07886.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07883.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07882.jpg"
+      ],
+      "category": "Games",
+      "version": "16.0.0",
+      "versionDate": "2026-12-14T09:30:52.624+00:00",
+      "versionDescription": "Version 16.0.0 includes unlimited money, one-hit kill, and iGameGod integration.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07894.ipa",
+      "size": 151719599,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "16.0.0",
+          "date": "2026-12-14T09:30:52.624+00:00",
+          "localizedDescription": "Version 16.0.0 includes unlimited money, one-hit kill, and iGameGod integration.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07894.ipa",
+          "size": 151719599,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Raising Noa",
       "bundleIdentifier": "com.linkzinc.elinoagame",
       "developerName": "LinkZ inc.",
@@ -31702,38 +31734,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00805.ipa",
           "size": 499832190,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Hiking and Skiing - PeakVisor",
-      "bundleIdentifier": "ru.routes.peakvisor",
-      "developerName": "Routes Software SRL",
-      "subtitle": "Unlocked premium mountain navigation, 3D maps & GPS",
-      "localizedDescription": "PeakVisor turns your iPhone into a powerful mountain navigation tool, combining peak identification, 3D maps, trails, and outdoor GPS tracking. This enhanced build unlocks premium features so you can explore the backcountry with full access to advanced tools without restrictions.\n\nEnjoy unlocked premium capabilities including detailed 3D terrain maps, augmented reality peak labels, offline maps, and comprehensive trail data. The app supports hiking, skiing, climbing, and mountain biking, giving you a complete outdoor companion.\n\nWith all premium features opened, you can plan routes, track your position in real time, and identify surrounding peaks with confidence, making every mountain adventure safer and more immersive.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00906.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00904.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00909.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00905.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00907.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00908.jpg"
-      ],
-      "category": "Utilities",
-      "version": "5.130",
-      "versionDate": "2026-12-14T07:42:56.906+00:00",
-      "versionDescription": "Premium features unlocked in this build. Includes snow observations, avalanche terrain on 3D maps, and translated reports.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00910.ipa",
-      "size": 158097680,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "5.130",
-          "date": "2026-12-14T07:42:56.906+00:00",
-          "localizedDescription": "Premium features unlocked in this build. Includes snow observations, avalanche terrain on 3D maps, and translated reports.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00910.ipa",
-          "size": 158097680,
-          "minOSVersion": "16.0"
         }
       ]
     }
