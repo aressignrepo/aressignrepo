@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "TOA IPTV",
+      "bundleIdentifier": "sa.toa.iptv",
+      "developerName": "TOA",
+      "subtitle": "IPVT subscription player for live TV and media",
+      "localizedDescription": "TOA IPTV is a dedicated player for IPVT subscriptions, letting you stream live TV channels, movies, and series directly on your device. This build provides a clean, focused experience for managing and watching your IPVT content without unnecessary extras.\n\nThe app supports standard IPVT playlist formats and offers a straightforward interface for browsing channels and media. It is designed to work with your existing subscription credentials, giving you quick access to your content on iOS 16 and later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01945.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "0.1.0",
+      "versionDate": "2026-12-14T07:52:06.316+00:00",
+      "versionDescription": "Initial release of TOA IPTV, a player for IPVT subscriptions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01946.ipa",
+      "size": 48166922,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-14T07:52:06.316+00:00",
+          "localizedDescription": "Initial release of TOA IPTV, a player for IPVT subscriptions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01946.ipa",
+          "size": 48166922,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Glass Wallpapers 4K: Depth 27",
       "bundleIdentifier": "com.contactposter.wallpaper.app",
       "developerName": "Nishan Singh",
