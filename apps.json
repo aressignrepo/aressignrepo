@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Bleach: Brave Souls Anime Game",
+      "bundleIdentifier": "com.klab.bleach",
+      "developerName": "KLab Inc.",
+      "subtitle": "Enhanced Bleach action RPG with damage, defense & God Mode",
+      "localizedDescription": "Bleach: Brave Souls brings the BLEACH universe to life with 3D action RPG battles, iconic characters, and special moves. This enhanced build adds powerful gameplay tweaks that give you a major advantage in every fight.\n\nWith the included mod menu, you can boost your damage multiplier to deal massive damage, increase your defense multiplier to withstand enemy attacks, and activate God Mode to become invulnerable in battle. These tweaks let you clear difficult stages, events, and raids with ease.\n\nEnjoy the full BLEACH experience with all your favorite characters, now with enhanced combat capabilities that make the game more fun and accessible.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08535.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08533.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08534.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08530.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08531.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08532.jpg"
+      ],
+      "category": "Games",
+      "version": "18.3.0",
+      "versionDate": "2026-12-14T19:38:02.423+00:00",
+      "versionDescription": "This enhanced build includes damage multiplier, defence multiplier, and God Mode tweaks for Bleach: Brave Souls.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08536.ipa",
+      "size": 160496298,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "18.3.0",
+          "date": "2026-12-14T19:38:02.423+00:00",
+          "localizedDescription": "This enhanced build includes damage multiplier, defence multiplier, and God Mode tweaks for Bleach: Brave Souls.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08536.ipa",
+          "size": 160496298,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Township - KamoHacks",
       "bundleIdentifier": "com.playrix.township-ios",
       "developerName": "Playrix",
@@ -31687,38 +31719,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01651.ipa",
           "size": 53127946,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "ArcEmu - Retro Game Emulator",
-      "bundleIdentifier": "com.rdamato.arcadiaemu",
-      "developerName": "Raffaele D'Amato",
-      "subtitle": "Retro game emulator with all consoles unlocked",
-      "localizedDescription": "ArcEmu turns your Apple Watch, iPhone, iPad, or Apple TV into a retro game console. This enhanced build unlocks all in-app purchase consoles, giving you full access to Nintendo 3DS, Nintendo DS, Game Boy Advance, SNES, Sega Mega Drive/Genesis, Master System, Game Gear, SG-1000, Atari 2600, and more without additional payments.\n\nPlay classic games on the go, on your wrist, or on the big screen. Enjoy faster emulation, improved audio, and stable multiplayer with Game Link Cable and Netplay. Sign in to Game Center to play with friends locally or online.\n\nAll ROMs are organized in a single All ROMs page, and you can save your progress with three save state slots per game.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01626.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01628.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01627.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01630.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01629.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01631.jpg"
-      ],
-      "category": "Games",
-      "version": "4.0.1",
-      "versionDate": "2026-12-14T07:48:45.386+00:00",
-      "versionDescription": "Unlocked all in-app purchase consoles. Includes Nintendo 3DS and DS support, faster emulation, improved audio, and stable multiplayer connections.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01632.ipa",
-      "size": 17424379,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "4.0.1",
-          "date": "2026-12-14T07:48:45.386+00:00",
-          "localizedDescription": "Unlocked all in-app purchase consoles. Includes Nintendo 3DS and DS support, faster emulation, improved audio, and stable multiplayer connections.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01632.ipa",
-          "size": 17424379,
-          "minOSVersion": "16.0"
         }
       ]
     }
