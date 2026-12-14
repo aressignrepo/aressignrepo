@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Sega Football",
+      "bundleIdentifier": "com.segafootball.app",
+      "developerName": "Sega Football",
+      "subtitle": "Watch live football matches ad-free",
+      "localizedDescription": "Sega Football is a sports streaming app for watching live football matches. This enhanced build removes advertisements so you can enjoy matches without interruptions.\n\nAd blocking is built directly into the app through injected ad-blocking libraries, delivering a cleaner, faster viewing experience with no banner or pop-up ads. All core match-watching functionality remains intact, with the added benefit of an ad-free interface throughout the app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08641.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.0.5",
+      "versionDate": "2026-12-14T20:16:17.171+00:00",
+      "versionDescription": "Version 1.0.5 includes built-in ad blocking for an ad-free match viewing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08642.ipa",
+      "size": 19535177,
+      "minOSVersion": "12.0",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-14T20:16:17.171+00:00",
+          "localizedDescription": "Version 1.0.5 includes built-in ad blocking for an ad-free match viewing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08642.ipa",
+          "size": 19535177,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
       "name": "Oslive Journey",
       "bundleIdentifier": "com.beuto.jogging",
       "developerName": "Oslive",
@@ -31595,38 +31621,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01806.ipa",
           "size": 48323193,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Alarm Clock: Music & Math",
-      "bundleIdentifier": "com.alarmclockcompany.alarmclock4free",
-      "developerName": "Impala Studios",
-      "subtitle": "Unlimited alarms, music sounds, snooze & premium features unlocked",
-      "localizedDescription": "Wake up your way, every day with Alarm Clock: Music & Math. This enhanced build unlocks premium features so you can set unlimited alarms, choose your favorite music or alarm sounds, and customize snooze preferences without restrictions.\n\nEnjoy an ad-free experience with all themes and premium customer support included. Customize your Nightstand display colors, use the Sleep Timer to fall asleep to your favorite playlist, and take advantage of big snooze buttons, local weather information, instant flashlight, and full watchOS support.\n\nWake up for real with Missions: shake your phone, solve a quick sum, or type a sentence to stop your alarm. By the time it's quiet, you're awake. Add a mission to any alarm for a more effective morning routine.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01674.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01677.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01679.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01678.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01676.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01675.jpg"
-      ],
-      "category": "Utilities",
-      "version": "7.0.4",
-      "versionDate": "2026-12-14T07:50:11.959+00:00",
-      "versionDescription": "Unlocked premium features including ad-free experience, all themes, and premium support. Includes Missions to ensure you wake up: shake your phone, solve a quick sum, or type a sentence to stop your alarm.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01680.ipa",
-      "size": 182130230,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "7.0.4",
-          "date": "2026-12-14T07:50:11.959+00:00",
-          "localizedDescription": "Unlocked premium features including ad-free experience, all themes, and premium support. Includes Missions to ensure you wake up: shake your phone, solve a quick sum, or type a sentence to stop your alarm.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01680.ipa",
-          "size": 182130230,
-          "minOSVersion": "18.0"
         }
       ]
     }
