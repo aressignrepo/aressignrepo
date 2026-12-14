@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Spreeder - Speed Reading",
+      "bundleIdentifier": "com.er.ur.NewSpreeder.ios",
+      "developerName": "eReflect",
+      "subtitle": "Unlock premium speed reading courses and exercises",
+      "localizedDescription": "Elevate your reading skills with Spreeder! Unleash the power of speed reading and absorb knowledge faster than ever. This enhanced build unlocks all premium features, giving you full access to guided reading courses, advanced exercises, and the complete content library without any subscription limits.\n\nWith premium unlocked, you can enjoy structured courses for all levels, daily speed reading exercises, and a vast library of articles and books. Set personalized reading goals and track your progress as you master the art of reading at lightning speed.\n\nSimply tap restore purchases to activate all premium features instantly. No ads, no restrictions, just pure speed reading mastery.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01451.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01452.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01453.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01455.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01456.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01454.jpg"
+      ],
+      "category": "Education",
+      "version": "2026.12.1",
+      "versionDate": "2026-12-14T07:47:08.435+00:00",
+      "versionDescription": "Premium features unlocked. Tap restore purchases to activate.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01463.ipa",
+      "size": 21786241,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2026.12.1",
+          "date": "2026-12-14T07:47:08.435+00:00",
+          "localizedDescription": "Premium features unlocked. Tap restore purchases to activate.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01463.ipa",
+          "size": 21786241,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Wordpad+: Word Documents & PDF",
       "bundleIdentifier": "com.kairoos.freeword",
       "developerName": "Kairoos Solutions SL",
