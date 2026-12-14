@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AirDisk Pro: Photo Transfer",
+      "bundleIdentifier": "com.app2pro.AirDisk",
+      "developerName": "Felix Yew",
+      "subtitle": "Wireless file transfer & manager, Pro unlocked",
+      "localizedDescription": "AirDisk Pro turns your iPhone or iPad into a powerful wireless flash drive, letting you transfer and manage files between your computer and iOS device using just a web browser—no cables or complex setup required. This enhanced build unlocks the full Pro experience, giving you unrestricted access to all premium features for storing, organizing, and accessing your files on the go.\n\nWith this version, you get fast wireless transfers by simply dragging and dropping files from Mac Finder or Windows Explorer into your web browser. The built-in wireless photo transfer feature lets you back up and organize your photo library directly from the Photos app to your computer. Enjoy an all-in-one file manager that works seamlessly over your local Wi-Fi network, making file sharing effortless and reliable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01584.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01587.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01586.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01588.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01585.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01589.jpg"
+      ],
+      "category": "Productivity",
+      "version": "7.12.11",
+      "versionDate": "2026-12-14T07:48:32.049+00:00",
+      "versionDescription": "This version includes the unlocked Pro features and performance improvements for a smoother, faster, and more reliable file transfer experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01590.ipa",
+      "size": 35553951,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.12.11",
+          "date": "2026-12-14T07:48:32.049+00:00",
+          "localizedDescription": "This version includes the unlocked Pro features and performance improvements for a smoother, faster, and more reliable file transfer experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01590.ipa",
+          "size": 35553951,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Notes Writer: PDF, Quiz, Docs",
       "bundleIdentifier": "com.kairoos.noteswriterfree",
       "developerName": "Kairoos Solutions SL",
