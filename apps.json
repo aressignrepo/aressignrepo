@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "AppSeen - Online Tracker",
+      "bundleIdentifier": "walog.whatstat.whats.apptracker.whatsappear",
+      "developerName": "YILDIRIM KULOGLU",
+      "subtitle": "Monitor family WhatsApp activity with all features unlocked",
+      "localizedDescription": "AppSeen is a family safety and activity tracking app that helps you monitor online status, screen time, and usage patterns. This enhanced build comes with all premium features unlocked, giving you full access to the complete tracking toolkit without any restrictions.\n\nWith the unlocked features, you can receive online and offline notifications, track screen time, view end-of-day reports, and interpret detailed charts. The chat simulator lets you check interactions between two tracked numbers, and dual number tracking is fully available. All monitoring capabilities are enabled so you can keep an eye on your family's WhatsApp activity with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05371.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05372.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05373.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05374.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05376.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05375.jpg"
+      ],
+      "category": "Social",
+      "version": "1.0.6",
+      "versionDate": "2026-12-14T08:33:02.375+00:00",
+      "versionDescription": "Version 1.0.6 includes all features unlocked for unrestricted family monitoring and activity tracking.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05377.ipa",
+      "size": 19509257,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-14T08:33:02.375+00:00",
+          "localizedDescription": "Version 1.0.6 includes all features unlocked for unrestricted family monitoring and activity tracking.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05377.ipa",
+          "size": 19509257,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Instagram Rocket",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Instagram with media saving, HD previews & no ads",
+      "localizedDescription": "Instagram is the social app for sharing photos, videos, and Stories with friends and discovering content from creators you love. This enhanced build integrates the Rocket tweak, adding powerful media-saving and privacy tools directly into the app.\n\nWith Rocket, you can save any photo or video from feed, Stories, or direct messages straight to your Camera Roll. Long-press any image or video to preview it in high resolution before saving. The tweak also hides sponsored and promotional posts, lets you view direct messages without triggering read receipts, and shows a confirmation alert when you double-tap to like a post. You can browse Stories without marking them as seen and download photos and videos from Stories with ease.\n\nAll original Instagram features remain intact, including Reels, Stories, Notes, group chats, and personalized content discovery. This build simply adds convenience and privacy-focused enhancements for a smoother, more control-filled experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05165.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05166.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05170.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05169.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05167.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05168.jpg"
+      ],
+      "category": "Social",
+      "version": "440.0.0",
+      "versionDate": "2026-12-14T08:32:59.766+00:00",
+      "versionDescription": "Updated to Instagram version 440.0.0 with the Rocket tweak integrated, bringing media saving, HD previews, ad hiding, and privacy enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05172.ipa",
+      "size": 319559510,
+      "minOSVersion": "16.3",
+      "versions": [
+        {
+          "version": "440.0.0",
+          "date": "2026-12-14T08:32:59.766+00:00",
+          "localizedDescription": "Updated to Instagram version 440.0.0 with the Rocket tweak integrated, bringing media saving, HD previews, ad hiding, and privacy enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05172.ipa",
+          "size": 319559510,
+          "minOSVersion": "16.3"
+        }
+      ]
+    },
+    {
       "name": "WA Dual Messenger Web Scanner",
       "bundleIdentifier": "com.jbcoder.dualwhatsappweb",
       "developerName": "JBCoder",
