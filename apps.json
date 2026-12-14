@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Travel Town - Merge Adventure",
+      "bundleIdentifier": "io.randomco.travel",
+      "developerName": "Moon Active",
+      "subtitle": "Merge adventure game with frozen energy for endless play",
+      "localizedDescription": "Travel Town is a merge adventure game where you combine objects to create better items while exploring a charming seaside town. This enhanced build includes a freeze energy hack, allowing you to play without waiting for energy refills. Discover over 500 objects, help villagers, and rebuild the town after a storm.\n\nThe freeze energy feature lets you merge and complete missions continuously, removing the usual energy constraints. Enjoy the full game experience with unlimited energy, making it easier to progress through levels, unlock new items, and restore the town to its former beauty.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08677.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08680.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08682.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08681.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08679.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08678.jpg"
+      ],
+      "category": "Games",
+      "version": "2.12.1860",
+      "versionDate": "2026-12-14T20:26:23.059+00:00",
+      "versionDescription": "This version includes the freeze energy hack for unlimited play. Enjoy continuous merging and town building without energy restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08683.ipa",
+      "size": 159728232,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.12.1860",
+          "date": "2026-12-14T20:26:23.059+00:00",
+          "localizedDescription": "This version includes the freeze energy hack for unlimited play. Enjoy continuous merging and town building without energy restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08683.ipa",
+          "size": 159728232,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "DPixelTV",
       "bundleIdentifier": "com.dpixel.DPixelTV",
       "developerName": "DPixel",
@@ -31557,38 +31589,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01736.ipa",
           "size": 305484253,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Stemz: Vocal Remover Audio Pro",
-      "bundleIdentifier": "com.mwm.stems",
-      "developerName": "MWM",
-      "subtitle": "Unlocked pro audio tools: vocal remover, stems, mashups",
-      "localizedDescription": "Stemz is a revolutionary music app that transforms how you interact with audio. This enhanced build unlocks all pro features, giving you full access to powerful tools for editing, remixing, and exploring your favorite tracks. Whether you're a professional musician, a music enthusiast, or someone who loves playing along with songs, Stemz is designed to elevate your audio experience.\n\nWith all pro features unlocked, you can remove vocals for karaoke or sampling, isolate or mute specific instruments like drums, bass, or guitar to create custom backing tracks, and change music speed without affecting pitch. The advanced audio editor lets you cut, merge, and modify tracks with precision, while the Music Lab encourages experimentation with sounds and effects.\n\nAdditionally, you can break down songs into individual stems, create amazing mashups from two songs with just one click, and enjoy a user-friendly interface perfect for musicians, DJs, and music enthusiasts of all levels.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01781.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01779.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01780.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01782.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01784.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01783.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "6.00.09",
-      "versionDate": "2026-12-14T07:51:22.53+00:00",
-      "versionDescription": "This version unlocks all pro features for a complete audio editing experience. Enjoy full access to vocal removal, instrument isolation, stem creation, and mashup tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01791.ipa",
-      "size": 300315789,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "6.00.09",
-          "date": "2026-12-14T07:51:22.53+00:00",
-          "localizedDescription": "This version unlocks all pro features for a complete audio editing experience. Enjoy full access to vocal removal, instrument isolation, stem creation, and mashup tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01791.ipa",
-          "size": 300315789,
-          "minOSVersion": "17.6"
         }
       ]
     }
