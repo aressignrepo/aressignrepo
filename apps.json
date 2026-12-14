@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Mosai DisCover",
+      "bundleIdentifier": "com.qiafang.player",
+      "developerName": "Qiafang",
+      "subtitle": "Ad-free movie streaming with Arabic subtitles",
+      "localizedDescription": "Mosai DisCover is a movie streaming app that lets you watch films with Arabic subtitle support. This enhanced build removes all advertisements for an uninterrupted viewing experience.\n\nEnjoy ad-free playback across the entire app, with Arabic subtitles available for movies. The tweaked version includes ad-blocking for both standard and Unity-based ad networks, ensuring a cleaner, smoother interface while you browse and watch.\n\nWhether you're catching up on the latest releases or exploring classics, Mosai DisCover delivers a distraction-free way to enjoy movies with Arabic subtitles.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08702.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "3.0",
+      "versionDate": "2026-12-14T20:32:18.794+00:00",
+      "versionDescription": "Version 3.0 removes all advertisements and includes ad-blocking for both standard and Unity ad networks, along with Arabic subtitle support for movie playback.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08703.ipa",
+      "size": 25720312,
+      "minOSVersion": "12.4",
+      "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-14T20:32:18.794+00:00",
+          "localizedDescription": "Version 3.0 removes all advertisements and includes ad-blocking for both standard and Unity ad networks, along with Arabic subtitle support for movie playback.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08703.ipa",
+          "size": 25720312,
+          "minOSVersion": "12.4"
+        }
+      ]
+    },
+    {
       "name": "Al Ostora IPTV",
       "bundleIdentifier": "com.ostora.pro",
       "developerName": "Nezha Boullouz",
@@ -31551,38 +31577,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01827.ipa",
           "size": 227622616,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Live Now - Live Stream",
-      "bundleIdentifier": "vn.simple-app.live",
-      "developerName": "NABIAPP SOFTWARE SOLUTION COMPANY LIMITED",
-      "subtitle": "Unlocked live streaming for games and sports on mobile",
-      "localizedDescription": "Live Now is a mobile-first live streaming platform designed for broadcasting mobile games and live sports events directly from your phone. This enhanced build unlocks premium features and skips the payment screen, giving you full access to professional streaming tools without restrictions.\n\nStream with landscape and vertical layouts, facecam, floating chat, overlays, and real-time interaction. For sports, use dynamic scoreboards and instant replay. Privacy protection with shield mode prevents accidental exposure of sensitive information during gameplay.\n\nAll premium capabilities are unlocked in this version, including Highlight Studio with customizable intros and outros, ensuring a complete streaming experience without any paywalls.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01899.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01901.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01904.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01900.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01902.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01903.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "7.1",
-      "versionDate": "2026-12-14T07:51:33.893+00:00",
-      "versionDescription": "Unlocked premium features and bypassed payment screen. Includes Highlight Studio with customizable intros and outros, plus bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01909.ipa",
-      "size": 138854252,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "7.1",
-          "date": "2026-12-14T07:51:33.893+00:00",
-          "localizedDescription": "Unlocked premium features and bypassed payment screen. Includes Highlight Studio with customizable intros and outros, plus bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01909.ipa",
-          "size": 138854252,
-          "minOSVersion": "17.6"
         }
       ]
     }
