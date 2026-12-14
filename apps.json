@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Ham & Amateur Radio Toolkit",
+      "bundleIdentifier": "amateur.radio.toolkit",
+      "developerName": "Shital Gorasiya",
+      "subtitle": "Essential ham radio calculators and tools, unlocked",
+      "localizedDescription": "Ham & Amateur Radio Toolkit is an essential app for ham radio enthusiasts, offering a wide range of calculators and tools to support the design and construction of radios and antennas for all your projects. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nExplore a comprehensive suite of utilities including Q Code, 92 Code, and RST Code references, coordinate and grid square calculators, distance measurement between Maidenhead squares, unit conversion, and location finding. Antenna calculators cover Dipole, Vertical, Yagi, J-Pole, Loop, and more, with clear SWR, coax, and RF results.\n\nWith all features unlocked, you can design and build with confidence, whether you're a seasoned operator or just getting started in amateur radio.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03139.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03137.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03141.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03140.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03142.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03138.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.3",
+      "versionDate": "2026-12-14T08:01:22.601+00:00",
+      "versionDescription": "Unlocked all premium features for full access to every tool.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03144.ipa",
+      "size": 31313841,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.3",
+          "date": "2026-12-14T08:01:22.601+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to every tool.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03144.ipa",
+          "size": 31313841,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Reading Journal: BookBinge",
       "bundleIdentifier": "com.bookbinge.app",
       "developerName": "Razvan Popa",
