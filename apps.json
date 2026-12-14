@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Pilot Pro",
+      "bundleIdentifier": "pilotpro",
+      "developerName": "Pilot Pro",
+      "subtitle": "Unlocked Pro features for your electronic pilot logbook",
+      "localizedDescription": "Pilot Pro is an electronic pilot logbook designed with a sleek interface to give you everything you need for tracking flights. This enhanced build unlocks all Pro features, so you can access the complete set of tools without any restrictions. Simply tap Restore Purchases to activate the unlocked features.\n\nThe unlocked Pro version includes advanced logging capabilities, detailed flight records, and all premium customization options. Whether you are a student pilot or a seasoned captain, Pilot Pro provides a comprehensive and elegant solution for managing your flight history and staying organized.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01529.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01528.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01530.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01532.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01531.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01533.jpg"
+      ],
+      "category": "Utilities",
+      "version": "5.59.0",
+      "versionDate": "2026-12-14T07:48:08.306+00:00",
+      "versionDescription": "Unlocked Pro features are now available. Tap Restore Purchases to activate all premium functionality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01546.ipa",
+      "size": 34834276,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "5.59.0",
+          "date": "2026-12-14T07:48:08.306+00:00",
+          "localizedDescription": "Unlocked Pro features are now available. Tap Restore Purchases to activate all premium functionality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01546.ipa",
+          "size": 34834276,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
+      "name": "Speedtest by Ookla",
+      "bundleIdentifier": "com.ookla.speedtest",
+      "developerName": "Ookla",
+      "subtitle": "Ad-free internet speed test with accurate results",
+      "localizedDescription": "Speedtest by Ookla lets you quickly and accurately test your internet connection speed with a single tap, using a global network of servers. This enhanced build removes all advertisements, providing a clean and uninterrupted testing experience.\n\nMeasure download and upload speeds, ping, and jitter to diagnose connectivity issues. Explore mobile network coverage with Speedtest Maps and run video tests to assess streaming quality. With ads removed, you can focus entirely on your results without distractions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01489.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01491.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01488.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01486.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01487.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01490.jpg"
+      ],
+      "category": "Utilities",
+      "version": "7.1.4",
+      "versionDate": "2026-12-14T07:47:58.495+00:00",
+      "versionDescription": "This version removes all advertisements for a cleaner testing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01492.ipa",
+      "size": 58729833,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.1.4",
+          "date": "2026-12-14T07:47:58.495+00:00",
+          "localizedDescription": "This version removes all advertisements for a cleaner testing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01492.ipa",
+          "size": 58729833,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Cam&Cam - Security camera",
       "bundleIdentifier": "com.camcam.camcam",
       "developerName": "Have a nice day",
