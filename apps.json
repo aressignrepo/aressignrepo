@@ -12,6 +12,95 @@
   },
   "apps": [
     {
+      "name": "SaveTik: Tik Video Saver",
+      "bundleIdentifier": "com.threads.saver",
+      "developerName": "SaveTik",
+      "subtitle": "Download TikTok videos with all premium features unlocked",
+      "localizedDescription": "SaveTik is a simple utility that lets you save videos from TikTok directly to your device. This enhanced build comes with all premium features unlocked, so you can download without restrictions.\n\nWith SaveTik, you can quickly grab TikTok videos and keep them for offline viewing or sharing. The unlocked version removes any limitations, giving you full access to the app's saving capabilities. Enjoy a seamless experience with no ads and no paywalls.\n\nPlease note: This app is not affiliated with TikTok and is intended for personal use only. Respect the rights of content creators when downloading videos.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05348.jpg",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "2.0",
+      "versionDate": "2026-12-14T08:32:44.311+00:00",
+      "versionDescription": "Version 2.0: Premium features unlocked for unrestricted video downloads.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05349.ipa",
+      "size": 13516173,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-14T08:32:44.311+00:00",
+          "localizedDescription": "Version 2.0: Premium features unlocked for unrestricted video downloads.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05349.ipa",
+          "size": 13516173,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "TeleWatch",
+      "bundleIdentifier": "com.tgtools.tracker",
+      "developerName": "TGTOOLS LTD",
+      "subtitle": "Track Telegram usage and monitor online activity",
+      "localizedDescription": "TeleWatch is a utility app designed to help you manage your time on Telegram and keep an eye on your children's online activity. This enhanced build comes with all premium features unlocked, giving you full access to the app's monitoring and tracking capabilities without any restrictions.\n\nWith TeleWatch, you can receive instant notifications when your children come online or go offline, and get alerts for changes to their bio or username. The app provides detailed reports and uninterrupted tracking so you can stay informed about Telegram usage. Whether you're looking to control your own screen time or ensure your kids are using the app responsibly, TeleWatch offers the tools you need. All features are available immediately upon installation, with no paywalls or subscriptions required.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05344.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05342.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05343.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05341.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05345.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.3",
+      "versionDate": "2026-12-14T08:32:37.033+00:00",
+      "versionDescription": "Version 1.3 includes all features unlocked, with improvements to tracking accuracy and notification reliability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05347.ipa",
+      "size": 11642454,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.3",
+          "date": "2026-12-14T08:32:37.033+00:00",
+          "localizedDescription": "Version 1.3 includes all features unlocked, with improvements to tracking accuracy and notification reliability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05347.ipa",
+          "size": 11642454,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Twitch: Live Streaming",
+      "bundleIdentifier": "tv.twitch",
+      "developerName": "Twitch Interactive, Inc.",
+      "subtitle": "Ad-free Twitch with instant streams, mod menu & privacy",
+      "localizedDescription": "Twitch is the ultimate destination for live streaming, where millions gather to watch and chat about gaming, music, sports, and more. This enhanced version of Twitch 29.5 includes a powerful mod menu that unlocks a suite of premium features and performance improvements, giving you a smoother, faster, and more private viewing experience.\n\nWith this tweaked build, you can enjoy ad-free viewing with an integrated ad-break scanner that prevents black screens, instant stream loading with playlist preloading for sub-second start times, and advanced privacy protection that blocks telemetry and hides network activity. The mod menu also includes enhanced news summaries, auto-publish cards, and network hiding options. To access the mod menu, simply press three fingers on the screen for four seconds.\n\nAdditional optimizations include improved background recovery connections, local transport port enhancements, TCP Keep-Alive activation, and UI path optimizations to ensure zero lag in the interface. Whether you're a viewer or a streamer, this version of Twitch delivers a seamless and feature-rich experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05262.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05258.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05260.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05259.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05261.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05263.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "29.5",
+      "versionDate": "2026-12-14T08:32:36.061+00:00",
+      "versionDescription": "Updated to support Twitch 29.5 with the new Composable Skyline UI. Added ad-break scanner, instant stream loading, enhanced privacy protections, and performance optimizations.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05264.ipa",
+      "size": 147449402,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "29.5",
+          "date": "2026-12-14T08:32:36.061+00:00",
+          "localizedDescription": "Updated to support Twitch 29.5 with the new Composable Skyline UI. Added ad-break scanner, instant stream loading, enhanced privacy protections, and performance optimizations.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05264.ipa",
+          "size": 147449402,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Instagram Sy",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "Instagram, Inc.",
