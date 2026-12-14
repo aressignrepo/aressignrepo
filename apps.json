@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PLOTWARD",
+      "bundleIdentifier": "com.PLNB.PLOTWARD",
+      "developerName": "PLNB",
+      "subtitle": "Puzzle defense game with mod menu: no ads, currency, god mode",
+      "localizedDescription": "PLOTWARD is a puzzle defense game where you build the monsters' path by placing blocks. There is no fixed path; the way you place and arrange blocks determines how monsters move across the field. Each round you choose one of three blocks and craft your defense strategy by considering the field layout and your units' strengths.\n\nThis enhanced build includes a built-in mod menu that lets you skip ads during play, add in-game currency to your balance, prevent defeat with a Never Die toggle, maximize your attack power with Max Damage, instantly defeat every monster on the field with Kill All Monsters, and control the overall game speed. These tools are designed to give you full control over your defense strategy and progression.\n\nUse the mod features responsibly to avoid account restrictions. The core experience remains intact: plan your path, position your units wisely, and survive the waves with your own strategy or with the help of the included enhancements.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07014.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07017.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07019.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07016.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07018.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07015.jpg"
+      ],
+      "category": "Games",
+      "version": "1.020",
+      "versionDate": "2026-12-14T09:12:40.752+00:00",
+      "versionDescription": "Version 1.020 includes the full mod menu with ad skipping, currency addition, god mode, max damage, kill all monsters, and game speed control.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07020.ipa",
+      "size": 71792361,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.020",
+          "date": "2026-12-14T09:12:40.752+00:00",
+          "localizedDescription": "Version 1.020 includes the full mod menu with ad skipping, currency addition, god mode, max damage, kill all monsters, and game speed control.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07020.ipa",
+          "size": 71792361,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Kingdom Rush Battles: TD Game",
       "bundleIdentifier": "com.ironhidegames.kingdomrush.mp",
       "developerName": "Ironhide S.A.",
