@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Buz TV Football & Sports Score",
+      "bundleIdentifier": "com.cldscoreapp.liveones",
+      "developerName": "Buz Sports",
+      "subtitle": "Ad-free live football scores and match updates",
+      "localizedDescription": "Buz TV Football & Sports Score is a fast, reliable companion for following live football and sports results. This enhanced build removes all advertisements so you can check scores, fixtures, and match updates without interruptions.\n\nStay on top of live match scores, upcoming fixtures, and real-time updates across your favorite leagues and competitions. The ad-free experience keeps the interface clean and responsive, making it quick and easy to glance at results whenever you need them.\n\nWhether you are tracking a single match or following multiple competitions, Buz TV Football & Sports Score delivers timely score information in a streamlined, distraction-free layout.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08979.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "2.0.0",
+      "versionDate": "2026-12-14T21:48:28.269+00:00",
+      "versionDescription": "Version 2.0.0 delivers an ad-free experience for following live football and sports scores with real-time match updates.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08980.ipa",
+      "size": 13746286,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-14T21:48:28.269+00:00",
+          "localizedDescription": "Version 2.0.0 delivers an ad-free experience for following live football and sports scores with real-time match updates.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08980.ipa",
+          "size": 13746286,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Anime Cloud AS",
       "bundleIdentifier": "com.magis.abid",
       "developerName": "Zakaria Abid",
@@ -31396,38 +31422,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02317.ipa",
           "size": 21485142,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "QuitNow",
-      "bundleIdentifier": "com.eaginsoftware.QuitNow",
-      "developerName": "Fewlaps SL",
-      "subtitle": "Quit smoking with all premium features unlocked",
-      "localizedDescription": "QuitNow helps you quit smoking by tracking your progress, showing health improvements, and providing motivational tools. This enhanced build unlocks all premium features, giving you full access to every tool designed to support your journey to becoming smoke-free.\n\nWith premium features unlocked, you can access detailed statistics, personalized achievements, health milestone tracking, and advanced motivational content without any restrictions. The app calculates cigarettes not smoked, money saved, and life regained, while offering community support and expert guidance to keep you on track.\n\nWhether you have already quit or are planning to, QuitNow provides the comprehensive support you need. Enjoy all the benefits of the premium version with no limitations, helping you stay motivated and committed to a healthier, tobacco-free life.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02325.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02326.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02327.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02330.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02329.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02328.jpg"
-      ],
-      "category": "Utilities",
-      "version": "14.30.0",
-      "versionDate": "2026-12-14T07:54:56.786+00:00",
-      "versionDescription": "This version unlocks all premium features, providing full access to advanced tracking, motivational tools, and support resources to help you quit smoking for good.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02331.ipa",
-      "size": 46047541,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "14.30.0",
-          "date": "2026-12-14T07:54:56.786+00:00",
-          "localizedDescription": "This version unlocks all premium features, providing full access to advanced tracking, motivational tools, and support resources to help you quit smoking for good.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02331.ipa",
-          "size": 46047541,
-          "minOSVersion": "10.0"
         }
       ]
     }
