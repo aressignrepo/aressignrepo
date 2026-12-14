@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "PlayerXtreme",
+      "bundleIdentifier": "mca.mcplayer",
+      "developerName": "PlayerXtreme",
+      "subtitle": "IPTV player with unlocked premium features",
+      "localizedDescription": "PlayerXtreme is a media player designed for streaming movies and series through IPTV subscriptions. This enhanced build unlocks the premium features, giving you full access to the app's advanced playback and IPTV capabilities without restrictions.\n\nUse your IPTV subscription to browse and watch movies and series directly in the player. The unlocked build removes feature limitations, so you can enjoy the complete PlayerXtreme experience with all premium options enabled. Stability fixes are also included to help the app run smoothly on your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08650.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "2.0.14",
+      "versionDate": "2026-12-14T20:18:21.984+00:00",
+      "versionDescription": "Version 2.0.14 includes unlocked premium features for IPTV movie and series streaming, along with stability and crash fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08651.ipa",
+      "size": 34471079,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.14",
+          "date": "2026-12-14T20:18:21.984+00:00",
+          "localizedDescription": "Version 2.0.14 includes unlocked premium features for IPTV movie and series streaming, along with stability and crash fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08651.ipa",
+          "size": 34471079,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Dead Town - KamoHacks",
       "bundleIdentifier": "com.TreeObit.FpsZombieShooter",
       "developerName": "Haroon Ahmad",
@@ -31589,38 +31615,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01826.ipa",
           "size": 43268504,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Cheatsheet: Sticky Note Widget",
-      "bundleIdentifier": "com.overdesigned.Cheatsheet",
-      "developerName": "Overdesigned, LLC",
-      "subtitle": "Unlocked premium features for quick notes and widgets",
-      "localizedDescription": "Cheatsheet is for the little things you never remember: hotel rooms, license plates, luggage combination, ID numbers. Write them down in Cheatsheet and then refer to them anytime in a Widget or paste them anywhere with the Custom Keyboard. No more fumbling to unlock your phone and find your notes app; Cheatsheet is as easy as looking at your lock screen, pulling up the keyboard, or glancing at your Apple Watch.\n\nThis enhanced build unlocks all premium features, giving you full access to every capability without restrictions. Enjoy the complete Cheatsheet experience with all pro functionality enabled.\n\nKey unlocked features include the full set of over 450 icons, unlimited folders and titles, advanced formatting options, and seamless integration with Shortcuts, Siri, Spotlight, and the Custom Keyboard.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01751.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01756.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01752.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01753.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01754.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01755.jpg"
-      ],
-      "category": "Productivity",
-      "version": "6.2.4",
-      "versionDate": "2026-12-14T07:50:19.684+00:00",
-      "versionDescription": "Unlocked premium features for full access.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01757.ipa",
-      "size": 49681084,
-      "minOSVersion": "17.4",
-      "versions": [
-        {
-          "version": "6.2.4",
-          "date": "2026-12-14T07:50:19.684+00:00",
-          "localizedDescription": "Unlocked premium features for full access.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01757.ipa",
-          "size": 49681084,
-          "minOSVersion": "17.4"
         }
       ]
     }
