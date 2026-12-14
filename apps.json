@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "SUFLER.PRO",
+      "bundleIdentifier": "pro.sufler.teleprompter",
+      "developerName": "Andrey Potapov",
+      "subtitle": "Teleprompter with all premium features unlocked",
+      "localizedDescription": "SUFLER.PRO is a professional teleprompter app designed for recording videos while reading scripts. This enhanced build unlocks all premium features, giving you full access to advanced capabilities without a subscription. Write scripts, display them on screen, and record with confidence.\n\nWith all features unlocked, you can use voice recognition for the mirror prompter mode, connect a Bluetooth remote control or keyboard, and enjoy cloud synchronization with the SUFLER.PRO website. Customize scroll speed, font size, start delay, text padding, font height, text alignment, and center-focus to suit your workflow.\n\nWhether you are creating content with your phone camera or using a separate camera and prompter like PIXAERO MOBUS, this version provides a seamless, ad-free experience with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00865.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00863.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00862.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00866.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00867.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00864.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.2.2",
+      "versionDate": "2026-12-14T07:42:14.964+00:00",
+      "versionDescription": "All premium features are unlocked in this version, including voice recognition, Bluetooth control, and cloud sync.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00880.ipa",
+      "size": 23959729,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "5.2.2",
+          "date": "2026-12-14T07:42:14.964+00:00",
+          "localizedDescription": "All premium features are unlocked in this version, including voice recognition, Bluetooth control, and cloud sync.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00880.ipa",
+          "size": 23959729,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "mydots: Idea Journal & Notes",
       "bundleIdentifier": "tech.gentleflow.mydots",
       "developerName": "Liang Lu",
