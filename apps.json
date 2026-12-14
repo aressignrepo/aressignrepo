@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Eyes: The Horror Game",
+      "bundleIdentifier": "com.eyesthegame.lite",
+      "developerName": "Paulina Pabis",
+      "subtitle": "Survival horror with free in-app purchases unlocked",
+      "localizedDescription": "Eyes: The Horror Game is a survival horror experience where you explore dark, haunted locations, collect bags of money, and escape while terrifying monsters hunt you. This enhanced build includes a free store, allowing you to tap Buy and then Cancel to unlock purchases at no cost.\n\nPlay solo offline or team up with friends in online co-op, and challenge others in Versus mode. Explore a haunted mansion, an abandoned hospital, and a deserted school while uncovering the secrets of a cursed family. Face unique monsters like Krasue, Charlie, Good Boy, and Ursula, each with distinct hunting behaviors. You can even design your own monster using custom images and sounds.\n\nWith the free store modification, you can access premium content without spending real money. Discover notes, objects, and hidden details that reveal more of the story, and enjoy the full horror experience with all purchases unlocked.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05682.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05678.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05679.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05680.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05681.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05683.jpg"
+      ],
+      "category": "Games",
+      "version": "8.4.2",
+      "versionDate": "2026-12-14T08:48:48.655+00:00",
+      "versionDescription": "Version 8.4.2 includes the free store modification, allowing you to unlock in-app purchases for free by tapping Buy and then Cancel.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05691.ipa",
+      "size": 109506043,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "8.4.2",
+          "date": "2026-12-14T08:48:48.655+00:00",
+          "localizedDescription": "Version 8.4.2 includes the free store modification, allowing you to unlock in-app purchases for free by tapping Buy and then Cancel.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05691.ipa",
+          "size": 109506043,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Guardian Hunter: Brawl RPG",
       "bundleIdentifier": "com.troll.GuardianHunter",
       "developerName": "TROLLGAMES LLC",
