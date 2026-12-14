@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Moflex: Movies & Series",
+      "bundleIdentifier": "com.entertainment.moflex",
+      "developerName": "Moflex",
+      "subtitle": "Ad-free streaming for movies and TV series",
+      "localizedDescription": "Moflex is a streaming app for watching movies and TV series. This enhanced build removes advertisements so you can browse and watch without interruptions.\n\nEnjoy a cleaner, uninterrupted viewing experience with ad-free playback across the app. The interface stays focused on discovering and streaming movies and shows, with no ad banners or video ads getting in the way.\n\nThis version is based on Moflex 3.1.0 and requires iOS 17.6 or later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08996.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "3.1.0",
+      "versionDate": "2026-12-14T21:56:30.254+00:00",
+      "versionDescription": "Moflex 3.1.0 with advertisements removed for uninterrupted movie and series streaming.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08997.ipa",
+      "size": 22149788,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-14T21:56:30.254+00:00",
+          "localizedDescription": "Moflex 3.1.0 with advertisements removed for uninterrupted movie and series streaming.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08997.ipa",
+          "size": 22149788,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "Kora Live",
       "bundleIdentifier": "com.corner.ap",
       "developerName": "Kora Live",
@@ -31366,37 +31392,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02249.ipa",
           "size": 174994362,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Wallpapers 27: 4K for iPhone",
-      "bundleIdentifier": "com.Bundulas.Vilius.wallpaper.ios.project.Wallpaper",
-      "developerName": "Vilius Bundulas",
-      "subtitle": "Unlocked premium 4K wallpapers for iPhone",
-      "localizedDescription": "Wallpapers 27: 4K for iPhone gives you a huge collection of high-definition backgrounds designed to make your iOS device look fresh and unique. This enhanced build unlocks premium features so you can download wallpapers in high quality without restrictions.\n\nBrowse thousands of HD and 4K wallpapers across popular categories including sports, gaming, cars, abstract art, aesthetic themes, dynamic designs, and popular characters. With premium features unlocked, you get full access to the entire wallpaper library and can save any background in the highest available quality.\n\nNew designs are added regularly, so you can always find fresh and trending wallpapers to personalize your Lock Screen and Home Screen.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02374.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02375.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02376.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02377.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02378.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.0.2",
-      "versionDate": "2026-12-14T07:55:21.327+00:00",
-      "versionDescription": "Premium features unlocked for high-quality wallpaper downloads.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02379.ipa",
-      "size": 20658770,
-      "minOSVersion": "17",
-      "versions": [
-        {
-          "version": "3.0.2",
-          "date": "2026-12-14T07:55:21.327+00:00",
-          "localizedDescription": "Premium features unlocked for high-quality wallpaper downloads.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02379.ipa",
-          "size": 20658770,
-          "minOSVersion": "17"
         }
       ]
     }
