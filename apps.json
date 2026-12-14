@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Breath Companion",
+      "bundleIdentifier": "com.SoftwareNotion.ZeldaBotWMap",
+      "developerName": "Sebastian Kruse",
+      "subtitle": "Complete Zelda guide with unlocked premium features",
+      "localizedDescription": "Breath Companion is the complete interactive guide for The Legend of Zelda: Breath of the Wild and Hyrule Warriors: Age of Calamity. This enhanced build unlocks all premium features, giving you full access to the detailed offline map, smart checklists, and instant search for any item, armor, weapon, or enemy.\n\nExplore the entire world of Hyrule, including both DLC packs, with an interactive map that works without an internet connection. Track every collectible with smart checklists, filter by type, region, or completion state, and search the whole map instantly. All premium features are unlocked in this version.\n\nWhether you're hunting Korok seeds, completing shrines, or tracking down treasure chests, this unlocked edition provides everything you need to master the game without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00564.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00566.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00568.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00565.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00563.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00567.jpg"
+      ],
+      "category": "Utilities",
+      "version": "4.4.7",
+      "versionDate": "2026-12-14T07:38:38.127+00:00",
+      "versionDescription": "Unlocked premium features. Includes all map data, checklists, and search functionality without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00575.ipa",
+      "size": 91570619,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.4.7",
+          "date": "2026-12-14T07:38:38.127+00:00",
+          "localizedDescription": "Unlocked premium features. Includes all map data, checklists, and search functionality without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00575.ipa",
+          "size": 91570619,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Philosophy Master Learn School",
+      "bundleIdentifier": "com.masterapps.philosophy.master",
+      "developerName": "Carlo Terracciano",
+      "subtitle": "Unlocked premium philosophy learning with quizzes and maps",
+      "localizedDescription": "Philosophy Master transforms studying philosophy into an engaging adventure, covering thinkers from ancient Greece to contemporary ideas in a simple and captivating way. This enhanced build unlocks premium features so you can explore the complete library without restrictions.\n\nEnjoy unlocked premium content including mind maps, flashcards, quizzes, and all study tools. No boring textbooks or complicated jargon—just clear explanations with practical examples you can connect to everyday life.\n\nStudy your way with a complete library at your fingertips, from the origins of philosophical thought to modern thinkers, all with premium access enabled.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00556.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00557.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00560.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00561.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00558.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00559.jpg"
+      ],
+      "category": "Education",
+      "version": "2.5.1",
+      "versionDate": "2026-12-14T07:38:37.848+00:00",
+      "versionDescription": "Premium features unlocked in this version. Includes the complete philosophy library, mind maps, flashcards, and quizzes without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00562.ipa",
+      "size": 45592071,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "2.5.1",
+          "date": "2026-12-14T07:38:37.848+00:00",
+          "localizedDescription": "Premium features unlocked in this version. Includes the complete philosophy library, mind maps, flashcards, and quizzes without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00562.ipa",
+          "size": 45592071,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "FreeYourMusic: Move Playlists",
       "bundleIdentifier": "io.stampapp.Stamp",
       "developerName": "Hernas OU",
