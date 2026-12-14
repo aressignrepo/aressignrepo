@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dune!",
+      "bundleIdentifier": "io.voodoo.dune",
+      "developerName": "Voodoo",
+      "subtitle": "Premium unlocked endless dune-jumping game",
+      "localizedDescription": "Dune! is a fast-paced endless arcade game where you launch your ball above the line to score points, but the higher you go, the harder the landing becomes. This enhanced build unlocks the premium experience, giving you full access to the game's paid content and perks without restrictions.\n\nJump into smooth, one-touch gameplay that challenges your timing and precision. With premium activated, you can enjoy the complete Dune! experience as intended, free from the usual limitations of the free version. Keep your runs going, chase high scores, and master the art of the perfect landing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06110.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06109.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06111.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06114.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06112.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06113.jpg"
+      ],
+      "category": "Games",
+      "version": "5.11.0",
+      "versionDate": "2026-12-14T08:57:47.087+00:00",
+      "versionDescription": "Premium unlocked in this version. Enjoy the full Dune! experience with all paid features accessible.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06117.ipa",
+      "size": 121688700,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.11.0",
+          "date": "2026-12-14T08:57:47.087+00:00",
+          "localizedDescription": "Premium unlocked in this version. Enjoy the full Dune! experience with all paid features accessible.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06117.ipa",
+          "size": 121688700,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Wizard Survival: Pixel Rogue",
       "bundleIdentifier": "com.smoothie.WizardSurvival",
       "developerName": "Segeon Hwang",
