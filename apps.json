@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Ostora Live",
+      "bundleIdentifier": "com.ostora.livescore",
+      "developerName": "Vinka Zagorec",
+      "subtitle": "Ad-free sports streaming with encrypted channels",
+      "localizedDescription": "Ostora Live is your ultimate sports companion, offering live scores, match schedules, team tracking, and instant alerts. This enhanced version removes all advertisements and unlocks access to encrypted sports channels and sports news, giving you a seamless and uninterrupted viewing experience.\n\nEnjoy real-time updates on scores and match events, follow your favorite teams and leagues, and never miss a goal or highlight. The ad-free modification ensures you can focus on the action without distractions. Additionally, the built-in access to encrypted sports channels lets you watch premium sports content and stay informed with the latest sports news, all within one clean and user-friendly app.\n\nWith its sleek design and personalized features, Ostora Live provides everything you need to stay connected to the beautiful game. Whether you're checking live matches, chatting with other fans, or watching exclusive sports broadcasts, this tweaked build delivers a superior, clutter-free experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09035.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09037.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09036.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09039.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09040.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09038.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.0.7",
+      "versionDate": "2026-12-14T22:20:36.652+00:00",
+      "versionDescription": "Version 1.0.7 includes ad removal and unlocks encrypted sports channels and sports news for an enhanced viewing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09041.ipa",
+      "size": 33456835,
+      "minOSVersion": "12.0",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-12-14T22:20:36.652+00:00",
+          "localizedDescription": "Version 1.0.7 includes ad removal and unlocks encrypted sports channels and sports news for an enhanced viewing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09041.ipa",
+          "size": 33456835,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
       "name": "Check0ver TV",
       "bundleIdentifier": "com.rivesdev.Check0ver.TV",
       "developerName": "RivesDev",
@@ -31316,38 +31348,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02419.ipa",
           "size": 45052176,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Car Scanner ELM OBD2",
-      "bundleIdentifier": "ovz.Car-Scanner",
-      "developerName": "Stanislav Svistunov",
-      "subtitle": "Unlocked premium OBD2 car diagnostics and real-time sensor data",
-      "localizedDescription": "Car Scanner ELM OBD2 is a powerful vehicle diagnostics tool that connects to your car's OBD2 system via Wi-Fi or Bluetooth LE adapter. This enhanced build unlocks all premium features, giving you full access to real-time sensor data, fault code reading and resetting, custom dashboards, and advanced diagnostics without any subscription or in-app purchases.\n\nWith the premium features unlocked, you can create custom dashboards with gauges and charts, add extended PIDs to access hidden manufacturer data, read and clear DTC fault codes with a comprehensive database, view freeze-frame data, and run Mode 06 ECU self-monitoring tests. The app also supports trip computer and performance monitoring, making it an essential tool for car enthusiasts and professionals.\n\nSimply tap 'Buy' and then cancel when prompted to activate the unlocked features. Enjoy complete access to all diagnostic capabilities, helping you understand your vehicle better and potentially save on repair costs.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02387.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02388.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02390.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02391.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02392.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02389.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.2.61",
-      "versionDate": "2026-12-14T07:56:02.383+00:00",
-      "versionDescription": "Premium features unlocked. Updated connection profiles databases and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02393.ipa",
-      "size": 79286765,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "2.2.61",
-          "date": "2026-12-14T07:56:02.383+00:00",
-          "localizedDescription": "Premium features unlocked. Updated connection profiles databases and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02393.ipa",
-          "size": 79286765,
-          "minOSVersion": "13.0"
         }
       ]
     }
