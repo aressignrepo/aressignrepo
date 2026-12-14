@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Vocadaily - Daily Vocabulary",
+      "bundleIdentifier": "com.davidtranwd.vocabulary",
+      "developerName": "nam tran",
+      "subtitle": "Unlock premium vocabulary learning features for free",
+      "localizedDescription": "Vocadaily helps you build a strong language foundation by learning new words every day through notifications, widgets, and personalized schedules. This enhanced build unlocks all premium features, so you can access the full vocabulary learning experience without any subscription or payment.\n\nSimply tap Restore Purchases inside the app to activate the unlocked features. Enjoy instant translations, customizable vocabulary categories and levels, personalized learning schedules, saved favorite words, and smart pronunciation scoring for English, German, and Chinese.\n\nWith the premium features unlocked, you can fully immerse yourself in daily vocabulary learning and improve your language skills faster.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02642.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02646.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02645.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02647.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02644.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02643.jpg"
+      ],
+      "category": "Education",
+      "version": "1.0.64",
+      "versionDate": "2026-12-14T07:57:51.794+00:00",
+      "versionDescription": "Unlocked premium features. Tap Restore Purchases to activate full access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02649.ipa",
+      "size": 62522166,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "1.0.64",
+          "date": "2026-12-14T07:57:51.794+00:00",
+          "localizedDescription": "Unlocked premium features. Tap Restore Purchases to activate full access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02649.ipa",
+          "size": 62522166,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "NotePlan - To-Do List & Notes",
       "bundleIdentifier": "co.noteplan.NotePlan3",
       "developerName": "NotePlan LLC",
