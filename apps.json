@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Paired: Couples & Relationship",
+      "bundleIdentifier": "io.betterhalf.app",
+      "developerName": "Better Half Limited",
+      "subtitle": "Unlocked premium features for deeper couple connection",
+      "localizedDescription": "Paired is the app that brings couples closer through daily questions, quizzes, and expert-guided exercises. This enhanced build unlocks premium features so you can access the full library of relationship content without restrictions.\n\nEnjoy all the premium questions, expert advice, and personalized insights designed to improve communication, manage conflict, and deepen your connection. No paywalls or limitations—just the complete Paired experience to help you and your partner grow together every day.",
+      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00358.jpg",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00359.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00360.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00361.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00362.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00363.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "26.49.0",
+      "versionDate": "2026-12-14T07:15:40.674+00:00",
+      "versionDescription": "Unlocked premium features for full access to all relationship content.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00364.ipa",
+      "size": 55720966,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "26.49.0",
+          "date": "2026-12-14T07:15:40.674+00:00",
+          "localizedDescription": "Unlocked premium features for full access to all relationship content.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00364.ipa",
+          "size": 55720966,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Teleprompter.com",
       "bundleIdentifier": "matekovacs.Teleprompter",
       "developerName": "Teleprompter LLC",
