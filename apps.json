@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Boom Busters: Island Battles",
+      "bundleIdentifier": "com.hexa.wars",
+      "developerName": "SayGames LTD",
+      "subtitle": "Tactical sea battles with god mode, one-hit kills & free iAP",
+      "localizedDescription": "Boom Busters: Island Battles is a tactical artillery game where you build and defend floating island bases while blasting enemy strongholds across the water. This enhanced build adds a powerful mod menu that changes how every battle plays out, giving you a decisive edge in each sea skirmish.\n\nThe tweaks included in this version activate Never Die, which shields your entire squad from taking any damage, and One Hit Kill, which lets a single shot eliminate any enemy on the field. Free in-app purchases are also enabled, so you can grab in-game currency and upgrades without spending anything. Together these mods turn the physics-driven combat into a sandbox where you can experiment freely with base layouts and artillery angles.\n\nUse the mod menu to toggle each feature on or off whenever you like, then jump into the campaign or challenge battles to see the difference. Whether you want to test wild base designs without risk or simply clear waves of opponents in seconds, this build gives you the tools to play your way.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07457.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07458.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07466.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07465.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07459.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07460.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.8",
+      "versionDate": "2026-12-14T09:22:51.598+00:00",
+      "versionDescription": "Version 1.0.8 includes the Never Die, One Hit Kill, and Free iAP mods alongside general gameplay improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07469.ipa",
+      "size": 119972720,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-12-14T09:22:51.598+00:00",
+          "localizedDescription": "Version 1.0.8 includes the Never Die, One Hit Kill, and Free iAP mods alongside general gameplay improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07469.ipa",
+          "size": 119972720,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Top Force: Commander",
       "bundleIdentifier": "com.project.idle.cd",
       "developerName": "Century Games Innovation Pte. Ltd.",
@@ -31670,37 +31702,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00465.ipa",
           "size": 22894055,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Any IPTV Player: m3u Streamer",
-      "bundleIdentifier": "com.anyiptvplayer.cihan",
-      "developerName": "Cihan Uyaroglu",
-      "subtitle": "Unlocked premium IPTV player with M3U and Xtream support",
-      "localizedDescription": "Any IPTV Player lets you bring your own M3U playlist or Xtream source to iPhone and iPad, then enjoy your favorite channels with a redesigned library and player. This enhanced build unlocks premium features so you can use all capabilities without restrictions.\n\nWith premium features unlocked, you can import playlists from links or files, connect Xtream sources, browse by category, and use Continue Watching to pick up where you left off. Playback enhancements include dual subtitles on supported streams, audio track switching, and Picture in Picture so you can keep watching while using other apps.\n\nPIN controls let you restrict access to selected content, and you can start watching without creating an account. All premium limitations have been removed in this version.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00377.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00382.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00402.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00422.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00443.png"
-      ],
-      "category": "Entertainment",
-      "version": "9.0.0",
-      "versionDate": "2026-12-14T07:21:28.146+00:00",
-      "versionDescription": "This version unlocks all premium features, allowing full access to M3U and Xtream playback, dual subtitles, audio track switching, Picture in Picture, and PIN controls without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00444.ipa",
-      "size": 30258361,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "9.0.0",
-          "date": "2026-12-14T07:21:28.146+00:00",
-          "localizedDescription": "This version unlocks all premium features, allowing full access to M3U and Xtream playback, dual subtitles, audio track switching, Picture in Picture, and PIN controls without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00444.ipa",
-          "size": 30258361,
-          "minOSVersion": "17.0"
         }
       ]
     }
