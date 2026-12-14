@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Twitch: Live Streaming",
+      "bundleIdentifier": "tv.twitch",
+      "developerName": "Twitch Interactive, Inc.",
+      "subtitle": "Ad-free Twitch with clip, stream, and VOD downloads",
+      "localizedDescription": "Twitch is the live streaming platform where millions gather to watch games, music, esports, podcasts, and IRL content. This enhanced build removes ads and adds powerful download tools so you can save your favorite moments directly from the app.\n\nWith this tweaked version, you can long-press to download clips, streams, and videos. You can also set a custom download duration from the tool's settings, giving you control over how much content is saved. Additionally, you can save profile pictures with a simple tap. Enjoy an uninterrupted, ad-free viewing experience while building your personal offline collection.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04864.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04865.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04868.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04867.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04866.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04869.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "32.4",
+      "versionDate": "2026-12-14T08:26:27.924+00:00",
+      "versionDescription": "Enhanced with ad removal and download capabilities for clips, streams, videos, and profile pictures. Includes adjustable download duration settings.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04876.ipa",
+      "size": 213043342,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "32.4",
+          "date": "2026-12-14T08:26:27.924+00:00",
+          "localizedDescription": "Enhanced with ad removal and download capabilities for clips, streams, videos, and profile pictures. Includes adjustable download duration settings.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04876.ipa",
+          "size": 213043342,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Threads Plus",
       "bundleIdentifier": "com.burbn.barcelona",
       "developerName": "Instagram, Inc.",
