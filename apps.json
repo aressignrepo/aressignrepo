@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Bubble Shooter: Pop & Blast",
+      "bundleIdentifier": "com.ilyondynamics.bubbleShooterClassic",
+      "developerName": "Ilyon Dynamics Ltd.",
+      "subtitle": "Classic bubble popping puzzle with free in-app purchases",
+      "localizedDescription": "Bubble Shooter: Pop & Blast is the classic and addictive bubble-popping puzzle game. Aim, shoot, and match three or more bubbles of the same color to clear the board, solve colorful puzzles, and beat each level's target to earn coins. This enhanced build includes a free store, allowing you to tap Buy and then Cancel to complete in-app purchases at no cost.\n\nEnjoy hundreds of fun and challenging levels with smooth controls and vibrant graphics. The free store unlock lets you access coin packs and other purchasable items without spending real money, making it easier to progress and enjoy the game your way. Play online or offline anytime and train your brain with this timeless bubble shooter.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07288.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07284.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07289.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07285.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07287.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07286.jpg"
+      ],
+      "category": "Games",
+      "version": "123.7.1",
+      "versionDate": "2026-12-14T09:18:39.981+00:00",
+      "versionDescription": "Version 123.7.1 includes a free store feature that lets you obtain in-app purchases at no cost by tapping Buy and then Cancel. General improvements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07290.ipa",
+      "size": 170991830,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "123.7.1",
+          "date": "2026-12-14T09:18:39.981+00:00",
+          "localizedDescription": "Version 123.7.1 includes a free store feature that lets you obtain in-app purchases at no cost by tapping Buy and then Cancel. General improvements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07290.ipa",
+          "size": 170991830,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "Plato: Fun Multiplayer Games",
       "bundleIdentifier": "com.platoapp.Plato",
       "developerName": "Plato Team Inc",
@@ -31667,38 +31699,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00227.ipa",
           "size": 91960569,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Wolow - Wake on LAN",
-      "bundleIdentifier": "com.wolow",
-      "developerName": "Jack Baker",
-      "subtitle": "Control devices on your network with unlocked premium features",
-      "localizedDescription": "Wolow wakes up your computers with a single tap, whether you're at home or away. This enhanced build unlocks premium features, allowing you to control devices on your network without restrictions. Simply add your computer once, then press the power button to wake it with Wake on LAN. Wolow shows whether each device is awake, so you can see it start up.\n\nWith premium features unlocked, you can wake any computer on your network, see which devices are awake, and use home screen widgets, Siri, and Apple Watch to wake your computers. You can also shut down, restart, or lock your computer from your phone with Wolow Companion, a free app for Windows, macOS, and Linux. Organize your devices into groups and find computers on your network by scanning for Wolow Companion.\n\nThis version works on iOS 17 and above, and the premium purchase can be canceled after unlocking, giving you full access to all features.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00214.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00215.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00216.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00217.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00218.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00219.png"
-      ],
-      "category": "Utilities",
-      "version": "3.0.8",
-      "versionDate": "2026-12-14T06:54:45.775+00:00",
-      "versionDescription": "Premium features unlocked for full network control. Works on iOS 17 and above.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00220.ipa",
-      "size": 30269679,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "3.0.8",
-          "date": "2026-12-14T06:54:45.775+00:00",
-          "localizedDescription": "Premium features unlocked for full network control. Works on iOS 17 and above.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00220.ipa",
-          "size": 30269679,
-          "minOSVersion": "18.0"
         }
       ]
     }
