@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Relaxin",
+      "bundleIdentifier": "com.aapl.relaxin",
+      "developerName": "Relaxin Team",
+      "subtitle": "Jailbreak tool for iOS 17.0 to 17.3.1 on iPhone 14 and newer",
+      "localizedDescription": "Relaxin is a jailbreak utility designed for iOS 17.0 through 17.3.1, supporting iPhone 14 and newer devices. This build provides the necessary tools to modify system-level restrictions and gain deeper access to your device.\n\nThis version focuses on compatibility with the specified iOS range and modern hardware, ensuring a stable jailbreak process. It includes the core components required to bypass Apple's security measures and enable customization beyond stock iOS.\n\nPlease note that jailbreaking may void your warranty and can introduce security risks. Use this tool responsibly and ensure you have a backup of your device before proceeding.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00508.png",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "0.5.5",
+      "versionDate": "2026-12-14T07:34:58.798+00:00",
+      "versionDescription": "Initial release of Relaxin jailbreak tool for iOS 17.0 to 17.3.1 on iPhone 14 and newer.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00509.ipa",
+      "size": 38221108,
+      "minOSVersion": "16.5",
+      "versions": [
+        {
+          "version": "0.5.5",
+          "date": "2026-12-14T07:34:58.798+00:00",
+          "localizedDescription": "Initial release of Relaxin jailbreak tool for iOS 17.0 to 17.3.1 on iPhone 14 and newer.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00509.ipa",
+          "size": 38221108,
+          "minOSVersion": "16.5"
+        }
+      ]
+    },
+    {
       "name": "Ksign",
       "bundleIdentifier": "nya.asami.ksign",
       "developerName": "Asami",
