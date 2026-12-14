@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lens Scan: Identify Anything",
+      "bundleIdentifier": "com.identifai.production",
+      "developerName": "EvenEdge",
+      "subtitle": "AI photo identifier with premium features unlocked",
+      "localizedDescription": "Lens Scan uses advanced AI-powered recognition technology to give you instant answers from a single photo. Identify plants, animals, coins, antiques, and everyday objects with detailed information and care tips. This enhanced build unlocks all premium features, so you can enjoy the complete experience without limitations. Simply tap restore purchases to activate the unlocked features and start exploring the world around you.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00228.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00229.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00230.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00231.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00232.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00233.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.8.15",
+      "versionDate": "2026-12-14T06:56:09.725+00:00",
+      "versionDescription": "Premium features unlocked. Tap restore purchases to activate.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00234.ipa",
+      "size": 66227475,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "1.8.15",
+          "date": "2026-12-14T06:56:09.725+00:00",
+          "localizedDescription": "Premium features unlocked. Tap restore purchases to activate.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00234.ipa",
+          "size": 66227475,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Anatomy Learning - 3D Atlas",
       "bundleIdentifier": "com.3dmedicalou.anatomylearningapp",
       "developerName": "3DMedical OU",
