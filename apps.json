@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Galatea: Audio Stories & Books",
+      "bundleIdentifier": "org.reactjs.native.Inkitt.App.Colt",
+      "developerName": "Inkitt",
+      "subtitle": "Unlocked premium features for unlimited reading and listening",
+      "localizedDescription": "Galatea is a romance reading app with ebooks and audiobooks for adults who love a good love story. This enhanced build unlocks premium features, giving you full access to the library without restrictions. Read or listen to thousands of romance novels, from werewolf and fantasy romance to billionaire, mafia and dark romance.\n\nWith premium features unlocked, you can enjoy unlimited reading and listening across all stories, including exclusive Galatea titles from bestselling authors. Dive into long series with multiple seasons, made for binge reading, and explore new bestsellers added every week. No interruptions, no paywalls—just pure storytelling.\n\nJoin millions of readers who enjoy sweet, slow burn or dark romance. Whether you prefer paranormal romance with werewolves and vampires, fantasy romance with fae and dragons, or contemporary love stories, this unlocked version lets you experience every chapter without limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01171.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01173.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01175.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01176.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01174.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01172.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "25.0.1",
+      "versionDate": "2026-12-14T07:45:11.853+00:00",
+      "versionDescription": "Premium features unlocked for unlimited reading and listening. Enjoy the full Galatea library without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01178.ipa",
+      "size": 111213683,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "25.0.1",
+          "date": "2026-12-14T07:45:11.853+00:00",
+          "localizedDescription": "Premium features unlocked for unlimited reading and listening. Enjoy the full Galatea library without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01178.ipa",
+          "size": 111213683,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Offline Map: GPS Tracker & GPX",
       "bundleIdentifier": "com.ikbalgis.swift.speedmaps",
       "developerName": "Cebindeki Pazar E-Ticaret Alisveris Hizmetleri Sanayi ve Ticaret Limited Sirketi",
