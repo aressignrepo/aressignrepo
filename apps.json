@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Oud Tuner: Maqam, Saz & Qanun",
+      "bundleIdentifier": "xyz.softadev.oudtuner",
+      "developerName": "Soufiane Bouziane",
+      "subtitle": "Pro tuner for oud, qanun, saz & more — unlocked",
+      "localizedDescription": "Oud Tuner listens to any string you play and instantly identifies the note, target frequency in Hz, and how many cents you are off. This enhanced build unlocks all premium features, giving you full access to every instrument, tuning, and maqam page without any in-app purchases.\n\nEnjoy automatic course detection on double courses, including Iraqi tuning where the bass sits on the treble side. Tune 11 oud variations, plus qanun, bağlama/saz, buzuq, Algerian mandole, violin, viola, cello, guitar, bass, and ukulele. Chromatic mode and custom tunings are also fully available.\n\nExplore 21 maqamat with visual scales and audio playback, all working offline. No ads, no limitations — just a professional tuner ready for practice, performance, or study.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00958.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00961.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00960.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00959.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00957.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00962.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "2.0.0",
+      "versionDate": "2026-12-14T07:43:12.339+00:00",
+      "versionDescription": "Unlocked all premium features. Full access to every instrument, tuning, and maqam page without in-app purchases.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00967.ipa",
+      "size": 23859470,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-14T07:43:12.339+00:00",
+          "localizedDescription": "Unlocked all premium features. Full access to every instrument, tuning, and maqam page without in-app purchases.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00967.ipa",
+          "size": 23859470,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Incognito — Private Browser",
       "bundleIdentifier": "com.overdesigned.ShareBear",
       "developerName": "Overdesigned, LLC",
