@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Private Camera & PiP: NoCam",
+      "bundleIdentifier": "com.ucargiray.DarkCamera",
+      "developerName": "Ahmet Giray Ucar",
+      "subtitle": "Unlocked black-screen camera for discreet photo & video capture",
+      "localizedDescription": "NoCam provides a fully black recording screen that lets you capture photos and videos without anyone noticing. This enhanced build unlocks all premium features, giving you complete access to discreet recording tools.\n\nWith the unlocked version, you can record yourself while watching videos, scrolling websites, or swiping through your own clips. The camera picture stays on screen in a movable, resizable window so you always see what is being recorded. Create reaction videos from your clips, record with your face cam while browsing, and save your camera video alone when you prefer just yourself.\n\nAll premium capabilities are open in this build, including the black-screen capture mode, front and rear camera support, and the ability to clear website data for privacy.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00807.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00806.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00811.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00808.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00810.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00809.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.8.3",
+      "versionDate": "2026-12-14T07:41:04.438+00:00",
+      "versionDescription": "This version unlocks all premium features and brings visual improvements for a better experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00818.ipa",
+      "size": 36345686,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.8.3",
+          "date": "2026-12-14T07:41:04.438+00:00",
+          "localizedDescription": "This version unlocks all premium features and brings visual improvements for a better experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00818.ipa",
+          "size": 36345686,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "BoldVoice: Accent Training",
       "bundleIdentifier": "com.wellocution.iosapp",
       "developerName": "Wellocution Inc.",
