@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Inkitt CandyJar: TV & Shorts",
+      "bundleIdentifier": "com.inkitt.app.galateatv",
+      "developerName": "Inkitt",
+      "subtitle": "Premium unlocked: binge short dramas and TV ad-free",
+      "localizedDescription": "Inkitt CandyJar brings bite-sized drama, fantasy, and romance stories to life with short episodes and full TV series. This enhanced build unlocks all premium features, so you can watch every episode and short clip without restrictions.\n\nEnjoy unlimited access to the full library of exclusive series, including new weekly releases, with no paywalls or locked content. The premium unlock removes viewing limits and opens all episodes immediately, letting you binge complete seasons and discover fresh stories at your own pace.\n\nSmart recommendations, seamless streaming, and multi-device sync are all included. Start watching on your phone and continue on your tablet or TV, with every premium feature available from the first launch.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08391.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08392.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08388.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08390.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08389.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08393.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "8.3.0",
+      "versionDate": "2026-12-14T19:06:15.559+00:00",
+      "versionDescription": "Version 8.3.0 includes the full premium unlock, giving unrestricted access to all short clips and episodes with no locked content.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08394.ipa",
+      "size": 45449054,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "8.3.0",
+          "date": "2026-12-14T19:06:15.559+00:00",
+          "localizedDescription": "Version 8.3.0 includes the full premium unlock, giving unrestricted access to all short clips and episodes with no locked content.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08394.ipa",
+          "size": 45449054,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Upflix - Streaming Tracker",
       "bundleIdentifier": "com.douglas.upflix",
       "developerName": "Douglas Alves",
@@ -31709,38 +31741,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01478.ipa",
           "size": 68598629,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Imprint: Visual Micro Learning",
-      "bundleIdentifier": "com.polywise.weekly",
-      "developerName": "Polywise, Inc.",
-      "subtitle": "Unlocked premium features for visual micro learning",
-      "localizedDescription": "Imprint is your visual guide to the world's most important knowledge, helping you master essential topics in psychology, philosophy, history, finance, leadership, business, health, science, technology and more through elegant visuals and bite-sized sessions. This enhanced build unlocks premium features, giving you full access to the app's complete catalog and advanced learning tools without restrictions.\n\nWith premium features unlocked, you can explore the rapidly expanding course library, take challenging daily quizzes to retain what you learn, save and review key insights and visuals, and complete chapters in two minutes or less. The app's visual approach clarifies complex concepts quickly, keeping you focused and engaged.\n\nEnjoy an uninterrupted learning experience with all premium content and features available from the start, so you can dive straight into the world's most important knowledge.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01404.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01406.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01405.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01408.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01407.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01409.jpg"
-      ],
-      "category": "Education",
-      "version": "6.0.14",
-      "versionDate": "2026-12-14T07:47:22.532+00:00",
-      "versionDescription": "Premium features unlocked for full access to all content and tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01416.ipa",
-      "size": 149423666,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "6.0.14",
-          "date": "2026-12-14T07:47:22.532+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all content and tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01416.ipa",
-          "size": 149423666,
-          "minOSVersion": "16.0"
         }
       ]
     }
