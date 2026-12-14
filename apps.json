@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Rune Night",
+      "bundleIdentifier": "com.bantamforge.runenight",
+      "developerName": "min ki Hong",
+      "subtitle": "Survivor roguelike with damage, defense & speed mods",
+      "localizedDescription": "Rune Night is a survivor-style roguelike where you dodge endless swarms, purify defeated monsters to fight by your side, and build your power with every level up. This enhanced build adds a set of gameplay modifiers that let you tailor the challenge and progress faster.\n\nInside this version you can activate a damage multiplier to hit enemies harder, a defense multiplier to withstand more punishment, and a game speed multiplier to speed up or slow down the action. You can also add currencies to your balance and enjoy the game without any advertisements interrupting your runs.\n\nAll modifiers are designed to give you more control over your survivor experience while keeping the core loop of dodging, purifying, and growing your legion intact.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06636.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06637.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06639.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06640.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06641.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06638.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.18",
+      "versionDate": "2026-12-14T09:06:57.214+00:00",
+      "versionDescription": "Version 1.1.18 includes the damage, defense, and game speed multipliers, currency addition, and ad removal for a customized survivor experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06642.ipa",
+      "size": 276212504,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1.18",
+          "date": "2026-12-14T09:06:57.214+00:00",
+          "localizedDescription": "Version 1.1.18 includes the damage, defense, and game speed multipliers, currency addition, and ad removal for a customized survivor experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06642.ipa",
+          "size": 276212504,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Paint by Number Coloring Game",
       "bundleIdentifier": "com.paint.bynumber",
       "developerName": "Oakever Games",
