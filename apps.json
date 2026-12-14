@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "FINAL FORTUNE: Roguelike RPG",
+      "bundleIdentifier": "com.GreenOnion.FinalFortune",
+      "developerName": "SUNGBO PARK",
+      "subtitle": "Mod menu with damage, defence, god mode & unlimited currencies",
+      "localizedDescription": "FINAL FORTUNE is a full-fledged strategy roguelike RPG for mobile. Assemble an expedition from a diverse cast of allies and stand against an overwhelming power, with unique turn-based combat and the tension of permadeath giving every run depth and immersion. This enhanced build adds a built-in mod menu that lets you reshape the challenge to your liking.\n\nThe mod menu includes a damage multiplier to boost your attack power, a defence multiplier to increase your survivability, and a Never Die option that grants full immunity during combat. A move speed multiplier lets you navigate the battlefield faster, while No Skill Cooldown removes waiting periods so you can use abilities freely. Currency tools include Freeze Currencies to lock your resources at their current values, Unlimited Currencies for endless spending power, and Unlimited Currencies v2 which increases your resources instead of decreasing them when you spend. Full Game Unlocked gives you access to all content without restrictions.\n\nEach expedition may take less than 10 minutes, but even that short journey is full of tough calls and hard choices. Procedurally generated content means no two expeditions are alike, and depending on your allies and what you encounter, your path to victory changes too. There is no gacha and no ads, so you can focus entirely on the fun of fighting, exploring, and planning your strategy while competing for the top score.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06602.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06603.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06607.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06604.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06606.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06605.jpg"
+      ],
+      "category": "Games",
+      "version": "5.0.1",
+      "versionDate": "2026-12-14T09:05:50.783+00:00",
+      "versionDescription": "Version 5.0.1 includes the full mod menu with damage and defence multipliers, Never Die, move speed multiplier, no skill cooldown, currency freeze and unlimited options, plus full game unlock.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06608.ipa",
+      "size": 175729697,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.0.1",
+          "date": "2026-12-14T09:05:50.783+00:00",
+          "localizedDescription": "Version 5.0.1 includes the full mod menu with damage and defence multipliers, Never Die, move speed multiplier, no skill cooldown, currency freeze and unlimited options, plus full game unlock.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06608.ipa",
+          "size": 175729697,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Random Dice 2",
+      "bundleIdentifier": "com.percent.ios.randomdice2",
+      "developerName": "111%",
+      "subtitle": "Tower defense with damage & SP multipliers, free merge, no ads",
+      "localizedDescription": "Random Dice 2 is a strategic tower defense game where you build decks of dice and outplay opponents in fair, skill-based battles. This enhanced build adds powerful gameplay modifiers on top of the original experience, giving you direct control over your dice performance.\n\nInside this version you get a damage multiplier to boost your dice attack power, an SP gain multiplier to accelerate ability point accumulation, and the freedom to merge any dice so you can design fully custom formations. Ads are also removed for uninterrupted play, letting you focus entirely on strategy and deck building.\n\nWhether you are climbing the ranks or experimenting with creative dice combinations, these tweaks make every match faster, smoother, and more customizable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06495.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06490.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06491.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06493.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06494.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06492.jpg"
+      ],
+      "category": "Games",
+      "version": "1.2.3",
+      "versionDate": "2026-12-14T09:05:10.619+00:00",
+      "versionDescription": "Initial release of the enhanced build based on version 1.2.3, featuring damage and SP multipliers, unrestricted dice merging, and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06496.ipa",
+      "size": 327683946,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.2.3",
+          "date": "2026-12-14T09:05:10.619+00:00",
+          "localizedDescription": "Initial release of the enhanced build based on version 1.2.3, featuring damage and SP multipliers, unrestricted dice merging, and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06496.ipa",
+          "size": 327683946,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Red Pandadada: Idle RPG",
       "bundleIdentifier": "com.jihyeongjeon001.redpanda",
       "developerName": "Jihyeong Jeon",
