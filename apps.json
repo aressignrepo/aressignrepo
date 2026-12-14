@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Grim Soul: Survival Magic RPG",
+      "bundleIdentifier": "fantasy.survival.game.rpg",
+      "developerName": "Brickworks Games",
+      "subtitle": "Enhanced survival RPG with mod menu and unlocked features",
+      "localizedDescription": "Grim Soul is a dark fantasy survival RPG set in the cursed Plaguelands, where you explore a mysterious world, fight through challenging dungeons, and uncover the secrets of the Gray Decay. This enhanced build includes a mod menu that unlocks powerful features to help you survive and thrive in this harsh realm.\n\nThe mod menu provides a range of advantages, including unlimited resources, god mode, and other gameplay enhancements. You can craft multiple items at once, access new black items, and navigate the Dungeon of the Forsaken and Dungeon of the Torturers with a new floor-moving system. The Pilgrim's Feast event brings festive recipes, turkeys, and the Turkey Boss challenge.\n\nWith these tweaks, you can focus on exploration and combat without the usual grind, making it easier to build your stronghold, craft powerful gear, and conquer the Plaguelands.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08921.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08922.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08926.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08925.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08924.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08923.jpg"
+      ],
+      "category": "Games",
+      "version": "8.7.1",
+      "versionDate": "2026-12-14T21:39:31.843+00:00",
+      "versionDescription": "Enhanced build with mod menu and unlocked features. Includes Pilgrim's Feast event, new black items, and improved dungeon navigation.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08927.ipa",
+      "size": 431119100,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.7.1",
+          "date": "2026-12-14T21:39:31.843+00:00",
+          "localizedDescription": "Enhanced build with mod menu and unlocked features. Includes Pilgrim's Feast event, new black items, and improved dungeon navigation.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08927.ipa",
+          "size": 431119100,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Yacine Player TV M3U IPTV",
       "bundleIdentifier": "com.yacine.YacineEgybestIPTV",
       "developerName": "Yacine",
@@ -31402,38 +31434,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02207.ipa",
           "size": 125336517,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Deepstash: Smarter Every Day!",
-      "bundleIdentifier": "com.deepstash.application",
-      "developerName": "Brainstash, Inc",
-      "subtitle": "Unlocked premium features with any account login",
-      "localizedDescription": "Deepstash helps you learn something new in just 5 minutes a day with carefully curated ideas from the world's most popular books, presented through beautiful art and a delightfully focused reading experience. This enhanced build unlocks premium features, so you can simply log in with any account to access the full experience.\n\nWith the premium features unlocked, you can enjoy an ad-free learning environment, unlimited access to curated idea cards, and the ability to save and organize your favorite insights without restrictions. Dive into bite-sized wisdom from bestselling books like Atomic Habits, The Psychology of Money, and Think and Grow Rich, all distilled into simple, memorable insights paired with stunning artwork.\n\nWhether you're looking to build a daily learning habit or explore profound thoughts at a glance, this version removes barriers and lets you focus entirely on becoming the smartest person in the room.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02223.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02227.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02224.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02222.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02226.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02225.jpg"
-      ],
-      "category": "Education",
-      "version": "35.0.0",
-      "versionDate": "2026-12-14T07:54:29.992+00:00",
-      "versionDescription": "Premium features unlocked. Log in with any account to access the full experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02228.ipa",
-      "size": 65713707,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "35.0.0",
-          "date": "2026-12-14T07:54:29.992+00:00",
-          "localizedDescription": "Premium features unlocked. Log in with any account to access the full experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02228.ipa",
-          "size": 65713707,
-          "minOSVersion": "16.4"
         }
       ]
     }
