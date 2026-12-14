@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Weather Live° - Local Forecast",
+      "bundleIdentifier": "com.apalonapps.wlf",
+      "developerName": "Mosaic S.r.l.",
+      "subtitle": "Unlocked premium weather features for accurate local forecasts",
+      "localizedDescription": "Weather Live° - Local Forecast provides accurate weather forecasts and animated weather scenes to help you plan your day. This enhanced build unlocks premium features, giving you full access to all weather parameters, customizable layouts, and detailed forecasts without restrictions.\n\nEnjoy unlocked premium capabilities including adjustable weather layouts, bad weather warnings and alerts, daily weather reports, and detailed parameters such as feels-like temperature, pressure, precipitation, humidity, wind speed, and visibility. The app offers breathtaking animated backgrounds that reflect current conditions, making your forecast as visual as nature itself.\n\nTrack weather for multiple locations worldwide with local times, view hourly and 7-day forecasts, and receive severe weather alerts. All premium features are unlocked for a complete weather experience.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00193.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00194.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00195.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00196.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00197.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00198.jpg"
+      ],
+      "category": "Utilities",
+      "version": "7.24.46",
+      "versionDate": "2026-12-14T06:52:38.407+00:00",
+      "versionDescription": "Premium features unlocked for full access to weather forecasts and customization.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00199.ipa",
+      "size": 172933544,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.24.46",
+          "date": "2026-12-14T06:52:38.407+00:00",
+          "localizedDescription": "Premium features unlocked for full access to weather forecasts and customization.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00199.ipa",
+          "size": 172933544,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "NoPing",
       "bundleIdentifier": "com.noping.gaming.vpn",
       "developerName": "1ncrivel Sistemas",
