@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Weather",
+      "bundleIdentifier": "com.impalastudios.theweatherfree",
+      "developerName": "Impala Studios",
+      "subtitle": "Unlocked premium weather features and ad-free experience",
+      "localizedDescription": "Weather is your go-to app for accurate local forecasts, live precipitation radar, and storm tracking. This enhanced build unlocks premium features, giving you full access to advanced tools without restrictions.\n\nEnjoy an ad-free experience along with unlocked premium capabilities such as hurricane radar, extended rain radar, and premium customer support. Check hourly and 10-day forecasts, track wind direction and speed, monitor humidity, pressure, visibility, UV index, and sunrise/sunset times.\n\nStay ahead of severe weather with the storm tracker for hurricanes, cyclones, tornadoes, and typhoons. Save unlimited locations and use Split View and Dark Mode for a seamless experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03270.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03274.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03268.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03271.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03273.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03272.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.0.19",
+      "versionDate": "2026-12-14T08:04:15.799+00:00",
+      "versionDescription": "Unlocked premium features and removed ads for an enhanced weather experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03281.ipa",
+      "size": 227851835,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.0.19",
+          "date": "2026-12-14T08:04:15.799+00:00",
+          "localizedDescription": "Unlocked premium features and removed ads for an enhanced weather experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03281.ipa",
+          "size": 227851835,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Dynamic Island: Wallpapers HD",
       "bundleIdentifier": "com.deepansh.notch.NotchedOut",
       "developerName": "European Apps Solutions",
