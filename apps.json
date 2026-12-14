@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Final Fantasy IV (3D Remake)+",
+      "bundleIdentifier": "com.square-enix.FinalFantasy4Arcade",
+      "developerName": "SQUARE ENIX",
+      "subtitle": "Classic RPG with 3D visuals and voice acting",
+      "localizedDescription": "FINAL FANTASY IV (3D REMAKE)+ brings the classic 1991 RPG to Apple Arcade with enhanced 3D graphics and full voice acting. This version includes the original story of Cecil and his journey from Dark Knight to Paladin, featuring the Active Time Battle system and the Augment system for customizing character abilities.\n\nExperience the dramatic narrative with voiced event scenes and emotional character portrayals. The game also includes a new mapping feature that reveals dungeons as you explore, along with updated controls and support for analog sticks. Whether you're a longtime fan or new to the series, this remake offers a faithful yet refreshed way to enjoy one of the most beloved entries in the FINAL FANTASY franchise.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04713.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04715.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04717.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04714.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04712.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04716.jpg"
+      ],
+      "category": "Games",
+      "version": "2.0.4",
+      "versionDate": "2026-12-14T08:21:49.962+00:00",
+      "versionDescription": "Now supports analog stick controls for improved gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04718.ipa",
+      "size": 578055622,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.4",
+          "date": "2026-12-14T08:21:49.962+00:00",
+          "localizedDescription": "Now supports analog stick controls for improved gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04718.ipa",
+          "size": 578055622,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Sonic Dash+",
       "bundleIdentifier": "com.sega.sonicdashplus",
       "developerName": "SEGA",
