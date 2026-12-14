@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Age of Spirits",
+      "bundleIdentifier": "leyi.ageofspirits",
+      "developerName": "LEXIANGCO.,LIMITED",
+      "subtitle": "Tribe-building strategy with damage & defense multipliers",
+      "localizedDescription": "Age of Spirits is a dark fantasy strategy game where you lead a primitive tribe as its Chief, guiding your people through a world of ancient wicked gods and forgotten magic. This enhanced build includes a built-in mod menu that gives you two powerful multipliers to dominate every battle.\n\nThe damage multiplier lets you increase the power of your attacks, making every strike more devastating. The defense multiplier reinforces your defenses, helping your tribe withstand enemy assaults. These tweaks are accessible through the mod menu, allowing you to adjust them as you see fit.\n\nBeyond the mods, the core game offers deep tribe management: awaken shamans, summon legendary heroes, and expand your village from a flickering hearth-fire to a thriving stronghold. Whether you're reclaiming wandering savages or pushing through expeditions, this version gives you the edge to rise above the dark.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05881.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05883.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05886.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05885.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05882.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05884.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.9",
+      "versionDate": "2026-12-14T08:56:14.698+00:00",
+      "versionDescription": "Version 1.1.9 includes the damage and defense multipliers via mod menu, plus the Auto Next Stage feature for VIP 3 and new Fair Swap options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05887.ipa",
+      "size": 707020644,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1.9",
+          "date": "2026-12-14T08:56:14.698+00:00",
+          "localizedDescription": "Version 1.1.9 includes the damage and defense multipliers via mod menu, plus the Auto Next Stage feature for VIP 3 and new Fair Swap options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05887.ipa",
+          "size": 707020644,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Rogue Path: Roguelike RPG",
       "bundleIdentifier": "com.funmech.roguepath",
       "developerName": "Deniz Busra Ozdiyar",
