@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MBC Shahid",
+      "bundleIdentifier": "net.mbc.shahid-iphone",
+      "developerName": "MBC Group",
+      "subtitle": "Watch free series without ads on MBC Shahid",
+      "localizedDescription": "MBC Shahid is the leading Arabic entertainment platform for exclusive series, blockbuster movies, live TV, and sports. This enhanced build removes advertisements from free series playback, letting you enjoy your favorite shows without interruptions.\n\nWatch free series ad-free with a cleaner, uninterrupted viewing experience. All core MBC Shahid features remain available, including Arabic Originals, exclusive dramas, comedies, movies, live TV channels, and live events. The tweak specifically targets ad removal during free series streaming, so you can binge-watch comfortably.\n\nEnjoy the same refreshed interface and content library while benefiting from an ad-free experience on free series. No subscriptions or additional setup required beyond installing this modified version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08332.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08333.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08334.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08335.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08337.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08336.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "8.13.1",
+      "versionDate": "2026-12-14T18:50:17.905+00:00",
+      "versionDescription": "Updated to version 8.13.1 with ad removal for free series playback, providing an uninterrupted viewing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08338.ipa",
+      "size": 66451844,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "8.13.1",
+          "date": "2026-12-14T18:50:17.905+00:00",
+          "localizedDescription": "Updated to version 8.13.1 with ad removal for free series playback, providing an uninterrupted viewing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08338.ipa",
+          "size": 66451844,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Solitaire Associations Journey",
       "bundleIdentifier": "com.hitappsgames.wordsolitaire",
       "developerName": "Hitapps Games LTD",
@@ -31707,38 +31739,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01435.ipa",
           "size": 26765218,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Reverso Context Translator",
-      "bundleIdentifier": "com.softissimo.ReversoContext",
-      "developerName": "Theo Hoffenberg",
-      "subtitle": "Premium unlocked translator with offline dictionaries",
-      "localizedDescription": "Reverso Context Translator helps you translate and learn millions of words and expressions, so you can express yourself like a native speaker. This enhanced build unlocks premium features, giving you full access to advanced translation tools, offline dictionaries, and an ad-free experience without any subscription.\n\nWith the premium features unlocked, you can enjoy unlimited translations, access to all language pairs, and enhanced learning tools. The app provides instant translations of selected text while reading in your browser or any other app, and it uses real-life examples from official documents, movie subtitles, and product descriptions to ensure accurate and natural results.\n\nWhether you are a student, teacher, or business professional, this version removes all limitations, allowing you to master a foreign language with confidence. No ads, no interruptions, just seamless translation and learning.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01353.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01354.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01351.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01349.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01352.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01350.jpg"
-      ],
-      "category": "Education",
-      "version": "18.4",
-      "versionDate": "2026-12-14T07:46:49.537+00:00",
-      "versionDescription": "Premium features unlocked in this version. Enjoy ad-free translation and full access to all dictionaries and language tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01355.ipa",
-      "size": 165268875,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "18.4",
-          "date": "2026-12-14T07:46:49.537+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Enjoy ad-free translation and full access to all dictionaries and language tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01355.ipa",
-          "size": 165268875,
-          "minOSVersion": "15.0"
         }
       ]
     }
