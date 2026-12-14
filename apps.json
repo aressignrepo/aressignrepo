@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "APTV",
+      "bundleIdentifier": "com.kimen.aptvpro",
+      "developerName": "Suzhou Xiying Guangnian Technology Co., Ltd",
+      "subtitle": "IPTV player with unlocked premium features",
+      "localizedDescription": "APTV is a high-quality IPTV player that lets you watch live TV channels and movies through IPTV subscriptions. This enhanced build unlocks all premium features, giving you full access to the app's advanced capabilities without any restrictions.\n\nWith APTV, you can play M3U playlists, view EPG electronic program guides, and manage channels with categories, favorites, and history. It supports multiple streaming protocols including HLS, HTTP, and RTMP, with hardware decoding for H.264/H.265, 4K/HDR/HLG, picture-in-picture, and AirPlay/DLNA casting. All premium features are unlocked in this version, so you can enjoy the complete IPTV experience.\n\nThis build also includes stability fixes to ensure smooth playback and a reliable user experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09052.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09056.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09055.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09054.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09053.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "9.3.11",
+      "versionDate": "2026-12-14T22:28:49.259+00:00",
+      "versionDescription": "Unlocked all premium features and included crash fixes for a more stable IPTV viewing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09057.ipa",
+      "size": 41559469,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "9.3.11",
+          "date": "2026-12-14T22:28:49.259+00:00",
+          "localizedDescription": "Unlocked all premium features and included crash fixes for a more stable IPTV viewing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09057.ipa",
+          "size": 41559469,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Live Football TV. Soccer Score",
       "bundleIdentifier": "com.football.streams",
       "developerName": "Aleksandr Alekseev",
@@ -31303,38 +31334,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02453.ipa",
           "size": 36349654,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Coconote - AI Note Taker",
-      "bundleIdentifier": "com.bbauman.Scripty",
-      "developerName": "Quizlet Inc",
-      "subtitle": "AI note taker with all premium features unlocked",
-      "localizedDescription": "Coconote is an AI-powered note-taking app that records lectures and automatically generates study guides, quizzes, and flashcards from your notes. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nWith the premium features unlocked, you can record unlimited lectures, generate unlimited study materials, and use all AI-powered features without any paywalls. Manage your notes effortlessly and boost your study efficiency with this fully unlocked version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02450.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02449.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02447.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02451.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02452.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02448.jpg"
-      ],
-      "category": "Education",
-      "version": "2.54",
-      "versionDate": "2026-12-14T07:56:23.291+00:00",
-      "versionDescription": "All premium features are now unlocked in this version. Enjoy unlimited access to AI note-taking, study guides, quizzes, and flashcards.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02454.ipa",
-      "size": 53058894,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "2.54",
-          "date": "2026-12-14T07:56:23.291+00:00",
-          "localizedDescription": "All premium features are now unlocked in this version. Enjoy unlimited access to AI note-taking, study guides, quizzes, and flashcards.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02454.ipa",
-          "size": 53058894,
-          "minOSVersion": "26.0"
         }
       ]
     }
