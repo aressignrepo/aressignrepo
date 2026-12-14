@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Hockey All Stars 24",
+      "bundleIdentifier": "com.distinctivegames.hockeyallstars2",
+      "developerName": "Distinctive Games",
+      "subtitle": "Debug menu unlocked for advanced game testing",
+      "localizedDescription": "Hockey All Stars 24 brings fast-paced hockey action to your device. Build your dream team, customize jerseys and logos, and compete in the All-Star League or Club Mode against players worldwide. This enhanced build includes a hidden Debug Menu that gives you access to developer tools and settings normally unavailable in the standard version.\n\nThe Debug Menu allows you to tweak various game parameters, test features, and explore behind-the-scenes options. Whether you're curious about game mechanics or want to experiment with different settings, this version provides additional flexibility beyond the standard gameplay.\n\nEnjoy the core hockey experience with the added benefit of developer-level access. Deke, slap shot, and fight your way to victory while exploring the extra tools included in this modified IPA.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06889.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06886.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06887.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06891.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06890.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06888.jpg"
+      ],
+      "category": "Games",
+      "version": "2.4.0",
+      "versionDate": "2026-12-14T09:12:20.336+00:00",
+      "versionDescription": "Version 2.4.0 includes the Debug Menu, providing access to hidden development tools and settings.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06893.ipa",
+      "size": 360828359,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-12-14T09:12:20.336+00:00",
+          "localizedDescription": "Version 2.4.0 includes the Debug Menu, providing access to hidden development tools and settings.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06893.ipa",
+          "size": 360828359,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "Barra Alsalfah: Imposter Game",
+      "bundleIdentifier": "com.tableknightgames.barraalsalfah",
+      "developerName": "Abdulrahman Alshimemeri",
+      "subtitle": "Free store purchases and unlimited points in this party game",
+      "localizedDescription": "Barra Alsalfah is a party game where one player is the imposter. Everyone gets the same secret word except the imposter, who has to fake it. Ask questions, listen closely and find out who's lying. This enhanced build includes a free store, letting you purchase items and then cancel the purchase, and unlimited points that you can refresh by exiting and re-entering the game after your first visit.\n\nEnjoy the full party experience with 3 to 20 players on one phone, offline play, and a wide range of topics from food and anime to video games and K-pop. The free store unlock means you can access premium content without paying, and the unlimited points system lets you keep playing without restrictions. Simply enter the game for the first time, exit, and re-enter to activate unlimited points.\n\nWhether you're at a party, family night, or on a trip, Barra Alsalfah brings everyone together. With the tweaked store and points, you can focus on the fun and suspicion without worrying about in-app purchases.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07007.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07012.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07009.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07008.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07010.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07011.jpg"
+      ],
+      "category": "Games",
+      "version": "2.1.1",
+      "versionDate": "2026-12-14T09:12:20.152+00:00",
+      "versionDescription": "Version 2.1.1 includes a free store for in-app purchases and unlimited points. To activate unlimited points, enter the game for the first time, exit, and then re-enter.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07013.ipa",
+      "size": 28675361,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2026-12-14T09:12:20.152+00:00",
+          "localizedDescription": "Version 2.1.1 includes a free store for in-app purchases and unlimited points. To activate unlimited points, enter the game for the first time, exit, and then re-enter.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07013.ipa",
+          "size": 28675361,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Zombastic: Time to Survive",
       "bundleIdentifier": "com.playmotional.survival",
       "developerName": "Playmotional LTD",
