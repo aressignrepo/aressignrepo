@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Scanner Pro: Scan PDF Document",
+      "bundleIdentifier": "com.readdle.Scanner",
+      "developerName": "Readdle Technologies Limited",
+      "subtitle": "Professional document scanner with all premium features unlocked",
+      "localizedDescription": "Scanner Pro is a professional document scanner that turns your iPhone or iPad into a portable scan-to-PDF tool. This enhanced build unlocks all premium features, giving you full access to advanced scanning, editing, and export capabilities without any restrictions.\n\nWith all premium features unlocked, you can scan documents, receipts, IDs, books, and photos with automatic edge detection and perspective correction. Digitize and restore old photos in color, black & white, or grayscale, and annotate scans with highlights, writing, and drawings. Convert any scan into a searchable PDF, export as PDF, Word, PowerPoint, or JPG, merge multiple pages into a single document, and add or remove password protection. Sign documents with your signature and organize scans into folders with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01334.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01335.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01336.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01339.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01337.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01338.jpg"
+      ],
+      "category": "Productivity",
+      "version": "9.1.1",
+      "versionDate": "2026-12-14T07:46:39.622+00:00",
+      "versionDescription": "All premium features unlocked in this version. Scan, edit, and export documents without limitations.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01346.ipa",
+      "size": 153595531,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "9.1.1",
+          "date": "2026-12-14T07:46:39.622+00:00",
+          "localizedDescription": "All premium features unlocked in this version. Scan, edit, and export documents without limitations.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01346.ipa",
+          "size": 153595531,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Tripsy: Travel Planner",
       "bundleIdentifier": "app.tripsy.ios",
       "developerName": "Tripsy LLC",
