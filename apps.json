@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Locket LRD",
+      "bundleIdentifier": "com.locket.Locket",
+      "developerName": "Locket Labs, Inc.",
+      "subtitle": "Locket with photo uploads from your camera roll and editing",
+      "localizedDescription": "Locket LRD is an enhanced version of the popular Locket Widget app that lets you share live photos with your best friends directly on your Home Screen. This modified build adds the ability to upload photos from your camera roll and edit them before sending, giving you more flexibility than the standard camera-only capture.\n\nWith Locket LRD, you can take a photo with the camera or choose an existing image from your photo library, then use the built-in editing tools to crop, adjust, or enhance it before sharing. The app still delivers the core Locket experience: instant photo updates from friends on your widget, a close-friends-only environment with a 20-friend limit, and a focus on real moments without follower counts.\n\nPlease note that this version does not support repeated uploads (duplicate posts). Enjoy the added convenience of uploading and editing photos while keeping the intimate, real-time sharing that makes Locket special.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05321.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05325.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05324.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05322.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05326.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05323.jpg"
+      ],
+      "category": "Social",
+      "version": "2.22.0",
+      "versionDate": "2026-12-14T08:33:50.087+00:00",
+      "versionDescription": "This update adds the ability to upload photos from your camera roll and edit them before sharing. Note: repeated uploads are not supported.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05327.ipa",
+      "size": 297314369,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.22.0",
+          "date": "2026-12-14T08:33:50.087+00:00",
+          "localizedDescription": "This update adds the ability to upload photos from your camera roll and edit them before sharing. Note: repeated uploads are not supported.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05327.ipa",
+          "size": 297314369,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "TikTok Dark",
       "bundleIdentifier": "com.zhiliaoapp.musicallydark",
       "developerName": "TikTok Pte. Ltd.",
