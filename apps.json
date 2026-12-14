@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Havocrown",
+      "bundleIdentifier": "com.ryujinlabs.havocrown",
+      "developerName": "Ryujin Labs",
+      "subtitle": "Reveal map and enemies in Havocrown online arenas",
+      "localizedDescription": "Havocrown is an online multiplayer arena game where you choose a fighter, team up in Temple War, battle for the Great Crown in Crown Clash, or fight to be the last one standing in Survival. This enhanced build adds a reveal map feature that shows the full arena layout and a reveal enemies feature that displays enemy fighter locations, giving you a strategic advantage in every match.\n\nWith the map fully revealed, you can plan your movements and ambushes more effectively. The enemy reveal feature lets you track opponent positions in real time, making it easier to avoid danger or set up attacks. These tweaks are designed to give you an edge while you unlock fighters, build your roster, and master each fighter's abilities.\n\nOnline play requires an internet connection. Optional Crystals and Gold packs are available through in-app purchases.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08448.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08452.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08447.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08450.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08451.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08449.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.1",
+      "versionDate": "2026-12-14T19:23:35.568+00:00",
+      "versionDescription": "Added reveal map and reveal enemies features for enhanced gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08453.ipa",
+      "size": 319602106,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-14T19:23:35.568+00:00",
+          "localizedDescription": "Added reveal map and reveal enemies features for enhanced gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08453.ipa",
+          "size": 319602106,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "TV Plus",
       "bundleIdentifier": "tv.plus.shahid.watch.ios",
       "developerName": "LIMEX MIDDLE EAST L.L.C-FZ",
@@ -31696,38 +31728,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01576.ipa",
           "size": 61782511,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Btolat - Live Scores & News",
-      "bundleIdentifier": "com.btolat.app",
-      "developerName": "Content Ventures",
-      "subtitle": "Ad-free football scores, news, and match coverage",
-      "localizedDescription": "Btolat keeps you up to date with the latest football news and live scores, offering comprehensive coverage of more than 55 Arab, local, European, and international competitions. This enhanced build removes all advertisements, so you can follow matches, goals, summaries, and highlights without interruptions.\n\nStay informed with real-time updates on your favorite teams and leagues, including the Egyptian Premier League, Saudi Pro League, English Premier League, La Liga, UEFA Champions League, and more. The app delivers instant notifications for goals, match start and end, and red cards, with full control over each alert type.\n\nEnjoy a cleaner, faster experience with no ads, letting you focus on the action and the latest football news from around the world.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01557.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01560.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01556.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01561.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01559.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01558.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.3.6",
-      "versionDate": "2026-12-14T07:48:10.906+00:00",
-      "versionDescription": "This version removes all advertisements for an uninterrupted football experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01568.ipa",
-      "size": 23187977,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "3.3.6",
-          "date": "2026-12-14T07:48:10.906+00:00",
-          "localizedDescription": "This version removes all advertisements for an uninterrupted football experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01568.ipa",
-          "size": 23187977,
-          "minOSVersion": "16.4"
         }
       ]
     }
