@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Wearfit Pro",
+      "bundleIdentifier": "com.hth.wearUp",
+      "developerName": "Shenzhen Weike Technology Co., Ltd.",
+      "subtitle": "Unlocked premium health & fitness tracking features",
+      "localizedDescription": "Wearfit Pro is a comprehensive health and fitness companion that connects to your smart bracelet to track steps, workouts, sleep, heart rate, and more. This enhanced build unlocks premium features so you can access advanced analytics and personalized health guidance without subscription restrictions.\n\nWith the premium features unlocked, you can dive deeper into your exercise records, view detailed step analysis, and get closer to your health goals. The app syncs with HealthKit to consolidate your activity data, giving you a complete picture of your daily movement and overall wellness.\n\nEnjoy an ad-free experience and all the tools you need to understand and manage your health more effectively, right from your wrist.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02469.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02467.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02472.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02470.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02473.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02471.jpg"
+      ],
+      "category": "Utilities",
+      "version": "7.11.26",
+      "versionDate": "2026-12-14T07:58:33.767+00:00",
+      "versionDescription": "Premium features unlocked in this version. Optimized user experience and fixed known issues.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02481.ipa",
+      "size": 348918315,
+      "minOSVersion": "13.6",
+      "versions": [
+        {
+          "version": "7.11.26",
+          "date": "2026-12-14T07:58:33.767+00:00",
+          "localizedDescription": "Premium features unlocked in this version. Optimized user experience and fixed known issues.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02481.ipa",
+          "size": 348918315,
+          "minOSVersion": "13.6"
+        }
+      ]
+    },
+    {
       "name": "English Mastery: TOEIC & IELTS",
       "bundleIdentifier": "com.TOEICFullTest",
       "developerName": "Doan Dat",
