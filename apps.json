@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Learn Chinese: Readle Mandarin",
+      "bundleIdentifier": "com.hello.chinese",
+      "developerName": "A-Type Technologies",
+      "subtitle": "Unlocked premium features for learning Chinese",
+      "localizedDescription": "Learn Chinese: Readle Mandarin is a top-rated language-learning app that helps you master Mandarin through real-world news and stories, from HSK1 beginner to HSK5 advanced levels. This enhanced build unlocks premium features, giving you full access to all learning content and tools without restrictions. Simply sign in with your Google account to activate the unlocked features.\n\nWith this version, you can enjoy all premium lessons, flashcards, quizzes, and interactive learning tools without any paywalls. The app is designed to help you learn Chinese vocabulary, pinyin, grammar, and more in just 10 minutes a day. Whether you're preparing for exams, improving conversation skills, or planning to live in China, this unlocked version provides everything you need for effective language immersion.\n\nAll graded lessons and real-world stories are available at your fingertips, allowing you to progress from beginner to advanced levels seamlessly. The premium features are fully accessible, making your Chinese learning journey smoother and more enjoyable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01012.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01013.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01017.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01016.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01015.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01014.jpg"
+      ],
+      "category": "Education",
+      "version": "3.9.5",
+      "versionDate": "2026-12-14T07:43:32.321+00:00",
+      "versionDescription": "Premium features unlocked. Sign in with your Google account to access all content.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01025.ipa",
+      "size": 27624668,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.9.5",
+          "date": "2026-12-14T07:43:32.321+00:00",
+          "localizedDescription": "Premium features unlocked. Sign in with your Google account to access all content.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01025.ipa",
+          "size": 27624668,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Audio Function Generator",
       "bundleIdentifier": "at.tomgru.functiongenerator",
       "developerName": "Thomas Gruber",
