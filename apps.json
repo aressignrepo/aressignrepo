@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Galaxy Attack: Space Shooter",
+      "bundleIdentifier": "com.game.space.shooter2",
+      "developerName": "CTC Technology Limited",
+      "subtitle": "One-hit kill, god mode & instant kill mod",
+      "localizedDescription": "Galaxy Attack: Space Shooter is a classic arcade shoot 'em up where you pilot a starship to defend the galaxy from alien invaders. This enhanced build includes a mod menu that gives you a decisive advantage: one-hit kill, never die, and instant kill.\n\nWith these tweaks, every enemy and boss goes down in a single shot, your ship is invincible, and you can activate instant kill to clear the screen. Dominate the leaderboards, unlock ships faster, and experience the full campaign without the grind.\n\nThe mod menu is integrated into the game and can be toggled on or off at any time, letting you switch between normal and enhanced gameplay.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06664.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06669.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06666.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06668.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06667.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06665.jpg"
+      ],
+      "category": "Games",
+      "version": "2.042",
+      "versionDate": "2026-12-14T09:07:49.61+00:00",
+      "versionDescription": "Version 2.042 includes the mod menu with one-hit kill, never die, and instant kill features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06670.ipa",
+      "size": 285380116,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.042",
+          "date": "2026-12-14T09:07:49.61+00:00",
+          "localizedDescription": "Version 2.042 includes the mod menu with one-hit kill, never die, and instant kill features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06670.ipa",
+          "size": 285380116,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Ball of Ages",
       "bundleIdentifier": "com.ludens.WeaponBallMasters",
       "developerName": "Rollic Games",
