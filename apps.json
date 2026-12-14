@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Betomis",
+      "bundleIdentifier": "org.nxnative.0100fd201ae92000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
+      "localizedDescription": "Betomis is a Nintendo Switch game brought to iPhone, delivering the full experience on mobile. This build is specifically ported for iPhone 16 and newer devices and requires iOS 26 or later to run.\n\nEnjoy the complete game on your iPhone with no additional modifications or injected tweaks. The IPA is a direct port of the original Switch title, optimized for the latest iPhone hardware and iOS version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09074.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T23:08:52.412+00:00",
+      "versionDescription": "Initial release of Betomis for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09075.ipa",
+      "size": 66486057,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T23:08:52.412+00:00",
+          "localizedDescription": "Initial release of Betomis for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09075.ipa",
+          "size": 66486057,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Dungeons and Goblins",
       "bundleIdentifier": "org.nxnative.0100c1e01cee6000",
       "developerName": "NxNative",
@@ -31278,38 +31304,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02538.ipa",
           "size": 56810253,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Floraya: Emotional Support",
-      "bundleIdentifier": "digital.euforia",
-      "developerName": "Euforia Mental Health Apps LTD",
-      "subtitle": "Unlocked premium emotional support and therapy features",
-      "localizedDescription": "Floraya provides daily emotional support, tenderness, and moral encouragement through a voice-based therapy program developed by experienced psychotherapists. This enhanced build unlocks premium features so you can access the full Loving Voice Therapy experience without restrictions.\n\nThe unlocked version includes all premium emotional support sessions, recovery programs for difficult relationships, and personalized audio schedules. You can revisit previous sessions, explore new avatars, music, soundscapes, and supportive resources, all designed to help you move through life's difficult moments faster and easier.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02490.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02491.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02493.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02494.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02492.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02495.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "1.2.37",
-      "versionDate": "2026-12-14T07:56:44.041+00:00",
-      "versionDescription": "Unlocked premium features and full access to emotional support programs.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02496.ipa",
-      "size": 76805964,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.2.37",
-          "date": "2026-12-14T07:56:44.041+00:00",
-          "localizedDescription": "Unlocked premium features and full access to emotional support programs.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02496.ipa",
-          "size": 76805964,
-          "minOSVersion": "16.0"
         }
       ]
     }
