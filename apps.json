@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Kingdom Rush Battles: TD Game",
+      "bundleIdentifier": "com.ironhidegames.kingdomrush.mp",
+      "developerName": "Ironhide S.A.",
+      "subtitle": "PvP tower defense with dumb enemy & free tower mods",
+      "localizedDescription": "Kingdom Rush Battles is the PvP tower defense game from the makers of the award-winning Kingdom Rush series. Charge into real-time duels against players worldwide, build towers, summon reinforcements, and outsmart your opponent to claim victory. This enhanced build includes a set of gameplay modifiers that give you a serious edge in every match.\n\nThe mod menu lets you weaken your opponent by making their AI \"dumb,\" preventing them from purchasing towers. You can also eliminate all costs for building towers, upgrading towers, and upgrading tower skills, allowing you to deploy and max out your defenses instantly. For best results, combine the free build and upgrade options with the dumb enemy toggle to dominate the arena.\n\nEnjoy the full Kingdom Rush Battles experience with these powerful tweaks, perfect for testing strategies or simply having fun with unlimited resources.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06957.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06956.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06960.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06961.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06958.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06959.jpg"
+      ],
+      "category": "Games",
+      "version": "1.26.1",
+      "versionDate": "2026-12-14T09:12:23.412+00:00",
+      "versionDescription": "Updated to version 1.26.1 with mod menu features: dumb enemy, free tower building, free tower upgrades, and free skill upgrades.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06962.ipa",
+      "size": 156986248,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.26.1",
+          "date": "2026-12-14T09:12:23.412+00:00",
+          "localizedDescription": "Updated to version 1.26.1 with mod menu features: dumb enemy, free tower building, free tower upgrades, and free skill upgrades.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06962.ipa",
+          "size": 156986248,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Cat Landlord: Idle Sim Tycoon",
+      "bundleIdentifier": "com.nep.tr.tycoon1.idle.cat.apt",
+      "developerName": "Neptune Company",
+      "subtitle": "Idle cat landlord sim with unlimited coins, free IAP & no ads",
+      "localizedDescription": "Cat Landlord: Idle Sim Tycoon is a heartwarming idle management game where a jobless cat inherits a run-down apartment building and becomes a landlord. Build rooms, welcome adorable cat tenants, and fill each space with furniture to raise the rent and turn the building into the coziest home in the neighborhood.\n\nThis enhanced build includes a set of gameplay modifications designed to remove limits and let you focus on decorating and expanding. Coins are frozen so your balance never drops, and you also get a large starting stock of coins to spend. A second unlimited-coins mode makes your balance grow instead of decrease over time. In-app purchases are free, so premium items and upgrades can be unlocked without any cost, and all ads have been removed for a clean, uninterrupted experience.\n\nRecruit tenants from the streets, sign leases, decorate rooms with furniture and skins, and watch the rent roll in as your apartment empire grows. With the tweaks in this version, you can build and customize freely without worrying about currency or ads.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06965.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06964.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06963.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06967.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06966.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06974.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-14T09:12:23.054+00:00",
+      "versionDescription": "Version 1.0.1 includes frozen coins, unlimited coin modes, free in-app purchases, and ad removal for a smoother idle landlord experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06981.ipa",
+      "size": 152498996,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-14T09:12:23.054+00:00",
+          "localizedDescription": "Version 1.0.1 includes frozen coins, unlimited coin modes, free in-app purchases, and ad removal for a smoother idle landlord experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06981.ipa",
+          "size": 152498996,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Hockey All Stars 24",
       "bundleIdentifier": "com.distinctivegames.hockeyallstars2",
       "developerName": "Distinctive Games",
