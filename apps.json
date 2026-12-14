@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Drone Strike: Gunship War",
+      "bundleIdentifier": "com.drone.strike.gunshipwar",
+      "developerName": "VNGGames",
+      "subtitle": "One-hit kill gunship shooter with drone airstrikes",
+      "localizedDescription": "Drone Strike: Gunship War puts you in command of next-generation combat drones and the legendary AC130 Gunship. This enhanced build includes a one-hit kill modification, so every shot you land eliminates enemies instantly, letting you clear battlefields with unmatched speed and precision.\n\nTake control of advanced attack drones and the iconic AC130 Gunship as you unleash precision airstrikes, rockets, and missiles on enemy positions. The one-hit kill tweak applies across combat, making every gatling gun burst and drone strike lethal. Fly military drones with authentic flight physics, complete fast-paced missions, and dominate the skies without worrying about enemy health bars.\n\nWhether you are a fan of realistic drone simulation or action-packed gunship shooters, this version delivers the full aerial combat experience with the added power of instant eliminations. Update and take back the sky.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05851.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05846.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05848.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05849.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05847.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05850.jpg"
+      ],
+      "category": "Games",
+      "version": "1.11.2",
+      "versionDate": "2026-12-14T08:52:26.817+00:00",
+      "versionDescription": "Version 1.11.2 includes the one-hit kill enhancement, allowing every shot to eliminate enemies instantly for faster, more powerful gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05852.ipa",
+      "size": 189613905,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.11.2",
+          "date": "2026-12-14T08:52:26.817+00:00",
+          "localizedDescription": "Version 1.11.2 includes the one-hit kill enhancement, allowing every shot to eliminate enemies instantly for faster, more powerful gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05852.ipa",
+          "size": 189613905,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Pizza Ready!",
       "bundleIdentifier": "io.supercent.pizzaidle",
       "developerName": "Supercent, Inc.",
