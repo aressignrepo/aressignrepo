@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "English Homework Helper - 4Ask",
+      "bundleIdentifier": "com.presbtech.ask",
+      "developerName": "PresB",
+      "subtitle": "AI homework solver with unlocked premium features",
+      "localizedDescription": "4Ask is an AI-powered English homework helper that lets you snap a photo of your assignment, check grammar, get essay writing support, and prepare for IELTS or TOEIC. This enhanced build unlocks all premium features so you can access the full AI assistant without restrictions.\n\nWith the premium features unlocked, you can instantly solve exercises, tests, and assignments by scanning them, receive detailed grammar corrections with explanations, and get fast help writing well-structured essays on any topic. The AI also provides clear answers to questions about vocabulary, communication, and English usage.\n\nAdditional unlocked capabilities include AI-powered practice tools for improving writing, speaking, and reading skills, as well as quick translation of English content into other languages. Enjoy a smoother, ad-free experience with faster loading and smarter question recognition.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02155.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02152.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02153.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02151.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02154.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02156.jpg"
+      ],
+      "category": "Education",
+      "version": "1.6.3",
+      "versionDate": "2026-12-14T07:54:09.04+00:00",
+      "versionDescription": "Premium features unlocked for full access to the AI homework helper. Includes smarter AI recognition and smoother performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02158.ipa",
+      "size": 80403711,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "1.6.3",
+          "date": "2026-12-14T07:54:09.04+00:00",
+          "localizedDescription": "Premium features unlocked for full access to the AI homework helper. Includes smarter AI recognition and smoother performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02158.ipa",
+          "size": 80403711,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "Course Hero: AI Homework Help",
       "bundleIdentifier": "com.coursehero.Course-Hero",
       "developerName": "Learneo, Inc.",
