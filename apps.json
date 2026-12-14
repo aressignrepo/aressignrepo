@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Code Runner AI Compiler & IDE",
+      "bundleIdentifier": "com.markodevcic.code-runner",
+      "developerName": "Cloudbit d.o.o.",
+      "subtitle": "AI-powered code editor and compiler with premium unlocked",
+      "localizedDescription": "Code Runner is a versatile coding editor and compiler for iOS that supports over 30 programming languages. This enhanced build unlocks all premium features, giving you full access to the AI-powered coding assistant for writing, editing, and refactoring code directly on your device.\n\nWith the premium features activated, you can leverage the built-in AI to generate code, fix bugs, and improve your scripts. The app also includes full syntax highlighting, code completion, and editor actions like undo, redo, comment lines, and indent selection. You can connect to GitHub to checkout, edit, run, and commit files from your repositories, making it a complete mobile development environment.\n\nThis version includes all premium capabilities without any restrictions, allowing you to compile and execute code in languages such as C, C++, Python, JavaScript, Swift, Java, and many more. Whether you are learning a new language or working on a project, Code Runner provides a powerful and convenient coding experience on your iPhone or iPad.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08242.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08246.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08244.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08241.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08245.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08243.jpg"
+      ],
+      "category": "Developer Tools",
+      "version": "1.6.0",
+      "versionDate": "2026-12-14T17:10:43.731+00:00",
+      "versionDescription": "Version 1.6.0 includes all premium features activated, providing full access to the AI-powered coding assistant and all advanced editor capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08247.ipa",
+      "size": 36365710,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-14T17:10:43.731+00:00",
+          "localizedDescription": "Version 1.6.0 includes all premium features activated, providing full access to the AI-powered coding assistant and all advanced editor capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08247.ipa",
+          "size": 36365710,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "MySwimPro: #1 Swim Workout App",
       "bundleIdentifier": "com.myswimpro.apps.MySwimPro",
       "developerName": "MySwimPro, Inc.",
@@ -31706,38 +31738,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01294.ipa",
           "size": 48405865,
           "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "Learn English: News by Readle",
-      "bundleIdentifier": "com.hello.english",
-      "developerName": "A-Type Technologies",
-      "subtitle": "Unlocked premium features for ad-free English learning",
-      "localizedDescription": "Learn English: News by Readle is a language learning app that uses real-world news and stories graded by CEFR level to help you master American English. This enhanced build unlocks premium features, giving you full access to all learning content without restrictions. Simply sign in with your Google account to activate the unlocked features.\n\nWith the premium features unlocked, you can enjoy an ad-free experience and access all graded reading and listening courses from A1 to C1. The app provides bite-sized daily lessons, audio narrations, comprehension exercises, and flashcard vocabulary training. Immerse yourself in real-world English content and improve your reading, listening, and vocabulary skills effectively.\n\nThis version includes all the core functionality of the original app, enhanced with unlocked premium capabilities for a seamless learning journey. No additional tweaks or modifications are injected beyond the premium unlock.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01299.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01297.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01298.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01296.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01295.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01300.jpg"
-      ],
-      "category": "Education",
-      "version": "3.9.5",
-      "versionDate": "2026-12-14T07:45:43.388+00:00",
-      "versionDescription": "Premium features unlocked. Sign in with your Google account to access all content ad-free.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01307.ipa",
-      "size": 26673796,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.9.5",
-          "date": "2026-12-14T07:45:43.388+00:00",
-          "localizedDescription": "Premium features unlocked. Sign in with your Google account to access all content ad-free.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01307.ipa",
-          "size": 26673796,
-          "minOSVersion": "15.0"
         }
       ]
     }
