@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Locket Widget",
+      "bundleIdentifier": "com.locket.Locket",
+      "developerName": "Locket Labs, Inc.",
+      "subtitle": "Live photo widget with Gold subscription unlocked",
+      "localizedDescription": "Locket Widget brings live photos from your closest friends directly to your Home Screen. This enhanced build includes the Gold subscription unlocked, giving you access to premium features without any additional purchase. Share spontaneous moments with your inner circle and see their updates instantly every time you unlock your phone.\n\nWith the Gold subscription activated, you can enjoy all the exclusive perks that come with the premium tier. This includes additional customization options, exclusive widgets, and other premium features that enhance your Locket experience. Stay connected with your best friends and family in a more personalized and feature-rich way.\n\nLocket keeps things intimate with a limit of 20 friends, ensuring your feed stays focused on the people who matter most. React to friends' photos, explore Lockets from your favorite artists, and enjoy a seamless, ad-free experience with this unlocked version.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00262.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00263.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00264.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00265.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00266.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00267.jpg"
+      ],
+      "category": "Social",
+      "version": "2.77.1",
+      "versionDate": "2026-12-14T06:59:44.007+00:00",
+      "versionDescription": "Gold subscription unlocked in this version. Enjoy all premium features without any additional cost.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00268.ipa",
+      "size": 108186332,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.77.1",
+          "date": "2026-12-14T06:59:44.007+00:00",
+          "localizedDescription": "Gold subscription unlocked in this version. Enjoy all premium features without any additional cost.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00268.ipa",
+          "size": 108186332,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "SenPlayer - Media Player",
       "bundleIdentifier": "com.wuziqi.SenPlayer",
       "developerName": "军 王",
