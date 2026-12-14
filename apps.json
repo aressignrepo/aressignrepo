@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Boxing Manager",
+      "bundleIdentifier": "com.worldtitleboxingmanager.boxingmanager",
+      "developerName": "Sport and Financial Limited",
+      "subtitle": "Unlimited money, XP, potential & free IAP in this boxing sim",
+      "localizedDescription": "Boxing Manager is a deep boxing simulation where you build a gym, manage fighters, and guide careers from amateur bouts to world titles. This enhanced build removes the grind and paywalls, giving you unlimited resources and free in-app purchases so you can focus on strategy, matchmaking, and watching your fighters rise through the ranks.\n\nAll in-app purchase restrictions are removed, and you start with unlimited cash to spend on events, upgrades, and facilities. Experience points and fighter XP are unlimited, letting you max out stats instantly. Potential points for both fighters and managers are also unlimited, so you can unlock every attribute and ability without waiting. Manager XP is unlimited as well, allowing you to level up your management skills immediately and take full control of your boxing empire.\n\nWhether you want to create custom fighters, run title eliminators, or build your own fight cards, this version gives you the freedom to play without limits. The core simulation remains intact, including the 3D fight engine, detailed fighter statistics, and full career progression, but with all the resource constraints lifted.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05980.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05983.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05979.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05981.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05978.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05982.jpg"
+      ],
+      "category": "Games",
+      "version": "27.0.4",
+      "versionDate": "2026-12-14T08:58:29.898+00:00",
+      "versionDescription": "This version includes unlimited money, XP, and potential points, plus free in-app purchases. All purchase restrictions have been removed for an unrestricted boxing management experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05984.ipa",
+      "size": 532790521,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "27.0.4",
+          "date": "2026-12-14T08:58:29.898+00:00",
+          "localizedDescription": "This version includes unlimited money, XP, and potential points, plus free in-app purchases. All purchase restrictions have been removed for an unrestricted boxing management experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05984.ipa",
+          "size": 532790521,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Modern Command Mayhem TD",
       "bundleIdentifier": "net.blastbit.mcm",
       "developerName": "Blast Bit Enterprises AB",
