@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Instagram LRD",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Enhanced Instagram with downloads, privacy tools & app lock",
+      "localizedDescription": "Instagram LRD is a modified version of Instagram that adds powerful privacy and media-saving features on top of the familiar social experience. This build includes the InstaLRD tweak, which unlocks the ability to save photos, videos, Reels, and profile pictures directly to your device, along with several privacy enhancements and customization options.\n\nWith Instagram LRD, you can view stories anonymously, keep deleted messages, and disable screenshot notifications so you can browse without alerting others. The tweak also prevents videos from looping after they end, lets you see follow status, and adds confirmation prompts for likes and follows to prevent accidental actions. For added security, you can lock the entire app with a password.\n\nAll standard Instagram features remain intact, including Reels, Stories, Direct Messages, and the Explore page. Whether you want to save content for offline viewing or simply enjoy more control over your privacy, Instagram LRD provides a seamless enhanced experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04843.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04848.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04845.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04844.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04847.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04846.jpg"
+      ],
+      "category": "Social",
+      "version": "458.0.0",
+      "versionDate": "2026-12-14T08:27:38.23+00:00",
+      "versionDescription": "Initial release of Instagram LRD based on Instagram version 458.0.0. Includes media saving, anonymous story viewing, deleted message retention, screenshot notification disabling, app lock, and more.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04849.ipa",
+      "size": 361961947,
+      "minOSVersion": "16.3",
+      "versions": [
+        {
+          "version": "458.0.0",
+          "date": "2026-12-14T08:27:38.23+00:00",
+          "localizedDescription": "Initial release of Instagram LRD based on Instagram version 458.0.0. Includes media saving, anonymous story viewing, deleted message retention, screenshot notification disabling, app lock, and more.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04849.ipa",
+          "size": 361961947,
+          "minOSVersion": "16.3"
+        }
+      ]
+    },
+    {
       "name": "Easy Lens by Snap Inc.",
       "bundleIdentifier": "com.snapchat.secret.LensMaker",
       "developerName": "Snap, Inc.",
