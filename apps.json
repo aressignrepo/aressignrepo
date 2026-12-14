@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Who's Playing? Party & Trivia",
+      "bundleIdentifier": "com.teamjalsah.app",
+      "developerName": "Ali Aldarmaki",
+      "subtitle": "Party trivia with premium subscription unlocked",
+      "localizedDescription": "Who's Playing? turns your majlis into game night. Start right away with one phone passed around the room: Trivia Showdown, Spot the Faker and Act It Out play on the phone alone, so nobody needs their own device, an account, or a login. To play on the big screen, open the web app on your TV or computer and scan the code with your phone — the TV becomes the screen and the phone the remote. You can connect the TV from Settings at any moment, and the game carries on there with the same players and scores.\n\nThis enhanced build includes the premium subscription already activated, so you can enjoy the full experience without any in-app purchase. Dive into four games in one app, including Trivia Showdown with two teams and a board of questions spanning 66 categories that start from local culture — the UAE and its seven emirates, religion, heritage, proverbs, and food — and reach out to history, science, geography, and more. The Eid Al Etihad edition adds new trivia categories for all seven emirates with questions, photos, and maps from each one.\n\nAll features are unlocked and ready to play. No ads, no subscriptions, and no hidden costs — just pass the phone around and let the games begin.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06248.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06244.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06245.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06249.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06246.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06247.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.5",
+      "versionDate": "2026-12-14T08:59:30.256+00:00",
+      "versionDescription": "Version 1.0.5 — the Eid Al Etihad edition. Includes new trivia categories for all seven emirates with questions, photos, and maps, plus the premium subscription fully unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06250.ipa",
+      "size": 19405876,
+      "minOSVersion": "15.4",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-14T08:59:30.256+00:00",
+          "localizedDescription": "Version 1.0.5 — the Eid Al Etihad edition. Includes new trivia categories for all seven emirates with questions, photos, and maps, plus the premium subscription fully unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06250.ipa",
+          "size": 19405876,
+          "minOSVersion": "15.4"
+        }
+      ]
+    },
+    {
       "name": "DesignVille: Merge & Design",
       "bundleIdentifier": "com.tapclap.designville.merge",
       "developerName": "TAPCLAP",
