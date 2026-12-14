@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Punch TV",
+      "bundleIdentifier": "com.fourfats.punchTV",
+      "developerName": "Four Fats",
+      "subtitle": "Team fight game with freeze coins, damage & defense multipliers",
+      "localizedDescription": "Punch TV is the ultimate team fight show where you focus on combat without the chaos. Ascend the tower of champions through sixty-five stages of varying challenges and game modes including FFA, 1 on 1, and Tag Teams. This enhanced build includes a mod menu that gives you powerful advantages to dominate every fight.\n\nThe mod menu adds freeze coins, damage multiplier, defense multiplier, and never-die mode so you can survive any battle. You can also get unlimited coins by simply earning some in the game. These tweaks let you customize your experience and progress faster while enjoying the core fighting gameplay.\n\nWith 60 playable fighters of every shape and combat style, online PVP with balanced stats, real-time co-op, and both Rollback and Async netcode, Punch TV delivers a complete fighting experience. This tweaked version adds extra tools to make every match go your way.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07038.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07035.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07040.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07037.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07039.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07036.jpg"
+      ],
+      "category": "Games",
+      "version": "2612.09",
+      "versionDate": "2026-12-14T09:14:27.732+00:00",
+      "versionDescription": "This version includes a mod menu with freeze coins, damage and defense multipliers, never-die mode, and unlimited coins by earning some. Enjoy enhanced combat with these tweaks.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07041.ipa",
+      "size": 347364559,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2612.09",
+          "date": "2026-12-14T09:14:27.732+00:00",
+          "localizedDescription": "This version includes a mod menu with freeze coins, damage and defense multipliers, never-die mode, and unlimited coins by earning some. Enjoy enhanced combat with these tweaks.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07041.ipa",
+          "size": 347364559,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Idle Defenders: Military TD",
       "bundleIdentifier": "com.payge.idledefenders",
       "developerName": "Konstantin Popov",
