@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Art History Master",
+      "bundleIdentifier": "com.masterapps.artHistoryMaster",
+      "developerName": "Carlo Terracciano",
+      "subtitle": "Unlocked art history study app with AI artwork recognition",
+      "localizedDescription": "Art History Master is the app to study art history and identify any artwork with your camera, from prehistory to the contemporary age. This enhanced build unlocks all premium features, giving you full access to AI artwork recognition, interactive timeline, quizzes, flashcards, and mind maps without restrictions.\n\nPoint your camera at a painting, in a book or at the museum, and AI gives you the artist, title, date, movement, technique and where it is, with a visual reading: composition, light, iconography and historical context. Explore artworks and movements in chronological order, from prehistory to contemporary art.\n\nEvery topic comes with theory, quizzes, flashcards and mind maps to lock in artists, dates and works. Your museum in your pocket to ace your exams.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00304.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00305.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00306.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00307.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00308.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00309.jpg"
+      ],
+      "category": "Education",
+      "version": "1.4.1",
+      "versionDate": "2026-12-14T07:05:23.218+00:00",
+      "versionDescription": "Unlocked all premium features for full access to artwork recognition, interactive timeline, quizzes, flashcards, and mind maps.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00310.ipa",
+      "size": 43138413,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-14T07:05:23.218+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to artwork recognition, interactive timeline, quizzes, flashcards, and mind maps.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00310.ipa",
+          "size": 43138413,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "صيامي: صيام ذكي ومتقطع",
       "bundleIdentifier": "com.siyami.app",
       "developerName": "Malika Labs, Inc",
