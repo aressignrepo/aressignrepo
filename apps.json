@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Threads",
+      "bundleIdentifier": "com.burbn.barcelona",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Ad-free Threads with built-in media downloader",
+      "localizedDescription": "Threads is a social app for sharing thoughts, joining conversations, and discovering what people are talking about right now. This enhanced build removes ads and adds a built-in media downloader so you can save photos and videos directly from posts.\n\nWith ads blocked, your feed stays clean and focused on conversations. The media downloader lets you save any photo or video from a post: just tap the three dots in the top right corner of a post, then choose Download Photo or Download Video. Everything else works like the original app, including threads, replies, polls, and community features.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04878.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04879.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04882.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04881.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04880.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04883.jpg"
+      ],
+      "category": "Social",
+      "version": "458.0.0",
+      "versionDate": "2026-12-14T08:27:00.255+00:00",
+      "versionDescription": "Updated to version 458.0.0 with ad blocking and media downloader enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04884.ipa",
+      "size": 139547862,
+      "minOSVersion": "16.3",
+      "versions": [
+        {
+          "version": "458.0.0",
+          "date": "2026-12-14T08:27:00.255+00:00",
+          "localizedDescription": "Updated to version 458.0.0 with ad blocking and media downloader enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04884.ipa",
+          "size": 139547862,
+          "minOSVersion": "16.3"
+        }
+      ]
+    },
+    {
       "name": "Twitch: Live Streaming",
       "bundleIdentifier": "tv.twitch",
       "developerName": "Twitch Interactive, Inc.",
