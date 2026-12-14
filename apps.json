@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Shoot & Hide",
+      "bundleIdentifier": "com.sniper.shoot.hide.game",
+      "developerName": "Crazy Labs",
+      "subtitle": "Unlimited coins, gems & cups, no ads, pure timing fun",
+      "localizedDescription": "Shoot & Hide is a fast, skill-based game of timing and precision where every move is a choice: step out, take your shot, and hide before danger hits. This enhanced build comes with unlimited coins, gems, and cups, plus all ads removed, so you can focus purely on mastering the rhythm of shoot-and-hide without any interruptions or grinding.\n\nThe core gameplay is simple to pick up but challenging to master. Enemies react instantly, so you must wait for the right opening, take the shot, and return to cover before they strike back. With unlimited resources, you can unlock upgrades and customize your experience freely, while the ad-free environment keeps every session smooth and immersive.\n\nIf the unlimited resources do not appear immediately after launching, simply close the app and reopen it once or twice to activate them. Enjoy precise shots, satisfying impact feedback, and clean visuals that make every successful move feel rewarding.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07659.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07663.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07658.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07660.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07661.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07662.jpg"
+      ],
+      "category": "Games",
+      "version": "1.13.0",
+      "versionDate": "2026-12-14T09:27:55.638+00:00",
+      "versionDescription": "Enhanced version 1.13.0 with unlimited coins, gems, and cups, plus all ads removed. If resources do not appear, restart the app once or twice to activate them.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07665.ipa",
+      "size": 208566580,
+      "minOSVersion": "15",
+      "versions": [
+        {
+          "version": "1.13.0",
+          "date": "2026-12-14T09:27:55.638+00:00",
+          "localizedDescription": "Enhanced version 1.13.0 with unlimited coins, gems, and cups, plus all ads removed. If resources do not appear, restart the app once or twice to activate them.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07665.ipa",
+          "size": 208566580,
+          "minOSVersion": "15"
+        }
+      ]
+    },
+    {
       "name": "Land Builder",
       "bundleIdentifier": "com.game.perfectlands",
       "developerName": "SayGames LTD",
@@ -31700,38 +31732,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00735.ipa",
           "size": 160042457,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Private Camera & PiP: NoCam",
-      "bundleIdentifier": "com.ucargiray.DarkCamera",
-      "developerName": "Ahmet Giray Ucar",
-      "subtitle": "Unlocked black-screen camera for discreet photo & video capture",
-      "localizedDescription": "NoCam provides a fully black recording screen that lets you capture photos and videos without anyone noticing. This enhanced build unlocks all premium features, giving you complete access to discreet recording tools.\n\nWith the unlocked version, you can record yourself while watching videos, scrolling websites, or swiping through your own clips. The camera picture stays on screen in a movable, resizable window so you always see what is being recorded. Create reaction videos from your clips, record with your face cam while browsing, and save your camera video alone when you prefer just yourself.\n\nAll premium capabilities are open in this build, including the black-screen capture mode, front and rear camera support, and the ability to clear website data for privacy.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00807.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00806.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00811.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00808.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00810.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00809.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.8.3",
-      "versionDate": "2026-12-14T07:41:04.438+00:00",
-      "versionDescription": "This version unlocks all premium features and brings visual improvements for a better experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00818.ipa",
-      "size": 36345686,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.8.3",
-          "date": "2026-12-14T07:41:04.438+00:00",
-          "localizedDescription": "This version unlocks all premium features and brings visual improvements for a better experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00818.ipa",
-          "size": 36345686,
-          "minOSVersion": "16.0"
         }
       ]
     }
