@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Tom and Jerry Blast",
+      "bundleIdentifier": "com.steer.tomjerryblast",
+      "developerName": "Steer Studios",
+      "subtitle": "Puzzle blast with auto-win, unlimited coins & boosters",
+      "localizedDescription": "Tom and Jerry Blast brings the classic cat-and-mouse rivalry to a colorful puzzle-blasting adventure. This enhanced build adds a set of gameplay modifiers that make every level easier and more rewarding, so you can focus on the chaotic fun.\n\nInside this version you get an auto-win option that can be activated during a match, plus unlimited coins, unlimited lives, and unlimited boosters. These tweaks let you progress without grinding, retry levels freely, and use powerful boosters whenever you want. The core tap-and-blast puzzle gameplay remains intact, with all the pranks and mayhem you expect from Tom and Jerry.\n\nWhether you are stuck on a tough level or just want to play without limits, this modified build delivers a smoother, more generous experience while keeping the original charm of the game.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07487.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07488.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07485.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07486.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07489.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07490.jpg"
+      ],
+      "category": "Games",
+      "version": "1.9.1",
+      "versionDate": "2026-12-14T09:23:37.809+00:00",
+      "versionDescription": "Version 1.9.1 includes auto-win during matches, unlimited coins, unlimited lives, and unlimited boosters for a more relaxed puzzle experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07491.ipa",
+      "size": 179873212,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.9.1",
+          "date": "2026-12-14T09:23:37.809+00:00",
+          "localizedDescription": "Version 1.9.1 includes auto-win during matches, unlimited coins, unlimited lives, and unlimited boosters for a more relaxed puzzle experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07491.ipa",
+          "size": 179873212,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AutoRace: Idle Racing",
       "bundleIdentifier": "com.peb.autorace",
       "developerName": "Peb.inc",
@@ -31693,32 +31725,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00511.ipa",
           "size": 55420784,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "unc0ver",
-      "bundleIdentifier": "science.xnu.undecimus",
-      "developerName": "unc0ver Team",
-      "subtitle": "Jailbreak tool for iOS 11.0 - 14.8",
-      "localizedDescription": "unc0ver is a powerful jailbreak tool that supports iOS 11.0 through 14.8. This build provides a straightforward way to jailbreak compatible devices, unlocking the ability to install tweaks, themes, and other customizations not available on stock iOS.\n\nThis version includes the latest jailbreak exploits and stability improvements for supported firmware. It is designed to be easy to use, with a simple interface and reliable performance across a wide range of devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00512.webp",
-      "screenshotURLs": [],
-      "category": "Utilities",
-      "version": "8.1.0",
-      "versionDate": "2026-12-14T07:35:14.848+00:00",
-      "versionDescription": "This version includes the latest jailbreak exploits and stability improvements for iOS 11.0 - 14.8.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00513.ipa",
-      "size": 54475719,
-      "minOSVersion": "11.0",
-      "versions": [
-        {
-          "version": "8.1.0",
-          "date": "2026-12-14T07:35:14.848+00:00",
-          "localizedDescription": "This version includes the latest jailbreak exploits and stability improvements for iOS 11.0 - 14.8.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00513.ipa",
-          "size": 54475719,
-          "minOSVersion": "11.0"
         }
       ]
     }
