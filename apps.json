@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Top Force: Commander",
+      "bundleIdentifier": "com.project.idle.cd",
+      "developerName": "Century Games Innovation Pte. Ltd.",
+      "subtitle": "Unlimited troop deployment & fast hero skills",
+      "localizedDescription": "Top Force: Commander is a relaxing military strategy game where you build a frontline base, train soldiers, and defeat enemies to grow your empire. This enhanced build includes a mod menu that removes key restrictions, letting you deploy troops without limits and use hero skills with almost no cooldown.\n\nThe tweaks are designed to speed up your progress and make battles more dynamic. Unlimited troop deployment means you can send as many units as you want without worrying about limits, while the reduced hero skill cooldown of just 1.5 seconds lets you trigger abilities far more often. These changes are applied automatically through the integrated mod menu, giving you a more flexible and fast-paced experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07151.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07154.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07152.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07149.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07153.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07150.jpg"
+      ],
+      "category": "Games",
+      "version": "3.5.5",
+      "versionDate": "2026-12-14T09:22:40.919+00:00",
+      "versionDescription": "Version 3.5.5 includes the mod menu with unlimited troop deployment and a 1.5-second hero skill cooldown. Also includes general improvements and Arabic language support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07163.ipa",
+      "size": 1006831279,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.5.5",
+          "date": "2026-12-14T09:22:40.919+00:00",
+          "localizedDescription": "Version 3.5.5 includes the mod menu with unlimited troop deployment and a 1.5-second hero skill cooldown. Also includes general improvements and Arabic language support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07163.ipa",
+          "size": 1006831279,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "The Dark RPG: Pixel Roguelike",
       "bundleIdentifier": "com.gemjam.thedark",
       "developerName": "Sealcat LLC",
@@ -31668,37 +31700,6 @@
           "localizedDescription": "This version unlocks all premium features, allowing full access to M3U and Xtream playback, dual subtitles, audio track switching, Picture in Picture, and PIN controls without restrictions.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00444.ipa",
           "size": 30258361,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "BitConvert - Crypto Calculator",
-      "bundleIdentifier": "com.senol.swift.cagir.BitConvert.BitConvert",
-      "developerName": "Senol Cagir",
-      "subtitle": "Unlocked crypto calculator with all premium features enabled",
-      "localizedDescription": "BitConvert is a powerful crypto calculator that lets you convert Bitcoin, Ethereum, Dogecoin and over 1,000 coins into 150+ currencies instantly. This enhanced build unlocks all premium features, giving you full access to advanced trade calculators, futures market data, and historical price tools without any restrictions.\n\nWith the unlocked version, you can use the profit and loss calculator, fee calculator, position size and risk management tools, stop-loss and take-profit levels, and margin calculator with leverage and liquidation price. The Pro features including futures market funding rate, open interest, mark price, and historical price lookup are all available.\n\nAdditionally, you get the complete conversion experience with multiple convert view, favorites, last used pairs, satoshi-level precision, and live price charts that follow coins in real time. No ads or limitations, just the full BitConvert experience.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00376.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00381.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00401.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00421.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00441.png"
-      ],
-      "category": "Finance",
-      "version": "2.1.3",
-      "versionDate": "2026-12-14T07:21:21.835+00:00",
-      "versionDescription": "Unlocked all premium features for full access to trade calculators and futures market data.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00442.ipa",
-      "size": 16558001,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "2.1.3",
-          "date": "2026-12-14T07:21:21.835+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to trade calculators and futures market data.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00442.ipa",
-          "size": 16558001,
           "minOSVersion": "17.0"
         }
       ]
