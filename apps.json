@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Stippl: Trip & Travel Planner",
+      "bundleIdentifier": "com.stippl.stippl",
+      "developerName": "Stippl",
+      "subtitle": "Unlocked premium travel planner with route, budget & journal",
+      "localizedDescription": "Stippl is the all-in-one travel planner that simplifies every part of your journey, from route planning and budgeting to packing, memory tracking, and sharing your adventures. This enhanced build unlocks premium features so you can enjoy the complete travel planning experience without restrictions.\n\nPlan your entire trip visually with the route planner, schedule every day hour by hour, track your budget, keep a travel journal, and even manage eSIMs and reels. All premium capabilities are unlocked, giving you full access to advanced tools for organizing and reliving your travels.\n\nWhether you're mapping multi-city routes, adding transport between stops, or capturing memories, Stippl provides everything you need in one place. Enjoy an ad-free, fully featured experience designed for travelers who want to plan smarter and explore more.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00200.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00201.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00202.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00203.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00204.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00205.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.3.1",
+      "versionDate": "2026-12-14T06:53:24.846+00:00",
+      "versionDescription": "Unlocked premium features for full access to all travel planning tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00206.ipa",
+      "size": 76170648,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "3.3.1",
+          "date": "2026-12-14T06:53:24.846+00:00",
+          "localizedDescription": "Unlocked premium features for full access to all travel planning tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00206.ipa",
+          "size": 76170648,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Weather Live° - Local Forecast",
       "bundleIdentifier": "com.apalonapps.wlf",
       "developerName": "Mosaic S.r.l.",
