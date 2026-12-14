@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "StudyWillow: AI School Planner",
+      "bundleIdentifier": "com.studywillow.app",
+      "developerName": "Zainab Saleem",
+      "subtitle": "Unlocked AI school planner with grades, GPA & timetable",
+      "localizedDescription": "StudyWillow is the all-in-one academic planner that helps students stay organized and on top of their grades from the first day of the semester to final exams. This enhanced build unlocks premium features, so you can sign in with your Google account and access the full planner experience without restrictions.\n\nPlan your school week with a customizable class timetable, track homework, assignments, and exam dates in one academic calendar, and set class alerts, task summaries, and attendance reminders. The AI timetable and assignment scanner lets you photograph a timetable, assignment sheet, or exam schedule to reduce manual entry, then review detected classes, tasks, and exams before adding them to your planner.\n\nTrack upcoming exams on a timeline, record grades, link results to exams, and follow your GPA with the built-in grade calculator. Set syllabus weights for each subject, such as Essays 30% and Exams 70%, with optional term overrides, and see how much of your plan is covered. All premium features are unlocked in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03226.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03227.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03231.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03228.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03240.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03237.jpg"
+      ],
+      "category": "Education",
+      "version": "1.3.7",
+      "versionDate": "2026-12-14T08:02:50.476+00:00",
+      "versionDescription": "Premium features unlocked. Sign in with your Google account to access the full planner experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03251.ipa",
+      "size": 34667668,
+      "minOSVersion": "16",
+      "versions": [
+        {
+          "version": "1.3.7",
+          "date": "2026-12-14T08:02:50.476+00:00",
+          "localizedDescription": "Premium features unlocked. Sign in with your Google account to access the full planner experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03251.ipa",
+          "size": 34667668,
+          "minOSVersion": "16"
+        }
+      ]
+    },
+    {
       "name": "AdGuard Home Remote",
       "bundleIdentifier": "adguardhome.remote.app",
       "developerName": "RocketScience IT",
