@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "My Study Life - School Planner",
+      "bundleIdentifier": "com.mystudylife.app",
+      "developerName": "My Study Life, Ltd.",
+      "subtitle": "Unlocked premium student planner with schedules, tasks & AI",
+      "localizedDescription": "My Study Life is a trusted student planner used by millions to organize classes, homework, exams, and grades in one place. This enhanced build unlocks premium features so you can enjoy the full experience without restrictions.\n\nWith all premium features unlocked, you can take advantage of advanced planning tools, AI-powered study assistance, and personalized organization features that help you stay on top of your academic life. Manage rotating schedules, track assignments, and prepare for exams with ease.\n\nThis version includes the latest improvements such as Term Rewind, parent connection benefits, QR code web login, faster schedule setup with Scout, and a smoother onboarding experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00521.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00523.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00526.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00525.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00524.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00522.jpg"
+      ],
+      "category": "Education",
+      "version": "9.0.9",
+      "versionDate": "2026-12-14T07:38:43.374+00:00",
+      "versionDescription": "Unlocked premium features. Includes Term Rewind, parent connection with 7 days of MyStudyLife+ free, QR code web login, improved Scout schedule setup, and a new onboarding experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00527.ipa",
+      "size": 71036023,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "9.0.9",
+          "date": "2026-12-14T07:38:43.374+00:00",
+          "localizedDescription": "Unlocked premium features. Includes Term Rewind, parent connection with 7 days of MyStudyLife+ free, QR code web login, improved Scout schedule setup, and a new onboarding experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00527.ipa",
+          "size": 71036023,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Breath Companion",
       "bundleIdentifier": "com.SoftwareNotion.ZeldaBotWMap",
       "developerName": "Sebastian Kruse",
