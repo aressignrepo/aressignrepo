@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Plant Identifier, Care: Planty",
+      "bundleIdentifier": "co.theplanty.plant.identification.care",
+      "developerName": "Must Have Apps",
+      "subtitle": "Unlocked plant care guide with AI identification & reminders",
+      "localizedDescription": "Planty is a plant care guide and companion app that helps you identify plants around you, find detailed information, and set up care reminders for any plant. This enhanced build unlocks all premium features so you can access the complete plant care experience without restrictions.\n\nWith the smart AI identification system, you can instantly recognize thousands of plants, trees, and leaves from a single photo. The app provides expert care advice, watering schedules, light requirements, and personalized reminders to keep your plants healthy and thriving.\n\nAll premium tools are fully unlocked, including advanced plant identification, detailed care guides, and unlimited reminders. Enjoy a seamless, ad-free experience designed to help you become a better plant parent.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00771.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00773.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00772.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00776.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00774.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00775.jpg"
+      ],
+      "category": "Education",
+      "version": "1.24.7",
+      "versionDate": "2026-12-14T07:41:37.662+00:00",
+      "versionDescription": "This version unlocks all premium features and includes performance improvements and bug fixes for a smoother plant care experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00777.ipa",
+      "size": 183202478,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.24.7",
+          "date": "2026-12-14T07:41:37.662+00:00",
+          "localizedDescription": "This version unlocks all premium features and includes performance improvements and bug fixes for a smoother plant care experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00777.ipa",
+          "size": 183202478,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "TeraBox: 1TB Cloud & AI Space",
       "bundleIdentifier": "com.dubox.drive",
       "developerName": "FLEXTECH INC.",
