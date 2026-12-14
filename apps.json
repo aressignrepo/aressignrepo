@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Falou - Fast Language Learning",
+      "bundleIdentifier": "com.moymer.falou",
+      "developerName": "Moymer",
+      "subtitle": "Unlocked premium language lessons for fast learning",
+      "localizedDescription": "Falou helps you learn a new language quickly with practical lessons and real conversation practice. This enhanced build unlocks premium features so you can access all lessons and content without restrictions.\n\nWith premium features unlocked, you can dive into all available languages and advanced lessons, improve your pronunciation with interactive exercises, and track your progress without any paywalls. Enjoy a complete language learning experience with no interruptions.\n\nLearn Spanish, French, English, and 20+ other languages with confidence. The app focuses on real-world conversations and pronunciation, making it ideal for travel, work, or personal growth.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00994.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00997.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00993.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00992.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00995.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00996.jpg"
+      ],
+      "category": "Education",
+      "version": "0.0.436",
+      "versionDate": "2026-12-14T07:44:00.169+00:00",
+      "versionDescription": "Premium features unlocked in this version.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00998.ipa",
+      "size": 80884148,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "0.0.436",
+          "date": "2026-12-14T07:44:00.169+00:00",
+          "localizedDescription": "Premium features unlocked in this version.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00998.ipa",
+          "size": 80884148,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Lunar Proxy for Minecraft: PE",
       "bundleIdentifier": "localhost.lunar",
       "developerName": "Lunar LLC",
