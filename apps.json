@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "NotePlan - To-Do List & Notes",
+      "bundleIdentifier": "co.noteplan.NotePlan3",
+      "developerName": "NotePlan LLC",
+      "subtitle": "Unlocked premium features for tasks, notes, and calendar.",
+      "localizedDescription": "NotePlan is a powerful productivity app that combines tasks, notes, and calendar in one place. This enhanced build unlocks premium features, giving you full access to all the tools you need to plan your day, manage projects, and organize your notes without limitations.\n\nWith the premium features unlocked, you can take advantage of advanced capabilities such as the Timeline widget for your Home Screen and Lock Screen, Web Clipper for Safari, and pinned notes. Enjoy a seamless experience with Markdown support, tags, mentions, and flexible recurring tasks, all designed to boost your efficiency.\n\nWhether you are a project manager, designer, researcher, writer, or student, NotePlan helps you stay organized and focused. This version includes all the latest updates and enhancements, ensuring you have the best possible experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02579.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02574.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02576.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02578.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02577.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02575.jpg"
+      ],
+      "category": "Productivity",
+      "version": "3.22.1",
+      "versionDate": "2026-12-14T07:57:48.05+00:00",
+      "versionDescription": "Unlocked premium features. Includes Timeline widget, Web Clipper, and pinned notes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02580.ipa",
+      "size": 120000069,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "3.22.1",
+          "date": "2026-12-14T07:57:48.05+00:00",
+          "localizedDescription": "Unlocked premium features. Includes Timeline widget, Web Clipper, and pinned notes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02580.ipa",
+          "size": 120000069,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Arabha: Game Translator",
       "bundleIdentifier": "com.arabicgametranslator.arabicGameTranslator",
       "developerName": "SAAD ALSAHLI",
