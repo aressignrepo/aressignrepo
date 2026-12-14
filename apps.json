@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Knighthood - KamoHacks",
+      "bundleIdentifier": "com.midasplayer.apps.knightsrage",
+      "developerName": "RPG RAID ROLEPLAYING GAMES LTD",
+      "subtitle": "God Mode, Multiply Attack, Always Your Turn & more",
+      "localizedDescription": "Knighthood is an epic role-playing game where you create your knight and battle monsters, corrupted knights, and mighty enemies in a rich fantasy world. This enhanced build adds powerful gameplay modifications to give you a decisive advantage in combat.\n\nWith the included hacks, you can activate God Mode to take no damage in battle, multiply your attack to boost damage output significantly, and always have your turn to control the flow of combat. Instant skills let you cast abilities without cooldown delays, and skip ads removes interruptions between gameplay.\n\nThese tweaks are designed to make your journey through the Knighthood more enjoyable and less grindy, allowing you to focus on the story and progression without the usual challenges.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08732.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08734.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08731.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08730.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08735.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08733.jpg"
+      ],
+      "category": "Games",
+      "version": "2.10.1",
+      "versionDate": "2026-12-14T20:50:57.731+00:00",
+      "versionDescription": "This build includes the KamoHacks mod menu with God Mode, Multiply Attack, Always Your Turn, Instant Skills, and Skip Ads.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08736.ipa",
+      "size": 985718397,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-14T20:50:57.731+00:00",
+          "localizedDescription": "This build includes the KamoHacks mod menu with God Mode, Multiply Attack, Always Your Turn, Instant Skills, and Skip Ads.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08736.ipa",
+          "size": 985718397,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Fasel Plus",
       "bundleIdentifier": "com.Televizo.player",
       "developerName": "Fasel",
@@ -31523,32 +31555,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01905.ipa",
           "size": 168656145,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "TOA IPTV",
-      "bundleIdentifier": "sa.toa.iptv",
-      "developerName": "TOA",
-      "subtitle": "IPVT subscription player for live TV and media",
-      "localizedDescription": "TOA IPTV is a dedicated player for IPVT subscriptions, letting you stream live TV channels, movies, and series directly on your device. This build provides a clean, focused experience for managing and watching your IPVT content without unnecessary extras.\n\nThe app supports standard IPVT playlist formats and offers a straightforward interface for browsing channels and media. It is designed to work with your existing subscription credentials, giving you quick access to your content on iOS 16 and later.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01945.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "0.1.0",
-      "versionDate": "2026-12-14T07:52:06.316+00:00",
-      "versionDescription": "Initial release of TOA IPTV, a player for IPVT subscriptions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01946.ipa",
-      "size": 48166922,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-12-14T07:52:06.316+00:00",
-          "localizedDescription": "Initial release of TOA IPTV, a player for IPVT subscriptions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01946.ipa",
-          "size": 48166922,
-          "minOSVersion": "16.0"
         }
       ]
     }
