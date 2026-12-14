@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Video to MP3 Converter Studio",
+      "bundleIdentifier": "com.apphouse.videotoaudio",
+      "developerName": "Adeeb Haddad",
+      "subtitle": "Ad-free video to MP3 converter with ringtone maker",
+      "localizedDescription": "Video to MP3 Converter Studio turns your videos into MP3 audio for offline listening and lets you create custom iPhone ringtones from your favorite clips. This enhanced build removes all advertisements, so you can convert, trim, and save audio without interruptions.\n\nThe app supports batch conversion, audio-only or video+audio saving, and importing from Photos, Files, iCloud Drive, Dropbox, and OneDrive. You can trim audio and video, preview clips, add fade-in or fade-out, and use the built-in guide to set ringtones via GarageBand.\n\nWith ads removed, the entire workflow is smoother and distraction-free, making it easy to replay concerts, listen to recorded classes with the screen locked, or turn any moment into a personal ringtone.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02593.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02595.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02596.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02597.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02594.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02598.jpg"
+      ],
+      "category": "Utilities",
+      "version": "4.9",
+      "versionDate": "2026-12-14T07:57:22.502+00:00",
+      "versionDescription": "Advertisements removed for a cleaner conversion experience. Includes the latest import screen improvements and fixes for MP3 conversion and trimmed video saving.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02600.ipa",
+      "size": 37548369,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.9",
+          "date": "2026-12-14T07:57:22.502+00:00",
+          "localizedDescription": "Advertisements removed for a cleaner conversion experience. Includes the latest import screen improvements and fixes for MP3 conversion and trimmed video saving.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02600.ipa",
+          "size": 37548369,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Song Finder: Music Identifier",
       "bundleIdentifier": "com.song.finder.app",
       "developerName": "Cricket Sound Media, S.L.",
