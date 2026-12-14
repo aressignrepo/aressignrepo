@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Homescapes",
+      "bundleIdentifier": "com.playrix.gardenscapes-sweethome",
+      "developerName": "Playrix",
+      "subtitle": "Match-3 puzzle game with unlimited moves, boosters & coins",
+      "localizedDescription": "Homescapes is a match-3 puzzle game where you renovate a mansion and follow Austin's story. This enhanced build includes a mod menu that unlocks unlimited resources and removes common restrictions, letting you play without limits.\n\nThe mod includes infinite moves, boosters, lives, and coins, so you can progress through levels and decorate rooms without waiting or spending. You can also complete tasks without needing stars, and unlock the Season Ticket by tapping the purchase button, leaving the Season Ticket area, and returning to see it unlocked and saved.\n\nEnjoy the full Homescapes experience with all these enhancements active, making puzzle solving and home design more relaxed and enjoyable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08028.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08032.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08031.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08033.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08030.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08029.jpg"
+      ],
+      "category": "Games",
+      "version": "9.3.601",
+      "versionDate": "2026-12-14T09:34:02.419+00:00",
+      "versionDescription": "Updated to version 9.3.601 with unlimited moves, boosters, lives, coins, and Season Ticket unlock.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08035.ipa",
+      "size": 192588645,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "9.3.601",
+          "date": "2026-12-14T09:34:02.419+00:00",
+          "localizedDescription": "Updated to version 9.3.601 with unlimited moves, boosters, lives, coins, and Season Ticket unlock.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08035.ipa",
+          "size": 192588645,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Knight Survivor",
       "bundleIdentifier": "com.zykj.princessknight",
       "developerName": "MOBIBRAIN TECHNOLOGY PTE. LTD.",
@@ -31703,38 +31735,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01164.ipa",
           "size": 38534736,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "LEMO FM - White Noise & Music",
-      "bundleIdentifier": "com.LEMO.LemoFM",
-      "developerName": "FocusPomo Apps",
-      "subtitle": "Unlocked white noise & music app for sleep, focus, and calm",
-      "localizedDescription": "LEMO FM is a minimalist white noise and music player inspired by classic physical radios. This enhanced build unlocks all premium features, giving you full access to high-definition ambient sounds, Apple Music integration, custom sound mixing, and more without any restrictions.\n\nEnjoy a serene listening experience with tactile mechanical switches, a gentle breathing glow, and HD ambient sounds like rain, forest, campfire, airplane, night, ocean, and stream. Bind your favorite Apple Music songs, playlists, albums, or stations to any radio button, and layer multiple ambient sounds or blend your playlist with rain or campfire for a personalized soundscape.\n\nAdditional unlocked features include home screen widgets for one-tap sound playback, a tactile timer drawer for up to 60 minutes of bedtime shutoff or focused work blocks, and focus app blocking to shield distracting apps. All premium capabilities are fully available in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01047.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01049.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01048.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01050.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01052.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01051.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.7.1",
-      "versionDate": "2026-12-14T07:44:28.316+00:00",
-      "versionDescription": "Unlocked all premium features for full access to ambient sounds, Apple Music integration, custom mixing, widgets, timer, and focus blocking.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01059.ipa",
-      "size": 100303177,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.7.1",
-          "date": "2026-12-14T07:44:28.316+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to ambient sounds, Apple Music integration, custom mixing, widgets, timer, and focus blocking.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01059.ipa",
-          "size": 100303177,
-          "minOSVersion": "15.0"
         }
       ]
     }
