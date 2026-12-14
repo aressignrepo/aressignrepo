@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "OneFootball Live Soccer Scores",
+      "bundleIdentifier": "de.motain.iliga",
+      "developerName": "Onefootball GmbH",
+      "subtitle": "Ad-free soccer scores, news & highlights with Premium unlocked",
+      "localizedDescription": "OneFootball Live Soccer Scores brings you live match results, breaking news, transfer updates, and video highlights from the world's biggest leagues, including the Premier League, LaLiga, UEFA Champions League, MLS, and Liga MX. This enhanced build unlocks Premium features and removes advertising so you can follow every matchday without interruptions.\n\nEnjoy an ad-free experience across scores, news feeds, and highlight videos, with Premium features activated for full access to in-depth stats, player profiles, and exclusive content. The tweaked build also includes built-in ad-blocking components that keep the interface clean and responsive while you track live scores, fixtures, and match events.\n\nStay on top of every goal, lineup, and headline with a streamlined soccer companion that puts live results and premium coverage first.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08294.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08290.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08291.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08293.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08292.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08295.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "16.214",
+      "versionDate": "2026-12-14T17:16:47.266+00:00",
+      "versionDescription": "Version 16.214 includes Premium features activated and ad-blocking enhancements for an uninterrupted soccer scores and news experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08296.ipa",
+      "size": 118903122,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "16.214",
+          "date": "2026-12-14T17:16:47.266+00:00",
+          "localizedDescription": "Version 16.214 includes Premium features activated and ad-blocking enhancements for an uninterrupted soccer scores and news experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08296.ipa",
+          "size": 118903122,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Riverside: Record, Edit, Share",
       "bundleIdentifier": "RVS-Riverside.fm",
       "developerName": "RIVERSIDEFM, INC",
@@ -31707,38 +31739,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01219.ipa",
           "size": 217336497,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Super Agent for Safari",
-      "bundleIdentifier": "com.agent.super.extension.safari",
-      "developerName": "Super Agent, Inc",
-      "subtitle": "Automated cookie consent with premium features unlocked",
-      "localizedDescription": "Super Agent for Safari automates cookie consent pop-ups based on your preferences, so you can browse without interruptions. This enhanced build unlocks premium features, giving you full access to advanced privacy controls and priority site report handling without any subscription.\n\nSet your preferences once for Advertising, Functional, and Performance cookies, and Super Agent fills out consent forms automatically on thousands of supported sites. The unlocked version includes the encrypted Consent Trail and priority processing for site reports, ensuring faster coverage for new websites.\n\nEnjoy zero tracking and zero data selling with complete control over your privacy. Browse seamlessly with automatic consent management and enhanced protection.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01410.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01411.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01412.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01413.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01414.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01415.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.7.11",
-      "versionDate": "2026-12-14T07:46:27.366+00:00",
-      "versionDescription": "Premium features unlocked. Includes automatic cookie consent, encrypted Consent Trail, and priority site report handling.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01423.ipa",
-      "size": 29976571,
-      "minOSVersion": "17",
-      "versions": [
-        {
-          "version": "4.7.11",
-          "date": "2026-12-14T07:46:27.366+00:00",
-          "localizedDescription": "Premium features unlocked. Includes automatic cookie consent, encrypted Consent Trail, and priority site report handling.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01423.ipa",
-          "size": 29976571,
-          "minOSVersion": "17"
         }
       ]
     }
