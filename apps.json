@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Dungeonloop",
+      "bundleIdentifier": "org.nxnative.01007560281f2000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch dungeon crawler for iPhone 16 and iOS 26+",
+      "localizedDescription": "Dungeonloop is a Nintendo Switch dungeon-crawling game brought to iPhone. This build is a direct port of the Switch title, packaged as an IPA for sideloading.\n\nThis release is specifically built for iPhone 16 and newer models and requires iOS 26.0 or later. No additional tweaks or modifications are included; it is the original game running on supported hardware.\n\nExplore procedurally generated dungeons, battle enemies, and loop through increasingly challenging runs. The game is fully playable offline and optimized for touch controls on iPhone 16 and above.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09070.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T23:04:44.284+00:00",
+      "versionDescription": "Initial release of Dungeonloop for iPhone 16 and newer, requiring iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09071.ipa",
+      "size": 32578585,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T23:04:44.284+00:00",
+          "localizedDescription": "Initial release of Dungeonloop for iPhone 16 and newer, requiring iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09071.ipa",
+          "size": 32578585,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Pillars of Dust",
       "bundleIdentifier": "org.nxnative.010058c016092000",
       "developerName": "NXNative",
@@ -31290,38 +31316,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02315.ipa",
           "size": 264543344,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Call Recorder: VistaCall",
-      "bundleIdentifier": "callrecorder.savelisten.voice",
-      "developerName": "Vista Mobile",
-      "subtitle": "Unlocked premium call recording features",
-      "localizedDescription": "Call Recorder: VistaCall lets you record phone calls for interviews, business calls, customer calls, meetings, and notes. This enhanced build unlocks premium features so you can use the app without restrictions.\n\nWith the premium features unlocked, you get full access to call recording capabilities, playback, renaming, adding notes, sharing, and deleting recordings. Text transcriptions are available when supported. Recordings are stored privately in your account.\n\nThis version includes stability improvements and bug fixes for a smoother experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02523.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02518.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02520.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02519.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02522.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02521.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.3",
-      "versionDate": "2026-12-14T07:56:39.561+00:00",
-      "versionDescription": "Premium features unlocked. Stability improvements and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02524.ipa",
-      "size": 13034247,
-      "minOSVersion": "13.4",
-      "versions": [
-        {
-          "version": "1.3",
-          "date": "2026-12-14T07:56:39.561+00:00",
-          "localizedDescription": "Premium features unlocked. Stability improvements and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02524.ipa",
-          "size": 13034247,
-          "minOSVersion": "13.4"
         }
       ]
     }
