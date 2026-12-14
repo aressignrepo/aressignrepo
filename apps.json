@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "IPTV Player - Opus",
+      "bundleIdentifier": "com.handy.optus",
+      "developerName": "BIEL LLC",
+      "subtitle": "Unlocked IPTV player with premium features enabled",
+      "localizedDescription": "Opus turns your own IPTV playlist into a clean, fast TV experience on iPhone and iPad. Sign in with your Xtream details or paste an M3U / M3U8 link, and Opus sorts everything into Live TV, Movies and Series in seconds. This enhanced build unlocks premium features—simply tap Restore Purchases to activate them.\n\nEnjoy the full Opus experience with all paid capabilities available. Watch Live TV with current program info and a per-channel TV guide, browse Movies and Series with seasons, episodes, cast, ratings and trailers, and use Continue Watching, Favorites, Recently Added and Popular rows. Fast search works across channels, movies and series, and you can use Picture-in-Picture and background audio.\n\nAdditional unlocked features include subtitles and audio track selection, aspect ratio controls, a Next Episode button for binge sessions, multiple playlists in one app, PIN lock for playlists, hide and reorder categories, and a dedicated iPad layout.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01104.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01103.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01105.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01107.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01106.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01108.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.0.3",
+      "versionDate": "2026-12-14T07:44:52.454+00:00",
+      "versionDescription": "Unlocked premium features. Tap Restore Purchases to enable all paid capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01109.ipa",
+      "size": 89251758,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-14T07:44:52.454+00:00",
+          "localizedDescription": "Unlocked premium features. Tap Restore Purchases to enable all paid capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01109.ipa",
+          "size": 89251758,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
+      "name": "Stitch It: Long Screenshots",
+      "bundleIdentifier": "com.stitchitapp.Stitch-It",
+      "developerName": "Thirty Seven Inc.",
+      "subtitle": "Unlocked Pro features for long screenshot stitching",
+      "localizedDescription": "Stitch It lets you combine multiple screenshots into one long, seamless image. This enhanced build unlocks all Pro features, including Scrollshot, so you can turn scrolling screen recordings into long screenshots without any restrictions.\n\nWith the Pro features unlocked, you can import images from your Photo Library, arrange them vertically or horizontally, and use Auto Stitch to automatically detect overlaps between screenshots. Fine-tune each join, crop precisely to remove repeated sections, and hide private details with solid-color redaction tools.\n\nAll image editing is processed on your device, keeping your data private. Simply tap purchase and cancel to activate the unlocked features in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01188.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01186.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01189.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01187.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01190.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01191.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.4.9",
+      "versionDate": "2026-12-14T07:44:46.8+00:00",
+      "versionDescription": "Unlocked Pro features in this version. Bug fixes and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01192.ipa",
+      "size": 33343426,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.4.9",
+          "date": "2026-12-14T07:44:46.8+00:00",
+          "localizedDescription": "Unlocked Pro features in this version. Bug fixes and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01192.ipa",
+          "size": 33343426,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Rest: Fix Your Sleep For Good",
       "bundleIdentifier": "com.evolve.helm",
       "developerName": "Evolve Global, Inc.",
