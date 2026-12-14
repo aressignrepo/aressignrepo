@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Double Money",
+      "bundleIdentifier": "com.ksenastranger.moneyx2",
+      "developerName": "Voodoo",
+      "subtitle": "Premium unlocked, unlimited cash for cosmetic cards",
+      "localizedDescription": "Double Money is a fast-paced card game where you and your opponent battle to grow the biggest money stack. Play rock-paper-scissors to see who goes first, then tap cards to boost your own cash or hit your rival with red cards that shrink their pile. This enhanced build unlocks the premium experience and gives you unlimited money for cosmetic card purchases, so you can customize your deck freely without grinding.\n\nThe premium unlock is activated through the in-game settings menu under haptic feedback, floating icon, and in-app purchases, opening all VoodooPremium benefits. With unlimited cash for appearance cards, every cosmetic card is available to buy whenever you want, letting you personalize your collection and stand out in every match. All the core rock-paper-scissors strategy and card-tapping action remains intact, just with the premium extras and cosmetic freedom included.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07221.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07225.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07224.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07223.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07222.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07226.jpg"
+      ],
+      "category": "Games",
+      "version": "3.52.18",
+      "versionDate": "2026-12-14T09:17:19.846+00:00",
+      "versionDescription": "Enhanced build with premium unlocked and unlimited cash for cosmetic cards. Based on version 3.52.18.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07227.ipa",
+      "size": 132967858,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.52.18",
+          "date": "2026-12-14T09:17:19.846+00:00",
+          "localizedDescription": "Enhanced build with premium unlocked and unlimited cash for cosmetic cards. Based on version 3.52.18.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07227.ipa",
+          "size": 132967858,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Chef Friends: Cooking Game",
       "bundleIdentifier": "com.mytona.cheftales",
       "developerName": "Mytona",
@@ -31666,38 +31698,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00192.ipa",
           "size": 46526519,
           "minOSVersion": "16.3"
-        }
-      ]
-    },
-    {
-      "name": "Busuu: Language Learning App",
-      "bundleIdentifier": "com.busuu.english.app",
-      "developerName": "Busuu Limited",
-      "subtitle": "Unlocked premium features for language learning",
-      "localizedDescription": "Busuu helps you communicate with confidence from day one. Combine expertly designed language lessons with feedback and tips from our global community of native speakers and harness the power of learning together. This enhanced build unlocks premium features, giving you full access to all language courses and advanced learning tools without restrictions.\n\nWith premium features unlocked, you can enjoy unlimited access to all languages, offline lessons, personalized study plans, and official certificates. Learn at your own pace with interactive exercises, vocabulary training, and grammar tips, all without ads or limitations.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00180.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00181.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00182.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00183.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00184.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00185.png"
-      ],
-      "category": "Education",
-      "version": "30.36.0",
-      "versionDate": "2026-12-14T06:50:57.596+00:00",
-      "versionDescription": "Unlocked premium features for an enhanced language learning experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00186.ipa",
-      "size": 190215356,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "30.36.0",
-          "date": "2026-12-14T06:50:57.596+00:00",
-          "localizedDescription": "Unlocked premium features for an enhanced language learning experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00186.ipa",
-          "size": 190215356,
-          "minOSVersion": "18.0"
         }
       ]
     }
