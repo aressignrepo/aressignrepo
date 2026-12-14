@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Slidebox Photo Cleaner",
+      "bundleIdentifier": "co.slidebox.Slidebox",
+      "developerName": "Slidebox LLC",
+      "subtitle": "Premium photo cleaner with swipe-to-delete and album organizer",
+      "localizedDescription": "Slidebox makes cleaning up your photo library fast and satisfying. Swipe to delete unwanted photos, tap to sort the keepers into albums, and compare similar shots side by side to pick the best one. This build comes with all Premium features activated, so the full cleanup toolkit is unlocked from the start.\n\nWith Premium unlocked you can manage, organize, and delete photos without limits, compare duplicate and burst shots to keep only the best, mark favorites for quick access, and undo any action if you change your mind. The result is a tidy, decluttered library and reclaimed storage in minutes.\n\nSlidebox is built for speed: swipe through hundreds of photos in a single session, sort them into the right albums with one tap, and let the app handle the rest. Whether you are clearing out screenshots, duplicates, or old memories, Slidebox turns a chore into a quick, satisfying routine.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08199.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08202.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08200.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08201.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08204.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08203.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "26.1209.1",
+      "versionDate": "2026-12-14T17:08:37.373+00:00",
+      "versionDescription": "Version 26.1209.1 with Premium features activated, including unlimited photo management, album organization, and swipe-to-delete cleanup.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08205.ipa",
+      "size": 22948013,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "26.1209.1",
+          "date": "2026-12-14T17:08:37.373+00:00",
+          "localizedDescription": "Version 26.1209.1 with Premium features activated, including unlimited photo management, album organization, and swipe-to-delete cleanup.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08205.ipa",
+          "size": 22948013,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Paraphrasing Tool: AI Rewrite",
       "bundleIdentifier": "com.tr.paraphrasingtool.rewritertool.textrewriter",
       "developerName": "talha rehman",
@@ -31704,37 +31736,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01272.ipa",
           "size": 57542594,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Speedometer: Speed Tracker Pro",
-      "bundleIdentifier": "com.mindateq.speedometer",
-      "developerName": "AppLiks Sp. Z O.O.",
-      "subtitle": "Unlocked Pro speed tracker for cars and bikes",
-      "localizedDescription": "Speedometer: Speed Tracker Pro measures your current, average, and maximum speed for cars, bikes, and other vehicles. This enhanced build unlocks all Pro features so you can access every tool without restrictions.\n\nSimply tap Buy and then Cancel to activate the unlocked features. Enjoy speed limit control with visual and sound warnings, acceleration time calculation, windscreen projection mode, distance tracking, and map location display. Both mph and km/h units are supported.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01254.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01255.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01256.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01257.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01258.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.1.3",
-      "versionDate": "2026-12-14T07:45:31.193+00:00",
-      "versionDescription": "Pro features unlocked in this version. Tap Buy then Cancel to activate all premium tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01259.ipa",
-      "size": 82192052,
-      "minOSVersion": "18.6",
-      "versions": [
-        {
-          "version": "1.1.3",
-          "date": "2026-12-14T07:45:31.193+00:00",
-          "localizedDescription": "Pro features unlocked in this version. Tap Buy then Cancel to activate all premium tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01259.ipa",
-          "size": 82192052,
-          "minOSVersion": "18.6"
         }
       ]
     }
