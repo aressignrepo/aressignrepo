@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Anime Cloud",
+      "bundleIdentifier": "com.animecloud.rm",
+      "developerName": "Anime Cloud",
+      "subtitle": "Anime streaming with enhanced playback and unlocked features",
+      "localizedDescription": "Anime Cloud is a streaming app for anime movies and series, and this enhanced build includes injected tweaks that unlock premium playback features and remove restrictions. The original app was removed from the App Store, but this version restores access with additional modifications.\n\nThe tweaked build includes the animecloudisfunny and ACplus dylibs, which unlock premium content, remove ads, and enable enhanced playback options such as background audio and picture-in-picture. Users can enjoy a smoother, ad-free viewing experience with all features accessible without a subscription.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08801.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "6.5.1",
+      "versionDate": "2026-12-14T21:06:22.179+00:00",
+      "versionDescription": "Version 6.5.1 includes the latest injected tweaks for unlocked premium features and ad-free viewing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08802.ipa",
+      "size": 8186557,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "6.5.1",
+          "date": "2026-12-14T21:06:22.179+00:00",
+          "localizedDescription": "Version 6.5.1 includes the latest injected tweaks for unlocked premium features and ad-free viewing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08802.ipa",
+          "size": 8186557,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Turkish Drama",
       "bundleIdentifier": "com.turkishDrama.rm",
       "developerName": "Turkish Drama",
@@ -31485,38 +31511,6 @@
           "localizedDescription": "Unlocked premium features for IPTV playback. Performance improvements and bug fixes.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02088.ipa",
           "size": 27380584,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Learn German: News by Readle",
-      "bundleIdentifier": "com.polynomad.hello.german",
-      "developerName": "A-Type Technologies",
-      "subtitle": "Unlocked premium German learning with daily news stories",
-      "localizedDescription": "Learn German with real news and stories at your level, from A1 beginner to C1. This enhanced build unlocks all premium features so you can access the full library of 2,000+ German stories, daily new content, tap-to-translate dictionary, grammar quizzes, and flashcards without restrictions.\n\nEnjoy an ad-free learning experience with all levels and topics available. Tap any word for instant English translation and explanation, check your understanding with quizzes, and save new words as flashcards. New stories are added every day, covering news, travel, culture, science, technology, and more, all rewritten for your level and recorded by native German speakers.\n\nMake steady progress with just 5 minutes a day. The unlocked premium features let you fully immerse yourself in German reading and listening practice, with performance improvements for a smooth learning journey.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02117.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02116.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02118.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02121.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02119.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02120.jpg"
-      ],
-      "category": "Education",
-      "version": "4.9.5",
-      "versionDate": "2026-12-14T07:53:00.527+00:00",
-      "versionDescription": "Unlocked premium features for full access to all German learning content. Includes performance improvements for a smoother experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02129.ipa",
-      "size": 27508443,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.9.5",
-          "date": "2026-12-14T07:53:00.527+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all German learning content. Includes performance improvements for a smoother experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02129.ipa",
-          "size": 27508443,
           "minOSVersion": "15.0"
         }
       ]
