@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Airport Simulator: Plane City",
+      "bundleIdentifier": "com.playrion.airportmanager",
+      "developerName": "Playrion",
+      "subtitle": "Unlimited Sky Coins for faster airport upgrades",
+      "localizedDescription": "Airport Simulator: Plane City puts you in charge of your own airport. Start with a single runway and expand into a bustling hub with terminals, gates, cafés, and more. This enhanced build includes unlimited Sky Coins, giving you the freedom to build and upgrade without grinding for currency.\n\nWith unlimited Sky Coins, you can purchase in-game cash, unlock premium buildings, and accelerate your airport's growth. Design your terminal layout, manage flight schedules, and keep passengers moving efficiently. The mod removes currency limitations so you can focus on creating the ultimate airport experience.\n\nEnjoy the full game with the added benefit of unlimited Sky Coins. Build, manage, and expand your airport empire without worrying about resource constraints.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07508.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07507.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07510.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07506.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07511.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07509.jpg"
+      ],
+      "category": "Games",
+      "version": "2.02.0001",
+      "versionDate": "2026-12-14T09:24:42.975+00:00",
+      "versionDescription": "Version 2.02.0001 includes unlimited Sky Coins, allowing you to earn or spend freely and use Sky Coins to purchase in-game cash.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07512.ipa",
+      "size": 212776489,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.02.0001",
+          "date": "2026-12-14T09:24:42.975+00:00",
+          "localizedDescription": "Version 2.02.0001 includes unlimited Sky Coins, allowing you to earn or spend freely and use Sky Coins to purchase in-game cash.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07512.ipa",
+          "size": 212776489,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Last Shelter: War Z",
       "bundleIdentifier": "com.more.lastshelter.warz",
       "developerName": "LAST ORIGIN STUDIO LIMITED",
@@ -31699,38 +31731,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00527.ipa",
           "size": 71036023,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Breath Companion",
-      "bundleIdentifier": "com.SoftwareNotion.ZeldaBotWMap",
-      "developerName": "Sebastian Kruse",
-      "subtitle": "Complete Zelda guide with unlocked premium features",
-      "localizedDescription": "Breath Companion is the complete interactive guide for The Legend of Zelda: Breath of the Wild and Hyrule Warriors: Age of Calamity. This enhanced build unlocks all premium features, giving you full access to the detailed offline map, smart checklists, and instant search for any item, armor, weapon, or enemy.\n\nExplore the entire world of Hyrule, including both DLC packs, with an interactive map that works without an internet connection. Track every collectible with smart checklists, filter by type, region, or completion state, and search the whole map instantly. All premium features are unlocked in this version.\n\nWhether you're hunting Korok seeds, completing shrines, or tracking down treasure chests, this unlocked edition provides everything you need to master the game without limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00564.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00566.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00568.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00565.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00563.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00567.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.4.7",
-      "versionDate": "2026-12-14T07:38:38.127+00:00",
-      "versionDescription": "Unlocked premium features. Includes all map data, checklists, and search functionality without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00575.ipa",
-      "size": 91570619,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.4.7",
-          "date": "2026-12-14T07:38:38.127+00:00",
-          "localizedDescription": "Unlocked premium features. Includes all map data, checklists, and search functionality without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00575.ipa",
-          "size": 91570619,
-          "minOSVersion": "15.0"
         }
       ]
     }
