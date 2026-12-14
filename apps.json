@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Hatch Dragons",
+      "bundleIdentifier": "com.runawayplay.dragons",
+      "developerName": "Runaway",
+      "subtitle": "Dragon hatching game with pre-activated mod menu",
+      "localizedDescription": "Hatch Dragons is a cozy dragon collection game where you summon, hatch, and raise hundreds of unique dragons alongside Liv the Elf, lifting the fog to restore an enchanted forest. This enhanced build includes a pre-activated mod menu that gives you direct access to game modifications.\n\nThe mod menu is already enabled on launch. To use it, simply open the in-game Settings and tap the Debug option to reveal the available tweaks and cheats. From there you can adjust gameplay to your liking, making it easier to collect dragons, speed up progress, and explore the forest at your own pace.\n\nAll core features of the original game remain intact, including dragon summoning, evolution, customization, and limited-time events. Whether you want a relaxed experience or a faster route to rare dragons, this version puts the controls in your hands.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07242.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07245.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07244.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07243.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07247.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07246.jpg"
+      ],
+      "category": "Games",
+      "version": "1.8.6",
+      "versionDate": "2026-12-14T09:19:01.765+00:00",
+      "versionDescription": "Version 1.8.6 includes the pre-activated mod menu. Open Settings and tap Debug to access the available modifications.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07254.ipa",
+      "size": 376683384,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.8.6",
+          "date": "2026-12-14T09:19:01.765+00:00",
+          "localizedDescription": "Version 1.8.6 includes the pre-activated mod menu. Open Settings and tap Debug to access the available modifications.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07254.ipa",
+          "size": 376683384,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Horrorfield Multiplayer Horror",
       "bundleIdentifier": "ru.malyshkin.survival",
       "developerName": "CHEELY APPS (CHILI APPS), TOO",
@@ -31667,38 +31699,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00241.ipa",
           "size": 16928565,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Lens Scan: Identify Anything",
-      "bundleIdentifier": "com.identifai.production",
-      "developerName": "EvenEdge",
-      "subtitle": "AI photo identifier with premium features unlocked",
-      "localizedDescription": "Lens Scan uses advanced AI-powered recognition technology to give you instant answers from a single photo. Identify plants, animals, coins, antiques, and everyday objects with detailed information and care tips. This enhanced build unlocks all premium features, so you can enjoy the complete experience without limitations. Simply tap restore purchases to activate the unlocked features and start exploring the world around you.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00228.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00229.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00230.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00231.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00232.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00233.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.8.15",
-      "versionDate": "2026-12-14T06:56:09.725+00:00",
-      "versionDescription": "Premium features unlocked. Tap restore purchases to activate.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00234.ipa",
-      "size": 66227475,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "1.8.15",
-          "date": "2026-12-14T06:56:09.725+00:00",
-          "localizedDescription": "Premium features unlocked. Tap restore purchases to activate.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00234.ipa",
-          "size": 66227475,
-          "minOSVersion": "16.6"
         }
       ]
     }
