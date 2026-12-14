@@ -12,6 +12,64 @@
   },
   "apps": [
     {
+      "name": "Cafescapes: Match & Story",
+      "bundleIdentifier": "com.playrix.cafescapes",
+      "developerName": "Playrix",
+      "subtitle": "Match-3 cafe makeover with unlimited coins, lives, stars & boosters",
+      "localizedDescription": "Cafescapes: Match & Story is a cozy match-3 puzzle game where you renovate an old cafe and follow Katherine's touching story. This enhanced build unlocks powerful gameplay advantages so you can decorate and progress without limits.\n\nWith this tweaked version, your moves are frozen so they never run out, and you get unlimited coins, lives, stars, and boosters. Even when the displayed values decrease, you can keep spending them freely. You can also freeze lives and stars to prevent them from depleting, and earn unlimited stars and boosters as you play.\n\nEnjoy thousands of levels, exciting events, and unique decor choices without worrying about running out of resources. The doors are open, and a cup of hot cocoa is waiting for you!",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08896.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08899.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08897.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08898.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08900.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08895.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T21:31:29.536+00:00",
+      "versionDescription": "Initial release of the enhanced Cafescapes build with unlimited resources and frozen moves, lives, and stars.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08901.ipa",
+      "size": 217135985,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T21:31:29.536+00:00",
+          "localizedDescription": "Initial release of the enhanced Cafescapes build with unlimited resources and frozen moves, lives, and stars.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08901.ipa",
+          "size": 217135985,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "MerlMovie",
+      "bundleIdentifier": "com.NOUVANNET.merlmovie",
+      "developerName": "NOUVANNET",
+      "subtitle": "Ad-free movie and series streaming app",
+      "localizedDescription": "MerlMovie is a streaming app for watching movies and TV series on your iPhone or iPad. This enhanced build removes all advertisements, giving you an uninterrupted viewing experience from start to finish.\n\nWith ads stripped out, you can browse and watch content without pop-ups, banners, or video commercials interrupting playback. The app requires iOS 16.6 or later and is ready to install on your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08893.png",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "10.1.1",
+      "versionDate": "2026-12-14T21:30:39.367+00:00",
+      "versionDescription": "Version 10.1.1 removes all advertisements for an uninterrupted movie and series streaming experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08894.ipa",
+      "size": 25596076,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "10.1.1",
+          "date": "2026-12-14T21:30:39.367+00:00",
+          "localizedDescription": "Version 10.1.1 removes all advertisements for an uninterrupted movie and series streaming experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08894.ipa",
+          "size": 25596076,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Bedtime vs. Nightmares",
       "bundleIdentifier": "llc.greenfieldlabs.bedtimevsnightmares",
       "developerName": "Greenfield Labs LLC",
@@ -31399,70 +31457,6 @@
           "localizedDescription": "This version unlocks all premium features for a complete file transfer experience. Includes the latest stability improvements from v2.5.3.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02235.ipa",
           "size": 20193224,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Babbel - Language Learning",
-      "bundleIdentifier": "com.babbel.babbelMulti",
-      "developerName": "Babbel GmbH",
-      "subtitle": "Unlocked premium language courses for all learners",
-      "localizedDescription": "Babbel is the award-winning language learning app with courses tailored to your native language, built by 200+ language experts and trusted by millions worldwide. This enhanced build unlocks all premium features, giving you full access to every lesson, review session, and learning tool without any subscription restrictions.\n\nSimply sign in with any account, tap purchase, then cancel, exit the app, and reopen it to activate the unlocked premium experience. Enjoy complete access to all language courses, personalized review sessions, and advanced learning content designed to help you speak a new language with confidence.\n\nWith bite-sized lessons that fit your everyday life, you can start having real conversations in as little as three weeks. Your language learning adventure starts now with everything unlocked.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02146.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02148.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02149.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02147.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02145.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02150.jpg"
-      ],
-      "category": "Education",
-      "version": "22.25.0",
-      "versionDate": "2026-12-14T07:54:14.133+00:00",
-      "versionDescription": "Unlocked all premium features. Sign in with any account, tap purchase, cancel, exit and reopen to activate.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02157.ipa",
-      "size": 111189565,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "22.25.0",
-          "date": "2026-12-14T07:54:14.133+00:00",
-          "localizedDescription": "Unlocked all premium features. Sign in with any account, tap purchase, cancel, exit and reopen to activate.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02157.ipa",
-          "size": 111189565,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Manga Reader Galaxy",
-      "bundleIdentifier": "com.manga.galaxy.reader",
-      "developerName": "Tu Anh Le",
-      "subtitle": "Free unlimited manga, manhwa & webtoons with unlocked features",
-      "localizedDescription": "Manga Galaxy is a powerful reader app that brings together trending manga, addictive manhwa, exciting manhua, and popular webtoons in one place. This enhanced build unlocks premium features so you can enjoy the entire library without restrictions, completely free.\n\nExplore a wide range of genres including romance, action, fantasy, comedy, drama, adventure, horror, school life, sci-fi, thriller, slice of life, and supernatural. With faster loading, smoother performance, and thoughtfully designed features, Manga Galaxy delivers a reading experience built for true manga fans.\n\nThis version includes unlocked premium capabilities, giving you full access to all features without any paywalls or limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01982.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01978.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01981.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01979.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01983.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01980.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "3.2",
-      "versionDate": "2026-12-14T07:54:11.401+00:00",
-      "versionDescription": "Unlocked premium features for free and unlimited access to all manga, manhwa, and webtoons.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01985.ipa",
-      "size": 219129315,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.2",
-          "date": "2026-12-14T07:54:11.401+00:00",
-          "localizedDescription": "Unlocked premium features for free and unlimited access to all manga, manhwa, and webtoons.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01985.ipa",
-          "size": 219129315,
           "minOSVersion": "15.0"
         }
       ]
