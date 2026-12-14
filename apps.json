@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Alarm Clock: Music & Math",
+      "bundleIdentifier": "com.alarmclockcompany.alarmclock4free",
+      "developerName": "Impala Studios",
+      "subtitle": "Unlimited alarms, music sounds, snooze & premium features unlocked",
+      "localizedDescription": "Wake up your way, every day with Alarm Clock: Music & Math. This enhanced build unlocks premium features so you can set unlimited alarms, choose your favorite music or alarm sounds, and customize snooze preferences without restrictions.\n\nEnjoy an ad-free experience with all themes and premium customer support included. Customize your Nightstand display colors, use the Sleep Timer to fall asleep to your favorite playlist, and take advantage of big snooze buttons, local weather information, instant flashlight, and full watchOS support.\n\nWake up for real with Missions: shake your phone, solve a quick sum, or type a sentence to stop your alarm. By the time it's quiet, you're awake. Add a mission to any alarm for a more effective morning routine.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01674.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01677.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01679.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01678.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01676.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01675.jpg"
+      ],
+      "category": "Utilities",
+      "version": "7.0.4",
+      "versionDate": "2026-12-14T07:50:11.959+00:00",
+      "versionDescription": "Unlocked premium features including ad-free experience, all themes, and premium support. Includes Missions to ensure you wake up: shake your phone, solve a quick sum, or type a sentence to stop your alarm.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01680.ipa",
+      "size": 182130230,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "7.0.4",
+          "date": "2026-12-14T07:50:11.959+00:00",
+          "localizedDescription": "Unlocked premium features including ad-free experience, all themes, and premium support. Includes Missions to ensure you wake up: shake your phone, solve a quick sum, or type a sentence to stop your alarm.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01680.ipa",
+          "size": 182130230,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Salla: Easy E-Commerce",
       "bundleIdentifier": "com.emoney.sallacp",
       "developerName": "Salla App Company for Information Technology",
