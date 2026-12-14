@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Turkish Cinema",
+      "bundleIdentifier": "com.osamh.turkishcinemaa",
+      "developerName": "Osamh",
+      "subtitle": "Stream Arabic and foreign movies and series",
+      "localizedDescription": "Turkish Cinema is a streaming app for watching Arabic and foreign movies and TV series. This build provides a straightforward way to browse and enjoy a wide selection of titles on your iPhone or iPad.\n\nThe app is designed for on-demand viewing, letting you explore movies and series across multiple genres. It supports iOS 10.0 and later, making it compatible with a broad range of devices. No additional tweaks or modifications are included in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08835.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "9.0.0",
+      "versionDate": "2026-12-14T21:14:33.36+00:00",
+      "versionDescription": "Version 9.0.0 includes general stability improvements and support for watching Arabic and foreign movies and series.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08836.ipa",
+      "size": 54490718,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "9.0.0",
+          "date": "2026-12-14T21:14:33.36+00:00",
+          "localizedDescription": "Version 9.0.0 includes general stability improvements and support for watching Arabic and foreign movies and series.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08836.ipa",
+          "size": 54490718,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Rodjo Black",
       "bundleIdentifier": "Rodjo-BlackRodjo-BlackRodjo-Black.Rodjo-Black",
       "developerName": "Rodjo",
@@ -31470,38 +31496,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02144.ipa",
           "size": 39704415,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Fitia: Calorie Counter & Diet",
-      "bundleIdentifier": "com.ulisesolave.Fitia",
-      "developerName": "Nutrition Technologies",
-      "subtitle": "Unlocked premium calorie counter, meal plans & AI coach",
-      "localizedDescription": "Fitia is a trusted calorie counter and nutrition tracker that helps you lose weight, build muscle, and eat healthier. This enhanced build unlocks premium features so you can access personalized meal plans, the AI coach, advanced tracking, and all paid tools without restrictions.\n\nWith the premium features unlocked, you can track calories by photo, voice, or text, get adaptive meal plans tailored to your goals, and use the AI coach that adjusts to your progress. You also get full access to grocery lists, recipes, smart food logging, weight and body fat tracking, intermittent fasting tools, and Apple Health sync.\n\nEverything is included in this version, giving you the complete Fitia experience for calorie counting, nutrition tracking, and reaching your fitness goals.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02047.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02042.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02044.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02046.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02043.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02045.jpg"
-      ],
-      "category": "Utilities",
-      "version": "25.4.3",
-      "versionDate": "2026-12-14T07:53:23.097+00:00",
-      "versionDescription": "Premium features unlocked in this version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02054.ipa",
-      "size": 118308382,
-      "minOSVersion": "16",
-      "versions": [
-        {
-          "version": "25.4.3",
-          "date": "2026-12-14T07:53:23.097+00:00",
-          "localizedDescription": "Premium features unlocked in this version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02054.ipa",
-          "size": 118308382,
-          "minOSVersion": "16"
         }
       ]
     }
