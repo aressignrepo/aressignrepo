@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "WA Dual Messenger Web Scanner",
+      "bundleIdentifier": "com.jbcoder.dualwhatsappweb",
+      "developerName": "JBCoder",
+      "subtitle": "Open WhatsApp via web with unlocked premium features",
+      "localizedDescription": "WA Dual Messenger Web Scanner is a utility that lets you access WhatsApp through the web interface, making it easy to use a second account or scan web sessions. This enhanced build comes with all premium features unlocked, so you can enjoy the full experience without restrictions.\n\nThe app is designed for convenience and flexibility, allowing you to open WhatsApp Web quickly and manage multiple sessions. With the unlocked features, you get access to everything the app offers, including the ability to scan QR codes and connect seamlessly. Whether you need a secondary WhatsApp client or just want a faster way to access web chat, this tweaked version provides a smooth and unrestricted experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05369.jpg",
+      "screenshotURLs": [],
+      "category": "Social",
+      "version": "8.0",
+      "versionDate": "2026-12-14T08:32:58.337+00:00",
+      "versionDescription": "Version 8.0 includes unlocked premium features for opening WhatsApp through the web, with improved stability and performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05370.ipa",
+      "size": 17485611,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.0",
+          "date": "2026-12-14T08:32:58.337+00:00",
+          "localizedDescription": "Version 8.0 includes unlocked premium features for opening WhatsApp through the web, with improved stability and performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05370.ipa",
+          "size": 17485611,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "FSaver - Video, Story, Reels",
       "bundleIdentifier": "dk.vinther.katherine.fbsaver",
       "developerName": "Yordan Spasov",
