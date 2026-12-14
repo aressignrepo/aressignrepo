@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Stay for Safari",
+      "bundleIdentifier": "com.dajiu.stay.pro",
+      "developerName": "寅 沈",
+      "subtitle": "Unlocked Pro features for enhanced Safari browsing",
+      "localizedDescription": "Stay for Safari is a powerful extension that enhances your Safari browsing experience with userscripts, cross-device bookmark sync, and advanced download capabilities. This build unlocks all Pro features, giving you full access to premium tools without restrictions.\n\nWith the Pro features unlocked, you can install and write userscripts to add automatic pagination, immersive translation, redirect blocking, and aggregated search to Safari. Enjoy enhanced bookmark syncing across devices and improved file download options, making your browsing more efficient and flexible.\n\nThis version includes all the latest improvements and bug fixes, ensuring a smooth and powerful browsing experience on your iPhone or iPad.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00132.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00133.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00134.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00135.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00136.png"
+      ],
+      "category": "Utilities",
+      "version": "2.9.28",
+      "versionDate": "2026-12-14T06:45:45.283+00:00",
+      "versionDescription": "Unlocked Pro features for full access to all premium tools. Includes latest improvements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00137.ipa",
+      "size": 36226519,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.9.28",
+          "date": "2026-12-14T06:45:45.283+00:00",
+          "localizedDescription": "Unlocked Pro features for full access to all premium tools. Includes latest improvements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00137.ipa",
+          "size": 36226519,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "مية: اختبار القدرات",
       "bundleIdentifier": "io.miyya.app",
       "developerName": "SAAD ALSAHLI",
