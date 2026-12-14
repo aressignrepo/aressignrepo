@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Coffee Stack",
+      "bundleIdentifier": "markergame.coffeestack",
+      "developerName": "Rollic Games",
+      "subtitle": "Stack, customize, and serve coffee with free in-app purchases",
+      "localizedDescription": "Coffee Stack is a satisfying cup-stacking game where you collect coffee cups, fill them with different flavors, add sleeves and lids, and serve them to customers for cash rewards. This enhanced build includes a free store, allowing you to make in-app purchases without being charged.\n\nThe free store feature lets you acquire upgrades, decorations, and customization items at no cost. Simply complete the purchase flow and the transaction will be canceled, giving you access to premium content without spending real money. Enjoy building your coffee empire with all the perks unlocked.\n\nStack cups to create impressive coffee creations, satisfy customers, and grow your coffee shop. With the free store, you can focus on the fun of stacking and serving without worrying about in-app costs.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06821.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06818.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06820.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06817.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06822.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06819.jpg"
+      ],
+      "category": "Games",
+      "version": "48.4.7",
+      "versionDate": "2026-12-14T09:09:59.266+00:00",
+      "versionDescription": "Updated to version 48.4.7 with the free store feature included, allowing free in-app purchases.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06823.ipa",
+      "size": 195048069,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "48.4.7",
+          "date": "2026-12-14T09:09:59.266+00:00",
+          "localizedDescription": "Updated to version 48.4.7 with the free store feature included, allowing free in-app purchases.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06823.ipa",
+          "size": 195048069,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Tiki Solitaire TriPeaks",
       "bundleIdentifier": "com.gsn.ios.tripeaks2",
       "developerName": "Scopely, Inc.",
