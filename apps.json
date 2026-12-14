@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "DramaWave - Dramas & Reels",
+      "bundleIdentifier": "com.dramabuzz.app",
+      "developerName": "SKYWORK AI PTE LTD",
+      "subtitle": "Ad-free rewards: skip video ads, earn 10x coins",
+      "localizedDescription": "DramaWave is a next-gen HD streaming platform offering exclusive vertical TV videos, series, and movies. Dive into 30,000+ dramas across 18 languages, with exclusive hits you can't find anywhere else. This enhanced build removes video ads from the daily series rewards, letting you claim your daily rewards instantly without watching ads.\n\nWith this tweak, you can skip video ads when claiming daily series rewards, including the Day 7 reward of 55 coins × 10. Additionally, when you watch an ad to earn coins, you will receive 10x the normal amount, making it faster to accumulate coins for unlocking episodes and premium content. Enjoy all the original features of DramaWave, including on-screen comments, offline viewing, and a personalized vertical full-screen feed, without the interruption of reward ads.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08350.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08349.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08351.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08346.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08348.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08347.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.1.20",
+      "versionDate": "2026-12-14T18:54:23.374+00:00",
+      "versionDescription": "Enhanced version 2.1.20: Removed video ads from daily series rewards and boosted coin rewards to 10x when watching ads. Includes the latest drama collection and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08352.ipa",
+      "size": 74473854,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.1.20",
+          "date": "2026-12-14T18:54:23.374+00:00",
+          "localizedDescription": "Enhanced version 2.1.20: Removed video ads from daily series rewards and boosted coin rewards to 10x when watching ads. Includes the latest drama collection and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08352.ipa",
+          "size": 74473854,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "WATCH IT: Drama, Movies",
       "bundleIdentifier": "co.panarabmedia.watchit",
       "developerName": "Watch iT",
@@ -31709,38 +31741,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01450.ipa",
           "size": 67896052,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "AllTrails: Hike, Bike & Run",
-      "bundleIdentifier": "com.alltrails.AllTrails",
-      "developerName": "AllTrails, Inc.",
-      "subtitle": "Unlocked premium features for hiking, biking & running",
-      "localizedDescription": "AllTrails is your companion and guide to the outdoors, helping you discover, plan, and navigate over 500,000 trails worldwide. This enhanced build unlocks premium features, giving you full access to advanced trail maps, offline downloads, and more without restrictions.\n\nWith premium features unlocked, you can download maps for offline use, access real-time overlays like air quality and pollen, and enjoy ad-free browsing. Navigate with confidence using turn-by-turn directions and detailed trail info from a community of outdoor enthusiasts.\n\nWhether you hike, bike, run, or walk, AllTrails helps you find the perfect trail for your adventure, with filters for dog-friendly, kid-friendly, and wheelchair-accessible routes.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01364.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01362.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01365.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01363.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01366.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01367.jpg"
-      ],
-      "category": "Utilities",
-      "version": "26.12.20",
-      "versionDate": "2026-12-14T07:46:51.775+00:00",
-      "versionDescription": "Premium features unlocked in this version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01374.ipa",
-      "size": 118189583,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "26.12.20",
-          "date": "2026-12-14T07:46:51.775+00:00",
-          "localizedDescription": "Premium features unlocked in this version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01374.ipa",
-          "size": 118189583,
-          "minOSVersion": "17.0"
         }
       ]
     }
