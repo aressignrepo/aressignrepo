@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Dungeons and Goblins",
+      "bundleIdentifier": "org.nxnative.0100c1e01cee6000",
+      "developerName": "NxNative",
+      "subtitle": "Nintendo Switch dungeon crawler ported for iPhone 16 and newer",
+      "localizedDescription": "Dungeons and Goblins is a dungeon-crawling action game originally released for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. Explore procedurally generated dungeons, battle hordes of goblins, and collect loot as you descend deeper into danger.\n\nThis build is a direct port of the Nintendo Switch version and requires iOS 26 or later. It is designed specifically for iPhone 16 and above, delivering the full game experience on supported hardware. No additional tweaks or modifications are included; this is the unmodified game port.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09072.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-14T23:06:59.893+00:00",
+      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09073.ipa",
+      "size": 145230737,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-14T23:06:59.893+00:00",
+          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09073.ipa",
+          "size": 145230737,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Dungeonloop",
       "bundleIdentifier": "org.nxnative.01007560281f2000",
       "developerName": "NXNative",
@@ -31284,38 +31310,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02496.ipa",
           "size": 76805964,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Water Tracker by WaterMinder",
-      "bundleIdentifier": "com.waterminder.waterminder",
-      "developerName": "Funn Media, LLC",
-      "subtitle": "Advanced water tracker with all premium features unlocked",
-      "localizedDescription": "Water Tracker by WaterMinder is the most advanced water tracking app, downloaded and used by millions of users worldwide. This enhanced build unlocks all premium features, giving you full access to every tool and customization option without any restrictions.\n\nTrack your daily water intake with an intuitive interface that visualizes your hydration progress. Set personalized goals based on your body weight, receive smart reminders to drink water throughout the day, and view detailed statistics and charts to monitor your hydration habits over time.\n\nWith all premium features unlocked, you can enjoy advanced customization, unlimited history, and every premium widget and Apple Watch integration. Stay hydrated effortlessly with this fully unlocked version of WaterMinder.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02295.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02296.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02298.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02299.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02294.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02297.jpg"
-      ],
-      "category": "Utilities",
-      "version": "8.3.11",
-      "versionDate": "2026-12-14T07:56:40.427+00:00",
-      "versionDescription": "All premium features unlocked for full access. Bug fixes and performance improvements for a smoother experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02315.ipa",
-      "size": 264543344,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "8.3.11",
-          "date": "2026-12-14T07:56:40.427+00:00",
-          "localizedDescription": "All premium features unlocked for full access. Bug fixes and performance improvements for a smoother experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02315.ipa",
-          "size": 264543344,
-          "minOSVersion": "17.0"
         }
       ]
     }
