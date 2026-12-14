@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Bleach: Brave Souls Anime Game",
+      "bundleIdentifier": "com.klab.bleach",
+      "developerName": "KLab Inc.",
+      "subtitle": "One-hit kill, no skill cooldowns, no poison in single player",
+      "localizedDescription": "Bleach: Brave Souls is an action RPG that brings the Bleach anime universe to life with over 100 million downloads worldwide. Play as iconic characters like Ichigo, Aizen, and Byakuya, unleashing powerful Special Moves in fast-paced 3D battles. This enhanced build includes gameplay modifications designed for single-player mode.\n\nExperience the game with no skill cooldowns, allowing you to use your character's abilities and Special Moves without waiting. The one-hit kill feature lets you defeat enemies instantly, and poison effects are completely removed, making your single-player sessions smoother and more enjoyable. These tweaks are specifically for single-player mode and do not affect multiplayer or other online features.\n\nEnjoy the authentic Bleach story and characters with these quality-of-life enhancements that let you focus on the action and strategy without the usual restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06968.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06972.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06970.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06969.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06971.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06973.jpg"
+      ],
+      "category": "Games",
+      "version": "18.3.0",
+      "versionDate": "2026-12-14T09:12:01.814+00:00",
+      "versionDescription": "Updated to version 18.3.0 with gameplay tweaks for single-player mode: removed skill and Special Move cooldowns, added one-hit kill, and disabled poison effects.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06982.ipa",
+      "size": 146373168,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "18.3.0",
+          "date": "2026-12-14T09:12:01.814+00:00",
+          "localizedDescription": "Updated to version 18.3.0 with gameplay tweaks for single-player mode: removed skill and Special Move cooldowns, added one-hit kill, and disabled poison effects.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06982.ipa",
+          "size": 146373168,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Colopl Rune Story",
       "bundleIdentifier": "jp.colopl.wcat",
       "developerName": "COLOPL, Inc.",
