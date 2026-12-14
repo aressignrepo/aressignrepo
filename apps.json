@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Reel AI - Best AI Drama",
+      "bundleIdentifier": "com.enso-ai.reelai",
+      "developerName": "Enso AI LLC",
+      "subtitle": "Free VIP access to binge AI short dramas and original shows",
+      "localizedDescription": "Reel AI brings you a huge collection of original short dramas and AI-generated series across romance, drama, comedy, and action. This enhanced build unlocks free VIP access so you can watch anything in the catalog without paying for tickets or subscriptions.\n\nWith VIP unlocked, every episode and every show is available to stream immediately. Binge full storylines, discover new daily episodes, and enjoy original titles like The Beggar is a Goddess, The Algorithm Picked a Garbage Man, Linda's Eyes, Reborn to Make Billions, and Super Soldier Son-in-Law. No paywalls, no episode limits, and no waiting to continue a series.\n\nThis version is designed for viewers who want unrestricted access to the complete Reel AI library. Simply open the app and start watching any drama or show right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08588.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08589.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08591.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08587.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08590.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.0.10",
+      "versionDate": "2026-12-14T19:54:18.556+00:00",
+      "versionDescription": "Version 1.0.10 includes free VIP access, allowing you to watch any drama or show in the app without a subscription.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08592.ipa",
+      "size": 47416778,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "1.0.10",
+          "date": "2026-12-14T19:54:18.556+00:00",
+          "localizedDescription": "Version 1.0.10 includes free VIP access, allowing you to watch any drama or show in the app without a subscription.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08592.ipa",
+          "size": 47416778,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Anime Slayer",
       "bundleIdentifier": "com.rahiazathar.animequest",
       "developerName": "Rahi Azathar",
@@ -31656,38 +31687,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01639.ipa",
           "size": 70199910,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Remote, Mouse and Keyboard",
-      "bundleIdentifier": "com.cherpake.macrc",
-      "developerName": "Remote Sunrise LTD",
-      "subtitle": "Unlocked premium remote control for TV, Mac, PC and more",
-      "localizedDescription": "Remote, Mouse and Keyboard turns your iPhone, iPad, Mac or Apple Watch into a powerful universal remote for Apple TV, smart TVs, Mac, Windows PC and iPad. This enhanced build unlocks premium features so you can control everything from one place without restrictions.\n\nWith the premium features unlocked, you get full access to advanced remote capabilities, including wireless mouse, remote keyboard, trackpad, media controls and custom panels. Use it as an Apple TV remote, presentation clicker, or to manage your computer from the couch.\n\nEnjoy seamless control over your devices with all the pro tools available, making it easier than ever to navigate, type, present and manage media from anywhere in your home.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01654.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01656.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01653.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01655.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01657.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01658.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2026.65",
-      "versionDate": "2026-12-14T07:49:17.522+00:00",
-      "versionDescription": "Premium features unlocked in this version. Enjoy full remote control capabilities without limitations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01659.ipa",
-      "size": 51060720,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "2026.65",
-          "date": "2026-12-14T07:49:17.522+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Enjoy full remote control capabilities without limitations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01659.ipa",
-          "size": 51060720,
-          "minOSVersion": "17.0"
         }
       ]
     }
