@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "BanG Dream! Our Notes",
+      "bundleIdentifier": "com.bilibili.sirius",
+      "developerName": "BILIBILI HK LIMITED",
+      "subtitle": "Rhythm game with perfect hit, score multiplier & no death",
+      "localizedDescription": "BanG Dream! Our Notes is a rhythm game adventure from the BanG Dream! Project, featuring songs from five bands and a rich story. This enhanced build includes a mod menu that lets you customize your gameplay experience with options like perfect hits, score multipliers, and no death.\n\nThe mod menu offers precise control over your performance: set every note to register as Perfect, Great, Good, or Bad, multiply your score for higher rankings, and enable no death to play without failing. These tweaks are designed to help you enjoy the game your way, whether you want to practice, experiment, or simply dominate the leaderboards.\n\nEnjoy the original GEKISO LIVE rhythm system, Assist Mode for relaxed play, and a wide variety of songs from original tracks to hit covers, all with the added flexibility of this modded version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07831.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07830.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07826.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07828.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07832.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07829.jpg"
+      ],
+      "category": "Games",
+      "version": "1.3.1",
+      "versionDate": "2026-12-14T09:30:36.194+00:00",
+      "versionDescription": "Version 1.3.1 includes the mod menu with perfect hit, score multiplier, and no death options. Also includes the latest game content and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07833.ipa",
+      "size": 239036580,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-14T09:30:36.194+00:00",
+          "localizedDescription": "Version 1.3.1 includes the mod menu with perfect hit, score multiplier, and no death options. Also includes the latest game content and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07833.ipa",
+          "size": 239036580,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Rush Knights: Idle RPG",
       "bundleIdentifier": "com.gaimstudio.knightage",
       "developerName": "Springcomes Co., Ltd.",
@@ -31701,36 +31733,6 @@
           "localizedDescription": "Premium features unlocked. Includes all weather maps and forecast data without subscription.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00903.ipa",
           "size": 88960128,
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "BedrockConnect for Minecraft",
-      "bundleIdentifier": "io.bedrockhub.connector.bedrockhubConnector",
-      "developerName": "GKM Interactive UG",
-      "subtitle": "Connect consoles to any Minecraft server with unlocked features",
-      "localizedDescription": "BedrockConnect is the ultimate multiplayer companion for Minecraft Bedrock Edition, letting you connect PlayStation, Xbox, or Nintendo Switch to any third-party server and enjoy custom texture packs. This enhanced build unlocks all premium features so you can play on any server without restrictions.\n\nWith this tweaked version, you get full access to all capabilities without any paywalls or limitations. Join thousands of community servers worldwide, apply custom texture packs on supported servers, and enjoy seamless cross-platform play with friends across all devices.\n\nNo complicated setup or technical knowledge required. Just connect and play with friends across all platforms, now with all features unlocked for the best possible experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00920.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00921.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00918.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00919.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.0.101",
-      "versionDate": "2026-12-14T07:42:38.367+00:00",
-      "versionDescription": "This version unlocks all premium features and includes bug fixes, performance optimizations, and stability improvements for the best connection to Minecraft servers.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00922.ipa",
-      "size": 68151901,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "4.0.101",
-          "date": "2026-12-14T07:42:38.367+00:00",
-          "localizedDescription": "This version unlocks all premium features and includes bug fixes, performance optimizations, and stability improvements for the best connection to Minecraft servers.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00922.ipa",
-          "size": 68151901,
           "minOSVersion": "16.0"
         }
       ]
