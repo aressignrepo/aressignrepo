@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Cleansmith: Photo Cleaner",
+      "bundleIdentifier": "com.jpspso.Delete-photos",
+      "developerName": "Monocraft",
+      "subtitle": "Reclaim storage with unlocked premium duplicate & media cleaner",
+      "localizedDescription": "Cleansmith is the original duplicate cleaner designed to reclaim your valuable storage space by identifying and removing duplicates, similar media, and large files. This enhanced build unlocks all premium features, so you can access the full suite of cleaning tools without restrictions. Simply tap restore purchases to activate the unlocked features.\n\nWith premium unlocked, you get full access to Smart Delete, Deep Search, and Compression. Smart Delete automatically detects duplicates, similar photos and videos, large files, blinking or closed eyes, and low-resolution media. Deep Search uses on-device AI to catch similar photos and videos that regular scans miss, including cropped or edited shots and videos saved in different quality or formats. You can also clean specific media types like screenshots, selfies, and bursts.\n\nThe Compression feature shrinks photos and videos with minimal quality loss, saving gigabytes without sacrificing your precious memories. All premium capabilities are available immediately after restoring purchases, giving you a complete storage cleanup experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03038.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03036.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03037.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03040.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03039.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03041.jpg"
+      ],
+      "category": "Utilities",
+      "version": "6.7.1",
+      "versionDate": "2026-12-14T08:00:51.439+00:00",
+      "versionDescription": "Unlocked premium features with restore purchases. Includes iPhone Duo Organizer, Live Photos compression fix, album sorting improvements, and UI enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03042.ipa",
+      "size": 54977259,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "6.7.1",
+          "date": "2026-12-14T08:00:51.439+00:00",
+          "localizedDescription": "Unlocked premium features with restore purchases. Includes iPhone Duo Organizer, Live Photos compression fix, album sorting improvements, and UI enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03042.ipa",
+          "size": 54977259,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "FUTBIN FC 27 Evolutions & More",
+      "bundleIdentifier": "com.futbin",
+      "developerName": "Better Collective",
+      "subtitle": "Ad-free FUTBIN with live player prices and squad tools",
+      "localizedDescription": "FUTBIN FC 27 Evolutions & More is the essential companion for EA Sports FC Ultimate Team. Explore the latest news, browse the complete FC 26 and previous years database, build squads, scan packs, and track current player prices with historical graphs and detailed stats.\n\nThis enhanced build removes all advertisements, giving you a clean, uninterrupted experience while you monitor the market, complete SBCs, and plan your Evolutions. Enjoy the full power of FUTBIN without any distractions.\n\nKey tools include Squad Builder with chemistry-based player suggestions, Tax Calculator, Evolution hub with builder and popular evolutions, Pack Scan, full TOTW and Promos squads sorted by date, player comparison, and informative player pages showing the three lowest Buy Now prices along with daily and hourly price data.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02969.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02970.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02972.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02974.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02973.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02971.jpg"
+      ],
+      "category": "Utilities",
+      "version": "9.0.8",
+      "versionDate": "2026-12-14T08:00:50.362+00:00",
+      "versionDescription": "Bug fixing and performance improvements. Ad-free experience maintained.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02977.ipa",
+      "size": 132821268,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "9.0.8",
+          "date": "2026-12-14T08:00:50.362+00:00",
+          "localizedDescription": "Bug fixing and performance improvements. Ad-free experience maintained.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02977.ipa",
+          "size": 132821268,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Parallel Live: AI Fans & Live",
       "bundleIdentifier": "com.bigbrains.parallel",
       "developerName": "Big Brains LLC",
