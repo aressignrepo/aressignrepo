@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "DPixelTV",
+      "bundleIdentifier": "com.dpixel.DPixelTV",
+      "developerName": "DPixel",
+      "subtitle": "Stream movies, series, and unlocked encrypted channels",
+      "localizedDescription": "DPixelTV is a media streaming app for watching movies, series, and live TV channels on your iPhone or iPad. This enhanced build unlocks access to encrypted channels that are normally restricted, so you can browse and stream a wider selection of content directly from the app.\n\nAlongside the unlocked encrypted channels, DPixelTV offers a straightforward interface for discovering and playing movies and series. The app is compatible with iOS 10.0 and later, making it suitable for a broad range of devices. No additional tweaks or modifications are required beyond this build to access the unlocked channel support.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08684.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "2.1",
+      "versionDate": "2026-12-14T20:26:15.755+00:00",
+      "versionDescription": "Version 2.1 includes unlocked access to encrypted channels for streaming movies, series, and live TV.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08685.ipa",
+      "size": 4265861,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.1",
+          "date": "2026-12-14T20:26:15.755+00:00",
+          "localizedDescription": "Version 2.1 includes unlocked access to encrypted channels for streaming movies, series, and live TV.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08685.ipa",
+          "size": 4265861,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Flicstools",
       "bundleIdentifier": "com.noxaoli.video",
       "developerName": "Noxaoli",
@@ -31563,38 +31589,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01791.ipa",
           "size": 300315789,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Lingokids: Games & Shows",
-      "bundleIdentifier": "es.monkimun.lingokids",
-      "developerName": "Monkimun Inc",
-      "subtitle": "Unlocked premium kids learning games, shows & Sonic content",
-      "localizedDescription": "Lingokids is the ultimate destination for kids fun without compromise, offering more than 4000 interactive games, songs, and shows loved by kids and trusted by grown-ups around the world. This enhanced build unlocks premium features, giving full access to the exclusive Sonic the Hedgehog collection and all content without restrictions.\n\nJoin Sonic, Tails, Knuckles and Amy for fast paced action, high speed challenges and non-stop fun, with Dr. Eggman stirring up trouble along the way. The mod includes unlocked premium features, so simply sign in with a Google account, exit the app, and re-enter to activate all content.\n\nEnjoy ad-free, age-appropriate, KidSAFE certified experiences with learning by default. Access Disney activities, interactive lessons, and a handcrafted premium experience designed for children.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01887.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01891.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01875.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01881.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01884.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01888.jpg"
-      ],
-      "category": "Education",
-      "version": "26.50.0",
-      "versionDate": "2026-12-14T07:51:22.123+00:00",
-      "versionDescription": "Unlocked premium features with full access to the new Sonic the Hedgehog games collection. Sign in with a Google account, exit the app, and re-enter to activate all content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01906.ipa",
-      "size": 109972523,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "26.50.0",
-          "date": "2026-12-14T07:51:22.123+00:00",
-          "localizedDescription": "Unlocked premium features with full access to the new Sonic the Hedgehog games collection. Sign in with a Google account, exit the app, and re-enter to activate all content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01906.ipa",
-          "size": 109972523,
-          "minOSVersion": "15.1"
         }
       ]
     }
