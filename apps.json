@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Offline Music Player",
+      "bundleIdentifier": "com.offlinemusic",
+      "developerName": "Md Zakir Hossain",
+      "subtitle": "Ad-free offline music player with lifetime unlock",
+      "localizedDescription": "Offline Music Player is a powerful music player for the songs you already own. Import your MP3, FLAC, WAV, AAC and M4A files and play them anywhere, fully offline, straight from your device. This enhanced build removes all ads and unlocks lifetime premium features, so you can enjoy uninterrupted listening without any interruptions.\n\nWith this tweaked version, you get an ad-free experience and lifetime activation, meaning no more banners or pop-ups while browsing your library or playing music. All core features remain intact, including Wi-Fi transfer, cloud import, and support for multiple audio formats, now with the added benefit of a completely clean interface.\n\nEnjoy your music collection without distractions. The app starts instantly and keeps playing on a flight, in the subway, or wherever the day takes you, now with all premium benefits unlocked for life.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02791.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02795.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02796.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02793.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02792.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02794.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "4.0.3",
+      "versionDate": "2026-12-14T07:59:02.099+00:00",
+      "versionDescription": "This version removes all ads and unlocks lifetime premium features for an uninterrupted listening experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02798.ipa",
+      "size": 53943625,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "4.0.3",
+          "date": "2026-12-14T07:59:02.099+00:00",
+          "localizedDescription": "This version removes all ads and unlocks lifetime premium features for an uninterrupted listening experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02798.ipa",
+          "size": 53943625,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Real Piano Score - Sheet Music",
       "bundleIdentifier": "com.kappsmart.Real-Piano-Score",
       "developerName": "Ketan Appa",
