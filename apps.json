@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "DaVinci - Image Generator AI",
+      "bundleIdentifier": "com.hubx.imagination",
+      "developerName": "HUBX",
+      "subtitle": "AI art, photos & videos with unlocked premium features",
+      "localizedDescription": "DaVinci is an AI creative studio that turns your text prompts and images into artwork, photos, videos, avatars, logos, tattoo designs, and more. This enhanced build unlocks the premium feature set so you can explore every AI tool without paywalls or coin restrictions.\n\nAll generation modes are available from the start, including AI art, AI photos, AI video creation, avatar generation, logo and signature design, and tattoo concepts. The coin system is bypassed, so you can keep creating freely. If you ever run out of coins, simply go to Profile, open Settings, and tap Delete Account to reset your balance and continue generating.\n\nEverything runs on the same clean, easy-to-use interface as the original app, with your creations saved and ready to export. Whether you are designing artwork for your home, prototyping a brand logo, or experimenting with AI video, this build gives you unrestricted access to the full DaVinci toolkit.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05465.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05455.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05461.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05454.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05462.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05458.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.0.14",
+      "versionDate": "2026-12-14T08:36:32.233+00:00",
+      "versionDescription": "Version 5.0.14 with unlocked premium features and bypassed coin limits. Includes performance and stability improvements from the base app.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05499.ipa",
+      "size": 111881830,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "5.0.14",
+          "date": "2026-12-14T08:36:32.233+00:00",
+          "localizedDescription": "Version 5.0.14 with unlocked premium features and bypassed coin limits. Includes performance and stability improvements from the base app.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05499.ipa",
+          "size": 111881830,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "AI Remodel — Interior Design",
       "bundleIdentifier": "com.pocket.ruller.app",
       "developerName": "PulseApps Solutions OÜ",
