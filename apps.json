@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Speedometer: Speed Tracker & GPS",
+      "bundleIdentifier": "com.pbstudios.speedometer",
+      "developerName": "PB Studios OU",
+      "subtitle": "Unlocked premium speed tracking, GPS and HUD features",
+      "localizedDescription": "Speedometer: Speed Tracker & GPS turns your iPhone into a powerful driving companion with real-time GPS speed tracking, trip logging, and advanced HUD. This enhanced build unlocks all premium features so you can measure speed, distance, and performance like a pro without restrictions.\n\nEnjoy the full Drag Meter for 0-100 km/h, 60 ft, and 1/4 mile stats, CarPlay support for speed and trip data on your car display, and precise MPH and KMH measurements. All locked capabilities are now open for every ride, whether in a car, on a bike, or on two wheels.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02414.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02413.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02415.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02416.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02417.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02418.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.2.1",
+      "versionDate": "2026-12-14T07:56:07.767+00:00",
+      "versionDescription": "Unlocked all premium features for unlimited speed tracking and performance measurement.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02419.ipa",
+      "size": 45052176,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-14T07:56:07.767+00:00",
+          "localizedDescription": "Unlocked all premium features for unlimited speed tracking and performance measurement.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02419.ipa",
+          "size": 45052176,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Car Scanner ELM OBD2",
+      "bundleIdentifier": "ovz.Car-Scanner",
+      "developerName": "Stanislav Svistunov",
+      "subtitle": "Unlocked premium OBD2 car diagnostics and real-time sensor data",
+      "localizedDescription": "Car Scanner ELM OBD2 is a powerful vehicle diagnostics tool that connects to your car's OBD2 system via Wi-Fi or Bluetooth LE adapter. This enhanced build unlocks all premium features, giving you full access to real-time sensor data, fault code reading and resetting, custom dashboards, and advanced diagnostics without any subscription or in-app purchases.\n\nWith the premium features unlocked, you can create custom dashboards with gauges and charts, add extended PIDs to access hidden manufacturer data, read and clear DTC fault codes with a comprehensive database, view freeze-frame data, and run Mode 06 ECU self-monitoring tests. The app also supports trip computer and performance monitoring, making it an essential tool for car enthusiasts and professionals.\n\nSimply tap 'Buy' and then cancel when prompted to activate the unlocked features. Enjoy complete access to all diagnostic capabilities, helping you understand your vehicle better and potentially save on repair costs.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02387.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02388.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02390.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02391.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02392.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02389.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.2.61",
+      "versionDate": "2026-12-14T07:56:02.383+00:00",
+      "versionDescription": "Premium features unlocked. Updated connection profiles databases and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02393.ipa",
+      "size": 79286765,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "2.2.61",
+          "date": "2026-12-14T07:56:02.383+00:00",
+          "localizedDescription": "Premium features unlocked. Updated connection profiles databases and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02393.ipa",
+          "size": 79286765,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Clear Status: Status Optimizer",
       "bundleIdentifier": "hd.clear.status.app.clearstatus",
       "developerName": "Akash Varlani",
