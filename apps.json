@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "FreeYourMusic: Move Playlists",
+      "bundleIdentifier": "io.stampapp.Stamp",
+      "developerName": "Hernas OU",
+      "subtitle": "Unlocked premium playlist transfer between music services",
+      "localizedDescription": "FreeYourMusic transfers your playlists, albums, artists, and liked songs between all major streaming services, including Spotify, Apple Music, YouTube Music, TIDAL, Deezer, and more. This enhanced build unlocks premium features, giving you full access to unlimited transfers and advanced tools without restrictions.\n\nWith premium features unlocked, you can move entire libraries, save songs for offline listening, and enjoy seamless playlist syncing across platforms. The app runs transfers on its servers, so you can close it while it works, and it provides smart song matching with easy manual corrections.\n\nAdditional unlocked capabilities include detailed music stats, top artists and songs, listening streaks, and shareable stat cards or videos. Manage your music collection effortlessly with this fully featured version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00542.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00541.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00545.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00546.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00543.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00544.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "11.5.0",
+      "versionDate": "2026-12-14T07:38:35.235+00:00",
+      "versionDescription": "Unlocked premium features for saving songs and unlimited transfers. Includes performance improvements and support for all major music services.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00548.ipa",
+      "size": 21337784,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "11.5.0",
+          "date": "2026-12-14T07:38:35.235+00:00",
+          "localizedDescription": "Unlocked premium features for saving songs and unlimited transfers. Includes performance improvements and support for all major music services.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00548.ipa",
+          "size": 21337784,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Central Save: Bookmark Manager",
       "bundleIdentifier": "com.centralSave",
       "developerName": "Adrien Cens",
