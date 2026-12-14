@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Anime Rift",
+      "bundleIdentifier": "com.anime-hikayat.cloud",
+      "developerName": "El mahdi Wazani",
+      "subtitle": "Watch anime movies and series with all premium features unlocked",
+      "localizedDescription": "Anime Rift is an Arabic-first anime companion app that lets you discover, track, and enjoy anime movies and series. This enhanced build unlocks all premium features, giving you full access to the app's complete entertainment experience without restrictions.\n\nWith all features unlocked, you can browse and watch anime movies and series, organize your personal library into categories like watching, completed, planned, on hold, and dropped, and track your progress episode by episode. Add personal ratings and notes, view detailed viewing statistics, and enjoy a suite of anime games including guess the anime, character recognition, release year challenges, and rating comparisons. The app also includes a lucky wheel for random recommendations, advanced search across thousands of titles, seasonal and upcoming anime discovery, and support for multiple local user profiles for the whole family.\n\nThis version removes all feature limitations so every section of the app is available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08959.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08962.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08964.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08961.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08963.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08960.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "5",
+      "versionDate": "2026-12-14T21:44:27.677+00:00",
+      "versionDescription": "Version 5 includes all premium features unlocked and fixes server-related bugs for smoother browsing and playback.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08965.ipa",
+      "size": 24081037,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "5",
+          "date": "2026-12-14T21:44:27.677+00:00",
+          "localizedDescription": "Version 5 includes all premium features unlocked and fixes server-related bugs for smoother browsing and playback.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08965.ipa",
+          "size": 24081037,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "YouTube Plus",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Google",
@@ -31396,38 +31428,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02314.ipa",
           "size": 18451326,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Calisteniapp: Fit & Strong",
-      "bundleIdentifier": "com.inakitajes.Calisthenial",
-      "developerName": "Calisteniapp, Sociedad Limitada",
-      "subtitle": "Unlocked premium calisthenics training features",
-      "localizedDescription": "Calisteniapp is a calisthenics training app that adapts workouts to your level, helping you build strength, gain muscle, and improve your physique with professional programs and safe progressions for exercises like pull-ups, handstands, and muscle-ups. This enhanced build unlocks premium features so you can access the full training experience without restrictions.\n\nWith over 700 exercises, intelligent load adjustment based on your performance, and the ability to train at home or outdoors with or without equipment, you can progress safely from any starting point. The unlocked version removes limitations, giving you complete access to all programs, progressions, and advanced tools.\n\nEnjoy a seamless training journey with clear guidance, evolving routines, and no paywalls holding you back from reaching your fitness goals.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02237.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02236.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02241.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02238.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02240.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02239.jpg"
-      ],
-      "category": "Utilities",
-      "version": "26.11.1",
-      "versionDate": "2026-12-14T07:54:45.152+00:00",
-      "versionDescription": "Unlocked premium features for full access to all training programs and tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02248.ipa",
-      "size": 52202395,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "26.11.1",
-          "date": "2026-12-14T07:54:45.152+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all training programs and tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02248.ipa",
-          "size": 52202395,
-          "minOSVersion": "15.0"
         }
       ]
     }
