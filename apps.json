@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Liso: Password Manager & Vault",
+      "bundleIdentifier": "com.liso.app",
+      "developerName": "Oliver Martinez",
+      "subtitle": "Open-source password manager with premium features unlocked",
+      "localizedDescription": "Liso is an open-source password manager that encrypts everything on your device before it goes anywhere. Passwords, passkeys, 2FA codes, notes and files stay readable only by you. No email to sign up, no ads, no tracking. This enhanced build unlocks premium features, giving you full access to all capabilities without restrictions.\n\nWith premium features unlocked, you can enjoy zero-knowledge encryption, post-quantum encryption for sharing and emergency access, and seamless AutoFill across Safari and other apps. Unlock with Face ID, Touch ID, PIN, or passkey, and benefit from auto-lock, clipboard clearing, and screenshot protection.\n\nManage your vault with a 24-word recovery phrase and printable Emergency Kit, keeping you in control. Save new and changed passwords from Safari and apps, get strong password suggestions, and rely on improved AutoFill that finds the right logins more reliably.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00528.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00529.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00530.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00531.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00533.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00532.jpg"
+      ],
+      "category": "Productivity",
+      "version": "2.2.1",
+      "versionDate": "2026-12-14T07:38:17.874+00:00",
+      "versionDescription": "Premium features unlocked. Includes save new and changed passwords from Safari and apps, strong password suggestions, and improved AutoFill reliability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00534.ipa",
+      "size": 28495079,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-12-14T07:38:17.874+00:00",
+          "localizedDescription": "Premium features unlocked. Includes save new and changed passwords from Safari and apps, strong password suggestions, and improved AutoFill reliability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00534.ipa",
+          "size": 28495079,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Dopamine",
       "bundleIdentifier": "com.opa334.Dopamine",
       "developerName": "opa334",
