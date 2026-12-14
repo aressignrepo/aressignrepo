@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Fabulous - Wedding Disaster+",
+      "bundleIdentifier": "com.gamehouse.fabulous4.arcade",
+      "developerName": "Gamehouse LLC",
+      "subtitle": "Wedding-themed time management game with dress design",
+      "localizedDescription": "Fabulous - Wedding Disaster+ is a wedding-themed time management game where you join Angela and her team of best friends, the Fab 4, to plan and execute weddings in the New York bridal scene. This version is an arcade game that offers the full experience of managing demanding brides, overbearing mothers, and a new mentor as you design dresses and run wedding events.\n\nStep into the world of wedding planning and put your dress designing skills to the test. Face challenging scenarios, handle the pressure, and rise to the challenge as you help brides find their perfect dress. The game combines fashion, romance, and time management for an engaging experience.\n\nThis build is version 1.50 and includes a fix for random crashes on iCloud initialization, ensuring smoother gameplay. Enjoy the complete arcade game as you manage weddings and build your bridal empire.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04698.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04702.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04700.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04699.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04701.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04703.jpg"
+      ],
+      "category": "Games",
+      "version": "1.50",
+      "versionDate": "2026-12-14T08:19:08.711+00:00",
+      "versionDescription": "Version 1.50 includes a fix for random crashes on iCloud initialization, improving stability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04704.ipa",
+      "size": 210434679,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.50",
+          "date": "2026-12-14T08:19:08.711+00:00",
+          "localizedDescription": "Version 1.50 includes a fix for random crashes on iCloud initialization, improving stability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04704.ipa",
+          "size": 210434679,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Nekograms+",
       "bundleIdentifier": "com.HungrySky.NekogramsPlus",
       "developerName": "Hungry Sky Pty Ltd",
