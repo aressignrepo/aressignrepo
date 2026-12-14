@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Survivor Kingdoms",
+      "bundleIdentifier": "com.gamee.kingdoms.survivor.io",
+      "developerName": "Gamee",
+      "subtitle": "Roguelike survival with free IAP, unlimited revives & mods",
+      "localizedDescription": "Survivor Kingdoms is a fast-paced roguelike survival game where you battle endless waves of enemies, unlock legendary heroes, and master strategic upgrades. This enhanced build adds a full mod menu that transforms the experience with free in-app purchases, unlimited auto-revive, and powerful combat tweaks.\n\nDive into the mod menu to activate free IAP for any purchase, adjust your health and damage output, and control skill cooldowns with slow or fast skill discs. You can also enlarge skill size, boost aim speed, increase movement speed, and enable maximum power disc. The unlimited auto-revive ensures you never die, letting you push through every arena with ease. Additionally, avatar and frame customization options are included for personalizing your profile.\n\nWhether you're hunting bosses or collecting treasures, this tweaked version gives you the tools to survive against all odds and defend your kingdom with unmatched power.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07383.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07384.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07382.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07385.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07386.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07381.jpg"
+      ],
+      "category": "Games",
+      "version": "3.58",
+      "versionDate": "2026-12-14T09:22:26.337+00:00",
+      "versionDescription": "Version 3.58 includes the full mod menu with free IAP, unlimited auto-revive, health/damage adjustments, skill disc controls, and avatar/frame options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07387.ipa",
+      "size": 290179525,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.58",
+          "date": "2026-12-14T09:22:26.337+00:00",
+          "localizedDescription": "Version 3.58 includes the full mod menu with free IAP, unlimited auto-revive, health/damage adjustments, skill disc controls, and avatar/frame options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07387.ipa",
+          "size": 290179525,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Candy Crush Solitaire",
       "bundleIdentifier": "com.midasplayer.apps.candysolitaire",
       "developerName": "King",
@@ -31668,38 +31700,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00371.ipa",
           "size": 213047941,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Paired: Couples & Relationship",
-      "bundleIdentifier": "io.betterhalf.app",
-      "developerName": "Better Half Limited",
-      "subtitle": "Unlocked premium features for deeper couple connection",
-      "localizedDescription": "Paired is the app that brings couples closer through daily questions, quizzes, and expert-guided exercises. This enhanced build unlocks premium features so you can access the full library of relationship content without restrictions.\n\nEnjoy all the premium questions, expert advice, and personalized insights designed to improve communication, manage conflict, and deepen your connection. No paywalls or limitations—just the complete Paired experience to help you and your partner grow together every day.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00358.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00359.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00360.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00361.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00362.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00363.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "26.49.0",
-      "versionDate": "2026-12-14T07:15:40.674+00:00",
-      "versionDescription": "Unlocked premium features for full access to all relationship content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00364.ipa",
-      "size": 55720966,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "26.49.0",
-          "date": "2026-12-14T07:15:40.674+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all relationship content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00364.ipa",
-          "size": 55720966,
-          "minOSVersion": "17.0"
         }
       ]
     }
