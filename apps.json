@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Kick the Buddy",
+      "bundleIdentifier": "com.chillfleet.buddy",
+      "developerName": "Playgendary Limited",
+      "subtitle": "Unlimited gold, dollars, all items unlocked, ad-free",
+      "localizedDescription": "Kick the Buddy is a light-hearted anti-stress game where you take out your frustrations on Buddy, a ragdoll dummy. This enhanced build removes the grind and lets you jump straight into the action with unlimited resources and everything unlocked from the start.\n\nAll gold and dollars are unlimited, so you can spend and earn freely without worrying about running out. Every item in the game is already owned, giving you instant access to the full arsenal of weapons, gadgets, and accessories. Ads have been completely removed for uninterrupted play, and premium features are unlocked so you can enjoy the complete experience without restrictions.\n\nWhether you want to relax after a long day or just have some silly fun, this version lets you focus on the chaos and creativity without any paywalls or waiting.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07334.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07333.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07335.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07336.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07337.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07338.jpg"
+      ],
+      "category": "Games",
+      "version": "2.12.1",
+      "versionDate": "2026-12-14T09:20:45.879+00:00",
+      "versionDescription": "Updated to version 2.12.1 with unlimited gold and dollars, all items owned, no ads, and premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07345.ipa",
+      "size": 227091898,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "2.12.1",
+          "date": "2026-12-14T09:20:45.879+00:00",
+          "localizedDescription": "Updated to version 2.12.1 with unlimited gold and dollars, all items owned, no ads, and premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07345.ipa",
+          "size": 227091898,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "World of Artillery: Tank Fire",
       "bundleIdentifier": "com.battle.worldofartillery",
       "developerName": "CHEELY APPS (CHILI APPS), TOO",
@@ -31666,38 +31698,6 @@
           "localizedDescription": "Unlocked premium features for an ad-free, full-featured history study experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00317.ipa",
           "size": 44585942,
-          "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Art History Master",
-      "bundleIdentifier": "com.masterapps.artHistoryMaster",
-      "developerName": "Carlo Terracciano",
-      "subtitle": "Unlocked art history study app with AI artwork recognition",
-      "localizedDescription": "Art History Master is the app to study art history and identify any artwork with your camera, from prehistory to the contemporary age. This enhanced build unlocks all premium features, giving you full access to AI artwork recognition, interactive timeline, quizzes, flashcards, and mind maps without restrictions.\n\nPoint your camera at a painting, in a book or at the museum, and AI gives you the artist, title, date, movement, technique and where it is, with a visual reading: composition, light, iconography and historical context. Explore artworks and movements in chronological order, from prehistory to contemporary art.\n\nEvery topic comes with theory, quizzes, flashcards and mind maps to lock in artists, dates and works. Your museum in your pocket to ace your exams.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00304.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00305.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00306.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00307.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00308.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00309.jpg"
-      ],
-      "category": "Education",
-      "version": "1.4.1",
-      "versionDate": "2026-12-14T07:05:23.218+00:00",
-      "versionDescription": "Unlocked all premium features for full access to artwork recognition, interactive timeline, quizzes, flashcards, and mind maps.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00310.ipa",
-      "size": 43138413,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "1.4.1",
-          "date": "2026-12-14T07:05:23.218+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to artwork recognition, interactive timeline, quizzes, flashcards, and mind maps.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00310.ipa",
-          "size": 43138413,
           "minOSVersion": "15.5"
         }
       ]
