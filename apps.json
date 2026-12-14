@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Parallel Space ‒ Dual Accounts",
+      "bundleIdentifier": "com.mindateq.parallelspace",
+      "developerName": "AppLiks Sp. z O.O.",
+      "subtitle": "Run multiple accounts of the same app with premium features unlocked",
+      "localizedDescription": "Parallel Space lets you clone and run multiple accounts of the same app simultaneously on your iPhone, keeping all your social media and messaging accounts online at the same time. This enhanced build unlocks premium features, so you can manage unlimited accounts without restrictions.\n\nWith the premium features unlocked, you can easily duplicate apps like WhatsApp, Instagram, Facebook, and more, and switch between accounts without logging in and out. The app also includes privacy protection with password lock to keep your cloned apps secure.\n\nThis version is fully unlocked: simply tap purchase and cancel to activate premium features. Enjoy seamless multi-account management with no ads or limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02396.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02394.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02395.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02397.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.1.1",
+      "versionDate": "2026-12-14T07:55:36.106+00:00",
+      "versionDescription": "Premium features unlocked in this build. Manage all your social accounts in one app with no restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02398.ipa",
+      "size": 17501121,
+      "minOSVersion": "18.6",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-14T07:55:36.106+00:00",
+          "localizedDescription": "Premium features unlocked in this build. Manage all your social accounts in one app with no restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02398.ipa",
+          "size": 17501121,
+          "minOSVersion": "18.6"
+        }
+      ]
+    },
+    {
       "name": "VidHub - Video Library & Player",
       "bundleIdentifier": "com.mac.utility.media.hub",
       "developerName": "Nanjing Oumi Software Development Co., Ltd.",
