@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Mika: Dungeon Backpacker",
+      "bundleIdentifier": "com.davestudio.mika",
+      "developerName": "Tae won Go",
+      "subtitle": "Roguelike dungeon crawler with damage & reward multipliers",
+      "localizedDescription": "Mika: Dungeon Backpacker is a roguelike dungeon-crawling backpack RPG where you explore grid-based dungeons, manage your food, and fill your bag with loot. This enhanced build includes a set of gameplay modifiers that make every run more rewarding and customizable.\n\nThe mod menu lets you toggle a damage multiplier to boost your combat power, a reward multiplier to increase loot and items from chests and enemies, and extra coins whenever you spend resources. You can also adjust the game speed to control the pace of dungeon exploration, and enjoy the entire adventure without any ads interrupting your run.\n\nWhether you are a veteran backpacker or new to the dungeon, these tweaks let you tailor the challenge and rewards to your liking while keeping the core roguelike strategy intact.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05902.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05906.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05903.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05905.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05904.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05907.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.15",
+      "versionDate": "2026-12-14T08:54:41.987+00:00",
+      "versionDescription": "Initial release of the enhanced build with damage and reward multipliers, extra coins on spending, adjustable game speed, and ad-free play.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05908.ipa",
+      "size": 293693515,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.15",
+          "date": "2026-12-14T08:54:41.987+00:00",
+          "localizedDescription": "Initial release of the enhanced build with damage and reward multipliers, extra coins on spending, adjustable game speed, and ad-free play.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05908.ipa",
+          "size": 293693515,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Miner Fighters",
+      "bundleIdentifier": "com.unicostudio.minerfighters",
+      "developerName": "UNICO STUDIO",
+      "subtitle": "Ad-free mining battle with unlimited gems and boosted stats",
+      "localizedDescription": "Miner Fighters is an idle strategy game where you mine gold, recruit fighters, and survive endless enemy waves. This enhanced build removes all ads automatically and unlocks unlimited red and green gems, so you can upgrade your squad without grinding. It also includes a range of stat boosts and resource perks that make every run more powerful.\n\nInside this version, hero costs and green gem earnings are adjusted, and you no longer need to battle to obtain troops. The troop is unlocked and available directly in battle. Additional boosts include increased health for your bucket, higher health and attack points, improved defense, and better luck. Mine gold is also enhanced, giving you more resources to progress faster.\n\nWhether you are a new player or a veteran, this tweaked edition lets you focus on strategy and fun rather than waiting or watching ads. Build your ultimate team and conquer every wave with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05964.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05965.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05967.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05966.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05968.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05969.jpg"
+      ],
+      "category": "Games",
+      "version": "3.9.6",
+      "versionDate": "2026-12-14T08:54:36.322+00:00",
+      "versionDescription": "Enhanced version 3.9.6 includes ad-free gameplay, unlimited gems, stat boosts, and troop unlock changes for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05970.ipa",
+      "size": 162735564,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.9.6",
+          "date": "2026-12-14T08:54:36.322+00:00",
+          "localizedDescription": "Enhanced version 3.9.6 includes ad-free gameplay, unlimited gems, stat boosts, and troop unlock changes for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05970.ipa",
+          "size": 162735564,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Bike Race: Free Style Games",
       "bundleIdentifier": "com.topfreegames.bikeracefree",
       "developerName": "Wildlife Studios",
