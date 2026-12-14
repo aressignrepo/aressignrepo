@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Nova Colony: Frontier",
+      "bundleIdentifier": "com.novacolony.game",
+      "developerName": "Cacti Pacti",
+      "subtitle": "Cozy sci-fi colony builder with unlimited resources & VIP",
+      "localizedDescription": "Nova Colony: Frontier is a cozy sci-fi colony builder where your escape pod crash-lands on a beautiful alien world. Gather wood, raise a shelter, welcome fellow survivors, and grow a humble camp into a gleaming Titanium super-colony. This enhanced build gives you a massive head start with added resources, premium currency, and research points, plus VIP membership activated.\n\nJump straight into building and expanding without grinding for materials. The mod includes instant resource boosts to fuel your construction, premium currency to spend freely on upgrades and cosmetic items, and research points to unlock technologies without delay. VIP membership is also enabled, granting you exclusive perks and features.\n\nWith over 150 buildings, 90 technologies, and seven tiers of colony architecture, you can shape your colony exactly as you envision. Recruit survivors with unique traits, assign them to jobs, and watch your settlement thrive. Whether you're designing a sprawling utopia or a efficient machine, this version lets you focus on the fun of creation.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05995.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05994.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05992.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05996.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05993.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05997.jpg"
+      ],
+      "category": "Games",
+      "version": "2.0.0",
+      "versionDate": "2026-12-14T08:56:53.878+00:00",
+      "versionDescription": "Version 2.0.0 includes the enhanced mod with added resources, premium currency, research points, and VIP membership activated. Enjoy the rebuilt 3D world and smoother interface with all the benefits unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06004.ipa",
+      "size": 311844681,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-14T08:56:53.878+00:00",
+          "localizedDescription": "Version 2.0.0 includes the enhanced mod with added resources, premium currency, research points, and VIP membership activated. Enjoy the rebuilt 3D world and smoother interface with all the benefits unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06004.ipa",
+          "size": 311844681,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Idle Magic Circle",
+      "bundleIdentifier": "com.shimmergames.minirpg.ios",
+      "developerName": "Shimmer Games Co., Ltd.",
+      "subtitle": "Idle RPG with freeze timer and instant win mod",
+      "localizedDescription": "Idle Magic Circle is an idle RPG where you harness the power of magical formations to explore dungeons, customize your build, and grow stronger even while offline. This enhanced build includes two powerful modifications that change how you play: a freeze timer that pauses the game on demand, and a KillAllEnemy feature that instantly wins any battle by defeating all enemies.\n\nThe freeze timer lets you temporarily halt the game's progression, giving you time to plan your next move or simply take a break without missing a beat. The KillAllEnemy mod ensures victory in every encounter, making it easy to clear dungeons, defeat bosses, and progress rapidly. All original gameplay features remain intact, including formation charging, talent activation, weapon and skill combinations, and the deep customization that lets you create unique builds.\n\nWhether you want to relax with automatic adventures or speed through challenging content, these tweaks provide a new level of control and convenience. Explore endless dungeons, collect powerful gear, and enjoy the core idle experience with added flexibility.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06040.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06041.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06037.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06039.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06036.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06038.jpg"
+      ],
+      "category": "Games",
+      "version": "1.200.39",
+      "versionDate": "2026-12-14T08:56:45.602+00:00",
+      "versionDescription": "Added freeze timer and KillAllEnemy mod features for enhanced gameplay control.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06042.ipa",
+      "size": 272746870,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.200.39",
+          "date": "2026-12-14T08:56:45.602+00:00",
+          "localizedDescription": "Added freeze timer and KillAllEnemy mod features for enhanced gameplay control.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06042.ipa",
+          "size": 272746870,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Castle Cracker",
       "bundleIdentifier": "idle.castle.breaker",
       "developerName": "DUHIGA COMPANY LIMITED",
