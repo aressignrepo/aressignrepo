@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Rodjo Black",
+      "bundleIdentifier": "Rodjo-BlackRodjo-BlackRodjo-Black.Rodjo-Black",
+      "developerName": "Rodjo",
+      "subtitle": "Ad-free encrypted sports channels streaming",
+      "localizedDescription": "Rodjo Black is a streaming app focused on encrypted sports channels. This enhanced build removes advertisements for a cleaner viewing experience and includes a simple access gate: enter the code 5129 when you open the app to unlock the content.\n\nEnjoy uninterrupted sports streaming with no ad breaks or promotional interruptions. The interface stays straightforward, letting you get straight to the channels after entering the access code. This version is designed for users who want quick, ad-free access to encrypted sports broadcasts.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08833.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.1.5",
+      "versionDate": "2026-12-14T21:12:25.849+00:00",
+      "versionDescription": "Version 1.1.5 delivers ad-free access to encrypted sports channels. Enter code 5129 when opening the app to unlock content.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08834.ipa",
+      "size": 12835112,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.5",
+          "date": "2026-12-14T21:12:25.849+00:00",
+          "localizedDescription": "Version 1.1.5 delivers ad-free access to encrypted sports channels. Enter code 5129 when opening the app to unlock content.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08834.ipa",
+          "size": 12835112,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "PDF Expert",
       "bundleIdentifier": "com.readdle.PDFExpert5",
       "developerName": "Readdle Technologies Limited",
@@ -31476,38 +31502,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02054.ipa",
           "size": 118308382,
           "minOSVersion": "16"
-        }
-      ]
-    },
-    {
-      "name": "Camera Scanner: PDF Converter",
-      "bundleIdentifier": "com.manufacturingbiss.camScan",
-      "developerName": "Liger Infotech",
-      "subtitle": "Scan docs & convert to PDF with pro features unlocked",
-      "localizedDescription": "Camera Scanner: PDF Converter turns your iPhone into a powerful document scanner and PDF converter. This enhanced build unlocks premium features, giving you full access to pro-level scanning and editing tools without restrictions.\n\nScan documents, receipts, ID cards, books, and more in seconds with automatic edge detection and perspective correction. Save high-quality PDF documents and manage your files with a fast, professional scanner built for everyday productivity.\n\nEnjoy unlocked pro features including advanced PDF editing, improved scan quality, and a seamless ad-free experience. Perfect for work, expenses, or digitizing memories.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02064.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02067.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02063.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02065.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02068.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02066.jpg"
-      ],
-      "category": "Productivity",
-      "version": "9.9",
-      "versionDate": "2026-12-14T07:53:18.456+00:00",
-      "versionDescription": "Unlocked pro features for full access to advanced scanning and editing tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02069.ipa",
-      "size": 76314834,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "9.9",
-          "date": "2026-12-14T07:53:18.456+00:00",
-          "localizedDescription": "Unlocked pro features for full access to advanced scanning and editing tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02069.ipa",
-          "size": 76314834,
-          "minOSVersion": "15.0"
         }
       ]
     }
