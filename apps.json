@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "صيامي: صيام ذكي ومتقطع",
+      "bundleIdentifier": "com.siyami.app",
+      "developerName": "Malika Labs, Inc",
+      "subtitle": "AI calorie tracking for Gulf foods with unlocked premium features",
+      "localizedDescription": "صيامي is a smart fasting and calorie tracking app designed specifically for Gulf cuisine. Point your camera at your plate—whether it's kabsa, mandi, shawarma, foul, or basbousa—and the AI instantly calculates calories, protein, carbs, and fats. This enhanced build unlocks all premium features, giving you full access to personalized fasting plans, smart notifications, daily statistics, and advanced progress tracking without any restrictions.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00297.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00298.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00299.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00300.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00301.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00302.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.6.1",
+      "versionDate": "2026-12-14T07:04:46.948+00:00",
+      "versionDescription": "This version includes all premium features unlocked, providing full access to AI food recognition, personalized fasting plans, and advanced progress tracking.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00303.ipa",
+      "size": 73146464,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "2.6.1",
+          "date": "2026-12-14T07:04:46.948+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, providing full access to AI food recognition, personalized fasting plans, and advanced progress tracking.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00303.ipa",
+          "size": 73146464,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "MD Clock - Flip Clock",
       "bundleIdentifier": "tech.miidii.MDClock",
       "developerName": "MD Studio",
