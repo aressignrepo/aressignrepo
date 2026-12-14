@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Legendfall: 4v4 PvP Arena",
+      "bundleIdentifier": "com.legendfall.game",
+      "developerName": "Mustafa Caner KOCADAG",
+      "subtitle": "4v4 capture-the-flag arena with god mode, damage x2 & speed",
+      "localizedDescription": "Legendfall: 4v4 PvP Arena is a fast, tactical team arena game where two squads of four heroes clash in a fortified medieval dungeon. Storm the bridge, break the sealed gate, and carry the enemy banner home in matches that last about five minutes. This enhanced build adds a mod menu that makes every fight play by your rules.\n\nInside this version you get a god mode that keeps your hero from ever dying, a damage multiplier that doubles every hit you land, and a movement speed boost so you can cross the lava chasm and reach the enemy banner faster than anyone else. These tweaks apply across the arena, so you can push through guards, gate defenses, and online Banner War skirmishes with far less resistance.\n\nEverything else from the original game is intact: ten hero classes with unique weapons, skills, and ultimates, plus bot matches with no queue, Friend Rooms for private battles, boss raids, a 30-floor tower, and story chapters. Whether you are practicing or climbing the Banner War, this build lets you focus on strategy instead of survival.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05775.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05774.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05776.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05772.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05777.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05773.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.11",
+      "versionDate": "2026-12-14T08:52:16.67+00:00",
+      "versionDescription": "Version 1.0.11 includes the god mode, double damage, and movement speed mods. The base game also brings smoother practice matches, smarter bots, tablet layout fixes, and improved room code handling.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05778.ipa",
+      "size": 332090881,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.11",
+          "date": "2026-12-14T08:52:16.67+00:00",
+          "localizedDescription": "Version 1.0.11 includes the god mode, double damage, and movement speed mods. The base game also brings smoother practice matches, smarter bots, tablet layout fixes, and improved room code handling.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05778.ipa",
+          "size": 332090881,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Mystic Messenger",
       "bundleIdentifier": "com.Cheritz.MysticMessenger",
       "developerName": "Cheritz Co., Ltd",
