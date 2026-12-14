@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Horrorfield Multiplayer Horror",
+      "bundleIdentifier": "ru.malyshkin.survival",
+      "developerName": "CHEELY APPS (CHILI APPS), TOO",
+      "subtitle": "Unlimited frozen items and no cooldown in this horror mod",
+      "localizedDescription": "Horrorfield Multiplayer Horror is an online team-based action horror game where you and other players must survive against a terrifying butcher. Choose from seven unique survivor roles, each with special abilities, or play as one of four psychos. This enhanced build includes a mod that gives you unlimited frozen items and removes item cooldown, making survival easier.\n\nThe mod freezes your item counts so they never decrease during a match, and eliminates waiting time between uses. Note that items reset after each match, so make sure you have at least one of each type before starting. Enjoy the game with these tweaks for a less frustrating experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07263.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07262.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07266.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07265.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07267.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07264.jpg"
+      ],
+      "category": "Games",
+      "version": "1.9.9",
+      "versionDate": "2026-12-14T09:18:50.705+00:00",
+      "versionDescription": "Version 1.9.9 includes the unlimited items and no cooldown mod. Items will reset after each match, so stock up before playing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07275.ipa",
+      "size": 187768947,
+      "minOSVersion": "15.2",
+      "versions": [
+        {
+          "version": "1.9.9",
+          "date": "2026-12-14T09:18:50.705+00:00",
+          "localizedDescription": "Version 1.9.9 includes the unlimited items and no cooldown mod. Items will reset after each match, so stock up before playing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07275.ipa",
+          "size": 187768947,
+          "minOSVersion": "15.2"
+        }
+      ]
+    },
+    {
       "name": "Bubble Shooter: Pop & Blast",
       "bundleIdentifier": "com.ilyondynamics.bubbleShooterClassic",
       "developerName": "Ilyon Dynamics Ltd.",
@@ -31667,38 +31699,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00234.ipa",
           "size": 66227475,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Anatomy Learning - 3D Atlas",
-      "bundleIdentifier": "com.3dmedicalou.anatomylearningapp",
-      "developerName": "3DMedical OU",
-      "subtitle": "Unlocked full 3D anatomy atlas with all premium features",
-      "localizedDescription": "Anatomy Learning is an interactive 3D atlas of human anatomy for students of medicine, nursing, physiotherapy and dentistry. This enhanced build unlocks all premium features, giving you full access to the complete 3D model and every labeled structure without any purchase required.\n\nExplore over 6,000 labeled anatomical points on a real 3D model that works offline. Rotate and zoom to any angle, peel away layers to reveal underlying structures, and study interactive muscle and joint animations. Cross-sectional anatomy for radiology and over 500 labeled quizzes are also fully unlocked.\n\nAll anatomical systems can be toggled independently, and the atlas is organized by both systems and regions including head and neck, trunk, upper limb and lower limb. No internet connection is needed, so you can study anywhere.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00221.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00222.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00223.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00224.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00225.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00226.jpg"
-      ],
-      "category": "Education",
-      "version": "5.0.585",
-      "versionDate": "2026-12-14T06:55:30.576+00:00",
-      "versionDescription": "Unlocked all premium features. Minor bug fixes included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00227.ipa",
-      "size": 91960569,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.0.585",
-          "date": "2026-12-14T06:55:30.576+00:00",
-          "localizedDescription": "Unlocked all premium features. Minor bug fixes included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00227.ipa",
-          "size": 91960569,
-          "minOSVersion": "15.0"
         }
       ]
     }
