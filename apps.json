@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Cramped Room of Death",
+      "bundleIdentifier": "org.nxnative.01002a3017de2000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch dungeon crawler ported for iPhone 16 and newer",
+      "localizedDescription": "Cramped Room of Death is a challenging dungeon-crawling puzzle game where every move counts. This build is a Nintendo Switch game ported to run on iPhone 16 and newer devices, requiring iOS 26 or later.\n\nNavigate tight, trap-filled rooms, solve environmental puzzles, and survive deadly encounters as you push your way through each level. The port preserves the original Switch gameplay experience for supported iPhones.\n\nCompatibility is limited to iPhone 16 and above running iOS 26 or higher. No additional tweaks or modifications are included in this IPA.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09118.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "0.22.5",
+      "versionDate": "2026-12-14T23:44:52.703+00:00",
+      "versionDescription": "Version 0.22.5 brings the Nintendo Switch port of Cramped Room of Death to iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09119.ipa",
+      "size": 143081812,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "0.22.5",
+          "date": "2026-12-14T23:44:52.703+00:00",
+          "localizedDescription": "Version 0.22.5 brings the Nintendo Switch port of Cramped Room of Death to iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09119.ipa",
+          "size": 143081812,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Sandream",
       "bundleIdentifier": "org.nxnative.0100172019e30000",
       "developerName": "NXNative",
@@ -31215,38 +31241,6 @@
           "localizedDescription": "Unlocked all premium features. Includes IPD calibration view, fisheye IPD adjustment, SMB crash fix, and other minor improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02610.ipa",
           "size": 58647695,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Radarbot: GPS Speed Cameras",
-      "bundleIdentifier": "com.iteration-mobile.radarbot-free-ww",
-      "developerName": "Iteration Mobile S.L",
-      "subtitle": "Unlocked premium speed camera alerts & offline detection",
-      "localizedDescription": "Radarbot is the only app that offers real-time alerts and offline detection for speed cameras. This enhanced build unlocks premium features, giving you full access to comprehensive speed camera alerts, real-time traffic updates, and specific speed limit notifications for cars, motorcycles, trucks, and commercial vehicles.\n\nWith the premium features unlocked, you can enjoy driving without worrying about your driver’s license or safety. Avoid traffic fines with clear warnings before reaching fixed speed cameras, speed trap hotspots, tunnel speed cameras, average speed cameras, red light cameras, and school zone cameras. You also get alerts for dangerous driving areas, seat belt or cell phone use cameras, potholes, and speed bumps on the road.\n\nRadarbot works in any country and is compatible with all navigation apps. Focus on what matters and enjoy your trip with a safer, better driving experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02462.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02465.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02463.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02466.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02464.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02468.jpg"
-      ],
-      "category": "Utilities",
-      "version": "9.50",
-      "versionDate": "2026-12-14T07:57:24.135+00:00",
-      "versionDescription": "Premium features unlocked for full access to all speed camera alerts and offline detection.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02480.ipa",
-      "size": 163959351,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "9.50",
-          "date": "2026-12-14T07:57:24.135+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all speed camera alerts and offline detection.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02480.ipa",
-          "size": 163959351,
           "minOSVersion": "15.0"
         }
       ]
