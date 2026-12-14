@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Happy Cooking Merge",
+      "bundleIdentifier": "com.flybirdgames.mergecooking",
+      "developerName": "FlyBird Limited",
+      "subtitle": "Merge food, decorate restaurants, with 9999 gems",
+      "localizedDescription": "Happy Cooking Merge is a delightful merge puzzle game where you combine ingredients to create delicious dishes and renovate your own restaurant. This enhanced build comes with a generous boost: you start with 9999 gems, giving you the freedom to unlock decorations, speed up progress, and enjoy the game without worrying about resources.\n\nDive into the fun of merging burgers, donuts, and many other tasty foods. Drag matching items together to discover new recipes and serve your customers. As you progress, you can renovate old rooms, choose from a variety of furniture styles, and complete merge missions for amazing rewards. The 9999 gems included in this version let you customize your restaurant exactly how you want and breeze through challenges.\n\nWhether you're a fan of merge games or just love cooking-themed puzzles, Happy Cooking Merge offers easy-to-learn gameplay and endless exploration. With the gem boost, you can focus on the joy of merging and designing without the grind.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05876.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05877.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05875.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05878.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05873.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05874.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.32",
+      "versionDate": "2026-12-14T08:55:25.912+00:00",
+      "versionDescription": "Enhanced version with 9999 gems included. Updated to version 1.0.32 with hot pot gameplay and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05880.ipa",
+      "size": 529972719,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.32",
+          "date": "2026-12-14T08:55:25.912+00:00",
+          "localizedDescription": "Enhanced version with 9999 gems included. Updated to version 1.0.32 with hot pot gameplay and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05880.ipa",
+          "size": 529972719,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Gun Hamster: Survivor",
       "bundleIdentifier": "gun.hamster.survivor",
       "developerName": "Younghwan Shin",
