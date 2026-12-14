@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Genral Pro",
+      "bundleIdentifier": "Geniral-Pro-PlayerGeniral-Pro-Player.Geniral-Pro-Player",
+      "developerName": "Genral Pro",
+      "subtitle": "Ad-free IPTV player with encrypted channels unlocked",
+      "localizedDescription": "Genral Pro is a media player for streaming live TV channels and on-demand content. This enhanced build removes advertisements and unlocks access to encrypted channels, giving you a cleaner, uninterrupted viewing experience.\n\nTo access the encrypted channels, simply enter the code 5050 when prompted. The app is ad-free throughout, so you can browse and watch without interruptions. It supports iOS 10.0 and later and is designed for quick, reliable playback of your favorite channels and series.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08595.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.4",
+      "versionDate": "2026-12-14T19:58:19.53+00:00",
+      "versionDescription": "Version 1.4 includes ad removal and unlocks encrypted channels via code 5050 for uninterrupted viewing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08596.ipa",
+      "size": 9628026,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-14T19:58:19.53+00:00",
+          "localizedDescription": "Version 1.4 includes ad removal and unlocks encrypted channels via code 5050 for uninterrupted viewing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08596.ipa",
+          "size": 9628026,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Hi TV",
       "bundleIdentifier": "com.vtih.tsil",
       "developerName": "Hi TV",
@@ -31649,38 +31675,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01735.ipa",
           "size": 64637218,
           "minOSVersion": "18"
-        }
-      ]
-    },
-    {
-      "name": "Electrical Calculations",
-      "bundleIdentifier": "it.Ettore.Electrical-Calculations-FREE",
-      "developerName": "Egal Net di Ettore Gallina",
-      "subtitle": "Professional electrical design app with unlocked features",
-      "localizedDescription": "Electrical Calculations is the professional app for those who work with electrical systems every day: design, size and verify in just seconds, from the job site or the office. This enhanced build unlocks all premium features, giving you full access to over 200 calculations, diagrams, formulas and tables in a single app, with clear, printable PDF reports to attach to your documents.\n\nDesigned for electricians, installers, designers and surveyors, it saves you time and helps you avoid mistakes: from cable sizing to short circuit. All calculations are compliant with IEC, CEI, NEC and CEC standards, ensuring reliable results aligned with the main international regulations.\n\nWith the unlocked features, you can instantly access every professional tool without restrictions, making it easier to avoid errors and work efficiently on any project.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01707.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01705.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01706.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01703.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01702.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01704.jpg"
-      ],
-      "category": "Productivity",
-      "version": "9.2.2",
-      "versionDate": "2026-12-14T07:49:26.748+00:00",
-      "versionDescription": "Unlocked premium features for full access to all professional calculations and tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01708.ipa",
-      "size": 23741704,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "9.2.2",
-          "date": "2026-12-14T07:49:26.748+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all professional calculations and tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01708.ipa",
-          "size": 23741704,
-          "minOSVersion": "15.0"
         }
       ]
     }
