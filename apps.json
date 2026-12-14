@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Zookeeper World",
+      "bundleIdentifier": "jp.kiteretsu.zookeeper.world",
+      "developerName": "KITERETSU INC.",
+      "subtitle": "Match-3 zoo builder with endless customization",
+      "localizedDescription": "Zookeeper World is the definitive action-puzzle game where you solve match-3 puzzles to build and manage your own zoo. This build delivers the full arcade experience, letting you dive straight into the fun without any modifications or tweaks.\n\nProgress through a variety of puzzles to earn Coins and fill your zoo with cute animals, plants, and decorations. Increase your zoo's Charm to attract visitors, complete their requests, and rise through the ranks. Expand and customize your zoo with unique designs, and enjoy endless surprises like duck families, calico cats, and even UFOs. With regular updates adding new puzzle stages and events, there's always something new to discover.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04751.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04747.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04752.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04750.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04749.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04748.jpg"
+      ],
+      "category": "Games",
+      "version": "10.6.0",
+      "versionDate": "2026-12-14T08:22:13.675+00:00",
+      "versionDescription": "Version 10.6.0 includes new puzzle stages and weekend multiplayer events. Update to unlock fresh content and continue building your zoo.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04753.ipa",
+      "size": 464597200,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "10.6.0",
+          "date": "2026-12-14T08:22:13.675+00:00",
+          "localizedDescription": "Version 10.6.0 includes new puzzle stages and weekend multiplayer events. Update to unlock fresh content and continue building your zoo.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04753.ipa",
+          "size": 464597200,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Unpacking+",
       "bundleIdentifier": "com.humblebundle.unpackingplus",
       "developerName": "Humble Bundle",
