@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Widgetsmith",
+      "bundleIdentifier": "com.crossforward.WidgetSmith",
+      "developerName": "Cross Forward Consulting, LLC",
+      "subtitle": "Design custom widgets with all premium features unlocked",
+      "localizedDescription": "Widgetsmith lets you personalize your device like never before with a wide range of highly customizable widgets. This enhanced build unlocks all premium features, giving you full access to every widget style, theme, font, and customization option without any restrictions.\n\nDesign your home screen to remind you of the people, places, and words that matter most to you. Showcase your photos, count down to upcoming events, provide quick access to your favorite music, check the weather at a glance, and more. Build widgets with Actions to launch apps, run Shortcuts, send a text, and more, from your home screen or Control Center.\n\nEach widget can be adjusted precisely to fit your desired appearance and function, using various colors, fonts, borders, and themes. With all premium features unlocked, you can create your perfect home screen experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01669.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01666.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01667.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01671.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01670.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01668.jpg"
+      ],
+      "category": "Productivity",
+      "version": "9.1",
+      "versionDate": "2026-12-14T07:49:43.409+00:00",
+      "versionDescription": "All premium features unlocked in this version. Enjoy full access to every widget style, theme, and customization option.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01673.ipa",
+      "size": 161557814,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "9.1",
+          "date": "2026-12-14T07:49:43.409+00:00",
+          "localizedDescription": "All premium features unlocked in this version. Enjoy full access to every widget style, theme, and customization option.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01673.ipa",
+          "size": 161557814,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "ZEDGE Ringtones & Wallpapers",
       "bundleIdentifier": "net.zedge.wallpapers",
       "developerName": "Zedge, Inc",
