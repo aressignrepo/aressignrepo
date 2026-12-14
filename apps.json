@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Soaps2Day",
+      "bundleIdentifier": "com.chengzu.book",
+      "developerName": "Soaps2Day",
+      "subtitle": "Ad-free movies and series streaming with no interruptions",
+      "localizedDescription": "Soaps2Day is a streaming app for watching movies and TV series. This enhanced build removes advertisements so you can enjoy your favorite shows and films without interruptions.\n\nMultiple ad-blocking tweaks are included in this version, including No-Ads, NewNoAds, StopAds, and ADsBlocker, ensuring a clean, ad-free viewing experience throughout the app. The interface remains simple and focused on browsing and streaming movies and series.\n\nWhether you are catching up on a series or watching a movie, Soaps2Day delivers uninterrupted playback with all ads blocked.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08604.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "3.0",
+      "versionDate": "2026-12-14T20:00:22.694+00:00",
+      "versionDescription": "Version 3.0 includes multiple ad-blocking tweaks for a completely ad-free movie and series streaming experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08605.ipa",
+      "size": 33857837,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-14T20:00:22.694+00:00",
+          "localizedDescription": "Version 3.0 includes multiple ad-blocking tweaks for a completely ad-free movie and series streaming experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08605.ipa",
+          "size": 33857837,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Dicevaders",
       "bundleIdentifier": "com.playstack.dicevaders",
       "developerName": "Playstack Ltd",
@@ -31643,38 +31669,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01520.ipa",
           "size": 270151435,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Split PDF Pages: PDF Splitter",
-      "bundleIdentifier": "com.th.splitpdftopages",
-      "developerName": "talha rehman",
-      "subtitle": "Split PDF pages with premium features unlocked",
-      "localizedDescription": "Split PDF Pages: PDF Splitter is a powerful tool for splitting PDF files and extracting specific pages with ease. This enhanced build unlocks premium features, giving you full access to all splitting and page management tools without restrictions.\n\nWith the premium features unlocked, you can split PDFs by page range, extract individual pages, and organize documents efficiently. The app includes a complete toolkit for PDF management, featuring file history, multiple page manipulation tools, and a sleek, user-friendly interface.\n\nWhether you're a student, professional, or anyone who works with PDFs, this unlocked version provides a seamless and efficient experience for all your PDF splitting needs.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01745.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01747.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01748.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01744.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01746.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01749.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.2.6",
-      "versionDate": "2026-12-14T07:49:32.298+00:00",
-      "versionDescription": "Premium features unlocked for full PDF splitting capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01750.ipa",
-      "size": 12279417,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.2.6",
-          "date": "2026-12-14T07:49:32.298+00:00",
-          "localizedDescription": "Premium features unlocked for full PDF splitting capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01750.ipa",
-          "size": 12279417,
-          "minOSVersion": "17.0"
         }
       ]
     }
