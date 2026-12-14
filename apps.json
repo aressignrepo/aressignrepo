@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Arabha: Game Translator",
+      "bundleIdentifier": "com.arabicgametranslator.arabicGameTranslator",
+      "developerName": "SAAD ALSAHLI",
+      "subtitle": "Translate PS5 & Xbox games to Arabic with unlocked features",
+      "localizedDescription": "Arabha (Arabha Game Translator) lets you play your favorite PlayStation and Xbox games in Arabic. It translates character dialogue and in-game menus from English to Arabic and displays the translation directly over the game on your TV or phone, just like official subtitles. This enhanced build unlocks all premium features — simply tap Restore Purchases to activate them.\n\nWith Arabha, you can enjoy games like GTA 6, GTA 5, and many others in Arabic even when the game itself does not include Arabic language support. The app reads the English subtitles in the game and shows the Arabic translation on top of the gameplay. It works with PlayStation 5, Xbox Series X|S, and Xbox One, and supports playing via PS Remote Play or screen mirroring to your TV.\n\nKey unlocked features include accurate translation that understands speech style and context, support for Google TV and LG TVs, and the ability to play from your phone while the Arabic translation appears over the game. All premium capabilities are fully unlocked in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02622.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02623.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02625.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02624.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02627.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02626.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.2.4",
+      "versionDate": "2026-12-14T07:57:45.005+00:00",
+      "versionDescription": "Unlocked all premium features. Performance improvements and bug fixes for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02634.ipa",
+      "size": 25911564,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.2.4",
+          "date": "2026-12-14T07:57:45.005+00:00",
+          "localizedDescription": "Unlocked all premium features. Performance improvements and bug fixes for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02634.ipa",
+          "size": 25911564,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "SlimPix Photo Video Compressor",
+      "bundleIdentifier": "com.one4studio.slimpix",
+      "developerName": "One4Studio",
+      "subtitle": "Compress photos & videos up to 80% with unlocked features",
+      "localizedDescription": "SlimPix compresses your photos and videos so they take up less space on your device, with most files shrinking by up to 80% without visible quality loss. This enhanced build unlocks all premium features, giving you full access to advanced compression tools, adjustable quality presets, and codec options without restrictions.\n\nSelect photos and videos from your library, tap Optimize, and save. SlimPix preserves your metadata, creation dates, and color profiles automatically. The unlocked version includes adjustable quality sliders with Small, Balanced, and Large presets, plus HEVC and H.264 video codec options for maximum flexibility.\n\nEnjoy a cleaner, faster device with no ads or feature limitations. Perfect for freeing up storage while keeping your memories intact.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02651.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02650.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02652.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02655.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02654.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02653.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.2.0",
+      "versionDate": "2026-12-14T07:57:42.922+00:00",
+      "versionDescription": "Unlocked all premium features for full access to compression tools and settings.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02656.ipa",
+      "size": 15931776,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-14T07:57:42.922+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to compression tools and settings.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02656.ipa",
+          "size": 15931776,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Shimoe Manga Reader",
       "bundleIdentifier": "com.shimoe.reader",
       "developerName": "Frans Setiawan",
