@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Yacine",
+      "bundleIdentifier": "com.retimo",
+      "developerName": "Yacine",
+      "subtitle": "Ad-free encrypted channels and live match results",
+      "localizedDescription": "Yacine is a streaming app for following encrypted TV channels and checking live match results. This enhanced build removes all advertisements so you can browse channels and scores without interruptions.\n\nEnjoy an ad-free experience throughout the app, with clean navigation for encrypted channel streams and up-to-date match results. The interface stays focused on content, letting you move quickly between channels and scores without pop-ups or banners.\n\nThis version is built for users who want reliable access to encrypted channels and match results in a streamlined, distraction-free environment.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08845.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.2.0",
+      "versionDate": "2026-12-14T21:20:33.092+00:00",
+      "versionDescription": "Version 1.2.0 delivers an ad-free experience for watching encrypted channels and checking match results.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08846.ipa",
+      "size": 36093114,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-14T21:20:33.092+00:00",
+          "localizedDescription": "Version 1.2.0 delivers an ad-free experience for watching encrypted channels and checking match results.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08846.ipa",
+          "size": 36093114,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "FLIK: Swipe & Find New Movies",
       "bundleIdentifier": "com.rocketdigitals.watchmovieswipe",
       "developerName": "Rocket Digital",
@@ -31457,38 +31483,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02095.ipa",
           "size": 114895879,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Storm Tracker°",
-      "bundleIdentifier": "com.itwcalculator.fullscreenradarusafree",
-      "developerName": "Impala Studios",
-      "subtitle": "Unlocked premium weather tracking and storm radar features",
-      "localizedDescription": "Storm Tracker° is a comprehensive weather and storm tracking app that provides real-time radar, severe weather alerts, and detailed forecasts. This enhanced build unlocks premium features, giving you full access to advanced storm tracking tools without restrictions.\n\nWith the premium features unlocked, you can monitor live storm activity, access high-definition radar maps, receive 24/7 NOAA weather warnings and alerts, and view detailed hourly forecasts up to 10 days ahead. The app supports unlimited locations, allowing you to track weather patterns worldwide.\n\nStay informed with accurate, reliable storm tracking used by millions. Follow the path of hurricanes, tornadoes, typhoons, and other severe weather conditions with enhanced radar and weather charts for temperature, precipitation, wind speed, and pressure.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01918.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01927.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01921.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01920.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01914.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01923.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.7.13",
-      "versionDate": "2026-12-14T07:53:24.508+00:00",
-      "versionDescription": "Unlocked premium features for full access to storm tracking and radar tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01930.ipa",
-      "size": 260618856,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.7.13",
-          "date": "2026-12-14T07:53:24.508+00:00",
-          "localizedDescription": "Unlocked premium features for full access to storm tracking and radar tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01930.ipa",
-          "size": 260618856,
-          "minOSVersion": "15.0"
         }
       ]
     }
