@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Category Sort",
+      "bundleIdentifier": "com.onederfullgames.categorysort",
+      "developerName": "Lion Studios Plus",
+      "subtitle": "Ad-free emoji sorting puzzle with unlimited coins and free boosters",
+      "localizedDescription": "Category Sort is a relaxing emoji puzzle game where you match memojis by category to clear each level. This enhanced build removes all ads and unlocks premium perks so you can focus on solving puzzles without interruptions.\n\nEnjoy unlimited coins to spend freely, freeze your coin balance so it never drops, and get plenty of boosters at no cost. Moves are also frozen, so your move count stays the same and you can take your time with every arrangement. The core gameplay remains simple to learn yet increasingly challenging, with colorful visuals and smooth interactions.\n\nWhether you are a casual player or a puzzle enthusiast, this version delivers a seamless, ad-free experience with all the resources you need to progress.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06103.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06104.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06106.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06107.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06108.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06105.jpg"
+      ],
+      "category": "Games",
+      "version": "1.8",
+      "versionDate": "2026-12-14T08:59:03.444+00:00",
+      "versionDescription": "Enhanced version 1.8 includes ad removal, unlimited coins, frozen coin balance, free boosters, and frozen moves for a smoother puzzle experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06116.ipa",
+      "size": 408292622,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.8",
+          "date": "2026-12-14T08:59:03.444+00:00",
+          "localizedDescription": "Enhanced version 1.8 includes ad removal, unlimited coins, frozen coin balance, free boosters, and frozen moves for a smoother puzzle experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06116.ipa",
+          "size": 408292622,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Crazy Gunner: Pixel Survivor",
       "bundleIdentifier": "com.leguas.gunstorm",
       "developerName": "LEGUAS INTREPIDAS UNIPESSOAL LDA",
