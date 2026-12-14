@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PDF Expert",
+      "bundleIdentifier": "com.readdle.PDFExpert5",
+      "developerName": "Readdle Technologies Limited",
+      "subtitle": "Premium PDF editor with unlocked features and tools",
+      "localizedDescription": "PDF Expert is a powerful PDF editor and reader that lets you annotate, fill forms, sign documents, convert files, and manage PDFs with ease. This enhanced build unlocks Premium features, giving you full access to advanced editing tools, conversion options, and more without a subscription.\n\nWith Premium unlocked, you can use converting tools to turn PDFs into other formats, merge and split documents, compress files, and access all pro editing capabilities. Note that converting tools work best when installed via Trollstore, following the recommended steps for full functionality.\n\nEnjoy a seamless PDF experience with all the premium tools at your fingertips, from AI-powered summaries to advanced document management.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08826.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08830.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08828.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08827.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08829.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08831.jpg"
+      ],
+      "category": "Productivity",
+      "version": "7.26.4",
+      "versionDate": "2026-12-14T21:11:30.939+00:00",
+      "versionDescription": "Premium features unlocked. Converting tools require Trollstore for full functionality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08832.ipa",
+      "size": 144687845,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "7.26.4",
+          "date": "2026-12-14T21:11:30.939+00:00",
+          "localizedDescription": "Premium features unlocked. Converting tools require Trollstore for full functionality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08832.ipa",
+          "size": 144687845,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Joker Sport",
       "bundleIdentifier": "jokersport.app",
       "developerName": "Joker Sport",
@@ -31476,38 +31508,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02069.ipa",
           "size": 76314834,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Weather Radar - NOAA Channel",
-      "bundleIdentifier": "com.itwcalculator.worldradarfree",
-      "developerName": "Impala Studios",
-      "subtitle": "Unlocked OraPlus features with live NOAA radar and rain alerts",
-      "localizedDescription": "Weather Radar - NOAA Channel, powered by Ora Weather, tells you what the weather means for you, not just what it is. This enhanced build unlocks all OraPlus premium features, giving you the full picture without a subscription. Live radar shows rain moving toward you with minute-by-minute precision up to 12 hours ahead, so you always know whether to wait it out or change your plans.\n\nWith all premium features unlocked, you get a 14-day hour-by-hour forecast, full precipitation radar, and detailed rain timing for the next 15 minutes. Severe weather alerts from NOAA keep you informed with clear guidance on what to do and when conditions will improve. The app also provides tailored daily forecasts, a 7-day outlook, and an evening report with tomorrow's forecast.\n\nThis version includes patches to ensure smooth radar performance and unlock all OraPlus capabilities without ads or limitations. Enjoy a cleaner, more powerful weather experience with no interruptions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01993.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01992.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01996.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01995.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01994.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01997.jpg"
-      ],
-      "category": "Utilities",
-      "version": "6.4.4",
-      "versionDate": "2026-12-14T07:53:18.215+00:00",
-      "versionDescription": "Unlocked all OraPlus premium features including extended radar and 14-day forecasts. Improved stability with radar crash fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01999.ipa",
-      "size": 132501265,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "6.4.4",
-          "date": "2026-12-14T07:53:18.215+00:00",
-          "localizedDescription": "Unlocked all OraPlus premium features including extended radar and 14-day forecasts. Improved stability with radar crash fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01999.ipa",
-          "size": 132501265,
-          "minOSVersion": "18.0"
         }
       ]
     }
