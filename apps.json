@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "The Chase - World Tour",
+      "bundleIdentifier": "com.barnstormgames.chasewtus",
+      "developerName": "Barnstorm Games",
+      "subtitle": "Trivia quiz game with frozen timers and unlimited cash",
+      "localizedDescription": "The Chase - World Tour is the official trivia game based on the hit TV show, where you face famous Chasers from around the world to prove your quiz knowledge and win big. This enhanced build includes a built-in mod that freezes the cash accumulation timer and the final chase timer, giving you unlimited time to think and maximize your winnings.\n\nWith the frozen cash timer, your prize money keeps growing without the pressure of a countdown, allowing you to build larger offers before facing the Chaser. The final chase timer freeze ensures you can take as long as you need to answer questions and secure your victory. All original game features are intact, including all rounds from the show, a roster of international Chasers like The Beast, The Queen, and The Supernerd, power-ups, authentic graphics, and immersive sound.\n\nWhether you're a trivia enthusiast or a fan of the show, this modded version lets you enjoy the thrill of the chase without the stress of time limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07317.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07316.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07312.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07314.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07315.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07313.jpg"
+      ],
+      "category": "Games",
+      "version": "1.15.2",
+      "versionDate": "2026-12-14T09:20:49.665+00:00",
+      "versionDescription": "Version 1.15.2 includes the Croatian Case with new Chasers, updated shop and cases, and the ability to view Club Clash results. This build also features frozen cash and final chase timers for enhanced gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07318.ipa",
+      "size": 383248571,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.15.2",
+          "date": "2026-12-14T09:20:49.665+00:00",
+          "localizedDescription": "Version 1.15.2 includes the Croatian Case with new Chasers, updated shop and cases, and the ability to view Club Clash results. This build also features frozen cash and final chase timers for enhanced gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07318.ipa",
+          "size": 383248571,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Kick the Buddy",
       "bundleIdentifier": "com.chillfleet.buddy",
       "developerName": "Playgendary Limited",
@@ -31667,38 +31699,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00324.ipa",
           "size": 2556926,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "History Master: Study & Quiz",
-      "bundleIdentifier": "com.masterapps.historyMaster",
-      "developerName": "Carlo Terracciano",
-      "subtitle": "Unlocked premium features for ad-free history study",
-      "localizedDescription": "Study world history the way your brain actually works, with timelines you can scroll, mind maps for every era, and flashcards for fast revision. This enhanced build unlocks all premium features so you can access the complete learning experience without restrictions.\n\nEnjoy ad-free studying with full access to interactive timelines from prehistory to today, mind maps for ancient civilizations, the Middle Ages, the modern world, and contemporary history, plus flashcards with quiz mode for fast, focused revision. Build your own study material with custom mind maps and flashcard decks.\n\nPerfect for middle and high school students preparing for class tests, college students looking for a clear, structured history reference, and anyone curious about how the world actually got here.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00311.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00312.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00313.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00314.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00315.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00316.jpg"
-      ],
-      "category": "Education",
-      "version": "2.9.1",
-      "versionDate": "2026-12-14T07:11:11.054+00:00",
-      "versionDescription": "Unlocked premium features for an ad-free, full-featured history study experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00317.ipa",
-      "size": 44585942,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "2.9.1",
-          "date": "2026-12-14T07:11:11.054+00:00",
-          "localizedDescription": "Unlocked premium features for an ad-free, full-featured history study experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00317.ipa",
-          "size": 44585942,
-          "minOSVersion": "15.5"
         }
       ]
     }
