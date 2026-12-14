@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Wolow - Wake on LAN",
+      "bundleIdentifier": "com.wolow",
+      "developerName": "Jack Baker",
+      "subtitle": "Control devices on your network with unlocked premium features",
+      "localizedDescription": "Wolow wakes up your computers with a single tap, whether you're at home or away. This enhanced build unlocks premium features, allowing you to control devices on your network without restrictions. Simply add your computer once, then press the power button to wake it with Wake on LAN. Wolow shows whether each device is awake, so you can see it start up.\n\nWith premium features unlocked, you can wake any computer on your network, see which devices are awake, and use home screen widgets, Siri, and Apple Watch to wake your computers. You can also shut down, restart, or lock your computer from your phone with Wolow Companion, a free app for Windows, macOS, and Linux. Organize your devices into groups and find computers on your network by scanning for Wolow Companion.\n\nThis version works on iOS 17 and above, and the premium purchase can be canceled after unlocking, giving you full access to all features.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00214.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00215.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00216.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00217.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00218.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00219.png"
+      ],
+      "category": "Utilities",
+      "version": "3.0.8",
+      "versionDate": "2026-12-14T06:54:45.775+00:00",
+      "versionDescription": "Premium features unlocked for full network control. Works on iOS 17 and above.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00220.ipa",
+      "size": 30269679,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "3.0.8",
+          "date": "2026-12-14T06:54:45.775+00:00",
+          "localizedDescription": "Premium features unlocked for full network control. Works on iOS 17 and above.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00220.ipa",
+          "size": 30269679,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "MP3 Converter - Audio Extractor",
       "bundleIdentifier": "com.hemin.mp42mp3",
       "developerName": "HappyTimes Tech Co., Ltd.",
