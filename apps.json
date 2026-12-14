@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "MovieBox",
+      "bundleIdentifier": "MovieBox.aflame",
+      "developerName": "MovieBox",
+      "subtitle": "Ad-free streaming for movies and TV series",
+      "localizedDescription": "MovieBox is a streaming app for watching movies and TV series on your iPhone or iPad. This enhanced build removes all advertisements, giving you an uninterrupted viewing experience from start to finish.\n\nWith ads stripped out, browsing and playback stay clean and distraction-free. The app keeps its core movie and series streaming functionality while eliminating pop-ups, banners, and video ad interruptions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08617.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.0",
+      "versionDate": "2026-12-14T20:06:12.657+00:00",
+      "versionDescription": "Initial release of MovieBox version 1.0 with all advertisements removed for uninterrupted movie and series streaming.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08618.ipa",
+      "size": 3042414,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-14T20:06:12.657+00:00",
+          "localizedDescription": "Initial release of MovieBox version 1.0 with all advertisements removed for uninterrupted movie and series streaming.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08618.ipa",
+          "size": 3042414,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Football League Scores",
       "bundleIdentifier": "rk.nflscorelink.com",
       "developerName": "Football League Scores",
@@ -31624,38 +31650,6 @@
           "localizedDescription": "This version removes all advertisements for a clean, uninterrupted personalization experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01477.ipa",
           "size": 309882478,
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Phone Storage Cleaner: Free Up",
-      "bundleIdentifier": "com.plusminusone.phone.storage.cleaner.free.up",
-      "developerName": "Must Have Apps",
-      "subtitle": "Unlocked premium photo & contact cleaner for iPhone",
-      "localizedDescription": "Free Up is a powerful iPhone cleaner that helps you reclaim storage by removing duplicate and similar photos, organizing contacts, and clearing junk files. This enhanced build unlocks all premium features so you can clean your device without limitations.\n\nWith premium access enabled, you can delete similar and duplicate photos, screenshots, Live Photos, and burst photos. The contact organizer lets you merge, back up, and remove duplicate or unnamed contacts quickly. Junk and cache cleaning tools are fully available to free up space.\n\nIf premium features do not activate automatically, simply tap Restore Purchases to unlock everything instantly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01710.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01709.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01714.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01711.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01712.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01713.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.11.5",
-      "versionDate": "2026-12-14T07:49:39.128+00:00",
-      "versionDescription": "Premium features unlocked. Tap Restore Purchases if not activated automatically.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01727.ipa",
-      "size": 64406951,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2.11.5",
-          "date": "2026-12-14T07:49:39.128+00:00",
-          "localizedDescription": "Premium features unlocked. Tap Restore Purchases if not activated automatically.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01727.ipa",
-          "size": 64406951,
           "minOSVersion": "16.0"
         }
       ]
