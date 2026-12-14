@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "The Dark RPG: Pixel Roguelike",
+      "bundleIdentifier": "com.gemjam.thedark",
+      "developerName": "Sealcat LLC",
+      "subtitle": "Ad-free pixel roguelike with all in-app purchases unlocked",
+      "localizedDescription": "The Dark RPG: Pixel Roguelike is an open-world 8-bit fantasy adventure where you build heroes, raid dungeons, and battle through a world on the brink of unleashing a sealed devil. This enhanced build removes all advertisements and unlocks every in-app purchase, giving you full access to premium content from the start.\n\nDive into auto-battler combat, customize your party of pixel heroes, and climb the rankings as you explore Evertale lands. With no ads interrupting your runs and all purchases already activated, you can focus entirely on strategy, loot, and dungeon crawling. Just enable the mod option from the tweak menu to apply the enhancements.\n\nWhether you are grinding items, completing quests, or competing for the title of best hero, this version delivers the complete experience without paywalls or interruptions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07461.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07463.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07467.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07468.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07464.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07462.jpg"
+      ],
+      "category": "Games",
+      "version": "2.1.20",
+      "versionDate": "2026-12-14T09:22:34.747+00:00",
+      "versionDescription": "Version 2.1.20 includes unlocked in-app purchases and removes all advertisements. Activate the mod from the tweak menu to enable the enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07470.ipa",
+      "size": 94184326,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.1.20",
+          "date": "2026-12-14T09:22:34.747+00:00",
+          "localizedDescription": "Version 2.1.20 includes unlocked in-app purchases and removes all advertisements. Activate the mod from the tweak menu to enable the enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07470.ipa",
+          "size": 94184326,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Survivor Kingdoms",
       "bundleIdentifier": "com.gamee.kingdoms.survivor.io",
       "developerName": "Gamee",
@@ -31668,38 +31700,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00442.ipa",
           "size": 16558001,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Finch: Self-Care Pet",
-      "bundleIdentifier": "com.finch.finch",
-      "developerName": "Finch Care Public Benefit Corporation",
-      "subtitle": "Unlocked self-care pet app with all premium features",
-      "localizedDescription": "Finch is a self-care pet app that helps you feel prepared and positive, one day at a time. This enhanced build unlocks all premium features, giving you full access to the complete self-care experience without restrictions. Take care of your pet by taking care of yourself with a wide variety of personalized self-care exercises.\n\nWith all premium features unlocked, you can enjoy the full range of self-care tools, rewards, and customization options. Complete quick self-care exercises to grow your pet, earn rewards, and improve mental health. People who struggle with stress, mental health, or motivation will find it easier to be mindful with their self-care pet in this fully unlocked version.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00365.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00366.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00367.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00368.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00369.jpg",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00370.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "3.73.248",
-      "versionDate": "2026-12-14T07:16:46.195+00:00",
-      "versionDescription": "This version unlocks all premium features for a complete self-care experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00371.ipa",
-      "size": 213047941,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "3.73.248",
-          "date": "2026-12-14T07:16:46.195+00:00",
-          "localizedDescription": "This version unlocks all premium features for a complete self-care experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00371.ipa",
-          "size": 213047941,
-          "minOSVersion": "15.6"
         }
       ]
     }
