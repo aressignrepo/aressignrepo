@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Live Score: Football Result",
+      "bundleIdentifier": "live.score.football.result.live",
+      "developerName": "InfinityBridgeLimited",
+      "subtitle": "Live football scores, stats, fixtures & news - Pro unlocked",
+      "localizedDescription": "Live Score: Football Result delivers real-time football scores, match statistics, fixtures, and football news in one smart app. This enhanced build unlocks premium features so you can follow every match without restrictions.\n\nTrack live scores from leagues and cups worldwide, with instant updates for goals, cards, penalties, and substitutions. The match center provides full timelines, lineups, and detailed statistics including possession, shots, and cards. Set personalized alerts for kickoff, goals, halftime, and full time, and get notified only for the teams you follow.\n\nWith the Pro features unlocked, enjoy an ad-free experience and access all advanced tools, including AI match insights and live match tracking, to stay ahead of every game.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03824.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03826.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03825.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03829.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03827.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03828.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.7",
+      "versionDate": "2026-12-14T08:08:57.532+00:00",
+      "versionDescription": "Pro features unlocked for full access to live scores, match statistics, and personalized alerts.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03836.ipa",
+      "size": 71468342,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-14T08:08:57.532+00:00",
+          "localizedDescription": "Pro features unlocked for full access to live scores, match statistics, and personalized alerts.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03836.ipa",
+          "size": 71468342,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "Clean Cal - AI Calorie Tracker",
       "bundleIdentifier": "com.vgfit.sevenminutes",
       "developerName": "VGFIT LLC",
