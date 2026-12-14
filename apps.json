@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Universal Remote for Smart TV+",
+      "bundleIdentifier": "com.delta.universal.remote",
+      "developerName": "Delta Software",
+      "subtitle": "Control your Smart TV with unlocked premium features",
+      "localizedDescription": "Universal Remote for Smart TV+ is the most versatile and user-friendly app for controlling your Smart TVs from your iPhone, iPad, or Apple Watch over the same WiFi network. This enhanced build unlocks premium features, giving you full access to all remote control capabilities without restrictions.\n\nWith this unlocked version, you can enjoy power control, volume adjustment, channel management, a keyboard for text input, a touchpad for navigation, and the ability to add favorite channels and apps. It supports popular TV brands including LG, Samsung, Roku, TCL, and Hisense.\n\nAdditionally, the app includes screen mirroring and casting to TV in HD quality, making it a complete replacement for your physical remote. All premium features are available immediately after installation.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02194.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02193.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02195.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02196.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02198.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02197.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.1.9",
+      "versionDate": "2026-12-14T07:54:27.633+00:00",
+      "versionDescription": "Unlocked premium features. Includes screen mirroring, casting to TV in HD, and support for LG, Samsung, Roku, TCL, Hisense, and more.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02199.ipa",
+      "size": 154896718,
+      "minOSVersion": "15",
+      "versions": [
+        {
+          "version": "2.1.9",
+          "date": "2026-12-14T07:54:27.633+00:00",
+          "localizedDescription": "Unlocked premium features. Includes screen mirroring, casting to TV in HD, and support for LG, Samsung, Roku, TCL, Hisense, and more.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02199.ipa",
+          "size": 154896718,
+          "minOSVersion": "15"
+        }
+      ]
+    },
+    {
       "name": "Period Tracker: Cycle & Baby",
       "bundleIdentifier": "com.periodtracker.ovulation.periodcalendar",
       "developerName": "AppAspect Technologies Pvt. Ltd.",
