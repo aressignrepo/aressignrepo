@@ -12,6 +12,64 @@
   },
   "apps": [
     {
+      "name": "TikTok Dark",
+      "bundleIdentifier": "com.zhiliaoapp.musicallydark",
+      "developerName": "TikTok Pte. Ltd.",
+      "subtitle": "Ad-free TikTok with no-watermark downloads & hidden UI",
+      "localizedDescription": "TikTok Dark is an enhanced build of TikTok that integrates the Dark tool to unlock a range of useful modifications. This version removes annoying ads and lets you save videos without any watermark, so you can enjoy and share content freely.\n\nKey enhancements include the ability to save videos without a watermark, share videos easily, hide the user interface for a cleaner viewing experience, and show a progress bar for videos. You can also save profile pictures, hide intrusive ads, and change your location. These tweaks are designed to improve your TikTok experience with more control and fewer distractions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05249.jpg",
+      "screenshotURLs": [],
+      "category": "Social",
+      "version": "37.0.0",
+      "versionDate": "2026-12-14T08:33:46.328+00:00",
+      "versionDescription": "Initial release of TikTok Dark based on TikTok version 37.0.0, featuring ad removal, no-watermark downloads, UI hiding, and other enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05256.ipa",
+      "size": 310573784,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "37.0.0",
+          "date": "2026-12-14T08:33:46.328+00:00",
+          "localizedDescription": "Initial release of TikTok Dark based on TikTok version 37.0.0, featuring ad removal, no-watermark downloads, UI hiding, and other enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05256.ipa",
+          "size": 310573784,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "TikTok Sy",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "developerName": "TikTok Ltd.",
+      "subtitle": "Ad-free TikTok with video & photo downloads, HD quality",
+      "localizedDescription": "TikTok Sy is an enhanced version of TikTok that brings powerful download and customization features to your everyday scrolling. This tweaked build removes annoying ads and adds convenient on-screen buttons so you can save content quickly and enjoy a cleaner, more focused experience.\n\nWith TikTok Sy, you can download videos directly from your feed, including HD-quality videos, and save single photos or entire photo carousels with just a tap. The tweak also includes a button to hide the interface completely for a distraction-free viewing experience. Whether you want to keep your favorite clips offline or share them with friends, TikTok Sy makes it effortless.\n\nAll the core TikTok features you love are still here—endless entertainment, creative tools, and a personalized For You feed—now with the added flexibility of downloads and an ad-free interface.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05227.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05232.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05229.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05230.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05231.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05228.jpg"
+      ],
+      "category": "Social",
+      "version": "46.1.0",
+      "versionDate": "2026-12-14T08:33:46.285+00:00",
+      "versionDescription": "Initial release of TikTok Sy based on TikTok version 46.1.0. Includes ad removal, download buttons for videos and photos, HD video downloads, and interface hiding.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05234.ipa",
+      "size": 439834189,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "46.1.0",
+          "date": "2026-12-14T08:33:46.285+00:00",
+          "localizedDescription": "Initial release of TikTok Sy based on TikTok version 46.1.0. Includes ad removal, download buttons for videos and photos, HD video downloads, and interface hiding.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05234.ipa",
+          "size": 439834189,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Nicegram: Dual Telegram x AI",
       "bundleIdentifier": "app.nicegram",
       "developerName": "Appvillis",
