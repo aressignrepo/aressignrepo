@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Happy Citizens - Mayor Sim",
+      "bundleIdentifier": "com.miyagames.happycitizen.ios",
+      "developerName": "Jing Zou",
+      "subtitle": "Build your dream city with unlimited gems, cash & energy",
+      "localizedDescription": "Happy Citizens - Mayor Sim is a creative city-building simulation where you take on the role of mayor and design a thriving metropolis. This enhanced build comes with a mod menu that gives you unlimited resources, so you can build, expand, and manage your city without any restrictions.\n\nThe mod menu includes unlimited gems, cash, energy, and water. Use these resources to construct buildings, recruit unique citizens, and watch your city grow through generations. Citizens can marry, start families, and have children, adding a rich life simulation layer to the gameplay. With unlimited resources, you can freely plan your streets, unlock premium buildings, and speed up construction without waiting.\n\nWhether you want to create a bustling utopia or a cozy town, this version lets you play at your own pace with no resource limits. Enjoy the full city-building experience with all the creative freedom you need.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07706.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07705.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07701.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07703.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07704.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07702.jpg"
+      ],
+      "category": "Games",
+      "version": "2.7.5",
+      "versionDate": "2026-12-14T09:30:41.477+00:00",
+      "versionDescription": "Version 2.7.5 includes a mod menu that provides unlimited gems, cash, energy, and water for unrestricted city building.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07707.ipa",
+      "size": 408548304,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.7.5",
+          "date": "2026-12-14T09:30:41.477+00:00",
+          "localizedDescription": "Version 2.7.5 includes a mod menu that provides unlimited gems, cash, energy, and water for unrestricted city building.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07707.ipa",
+          "size": 408548304,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "BanG Dream! Our Notes",
       "bundleIdentifier": "com.bilibili.sirius",
       "developerName": "BILIBILI HK LIMITED",
@@ -31702,38 +31734,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00936.ipa",
           "size": 30589835,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Rain Maps",
-      "bundleIdentifier": "com.yanbuweather.rainRadar",
-      "developerName": "Ziad Aljohani",
-      "subtitle": "Live rain radar with unlocked premium features",
-      "localizedDescription": "Rain Maps shows you where it is raining right now, where the rain is heading and what your weather will do next, on a live map built for following rain. This enhanced build unlocks premium features so you can access all weather maps and advanced tools without restrictions.\n\nEnjoy live rain radar from multiple sources, short-term radar forecasts, and animated radar history. Access every weather map including satellite clouds, dust, fog, weather fronts, wind, and detailed rain, temperature and wind forecasts from global models. The unlocked version removes subscription requirements, giving you full access to all map layers and forecast data.\n\nAdditional features include a living sky view, minute-by-minute rain predictions, hour-by-hour and daily forecasts, official weather warnings, and a clean summary of current conditions. All premium capabilities are available immediately in this tweaked build.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00901.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00900.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00899.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00897.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00898.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00902.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.0.37",
-      "versionDate": "2026-12-14T07:42:43.236+00:00",
-      "versionDescription": "Premium features unlocked. Includes all weather maps and forecast data without subscription.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00903.ipa",
-      "size": 88960128,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2.0.37",
-          "date": "2026-12-14T07:42:43.236+00:00",
-          "localizedDescription": "Premium features unlocked. Includes all weather maps and forecast data without subscription.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00903.ipa",
-          "size": 88960128,
-          "minOSVersion": "16.0"
         }
       ]
     }
