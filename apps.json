@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Pedometer - Run & Step Counter",
+      "bundleIdentifier": "com.mushtrip.pacer.pedometer.app",
+      "developerName": "Appenvision Ltd",
+      "subtitle": "Unlocked premium step counter with full tracking features",
+      "localizedDescription": "Stay active and keep your daily movement under control with a simple and reliable pedometer. This enhanced build unlocks all premium features, making everything easier than you imagine with the step counter. Whether you are walking outdoors, running, or just trying to stay consistent throughout the day, the app helps you track your steps, monitor your progress, and build better habits.\n\nWith all premium features unlocked, you get full access to accurate step counting, calories, distance, walking and running insights, goals, achievements, detailed statistics, and the home screen widget. No limitations, no subscriptions, just complete activity tracking in one place.\n\nThe step counter uses a built-in sensor to deliver accurate tracking without complicated setup or extra battery drain. You get clear statistics, helpful insights, and all essential data in one place, making it easier to understand your walking and running activity and stay motivated every day.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04028.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04029.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04033.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04030.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04031.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04032.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.21",
+      "versionDate": "2026-12-14T08:11:39.894+00:00",
+      "versionDescription": "Unlocked all premium features for full access to step tracking, insights, and statistics.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04045.ipa",
+      "size": 144413357,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.21",
+          "date": "2026-12-14T08:11:39.894+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to step tracking, insights, and statistics.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04045.ipa",
+          "size": 144413357,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
+      "name": "Abs Workout - Lose Belly Fat",
+      "bundleIdentifier": "com.dreamteampl.perfectabs",
+      "developerName": "DREAMTEAM APPS sp. z o.o.",
+      "subtitle": "Unlocked premium abs workout plans and tracking",
+      "localizedDescription": "Abs Workout - Lose Belly Fat helps you strengthen your core and reach your fitness goals with guided press training exercises, tutorials, and personalized programs. This enhanced build unlocks all premium features, so you can access the complete workout library and tracking tools without a subscription.\n\nAll paid content is available immediately. Enjoy full access to personalized abs programs, progress tracking, and exercise tutorials with no ads or purchase prompts. Simply install and start your core transformation right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04147.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04152.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04151.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04148.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04149.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04150.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.0.2",
+      "versionDate": "2026-12-14T08:11:33.245+00:00",
+      "versionDescription": "Premium features unlocked in this build. No purchase or subscription needed.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04153.ipa",
+      "size": 25064054,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-14T08:11:33.245+00:00",
+          "localizedDescription": "Premium features unlocked in this build. No purchase or subscription needed.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04153.ipa",
+          "size": 25064054,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Kegel Exercises Pelvic Floor",
       "bundleIdentifier": "com.leapfitness.kegel",
       "developerName": "Leap Health",
