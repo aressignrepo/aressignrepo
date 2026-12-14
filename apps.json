@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Hekayat",
+      "bundleIdentifier": "com.waziry.ramadanapp",
+      "developerName": "Waziry",
+      "subtitle": "Ad-free Ramadan series streaming app",
+      "localizedDescription": "Hekayat is a streaming app dedicated to Ramadan TV series and dramas. This enhanced build removes all advertisements so you can watch your favorite shows without interruptions.\n\nEnjoy uninterrupted playback of Ramadan series with a clean, ad-free experience. The app is designed for iOS 15 and later, offering a straightforward way to browse and watch episodes.\n\nThis version focuses on delivering the core viewing experience without any ad breaks, making it ideal for binge-watching during the holy month and beyond.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08495.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "4.0",
+      "versionDate": "2026-12-14T19:30:20.264+00:00",
+      "versionDescription": "Version 4.0 removes all advertisements for an uninterrupted viewing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08496.ipa",
+      "size": 30591089,
+      "minOSVersion": "15",
+      "versions": [
+        {
+          "version": "4.0",
+          "date": "2026-12-14T19:30:20.264+00:00",
+          "localizedDescription": "Version 4.0 removes all advertisements for an uninterrupted viewing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08496.ipa",
+          "size": 30591089,
+          "minOSVersion": "15"
+        }
+      ]
+    },
+    {
       "name": "Anime Cloud SR",
       "bundleIdentifier": "com.animecloudsr.animesr",
       "developerName": "Yesenia Andrea GOMEZ VERA",
@@ -31695,38 +31721,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01590.ipa",
           "size": 35553951,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Notes Writer: PDF, Quiz, Docs",
-      "bundleIdentifier": "com.kairoos.noteswriterfree",
-      "developerName": "Kairoos Solutions SL",
-      "subtitle": "Unlocked premium features for notes, PDFs, quizzes & docs",
-      "localizedDescription": "Notes Writer brings handwriting, PDFs, voice, documents and AI together on iPad and iPhone. Take notes in class, mark up a contract, record a meeting or plan a thesis, and keep it all in one place that is easy to search and share.\n\nThis enhanced build unlocks premium features so you can enjoy the full Notes Writer experience without restrictions. All paid capabilities are available after a simple purchase and cancellation flow, giving you access to advanced tools for note-taking, PDF annotation, quizzes, and document management.\n\nWrite with Apple Pencil using pens, pencils, markers, fountain pens and watercolor brushes, and refine with the lasso, ruler and shapes. Mix handwriting, typed text, images, stickers and audio on one page. Choose blank, ruled, Cornell, planner, music or graph paper. Search your handwriting, check its spelling, or convert it to text, math or LaTeX. Record lectures while you write, then search the transcript. Hide key facts under Tape, reveal them one by one and turn them into flashcards.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01301.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01303.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01302.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01305.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01306.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01304.jpg"
-      ],
-      "category": "Productivity",
-      "version": "27.2.2",
-      "versionDate": "2026-12-14T07:48:28.007+00:00",
-      "versionDescription": "Premium features unlocked in this build. Enjoy the full Notes Writer experience with all paid capabilities available.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01308.ipa",
-      "size": 349858317,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "27.2.2",
-          "date": "2026-12-14T07:48:28.007+00:00",
-          "localizedDescription": "Premium features unlocked in this build. Enjoy the full Notes Writer experience with all paid capabilities available.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01308.ipa",
-          "size": 349858317,
-          "minOSVersion": "26.0"
         }
       ]
     }
