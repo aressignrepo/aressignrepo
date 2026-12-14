@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Walogin Tracker Online",
+      "bundleIdentifier": "com.onlineTrackerApp",
+      "developerName": "Jaypalsinh Jadeja",
+      "subtitle": "Family activity tracker with unlocked premium features",
+      "localizedDescription": "Walogin Tracker is designed to make safe and check the activity of your family members. This enhanced build unlocks all premium features, giving you full access to detailed activity reports, real-time online and offline status, instant notifications, and comprehensive statistics without any restrictions.\n\nTrack how much time someone is online, when they go online or offline, and who is online at the same time. The app provides detailed reports by day, week, and month, visual charts, passcode protection, and parental control features. Unlimited report stats are included, so you can monitor family activity 24/7 with no limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03077.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03080.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03078.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03079.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03081.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03082.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.0.6",
+      "versionDate": "2026-12-14T08:00:57.981+00:00",
+      "versionDescription": "Unlocked premium features and unlimited report stats. Performance improvements and stability enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03084.ipa",
+      "size": 11780305,
+      "minOSVersion": "18.6",
+      "versions": [
+        {
+          "version": "2.0.6",
+          "date": "2026-12-14T08:00:57.981+00:00",
+          "localizedDescription": "Unlocked premium features and unlimited report stats. Performance improvements and stability enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03084.ipa",
+          "size": 11780305,
+          "minOSVersion": "18.6"
+        }
+      ]
+    },
+    {
       "name": "TurboScan: Document Scanner",
       "bundleIdentifier": "com.novosoft.TurboScanFree",
       "developerName": "Piksoft Inc.",
