@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "IPTV Ultra",
+      "bundleIdentifier": "com.poopsnaggle.IPTVUltra",
+      "developerName": "Tan Nguyen",
+      "subtitle": "Watch movies & series via IPTV with all premium features unlocked",
+      "localizedDescription": "IPTV Ultra is a powerful media player that lets you watch movies and series through IPTV subscriptions. This enhanced build comes with all premium features unlocked, giving you full access to the app's capabilities without any restrictions.\n\nWith IPTV Ultra, you can enjoy live channels and on-demand content from your Internet Service Provider or explore free IPTV sources online. The app supports seamless playlist integration via M3U and Xtream Codes API, and is compatible with popular streaming formats including HLS, RTMP, MPEG-DASH, Transport Stream, RTSP, and MMS. It also features crystal-clear 4K playback, an EPG (TV Guide) with automatic updates, smart reminders so you never miss your favorite shows, live TV recording, and a sleek Dark Mode for comfortable night viewing.\n\nThis version unlocks all premium features, allowing you to experience the full potential of IPTV Ultra without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09007.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09009.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09010.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09006.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09005.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09008.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "4.0.5",
+      "versionDate": "2026-12-14T22:00:28.783+00:00",
+      "versionDescription": "Version 4.0.5 includes all premium features unlocked, allowing full access to IPTV streaming, playlist support, and recording capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09011.ipa",
+      "size": 19353046,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "4.0.5",
+          "date": "2026-12-14T22:00:28.783+00:00",
+          "localizedDescription": "Version 4.0.5 includes all premium features unlocked, allowing full access to IPTV streaming, playlist support, and recording capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09011.ipa",
+          "size": 19353046,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "IPTV: Smarters Player Lite",
       "bundleIdentifier": "com.aidynamics.iptv",
       "developerName": "AI DYNAMICS",
@@ -31362,36 +31394,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02269.ipa",
           "size": 107889856,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Find Air - My Device Tracker",
-      "bundleIdentifier": "co.airapps.finderbot",
-      "developerName": "Air Apps Systems",
-      "subtitle": "Find Bluetooth devices with premium features unlocked",
-      "localizedDescription": "Find Air helps you locate lost Bluetooth devices such as AirPods, earbuds, headphones, smartwatches, and more using a precise Bluetooth scanner. This enhanced build unlocks premium features, giving you full access to all tracking capabilities without restrictions.\n\nWith the premium features unlocked, you can track all your Bluetooth devices from a single app, find Apple devices like AirPods, iPhone, iPad, and Apple Watch, and enjoy a simple, intuitive interface. The app is optimized for iOS 27 and includes new theme customization options.\n\nThis version also includes bug fixes for a smoother and more stable experience, ensuring you can quickly locate your devices with precision.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02284.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02285.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02286.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02287.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2026.11.11",
-      "versionDate": "2026-12-14T07:55:25.007+00:00",
-      "versionDescription": "Premium features unlocked. Built for iOS 27 with theme customization and bug fixes for a smoother experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02300.ipa",
-      "size": 59274662,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "2026.11.11",
-          "date": "2026-12-14T07:55:25.007+00:00",
-          "localizedDescription": "Premium features unlocked. Built for iOS 27 with theme customization and bug fixes for a smoother experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02300.ipa",
-          "size": 59274662,
-          "minOSVersion": "16.6"
         }
       ]
     }
