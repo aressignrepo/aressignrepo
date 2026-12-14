@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Tiny Hunter: Hunt & Explore",
+      "bundleIdentifier": "com.qiiwi.tinyhunter",
+      "developerName": "Qiiwi Games AB",
+      "subtitle": "Hunt smarter with aim assist, XP boost & stamina",
+      "localizedDescription": "Tiny Hunter: Hunt & Explore is a cozy low-poly outdoor adventure where you stalk wildlife, cast your line in quiet waters, and build your own hunting camp. This enhanced build adds a set of gameplay tweaks that make every expedition smoother and more rewarding.\n\nInside this version you get hunting assistance to line up your shots, improved hunt probability so animals are easier to encounter, and restored stamina so you can keep exploring without long waits. Experience points are also activated and boosted, letting you level up faster as you track deer, boar, foxes, moose, and bears across Pinewood Reserve.\n\nAll the original charm is intact: read the wind, follow tracks through meadows and forests, and bring every catch home to camp. The tweaks simply remove the grind and let you focus on the hunt.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06711.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06712.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06716.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06714.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06715.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06713.jpg"
+      ],
+      "category": "Games",
+      "version": "1.2.6",
+      "versionDate": "2026-12-14T09:09:08.627+00:00",
+      "versionDescription": "Version 1.2.6 includes hunting assistance, improved hunt probability, restored stamina, and activated XP with increased XP gain.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06718.ipa",
+      "size": 311876690,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.2.6",
+          "date": "2026-12-14T09:09:08.627+00:00",
+          "localizedDescription": "Version 1.2.6 includes hunting assistance, improved hunt probability, restored stamina, and activated XP with increased XP gain.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06718.ipa",
+          "size": 311876690,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Eternal Hero: Action RPG",
+      "bundleIdentifier": "games.rivvy.eternalherorpg",
+      "developerName": "Rivvy Games Oy",
+      "subtitle": "Modded action RPG with damage, defense & coin multipliers",
+      "localizedDescription": "Eternal Hero is an online action RPG where you explore a seamless open world, loot epic gear, and battle through co-op dungeons with players worldwide. This enhanced build includes a built-in mod menu that gives you powerful advantages right from the start.\n\nTake control of the battlefield with a damage multiplier and a defense multiplier, making every fight easier to dominate. You can also toggle unlimited coins for both spending and earning, so you can upgrade your hero, unlock gear, and progress faster than ever. Whether you are running solo or teaming up in co-op dungeons, these tweaks let you play at your own pace and enjoy the game your way.\n\nAll the core features of Eternal Hero are intact, including multiple classes, real-time co-op multiplayer, clan battles, and global leaderboards. This modded version simply adds extra flexibility and power for players who want a more relaxed or experimental experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06570.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06569.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06566.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06567.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06568.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06565.jpg"
+      ],
+      "category": "Games",
+      "version": "5.1.1",
+      "versionDate": "2026-12-14T09:08:53.733+00:00",
+      "versionDescription": "Version 5.1.1 includes the mod menu with damage multiplier, defense multiplier, and unlimited coins. Enjoy enhanced gameplay with these tweaks.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06573.ipa",
+      "size": 689647937,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.1.1",
+          "date": "2026-12-14T09:08:53.733+00:00",
+          "localizedDescription": "Version 5.1.1 includes the mod menu with damage multiplier, defense multiplier, and unlimited coins. Enjoy enhanced gameplay with these tweaks.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06573.ipa",
+          "size": 689647937,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Revolver Rush",
       "bundleIdentifier": "revolver.rush",
       "developerName": "Rollic Games",
