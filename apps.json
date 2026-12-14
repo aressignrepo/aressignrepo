@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Red Pandadada: Idle RPG",
+      "bundleIdentifier": "com.jihyeongjeon001.redpanda",
+      "developerName": "Jihyeong Jeon",
+      "subtitle": "Idle RPG with damage multiplier, god mode, free upgrades & no ads",
+      "localizedDescription": "Red Pandadada: Idle RPG is a cozy idle adventure where red panda siblings battle the moldy Mold on their own, earning rewards even while you're away. This enhanced build adds a full suite of gameplay modifiers, including damage and attack multipliers, permanent critical hits, immunity from damage, and instant research and fruit production, so you can progress faster and customize your experience.\n\nKey modifications include a damage multiplier to boost total output, no damage taken for complete battle immunity, unlocked 2x and 3x battle speeds, free upgrades and training with no cost, instant tech research, and instant fruit growth. You also get walnut and EXP multipliers, attack and attack speed boosts, guaranteed critical hits with increased crit damage, and an ad-free experience for uninterrupted play.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06546.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06547.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06550.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06549.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06551.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06548.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.9",
+      "versionDate": "2026-12-14T09:05:08.615+00:00",
+      "versionDescription": "This version includes a comprehensive mod menu with damage and attack multipliers, god mode, free upgrades, instant research, permanent critical hits, and ad removal for an enhanced idle RPG experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06564.ipa",
+      "size": 240747650,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.9",
+          "date": "2026-12-14T09:05:08.615+00:00",
+          "localizedDescription": "This version includes a comprehensive mod menu with damage and attack multipliers, god mode, free upgrades, instant research, permanent critical hits, and ad removal for an enhanced idle RPG experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06564.ipa",
+          "size": 240747650,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Card Guardians - Deck Builder",
+      "bundleIdentifier": "com.tapps.roguelike.rpg.cardguardians",
+      "developerName": "Tapps Games",
+      "subtitle": "Roguelike deck builder with weak enemies and unlimited coins",
+      "localizedDescription": "Card Guardians is a roguelike deck-building CCG where you assemble a deck of cards and battle monsters and the Guardians of Chaos to save the land of Valentia. This enhanced build includes gameplay modifications that make your adventure more forgiving and let you freely upgrade your collection.\n\nEnemies are significantly weaker, so you can progress through battles with less resistance and focus on building creative decks. Coins are effectively unlimited, allowing you to spend and earn without the usual restrictions, making it easy to unlock upgrades and strengthen your cards. The core strategic card battles, hero progression, and roguelike runs remain intact, now with a more relaxed economy and easier encounters.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06518.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06519.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06520.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06521.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06523.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06522.jpg"
+      ],
+      "category": "Games",
+      "version": "4.9.1",
+      "versionDate": "2026-12-14T09:05:08.433+00:00",
+      "versionDescription": "Version 4.9.1 includes weaker enemies and unlimited coins for a more relaxed deck-building experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06524.ipa",
+      "size": 255025068,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.9.1",
+          "date": "2026-12-14T09:05:08.433+00:00",
+          "localizedDescription": "Version 4.9.1 includes weaker enemies and unlimited coins for a more relaxed deck-building experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06524.ipa",
+          "size": 255025068,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Dog Escape: Pet Dog Games",
       "bundleIdentifier": "gg.sunday.dog.escape.puzzle",
       "developerName": "Sunday.gg",
