@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Prime IPTV",
+      "bundleIdentifier": "com.vgd.primeiptv",
+      "developerName": "Vitthalbhai Dankhra",
+      "subtitle": "IPTV player with unlocked premium features",
+      "localizedDescription": "Prime IPTV is a powerful video streaming player that lets you watch Live TV, VOD, Series, and TV Catchup on your iPhone, iPad, Apple TV, and Mac. This enhanced build unlocks the premium features, giving you full access to all capabilities without restrictions.\n\nWith this tweaked version, all premium features are unlocked, allowing you to activate IPTV subscriptions and enjoy unrestricted streaming. The app supports multiple languages including Arabic, English, French, German, Hebrew, Hindi, Italian, Japanese, Korean, Spanish, Turkish, and Dutch. You can add multiple URLs, manage favorites, use parental controls, and access an auto-updating TV guide (EPG). Additional features include resume functionality, fast streaming, sorting and searching across Live TV, Movies, and Series, TV Catchup support, and the ability to show or hide categories and content types. The built-in player offers dynamic language switching, embedded subtitles, and customizable subtitle fonts.\n\nThis version is ideal for users who want a full-featured IPTV player with all premium options enabled from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08417.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08418.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08419.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08421.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08420.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08422.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.32",
+      "versionDate": "2026-12-14T19:16:17.551+00:00",
+      "versionDescription": "Version 1.32 includes unlocked premium features and support for activating IPTV subscriptions. Minor bug fixes and stability improvements are also included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08423.ipa",
+      "size": 46849347,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.32",
+          "date": "2026-12-14T19:16:17.551+00:00",
+          "localizedDescription": "Version 1.32 includes unlocked premium features and support for activating IPTV subscriptions. Minor bug fixes and stability improvements are also included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08423.ipa",
+          "size": 46849347,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Stremio",
       "bundleIdentifier": "com.stremio.pal",
       "developerName": "Stremio",
@@ -31702,38 +31734,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01548.ipa",
           "size": 32294839,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "JOY Emulator: PS2 DS Wii GBA",
-      "bundleIdentifier": "org.fantasy.joy",
-      "developerName": "Emulator Lab",
-      "subtitle": "All-in-one retro emulator with unlocked premium features",
-      "localizedDescription": "JOY Emulator is a comprehensive retro gaming emulator that lets you relive classic games from Nintendo, Sony, Sega, and more on your iPhone, iPad, or TV. This enhanced build unlocks all premium features, giving you full access to the complete emulator experience without restrictions.\n\nEnjoy support for a wide range of classic consoles including NES, SNES, N64, Game Boy, Game Boy Advance, GameCube, DS, Wii, PlayStation 1, PS2, PSP, Sega Mega Drive, and Dreamcast. The unlocked version removes limitations, allowing you to dive straight into your favorite retro titles with all features available.\n\nWith a user-friendly interface and optimized performance, JOY Emulator makes it easy to load and play your legally owned game ROMs. Whether you're a longtime retro gaming fan or new to classic games, this emulator provides a seamless and nostalgic gaming experience on modern devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01284.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01285.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01286.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01281.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01283.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01282.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "1.2.2",
-      "versionDate": "2026-12-14T07:47:45.438+00:00",
-      "versionDescription": "This version unlocks all premium features, providing full access to the emulator's capabilities. Enjoy PS2 support, performance improvements, and a seamless retro gaming experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01287.ipa",
-      "size": 257003870,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "1.2.2",
-          "date": "2026-12-14T07:47:45.438+00:00",
-          "localizedDescription": "This version unlocks all premium features, providing full access to the emulator's capabilities. Enjoy PS2 support, performance improvements, and a seamless retro gaming experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01287.ipa",
-          "size": 257003870,
-          "minOSVersion": "15.5"
         }
       ]
     }
