@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Kutubji: Arabic Books & Novels",
+      "bundleIdentifier": "com.moawiya.BookApp",
+      "developerName": "Moawiya Thaher",
+      "subtitle": "Unlocked premium features for Arabic books & novels",
+      "localizedDescription": "Kutubji is an Arabic library with over 5000 free books and novels, plus popular titles in short video episodes and interactive experiences that help you apply their ideas in your daily life. This enhanced build unlocks all premium features, giving you full access to the entire library and exclusive content without restrictions.\n\nWith the premium features unlocked, you can enjoy complete video episodes for every book, not just the first free episode. The app remembers your position so you can continue where you left off, automatically plays the next episode, and lets you jump between chapters within an episode and choose your preferred playback speed. Interactive experiences are also fully unlocked, allowing you to step through each book's ideas, answer comprehension questions, and collect or share your personalized summary cards.\n\nTo activate the unlocked features, simply sign in with your Google account and tap Restore Purchases. Then dive into thousands of Arabic books, novels, and self-development titles with no paywalls or limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00537.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00535.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00536.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00539.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00540.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00538.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "4.6.1",
+      "versionDate": "2026-12-14T07:38:26.325+00:00",
+      "versionDescription": "Unlocked all premium features in this version. Sign in with Google and tap Restore Purchases to activate full access to books, video episodes, and interactive experiences.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00547.ipa",
+      "size": 31755390,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "4.6.1",
+          "date": "2026-12-14T07:38:26.325+00:00",
+          "localizedDescription": "Unlocked all premium features in this version. Sign in with Google and tap Restore Purchases to activate full access to books, video episodes, and interactive experiences.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00547.ipa",
+          "size": 31755390,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Geography Master: Atlas",
       "bundleIdentifier": "com.masterapps.geographyMaster",
       "developerName": "Carlo Terracciano",
