@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MovieTok: Shorts for Movies",
+      "bundleIdentifier": "com.firatmelih.movietok",
+      "developerName": "Melih FIRAT",
+      "subtitle": "Ad-free movie discovery with all premium features unlocked",
+      "localizedDescription": "MovieTok is a movie discovery app that lets you swipe through a feed of films, watch instant trailers, and save your favorites. This enhanced build unlocks all premium features and removes advertisements, giving you an uninterrupted experience.\n\nWith all features unlocked, you can enjoy an ad-free interface, access advanced filtering by genre, year, rating, and streaming platform, and use IMDB integration to check ratings and details. Save movies to custom lists, track your watch history, and share your favorite lists with friends. The app also keeps you updated with the latest movie and series news.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08511.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08516.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08515.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08513.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08514.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08512.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "27.0.1",
+      "versionDate": "2026-12-14T19:34:12.925+00:00",
+      "versionDescription": "This version includes all premium features unlocked and removes advertisements for an enhanced movie discovery experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08517.ipa",
+      "size": 21133406,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "27.0.1",
+          "date": "2026-12-14T19:34:12.925+00:00",
+          "localizedDescription": "This version includes all premium features unlocked and removes advertisements for an enhanced movie discovery experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08517.ipa",
+          "size": 21133406,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "IPTV Smarters Player Lite",
       "bundleIdentifier": "com.smartwidgetlabs.iptvplayer",
       "developerName": "Smart Widget Labs Company Limited",
@@ -31689,38 +31721,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01125.ipa",
           "size": 484658203,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "EWA: Learn Languages",
-      "bundleIdentifier": "com.ewa.ewaapp",
-      "developerName": "Lithium Lab Pte Ltd",
-      "subtitle": "AI-powered language learning with premium features unlocked",
-      "localizedDescription": "EWA: Learn Languages is a personalized language learning app that helps you master English, Spanish, or French through interactive books, real-time translations, speaking courses, and flashcards. This enhanced build unlocks premium features, giving you full access to all learning content without restrictions.\n\nWith the premium features unlocked, you can enjoy the complete EWA experience at no cost. Simply tap on any premium purchase option and then cancel to activate the unlocked features. This includes access to the full library of over 10,000 books with audio, advanced speaking courses, and all vocabulary-building tools.\n\nDive into a world of language learning with AI-powered personalization. Read books with instant translations, tap any word to learn its meaning, and practice speaking with your favorite TV characters. Whether you're a beginner or advanced learner, EWA adapts to your level and pace, making language acquisition engaging and effective.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01577.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01578.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01581.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01582.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01579.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01580.jpg"
-      ],
-      "category": "Education",
-      "version": "26.1208.14797",
-      "versionDate": "2026-12-14T07:48:35.483+00:00",
-      "versionDescription": "Premium features unlocked. Tap purchase then cancel to activate.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01583.ipa",
-      "size": 104043261,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "26.1208.14797",
-          "date": "2026-12-14T07:48:35.483+00:00",
-          "localizedDescription": "Premium features unlocked. Tap purchase then cancel to activate.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01583.ipa",
-          "size": 104043261,
-          "minOSVersion": "17.0"
         }
       ]
     }
