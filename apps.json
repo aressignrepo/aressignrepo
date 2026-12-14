@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Meal Planner & Grocery List",
+      "bundleIdentifier": "com.jojoapps.Meal-Planner",
+      "developerName": "JOJO APPS",
+      "subtitle": "Unlocked premium meal planning and grocery list features",
+      "localizedDescription": "Meal Planner & Grocery List helps you reduce stress by planning your meals, organizing recipes, and managing grocery lists in one place. This enhanced build unlocks premium features so you can access the full meal planning experience without restrictions.\n\nWith the premium features unlocked, you can create personalized meal plans based on your diet and allergies, generate smart meal suggestions from ingredients you already have, and keep all your favorite recipes organized. The app adapts to your lifestyle, whether you are planning for a family or just for yourself.\n\nEnjoy a seamless experience with all the tools you need to save time, cut grocery bills, and eat healthier. No more wondering what to cook—start planning with confidence.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00933.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00930.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00934.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00932.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00929.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00931.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "2.34.2",
+      "versionDate": "2026-12-14T07:42:44.089+00:00",
+      "versionDescription": "Premium features unlocked for full access to meal planning and grocery list tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00936.ipa",
+      "size": 30589835,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2.34.2",
+          "date": "2026-12-14T07:42:44.089+00:00",
+          "localizedDescription": "Premium features unlocked for full access to meal planning and grocery list tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00936.ipa",
+          "size": 30589835,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "Rain Maps",
+      "bundleIdentifier": "com.yanbuweather.rainRadar",
+      "developerName": "Ziad Aljohani",
+      "subtitle": "Live rain radar with unlocked premium features",
+      "localizedDescription": "Rain Maps shows you where it is raining right now, where the rain is heading and what your weather will do next, on a live map built for following rain. This enhanced build unlocks premium features so you can access all weather maps and advanced tools without restrictions.\n\nEnjoy live rain radar from multiple sources, short-term radar forecasts, and animated radar history. Access every weather map including satellite clouds, dust, fog, weather fronts, wind, and detailed rain, temperature and wind forecasts from global models. The unlocked version removes subscription requirements, giving you full access to all map layers and forecast data.\n\nAdditional features include a living sky view, minute-by-minute rain predictions, hour-by-hour and daily forecasts, official weather warnings, and a clean summary of current conditions. All premium capabilities are available immediately in this tweaked build.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00901.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00900.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00899.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00897.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00898.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00902.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.0.37",
+      "versionDate": "2026-12-14T07:42:43.236+00:00",
+      "versionDescription": "Premium features unlocked. Includes all weather maps and forecast data without subscription.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00903.ipa",
+      "size": 88960128,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.0.37",
+          "date": "2026-12-14T07:42:43.236+00:00",
+          "localizedDescription": "Premium features unlocked. Includes all weather maps and forecast data without subscription.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00903.ipa",
+          "size": 88960128,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "BedrockConnect for Minecraft",
       "bundleIdentifier": "io.bedrockhub.connector.bedrockhubConnector",
       "developerName": "GKM Interactive UG",
