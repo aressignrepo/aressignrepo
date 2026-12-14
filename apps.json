@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Check Down",
+      "bundleIdentifier": "net.checkover.snap",
+      "developerName": "Check Down",
+      "subtitle": "Download Snapchat Snaps & Instagram Stories",
+      "localizedDescription": "Check Down is a social media utility that lets you save Snaps from Snapchat and Stories from Instagram directly to your device. This build provides the full downloader experience for quickly archiving the photos and videos you want to keep.\n\nTo activate the app, an activation code is required. Once unlocked, you can download Snapchat Snaps and Instagram Stories with a simple, straightforward workflow. The app is designed for users who want an easy way to preserve social media content without extra steps.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05187.jpg",
+      "screenshotURLs": [],
+      "category": "Social",
+      "version": "21.0.0",
+      "versionDate": "2026-12-14T08:30:46.904+00:00",
+      "versionDescription": "Initial release of Check Down version 21.0.0. Includes Snapchat Snap and Instagram Story download support. Activation code required to use the app.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05188.ipa",
+      "size": 33522803,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "21.0.0",
+          "date": "2026-12-14T08:30:46.904+00:00",
+          "localizedDescription": "Initial release of Check Down version 21.0.0. Includes Snapchat Snap and Instagram Story download support. Activation code required to use the app.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05188.ipa",
+          "size": 33522803,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "NGL: ask me anything",
       "bundleIdentifier": "fun.ask",
       "developerName": "NGL Labs, LLC",
