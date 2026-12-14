@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Video Lite",
+      "bundleIdentifier": "com.videobrowser.ios",
+      "developerName": "Video Lite, Inc.",
+      "subtitle": "Ad-free video browser with PiP, Chromecast & dark mode",
+      "localizedDescription": "Video Lite is an all-in-one browser for video websites, offering a seamless native app experience with Chromecast support, picture-in-picture mode, dark mode, and a sleep timer. This enhanced build removes all advertisements, providing an uninterrupted viewing experience.\n\nTo activate the ad-free feature, simply tap the purchase option and then cancel. The app remains fully functional without any ads, allowing you to enjoy your favorite videos without interruptions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00725.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00724.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00723.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00722.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00727.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00726.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "630000",
+      "versionDate": "2026-12-14T07:40:15.17+00:00",
+      "versionDescription": "This version includes bug fixes and general improvements, along with the removal of all advertisements for an enhanced viewing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00728.ipa",
+      "size": 43546986,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "630000",
+          "date": "2026-12-14T07:40:15.17+00:00",
+          "localizedDescription": "This version includes bug fixes and general improvements, along with the removal of all advertisements for an enhanced viewing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00728.ipa",
+          "size": 43546986,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Grammar Check: Spell Corrector",
       "bundleIdentifier": "grammarchecker.corrector",
       "developerName": "talha rehman",
