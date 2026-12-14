@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Yalla Shoot - Live Scores",
+      "bundleIdentifier": "com.yalla-shoot.Yalla",
+      "developerName": "Tareq Abed",
+      "subtitle": "Ad-free live football scores, stats, and match updates",
+      "localizedDescription": "Yalla Shoot is a comprehensive sports app that brings you closer to every football match with live scores, match details, real-time updates, and rich football coverage. This enhanced build removes all advertisements, giving you an uninterrupted experience while following your favorite teams and competitions.\n\nWith Yalla Shoot, you can browse the full match schedule and organize it based on your preferences, follow the latest football news through updated and comprehensive coverage, view professional lineups with player ratings and absentees, track top scorers and club standings across different competitions, explore detailed player profiles with statistics and useful information, and follow live match statistics as the action happens. The ad-free modification ensures smoother navigation and faster access to live updates without distracting banners or interstitials.\n\nYalla Shoot gives football fans a complete and smooth experience for following matches, players, teams, and competitions in one place, now with no ads to interrupt your match day.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08396.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08395.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08398.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08400.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08397.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08399.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "6.0.20",
+      "versionDate": "2026-12-14T19:08:10.256+00:00",
+      "versionDescription": "This version includes the ad-free modification, removing all advertisements for an uninterrupted live scores experience. It also brings new lineup views by nationality, club, age, and height, swipe navigation to the next day's matches, red card indicators, knockout bracket zoom and pan, stadium pages, and coach information.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08401.ipa",
+      "size": 35762940,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "6.0.20",
+          "date": "2026-12-14T19:08:10.256+00:00",
+          "localizedDescription": "This version includes the ad-free modification, removing all advertisements for an uninterrupted live scores experience. It also brings new lineup views by nationality, club, age, and height, swipe navigation to the next day's matches, red card indicators, knockout bracket zoom and pan, stadium pages, and coach information.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08401.ipa",
+          "size": 35762940,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Inkitt CandyJar: TV & Shorts",
       "bundleIdentifier": "com.inkitt.app.galateatv",
       "developerName": "Inkitt",
@@ -31709,38 +31741,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01326.ipa",
           "size": 255957150,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Sylvi: Language Penpals",
-      "bundleIdentifier": "ai.sylvi.app",
-      "developerName": "Sylvi Ltd",
-      "subtitle": "AI language penpals with tutor-level feedback, unlocked",
-      "localizedDescription": "Sylvi connects you with AI penpals that feel like real native friends, helping you practice languages naturally. This enhanced build unlocks all premium features, giving you full access to tutor-level feedback on every message, unlimited penpal conversations, and all available languages and accents.\n\nWith the premium features unlocked, you can choose penpals with specific accents from French, Spanish, German, Italian, Portuguese, and English. Every message you send is corrected and explained in real time, not just flagged but actually taught, so you learn from your mistakes. Save important words to build your vocabulary and test yourself daily to memorise them.\n\nStay accountable with friends and practice without shyness. The unlocked version removes all limitations, letting you fully immerse yourself in language learning with AI penpals who know you well enough to ask about your day.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01470.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01471.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01473.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01472.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01475.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01474.jpg"
-      ],
-      "category": "Education",
-      "version": "1.25.0",
-      "versionDate": "2026-12-14T07:47:32.416+00:00",
-      "versionDescription": "Unlocked all premium features for unlimited language practice with AI penpals.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01478.ipa",
-      "size": 68598629,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "1.25.0",
-          "date": "2026-12-14T07:47:32.416+00:00",
-          "localizedDescription": "Unlocked all premium features for unlimited language practice with AI penpals.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01478.ipa",
-          "size": 68598629,
-          "minOSVersion": "16.4"
         }
       ]
     }
