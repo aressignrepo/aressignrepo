@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Counter Delta 2: Eastern Crisis",
+      "bundleIdentifier": "org.nxnative.01003e601c35e000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch tactical shooter ported to iPhone 16 and newer",
+      "localizedDescription": "Counter Delta 2: Eastern Crisis is a tactical first-person shooter originally released for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build brings the full Eastern Crisis campaign and multiplayer action to iOS, with no injected tweaks or modifications.\n\nExperience intense counter-terrorist operations across varied environments, using realistic weapons and squad-based tactics. The port requires iOS 26 or later and is optimized for iPhone 16 and above, delivering smooth performance and responsive controls.\n\nThis is an unmodified port of the Nintendo Switch title, offering the complete game as intended by the original developers.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09099.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T23:39:53.371+00:00",
+      "versionDescription": "Initial release of Counter Delta 2: Eastern Crisis for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09100.ipa",
+      "size": 1415707548,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T23:39:53.371+00:00",
+          "localizedDescription": "Initial release of Counter Delta 2: Eastern Crisis for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09100.ipa",
+          "size": 1415707548,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Projeto Grau 2",
       "bundleIdentifier": "com.InsanityGroup.ProjetoGrau2",
       "developerName": "Anderson Mateus de Lima",
@@ -31228,38 +31254,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02503.ipa",
           "size": 199344226,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Math Notes - Math Solver",
-      "bundleIdentifier": "com.kairoos.matheditor",
-      "developerName": "Kairoos Solutions SL",
-      "subtitle": "Unlocked math solver with all premium features enabled",
-      "localizedDescription": "Math Notes is a powerful math-focused editor for iPhone and iPad that lets you create interactive notebooks where calculations, explanations, and graphs work together. This enhanced build unlocks all premium features, giving you full access to the complete math solving toolkit without restrictions.\n\nWith the unlocked version, you can write equations using a dedicated math keyboard, work with math in Microsoft Word documents, add mathematical notes to PDFs, and create and compile LaTeX documents. The AI-powered solver understands and solves mathematical content, making it ideal for students, educators, researchers, and professionals.\n\nEnjoy live calculations, automatic graph updates, and reusable variables and functions across your notebooks. All premium capabilities are fully enabled, so you can explore, calculate, and solve without limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02318.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02319.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02320.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02322.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02321.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02323.jpg"
-      ],
-      "category": "Productivity",
-      "version": "2.0.9",
-      "versionDate": "2026-12-14T07:57:16.337+00:00",
-      "versionDescription": "Unlocked all premium features for full access to the math solver and editor tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02324.ipa",
-      "size": 334934409,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "2.0.9",
-          "date": "2026-12-14T07:57:16.337+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to the math solver and editor tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02324.ipa",
-          "size": 334934409,
-          "minOSVersion": "26.0"
         }
       ]
     }
