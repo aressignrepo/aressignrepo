@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Sportina",
+      "bundleIdentifier": "com.beout.apphani",
+      "developerName": "Beout",
+      "subtitle": "Live sports scores and channels, ad-free",
+      "localizedDescription": "Sportina is a sports companion app for following match results and watching live channels. This enhanced build removes advertisements so you can check scores and stream live coverage without interruptions.\n\nStay up to date with live match results and enjoy direct access to live sports channels in a clean, ad-free interface. The tweaked version strips out all ad content, giving you a smoother, faster experience whether you are tracking ongoing games or tuning into live broadcasts.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08737.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "2.1",
+      "versionDate": "2026-12-14T20:48:29.607+00:00",
+      "versionDescription": "Version 2.1 delivers an ad-free experience for following match results and live channel streaming.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08738.ipa",
+      "size": 30310213,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "2.1",
+          "date": "2026-12-14T20:48:29.607+00:00",
+          "localizedDescription": "Version 2.1 delivers an ad-free experience for following match results and live channel streaming.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08738.ipa",
+          "size": 30310213,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Play Animes TV",
       "bundleIdentifier": "com.yourname.anitrack",
       "developerName": "Play Animes TV",
@@ -31529,37 +31555,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01984.ipa",
           "size": 38250789,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Kilonotes - Notes & Mark up PDF",
-      "bundleIdentifier": "com.topstack.HandNote",
-      "developerName": "Hefei T-Stack Information Technology Co., Ltd.",
-      "subtitle": "Unlocked premium features for notes and PDF markup",
-      "localizedDescription": "Kilonotes is a versatile note-taking and PDF annotation app designed to help you capture ideas, mark up documents, and organize your study materials efficiently. This enhanced build unlocks premium features, allowing you to access all paid capabilities without restrictions.\n\nWith the premium features unlocked, you can enjoy the full Kilonotes experience, including advanced tools for handwriting, PDF annotation, and note organization. The app supports moving, scaling, and rotating handwritten content, adjustable eraser sizes, and comfortable paper scaling. You can insert images, combine text and pictures, and use quick browsing to find what you need. Unlimited creation of notes and PDFs is available, along with all other premium benefits.\n\nThis version is ideal for students, professionals, and anyone who wants a powerful note-taking tool without limitations. All features are ready to use immediately after installation.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01831.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01832.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01828.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01830.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01829.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.52.1",
-      "versionDate": "2026-12-14T07:52:02.894+00:00",
-      "versionDescription": "Premium features unlocked in this version. Enjoy full access to all Kilonotes capabilities without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01839.ipa",
-      "size": 305000161,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "3.52.1",
-          "date": "2026-12-14T07:52:02.894+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Enjoy full access to all Kilonotes capabilities without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01839.ipa",
-          "size": 305000161,
-          "minOSVersion": "15.6"
         }
       ]
     }
