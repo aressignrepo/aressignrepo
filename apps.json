@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Psychology: Theories & Quiz",
+      "bundleIdentifier": "com.masterapps.psychologyMaster",
+      "developerName": "Carlo Terracciano",
+      "subtitle": "Unlocked psychology study app with quizzes, maps & AI scanner",
+      "localizedDescription": "Psychology: Theories & Quiz is a comprehensive study companion for high school and university psychology students, covering major theories, authors, and concepts. This enhanced build unlocks all premium features, giving you full access to in-depth theory, quizzes, mind maps, flashcards, and the AI Scanner without any subscription restrictions.\n\nDive into the history and methods of psychology, explore major schools like psychoanalysis, behaviorism, and cognitivism, and study key figures such as Freud, Jung, Pavlov, Watson, Skinner, Piaget, Vygotsky, and Maslow. The app includes dedicated sections on learning, memory, perception, motivation, emotion, social psychology, and psychopathology.\n\nWith all features unlocked, you can test your knowledge with quizzes, organize your study with mind maps and flashcards, and use the AI Scanner to turn your notes into interactive study materials. Ideal for exam preparation and daily revision, this version ensures a seamless, ad-free learning experience.",
+      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00325.jpg",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00326.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00327.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00328.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00329.jpg",
+        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00330.jpg"
+      ],
+      "category": "Education",
+      "version": "2.0.1",
+      "versionDate": "2026-12-14T07:12:22.964+00:00",
+      "versionDescription": "Unlocked all premium features for full access to psychology theory, quizzes, mind maps, flashcards, and AI Scanner.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00331.ipa",
+      "size": 43332106,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-14T07:12:22.964+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to psychology theory, quizzes, mind maps, flashcards, and AI Scanner.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00331.ipa",
+          "size": 43332106,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "KeyReach",
       "bundleIdentifier": "dev.keyreach.beta",
       "developerName": "KeyReach",
