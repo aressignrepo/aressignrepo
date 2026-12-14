@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Anime Cloud SR",
+      "bundleIdentifier": "com.animecloudsr.animesr",
+      "developerName": "Yesenia Andrea GOMEZ VERA",
+      "subtitle": "Ad-free anime and cartoon streaming with unlocked premium features",
+      "localizedDescription": "Anime Cloud SR is a streaming app for watching anime series and animated movies in a clean, easy-to-use interface. This enhanced build unlocks all premium features so you can enjoy the full catalog without restrictions.\n\nAll premium content and features are unlocked from the start, giving you unrestricted access to anime episodes and cartoon films. If episodes do not load in your region, simply enable a VPN to restore playback. The app is optimized for iOS 10.0 and later and includes a streamlined browsing experience for discovering and watching your favorite titles.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08488.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08492.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08489.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08491.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08490.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08493.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "6.1",
+      "versionDate": "2026-12-14T19:28:13.9+00:00",
+      "versionDescription": "Version 6.1 includes unlocked premium features and improved playback stability for anime episodes and cartoon movies.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08494.ipa",
+      "size": 24945541,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6.1",
+          "date": "2026-12-14T19:28:13.9+00:00",
+          "localizedDescription": "Version 6.1 includes unlocked premium features and improved playback stability for anime episodes and cartoon movies.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08494.ipa",
+          "size": 24945541,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Spec Ops: Pocket Shooter",
       "bundleIdentifier": "com.specops.shooter",
       "developerName": "FURYLION LLC FZ",
@@ -31695,38 +31727,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01308.ipa",
           "size": 349858317,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Buddy: Budget Planner App",
-      "bundleIdentifier": "com.iPwners.Plonkan",
-      "developerName": "Buddy Budgeting AB",
-      "subtitle": "Unlocked premium budget planner with expense tracking",
-      "localizedDescription": "Buddy helps you set up a budget and keep track of your expenses, either by yourself or together with your loved ones. This enhanced build unlocks premium features so you can access all budgeting tools without restrictions.\n\nWith the premium features unlocked, you can create detailed budgets, connect your bank to import transactions automatically, get a beautiful overview of your spending, income, and savings, and use the split feature to settle shared expenses fairly. Take control of your finance today with full access to all capabilities.\n\nEnjoy an ad-free experience and all the advanced tools Buddy has to offer, making it easier than ever to manage your money and stay on top of your financial goals.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01503.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01500.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01504.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01502.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01501.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01505.jpg"
-      ],
-      "category": "Finance",
-      "version": "13.56",
-      "versionDate": "2026-12-14T07:48:27.352+00:00",
-      "versionDescription": "Premium features unlocked in this version. Includes all budgeting tools and bank connection capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01512.ipa",
-      "size": 162822107,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "13.56",
-          "date": "2026-12-14T07:48:27.352+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Includes all budgeting tools and bank connection capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01512.ipa",
-          "size": 162822107,
-          "minOSVersion": "18.0"
         }
       ]
     }
