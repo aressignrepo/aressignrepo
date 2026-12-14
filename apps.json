@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "WallPics - Live Wallpapers 4K",
+      "bundleIdentifier": "com.kyragames.AestheticSadWallppapers",
+      "developerName": "IgKnight Technologies Ltd",
+      "subtitle": "Premium unlocked: 4K & 8K live wallpapers, downloads",
+      "localizedDescription": "WallPics transforms your iPhone into a personal masterpiece with a vast library of stunning live wallpapers, DIY wallpaper maker, charging animations, photo widgets, and true 4K quality backgrounds. This enhanced build unlocks all premium features, giving you full access to high-resolution wallpaper downloads and the ability to save dynamic live wallpapers in stunning 8K quality.\n\nWith premium activated, you can download wallpapers in high resolution and enjoy exclusive live wallpapers at up to 8K clarity. Browse categories from abstract art and nature scenes to futuristic cityscapes, all rendered in ultra-high definition for crisp, vibrant visuals. Customize your lockscreen and home screen with fluid animations and perfect compatibility with iOS Live Photo lockscreen features.\n\nThis version includes all premium perks without restrictions, so you can explore the entire collection and download your favorites in the highest available quality.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08297.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08298.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08299.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08300.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08302.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08301.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.2.9",
+      "versionDate": "2026-12-14T17:17:13.196+00:00",
+      "versionDescription": "Version 4.2.9 includes premium feature activation, enabling high-resolution wallpaper downloads and 8K live wallpaper downloads.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08303.ipa",
+      "size": 112566115,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.2.9",
+          "date": "2026-12-14T17:17:13.196+00:00",
+          "localizedDescription": "Version 4.2.9 includes premium feature activation, enabling high-resolution wallpaper downloads and 8K live wallpaper downloads.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08303.ipa",
+          "size": 112566115,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "OneFootball Live Soccer Scores",
       "bundleIdentifier": "de.motain.iliga",
       "developerName": "Onefootball GmbH",
@@ -31707,38 +31739,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01373.ipa",
           "size": 87426493,
           "minOSVersion": "18"
-        }
-      ]
-    },
-    {
-      "name": "Mondly: Learn 41 Languages",
-      "bundleIdentifier": "com.atistudios.MondlyLanguages",
-      "developerName": "ATi Studios",
-      "subtitle": "Learn 41 languages with premium features unlocked",
-      "localizedDescription": "Mondly makes language learning fun and effective with high-quality content and modern features like a chatbot, hands-free learning, and voice recognition. This enhanced build unlocks premium features so you can practice speaking, reading, listening, and grammar without restrictions.\n\nWith premium unlocked, you get full access to all lessons, daily content, and advanced tools. Test your skills with fluent speakers and enjoy a complete learning experience across 41 languages, including Spanish, French, German, Arabic, Chinese, Japanese, Korean, and many more.\n\nExperience the full power of Mondly with no limitations, making it easier than ever to achieve fluency.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01210.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01209.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01207.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01208.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01211.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01212.jpg"
-      ],
-      "category": "Education",
-      "version": "11.12.0",
-      "versionDate": "2026-12-14T07:46:35.335+00:00",
-      "versionDescription": "This version unlocks premium features for a complete language learning experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01219.ipa",
-      "size": 217336497,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "11.12.0",
-          "date": "2026-12-14T07:46:35.335+00:00",
-          "localizedDescription": "This version unlocks premium features for a complete language learning experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01219.ipa",
-          "size": 217336497,
-          "minOSVersion": "16.0"
         }
       ]
     }
