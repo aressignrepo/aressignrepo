@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Tower of Saviors",
+      "bundleIdentifier": "com.madhead.tos.zh",
+      "developerName": "Mad Head Limited",
+      "subtitle": "Puzzle RPG with weak enemies mod",
+      "localizedDescription": "Tower of Saviors is a popular match-3 puzzle RPG where you summon heroes and battle through mythical realms. This enhanced build includes a gameplay modification that makes all enemies significantly weaker, allowing you to progress more easily and enjoy the story without tough difficulty spikes.\n\nThe mod is simple but effective: enemy attack and defense are reduced, giving you a smoother experience whether you're clearing stages or farming resources. All core features of the game remain intact, including summoning, power release, and crossover events. Dive into the world of Runestones with a more forgiving challenge.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07850.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07847.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07846.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07849.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07851.jpg"
+      ],
+      "category": "Games",
+      "version": "2026.701",
+      "versionDate": "2026-12-14T09:31:15.055+00:00",
+      "versionDescription": "Updated to version 2026.701 with the weak enemies modification applied. Includes latest game content and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07853.ipa",
+      "size": 199677853,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2026.701",
+          "date": "2026-12-14T09:31:15.055+00:00",
+          "localizedDescription": "Updated to version 2026.701 with the weak enemies modification applied. Includes latest game content and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07853.ipa",
+          "size": 199677853,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Forest Island",
       "bundleIdentifier": "com.Nanali.ForestIsland.ios",
       "developerName": "Nanali Inc.",
@@ -31702,38 +31733,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00935.ipa",
           "size": 148230716,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Habit Tracker - HabitKit",
-      "bundleIdentifier": "com.roehl.habitkit",
-      "developerName": "Sebastian Roehl",
-      "subtitle": "Unlocked Pro features for ad-free habit tracking",
-      "localizedDescription": "Habit Tracker - HabitKit helps you build good habits and quit bad ones with a colorful grid that shows your daily progress. This enhanced build unlocks all Pro features, giving you the full ad-free experience without any subscription or in-app purchases.\n\nWith Pro features unlocked, you can enjoy unlimited habit tracking, advanced statistics, customizable themes, and seamless backup and sync across devices. Track your streaks, protect your consistency, and watch your grid grow without any limitations.\n\nWhether you want to work out more, read every night, meditate, drink more water, save money, or quit smoking, HabitKit makes daily habit tracking rewarding and visually satisfying.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00940.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00942.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00937.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00938.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00941.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00939.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.19.5",
-      "versionDate": "2026-12-14T07:42:59.15+00:00",
-      "versionDescription": "Unlocked all Pro features for a complete ad-free habit tracking experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00943.ipa",
-      "size": 99105858,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.19.5",
-          "date": "2026-12-14T07:42:59.15+00:00",
-          "localizedDescription": "Unlocked all Pro features for a complete ad-free habit tracking experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00943.ipa",
-          "size": 99105858,
-          "minOSVersion": "15.0"
         }
       ]
     }
