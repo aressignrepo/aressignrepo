@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Bunpo: Language Learning",
+      "bundleIdentifier": "com.N2BunpouApp.yuki",
+      "developerName": "Bunpo Language Learning",
+      "subtitle": "Unlocked premium features for Japanese and more languages",
+      "localizedDescription": "Bunpo is a comprehensive language learning app that helps you master Japanese, Korean, Spanish, French, German, Chinese, Italian, Portuguese, Dutch, Arabic, and English. This enhanced build unlocks all premium features, giving you full access to advanced lessons, speaking courses, and interactive exercises without any restrictions.\n\nWith the premium features unlocked, you can enjoy the complete Bunpo experience from day one. Dive into detailed grammar explanations, practice with advanced speech recognition, and explore video call lessons focused on real-life conversation. Whether you're starting with Hiragana or aiming for JLPT N1, this version provides everything you need to progress from beginner to fluency.\n\nAdditionally, you'll have access to audio-first custom roleplay that feels natural rather than scripted, along with all speaking courses and other premium content. No subscriptions or in-app purchases required—just open the app and start learning with the full feature set available.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02420.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02424.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02422.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02421.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02423.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02425.jpg"
+      ],
+      "category": "Education",
+      "version": "3.31.0",
+      "versionDate": "2026-12-14T07:56:55.973+00:00",
+      "versionDescription": "Unlocked all premium features for unrestricted language learning.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02426.ipa",
+      "size": 143733985,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "3.31.0",
+          "date": "2026-12-14T07:56:55.973+00:00",
+          "localizedDescription": "Unlocked all premium features for unrestricted language learning.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02426.ipa",
+          "size": 143733985,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Rookie Cam - Photo Editor",
+      "bundleIdentifier": "com.jellybus.Rookie",
+      "developerName": "JellyBus Inc.",
+      "subtitle": "Professional photo editor with unlocked premium features",
+      "localizedDescription": "Rookie Cam brings the look and feel of a professional photographer to your photos and videos. This enhanced build unlocks all premium features, giving you full access to the complete editing toolkit without restrictions.\n\nEnjoy 200+ hand-picked filters across 16 themes, real-time skin smoothing, motion graphics, textures, light leaks, and vintage film effects. The live filter camera lets you snap photos and videos with effects applied in real time, while the video camera adds bokehs, particle effects, animated stickers, and polaroid layouts. All pro features are unlocked for a seamless creative experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02528.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02527.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02526.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02529.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02525.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02530.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.1.4",
+      "versionDate": "2026-12-14T07:56:55.179+00:00",
+      "versionDescription": "Unlocked premium features for full access to all filters and effects.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02531.ipa",
+      "size": 139527087,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "6.1.4",
+          "date": "2026-12-14T07:56:55.179+00:00",
+          "localizedDescription": "Unlocked premium features for full access to all filters and effects.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02531.ipa",
+          "size": 139527087,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Smart IPTV Player: Live TV",
       "bundleIdentifier": "com.ahmetselman.IPTV",
       "developerName": "Ahmet Selman Durak",
