@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Smule: Sing, Duet & Record",
+      "bundleIdentifier": "com.smule.sing",
+      "developerName": "Smule",
+      "subtitle": "Unlocked premium features for unlimited singing and recording",
+      "localizedDescription": "Smule is a creative singing platform where you can sing, duet, and record music with millions of songs across pop, rock, R&B, country, K-pop, musicals, and more. This enhanced build unlocks premium features, giving you full access to solo recording, starting your own duets and group songs, and other VIP capabilities without restrictions.\n\nWith the unlocked features, you can practice, improve, and explore your voice at your own pace. Join duets with singers from around the world, record solo performances, and create group collaborations. Enjoy the freedom to sing any song, use advanced audio effects, and share your performances with a global community.\n\nThis version removes limitations, allowing you to experience Smule's full potential. Whether you're singing for fun or working toward becoming a better singer, you'll have all the tools you need to craft your sound and grow your voice with confidence.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00242.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00243.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00244.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00245.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00246.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00247.png"
+      ],
+      "category": "Music & Audio",
+      "version": "14.5.3",
+      "versionDate": "2026-12-14T06:57:30.959+00:00",
+      "versionDescription": "Unlocked premium features for full access to solo recording, duets, and group songs.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00248.ipa",
+      "size": 82913610,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "14.5.3",
+          "date": "2026-12-14T06:57:30.959+00:00",
+          "localizedDescription": "Unlocked premium features for full access to solo recording, duets, and group songs.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00248.ipa",
+          "size": 82913610,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "fGet - File Manager & Browser",
       "bundleIdentifier": "com.penguinbit.fastdownload",
       "developerName": "Alfredo Spadafina",
