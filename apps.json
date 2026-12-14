@@ -12,6 +12,90 @@
   },
   "apps": [
     {
+      "name": "Animal Revolt Battle Simulator",
+      "bundleIdentifier": "com.vdimension.animalrevoltbattlesimulator",
+      "developerName": "VDimension Ltd",
+      "subtitle": "Add currency instantly with the in-game settings button",
+      "localizedDescription": "Animal Revolt Battle Simulator is a physics-based sandbox where you build armies of animals, dinosaurs, and hybrid beasts to battle through campaign levels. This enhanced build adds a currency hack that lets you instantly boost your resources for upgrades.\n\nOpen the settings menu and tap the added button to add currency on demand. This gives you the resources needed to unlock stronger creatures, upgrade your army, and experiment with different battle strategies without grinding.\n\nCreate your own army of beastly dinosaurs and witness epic clashes with realistic physics as limbs bend, necks twist, and bodies fly. Develop your strategy, pick your crews, and place them wisely on the battlefield.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08857.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08858.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08859.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08861.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08860.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08862.jpg"
+      ],
+      "category": "Games",
+      "version": "4.1.10",
+      "versionDate": "2026-12-14T21:27:29.181+00:00",
+      "versionDescription": "Added currency hack accessible from the settings menu. Instantly boost your resources for upgrades.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08863.ipa",
+      "size": 818804759,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.1.10",
+          "date": "2026-12-14T21:27:29.181+00:00",
+          "localizedDescription": "Added currency hack accessible from the settings menu. Instantly boost your resources for upgrades.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08863.ipa",
+          "size": 818804759,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Procreate & Mood Play",
+      "bundleIdentifier": "com.chillep.mood",
+      "developerName": "Chillep",
+      "subtitle": "Ad-free movies and series streaming",
+      "localizedDescription": "Procreate & Mood Play is a streaming app for watching movies and TV series. This enhanced build removes all advertisements, giving you an uninterrupted viewing experience from start to finish.\n\nEnjoy your favorite films and shows without pop-ups, banners, or video ads interrupting playback. The ad-free modification is applied directly to the app, so you can browse and stream content smoothly with no extra steps required.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08864.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.6",
+      "versionDate": "2026-12-14T21:26:23.83+00:00",
+      "versionDescription": "Version 1.6 includes the ad-free modification for uninterrupted movie and series streaming.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08865.ipa",
+      "size": 11763570,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-12-14T21:26:23.83+00:00",
+          "localizedDescription": "Version 1.6 includes the ad-free modification for uninterrupted movie and series streaming.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08865.ipa",
+          "size": 11763570,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Streameast",
+      "bundleIdentifier": "com.dreamora",
+      "developerName": "Dreamora",
+      "subtitle": "Ad-free live sports channels and streaming",
+      "localizedDescription": "Streameast is a streaming app for watching live sports and encrypted sports channels. This enhanced build removes advertisements for a cleaner, uninterrupted viewing experience.\n\nEnjoy access to premium sports channels without intrusive ads. The app is designed for smooth playback on iOS devices running iOS 10.0 or later, making it easy to follow live matches and events on the go.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08855.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.1.1",
+      "versionDate": "2026-12-14T21:24:29.745+00:00",
+      "versionDescription": "Initial release of Streameast 1.1.1 with ad-free sports channel streaming.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08856.ipa",
+      "size": 35233490,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-14T21:24:29.745+00:00",
+          "localizedDescription": "Initial release of Streameast 1.1.1 with ad-free sports channel streaming.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08856.ipa",
+          "size": 35233490,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Reel TV - Watch Short Drama",
       "bundleIdentifier": "watch.drama.short.tv",
       "developerName": "Reel TV",
@@ -31381,102 +31465,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02221.ipa",
           "size": 14524964,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Weather on the Way",
-      "bundleIdentifier": "ideastudio.Weather-on-the-Way",
-      "developerName": "Piotr Knapczyk",
-      "subtitle": "Route weather app with unlocked premium features",
-      "localizedDescription": "Weather on the Way is a route weather app for iPhone, iPad and CarPlay that shows drivers, motorcycle riders and RV owners the forecast for every point on their route, timed to when they'll be there. This enhanced build unlocks premium features so you can check road and weather conditions without restrictions.\n\nWith the unlocked features, you can pick the best time to leave by seeing rain, snow, wind and temperature along the route for any departure time in the next 7 days. Compare alternate routes and pick the dry one using radar arrows that show storm movement. Watch weather radar on CarPlay and see storm cells ahead on the car screen. Check for wind and gusts before towing, and read National Weather Service alerts for winter road conditions.\n\nAll premium capabilities are available in this version, giving you full access to route weather planning tools without any paywalls.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02160.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02159.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02163.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02161.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02164.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02162.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.0.1",
-      "versionDate": "2026-12-14T07:53:55.799+00:00",
-      "versionDescription": "Unlocked premium features for full access to route weather planning.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02165.ipa",
-      "size": 56012437,
-      "minOSVersion": "18.5",
-      "versions": [
-        {
-          "version": "3.0.1",
-          "date": "2026-12-14T07:53:55.799+00:00",
-          "localizedDescription": "Unlocked premium features for full access to route weather planning.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02165.ipa",
-          "size": 56012437,
-          "minOSVersion": "18.5"
-        }
-      ]
-    },
-    {
-      "name": "Headway - Daily Micro Learning",
-      "bundleIdentifier": "com.headway.books",
-      "developerName": "GTHW App Limited",
-      "subtitle": "Unlocked premium book summaries & microlearning",
-      "localizedDescription": "Headway is the most downloaded book summary app, helping you absorb key ideas from the world's nonfiction bestsellers in under 15 minutes. This enhanced build unlocks premium features, giving you full access to the complete library of 1700+ summaries, daily microlearning sessions, and self-growth challenges without restrictions.\n\nWith all premium features unlocked, you can enjoy unlimited reading and listening across every topic, from success and wealth to productivity and personal development. Dive into bite-sized daily insights, track your progress, and build a powerful learning routine with no paywalls or ads interrupting your growth journey.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02074.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02071.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02072.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02075.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02073.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02070.jpg"
-      ],
-      "category": "Education",
-      "version": "411.1",
-      "versionDate": "2026-12-14T07:53:45.565+00:00",
-      "versionDescription": "Unlocked premium features for full access to all book summaries and microlearning content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02082.ipa",
-      "size": 106384343,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "411.1",
-          "date": "2026-12-14T07:53:45.565+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all book summaries and microlearning content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02082.ipa",
-          "size": 106384343,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Readle: Learn Languages Daily",
-      "bundleIdentifier": "com.langster.languages",
-      "developerName": "A-Type Technologies",
-      "subtitle": "Unlocked premium language learning with daily stories",
-      "localizedDescription": "Readle helps you learn Spanish, French, German, and more through real-world stories instead of boring textbooks. This enhanced build unlocks premium features so you can access all lessons, stories, and learning tools without restrictions.\n\nWith the premium features unlocked, you can enjoy the full library of over 2,000 CEFR-graded news stories, interactive flashcards, quizzes, and vocabulary training. Practice reading, listening, and testing in one place, and track your progress with detailed analytics.\n\nIf the unlocked features do not activate immediately, simply close the app and reopen it to apply the changes.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02173.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02172.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02176.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02174.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02177.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02175.jpg"
-      ],
-      "category": "Education",
-      "version": "3.9.5",
-      "versionDate": "2026-12-14T07:53:43.092+00:00",
-      "versionDescription": "Premium features unlocked. If features do not activate, close and reopen the app.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02179.ipa",
-      "size": 29279027,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.9.5",
-          "date": "2026-12-14T07:53:43.092+00:00",
-          "localizedDescription": "Premium features unlocked. If features do not activate, close and reopen the app.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02179.ipa",
-          "size": 29279027,
-          "minOSVersion": "15.0"
         }
       ]
     }
