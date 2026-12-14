@@ -12,6 +12,68 @@
   },
   "apps": [
     {
+      "name": "BedrockConnect for Minecraft",
+      "bundleIdentifier": "io.bedrockhub.connector.bedrockhubConnector",
+      "developerName": "GKM Interactive UG",
+      "subtitle": "Connect consoles to any Minecraft server with unlocked features",
+      "localizedDescription": "BedrockConnect is the ultimate multiplayer companion for Minecraft Bedrock Edition, letting you connect PlayStation, Xbox, or Nintendo Switch to any third-party server and enjoy custom texture packs. This enhanced build unlocks all premium features so you can play on any server without restrictions.\n\nWith this tweaked version, you get full access to all capabilities without any paywalls or limitations. Join thousands of community servers worldwide, apply custom texture packs on supported servers, and enjoy seamless cross-platform play with friends across all devices.\n\nNo complicated setup or technical knowledge required. Just connect and play with friends across all platforms, now with all features unlocked for the best possible experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00920.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00921.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00918.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00919.jpg"
+      ],
+      "category": "Utilities",
+      "version": "4.0.101",
+      "versionDate": "2026-12-14T07:42:38.367+00:00",
+      "versionDescription": "This version unlocks all premium features and includes bug fixes, performance optimizations, and stability improvements for the best connection to Minecraft servers.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00922.ipa",
+      "size": 68151901,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "4.0.101",
+          "date": "2026-12-14T07:42:38.367+00:00",
+          "localizedDescription": "This version unlocks all premium features and includes bug fixes, performance optimizations, and stability improvements for the best connection to Minecraft servers.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00922.ipa",
+          "size": 68151901,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Text To Handwriting",
+      "bundleIdentifier": "com.textreverse.texttohandwritng",
+      "developerName": "Clixade Ltd",
+      "subtitle": "Convert text to realistic handwriting with unlocked features",
+      "localizedDescription": "Text to Handwriting Converter is a powerful handwriting generator that turns typed text into realistic handwritten documents. This enhanced build unlocks all premium features, giving you full access to every handwriting style, page background, and customization option without restrictions.\n\nYou can type or upload TXT, Word, and PDF files, then instantly convert them into natural handwriting. Choose from multiple fonts, adjust size, spacing, color, and page layout to match your personal style. The app also includes advanced OCR to scan handwritten notes and convert them into editable digital text.\n\nWith all features unlocked, you can download your handwritten documents in high quality, use the complete library of paper styles and page designs, and enjoy a smoother, faster conversion experience with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00887.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00882.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00888.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00885.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00883.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00884.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.1.5",
+      "versionDate": "2026-12-14T07:42:28.629+00:00",
+      "versionDescription": "Unlocked all premium features for unlimited access to handwriting styles, page backgrounds, and OCR tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00895.ipa",
+      "size": 38806915,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.1.5",
+          "date": "2026-12-14T07:42:28.629+00:00",
+          "localizedDescription": "Unlocked all premium features for unlimited access to handwriting styles, page backgrounds, and OCR tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00895.ipa",
+          "size": 38806915,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Double Camera",
       "bundleIdentifier": "com.dayworks.double",
       "developerName": "Applorium Ltd",
