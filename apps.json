@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Text Summarizer",
+      "bundleIdentifier": "com.summarisingtool.textsummarizer",
+      "developerName": "Clixade Ltd",
+      "subtitle": "AI summarizer with all premium features unlocked",
+      "localizedDescription": "Text Summarizer is a powerful AI-powered tool that instantly condenses long articles, documents, videos, and web pages into clear, concise summaries. This enhanced build comes with all premium features unlocked, giving you full access to the complete AI toolkit without any restrictions.\n\nWith this version, you can generate bullet-point summaries, create complete AI reports, build quizzes and study notes, paraphrase text in any tone, translate results into any language, and ask AI follow-up questions directly from the summary screen. Everything is available from the start, so you can dive straight into summarizing and rewriting content without encountering paywalls or limits.\n\nWhether you're a student, researcher, or professional, this unlocked version lets you process text, articles, online videos, websites, and ebooks effortlessly. Enjoy the full power of AI-driven summarization and paraphrasing with no feature locks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05388.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05400.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05396.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05389.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05390.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05387.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.4.5",
+      "versionDate": "2026-12-14T08:36:04.507+00:00",
+      "versionDescription": "Version 1.4.5 includes all premium features unlocked, allowing unlimited access to AI summarization, paraphrasing, translation, and report generation.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05472.ipa",
+      "size": 44507279,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.4.5",
+          "date": "2026-12-14T08:36:04.507+00:00",
+          "localizedDescription": "Version 1.4.5 includes all premium features unlocked, allowing unlimited access to AI summarization, paraphrasing, translation, and report generation.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05472.ipa",
+          "size": 44507279,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
+      "name": "Omni AI: Chat & GPT Assistant",
+      "bundleIdentifier": "com.ai.chat.bot.assistant",
+      "developerName": "Bridge Softwares",
+      "subtitle": "All-in-one AI chat with premium features unlocked",
+      "localizedDescription": "Omni AI brings the world's leading AI models together in a single, powerful chat app. Ask anything and get clear answers in seconds, with support for ChatGPT, Claude, Gemini, Grok, DeepSeek, and more. This enhanced build unlocks all premium features, giving you unrestricted access to every model and tool without a subscription.\n\nSwitch between top AI models in any conversation, generate images and videos from text prompts, summarize YouTube videos, and upload PDFs or photos to ask questions about them. Use voice input instead of typing, snap a photo of a math problem for step-by-step solutions, and search the web for up-to-date answers. Everything is available with no limits.\n\nThis version removes all paywalls and feature restrictions, so you can enjoy the full Omni AI experience from the moment you open the app. No ads, no subscriptions, just unlimited access to the most advanced AI assistants in one place.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05516.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05517.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05515.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05519.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05520.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05518.jpg"
+      ],
+      "category": "AI & Smart Tools",
+      "version": "11.1.0",
+      "versionDate": "2026-12-14T08:36:03.566+00:00",
+      "versionDescription": "Premium features unlocked in version 11.1.0. Enjoy full access to all AI models and tools without any subscription.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05527.ipa",
+      "size": 21099187,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "11.1.0",
+          "date": "2026-12-14T08:36:03.566+00:00",
+          "localizedDescription": "Premium features unlocked in version 11.1.0. Enjoy full access to all AI models and tools without any subscription.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05527.ipa",
+          "size": 21099187,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "DermAi",
       "bundleIdentifier": "ai.skinscanner.molechecker.dermai",
       "developerName": "PALMX APPS LTD",
