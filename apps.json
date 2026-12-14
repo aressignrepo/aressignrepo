@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "DCKO: Super Hero Fighting Game",
+      "bundleIdentifier": "com.dropfake.wb.dcko",
+      "developerName": "Drop Fake Inc.",
+      "subtitle": "2v2 DC fighting with damage, defense & auto-play mods",
+      "localizedDescription": "DCKO is a 2v2 tag-team DC fighting game where you build a duo of Super Heroes and Super-Villains, tag between them mid-fight, and chain combos into Tag Team Super Moves. Battle in real-time PvP against players worldwide or take on story missions, Rifts, and Trials in PvE.\n\nThis enhanced build adds a set of gameplay modifiers on top of the standard experience. A damage multiplier amplifies your attacks, while a defense multiplier reduces incoming damage so your team survives longer exchanges. Skills are always ready, letting you cast without waiting out cooldowns, and the cooldown indicator is removed so you can swap characters instantly. Auto-play is also included, letting battles run on their own when you want to sit back.\n\nEverything else follows the core DCKO formula: a growing roster with a new Legend each month, tap-and-swipe controls built for mobile, and leaderboard-driven PvP competition.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07094.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07095.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07096.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07097.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07098.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07099.jpg"
+      ],
+      "category": "Games",
+      "version": "0.4.2",
+      "versionDate": "2026-12-14T09:14:49.428+00:00",
+      "versionDescription": "Version 0.4.2 includes the damage and defense multipliers, always-ready skills, removed cooldown indicator, and auto-play, along with general stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07102.ipa",
+      "size": 172947770,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.4.2",
+          "date": "2026-12-14T09:14:49.428+00:00",
+          "localizedDescription": "Version 0.4.2 includes the damage and defense multipliers, always-ready skills, removed cooldown indicator, and auto-play, along with general stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07102.ipa",
+          "size": 172947770,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Punch TV",
       "bundleIdentifier": "com.fourfats.punchTV",
       "developerName": "Four Fats",
