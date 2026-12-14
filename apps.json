@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "EXIF Metadata Editor & IPTC",
+      "bundleIdentifier": "com.andrespizabuckmann.MetadataEditor",
+      "developerName": "Andres Piza Buckmann",
+      "subtitle": "Unlocked pro features for editing photo metadata",
+      "localizedDescription": "EXIF Metadata Editor & IPTC lets you view and edit photo metadata on iPhone and iPad. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without restrictions.\n\nYou can edit EXIF, IPTC, GPS, TIFF, PNG, and other metadata directly from your Photos Library and Files. Adjust GPS location, capture date, time zone, camera details, and more. Batch edit multiple photos at once and work with RAW formats including DNG, CR2, CR3, ARW, NEF, RAF, RW2, and ORF. XMP template import is also available for faster professional workflows.\n\nAll pro features are unlocked in this version, so you can manage metadata without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02670.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02674.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02673.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02671.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02675.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02672.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.4.1",
+      "versionDate": "2026-12-14T07:58:01.901+00:00",
+      "versionDescription": "Unlocked all premium features for full metadata editing capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02677.ipa",
+      "size": 26670202,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "4.4.1",
+          "date": "2026-12-14T07:58:01.901+00:00",
+          "localizedDescription": "Unlocked all premium features for full metadata editing capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02677.ipa",
+          "size": 26670202,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Brain Out - Tricky Riddle Games",
+      "bundleIdentifier": "com.mind.quiz.brain.out",
+      "developerName": "EYEWIND LIMITED",
+      "subtitle": "Unlimited hints for tricky riddles and brain teasers",
+      "localizedDescription": "Brain Out is a tricky puzzle game filled with brain teasers and riddles that challenge your logic, reflexes, memory, and creativity. This enhanced build includes unlimited hints, so you can get past any tricky level without waiting or spending coins.\n\nWith unlimited hints, you can reveal solutions instantly whenever you get stuck. The game still offers the same absurd and humorous puzzles that subvert normal thinking, but now you have a safety net to keep the fun going without frustration.\n\nEnjoy the full experience with all levels accessible and no hint limitations. Perfect for players who want to explore every clever solution and boost their brain power without interruptions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02567.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02571.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02569.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02570.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02568.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02572.jpg"
+      ],
+      "category": "Games",
+      "version": "1.6.11",
+      "versionDate": "2026-12-14T07:58:01.506+00:00",
+      "versionDescription": "Unlimited hints enabled for all puzzles. Enjoy solving every tricky riddle without limitations.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02573.ipa",
+      "size": 160878649,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.6.11",
+          "date": "2026-12-14T07:58:01.506+00:00",
+          "localizedDescription": "Unlimited hints enabled for all puzzles. Enjoy solving every tricky riddle without limitations.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02573.ipa",
+          "size": 160878649,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Speak English with Loora AI",
       "bundleIdentifier": "ai.loora.Loora-iOS",
       "developerName": "Loora A.I LTD",
