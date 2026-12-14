@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Bat Boy",
+      "bundleIdentifier": "org.nxnative.01008a7018472000",
+      "developerName": "Nintendo Switch Port",
+      "subtitle": "Retro action-platformer ported from Nintendo Switch",
+      "localizedDescription": "Bat Boy is a retro-inspired action-platformer where you play as a baseball-wielding hero on a quest to save his teammates from a mysterious invasion. This build is a Nintendo Switch game port for iPhone, requiring iOS 26 or later and running on iPhone 16 and newer models.\n\nEnjoy classic 8-bit style platforming with tight controls, challenging enemies, and a nostalgic adventure. The game features multiple stages, boss battles, and a charming pixel-art world. This version is optimized for modern iPhones and delivers the full console experience on mobile.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09090.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T23:27:30.214+00:00",
+      "versionDescription": "Initial release of Bat Boy for iPhone, ported from Nintendo Switch. Requires iOS 26 and iPhone 16 or newer.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09091.ipa",
+      "size": 109427404,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T23:27:30.214+00:00",
+          "localizedDescription": "Initial release of Bat Boy for iPhone, ported from Nintendo Switch. Requires iOS 26 and iPhone 16 or newer.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09091.ipa",
+          "size": 109427404,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Creepy Tale: Ingrid Penance",
       "bundleIdentifier": "org.nxnative.010023201b184000",
       "developerName": "NXNative",
@@ -31242,38 +31268,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02373.ipa",
           "size": 236227396,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Device Info Toolkit: Benchmark",
-      "bundleIdentifier": "br.com.deviceinfo",
-      "developerName": "Jonata Oliveira",
-      "subtitle": "Unlocked device info, benchmark, and hardware test tools",
-      "localizedDescription": "Device Info Toolkit: Benchmark gives you a complete look inside your iPhone or iPad, with live chip details, over 100 specs, a precise benchmark, hardware tests, and network tools. This enhanced build unlocks the premium features so you can access every tool without any additional purchase or subscription.\n\nThe unlocked version includes the full benchmark suite with CPU single-core and multi-core, GPU, memory, and storage tests in about 45 seconds. You also get all hardware tests for screen, touch, speaker, microphone, and vibration, plus network tools like upload speed, real ping, DNS, WHOIS, ports, HTTP, and TLS. Compass, level, search, and widgets are all available.\n\nEverything is included with no ads and no limitations. Just install and start exploring your device's performance and health right away.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02556.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02555.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02553.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02557.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02554.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02558.jpg"
-      ],
-      "category": "Developer Tools",
-      "version": "3.0.0",
-      "versionDate": "2026-12-14T07:57:01.696+00:00",
-      "versionDescription": "Premium features unlocked in this build. All benchmark, hardware test, and network tools are available without purchase.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02559.ipa",
-      "size": 11908653,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "3.0.0",
-          "date": "2026-12-14T07:57:01.696+00:00",
-          "localizedDescription": "Premium features unlocked in this build. All benchmark, hardware test, and network tools are available without purchase.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02559.ipa",
-          "size": 11908653,
-          "minOSVersion": "18.0"
         }
       ]
     }
