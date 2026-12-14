@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Jodel: Hyperlocal Community",
+      "bundleIdentifier": "com.go-tellm.tellm",
+      "developerName": "The Jodel Venture GmbH",
+      "subtitle": "Tweaked Jodel with ad-free browsing, media saving & more",
+      "localizedDescription": "Jodel is a hyperlocal community app that lets you connect with people nearby, share thoughts, ask questions, and discover what's happening around you in real time. This enhanced build includes a powerful tweak that unlocks a range of extra features to improve your experience.\n\nThe modified version removes ads for a cleaner feed, lets you save images directly from posts, and enables text copying from any post or comment. It also adds confirmation prompts before sending replies or posts to prevent accidental submissions, disables screenshot capture for privacy, and allows you to change your location to explore other communities. Additionally, you can delete the UUID associated with your account to bypass bans and regain access.\n\nAll original Jodel features remain intact, including local feeds, channels, and real-time interactions. This tweaked version is ideal for users who want more control, privacy, and convenience while using the app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05314.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05316.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05315.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05318.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05317.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05319.jpg"
+      ],
+      "category": "Social",
+      "version": "7.167",
+      "versionDate": "2026-12-14T08:32:23.883+00:00",
+      "versionDescription": "Updated to version 7.167 with the ACJodel tweak integrated, including ad removal, media saving, text copying, send confirmations, screenshot blocking, location change, and UUID deletion for ban bypass.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05320.ipa",
+      "size": 55670944,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "7.167",
+          "date": "2026-12-14T08:32:23.883+00:00",
+          "localizedDescription": "Updated to version 7.167 with the ACJodel tweak integrated, including ad removal, media saving, text copying, send confirmations, screenshot blocking, location change, and UUID deletion for ban bypass.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05320.ipa",
+          "size": 55670944,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "YouTube DL Crack",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "Google",
