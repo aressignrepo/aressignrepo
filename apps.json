@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Knight Survivor",
+      "bundleIdentifier": "com.zykj.princessknight",
+      "developerName": "MOBIBRAIN TECHNOLOGY PTE. LTD.",
+      "subtitle": "Roguelike RPG with max attack, unlimited gems & all weapons",
+      "localizedDescription": "Knight Survivor is a tactical roguelike survival RPG where you battle cunning dragons and powerful bosses to rescue the princess. This enhanced build comes with a full mod menu that unlocks the game's progression systems from the start, giving you maximum attack power, unlimited resources, and every weapon available.\n\nInside this version you get max attack and attack speed, unlimited gems, gold, and energy, plus unlimited attack toolkits, weapon experience, and all key types including premium, legendary, and wish keys. All weapons are unlocked so you can experiment with any loadout immediately. Whether you want to breeze through dragon fights or test endgame builds without grinding, this tweaked build removes the resource barriers and lets you focus on strategy and combat.\n\nEvery run still delivers the roguelike challenge and tactical depth of the original, but with the freedom to play at your own pace and power level.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07923.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07927.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07924.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07928.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07926.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07925.jpg"
+      ],
+      "category": "Games",
+      "version": "1.2.5",
+      "versionDate": "2026-12-14T09:33:59.535+00:00",
+      "versionDescription": "Version 1.2.5 includes the enhanced mod menu with max attack, unlimited resources, unlimited keys, and all weapons unlocked, along with general stability fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07930.ipa",
+      "size": 408133275,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.2.5",
+          "date": "2026-12-14T09:33:59.535+00:00",
+          "localizedDescription": "Version 1.2.5 includes the enhanced mod menu with max attack, unlimited resources, unlimited keys, and all weapons unlocked, along with general stability fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07930.ipa",
+          "size": 408133275,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Bug Hunter Momo",
       "bundleIdentifier": "com.stairs.momo",
       "developerName": "Yujin Jeong",
@@ -31703,38 +31735,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01059.ipa",
           "size": 100303177,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Sticker.ly - WASticker",
-      "bundleIdentifier": "com.snowcorp.stickerly",
-      "developerName": "NAVER Z Corporation",
-      "subtitle": "Unlocked premium sticker features for WhatsApp",
-      "localizedDescription": "Sticker.ly is a popular app for discovering and creating WhatsApp stickers. This enhanced build unlocks premium features, giving you full access to all sticker packs and creation tools without restrictions. Explore billions of funny animated stickers, follow your favorite creators, and create your own custom stickers from photos or videos with Auto Cut technology. Export your creations directly to WhatsApp and Telegram with ease. This version removes limitations, allowing you to enjoy all premium content and features for free.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01089.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01090.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01092.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01093.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01094.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01091.jpg"
-      ],
-      "category": "Social",
-      "version": "3.43.0",
-      "versionDate": "2026-12-14T07:44:28.305+00:00",
-      "versionDescription": "Premium features unlocked in this version. Enjoy full access to all sticker packs and creation tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01101.ipa",
-      "size": 155552095,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "3.43.0",
-          "date": "2026-12-14T07:44:28.305+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Enjoy full access to all sticker packs and creation tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01101.ipa",
-          "size": 155552095,
-          "minOSVersion": "15.6"
         }
       ]
     }
