@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MP3 Converter - Audio Extractor",
+      "bundleIdentifier": "com.hemin.mp42mp3",
+      "developerName": "HappyTimes Tech Co., Ltd.",
+      "subtitle": "Unlocked Pro features for ad-free video to MP3 conversion",
+      "localizedDescription": "MP3 Converter - Audio Extractor converts any video to MP3 audio and saves it on your phone so you can listen to it anytime and anywhere. This enhanced build unlocks all Pro features, including ad removal, unlimited time limits, richer import and export modes, and additional format support, so you can enjoy the full experience without restrictions.\n\nWith the Pro features unlocked, you can convert videos to MP3 quickly and easily, supporting most video and audio formats. The app includes multiple audio clippers and splicers, intelligent denoising, audio post-processing such as voice removal, equalizer, bass enhancement, and automatic gain, as well as the ability to quickly set ringtones and share your MP3 files via other apps.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00207.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00208.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00209.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00210.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00211.png",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00212.png"
+      ],
+      "category": "Music & Audio",
+      "version": "6.17",
+      "versionDate": "2026-12-14T06:54:11.754+00:00",
+      "versionDescription": "Unlocked Pro features for ad-free, unlimited video to MP3 conversion.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00213.ipa",
+      "size": 77376216,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "6.17",
+          "date": "2026-12-14T06:54:11.754+00:00",
+          "localizedDescription": "Unlocked Pro features for ad-free, unlimited video to MP3 conversion.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00213.ipa",
+          "size": 77376216,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Stippl: Trip & Travel Planner",
       "bundleIdentifier": "com.stippl.stippl",
       "developerName": "Stippl",
