@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Piano",
+      "bundleIdentifier": "com.impalastudios.pianofree",
+      "developerName": "Impala Studios",
+      "subtitle": "Learn piano easily with unlocked premium features",
+      "localizedDescription": "Learn to play the piano easily with this intuitive app. Tap the keyboard tiles to play trending songs, master different instruments, and record and share your own musical beats. This enhanced build unlocks premium features so you can enjoy the full experience without restrictions.\n\nExplore interactive gameplay that builds your timing and confidence, or switch to a realistic keyboard to experiment with chords, melodies, and your own musical ideas. The app offers a smooth, responsive playing experience with intuitive touch controls, clean visuals, and a simple layout, perfect for beginners and casual players alike.\n\nWith all premium features unlocked, you can dive into the complete song library, access advanced recording tools, and share your creations with friends. Enjoy a seamless, ad-free piano learning journey.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01397.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01401.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01399.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01398.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01400.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01402.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "2.27.3",
+      "versionDate": "2026-12-14T07:46:44.072+00:00",
+      "versionDescription": "Unlocked premium features for full access to songs, recording, and sharing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01403.ipa",
+      "size": 106932041,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.27.3",
+          "date": "2026-12-14T07:46:44.072+00:00",
+          "localizedDescription": "Unlocked premium features for full access to songs, recording, and sharing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01403.ipa",
+          "size": 106932041,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Scanner Pro: Scan PDF Document",
       "bundleIdentifier": "com.readdle.Scanner",
       "developerName": "Readdle Technologies Limited",
