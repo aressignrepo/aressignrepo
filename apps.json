@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Period Tracker: Cycle & Baby",
+      "bundleIdentifier": "com.periodtracker.ovulation.periodcalendar",
+      "developerName": "AppAspect Technologies Pvt. Ltd.",
+      "subtitle": "Unlocked premium period, ovulation & pregnancy tracker",
+      "localizedDescription": "Period Tracker: Cycle & Baby is an innovative and easy-to-use app designed to help women track their menstrual cycles, ovulation periods, and fertile days. This enhanced build unlocks all premium features, giving you full access to advanced cycle predictions, pregnancy tools, and personalized insights without any subscription or in-app purchases.\n\nWith the premium features unlocked, you can log daily symptoms, moods, and flow to receive accurate predictions for your next period and PMS days. The app provides precise ovulation and fertility window calculations based on your unique cycle history, helping you maximize or avoid chances of conception. Switch seamlessly to pregnancy mode to track your baby's size, receive weekly development insights, log kicks, and count down to your due date.\n\nDaily reminders ensure you never miss a pill or cycle event, and the intuitive interface makes managing your reproductive health simple and stress-free. All locked content and advanced tools are now available immediately after installation.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02167.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02166.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02170.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02169.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02168.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02171.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "2.2.0",
+      "versionDate": "2026-12-14T07:54:24.972+00:00",
+      "versionDescription": "Premium features unlocked in this build. Enjoy full access to all tracking tools and insights without any in-app purchases.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02178.ipa",
+      "size": 101148960,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-14T07:54:24.972+00:00",
+          "localizedDescription": "Premium features unlocked in this build. Enjoy full access to all tracking tools and insights without any in-app purchases.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02178.ipa",
+          "size": 101148960,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Dual Accounts: Parallel Space",
+      "bundleIdentifier": "com.dualaccounts.multiapps",
+      "developerName": "AppAspect Technologies Pvt. Ltd.",
+      "subtitle": "Manage multiple social accounts with premium features unlocked",
+      "localizedDescription": "Dual Accounts: Parallel Space lets you run two or more accounts of the same app on one phone, each signed in separately. Switch between personal and work accounts in a tap without logging out and back in. This enhanced build unlocks premium features, giving you full access to advanced multi-account management tools.\n\nWith premium features unlocked, you can add as many copies of an app as you need, each keeping its own login and session. Manage private and public social media accounts side by side, keep them fully separate, and switch instantly. If premium features do not activate automatically, simply tap Restore Purchases to enable them.\n\nEnjoy a secure, private environment for all your accounts. Your second Instagram never sees your first one, and signing out of one account leaves the others exactly as they were. Run multiple accounts side by side, keep them private, and manage them all from one secure app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02188.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02187.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02189.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02190.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02191.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02192.jpg"
+      ],
+      "category": "Social",
+      "version": "11.2.2",
+      "versionDate": "2026-12-14T07:54:23.403+00:00",
+      "versionDescription": "Premium features unlocked. If features are not active, tap Restore Purchases.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02200.ipa",
+      "size": 91759051,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "11.2.2",
+          "date": "2026-12-14T07:54:23.403+00:00",
+          "localizedDescription": "Premium features unlocked. If features are not active, tap Restore Purchases.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02200.ipa",
+          "size": 91759051,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "ES File Explorer",
       "bundleIdentifier": "com.doglobal.ESFileExplorer",
       "developerName": "Beijing Xiaoxiong Bowang Technology Co., Ltd.",
