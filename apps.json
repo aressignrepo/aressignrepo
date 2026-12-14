@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "DC Worlds Collide Strategy RPG",
+      "bundleIdentifier": "com.wb.dc.dcwc",
+      "developerName": "Warner Bros.",
+      "subtitle": "DC RPG with damage, defense & skill mods unlocked",
+      "localizedDescription": "DC Worlds Collide is a fast-paced 3D strategy RPG where Superman, Batman, Wonder Woman, and a squad of DC Superheroes and Super-Villains unite to stop the Crime Syndicate from conquering Earth. This enhanced build includes a built-in mod menu that gives you a serious edge in every battle.\n\nThe mod menu lets you activate a damage multiplier to boost your hero's attack power, a defense multiplier to increase your team's resistance to incoming damage, and instant skill use with no cooldown or resource cost. You also get permanent turn priority, giving your team consecutive moves in combat. These options can be toggled on or off, so you can tailor the challenge to your liking while recruiting and upgrading iconic characters like Red Hood, Nightwing, The Flash, Raven, and Constantine.\n\nCollect and train DC legends, trigger cinematic ultimates, earn idle rewards even while offline, and call in Elite Reinforcements like the Batmobile for a game-changing advantage. With the included mods, you can push through tough stages and experiment with team compositions more freely.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07185.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07191.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07187.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07188.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07189.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07186.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.19",
+      "versionDate": "2026-12-14T09:29:54.445+00:00",
+      "versionDescription": "Version 1.1.19 includes the mod menu with damage and defense multipliers, no skill cooldown, no skill cost, and permanent turn priority. Minor under-the-hood improvements and stability fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07192.ipa",
+      "size": 1998338050,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1.19",
+          "date": "2026-12-14T09:29:54.445+00:00",
+          "localizedDescription": "Version 1.1.19 includes the mod menu with damage and defense multipliers, no skill cooldown, no skill cost, and permanent turn priority. Minor under-the-hood improvements and stability fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07192.ipa",
+          "size": 1998338050,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Last Glory - Merge TD",
       "bundleIdentifier": "com.fun2ever.royaldefense.td",
       "developerName": "FUN2EVER GAMES PTE. LTD",
@@ -31700,38 +31732,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00881.ipa",
           "size": 39872151,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "SUFLER.PRO",
-      "bundleIdentifier": "pro.sufler.teleprompter",
-      "developerName": "Andrey Potapov",
-      "subtitle": "Teleprompter with all premium features unlocked",
-      "localizedDescription": "SUFLER.PRO is a professional teleprompter app designed for recording videos while reading scripts. This enhanced build unlocks all premium features, giving you full access to advanced capabilities without a subscription. Write scripts, display them on screen, and record with confidence.\n\nWith all features unlocked, you can use voice recognition for the mirror prompter mode, connect a Bluetooth remote control or keyboard, and enjoy cloud synchronization with the SUFLER.PRO website. Customize scroll speed, font size, start delay, text padding, font height, text alignment, and center-focus to suit your workflow.\n\nWhether you are creating content with your phone camera or using a separate camera and prompter like PIXAERO MOBUS, this version provides a seamless, ad-free experience with no limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00865.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00863.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00862.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00866.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00867.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00864.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "5.2.2",
-      "versionDate": "2026-12-14T07:42:14.964+00:00",
-      "versionDescription": "All premium features are unlocked in this version, including voice recognition, Bluetooth control, and cloud sync.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00880.ipa",
-      "size": 23959729,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "5.2.2",
-          "date": "2026-12-14T07:42:14.964+00:00",
-          "localizedDescription": "All premium features are unlocked in this version, including voice recognition, Bluetooth control, and cloud sync.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00880.ipa",
-          "size": 23959729,
-          "minOSVersion": "15.5"
         }
       ]
     }
