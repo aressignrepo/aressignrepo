@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Spec Ops: Pocket Shooter",
+      "bundleIdentifier": "com.specops.shooter",
+      "developerName": "FURYLION LLC FZ",
+      "subtitle": "God Mode, high damage, instant win & ad-free shooter",
+      "localizedDescription": "Gear up for fast extraction runs in Spec Ops: Pocket Shooter, a portrait 2D shooter where you clear buildings floor by floor, rescue hostages, and defeat bosses before the evacuation timer runs out. This enhanced build adds powerful mod features to give you the edge: add currency to your balance, deal higher damage, activate God Mode to keep your trooper from taking damage, kill all enemies instantly, complete runs with Instant Win, and skip all ads for uninterrupted action.\n\nWith the mod menu enabled, you can customize your experience on the fly. Add funds whenever you need them, boost your damage output, become invincible with God Mode, clear entire areas with Kill All Enemies, or finish a run immediately with Instant Win. The Skip All Ads feature removes all ad interruptions, letting you focus on the combat and progression without distractions.\n\nLevel up your soldier, weapons, and gear in the Armory, use blueprints to upgrade your loadout, and pick upgrade cards in battle to build a new strategy every run. Whether you're fighting through waves of gang members or taking down unique bosses, this tweaked version gives you the tools to dominate every mission.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08485.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08486.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08483.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08484.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08481.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08482.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.2",
+      "versionDate": "2026-12-14T19:27:34.956+00:00",
+      "versionDescription": "Enhanced build with mod menu: Add Currency, Higher Damage, God Mode, Kill All Enemies, Instant Win, and Skip All Ads.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08487.ipa",
+      "size": 250488002,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-14T19:27:34.956+00:00",
+          "localizedDescription": "Enhanced build with mod menu: Add Currency, Higher Damage, God Mode, Kill All Enemies, Instant Win, and Skip All Ads.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08487.ipa",
+          "size": 250488002,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Dubai+",
       "bundleIdentifier": "com.endavomedia.dmiondemand",
       "developerName": "Dubai Media Incorporated (DMI)",
@@ -31695,38 +31727,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01512.ipa",
           "size": 162822107,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Nutrinaut: AI Recovery Coach",
-      "bundleIdentifier": "berton.united.nutrinaut",
-      "developerName": "Origin Labs s.r.o.",
-      "subtitle": "Unlocked premium features for calorie tracking and recovery insights",
-      "localizedDescription": "Nutrinaut is an AI-powered recovery coach that helps you understand how your body responds to training and daily life. It turns health signals from wearables or manual input into simple, actionable guidance on when to push, when to recover, and how to improve sleep and stress.\n\nThis enhanced build unlocks premium features, including full calorie tracking to monitor your daily intake. You get access to all the advanced insights and personalized recommendations without any subscription or paywall.\n\nTrack your daily strain, recovery, and sleep, log life events like coffee, late meals, fatigue, stress, and mood, and receive clear guidance on whether to train hard or take it easier. All premium capabilities are now available to you.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01563.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01564.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01562.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01567.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01566.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01565.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.1.69",
-      "versionDate": "2026-12-14T07:48:25.269+00:00",
-      "versionDescription": "Premium features unlocked, including calorie tracking. Enjoy full access to all insights and guidance.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01569.ipa",
-      "size": 63700608,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.1.69",
-          "date": "2026-12-14T07:48:25.269+00:00",
-          "localizedDescription": "Premium features unlocked, including calorie tracking. Enjoy full access to all insights and guidance.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01569.ipa",
-          "size": 63700608,
-          "minOSVersion": "17.0"
         }
       ]
     }
