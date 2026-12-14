@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Flightradar24 | Flight Tracker",
+      "bundleIdentifier": "se.resenatverket.FlightRadar24-Free",
+      "developerName": "Flightradar24 AB",
+      "subtitle": "Unlocked premium flight tracking with all features enabled",
+      "localizedDescription": "Flightradar24 is the world's most popular flight tracker, letting you watch aircraft move in real-time on a detailed map, identify planes overhead, and explore flight details like route, speed, altitude, and aircraft photos. This enhanced build unlocks all premium features, so you can enjoy the complete flight-tracking experience without restrictions.\n\nWith premium features fully unlocked, you get access to advanced tools such as extended flight history, detailed weather layers, and more. Simply sign in with any account to activate the unlocked capabilities and start exploring the skies like a pro.\n\nTrack flights worldwide, view 3D cockpit perspectives, and get real-time alerts—all with the full feature set available in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01820.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01822.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01824.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01821.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01823.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01825.jpg"
+      ],
+      "category": "Utilities",
+      "version": "11.17.0",
+      "versionDate": "2026-12-14T07:51:37.459+00:00",
+      "versionDescription": "This version unlocks all premium features. Sign in with any account to enjoy the full flight-tracking experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01827.ipa",
+      "size": 227622616,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "11.17.0",
+          "date": "2026-12-14T07:51:37.459+00:00",
+          "localizedDescription": "This version unlocks all premium features. Sign in with any account to enjoy the full flight-tracking experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01827.ipa",
+          "size": 227622616,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Live Now - Live Stream",
       "bundleIdentifier": "vn.simple-app.live",
       "developerName": "NABIAPP SOFTWARE SOLUTION COMPANY LIMITED",
