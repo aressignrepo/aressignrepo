@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Defter Notes",
+      "bundleIdentifier": "com.defternotes.DefterApp",
+      "developerName": "Deft Works ApS",
+      "subtitle": "Unlimited spatial thinking canvas with all features unlocked",
+      "localizedDescription": "Defter Notes gives you an infinite canvas for spatial thinking. Drop ideas anywhere, draw connections, and expand as far as your thoughts take you. This enhanced build unlocks all premium features, giving you pure creative flow without restrictions.\n\nEnjoy the full power of Defter Notes with all features unlocked. Write, draw, or type; then move, link, and layer it all together. Your ideas stay flexible and alive. Move items freely, zoom in and out of context, and build hierarchies of Spaces without any limitations.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00249.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00250.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00251.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00252.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00253.jpg"
+      ],
+      "category": "Productivity",
+      "version": "2.8.2",
+      "versionDate": "2026-12-14T06:58:03.754+00:00",
+      "versionDescription": "All features unlocked in this version.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00254.ipa",
+      "size": 45831870,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2.8.2",
+          "date": "2026-12-14T06:58:03.754+00:00",
+          "localizedDescription": "All features unlocked in this version.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00254.ipa",
+          "size": 45831870,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Smule: Sing, Duet & Record",
       "bundleIdentifier": "com.smule.sing",
       "developerName": "Smule",
