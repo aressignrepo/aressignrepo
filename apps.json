@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Strava: Run, Bike, Walk",
+      "bundleIdentifier": "com.strava.stravaride",
+      "developerName": "Strava, Inc.",
+      "subtitle": "Fitness tracking with premium features unlocked",
+      "localizedDescription": "Strava is the social fitness app that tracks your runs, rides, walks, hikes, and more than 50 other sport types. This enhanced build unlocks the premium feature set so you can access subscription tools without restrictions.\n\nWith the unlocked features, you can explore routes, analyze your performance with advanced metrics, compare segment efforts on leaderboards, and enjoy the full social experience with friends and clubs. All core tracking and community features remain intact, while the paid tier capabilities are available from the start.\n\nWhether you are training for a race or staying active, this version gives you the complete Strava experience with premium access enabled.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04476.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04457.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04450.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04461.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04473.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04437.jpg"
+      ],
+      "category": "Utilities",
+      "version": "383.0.1",
+      "versionDate": "2026-12-14T08:14:49.258+00:00",
+      "versionDescription": "Version 383.0.1 with premium features unlocked for full access to subscription tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04498.ipa",
+      "size": 125886952,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "383.0.1",
+          "date": "2026-12-14T08:14:49.258+00:00",
+          "localizedDescription": "Version 383.0.1 with premium features unlocked for full access to subscription tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04498.ipa",
+          "size": 125886952,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Yoga for Beginners - Workout",
+      "bundleIdentifier": "com.ohealthappsstudio.yogaworkout",
+      "developerName": "ohealth apps studio",
+      "subtitle": "Beginner yoga workouts with all premium features unlocked",
+      "localizedDescription": "Yoga for Beginners - Workout is a complete yoga guide for anyone starting their fitness journey. It offers step-by-step instructions for basic asanas, sequences, and terminology to help you build a healthy routine. This enhanced version comes with all premium features unlocked, giving you full access to every workout and class without restrictions.\n\nInside, you'll find a wide range of yoga poses for beginners and advanced users, daily fitness plans, and guided sessions that fit any schedule. The app includes meditation and stretching routines designed for all fitness levels, so you can practice at home, in the office, or anywhere you like. With the unlocked features, you can enjoy the entire library of yoga classes, sequences, and plans without any paywalls.\n\nWhether you're looking to improve flexibility, reduce stress, or build strength, this app provides the tools and guidance you need. The clean interface and clear instructions make it easy to follow along, even if you've never tried yoga before.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04455.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04479.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04475.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04472.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04477.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04488.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "2.1.0",
+      "versionDate": "2026-12-14T08:14:47.658+00:00",
+      "versionDescription": "Enhanced version with all premium features unlocked. Includes UI/UX improvements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04501.ipa",
+      "size": 129569834,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-14T08:14:47.658+00:00",
+          "localizedDescription": "Enhanced version with all premium features unlocked. Includes UI/UX improvements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04501.ipa",
+          "size": 129569834,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Chest Workout for Men at Home",
       "bundleIdentifier": "com.ohealthappsstudio.chestworkout",
       "developerName": "ohealth apps studio",
