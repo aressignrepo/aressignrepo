@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VidHub - Video Library & Player",
+      "bundleIdentifier": "com.mac.utility.media.hub",
+      "developerName": "Nanjing Oumi Software Development Co., Ltd.",
+      "subtitle": "Unlocked premium features for ad-free, full media playback",
+      "localizedDescription": "VidHub is a feature-packed media player that lets you manage, organize, and play all your video content in one place. This enhanced build unlocks all premium features, giving you full access to advanced playback, library management, and customization options without any restrictions.\n\nWith the premium features unlocked, you can enjoy high-quality playback for HD, 4K, and HDR videos, support for a wide range of formats including MKV, AVI, MP4, MOV, RMVB, and WMV, and seamless subtitle handling with embedded and external subtitle formats like SRT, SSA, and SUB. The app also supports data synchronization across iOS, Mac, and Apple TV via iCloud, so your library stays up to date on all your devices.\n\nThis version includes fixes for ISO playback compatibility, subtitle size adjustments, audio-video desync issues, WMV playback failures, and audio loss after seeking when playing content on HomePod.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02259.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02258.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02257.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02256.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02262.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02261.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "3.1.3",
+      "versionDate": "2026-12-14T07:55:28.849+00:00",
+      "versionDescription": "Unlocked all premium features. Includes fixes for ISO playback, subtitle size, audio-video sync, WMV playback, and HomePod audio issues.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02269.ipa",
+      "size": 107889856,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "3.1.3",
+          "date": "2026-12-14T07:55:28.849+00:00",
+          "localizedDescription": "Unlocked all premium features. Includes fixes for ISO playback, subtitle size, audio-video sync, WMV playback, and HomePod audio issues.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02269.ipa",
+          "size": 107889856,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Find Air - My Device Tracker",
       "bundleIdentifier": "co.airapps.finderbot",
       "developerName": "Air Apps Systems",
