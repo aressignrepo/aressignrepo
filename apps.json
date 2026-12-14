@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Movie Hub",
+      "bundleIdentifier": "hhhhhdl0s4e00087nnnntt.movies",
+      "developerName": "Movie Hub",
+      "subtitle": "Watch movies and TV series on your iPhone",
+      "localizedDescription": "Movie Hub is a streamlined entertainment app for watching movies and TV series on your iPhone. This build provides a clean, straightforward way to browse and enjoy films and episodic shows in one place.\n\nThe app is designed for simple navigation and playback, letting you jump straight into movies and series without extra clutter. It requires iOS 15.6 or later and is optimized for modern iPhone displays.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09031.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.0",
+      "versionDate": "2026-12-14T22:16:33.816+00:00",
+      "versionDescription": "Initial release of Movie Hub, offering movie and TV series viewing in a simple, streamlined interface.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09032.ipa",
+      "size": 11884574,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-14T22:16:33.816+00:00",
+          "localizedDescription": "Initial release of Movie Hub, offering movie and TV series viewing in a simple, streamlined interface.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09032.ipa",
+          "size": 11884574,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Nuts Screw",
       "bundleIdentifier": "ItsScrewedNuta",
       "developerName": "Nuts Screw",
@@ -31328,38 +31354,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02412.ipa",
           "size": 36056791,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Metronome – Beats & Tempo",
-      "bundleIdentifier": "com.tinyboom.metronome",
-      "developerName": "Tiny Boom Ltd.",
-      "subtitle": "Unlocked pro metronome for precise beats and tempo",
-      "localizedDescription": "Metronome – Beats & Tempo is a digital metronome built for a constant pulse through every exercise, pattern, and instrument. This enhanced build unlocks all premium features, giving you full access to advanced tempo controls, time signatures, subdivisions, and practice tools without restrictions.\n\nSet your BPM precisely with the tempo wheel or tap in time with your music. Choose any time signature from 4/4 to 7/8, split beats into eighths, triplets, or sixteenths, and customize accent patterns and click sounds. Deep practice mode clears the screen for distraction-free sessions, and the practice timer lets you set limits by time or measures.\n\nAll pro features are unlocked in this version, so you can focus entirely on your music without interruptions or paywalls.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02332.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02334.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02336.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02337.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02333.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02335.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "4.12.0",
-      "versionDate": "2026-12-14T07:55:57.259+00:00",
-      "versionDescription": "Unlocked all premium features for full access to advanced metronome tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02338.ipa",
-      "size": 94067028,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "4.12.0",
-          "date": "2026-12-14T07:55:57.259+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to advanced metronome tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02338.ipa",
-          "size": 94067028,
-          "minOSVersion": "18.0"
         }
       ]
     }
