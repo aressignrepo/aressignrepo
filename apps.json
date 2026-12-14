@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Gardenscapes - KamoHacks",
+      "bundleIdentifier": "com.playrix.gardenscapes-m3-ios",
+      "developerName": "Playrix",
+      "subtitle": "Match-3 garden puzzles with infinite moves, boosters & lives",
+      "localizedDescription": "Gardenscapes is a beloved match-3 puzzle game where you restore a beautiful garden by completing levels and following an engaging story with Austin the butler. This enhanced build adds powerful gameplay tweaks that let you enjoy the game without limits.\n\nWith the included mod features, you get infinite moves so you never run out of turns, infinite boosters to activate power-ups freely, and infinite lives to retry levels as many times as you want. These tweaks remove the usual restrictions, making it easier to progress through the game's thousands of levels and events.\n\nExplore new garden areas, participate in exciting events, and decorate your garden while enjoying unlimited resources. This version is perfect for players who want a relaxed, uninterrupted experience without waiting or spending on extra lives and boosters.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08904.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08907.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08906.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08905.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08902.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08903.jpg"
+      ],
+      "category": "Games",
+      "version": "10.1.0",
+      "versionDate": "2026-12-14T21:32:18.394+00:00",
+      "versionDescription": "This build includes infinite moves, boosters, and lives for unlimited gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08908.ipa",
+      "size": 203571091,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "10.1.0",
+          "date": "2026-12-14T21:32:18.394+00:00",
+          "localizedDescription": "This build includes infinite moves, boosters, and lives for unlimited gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08908.ipa",
+          "size": 203571091,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Cafescapes: Match & Story",
       "bundleIdentifier": "com.playrix.cafescapes",
       "developerName": "Playrix",
@@ -31425,38 +31457,6 @@
           "localizedDescription": "Premium features are unlocked in advance, so you can enjoy all paid themes, widgets, and wallpapers without any purchase.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02061.ipa",
           "size": 277599463,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Airclap: File Transfer to PC",
-      "bundleIdentifier": "tech.gentleflow.airclap.prop",
-      "developerName": "Liang Lu",
-      "subtitle": "Fast local file transfer with all premium features unlocked",
-      "localizedDescription": "Airclap is the fastest way to send files between your own devices — Mac, iPhone, iPad, and Windows PC — with no internet, no cables, and no sign-up required. This enhanced build unlocks all premium features, giving you full access to every capability without restrictions.\n\nEnjoy blazing-fast transfers over 200% faster than alternatives, with no file size limits ever. The app works seamlessly across all your devices, using your local network for private, direct transfers — nothing goes to the cloud, and your data stays yours.\n\nWith zero friction, simply open the app, see your devices instantly, and drag and drop to transfer. No QR codes, no pairing, no accounts. All premium features are fully unlocked for a complete, unrestricted experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02229.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02230.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02234.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02231.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02232.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02233.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.5.3",
-      "versionDate": "2026-12-14T07:54:14.752+00:00",
-      "versionDescription": "This version unlocks all premium features for a complete file transfer experience. Includes the latest stability improvements from v2.5.3.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02235.ipa",
-      "size": 20193224,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.5.3",
-          "date": "2026-12-14T07:54:14.752+00:00",
-          "localizedDescription": "This version unlocks all premium features for a complete file transfer experience. Includes the latest stability improvements from v2.5.3.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02235.ipa",
-          "size": 20193224,
           "minOSVersion": "15.0"
         }
       ]
