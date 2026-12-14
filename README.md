@@ -1,43 +1,25 @@
-# Mintlify Starter Kit
+# AresSign Archive
 
-Use the starter kit to get your docs deployed and ready to customize.
+Public package archive and JSON metadata feed for **AresSign**.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+## Repository Feed
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
-
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
-
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
-npm i -g mint
+```text
+https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/apps.json
 ```
 
-Run the following command at the root of your documentation, where your `docs.json` is located:
+## Links
 
-```
-mint dev
-```
+- **Website:** [aressign.com](https://aressign.com)
+- **Telegram:** [@AresSign](https://t.me/AresSign)
+- **X (Twitter):** [@AresSigncom](https://x.com/AresSigncom)
 
-View your local preview at `http://localhost:3000`.
+## DMCA & Copyright Notice
 
-## Publishing changes
+AresSign respects intellectual property rights and complies with the Digital Millennium Copyright Act (DMCA). All trademarks, logos, and application copyrights belong solely to their respective owners.
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+If you are a copyright owner or authorized representative and believe that any file or metadata in this repository infringes your rights, please review [DMCA.md](./DMCA.md) and contact us via [aressign.com](https://aressign.com) or [@AresSign](https://t.me/AresSign) with the relevant file reference (`FILE-XXXXX`) or release URL for prompt removal.
 
-## Need help?
+## License
 
-### Troubleshooting
-
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
-
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+Repository documentation and metadata schemas are licensed under the [MIT License](./LICENSE).
