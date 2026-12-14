@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Projeto Grau 2",
+      "bundleIdentifier": "com.InsanityGroup.ProjetoGrau2",
+      "developerName": "Anderson Mateus de Lima",
+      "subtitle": "Unlimited money for upgrades and customization",
+      "localizedDescription": "Projeto Grau 2 is a street motorcycle game where you ride through an open city, perform wheelies and stunts, and take on jobs to earn cash. This enhanced build includes unlimited money, so you can spend freely on bike upgrades, customization, and new vehicles without grinding.\n\nWith unlimited money, you can unlock all motorcycles and cars, upgrade performance, and personalize wheels, sound systems, and visual style in the garage. Explore the city day and night, complete delivery jobs, and master stunts like wheelies, stoppies, and burnouts without worrying about costs.\n\nThe game features a dynamic open world with traffic, weather effects, GPS navigation, and a photo mode with drone. Take on jobs such as deliveries, fruit picking, and electrician work, or attend driving school to get your license. This tweaked version removes financial barriers so you can focus on the ride.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09094.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09096.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09095.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09097.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.14",
+      "versionDate": "2026-12-14T23:38:17.009+00:00",
+      "versionDescription": "Unlimited money enabled for unrestricted upgrades and customization.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09098.ipa",
+      "size": 664269534,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.14",
+          "date": "2026-12-14T23:38:17.009+00:00",
+          "localizedDescription": "Unlimited money enabled for unrestricted upgrades and customization.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09098.ipa",
+          "size": 664269534,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Oaken",
       "bundleIdentifier": "org.nxnative.0100b20016186000",
       "developerName": "Nintendo Switch Port",
@@ -31230,38 +31260,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02324.ipa",
           "size": 334934409,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Planes Live - Flight Tracker",
-      "bundleIdentifier": "com.apalonapps.planesfree",
-      "developerName": "Mosaic S.r.l.",
-      "subtitle": "Flight tracker with premium features unlocked",
-      "localizedDescription": "Planes Live Free is a simple yet powerful flight tracking tool that lets you watch planes online all over the world and get up-to-date information on flights instantly. This enhanced build unlocks premium features so you can track flights of family members or loved ones as if you were traveling with them and find the best time to pick them up at the airport.\n\nWith the premium features unlocked, you get full access to detailed flight information, aircraft data, and advanced tracking capabilities without any restrictions. Whether you are a professional pilot or an aviation enthusiast, you'll appreciate the clean, informative interface combined with powerful functionality.\n\nTrack planes and biplanes online worldwide, receive handy alerts about flight schedule changes, canceled flights, new departure and arrival times, and search for particular flights, airports, and locations with ease.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02512.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02511.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02514.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02515.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02516.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02513.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.10.60",
-      "versionDate": "2026-12-14T07:57:14.271+00:00",
-      "versionDescription": "Premium features unlocked in this version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02517.ipa",
-      "size": 117987195,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.10.60",
-          "date": "2026-12-14T07:57:14.271+00:00",
-          "localizedDescription": "Premium features unlocked in this version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02517.ipa",
-          "size": 117987195,
-          "minOSVersion": "15.0"
         }
       ]
     }
