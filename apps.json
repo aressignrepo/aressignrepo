@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "X NeoFreeBird",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "X Corp.",
+      "subtitle": "Enhanced X with BHTwitter tweaks, downloads & no ads",
+      "localizedDescription": "X (formerly Twitter) is the social media app where you follow breaking news, live events, and trending conversations as they happen. This enhanced NeoFreeBird build is a modified version of the BHTwitter tweak, adding a wide set of power-user features and customizations on top of the official X experience.\n\nInside this build you get a tweaked X client with BHTwitter enhancements: an ad-free timeline, built-in media downloading for photos and videos, the ability to copy tweet text, and options to hide unwanted interface elements such as spaces, trends, and promoted content. It also includes a built-in FLEX debugging and inspection tool for advanced users who want to explore the app's internals.\n\nThe tweak adds flexible customization controls so you can tailor the app to your liking, including options for saving media, customizing the tab bar, and unlocking experimental features. Everything runs on top of the standard X app, so your account, timeline, and direct messages work as usual while the extra tools are layered in.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04988.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04990.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04993.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04992.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04991.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04989.jpg"
+      ],
+      "category": "Social",
+      "version": "12.49",
+      "versionDate": "2026-12-14T08:29:17.91+00:00",
+      "versionDescription": "Updated to X version 12.49 with the latest BHTwitter tweak enhancements, including ad blocking, media downloads, and interface customization options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04995.ipa",
+      "size": 289913462,
+      "minOSVersion": "15.4",
+      "versions": [
+        {
+          "version": "12.49",
+          "date": "2026-12-14T08:29:17.91+00:00",
+          "localizedDescription": "Updated to X version 12.49 with the latest BHTwitter tweak enhancements, including ad blocking, media downloads, and interface customization options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04995.ipa",
+          "size": 289913462,
+          "minOSVersion": "15.4"
+        }
+      ]
+    },
+    {
       "name": "WhatsApp All",
       "bundleIdentifier": "net.whatsapp.WhatsApp",
       "developerName": "WhatsApp Inc.",
