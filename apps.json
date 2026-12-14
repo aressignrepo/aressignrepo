@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Alto's Odyssey",
+      "bundleIdentifier": "com.snowman.altos-odyssey",
+      "developerName": "KamoHacks",
+      "subtitle": "Free in-game store: unlock everything with no cost",
+      "localizedDescription": "Alto's Odyssey is an endless sandboarding adventure set in a beautiful, ever-changing desert. This enhanced build includes a free store tweak that lets you purchase everything using in-game currencies at no cost, unlocking all items and upgrades instantly. Enjoy the full experience without any paywalls or grinding.\n\nThe tweak modifies the in-game store so that all purchases are free, allowing you to access every board, character, and upgrade without spending real money or waiting. This version is perfect for players who want to explore all content immediately and focus on the serene, flowing gameplay.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08790.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.4.2",
+      "versionDate": "2026-12-14T21:03:41.938+00:00",
+      "versionDescription": "This build includes the free store tweak, allowing all in-game purchases to be made for free using in-game currencies.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08791.ipa",
+      "size": 208308524,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-14T21:03:41.938+00:00",
+          "localizedDescription": "This build includes the free store tweak, allowing all in-game purchases to be made for free using in-game currencies.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08791.ipa",
+          "size": 208308524,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Yacyn TV",
       "bundleIdentifier": "com.tv.timeline",
       "developerName": "Yacyn TV",
@@ -31498,38 +31524,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02041.ipa",
           "size": 26976154,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Kiddopia: Kids Learning Games",
-      "bundleIdentifier": "com.paperboatapps.all-in-one",
-      "developerName": "Kiddopia, Inc.",
-      "subtitle": "Unlocked educational games for kids ages 2-7",
-      "localizedDescription": "Kiddopia is a fun and engaging educational app designed for children ages 2 to 7, offering a wide range of preschool games that combine play with essential learning. This enhanced build unlocks all premium features, giving your child full access to the complete library of activities without any subscription or in-app purchases.\n\nWith all features unlocked, kids can explore thousands of interactive games covering math, language, creativity, self-expression, and roleplaying. The app includes beloved characters like Barbie and Little Angel, making learning even more exciting. Parents can feel confident knowing their child is enjoying a safe, ad-free environment that supports early childhood development.\n\nThis version ensures that every game, lesson, and activity is available from the start, providing a seamless and uninterrupted learning experience for your little one.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01924.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01925.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01922.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01926.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01913.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01919.jpg"
-      ],
-      "category": "Education",
-      "version": "26.12.07",
-      "versionDate": "2026-12-14T07:52:30.974+00:00",
-      "versionDescription": "All premium features are unlocked in this version, providing complete access to the entire library of educational games for kids ages 2-7.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01929.ipa",
-      "size": 193118312,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "26.12.07",
-          "date": "2026-12-14T07:52:30.974+00:00",
-          "localizedDescription": "All premium features are unlocked in this version, providing complete access to the entire library of educational games for kids ages 2-7.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01929.ipa",
-          "size": 193118312,
-          "minOSVersion": "15.0"
         }
       ]
     }
