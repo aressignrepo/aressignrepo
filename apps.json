@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Incognito — Private Browser",
+      "bundleIdentifier": "com.overdesigned.ShareBear",
+      "developerName": "Overdesigned, LLC",
+      "subtitle": "Private browser with all premium features unlocked",
+      "localizedDescription": "Incognito is a private web browser you can pull up anywhere. From any app, long-press a link or select text, tap Share, and choose the Incognito action extension for an instant private browsing session. This enhanced build unlocks all premium features, giving you full access to every privacy tool without restrictions.\n\nWith all features unlocked, you can lock people out of your web history and bookmarks, view web pages inside the current app without jumping to Safari, and open sketchy links without risking your privacy. Reopen pages with cookies disabled to dodge most paywalls, search Google or your preferred engine from anywhere, and keep your browsing completely private.\n\nEnjoy a cleaner, more private browsing experience with no limitations. The unlocked build includes all customization and security options, so you can browse with confidence and control your data exactly how you want.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00974.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00975.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00963.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00966.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00965.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00964.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.3.1",
+      "versionDate": "2026-12-14T07:43:09.024+00:00",
+      "versionDescription": "All premium features unlocked in this build. Enjoy full private browsing capabilities without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00978.ipa",
+      "size": 9253097,
+      "minOSVersion": "27.0",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-14T07:43:09.024+00:00",
+          "localizedDescription": "All premium features unlocked in this build. Enjoy full private browsing capabilities without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00978.ipa",
+          "size": 9253097,
+          "minOSVersion": "27.0"
+        }
+      ]
+    },
+    {
       "name": "West - Film & Effects",
       "bundleIdentifier": "andrew.sawyer.West",
       "developerName": "TheStudio, LLC",
