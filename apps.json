@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "مية: اختبار القدرات",
+      "bundleIdentifier": "io.miyya.app",
+      "developerName": "SAAD ALSAHLI",
+      "subtitle": "Unlocked features for Saudi GAT prep with smart training",
+      "localizedDescription": "مية is a smart and organized preparation app for the Saudi General Aptitude Test (GAT). This enhanced build unlocks premium features, giving you full access to all training materials and tools after signing in with a Google account.\n\nTrain on both verbal and quantitative sections with clear explanations for every question. Enjoy daily short practice sessions, timed mock tests that simulate the real exam, and detailed performance analysis that identifies your weak areas and focuses on them. Review your mistakes until you master them, maintain a streak with consecutive days, and compete on a weekly leaderboard. Share your results with friends and track your progress.\n\nStart free every day, and with this unlocked version, you get unlimited training and complete level analysis without subscription restrictions.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00126.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00127.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00128.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00129.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00130.jpg"
+      ],
+      "category": "Education",
+      "version": "2.0.1",
+      "versionDate": "2026-12-14T06:45:06.33+00:00",
+      "versionDescription": "Unlocked premium features for full access to training and analysis.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00131.ipa",
+      "size": 11151411,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-14T06:45:06.33+00:00",
+          "localizedDescription": "Unlocked premium features for full access to training and analysis.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00131.ipa",
+          "size": 11151411,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "PDFMaker: JPG to PDF converter",
       "bundleIdentifier": "com.jarustudios.pdfmaker",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
