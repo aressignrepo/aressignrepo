@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "TV Plus",
+      "bundleIdentifier": "tv.plus.shahid.watch.ios",
+      "developerName": "LIMEX MIDDLE EAST L.L.C-FZ",
+      "subtitle": "Live TV, movies & series with premium unlocked",
+      "localizedDescription": "TV Plus is a free live TV and on-demand streaming app that brings together news, sports, series, movies, music, cartoons, and family-friendly channels in one place. This enhanced build unlocks the premium features so you can watch channels and films without restrictions.\n\nPremium access is enabled through the purchase-and-cancel unlock method, giving you full access to the app's paid content and features. Enjoy HD streaming, bookmark your favorite channels, and browse a wide selection of live TV and on-demand entertainment on iPhone and iPad.\n\nThis version focuses on stability improvements for a smoother viewing experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08440.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08441.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08444.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08445.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08442.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08443.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.8.0",
+      "versionDate": "2026-12-14T19:22:25.303+00:00",
+      "versionDescription": "Version 2.8.0 includes stability improvements and the premium features unlocked for unrestricted access to channels and movies.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08446.ipa",
+      "size": 62656111,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.8.0",
+          "date": "2026-12-14T19:22:25.303+00:00",
+          "localizedDescription": "Version 2.8.0 includes stability improvements and the premium features unlocked for unrestricted access to channels and movies.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08446.ipa",
+          "size": 62656111,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Dragon W: Forbidden Magic",
       "bundleIdentifier": "com.mo.krlqs",
       "developerName": "KamoHacks",
@@ -31696,38 +31728,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01568.ipa",
           "size": 23187977,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Pilot Pro",
-      "bundleIdentifier": "pilotpro",
-      "developerName": "Pilot Pro",
-      "subtitle": "Unlocked Pro features for your electronic pilot logbook",
-      "localizedDescription": "Pilot Pro is an electronic pilot logbook designed with a sleek interface to give you everything you need for tracking flights. This enhanced build unlocks all Pro features, so you can access the complete set of tools without any restrictions. Simply tap Restore Purchases to activate the unlocked features.\n\nThe unlocked Pro version includes advanced logging capabilities, detailed flight records, and all premium customization options. Whether you are a student pilot or a seasoned captain, Pilot Pro provides a comprehensive and elegant solution for managing your flight history and staying organized.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01529.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01528.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01530.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01532.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01531.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01533.jpg"
-      ],
-      "category": "Utilities",
-      "version": "5.59.0",
-      "versionDate": "2026-12-14T07:48:08.306+00:00",
-      "versionDescription": "Unlocked Pro features are now available. Tap Restore Purchases to activate all premium functionality.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01546.ipa",
-      "size": 34834276,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "5.59.0",
-          "date": "2026-12-14T07:48:08.306+00:00",
-          "localizedDescription": "Unlocked Pro features are now available. Tap Restore Purchases to activate all premium functionality.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01546.ipa",
-          "size": 34834276,
-          "minOSVersion": "16.6"
         }
       ]
     }
