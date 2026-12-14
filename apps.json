@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Stoic Journal & Mental Health",
+      "bundleIdentifier": "com.mlobodzinski.Stoic",
+      "developerName": "Stoic App Inc.",
+      "subtitle": "Unlocked premium mental health journaling companion",
+      "localizedDescription": "Stoic is your mental health companion that helps you understand your emotions and provides insights on how to be happier, more productive, and overcome obstacles. This enhanced build unlocks all premium features, giving you full access to the complete journaling experience without restrictions.\n\nWith premium unlocked, you can enjoy unlimited journaling prompts, personalized daily planners, mood tracking, and mental health exercises. All advanced features are available to help you build better habits and reflect on your day with no limitations.\n\nStart your day with morning preparation and end with evening reflection, all while tracking your mood and gaining deeper insights into your emotional well-being.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02380.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02385.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02381.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02383.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02382.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02384.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2026.25",
+      "versionDate": "2026-12-14T07:56:38.51+00:00",
+      "versionDescription": "Premium features unlocked for full access to all journaling and mental health tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02386.ipa",
+      "size": 199806173,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2026.25",
+          "date": "2026-12-14T07:56:38.51+00:00",
+          "localizedDescription": "Premium features unlocked for full access to all journaling and mental health tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02386.ipa",
+          "size": 199806173,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "HibiDo Pro: Todo Calendar Note",
       "bundleIdentifier": "com.eightythreetech.note2dopro",
       "developerName": "Sixbytes PLT",
