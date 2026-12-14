@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Dragon W: Forbidden Magic",
+      "bundleIdentifier": "com.mo.krlqs",
+      "developerName": "KamoHacks",
+      "subtitle": "Enhanced RPG with no skill cooldowns, speed & jump boosts",
+      "localizedDescription": "Dragon W: Forbidden Magic is an action RPG where you battle using powerful skills and magic. This enhanced build adds several gameplay modifications to give you an edge in combat and exploration. You can now use skills without waiting for cooldowns, move faster, jump higher, and zoom out for a wider view of the battlefield.\n\nThe included tweaks remove skill cooldowns entirely, letting you chain abilities without delay. A move speed multiplier boosts your character's movement, while a jump height multiplier lets you reach higher areas. The zoom out feature expands your field of view, making it easier to spot enemies and navigate the environment. These changes are designed to make the game more fluid and enjoyable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08438.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-14T19:22:14.808+00:00",
+      "versionDescription": "Initial release with no skill cooldown, move speed multiplier, jump height multiplier, and zoom out mods.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08439.ipa",
+      "size": 792176976,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-14T19:22:14.808+00:00",
+          "localizedDescription": "Initial release with no skill cooldown, move speed multiplier, jump height multiplier, and zoom out mods.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08439.ipa",
+          "size": 792176976,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "MHz Choice: International TV",
       "bundleIdentifier": "com.VHX.mhzchoice",
       "developerName": "KLMT LLC",
@@ -31702,38 +31728,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01546.ipa",
           "size": 34834276,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Speedtest by Ookla",
-      "bundleIdentifier": "com.ookla.speedtest",
-      "developerName": "Ookla",
-      "subtitle": "Ad-free internet speed test with accurate results",
-      "localizedDescription": "Speedtest by Ookla lets you quickly and accurately test your internet connection speed with a single tap, using a global network of servers. This enhanced build removes all advertisements, providing a clean and uninterrupted testing experience.\n\nMeasure download and upload speeds, ping, and jitter to diagnose connectivity issues. Explore mobile network coverage with Speedtest Maps and run video tests to assess streaming quality. With ads removed, you can focus entirely on your results without distractions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01489.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01491.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01488.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01486.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01487.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01490.jpg"
-      ],
-      "category": "Utilities",
-      "version": "7.1.4",
-      "versionDate": "2026-12-14T07:47:58.495+00:00",
-      "versionDescription": "This version removes all advertisements for a cleaner testing experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01492.ipa",
-      "size": 58729833,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "7.1.4",
-          "date": "2026-12-14T07:47:58.495+00:00",
-          "localizedDescription": "This version removes all advertisements for a cleaner testing experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01492.ipa",
-          "size": 58729833,
-          "minOSVersion": "15.0"
         }
       ]
     }
