@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "RainViewer: Live Weather Radar",
+      "bundleIdentifier": "com.lucky-apps.RainViewer",
+      "developerName": "MeteoLab Inc.",
+      "subtitle": "Unlocked premium weather radar with live rain alerts",
+      "localizedDescription": "RainViewer provides live weather radar, nowcasting, rain alerts, hyperlocal forecasts, and hurricane tracking to help you see, understand, and act on rain before it changes. This enhanced build unlocks premium features, giving you full access to advanced radar tools and real-time precipitation data without restrictions.\n\nWith the premium features unlocked, you can enjoy minute-by-minute rain intensity charts, detailed hourly and daily rainfall totals, and a radar map that adapts to every pose. The app also includes a hurricane tracker and satellite data when radar coverage is unavailable, ensuring you always have the most accurate weather information.\n\nStay ahead of changing weather with hyperlocal forecasts and instant alerts. Whether you are tracking a storm or planning your day, RainViewer delivers precise, up-to-the-minute weather intelligence directly to your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02445.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02446.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02441.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02442.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02444.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02443.jpg"
+      ],
+      "category": "Utilities",
+      "version": "9.1",
+      "versionDate": "2026-12-14T07:56:28.946+00:00",
+      "versionDescription": "Premium features unlocked for full access to live weather radar and advanced forecasting tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02453.ipa",
+      "size": 36349654,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "9.1",
+          "date": "2026-12-14T07:56:28.946+00:00",
+          "localizedDescription": "Premium features unlocked for full access to live weather radar and advanced forecasting tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02453.ipa",
+          "size": 36349654,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Coconote - AI Note Taker",
+      "bundleIdentifier": "com.bbauman.Scripty",
+      "developerName": "Quizlet Inc",
+      "subtitle": "AI note taker with all premium features unlocked",
+      "localizedDescription": "Coconote is an AI-powered note-taking app that records lectures and automatically generates study guides, quizzes, and flashcards from your notes. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nWith the premium features unlocked, you can record unlimited lectures, generate unlimited study materials, and use all AI-powered features without any paywalls. Manage your notes effortlessly and boost your study efficiency with this fully unlocked version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02450.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02449.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02447.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02451.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02452.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02448.jpg"
+      ],
+      "category": "Education",
+      "version": "2.54",
+      "versionDate": "2026-12-14T07:56:23.291+00:00",
+      "versionDescription": "All premium features are now unlocked in this version. Enjoy unlimited access to AI note-taking, study guides, quizzes, and flashcards.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02454.ipa",
+      "size": 53058894,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2.54",
+          "date": "2026-12-14T07:56:23.291+00:00",
+          "localizedDescription": "All premium features are now unlocked in this version. Enjoy unlimited access to AI note-taking, study guides, quizzes, and flashcards.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02454.ipa",
+          "size": 53058894,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Forza Live: Soccer & Hockey",
       "bundleIdentifier": "com.footballaddicts.livescoreaddicts",
       "developerName": "Forza Football AB",
