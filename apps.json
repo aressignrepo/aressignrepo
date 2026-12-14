@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "ChatPDF: PDF AI",
+      "bundleIdentifier": "chatpdf.summarize.doc",
+      "developerName": "TamBitir",
+      "subtitle": "AI PDF reader with all premium features unlocked",
+      "localizedDescription": "ChatPDF is an AI document reader for students, professionals, researchers, and anyone reviewing contracts or legal documents. This enhanced build unlocks all premium features, so you can upload PDFs, get instant summaries, extract key points, and ask questions about content without any paywall interruptions. Simply restart the app to bypass the payment window and enjoy full access.\n\nWith all features open, you can chat with uploaded PDF documents using AI, create instant summaries, generate quizzes based on document content, translate text, and view page citations with answers. Tap any citation to open the cited page in the built-in PDF viewer, jump directly to any page, and return to previous conversations with chat history. The interface supports 12 languages, making it easy to read, study, and review documents on phones and tablets.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02691.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02692.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02696.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02694.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02693.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02695.jpg"
+      ],
+      "category": "Productivity",
+      "version": "2.0",
+      "versionDate": "2026-12-14T07:58:06.847+00:00",
+      "versionDescription": "All premium features unlocked. Restart the app to skip the payment window.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02698.ipa",
+      "size": 10690439,
+      "minOSVersion": "13.4",
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-14T07:58:06.847+00:00",
+          "localizedDescription": "All premium features unlocked. Restart the app to skip the payment window.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02698.ipa",
+          "size": 10690439,
+          "minOSVersion": "13.4"
+        }
+      ]
+    },
+    {
       "name": "Noori - Arabic Kids Books & Stories",
       "bundleIdentifier": "co.noory.books",
       "developerName": "Noory",
