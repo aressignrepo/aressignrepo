@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Timestamp Camera: Time stamp",
+      "bundleIdentifier": "com.camera.photo.video.watermark.story.WatermarkCamera",
+      "developerName": "AUROQ LIMITED",
+      "subtitle": "Add real-time date, time & GPS stamps to photos and videos",
+      "localizedDescription": "Timestamp Camera lets you capture photos and record videos with visible date, time, and GPS location stamps. Add notes, project details, and your own logo to create clear visual records of work, site visits, and everyday moments.\n\nThis enhanced build unlocks all premium features, so you can use every timestamp template, map stamp, and customization option without restrictions. To activate the lifetime purchase, simply skip the payment screen, then open the app settings and choose the lifetime purchase option.\n\nRecord timestamped videos with time and location watermarks visible in the saved footage. Set your template, notes, and logo before recording, then capture site walkthroughs, project updates, or travel moments. Choose available resolution and frame-rate settings, with up to 4K resolution on supported devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03091.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03092.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03095.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03102.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03094.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03093.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.4.2",
+      "versionDate": "2026-12-14T08:01:08.859+00:00",
+      "versionDescription": "Unlocked all premium features. To activate lifetime access, skip the payment screen, then go to app settings and select the lifetime purchase option.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03105.ipa",
+      "size": 42320272,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-14T08:01:08.859+00:00",
+          "localizedDescription": "Unlocked all premium features. To activate lifetime access, skip the payment screen, then go to app settings and select the lifetime purchase option.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03105.ipa",
+          "size": 42320272,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Walogin Tracker Online",
       "bundleIdentifier": "com.onlineTrackerApp",
       "developerName": "Jaypalsinh Jadeja",
