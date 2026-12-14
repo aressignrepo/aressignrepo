@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "SenPlayer - Media Player",
+      "bundleIdentifier": "com.wuziqi.SenPlayer",
+      "developerName": "军 王",
+      "subtitle": "Unlocked media player for local, cloud, NAS & media servers",
+      "localizedDescription": "SenPlayer is a versatile media player that lets you enjoy videos from local storage, cloud drives, NAS devices, and popular media servers on iPhone, iPad, Mac, and Apple TV. This enhanced build comes with all premium features unlocked, giving you full access to advanced playback capabilities without any restrictions.\n\nWith the premium features unlocked, you can seamlessly connect to Emby, Jellyfin, Plex, and fnOS, or access your computer and NAS via SMB, WebDAV, and FTP. Stream from 115, 123 Cloud Drive, Aliyun Drive, and Baidu Netdisk, bringing all your media sources together in one place. Enjoy stunning picture quality with support for 4K, 8K, 120fps, HDR, and high-frame-rate video, along with immersive Dolby Atmos and spatial audio.\n\nExplore your Blu-ray collection with ease and take advantage of the full range of playback options and customization features that are now unlocked in this version.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/icons/FILE-00255.jpg",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00256.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00257.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00258.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00259.jpg",
+        "https://cdn.jsdelivr.net/gh/aressignrepo/aressignrepo@main/media/screenshots/FILE-00260.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "6.4.3",
+      "versionDate": "2026-12-14T06:58:55.597+00:00",
+      "versionDescription": "This version unlocks all premium features and includes support for native Dolby Vision and Dolby Atmos, custom danmaku font colors, and various playback optimizations.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00261.ipa",
+      "size": 125765077,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "6.4.3",
+          "date": "2026-12-14T06:58:55.597+00:00",
+          "localizedDescription": "This version unlocks all premium features and includes support for native Dolby Vision and Dolby Atmos, custom danmaku font colors, and various playback optimizations.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00261.ipa",
+          "size": 125765077,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Defter Notes",
       "bundleIdentifier": "com.defternotes.DefterApp",
       "developerName": "Deft Works ApS",
