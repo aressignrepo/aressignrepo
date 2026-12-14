@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sling Kong",
+      "bundleIdentifier": "com.protostar.sling",
+      "developerName": "Protostar",
+      "subtitle": "Unlimited coins and all characters unlocked in this modded version",
+      "localizedDescription": "Sling Kong is a fun and addictive arcade game where you sling, bounce, and swing your Kong character upward, avoiding traps and obstacles. This enhanced version comes with unlimited coins and all characters, skins, and hats unlocked, giving you instant access to the full roster of over 100 crazy characters.\n\nWith unlimited coins, you can freely purchase upgrades and customize your Kong without any grinding. All characters, skins, and hats are unlocked from the start, so you can dive right into the action with your favorite look. Note: You must unlock the basic items first, otherwise the game will not unlock them for you.\n\nChallenge your friends, climb the leaderboards, and enjoy the game with no limitations. Whether you're a new player or a veteran, this modded version lets you experience everything Sling Kong has to offer right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07199.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07200.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07204.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07203.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07202.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07201.jpg"
+      ],
+      "category": "Games",
+      "version": "5.0.3",
+      "versionDate": "2026-12-14T09:16:45.902+00:00",
+      "versionDescription": "Version 5.0.3 includes unlimited coins and all characters, skins, and hats unlocked. Remember to unlock basic items first for the mod to work properly.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07206.ipa",
+      "size": 142739886,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.0.3",
+          "date": "2026-12-14T09:16:45.902+00:00",
+          "localizedDescription": "Version 5.0.3 includes unlimited coins and all characters, skins, and hats unlocked. Remember to unlock basic items first for the mod to work properly.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07206.ipa",
+          "size": 142739886,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Defend the Kingdom from Bed",
       "bundleIdentifier": "com.njgames.kingdom",
       "developerName": "SeungPyo Ko",
@@ -31665,37 +31697,6 @@
           "localizedDescription": "Unlocked premium features. If features do not activate, close the app from the background and reopen it.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00144.ipa",
           "size": 122662208,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Stay for Safari",
-      "bundleIdentifier": "com.dajiu.stay.pro",
-      "developerName": "寅 沈",
-      "subtitle": "Unlocked Pro features for enhanced Safari browsing",
-      "localizedDescription": "Stay for Safari is a powerful extension that enhances your Safari browsing experience with userscripts, cross-device bookmark sync, and advanced download capabilities. This build unlocks all Pro features, giving you full access to premium tools without restrictions.\n\nWith the Pro features unlocked, you can install and write userscripts to add automatic pagination, immersive translation, redirect blocking, and aggregated search to Safari. Enjoy enhanced bookmark syncing across devices and improved file download options, making your browsing more efficient and flexible.\n\nThis version includes all the latest improvements and bug fixes, ensuring a smooth and powerful browsing experience on your iPhone or iPad.",
-      "iconURL": "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/icons/FILE-00132.jpg",
-      "screenshotURLs": [
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00133.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00134.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00135.png",
-        "https://raw.githubusercontent.com/aressignrepo/aressignrepo/main/media/screenshots/FILE-00136.png"
-      ],
-      "category": "Utilities",
-      "version": "2.9.28",
-      "versionDate": "2026-12-14T06:45:45.283+00:00",
-      "versionDescription": "Unlocked Pro features for full access to all premium tools. Includes latest improvements and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00137.ipa",
-      "size": 36226519,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.9.28",
-          "date": "2026-12-14T06:45:45.283+00:00",
-          "localizedDescription": "Unlocked Pro features for full access to all premium tools. Includes latest improvements and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00137.ipa",
-          "size": 36226519,
           "minOSVersion": "15.0"
         }
       ]
