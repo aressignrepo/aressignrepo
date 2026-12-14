@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "HibiDo Pro: Todo Calendar Note",
+      "bundleIdentifier": "com.eightythreetech.note2dopro",
+      "developerName": "Sixbytes PLT",
+      "subtitle": "Unlocked Pro features for tasks, calendar, and notes",
+      "localizedDescription": "HibiDo Pro is a powerful to-do, task management, calendar, and note organizer app with seamless cloud synchronization across all your devices. This enhanced build unlocks all Pro features, giving you full access to premium capabilities without restrictions.\n\nWith the Pro features unlocked, you can capture and organize tasks instantly, set reminders and due dates, manage calendar events, take notes, create to-do lists, share shopping lists, and collaborate with your team more efficiently. Everything syncs across multiple platforms so you never miss a schedule.\n\nThis version includes all premium functionalities, allowing you to get things done, keep life on track, and save effort for what really matters.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02456.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02457.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02459.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02460.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02455.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02458.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.11.52",
+      "versionDate": "2026-12-14T07:56:35.027+00:00",
+      "versionDescription": "Unlocked all Pro features for full access to premium task, calendar, and note capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02461.ipa",
+      "size": 31098563,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.11.52",
+          "date": "2026-12-14T07:56:35.027+00:00",
+          "localizedDescription": "Unlocked all Pro features for full access to premium task, calendar, and note capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02461.ipa",
+          "size": 31098563,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "RainViewer: Live Weather Radar",
       "bundleIdentifier": "com.lucky-apps.RainViewer",
       "developerName": "MeteoLab Inc.",
