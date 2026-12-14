@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Arrows & Cats: Rescue Puzzle",
+      "bundleIdentifier": "com.Nanali.ArrowsAndCats",
+      "developerName": "Nanali Inc.",
+      "subtitle": "Relaxing arrow puzzles with debug menu and no ads",
+      "localizedDescription": "Arrows & Cats: Rescue Puzzle is a cozy puzzle game where you untangle arrows to free trapped kittens and grow your own cat village. This enhanced build adds a debug menu that gives you access to debugging and cheat tools, and it removes all advertisements so you can play without interruption.\n\nSolve satisfying arrow puzzles at your own pace with no timers or pressure. Rescue cats of every personality, collect them, name them, and watch your sleepy little town fill up with purring feline friends. The debug menu lets you explore and adjust the game freely, while the ad-free experience keeps every session smooth and uninterrupted.\n\nWhether you are here for the relaxing puzzles or to build the ultimate cat sanctuary, this version gives you extra tools and a cleaner, distraction-free way to enjoy the game.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08019.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08017.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08016.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08020.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08018.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08015.jpg"
+      ],
+      "category": "Games",
+      "version": "1.7.2",
+      "versionDate": "2026-12-14T09:33:41.69+00:00",
+      "versionDescription": "Version 1.7.2 includes the debug menu for debugging and cheat tools, and removes all advertisements for uninterrupted play.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08021.ipa",
+      "size": 173660932,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.7.2",
+          "date": "2026-12-14T09:33:41.69+00:00",
+          "localizedDescription": "Version 1.7.2 includes the debug menu for debugging and cheat tools, and removes all advertisements for uninterrupted play.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08021.ipa",
+          "size": 173660932,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Sunday City: Life Simulator",
       "bundleIdentifier": "adventure.party.real.life",
       "developerName": "Kefir",
@@ -31703,37 +31735,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01060.ipa",
           "size": 53640728,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Leap Second - Everyday Videos",
-      "bundleIdentifier": "re.andersen.leapsecond",
-      "developerName": "Contarini Ventures, LLC",
-      "subtitle": "Unlocked premium video journal features for daily memories",
-      "localizedDescription": "Leap Second is a comprehensive video journal app that lets you capture, trim, and stitch one-second daily videos into a beautiful highlight reel of your life. This enhanced build unlocks premium features so you can enjoy the full experience without restrictions.\n\nWith all premium features unlocked, you can seamlessly organize your daily clips in the calendar view, mix video, photo, and Live Photo in both landscape and portrait, collaborate with friends and family via private links, and securely back up your journal with cloud storage. Relive your favorite memories and easily share your life's story.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01028.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01029.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01031.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01030.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01027.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.11.7",
-      "versionDate": "2026-12-14T07:44:06.672+00:00",
-      "versionDescription": "Premium features unlocked in this version. Small fixes and improvements included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01032.ipa",
-      "size": 59839697,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "3.11.7",
-          "date": "2026-12-14T07:44:06.672+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Small fixes and improvements included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01032.ipa",
-          "size": 59839697,
-          "minOSVersion": "16.0"
         }
       ]
     }
