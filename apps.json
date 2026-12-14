@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "mydots: Idea Journal & Notes",
+      "bundleIdentifier": "tech.gentleflow.mydots",
+      "developerName": "Liang Lu",
+      "subtitle": "Unlocked premium features for idea journaling and notes",
+      "localizedDescription": "mydots is a fast idea journal and notes app designed to capture thoughts instantly and bring them back when they matter. This enhanced build unlocks premium features so you can write, save, and organize quotes and ideas without limitations.\n\nWith the premium features unlocked, you can fully use the app's capture tools, including instant note creation, auto-paste, voice dictation, and sharing from other apps. Organize your thoughts with nested tags and revisit past notes with the Former Me feature.\n\nEnjoy an ad-free, unrestricted experience for writing quotes, saving ideas, and connecting your thoughts over time.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00874.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00878.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00879.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00875.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00877.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00876.jpg"
+      ],
+      "category": "Productivity",
+      "version": "2.2.0",
+      "versionDate": "2026-12-14T07:42:09.452+00:00",
+      "versionDescription": "Premium features unlocked for full access to idea journaling and note organization.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00886.ipa",
+      "size": 18125963,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-14T07:42:09.452+00:00",
+          "localizedDescription": "Premium features unlocked for full access to idea journaling and note organization.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00886.ipa",
+          "size": 18125963,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Stars & Seasons Guide",
+      "bundleIdentifier": "com.fosol.nujoom",
+      "developerName": "Yousef M Alhussaini",
+      "subtitle": "Unlocked Arabic star & season calendar with all premium features",
+      "localizedDescription": "Stars & Seasons Guide is an Arabic astronomical calendar that follows the traditional Anwa system known across the Arabian Peninsula, covering twenty-eight lunar mansions, thirteen seasons, and four seasons in one app. This enhanced build unlocks all premium features so you can explore the complete guide without restrictions.\n\nThe app calculates dates locally on your device based on the heliacal rising of each mansion's star, anchored to the rising of Al-Tarf at the start of the Suhaili year, then divides the tropical year into twenty-eight parts. It recalculates automatically each new year without updates or internet connection. For each mansion, you can view its position among the stars of its constellation, drawn from a bright star catalog, with the mansion's star highlighted, along with its dawn visibility and rising direction. Seasonal expectations include weather, winds, rainfall, and traditional Arab sayings, plus day and night lengths and temperature averages specific to your location. The app also provides notifications when a new season or mansion begins.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00889.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00893.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00894.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00891.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00890.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00892.jpg"
+      ],
+      "category": "Education",
+      "version": "1.0",
+      "versionDate": "2026-12-14T07:42:08.927+00:00",
+      "versionDescription": "Unlocked all premium features for the complete Stars & Seasons Guide experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00896.ipa",
+      "size": 3050955,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-14T07:42:08.927+00:00",
+          "localizedDescription": "Unlocked all premium features for the complete Stars & Seasons Guide experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00896.ipa",
+          "size": 3050955,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "AI Music & Song Generator *",
       "bundleIdentifier": "com.funkymonkeyapps.AIMusic",
       "developerName": "Bon App & T",
