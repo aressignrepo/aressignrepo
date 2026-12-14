@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Reverso Context Translator",
+      "bundleIdentifier": "com.softissimo.ReversoContext",
+      "developerName": "Theo Hoffenberg",
+      "subtitle": "Premium unlocked translator with offline dictionaries",
+      "localizedDescription": "Reverso Context Translator helps you translate and learn millions of words and expressions, so you can express yourself like a native speaker. This enhanced build unlocks premium features, giving you full access to advanced translation tools, offline dictionaries, and an ad-free experience without any subscription.\n\nWith the premium features unlocked, you can enjoy unlimited translations, access to all language pairs, and enhanced learning tools. The app provides instant translations of selected text while reading in your browser or any other app, and it uses real-life examples from official documents, movie subtitles, and product descriptions to ensure accurate and natural results.\n\nWhether you are a student, teacher, or business professional, this version removes all limitations, allowing you to master a foreign language with confidence. No ads, no interruptions, just seamless translation and learning.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01353.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01354.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01351.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01349.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01352.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01350.jpg"
+      ],
+      "category": "Education",
+      "version": "18.4",
+      "versionDate": "2026-12-14T07:46:49.537+00:00",
+      "versionDescription": "Premium features unlocked in this version. Enjoy ad-free translation and full access to all dictionaries and language tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01355.ipa",
+      "size": 165268875,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "18.4",
+          "date": "2026-12-14T07:46:49.537+00:00",
+          "localizedDescription": "Premium features unlocked in this version. Enjoy ad-free translation and full access to all dictionaries and language tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01355.ipa",
+          "size": 165268875,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Piano",
       "bundleIdentifier": "com.impalastudios.pianofree",
       "developerName": "Impala Studios",
