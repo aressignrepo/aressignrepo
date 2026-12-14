@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Fieldrunners 2",
+      "bundleIdentifier": "fieldrunners2.iphone",
+      "developerName": "Subatomic Studios, LLC",
+      "subtitle": "Tower defense with God Mode, One Hit Kill, Infinite Money & Coins",
+      "localizedDescription": "Fieldrunners 2 is the acclaimed tower defense game where you build winding paths of devastating weapons to stop the fieldrunner invasion across grassy fields, deserts, cities, and a volcano lair. This enhanced build adds powerful hack features that let you dominate every level with ease.\n\nGod Mode makes your defenses invincible, while One Hit Kill lets any tower destroy enemies instantly. Infinite Money and Infinite Coins remove all resource limits, so you can build and upgrade without restriction. A Game Speed option lets you control the pace of battle, perfect for speeding through waves or slowing down intense moments.\n\nWith over 20 levels, puzzle and sudden death modes, and a full arsenal of weapons, this tweaked version gives you the freedom to experiment with strategies and enjoy the game without grinding.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09146.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09148.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09147.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09144.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09143.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09145.jpg"
+      ],
+      "category": "Games",
+      "version": "1.9.180456",
+      "versionDate": "2026-12-14T23:54:17.193+00:00",
+      "versionDescription": "Enhanced build with God Mode, One Hit Kill, Infinite Money, Infinite Coins, and Game Speed control.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09149.ipa",
+      "size": 143964167,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.9.180456",
+          "date": "2026-12-14T23:54:17.193+00:00",
+          "localizedDescription": "Enhanced build with God Mode, One Hit Kill, Infinite Money, Infinite Coins, and Game Speed control.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09149.ipa",
+          "size": 143964167,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Stick War: Saga",
       "bundleIdentifier": "com.maxgames.stickwar3",
       "developerName": "Max Games Studios",
@@ -31204,38 +31236,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02648.ipa",
           "size": 36859967,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "OffScreen: Screen Time Control",
-      "bundleIdentifier": "tech.miidii.off-screen",
-      "developerName": "MD Studio",
-      "subtitle": "Unlocked premium features for screen time control and focus",
-      "localizedDescription": "OffScreen helps you track phone usage and stay focused. This enhanced build unlocks premium features so you can access all screen time control tools without restrictions.\n\nTrack screen time with detailed insights including pickups, average usage, walking usage, stationary life, first and last pickup, best break, and sleep time. Set screen time goals and get daily insights. Read sleep data from the Health app and show data on your favorite watch face.\n\nUse OFF Time to disable social apps and enjoy distraction-free periods. Focus Mode supports Pomodoro, countdown, and time accumulation with lock screen and flip screen focus, live activity, StandBy, app whitelist, session tagging, and pause anytime.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02585.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02581.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02584.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02586.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02582.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02583.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.22.7",
-      "versionDate": "2026-12-14T07:57:34.266+00:00",
-      "versionDescription": "Unlocked premium features for full screen time control and focus capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02587.ipa",
-      "size": 40211571,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "3.22.7",
-          "date": "2026-12-14T07:57:34.266+00:00",
-          "localizedDescription": "Unlocked premium features for full screen time control and focus capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02587.ipa",
-          "size": 40211571,
-          "minOSVersion": "17.0"
         }
       ]
     }
