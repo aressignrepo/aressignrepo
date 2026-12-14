@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "QIMA - Trading Signals",
+      "bundleIdentifier": "com.qima.finance",
+      "developerName": "QIMA Techhub Limited",
+      "subtitle": "Premium unlocked: real-time stock, gold & index signals",
+      "localizedDescription": "QIMA is a comprehensive investment tool for tracking U.S. stocks, gold, and global indices with real-time buy and sell signals, instant alerts, and professional market insights. This enhanced build unlocks all premium features, giving you full access to the app's advanced trading tools without any purchase prompts.\n\nWith premium activated, you can receive real-time buy and sell signals and instant notifications to seize market opportunities as they arise. The app also provides investment strategies, advisory services, and daily market readings to help you make more professional and systematic decisions. All premium content is accessible immediately, and the purchase page is bypassed for a seamless experience.\n\nKey features include real-time tracking of stocks, gold, and major indices like the S&P 500 and Nasdaq, multi-dimensional strategy models that capture core buy and sell signals, and expert-curated strategy combinations that explain not just what to buy but why. Instant alerts ensure you never miss important market movements, while daily insights and advisory content help you build a more disciplined trading approach.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08278.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08281.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08279.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08276.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08280.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08277.jpg"
+      ],
+      "category": "Finance",
+      "version": "1.7.71",
+      "versionDate": "2026-12-14T17:16:20.117+00:00",
+      "versionDescription": "Version 1.7.71 includes premium feature activation and purchase page bypass. Improved in-app chat experience and fixed known issues for better stability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08282.ipa",
+      "size": 62990262,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.7.71",
+          "date": "2026-12-14T17:16:20.117+00:00",
+          "localizedDescription": "Version 1.7.71 includes premium feature activation and purchase page bypass. Improved in-app chat experience and fixed known issues for better stability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08282.ipa",
+          "size": 62990262,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Moovit Bus & Transit Tracker 3BodSy",
       "bundleIdentifier": "com.tranzmate.tranzmate1",
       "developerName": "Moovit App Global LTD",
@@ -31707,38 +31739,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01388.ipa",
           "size": 74147306,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "PictureThis - Plant Identifier",
-      "bundleIdentifier": "cn.danatech.xingseus",
-      "developerName": "Glority Global Group Ltd.",
-      "subtitle": "Unlock premium plant ID, diagnosis & care features",
-      "localizedDescription": "PictureThis identifies millions of plants daily with over 98% accuracy, making plant care simple and accessible. This enhanced build unlocks premium features so you can enjoy the full plant identification and care experience without restrictions.\n\nTake a photo of any plant to instantly get its name and detailed information from a database of over 400,000 species. Diagnose sick plants with a photo and receive treatment advice, like having a plant doctor on call. Access advanced care guides, watering reminders, and expert tips to keep your plants thriving.\n\nAll premium capabilities are unlocked in this version, giving you complete access to accurate identification, disease diagnosis, and personalized plant care tools.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01274.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01278.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01279.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01275.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01276.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01277.jpg"
-      ],
-      "category": "Education",
-      "version": "5.79.0",
-      "versionDate": "2026-12-14T07:46:12.596+00:00",
-      "versionDescription": "Premium features unlocked. Enjoy full access to plant identification, disease diagnosis, and care tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01280.ipa",
-      "size": 123883917,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "5.79.0",
-          "date": "2026-12-14T07:46:12.596+00:00",
-          "localizedDescription": "Premium features unlocked. Enjoy full access to plant identification, disease diagnosis, and care tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01280.ipa",
-          "size": 123883917,
-          "minOSVersion": "18.0"
         }
       ]
     }
