@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Fruit Ninja®",
+      "bundleIdentifier": "com.halfbrick.FruitNinjaLite",
+      "developerName": "Halfbrick Studios",
+      "subtitle": "No bombs, frozen star fruit, infinite boosters & more",
+      "localizedDescription": "Fruit Ninja is the classic fruit-slicing arcade game where you swipe to slice fruit and avoid bombs. This enhanced build removes the bombs entirely, freezes star fruit in place, and gives you unlimited boosters so you can focus on pure slicing fun.\n\nEnjoy additional tweaks like Freeze Madness and extended score multiplier time in Arcade mode. Whether you're chasing high scores in Classic, Arcade, or Zen mode, these modifications make every session more relaxed and rewarding.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06869.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06866.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06870.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06871.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06868.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06867.jpg"
+      ],
+      "category": "Games",
+      "version": "3.98.6",
+      "versionDate": "2026-12-14T09:11:49.804+00:00",
+      "versionDescription": "Enhanced version 3.98.6 includes bomb removal, frozen star fruit, unlimited boosters, and Freeze Madness with extended Arcade multipliers.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06872.ipa",
+      "size": 305057591,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "3.98.6",
+          "date": "2026-12-14T09:11:49.804+00:00",
+          "localizedDescription": "Enhanced version 3.98.6 includes bomb removal, frozen star fruit, unlimited boosters, and Freeze Madness with extended Arcade multipliers.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06872.ipa",
+          "size": 305057591,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Cookie Clickers 2",
       "bundleIdentifier": "it.redbitgames.cookieclickers2",
       "developerName": "Tiny Games",
