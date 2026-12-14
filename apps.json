@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Chessdoku: Logic Puzzle",
+      "bundleIdentifier": "com.octofun.chessudoku",
+      "developerName": "Octofun Games",
+      "subtitle": "Chess meets Sudoku with a built-in developer menu",
+      "localizedDescription": "Chessdoku is a logic puzzle that blends chess with Sudoku: every colored region needs exactly one piece, and no piece may attack another. This enhanced build adds a dedicated Developer Menu that gathers all developer options in one place, giving you quick access to the extra tools and settings included in this version.\n\nStart with rooks and work your way up as knights, bishops, queens, and kings join the board, each changing how you read the grid. The game teaches you how every piece moves, so newcomers can learn as they play. Later boards introduce obstacles that shift the rules and keep each puzzle fresh.\n\nThe Developer Menu puts all developer options together in a single spot, making it easy to explore the additional controls bundled into this build while you enjoy the core puzzle experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06153.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06154.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06155.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06158.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06157.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06156.jpg"
+      ],
+      "category": "Games",
+      "version": "3.2.0",
+      "versionDate": "2026-12-14T08:58:37.388+00:00",
+      "versionDescription": "Version 3.2.0 includes the Chessdoku logic puzzle experience with a Developer Menu that collects all developer options in one place.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06159.ipa",
+      "size": 172518871,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.2.0",
+          "date": "2026-12-14T08:58:37.388+00:00",
+          "localizedDescription": "Version 3.2.0 includes the Chessdoku logic puzzle experience with a Developer Menu that collects all developer options in one place.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06159.ipa",
+          "size": 172518871,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Boxing Manager",
       "bundleIdentifier": "com.worldtitleboxingmanager.boxingmanager",
       "developerName": "Sport and Financial Limited",
