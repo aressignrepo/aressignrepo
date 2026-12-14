@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Rush Knights: Idle RPG",
+      "bundleIdentifier": "com.gaimstudio.knightage",
+      "developerName": "Springcomes Co., Ltd.",
+      "subtitle": "Idle RPG with damage multiplier, god mode & gem boost",
+      "localizedDescription": "Rush Knights: Idle RPG is an idle role-playing game where you gather knights, forge powerful swords, and battle to seal the Demon King and restore peace to the World Tree. This enhanced build includes three powerful modifications that make your journey even more rewarding: a damage multiplier, permanent invincibility, and a gem multiplier.\n\nWith the damage multiplier, your knights deal increased damage, allowing you to crush enemies and progress faster. The never-die feature keeps your knights alive at all times, so you can push through tough stages without fear of defeat. The gem multiplier boosts your gem earnings, giving you more resources to upgrade and summon new knights. Enjoy the original idle gameplay with these added advantages.\n\nExperience the unique dot graphics, diverse content like trials and masteries, and the satisfying loop of producing and merging swords. Whether you're actively playing or idle, these tweaks ensure your knights grow stronger effortlessly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07844.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07843.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07845.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07842.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07841.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07848.jpg"
+      ],
+      "category": "Games",
+      "version": "1.3.146",
+      "versionDate": "2026-12-14T09:30:26.938+00:00",
+      "versionDescription": "Version 1.3.146 includes the damage multiplier, never-die mode, and gem multiplier for enhanced gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07852.ipa",
+      "size": 133336093,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.3.146",
+          "date": "2026-12-14T09:30:26.938+00:00",
+          "localizedDescription": "Version 1.3.146 includes the damage multiplier, never-die mode, and gem multiplier for enhanced gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07852.ipa",
+          "size": 133336093,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Idle Slayer: Addictive Clicker",
       "bundleIdentifier": "com.PabloLeban.IdleSlayer",
       "developerName": "Pablo Leban",
@@ -31700,38 +31732,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00922.ipa",
           "size": 68151901,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Text To Handwriting",
-      "bundleIdentifier": "com.textreverse.texttohandwritng",
-      "developerName": "Clixade Ltd",
-      "subtitle": "Convert text to realistic handwriting with unlocked features",
-      "localizedDescription": "Text to Handwriting Converter is a powerful handwriting generator that turns typed text into realistic handwritten documents. This enhanced build unlocks all premium features, giving you full access to every handwriting style, page background, and customization option without restrictions.\n\nYou can type or upload TXT, Word, and PDF files, then instantly convert them into natural handwriting. Choose from multiple fonts, adjust size, spacing, color, and page layout to match your personal style. The app also includes advanced OCR to scan handwritten notes and convert them into editable digital text.\n\nWith all features unlocked, you can download your handwritten documents in high quality, use the complete library of paper styles and page designs, and enjoy a smoother, faster conversion experience with no limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00887.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00882.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00888.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00885.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00883.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00884.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.1.5",
-      "versionDate": "2026-12-14T07:42:28.629+00:00",
-      "versionDescription": "Unlocked all premium features for unlimited access to handwriting styles, page backgrounds, and OCR tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00895.ipa",
-      "size": 38806915,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "1.1.5",
-          "date": "2026-12-14T07:42:28.629+00:00",
-          "localizedDescription": "Unlocked all premium features for unlimited access to handwriting styles, page backgrounds, and OCR tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-00895.ipa",
-          "size": 38806915,
-          "minOSVersion": "15.6"
         }
       ]
     }
