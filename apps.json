@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "LEMO FM - White Noise & Music",
+      "bundleIdentifier": "com.LEMO.LemoFM",
+      "developerName": "FocusPomo Apps",
+      "subtitle": "Unlocked white noise & music app for sleep, focus, and calm",
+      "localizedDescription": "LEMO FM is a minimalist white noise and music player inspired by classic physical radios. This enhanced build unlocks all premium features, giving you full access to high-definition ambient sounds, Apple Music integration, custom sound mixing, and more without any restrictions.\n\nEnjoy a serene listening experience with tactile mechanical switches, a gentle breathing glow, and HD ambient sounds like rain, forest, campfire, airplane, night, ocean, and stream. Bind your favorite Apple Music songs, playlists, albums, or stations to any radio button, and layer multiple ambient sounds or blend your playlist with rain or campfire for a personalized soundscape.\n\nAdditional unlocked features include home screen widgets for one-tap sound playback, a tactile timer drawer for up to 60 minutes of bedtime shutoff or focused work blocks, and focus app blocking to shield distracting apps. All premium capabilities are fully available in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01047.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01049.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01048.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01050.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01052.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01051.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.7.1",
+      "versionDate": "2026-12-14T07:44:28.316+00:00",
+      "versionDescription": "Unlocked all premium features for full access to ambient sounds, Apple Music integration, custom mixing, widgets, timer, and focus blocking.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01059.ipa",
+      "size": 100303177,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.7.1",
+          "date": "2026-12-14T07:44:28.316+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to ambient sounds, Apple Music integration, custom mixing, widgets, timer, and focus blocking.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01059.ipa",
+          "size": 100303177,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Sticker.ly - WASticker",
+      "bundleIdentifier": "com.snowcorp.stickerly",
+      "developerName": "NAVER Z Corporation",
+      "subtitle": "Unlocked premium sticker features for WhatsApp",
+      "localizedDescription": "Sticker.ly is a popular app for discovering and creating WhatsApp stickers. This enhanced build unlocks premium features, giving you full access to all sticker packs and creation tools without restrictions. Explore billions of funny animated stickers, follow your favorite creators, and create your own custom stickers from photos or videos with Auto Cut technology. Export your creations directly to WhatsApp and Telegram with ease. This version removes limitations, allowing you to enjoy all premium content and features for free.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01089.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01090.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01092.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01093.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01094.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01091.jpg"
+      ],
+      "category": "Social",
+      "version": "3.43.0",
+      "versionDate": "2026-12-14T07:44:28.305+00:00",
+      "versionDescription": "Premium features unlocked in this version. Enjoy full access to all sticker packs and creation tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01101.ipa",
+      "size": 155552095,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "3.43.0",
+          "date": "2026-12-14T07:44:28.305+00:00",
+          "localizedDescription": "Premium features unlocked in this version. Enjoy full access to all sticker packs and creation tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01101.ipa",
+          "size": 155552095,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Printer app ®",
       "bundleIdentifier": "com.smmservice.printer",
       "developerName": "SMM service, s.r.o.",
