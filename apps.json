@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Drama Live",
+      "bundleIdentifier": "com.soccer.dramalive",
+      "developerName": "Drama Live",
+      "subtitle": "Premium unlocked streaming for matches, channels & series",
+      "localizedDescription": "Drama Live is an entertainment app for following live match results, watching select TV channels, and streaming movies and series. This enhanced build unlocks the premium features so you can access the full experience without restrictions.\n\nThe unlocked version is designed to work on iOS 17.0 and later, giving you open access to match scores, channel streams, and on-demand entertainment in one place. No subscription or in-app purchase is required to use the premium features included in this build.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09021.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09018.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09019.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09020.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09023.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09022.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.3",
+      "versionDate": "2026-12-14T22:08:32.139+00:00",
+      "versionDescription": "Version 1.3 unlocks the premium features and adds support for following match results and select channels on iOS 17.0 and above.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09024.ipa",
+      "size": 7360464,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.3",
+          "date": "2026-12-14T22:08:32.139+00:00",
+          "localizedDescription": "Version 1.3 unlocks the premium features and adds support for following match results and select channels on iOS 17.0 and above.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09024.ipa",
+          "size": 7360464,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Nuvio Streaming",
       "bundleIdentifier": "com.nuvio.app",
       "developerName": "Nuvio",
@@ -31345,38 +31377,6 @@
           "localizedDescription": "All premium features unlocked. Sign in with any account to access the full feature set.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02130.ipa",
           "size": 327421894,
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Carly — OBD2 car scanner",
-      "bundleIdentifier": "com.iViNi.BMWhatLite2",
-      "developerName": "Carly Solutions GmbH Co KG",
-      "subtitle": "Unlocked OBD2 diagnostics, live data & repair guides",
-      "localizedDescription": "Carly is the most versatile OBD2 solution, offering diagnostics, engine live data, and guides for car repair and maintenance. This enhanced build unlocks premium features, giving you full access to advanced diagnostics, coding, and maintenance tools without subscription restrictions.\n\nWith all premium features unlocked, you can perform in-depth vehicle diagnostics, view real-time engine data, run emission checks, and access detailed repair and maintenance guides. The app supports Audi, BMW, Ford, Lexus, Mercedes, Mini, Opel, Porsche, Renault, Seat, Skoda, Toyota, VW, and almost all other car brands with an OBD2 port.\n\nTake control of your car's health with comprehensive OBD2 scanning, live data monitoring, and step-by-step repair instructions—all unlocked in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02008.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02009.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02011.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02010.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02007.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02012.jpg"
-      ],
-      "category": "Productivity",
-      "version": "41.26.120118",
-      "versionDate": "2026-12-14T07:55:40.878+00:00",
-      "versionDescription": "Unlocked premium features and removed subscription restrictions. Includes improved diagnostics for VW, Audi, Seat and Skoda models between 2015 and 2022.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02013.ipa",
-      "size": 369317368,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "41.26.120118",
-          "date": "2026-12-14T07:55:40.878+00:00",
-          "localizedDescription": "Unlocked premium features and removed subscription restrictions. Includes improved diagnostics for VW, Audi, Seat and Skoda models between 2015 and 2022.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02013.ipa",
-          "size": 369317368,
           "minOSVersion": "16.0"
         }
       ]
