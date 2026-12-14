@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Planes Live - Flight Tracker",
+      "bundleIdentifier": "com.apalonapps.planesfree",
+      "developerName": "Mosaic S.r.l.",
+      "subtitle": "Flight tracker with premium features unlocked",
+      "localizedDescription": "Planes Live Free is a simple yet powerful flight tracking tool that lets you watch planes online all over the world and get up-to-date information on flights instantly. This enhanced build unlocks premium features so you can track flights of family members or loved ones as if you were traveling with them and find the best time to pick them up at the airport.\n\nWith the premium features unlocked, you get full access to detailed flight information, aircraft data, and advanced tracking capabilities without any restrictions. Whether you are a professional pilot or an aviation enthusiast, you'll appreciate the clean, informative interface combined with powerful functionality.\n\nTrack planes and biplanes online worldwide, receive handy alerts about flight schedule changes, canceled flights, new departure and arrival times, and search for particular flights, airports, and locations with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02512.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02511.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02514.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02515.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02516.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02513.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.10.60",
+      "versionDate": "2026-12-14T07:57:14.271+00:00",
+      "versionDescription": "Premium features unlocked in this version.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02517.ipa",
+      "size": 117987195,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.10.60",
+          "date": "2026-12-14T07:57:14.271+00:00",
+          "localizedDescription": "Premium features unlocked in this version.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02517.ipa",
+          "size": 117987195,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Windy.app — Wind, Tides, Radar",
+      "bundleIdentifier": "co.windyapp.Windy",
+      "developerName": "Windy Weather World Inc",
+      "subtitle": "Unlocked weather features for wind, tides, and radar",
+      "localizedDescription": "Windy.app is a comprehensive weather forecast app designed for surfers, kitesurfers, windsurfers, sailors, fishermen, and other wind sports enthusiasts. This enhanced build unlocks premium features, giving you full access to advanced weather monitoring tools without restrictions.\n\nWith all premium features unlocked, you can enjoy detailed wind reports, accurate wind compass, wind meter, wind gusts, and wind directions. Set up wind alerts to receive push notifications for storms and tornado warnings. Access weather history from 2012 to 2024 to plan your trips, and view local forecasts from NOAA with temperature, humidity, wind speed, and precipitation data.\n\nAdditionally, this version includes tide charts on the map and bite forecasts by fish species on the spot page, making it an essential tool for outdoor and marine activities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02369.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02370.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02367.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02368.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02371.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02372.jpg"
+      ],
+      "category": "Utilities",
+      "version": "15.9.2",
+      "versionDate": "2026-12-14T07:57:11.889+00:00",
+      "versionDescription": "Unlocked premium features for full weather monitoring. Includes tide charts on the map and bite forecasts by fish species.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02373.ipa",
+      "size": 236227396,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "15.9.2",
+          "date": "2026-12-14T07:57:11.889+00:00",
+          "localizedDescription": "Unlocked premium features for full weather monitoring. Includes tide charts on the map and bite forecasts by fish species.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02373.ipa",
+          "size": 236227396,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Magic Tiles 3: Piano Game",
       "bundleIdentifier": "com.amanotes.magictiles",
       "developerName": "Amanotes Pte. Ltd.",
