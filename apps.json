@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sled Surfers",
+      "bundleIdentifier": "com.sled.surfers.game",
+      "developerName": "Crazy Labs",
+      "subtitle": "Unlimited coins, all shapes unlocked & free upgrades",
+      "localizedDescription": "Sled Surfers is a fast-paced winter sledding game where you race down snowy slopes, dodge obstacles, perform flips, and unlock new sleds and characters. This enhanced build gives you a major head start with premium perks unlocked, so you can focus on speed and style instead of grinding.\n\nWith the included modifications, you can set the highest level for all items and receive a 999K value item when spending (for premium subscribers), unlock all shapes (for premium subscribers), and enjoy free upgrades. These tweaks let you customize your sled and character right away and progress faster through the winter world.\n\nGlide through icy tracks, master challenging turns, and see how far you can slide in this fun downhill adventure. Collect coins, unlock new characters and sleds, and customize your ride as you progress. Whether you enjoy the thrill of fast downhill racing or the satisfying flow of sliding games, Sled Surfers brings a frosty twist to every run.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06319.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06315.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06313.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06314.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06318.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06320.jpg"
+      ],
+      "category": "Games",
+      "version": "1.15.1",
+      "versionDate": "2026-12-14T09:00:59.031+00:00",
+      "versionDescription": "This version includes premium perks: set the highest level for all items, receive a 999K value item when spending, unlock all shapes, and enjoy free upgrades.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06331.ipa",
+      "size": 170028268,
+      "minOSVersion": "15",
+      "versions": [
+        {
+          "version": "1.15.1",
+          "date": "2026-12-14T09:00:59.031+00:00",
+          "localizedDescription": "This version includes premium perks: set the highest level for all items, receive a 999K value item when spending, unlock all shapes, and enjoy free upgrades.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06331.ipa",
+          "size": 170028268,
+          "minOSVersion": "15"
+        }
+      ]
+    },
+    {
       "name": "Space Squad Survival",
       "bundleIdentifier": "com.rebeltwins.spacesquadsurvival",
       "developerName": "Cezary Rajkowski",
