@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "TideWild: Adventure RPG & PvP",
+      "bundleIdentifier": "com.ghostbytegames.tidewild",
+      "developerName": "roman zaikin",
+      "subtitle": "Modded RPG with attack, XP, and heal multipliers",
+      "localizedDescription": "TideWild is an action adventure RPG set on a wild fantasy island where you hatch and ride dragons, battle giant bosses, loot over 200 items, and fight real players in the PvP Arena. This enhanced build includes a mod menu that accelerates your progression and combat power.\n\nThe mod menu adds powerful multipliers and quality-of-life tweaks: a healing rate multiplier to recover health faster in combat, an attack multiplier for much higher damage per hit, increased attack speed for faster weapon use and spellcasting, removal of ability cooldowns so you can use skills instantly, and an XP multiplier to level up and gain power at an accelerated pace. These changes let you progress faster and dominate both the story chapters and PvP battles.\n\nExplore six chapters from sunny beaches to frozen snowfields and a dark dungeon, collect elemental dragons, and customize your hero with looted gear. Whether you play offline or compete online, this tweaked version gives you a significant edge.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06169.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06171.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06170.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06172.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06168.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06167.jpg"
+      ],
+      "category": "Games",
+      "version": "4.0.1",
+      "versionDate": "2026-12-14T09:03:34.11+00:00",
+      "versionDescription": "Version 4.0.1 includes the mod menu with healing, attack, attack speed, cooldown removal, and XP multipliers. Also includes the latest game updates and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06173.ipa",
+      "size": 888590056,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.0.1",
+          "date": "2026-12-14T09:03:34.11+00:00",
+          "localizedDescription": "Version 4.0.1 includes the mod menu with healing, attack, attack speed, cooldown removal, and XP multipliers. Also includes the latest game updates and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06173.ipa",
+          "size": 888590056,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Dark Knight kiugi : Idle",
       "bundleIdentifier": "com.retrocatcher.dk",
       "developerName": "MINHYE Kim",
