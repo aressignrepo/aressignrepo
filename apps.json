@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Turmoil+",
+      "bundleIdentifier": "com.gamious.turmoilplus",
+      "developerName": "Gamious B.V.",
+      "subtitle": "Oil rush tycoon sim with multiplayer and campaign",
+      "localizedDescription": "Turmoil+ is a charming, tongue-in-cheek simulation game inspired by the 19th-century oil rush in North America. Lease land at town auctions, search for oil, build rigs and pipe networks, and sell at the best times to maximize profits. As you earn, the town grows with you, and you can buy upgrades to handle rock, gas, and ice while competing to become mayor.\n\nThis build includes the full campaign where you build your rags-to-riches oil baron career and beat rivals, plus dozens of upgrades and tools to improve your mining operations. The multiplayer mode lets you compete against human opponents on a new, smaller map, adding fresh strategic depth to the classic formula.\n\nWhether you're optimizing your pipe layouts or outbidding competitors at auction, Turmoil+ delivers a complete tycoon experience with a humorous twist.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04720.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04721.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04722.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04719.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04724.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04723.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.8",
+      "versionDate": "2026-12-14T08:19:53.514+00:00",
+      "versionDescription": "This version includes the complete Turmoil+ experience with campaign and multiplayer modes, along with all upgrades and tools for your oil mining operations.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04725.ipa",
+      "size": 202801993,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-12-14T08:19:53.514+00:00",
+          "localizedDescription": "This version includes the complete Turmoil+ experience with campaign and multiplayer modes, along with all upgrades and tools for your oil mining operations.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04725.ipa",
+          "size": 202801993,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "FINAL FANTASY+",
       "bundleIdentifier": "com.square-enix.FFPRArcade",
       "developerName": "SQUARE ENIX",
