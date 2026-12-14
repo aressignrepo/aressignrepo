@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Al Ostora IPTV",
+      "bundleIdentifier": "com.ostora.pro",
+      "developerName": "Nezha Boullouz",
+      "subtitle": "Ad-free IPTV player for live channels and sports",
+      "localizedDescription": "Al Ostora IPTV is a popular live TV streaming app that lets you watch encrypted and sports channels from anywhere. This enhanced build removes all advertisements, giving you an uninterrupted viewing experience from the moment you open the app.\n\nEnjoy a modern, easy-to-use interface with support for adding and managing your own IPTV playlists. Search quickly for channels or matches, receive instant notifications for important events, and switch between dark and light modes. The app supports both Arabic and English, making it accessible to a wide audience.\n\nThis version is completely ad-free, so you can focus on the action without annoying interruptions. Whether you are a football fan or just love watching live TV, Al Ostora IPTV delivers a smooth and enjoyable streaming experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08699.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08696.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08700.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08698.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08695.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08697.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.4",
+      "versionDate": "2026-12-14T20:30:17.871+00:00",
+      "versionDescription": "This update removes all advertisements for an uninterrupted viewing experience and includes general bug fixes and interface improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08701.ipa",
+      "size": 5911871,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-14T20:30:17.871+00:00",
+          "localizedDescription": "This update removes all advertisements for an uninterrupted viewing experience and includes general bug fixes and interface improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08701.ipa",
+          "size": 5911871,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Anime Starz",
       "bundleIdentifier": "com.anime.starztrivia",
       "developerName": "Anime Starz",
@@ -31551,38 +31583,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01909.ipa",
           "size": 138854252,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Phocus: DSLR Portrait Camera",
-      "bundleIdentifier": "com.ahmetserdarkaradeniz.Phocus",
-      "developerName": "RAY INFORMATICS YAZILIM TEKNOLOJI MEDYA DANISMANLIK VE EGITIM TICARET LIMITED SIRKETI",
-      "subtitle": "Pro portrait camera with all premium features unlocked",
-      "localizedDescription": "Phocus is a professional portrait camera and depth editor for iPhone and iPad. This enhanced build unlocks all premium features, so you can access the complete set of lenses, depth tools, and manual controls without any in-app purchases. Simply open the app and start using the full feature set — no need to tap purchase.\n\nEnjoy eight distinct lens characters with live bokeh preview, real-time AI depth for accurate blur, and full manual control over ISO, shutter speed, white balance, and exposure. The depth editor lets you reshape focus and distance on any photo, even those taken without Portrait mode, giving you DSLR-like results with intuitive precision.\n\nAll premium capabilities are pre-activated in this version, providing a seamless professional photography experience without restrictions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01788.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01790.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01786.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01787.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01789.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01785.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.6.3",
-      "versionDate": "2026-12-14T07:51:32.605+00:00",
-      "versionDescription": "All premium features are pre-unlocked in this build. Enjoy the full Phocus experience without any in-app purchases.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01804.ipa",
-      "size": 248169067,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "3.6.3",
-          "date": "2026-12-14T07:51:32.605+00:00",
-          "localizedDescription": "All premium features are pre-unlocked in this build. Enjoy the full Phocus experience without any in-app purchases.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01804.ipa",
-          "size": 248169067,
-          "minOSVersion": "17.0"
         }
       ]
     }
