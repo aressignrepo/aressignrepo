@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Clean Cal - AI Calorie Tracker",
+      "bundleIdentifier": "com.vgfit.sevenminutes",
+      "developerName": "VGFIT LLC",
+      "subtitle": "AI calorie tracker with premium features unlocked",
+      "localizedDescription": "Clean Cal AI makes it easy to log meals, track calories and macros, and stay on top of your health goals. This enhanced build unlocks premium features so you can enjoy the full experience without restrictions.\n\nWith premium unlocked, you get fast food logging through a large database, barcode scanning, photo recognition, and Voice Log. Track calories, protein, carbs, fat, fiber, sugar, and sodium with clear progress rings. Log meals by time of day, edit any entry, and undo mistakes. Stay motivated with streaks and badges, and monitor weight, calorie trends, and BMI over time.\n\nWater tracking, recent and saved foods, and a detailed food breakdown help you understand your nutrition. All premium capabilities are available in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03857.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03856.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03854.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03855.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03852.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03853.jpg"
+      ],
+      "category": "Utilities",
+      "version": "5.3.1",
+      "versionDate": "2026-12-14T08:08:52.589+00:00",
+      "versionDescription": "Premium features unlocked in this version. Enjoy full access to all tracking and logging capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03858.ipa",
+      "size": 24118546,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "5.3.1",
+          "date": "2026-12-14T08:08:52.589+00:00",
+          "localizedDescription": "Premium features unlocked in this version. Enjoy full access to all tracking and logging capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03858.ipa",
+          "size": 24118546,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "5K Runner Couch to 5K Running",
       "bundleIdentifier": "com.heavydutyapps.RunC25K-Free",
       "developerName": "FITNESS22 LTD",
