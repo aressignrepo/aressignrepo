@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Flicstools",
+      "bundleIdentifier": "com.noxaoli.video",
+      "developerName": "Noxaoli",
+      "subtitle": "Ad-free movies and series streaming in one app",
+      "localizedDescription": "Flicstools is a streamlined entertainment app for watching movies and TV series on your iPhone or iPad. This enhanced build removes advertisements so you can browse and stream without interruptions.\n\nEnjoy a clean, distraction-free viewing experience with ad-free playback across the app. The interface keeps movie and series discovery simple, letting you jump straight into what you want to watch.\n\nThis version is designed for iOS 12.4 and later and focuses on smooth, uninterrupted entertainment with no ad clutter.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08675.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "3.0",
+      "versionDate": "2026-12-14T20:24:20.933+00:00",
+      "versionDescription": "Version 3.0 delivers an ad-free experience for watching movies and series, with improved stability and compatibility with iOS 12.4 and later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08676.ipa",
+      "size": 27735122,
+      "minOSVersion": "12.4",
+      "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-14T20:24:20.933+00:00",
+          "localizedDescription": "Version 3.0 delivers an ad-free experience for watching movies and series, with improved stability and compatibility with iOS 12.4 and later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08676.ipa",
+          "size": 27735122,
+          "minOSVersion": "12.4"
+        }
+      ]
+    },
+    {
       "name": "Coin Master",
       "bundleIdentifier": "com.mobile-softing.coinmaster",
       "developerName": "Moon Active",
@@ -31569,38 +31595,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01906.ipa",
           "size": 109972523,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Mimo: Learn Python Coding & AI",
-      "bundleIdentifier": "com.getmimo.mimo",
-      "developerName": "Mimo GmbH",
-      "subtitle": "Unlocked premium coding courses with AI-assisted learning",
-      "localizedDescription": "Mimo is a coding app that takes you from zero to building projects with AI. Learn Python, JavaScript, HTML, CSS, or SQL, and master modern AI-assisted development to become a developer in the age of AI. This enhanced build unlocks all premium features, giving you full access to the complete learning path, hands-on projects, and career-relevant coding skills without any paywalls.\n\nWith all premium features unlocked, you can dive into every interactive lesson, exercise, and real-world project. Build a strong portfolio, future-proof your skills, and take the next step beyond just coding syntax. The app guides you through a structured learning process, from your first line of code to mastering AI-assisted software development.\n\nEnjoy an ad-free experience and unrestricted access to all courses and challenges. Whether you are a beginner or looking to advance your developer career, this unlocked version provides everything you need to learn coding effectively and efficiently.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01861.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01864.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01865.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01862.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01866.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01863.jpg"
-      ],
-      "category": "Education",
-      "version": "12.39.0",
-      "versionDate": "2026-12-14T07:51:21.071+00:00",
-      "versionDescription": "Unlocked all premium features for full access to coding courses and AI-assisted learning.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01873.ipa",
-      "size": 157450639,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "12.39.0",
-          "date": "2026-12-14T07:51:21.071+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to coding courses and AI-assisted learning.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01873.ipa",
-          "size": 157450639,
-          "minOSVersion": "18.0"
         }
       ]
     }
