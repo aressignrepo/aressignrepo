@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Football League Scores",
+      "bundleIdentifier": "rk.nflscorelink.com",
+      "developerName": "Football League Scores",
+      "subtitle": "Live football scores with all premium features unlocked",
+      "localizedDescription": "Football League Scores is a dedicated companion for following American football games, live scores, and results. This enhanced build unlocks all premium features so you can access the full experience without restrictions.\n\nAll paid features are open, giving you complete access to live match tracking, score updates, and game results. The build also includes stability fixes to help the app run smoothly on your device.\n\nWhether you are checking in on a single game or following the full league schedule, Football League Scores keeps you up to date with real-time scores and results in one clean, easy-to-use app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08615.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.0",
+      "versionDate": "2026-12-14T20:04:17.788+00:00",
+      "versionDescription": "Initial release of the enhanced build with all premium features unlocked and stability fixes applied.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08616.ipa",
+      "size": 11494993,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-14T20:04:17.788+00:00",
+          "localizedDescription": "Initial release of the enhanced build with all premium features unlocked and stability fixes applied.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08616.ipa",
+          "size": 11494993,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Drama Slayer TV",
       "bundleIdentifier": "com.drama.games.tv",
       "developerName": "Drama Slayer",
@@ -31631,38 +31657,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01727.ipa",
           "size": 64406951,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Spark Mail: AI Email Assistant",
-      "bundleIdentifier": "com.readdle.smartemail",
-      "developerName": "Readdle Technologies Limited",
-      "subtitle": "Unlocked premium features in Spark Mail AI assistant",
-      "localizedDescription": "Spark Mail brings every account into one inbox and automatically surfaces what matters most. This enhanced build unlocks premium features so you can manage priorities without limitations.\n\nEnjoy the full power of Spark with unlocked capabilities, including advanced AI email assistance, priority inbox management, and all premium tools without restrictions. Connect Gmail, Outlook, iCloud, Yahoo, and any IMAP account in a single unified inbox.\n\nStay organized with Smart Inbox, schedule emails, mute threads, and get more done with email essentials. All premium features are unlocked for a seamless experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01591.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01594.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01592.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01593.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01596.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01595.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.20.12",
-      "versionDate": "2026-12-14T07:49:37.17+00:00",
-      "versionDescription": "Unlocked premium features in this version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01603.ipa",
-      "size": 199188421,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "3.20.12",
-          "date": "2026-12-14T07:49:37.17+00:00",
-          "localizedDescription": "Unlocked premium features in this version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01603.ipa",
-          "size": 199188421,
-          "minOSVersion": "16.4"
         }
       ]
     }
