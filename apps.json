@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Endless Wander - Roguelike RPG",
+      "bundleIdentifier": "com.FirstPickStudios.Endless-Wander",
+      "developerName": "First Pick Studios",
+      "subtitle": "Roguelike RPG with god mode and unlimited coins",
+      "localizedDescription": "Endless Wander is an offline pixel-art roguelike RPG where you guide Novu through a mysterious portal to rescue his sister and rebuild the Wanderer's Guild. This enhanced build includes a built-in mod that makes the adventure far more forgiving and rewarding.\n\nThe tweak adds three major perks: you never die, so you can explore and fight without fear of losing progress; you always have enough currency for purchases; and your coin count is unlimited and keeps increasing. These changes let you focus on experimenting with weapon abilities, magical runes, and character builds without grinding.\n\nEnjoy the challenging real-time combat, smart auto-aim, and infinite replayability of the original game, now with the freedom to play at your own pace. Unlock unique characters, upgrade them, and dive into a world filled with fierce enemies and bosses.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06541.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06540.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06543.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06544.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06542.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06539.jpg"
+      ],
+      "category": "Games",
+      "version": "4.3.8",
+      "versionDate": "2026-12-14T09:06:28.86+00:00",
+      "versionDescription": "Enhanced version 4.3.8 includes god mode, always enough currency, and unlimited increasing coins.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06545.ipa",
+      "size": 410434398,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.3.8",
+          "date": "2026-12-14T09:06:28.86+00:00",
+          "localizedDescription": "Enhanced version 4.3.8 includes god mode, always enough currency, and unlimited increasing coins.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06545.ipa",
+          "size": 410434398,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Boom Castle: Tower Defense TD",
       "bundleIdentifier": "castle.heroes.tower.defense.kingdom.magic.battle.archer",
       "developerName": "Terahype s.r.o.",
