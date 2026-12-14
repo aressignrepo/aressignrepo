@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Farming Tractor Simulator 2023",
+      "bundleIdentifier": "org.nxnative.010034c01b4e8000",
+      "developerName": "NXNative",
+      "subtitle": "Drive tractors, trucks & combines on iPhone 16 and later",
+      "localizedDescription": "Farming Tractor Simulator 2023 is a farming simulation game where you drive tractors, trucks, and combine harvesters across expansive fields. This build is a Nintendo Switch game ported for iOS, letting you experience the full farming simulation on your iPhone.\n\nThis version is specifically built for iPhone 16 and newer models and requires iOS 26.0 or later. It delivers the complete tractor and truck driving experience with combine harvesting, realistic vehicle handling, and open-field farming gameplay.\n\nNote: This is a Nintendo Switch game port. It runs only on iPhone 16 and above with iOS 26 or higher installed.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09080.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T23:16:03.841+00:00",
+      "versionDescription": "Initial release of Farming Tractor Simulator 2023 for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09081.ipa",
+      "size": 552631927,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T23:16:03.841+00:00",
+          "localizedDescription": "Initial release of Farming Tractor Simulator 2023 for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09081.ipa",
+          "size": 552631927,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Last Mage Survivors",
       "bundleIdentifier": "org.nxnative.010020a01b9c8000",
       "developerName": "NXNative",
@@ -31266,38 +31292,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02426.ipa",
           "size": 143733985,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Rookie Cam - Photo Editor",
-      "bundleIdentifier": "com.jellybus.Rookie",
-      "developerName": "JellyBus Inc.",
-      "subtitle": "Professional photo editor with unlocked premium features",
-      "localizedDescription": "Rookie Cam brings the look and feel of a professional photographer to your photos and videos. This enhanced build unlocks all premium features, giving you full access to the complete editing toolkit without restrictions.\n\nEnjoy 200+ hand-picked filters across 16 themes, real-time skin smoothing, motion graphics, textures, light leaks, and vintage film effects. The live filter camera lets you snap photos and videos with effects applied in real time, while the video camera adds bokehs, particle effects, animated stickers, and polaroid layouts. All pro features are unlocked for a seamless creative experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02528.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02527.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02526.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02529.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02525.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02530.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "6.1.4",
-      "versionDate": "2026-12-14T07:56:55.179+00:00",
-      "versionDescription": "Unlocked premium features for full access to all filters and effects.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02531.ipa",
-      "size": 139527087,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "6.1.4",
-          "date": "2026-12-14T07:56:55.179+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all filters and effects.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02531.ipa",
-          "size": 139527087,
-          "minOSVersion": "15.0"
         }
       ]
     }
