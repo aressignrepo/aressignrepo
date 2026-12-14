@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Facebook Glow",
+      "bundleIdentifier": "com.facebook.Facebook",
+      "developerName": "Meta Platforms, Inc.",
+      "subtitle": "Ad-free Facebook with story saving, video downloads & more",
+      "localizedDescription": "Facebook Glow is an enhanced version of the Facebook app that removes ads and unwanted clutter while adding powerful saving and privacy tools. Built on the official Facebook experience, this tweaked build lets you browse without interruptions and take control of your feed.\n\nThe mod includes ad removal, hides People You May Know suggestions, and removes Reels from the home feed for a cleaner timeline. You can save videos, Reels, and stories directly to your device, confirm likes before they post, and hide interface buttons for a minimalist look. Long-press to save content quickly, view stories anonymously, disable auto-advance so stories don't skip, and automatically clear temporary files each time the app launches.\n\nEnjoy Facebook with fewer distractions, more privacy, and convenient saving options—all in one enhanced app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05200.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05198.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05197.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05199.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05196.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05201.jpg"
+      ],
+      "category": "Social",
+      "version": "566.1.0",
+      "versionDate": "2026-12-14T08:32:10.344+00:00",
+      "versionDescription": "Updated to Facebook version 566.1.0 with all Glow tweaks included: ad removal, feed cleanup, story and video saving, anonymous story viewing, and more.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05202.ipa",
+      "size": 220182027,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "566.1.0",
+          "date": "2026-12-14T08:32:10.344+00:00",
+          "localizedDescription": "Updated to Facebook version 566.1.0 with all Glow tweaks included: ad removal, feed cleanup, story and video saving, anonymous story viewing, and more.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05202.ipa",
+          "size": 220182027,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "JodelPlus",
       "bundleIdentifier": "com.go-tellm.tellm",
       "developerName": "The Jodel Venture GmbH",
