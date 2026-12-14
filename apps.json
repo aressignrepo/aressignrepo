@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Spotify: Music and Podcasts",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "Spotify",
+      "subtitle": "Ad-free Spotify with unlimited skips and very high audio",
+      "localizedDescription": "Spotify gives you instant access to millions of songs, albums, podcasts, and audiobooks. This enhanced build removes ads, unlocks unlimited track skips, and enables very high audio quality so you can enjoy your music without interruptions.\n\nWith the tweaks included in this version, you can skip tracks freely, listen without ad breaks, and stream at the highest available audio quality. The app keeps the familiar Spotify experience while adding these premium-style capabilities.\n\nExplore curated playlists, discover new artists, and build your own library with the freedom of an ad-free listening session.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02616.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02618.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02617.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02619.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02620.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02615.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "9.2.2",
+      "versionDate": "2026-12-14T07:58:18.976+00:00",
+      "versionDescription": "This version includes unlimited skips, ad removal, and very high audio quality enabled.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02621.ipa",
+      "size": 134513784,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "9.2.2",
+          "date": "2026-12-14T07:58:18.976+00:00",
+          "localizedDescription": "This version includes unlimited skips, ad removal, and very high audio quality enabled.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02621.ipa",
+          "size": 134513784,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "AI Presentation Maker: Slides",
+      "bundleIdentifier": "top.slidio.slidio",
+      "developerName": "Dmitriy Migunov",
+      "subtitle": "Unlocked premium AI presentation maker with full features",
+      "localizedDescription": "AI Presentation Maker: Slides (Slaidio) turns a topic, PDF, Word file, or photo of handwritten notes into a finished presentation in about a minute. This enhanced build unlocks all premium features, giving you full access to AI slide generation, real photos, charts, and speaker notes without restrictions.\n\nWith the premium features unlocked, you can create unlimited presentations for school, university, and work. Generate slides in your language, pick styles that fit your content, and export to PowerPoint (PPTX) or PDF. The app plans the deck, writes every slide, and finds a real photo for each slide automatically.\n\nIdeal for students, teachers, and professionals who need polished presentations fast. Create book reports, science projects, lesson slides with quizzes, seminar talks, research summaries, pitch decks, and team updates with real charts. All premium capabilities are available in this unlocked version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02690.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02685.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02687.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02686.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02688.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02689.jpg"
+      ],
+      "category": "Productivity",
+      "version": "3.8.1",
+      "versionDate": "2026-12-14T07:58:18.845+00:00",
+      "versionDescription": "Premium features unlocked in this version. Includes smoother slide editing and general fixes and polish.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02697.ipa",
+      "size": 25452460,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.8.1",
+          "date": "2026-12-14T07:58:18.845+00:00",
+          "localizedDescription": "Premium features unlocked in this version. Includes smoother slide editing and general fixes and polish.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02697.ipa",
+          "size": 25452460,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "ChatPDF: PDF AI",
       "bundleIdentifier": "chatpdf.summarize.doc",
       "developerName": "TamBitir",
