@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Plants vs. Zombies 2 KamoHacks",
+      "bundleIdentifier": "com.popcap.ios.PvZ2",
+      "developerName": "PopCap",
+      "subtitle": "Unlimited coins, gems, mints & sun in PvZ 2",
+      "localizedDescription": "Plants vs. Zombies 2 is the award-winning action-strategy adventure where you collect powerful plants, supercharge them with Plant Food, and defend your brain against hilarious zombies across time. This enhanced KamoHacks build unlocks unlimited resources so you can enjoy every plant, upgrade, and power-up without grinding.\n\nWith this tweaked version, you get unlimited coins, unlimited gems, unlimited mints, and unlimited sun that increases instead of decreasing during battles. Build the ultimate plant army, unlock premium content instantly, and breeze through every level and arena event with ease.\n\nAll core gameplay remains intact, including hundreds of plants and zombies, Thymed Events, Arena seasons, and Lawn Legends. No ads or interruptions—just pure zombie-bashing fun with all resources at your fingertips.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08654.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08655.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08656.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08657.jpg"
+      ],
+      "category": "Games",
+      "version": "1014",
+      "versionDate": "2026-12-14T20:21:42.203+00:00",
+      "versionDescription": "KamoHacks build with unlimited coins, gems, mints, and sun. Enjoy the full Plants vs. Zombies 2 experience without resource limits.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08658.ipa",
+      "size": 147611102,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1014",
+          "date": "2026-12-14T20:21:42.203+00:00",
+          "localizedDescription": "KamoHacks build with unlimited coins, gems, mints, and sun. Enjoy the full Plants vs. Zombies 2 experience without resource limits.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08658.ipa",
+          "size": 147611102,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Xtreme IPTV",
       "bundleIdentifier": "mca.iptvplayer",
       "developerName": "Xtreme IPTV",
@@ -31577,38 +31607,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01854.ipa",
           "size": 98021027,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Infuse",
-      "bundleIdentifier": "com.firecore.infuse",
-      "developerName": "Firecore, LLC",
-      "subtitle": "Unlocked Pro features for the ultimate video player",
-      "localizedDescription": "Infuse is a powerful video player that lets you watch almost any video format on your iPhone, iPad, Apple TV, Mac, and Vision without converting files. This enhanced build unlocks Pro features, giving you access to the full premium experience at no cost. Enjoy silky-smooth playback, support for HDR, HDR10+, Dolby Vision, and Dolby and DTS audio, plus streaming from Mac, PC, NAS, Plex, Emby, Jellyfin, and cloud services like Dropbox, Google Drive, OneDrive, and more.\n\nWith Pro features unlocked, you can take advantage of advanced capabilities such as Trakt sync, AirPlay and Google Cast support, and unmatched subtitle options. The tweaked version includes InfusePlus and blatantsPatch to ensure all premium functionality is available without restrictions. Stream from other devices, browse your media library with a gorgeous interface, and enjoy precise controls for the best viewing experience.\n\nThis build is optimized for iOS 18 and above, delivering a seamless and feature-rich video playback experience. Whether you're watching locally stored files or streaming from your favorite cloud service, Infuse with unlocked Pro features has you covered.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01833.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01834.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01837.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01838.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01836.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01835.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "8.5.12",
-      "versionDate": "2026-12-14T07:50:46.342+00:00",
-      "versionDescription": "Unlocked Pro features with InfusePlus and blatantsPatch tweaks. Enjoy the full premium video player experience without limitations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01840.ipa",
-      "size": 102640137,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "8.5.12",
-          "date": "2026-12-14T07:50:46.342+00:00",
-          "localizedDescription": "Unlocked Pro features with InfusePlus and blatantsPatch tweaks. Enjoy the full premium video player experience without limitations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01840.ipa",
-          "size": 102640137,
-          "minOSVersion": "18.0"
         }
       ]
     }
