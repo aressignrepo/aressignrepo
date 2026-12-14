@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Undead Slayer: Offline Action",
+      "bundleIdentifier": "com.undeadslayer.athree.epl.as",
+      "developerName": "Enigma Publishing Limited",
+      "subtitle": "Horde survival RPG with unlocked resources and no ads",
+      "localizedDescription": "Undead Slayer: Offline Action is an intense horde survival roguelike RPG where you become the Slayer standing against endless waves of undead in the cursed Kingdom of Devora. This enhanced build removes all advertisements and grants free rewards, letting you focus entirely on the fast-paced one-thumb combat and roguelite strategy.\n\nThe modded version unlocks a generous stash of premium resources from the start, including gems, spirit coins, abyss keys, rune keys, golden keys, red dust, blue dust, master coins, and daily stars. You also get boosted health and attack stats after upgrading and equipping your weapon, plus a dumb enemy toggle and an active skill option to customize your runs. With no ads interrupting your progress, every dodge, slash, and skill cast keeps you immersed in the fight.\n\nMaster over 1000 skill combos, discover massive synergies, and craft your build on the fly with flames, lightning, or shadow blades. Unlock multiple heroes and classes, collect epic gear, and survive the endless undead horde in this action-packed roguelike.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06135.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06132.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06136.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06137.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06133.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06134.jpg"
+      ],
+      "category": "Games",
+      "version": "3.68.3",
+      "versionDate": "2026-12-14T08:59:12.69+00:00",
+      "versionDescription": "This version includes the ad-free mod with unlocked resources such as gems, spirit coins, keys, dust, and master coins. It also adds boosted stats, a dumb enemy toggle, and an active skill option for a customized experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06138.ipa",
+      "size": 325933010,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "3.68.3",
+          "date": "2026-12-14T08:59:12.69+00:00",
+          "localizedDescription": "This version includes the ad-free mod with unlocked resources such as gems, spirit coins, keys, dust, and master coins. It also adds boosted stats, a dumb enemy toggle, and an active skill option for a customized experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06138.ipa",
+          "size": 325933010,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Bunker TapTap Defense",
+      "bundleIdentifier": "com.TeamSparta.brd",
+      "developerName": "Teamsparta Inc.",
+      "subtitle": "Tower defense with damage, defense, gold & speed multipliers",
+      "localizedDescription": "Bunker TapTap Defense is a survival tower defense game set on a contaminated planet where you must develop and merge skills to deploy units and protect the last bunker from endless waves of monsters. This enhanced build includes a mod menu that gives you powerful advantages: damage multiplier to boost your units and skills, defense multiplier to strengthen your bunker against incoming attacks, increased gems and gold to speed up resource collection for upgrades and merging, game speed multiplier to accelerate battles and progression, and no ads for uninterrupted gameplay.\n\nWith these tweaks, you can experiment with different skill combinations and unit deployments without the usual grind. The damage and defense multipliers let you withstand tougher waves, while the resource boost helps you unlock and upgrade skills faster. The game speed multiplier is perfect for quickly progressing through battles, and the ad-free experience keeps you fully immersed in the action.\n\nEnjoy the core mechanics of random skill generation, merging same-tier skills for higher tiers, and completing combinations to deploy powerful units. Whether you're defending against Pyro, Frost, or Electro threats, this modded version gives you the edge to survive longer and grow stronger after each battle.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06204.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06202.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06203.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06205.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06206.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06207.jpg"
+      ],
+      "category": "Games",
+      "version": "1.4.1",
+      "versionDate": "2026-12-14T08:59:11.717+00:00",
+      "versionDescription": "Initial release of the modded version with damage, defense, resource, and speed multipliers, plus ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06214.ipa",
+      "size": 184691852,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-14T08:59:11.717+00:00",
+          "localizedDescription": "Initial release of the modded version with damage, defense, resource, and speed multipliers, plus ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06214.ipa",
+          "size": 184691852,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Merge Cats: Catopia Puzzle",
       "bundleIdentifier": "com.stickyhands.mergecats",
       "developerName": "RedBound Inc.",
