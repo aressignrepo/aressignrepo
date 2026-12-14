@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "YouTube Sy",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "Google",
+      "subtitle": "Ad-free YouTube with downloads, background play & more",
+      "localizedDescription": "YouTube Sy is an enhanced build of the official YouTube app that removes ads and adds powerful download and playback tools. Based on the source notes, this version fully skips the sign-in prompt, whether you use a regular or duplicate account, so you can start watching immediately.\n\nInside, you can download videos in multiple resolutions and qualities, extract and save audio from any video, and save thumbnails for later. Shorts can also be downloaded in various high-quality formats. Ads are completely removed from the app, and videos continue playing in the background so you can listen while using other apps.\n\nAll standard YouTube features remain, including browsing recommendations, subscribing to channels, and exploring trending content, now with a cleaner, ad-free experience and extra download and playback flexibility.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05153.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05155.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05156.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05157.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05152.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05154.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "21.24.3",
+      "versionDate": "2026-12-14T08:30:49.661+00:00",
+      "versionDescription": "Initial release of YouTube Sy based on version 21.24.3, featuring ad removal, video and Shorts downloads, audio extraction, thumbnail saving, background play, and sign-in skip.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05158.ipa",
+      "size": 123190089,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "21.24.3",
+          "date": "2026-12-14T08:30:49.661+00:00",
+          "localizedDescription": "Initial release of YouTube Sy based on version 21.24.3, featuring ad removal, video and Shorts downloads, audio extraction, thumbnail saving, background play, and sign-in skip.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05158.ipa",
+          "size": 123190089,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Check Down",
       "bundleIdentifier": "net.checkover.snap",
       "developerName": "Check Down",
