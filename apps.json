@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Code Runner AI Compiler & IDE",
+      "bundleIdentifier": "com.markodevcic.code-runner",
+      "developerName": "Cloudbit d.o.o.",
+      "subtitle": "AI-powered coding editor with unlocked premium features",
+      "localizedDescription": "Code Runner is a versatile mobile coding editor and compiler that lets you write, edit, compile, and run code in over 30 programming languages. This enhanced build unlocks premium features, giving you full access to the AI-powered coding assistant and all advanced tools without restrictions.\n\nWith the AI assistant, you can refactor code, check for bugs, and get intelligent suggestions as you type. The editor includes syntax highlighting, code completion, undo/redo, comment lines, and indent selection to boost your productivity. Connect to GitHub to checkout, edit, run, and commit files directly from your repositories.\n\nWhether you are learning a new language, practicing skills, or working on real projects, this unlocked version provides the complete Code Runner experience on your iPhone or iPad.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01121.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01119.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01120.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01118.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01117.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01116.jpg"
+      ],
+      "category": "Developer Tools",
+      "version": "1.6.0",
+      "versionDate": "2026-12-14T07:44:41.481+00:00",
+      "versionDescription": "Unlocked premium features and AI assistant for full functionality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01129.ipa",
+      "size": 37895741,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-14T07:44:41.481+00:00",
+          "localizedDescription": "Unlocked premium features and AI assistant for full functionality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-01129.ipa",
+          "size": 37895741,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Amadine: Vector Design and Art",
       "bundleIdentifier": "com.belightsoft.Amadine.IOS",
       "developerName": "Belight Software, ltd",
