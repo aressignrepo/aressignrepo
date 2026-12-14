@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "X (Twitter) DL Crack",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "X Corp.",
+      "subtitle": "Ad-free X with video downloads, privacy tools & hidden features",
+      "localizedDescription": "X (formerly Twitter) is the social network where you follow breaking news, live events, and trending conversations as they happen. This enhanced build adds a full media downloader and a set of privacy and usability tweaks on top of the standard experience, so you can save content and browse with fewer interruptions.\n\nDownload videos from public and private accounts in multiple quality options, and save audio tweets as video files. The build also removes ads, confirms follow, like, and unlike actions, and lets you view accounts that have blocked you. Preview playback gains volume control and no longer loops the same video after it ends. Additional options include disabling the typing indicator in direct messages, opening links directly in Safari, and locking the app with Face ID or a passcode. Some hidden features are enabled as well, such as the Spaces tab and voice messages in direct messages.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05275.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05273.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05277.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05274.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05276.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05272.jpg"
+      ],
+      "category": "Social",
+      "version": "11.48",
+      "versionDate": "2026-12-14T08:32:29.285+00:00",
+      "versionDescription": "Version 11.48 of the enhanced X build includes the media downloader, ad removal, privacy tools, and hidden feature unlocks such as the Spaces tab and voice messages in DMs.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05278.ipa",
+      "size": 160916171,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "11.48",
+          "date": "2026-12-14T08:32:29.285+00:00",
+          "localizedDescription": "Version 11.48 of the enhanced X build includes the media downloader, ad removal, privacy tools, and hidden feature unlocks such as the Spaces tab and voice messages in DMs.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05278.ipa",
+          "size": 160916171,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "TikTok LRD",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "developerName": "TikTok Ltd.",
+      "subtitle": "TikTok with no watermark, downloads & privacy tweaks",
+      "localizedDescription": "TikTok LRD is an enhanced version of TikTok that lets you enjoy videos, discover creators, and go LIVE while adding a set of powerful modifications not found in the standard app. This build includes a tweak that unlocks extra features for saving, viewing, and customizing your experience.\n\nWith TikTok LRD you can save videos without the watermark, hide the on-screen interface for a cleaner view, and enable auto-play for the next video. It also automatically skips LIVE streams while watching, allows high-quality video uploads, shows the country code for each video, lets you change your location, read hidden comments, and even watch videos that are still under review. Additionally, a pinning feature lets you keep important content easily accessible.\n\nAll these tweaks are built into the app, giving you more control and flexibility while browsing TikTok.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05059.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05060.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05064.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05063.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05061.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05062.jpg"
+      ],
+      "category": "Social",
+      "version": "47.8.0",
+      "versionDate": "2026-12-14T08:32:29.051+00:00",
+      "versionDescription": "Initial release of TikTok LRD based on TikTok version 47.8.0, featuring watermark-free downloads, UI hiding, auto-play, LIVE skipping, high-quality uploads, country code display, location change, comment reading, and pinning.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05065.ipa",
+      "size": 521103655,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "47.8.0",
+          "date": "2026-12-14T08:32:29.051+00:00",
+          "localizedDescription": "Initial release of TikTok LRD based on TikTok version 47.8.0, featuring watermark-free downloads, UI hiding, auto-play, LIVE skipping, high-quality uploads, country code display, location change, comment reading, and pinning.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05065.ipa",
+          "size": 521103655,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Jodel: Hyperlocal Community",
       "bundleIdentifier": "com.go-tellm.tellm",
       "developerName": "The Jodel Venture GmbH",
