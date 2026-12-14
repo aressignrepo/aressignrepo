@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Death or Treat",
+      "bundleIdentifier": "org.nxnative.01002aa01b44e000",
+      "developerName": "Nintendo Switch Port",
+      "subtitle": "Nintendo Switch action roguelite port for iPhone 16 and iOS 26+",
+      "localizedDescription": "Death or Treat is a fast-paced 2D action roguelite where you play as a ghostly hero fighting through procedurally generated worlds to save Halloween. This build is a Nintendo Switch game port packaged as an IPA for iPhone 16 and newer devices running iOS 26 or later.\n\nExplore hand-drawn environments, battle hordes of enemies with melee and ranged attacks, collect upgrades, and face challenging bosses. The port preserves the original Switch gameplay and content without additional modifications.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09084.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T23:22:50.226+00:00",
+      "versionDescription": "Initial 1.0.0 release of the Nintendo Switch port. Works on iPhone 16 and newer devices with iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09085.ipa",
+      "size": 781651996,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T23:22:50.226+00:00",
+          "localizedDescription": "Initial 1.0.0 release of the Nintendo Switch port. Works on iPhone 16 and newer devices with iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09085.ipa",
+          "size": 781651996,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Farming Tractor Simulator 2023",
       "bundleIdentifier": "org.nxnative.010034c01b4e8000",
       "developerName": "NXNative",
@@ -31260,38 +31286,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02510.ipa",
           "size": 77809435,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Bunpo: Language Learning",
-      "bundleIdentifier": "com.N2BunpouApp.yuki",
-      "developerName": "Bunpo Language Learning",
-      "subtitle": "Unlocked premium features for Japanese and more languages",
-      "localizedDescription": "Bunpo is a comprehensive language learning app that helps you master Japanese, Korean, Spanish, French, German, Chinese, Italian, Portuguese, Dutch, Arabic, and English. This enhanced build unlocks all premium features, giving you full access to advanced lessons, speaking courses, and interactive exercises without any restrictions.\n\nWith the premium features unlocked, you can enjoy the complete Bunpo experience from day one. Dive into detailed grammar explanations, practice with advanced speech recognition, and explore video call lessons focused on real-life conversation. Whether you're starting with Hiragana or aiming for JLPT N1, this version provides everything you need to progress from beginner to fluency.\n\nAdditionally, you'll have access to audio-first custom roleplay that feels natural rather than scripted, along with all speaking courses and other premium content. No subscriptions or in-app purchases required—just open the app and start learning with the full feature set available.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02420.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02424.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02422.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02421.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02423.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02425.jpg"
-      ],
-      "category": "Education",
-      "version": "3.31.0",
-      "versionDate": "2026-12-14T07:56:55.973+00:00",
-      "versionDescription": "Unlocked all premium features for unrestricted language learning.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02426.ipa",
-      "size": 143733985,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "3.31.0",
-          "date": "2026-12-14T07:56:55.973+00:00",
-          "localizedDescription": "Unlocked all premium features for unrestricted language learning.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02426.ipa",
-          "size": 143733985,
-          "minOSVersion": "16.0"
         }
       ]
     }
