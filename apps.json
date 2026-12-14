@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Jodel LRD",
+      "bundleIdentifier": "com.go-tellm.tellm",
+      "developerName": "The Jodel Venture GmbH",
+      "subtitle": "Enhanced Jodel with UUID unban, photo tools & app lock",
+      "localizedDescription": "Jodel is a hyperlocal community app that connects you with people around you to share news, ask questions, and discover what's happening nearby. This enhanced LRD build adds a powerful set of tweaks that give you more control and flexibility over your Jodel experience.\n\nWith this version, you can use UUID unban codes to regain access, upload photos directly from your camera roll, and save images from the timeline to your photo library. The tweak also removes image blur in the timeline, adds copy and paste functionality, and lets you lock the app with a passcode for extra privacy. You can even change your location and reset your Jodel account when needed.\n\nAll these features are integrated seamlessly, giving you a more customizable and private way to enjoy the Jodel community.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05207.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05208.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05211.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05212.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05210.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05209.jpg"
+      ],
+      "category": "Social",
+      "version": "7.167",
+      "versionDate": "2026-12-14T08:31:50.055+00:00",
+      "versionDescription": "Enhanced with UUID unban support, photo upload and save, blur removal, copy-paste, app lock, location change, and account reset features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05213.ipa",
+      "size": 84296987,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "7.167",
+          "date": "2026-12-14T08:31:50.055+00:00",
+          "localizedDescription": "Enhanced with UUID unban support, photo upload and save, blur removal, copy-paste, app lock, location change, and account reset features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05213.ipa",
+          "size": 84296987,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "X (Twitter) DL",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "X Corp.",
