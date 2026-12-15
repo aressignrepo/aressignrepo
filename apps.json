@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Memes.com: Funny Meme Maker",
+      "bundleIdentifier": "com.moses.meme",
+      "developerName": "Memes Apps LLC",
+      "subtitle": "Unlocked Pro meme maker with AI text-to-image",
+      "localizedDescription": "Memes.com is a fast, fun meme maker that turns your photos, videos, and GIFs into shareable jokes in seconds. This enhanced build unlocks all premium features and adds an exclusive AI text-to-image tool that converts your words into custom meme images.\n\nWith the Pro features unlocked, you can access the full library of trending templates, AI-powered captions, and millions of GIFs without restrictions. The exclusive AI text-to-image feature lets you describe any scene or character and instantly generate a unique image to use as a meme. Join the built-in meme community to post your creations, remix popular formats, follow creators, and discover hand-picked collections of the funniest content online.\n\nWhether you are making a quick reaction image or crafting a viral post, this version gives you every tool unlocked, including fresh weekly templates and the new AI image generator, so you can create and share without limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11998.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12001.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11999.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12002.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12003.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12000.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.4.1",
+      "versionDate": "2026-12-15T06:30:16.677+00:00",
+      "versionDescription": "Unlocked all premium features and added an exclusive AI text-to-image tool for creating custom meme images from text. New templates also included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12004.ipa",
+      "size": 42106870,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "8.4.1",
+          "date": "2026-12-15T06:30:16.677+00:00",
+          "localizedDescription": "Unlocked all premium features and added an exclusive AI text-to-image tool for creating custom meme images from text. New templates also included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12004.ipa",
+          "size": 42106870,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "KineMaster - AI Video Editor",
       "bundleIdentifier": "com.kinemaster.kios",
       "developerName": "KineMaster Corporation",
@@ -30788,38 +30820,6 @@
           "localizedDescription": "Unlocks all standard, World Tour, and Tournament bikes, plus Tournaments, Duels, and multiplayer modes in version 8.34.0.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05977.ipa",
           "size": 135177770,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Vampire's Fall 2 RPG",
-      "bundleIdentifier": "com.earlymorningstudio.trident",
-      "developerName": "Early Morning Studio AB",
-      "subtitle": "Dark fantasy RPG with damage, defense & resource mods",
-      "localizedDescription": "Vampire's Fall 2 RPG is the dark fantasy sequel that drops you into a richly crafted 2D open world of vampires, intrigue, and tactical combat. This enhanced build includes a built-in mod menu that unlocks powerful cheats and resources, letting you tailor your adventure and progress faster through the shadows.\n\nThe mod menu gives you access to a damage multiplier (works with bare-fist attacks only), a defense multiplier, unlimited coins, unlimited shards, unlimited bloodstones, unlimited skill points, and the ability to add 100 experience points on demand. These options make it easy to experiment with builds, survive tougher encounters, and accelerate your rise as a vampire.\n\nExplore seamlessly without loading screens, engage enemies directly in the world, and enjoy the atmospheric darkness of the original game with the added flexibility of these unlocked enhancements.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05862.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05861.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05865.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05860.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05863.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05864.jpg"
-      ],
-      "category": "Games",
-      "version": "1.4.153",
-      "versionDate": "2026-12-14T08:54:21.641+00:00",
-      "versionDescription": "Version 1.4.153 includes the mod menu with damage and defense multipliers, unlimited coins, shards, bloodstones, skill points, and an add-100-XP option.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05872.ipa",
-      "size": 417695590,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.4.153",
-          "date": "2026-12-14T08:54:21.641+00:00",
-          "localizedDescription": "Version 1.4.153 includes the mod menu with damage and defense multipliers, unlimited coins, shards, bloodstones, skill points, and an add-100-XP option.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05872.ipa",
-          "size": 417695590,
           "minOSVersion": "15.0"
         }
       ]
