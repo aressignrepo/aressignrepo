@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sunrise Sunset Time SolarWatch",
+      "bundleIdentifier": "com.fifteenjugglers.solarwatch",
+      "developerName": "Fifteen Jugglers Software UG",
+      "subtitle": "Premium unlocked: accurate sun, eclipse & golden hour tools",
+      "localizedDescription": "SolarWatch is the ultimate companion for outdoor enthusiasts and photographers, providing accurate sunrise, sunset, twilight times, and solar eclipse information. This enhanced build unlocks all premium features, so you can plan your day with confidence and never miss a perfect moment.\n\nWith premium activated, you get full access to interactive maps, augmented reality mode, and customizable alerts to help you choose the best time and location for viewing and photography. The app includes accurate sun-tracking for your location, AR mode and map overlays for perfect photo planning, and convenient widgets for your Home Screen, Lock Screen, and Watch.\n\nExplore the new Map tab showing day, night, and twilight across the globe, zoom in to see 3D sunlight and shadows on buildings and mountains, and jump to sunrise, solar noon, sunset, or solstices. All premium capabilities are unlocked for a complete solar experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10063.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10068.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10064.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10066.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10065.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10067.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2026.29",
+      "versionDate": "2026-12-15T03:49:53.889+00:00",
+      "versionDescription": "Premium features activated. Includes accurate sun and eclipse data, interactive maps, AR mode, and customizable alerts.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10069.ipa",
+      "size": 76598807,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2026.29",
+          "date": "2026-12-15T03:49:53.889+00:00",
+          "localizedDescription": "Premium features activated. Includes accurate sun and eclipse data, interactive maps, AR mode, and customizable alerts.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10069.ipa",
+          "size": 76598807,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "ImgAI AI Photo Editor & Maker",
       "bundleIdentifier": "com.idevtal.Wallpapers",
       "developerName": "Talgat Kussainov",
@@ -30800,38 +30832,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03851.ipa",
           "size": 55201331,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Fitness AI Gym Workout Planner",
-      "bundleIdentifier": "com.jakemor.firness-ai",
-      "developerName": "FitnessAI Inc.",
-      "subtitle": "AI-powered gym & home workouts with premium unlocked",
-      "localizedDescription": "Fitness AI Gym Workout Planner is an AI-driven training app that builds personalized workout plans for the gym or home, adjusting sets, reps, and weights to help you build muscle, get toned, or lose weight. This enhanced build unlocks premium features so you can access the full AI coaching experience without restrictions.\n\nWith premium unlocked, you get complete access to advanced training algorithms, progressive overload optimizations, high-rep toning modes, and full exercise tracking. The app adapts to your available equipment and fitness goals, making it easy to follow world-class training regimens at home or in the gym.\n\nEnjoy an ad-free experience and all pro features enabled from the start, so you can focus entirely on your workouts and results.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03795.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03796.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03800.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03797.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03799.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03798.jpg"
-      ],
-      "category": "Utilities",
-      "version": "26.1",
-      "versionDate": "2026-12-14T08:08:59.139+00:00",
-      "versionDescription": "Premium features unlocked in this build. Includes all AI coaching tools and tracking capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03814.ipa",
-      "size": 107200162,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "26.1",
-          "date": "2026-12-14T08:08:59.139+00:00",
-          "localizedDescription": "Premium features unlocked in this build. Includes all AI coaching tools and tracking capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03814.ipa",
-          "size": 107200162,
-          "minOSVersion": "17.0"
         }
       ]
     }
