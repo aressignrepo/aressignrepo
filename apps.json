@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Tenada Graphic Design Editor",
+      "bundleIdentifier": "com.tenada.ios",
+      "developerName": "TENADA Corp.",
+      "subtitle": "Premium 3D logo & graphic design editor unlocked",
+      "localizedDescription": "Tenada is a powerful mobile graphic design editor for creating unique visuals with 3D text, logos, posters, covers, thumbnails, animations, and AI-powered creative tools. This enhanced build unlocks all premium features, giving you full access to advanced 3D logo and emblem design techniques without restrictions.\n\nWith premium activated, you can design logos and emblems using various 3D techniques, apply materials like metal, glass, leather, and fabric, and transform text into circles, waves, cylinders, curves, and folding styles. Create eye-catching graphics with bold 3D typography, edit text and objects in real 3D space with depth, shadows, lighting, and perspective, and export transparent PNGs for professional use.\n\nEnjoy the complete creative suite for social content, branding, and creative projects, including motion effects, custom fonts, background removal, and a wide range of templates—all unlocked in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11290.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11286.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11292.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11291.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11293.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11285.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.6.2",
+      "versionDate": "2026-12-15T06:50:11.3+00:00",
+      "versionDescription": "Version 6.6.2 includes the premium features unlocked. Tap purchase and then cancel to activate full access to all design tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12063.ipa",
+      "size": 161705323,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "6.6.2",
+          "date": "2026-12-15T06:50:11.3+00:00",
+          "localizedDescription": "Version 6.6.2 includes the premium features unlocked. Tap purchase and then cancel to activate full access to all design tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12063.ipa",
+          "size": 161705323,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Lensa AI: Photo Editor",
       "bundleIdentifier": "com.prisma-ai.lensa-app",
       "developerName": "Prisma Labs, Inc.",
@@ -3937,38 +3969,6 @@
           "localizedDescription": "Ads removed for a clean experience. Bug fixes and performance improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11297.ipa",
           "size": 156547307,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Tenada Graphic Design Editor",
-      "bundleIdentifier": "com.tenada.ios",
-      "developerName": "TENADA Corp.",
-      "subtitle": "Premium 3D logo & graphic design editor unlocked",
-      "localizedDescription": "Tenada is a powerful mobile graphic design editor for creating unique visuals with 3D text, logos, posters, covers, thumbnails, animations, and AI-powered creative tools. This enhanced build unlocks all premium features, giving you full access to advanced 3D logo and emblem design techniques without restrictions.\n\nWith premium activated, you can design logos and emblems using various 3D techniques, apply materials like metal, glass, leather, and fabric, and transform text into circles, waves, cylinders, curves, and folding styles. Create eye-catching graphics with bold 3D typography, edit text and objects in real 3D space with depth, shadows, lighting, and perspective, and export transparent PNGs for professional use.\n\nEnjoy the complete creative suite for social content, branding, and creative projects, including motion effects, custom fonts, background removal, and a wide range of templates—all unlocked in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11290.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11286.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11292.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11291.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11293.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11285.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "6.5.0",
-      "versionDate": "2026-12-15T04:54:49.881+00:00",
-      "versionDescription": "Premium features activated. Design logos and emblems using various 3D techniques with full access to all creative tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11298.ipa",
-      "size": 140363719,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "6.5.0",
-          "date": "2026-12-15T04:54:49.881+00:00",
-          "localizedDescription": "Premium features activated. Design logos and emblems using various 3D techniques with full access to all creative tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11298.ipa",
-          "size": 140363719,
           "minOSVersion": "10.0"
         }
       ]
