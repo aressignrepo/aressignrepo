@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photoshop Express Photo Editor",
+      "bundleIdentifier": "com.adobe.PSMobile",
+      "developerName": "Adobe Inc.",
+      "subtitle": "Premium unlocked photo editor with all tools and filters",
+      "localizedDescription": "Photoshop Express is a fast and easy photo and video editor that lets you transform your images with one-touch adjustments, filters, and creative tools. This enhanced build unlocks the full Premium subscription, giving you access to every advanced feature without any restrictions.\n\nWith the Premium subscription fully unlocked, you can enjoy all premium filters, effects, and editing tools. Remove backgrounds, apply AI-powered enhancements, correct red-eye, dehaze, crop and straighten, and smooth imperfections. Create stunning collages, generate custom stickers with AI, and experiment with unique backgrounds and outfit swaps. Simply sign in with your account to activate the unlocked subscription and start editing like a pro.\n\nAll premium content is available immediately after login, with no in-app purchases required. Whether you're a casual creator or a serious photographer, this version delivers the complete Photoshop Express experience with every tool and effect at your fingertips.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12575.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12576.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12578.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12577.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12579.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12580.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "26.47.1",
+      "versionDate": "2026-12-15T08:52:49.191+00:00",
+      "versionDescription": "This version includes the fully unlocked Premium subscription. Sign in with your account to activate all premium features and tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12581.ipa",
+      "size": 167538475,
+      "minOSVersion": "18.6",
+      "versions": [
+        {
+          "version": "26.47.1",
+          "date": "2026-12-15T08:52:49.191+00:00",
+          "localizedDescription": "This version includes the fully unlocked Premium subscription. Sign in with your account to activate all premium features and tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12581.ipa",
+          "size": 167538475,
+          "minOSVersion": "18.6"
+        }
+      ]
+    },
+    {
       "name": "Loopsie: AI Image Effects",
       "bundleIdentifier": "com.gamelounge.loopsie.ios",
       "developerName": "MWM",
@@ -30786,38 +30818,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06510.ipa",
           "size": 176943340,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Football Legacy",
-      "bundleIdentifier": "mx.cesaralvarez.footballlegacy",
-      "developerName": "Cesar Alvarez",
-      "subtitle": "Soccer career game with double pay, XP and free shop",
-      "localizedDescription": "Football Legacy is a soccer career game where you live a player's entire journey, one play at a time. Aim with the slingshot, strike the ball with precision, and control power and spin to own every shot. This enhanced build adds powerful tweaks that accelerate your progress and let you enjoy the game without grinding.\n\nWith this version, you earn double wages, match rewards, and sponsor payouts, so your finances grow twice as fast. Every match also grants double XP, helping you unlock new positions and skills quickly. Additionally, all shop purchases are free using in-game currency, allowing you to acquire anything you need without spending real money. These modifications are designed to make your career mode more enjoyable and less time-consuming.\n\nExperience the full career mode with contracts, transfers, loans, and free agency. Manage your energy, form, and relationships with the coach, fans, and press. Climb from a small club to the elite and become a legend.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06462.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06466.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06463.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06464.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06467.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06465.jpg"
-      ],
-      "category": "Games",
-      "version": "1.43",
-      "versionDate": "2026-12-14T09:03:52.441+00:00",
-      "versionDescription": "This version includes the enhanced tweaks: double pay, double match XP, and free shop purchases using in-game currency. Enjoy a faster and more rewarding career progression.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06468.ipa",
-      "size": 213427358,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.43",
-          "date": "2026-12-14T09:03:52.441+00:00",
-          "localizedDescription": "This version includes the enhanced tweaks: double pay, double match XP, and free shop purchases using in-game currency. Enjoy a faster and more rewarding career progression.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06468.ipa",
-          "size": 213427358,
-          "minOSVersion": "17.0"
         }
       ]
     }
