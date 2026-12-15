@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Phorase - AI Object Remover",
+      "bundleIdentifier": "com.canoe.photoooo",
+      "developerName": "Jianwei Xiao",
+      "subtitle": "AI object removal with all premium features unlocked",
+      "localizedDescription": "Phorase is an AI-powered photo editing assistant that intelligently detects and removes unwanted objects, blemishes, and obstructions from your images. This enhanced build comes with all premium features unlocked, giving you full access to the complete professional editing toolkit without any in-app purchases.\n\nAll editing is performed entirely on your device for maximum privacy, ensuring your photos never leave your phone. The advanced algorithms deliver seamless, natural-looking results while preserving original image quality. With the intuitive interface, you can start editing immediately without any learning curve. This version also includes improved iPhone Duo support with adaptive layouts for the photo grid, top controls, and editing canvas when folding or unfolding.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12938.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12936.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12940.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12939.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12937.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.3.0",
+      "versionDate": "2026-12-15T10:23:08+00:00",
+      "versionDescription": "Version 1.3.0 includes all premium features unlocked, plus improved iPhone Duo support with adaptive layouts for the photo grid, top controls, and editing canvas when folding or unfolding.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12941.ipa",
+      "size": 201232273,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-15T10:23:08+00:00",
+          "localizedDescription": "Version 1.3.0 includes all premium features unlocked, plus improved iPhone Duo support with adaptive layouts for the photo grid, top controls, and editing canvas when folding or unfolding.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12941.ipa",
+          "size": 201232273,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Portrait: Blur Photo Editor",
       "bundleIdentifier": "com.totoventures.portrait",
       "developerName": "Loyal Foundry, Inc.",
@@ -30752,38 +30783,6 @@
           "localizedDescription": "Version 4.28.4 includes the built-in mod menu with advanced options and controls, along with general gameplay polish for smoother performance.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06921.ipa",
           "size": 145289835,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Forge Hero: Idle RPG",
-      "bundleIdentifier": "com.purplecow.loothero",
-      "developerName": "PurpleCow Games Inc.",
-      "subtitle": "Idle blacksmith RPG with damage, defense & coin multipliers",
-      "localizedDescription": "Forge Hero: Idle RPG is an idle blacksmith adventure where you strike the anvil to craft ever-stronger gear, equip your hero, and watch them battle endless monsters. This enhanced build adds a powerful mod menu that multiplies your combat strength, boosts experience gain, and grants unlimited resources so you can progress faster than ever.\n\nThe mod menu includes a damage multiplier to double your hero's attack power, a defense multiplier to significantly reduce incoming damage, and an immortality toggle that makes you invincible in battle. You can also freeze enemies in place, multiply experience points for rapid leveling, and instantly kill all on-screen foes with a single tap. Additional options remove skill cooldowns, freeze your coin count, and enable unlimited coins that increase instead of decrease as you play. An ad-removal feature is also included, though it has not been fully tested.\n\nWhether you're forging new gear or pushing through tough stages, these tweaks let you customize your experience and dominate the idle RPG loop with ease.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06873.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06876.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06875.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06874.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06877.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06878.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.20",
-      "versionDate": "2026-12-14T09:11:05.445+00:00",
-      "versionDescription": "Initial release of the enhanced build with a full mod menu including damage and defense multipliers, immortality, enemy freeze, instant kill, experience boost, no skill cooldowns, and unlimited coins. Ad removal is included but not fully tested.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06879.ipa",
-      "size": 148104866,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.20",
-          "date": "2026-12-14T09:11:05.445+00:00",
-          "localizedDescription": "Initial release of the enhanced build with a full mod menu including damage and defense multipliers, immortality, enemy freeze, instant kill, experience boost, no skill cooldowns, and unlimited coins. Ad removal is included but not fully tested.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06879.ipa",
-          "size": 148104866,
           "minOSVersion": "15.0"
         }
       ]
