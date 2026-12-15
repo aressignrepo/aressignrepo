@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AI Art Generator - UniDream AI",
+      "bundleIdentifier": "com.thirteenleafclover.art.generator",
+      "developerName": "Miao Li",
+      "subtitle": "AI art generator with VIP unlocked for unlimited creation",
+      "localizedDescription": "UniDream AI is a versatile AI painting tool that turns text prompts or uploaded images into dreamy artwork in seconds. This enhanced build comes with VIP already activated, so you can explore the full creative toolkit without restrictions.\n\nWith VIP unlocked, you get access to the complete set of AI generation features, including text-to-image creation with prompt assistance tools like the Spell Generator, AI Smart Expansion, and Random Inspiration. You can also transform uploaded photos with one-tap image-to-image styles such as 3D, 90s anime, watercolor, and cyberpunk. All premium capabilities are available from the start, giving you an unrestricted creative experience.\n\nWhether you are a beginner or a professional artist, UniDream AI helps you effortlessly generate and explore endless visual ideas with a clean, intuitive interface.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13654.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13658.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13655.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13659.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13656.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13657.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.8.7",
+      "versionDate": "2026-12-15T13:26:54.972+00:00",
+      "versionDescription": "Version 6.8.7 includes UI improvements and bug fixes, with VIP features already unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13660.ipa",
+      "size": 171017947,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "6.8.7",
+          "date": "2026-12-15T13:26:54.972+00:00",
+          "localizedDescription": "Version 6.8.7 includes UI improvements and bug fixes, with VIP features already unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13660.ipa",
+          "size": 171017947,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Guffaw Funny Photo Video Booth",
       "bundleIdentifier": "com.appkruti.videofunipadfree",
       "developerName": "Shweta Goyal",
@@ -30657,38 +30689,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07693.ipa",
           "size": 182392686,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Heroes vs Hordes: Survival RPG",
-      "bundleIdentifier": "com.swiftgames.roguelikesurvival",
-      "developerName": "Swift Games GmbH",
-      "subtitle": "Unlimited gold, resources, unlocked channels & more",
-      "localizedDescription": "Heroes vs Hordes is a fast-paced roguelike survival RPG where you battle endless waves of enemies, upgrade your hero, and fight epic bosses. This enhanced build includes a powerful set of modifications that give you unlimited currency, unlocked progression, and gameplay advantages to make every run more rewarding.\n\nWith this tweaked version, you get unlimited coins and resources, including unlimited gold during reward waves. All channels are unlocked and fully playable, and the final wave is always active. Talent costs are reduced to zero, and your hero deals increased damage. You can also freeze enemies and prevent enemy attacks, plus adjust health and damage stats by equipping and unequipping gear. These mods let you customize your experience and dominate the hordes with ease.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07409.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07411.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07413.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07412.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07410.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07414.jpg"
-      ],
-      "category": "Games",
-      "version": "12.4.0",
-      "versionDate": "2026-12-14T09:27:25.2+00:00",
-      "versionDescription": "Version 12.4.0 includes the latest game content and all mod features: unlimited currency, unlocked channels, zero talent cost, enemy freeze, and more.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07421.ipa",
-      "size": 909815325,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "12.4.0",
-          "date": "2026-12-14T09:27:25.2+00:00",
-          "localizedDescription": "Version 12.4.0 includes the latest game content and all mod features: unlimited currency, unlocked channels, zero talent cost, enemy freeze, and more.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07421.ipa",
-          "size": 909815325,
-          "minOSVersion": "16.0"
         }
       ]
     }
