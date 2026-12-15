@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "ToonTap AI Photo Generator",
+      "bundleIdentifier": "com.cartoon.toontap",
+      "developerName": "ToonTap",
+      "subtitle": "Turn photos into AI cartoons with all premium features unlocked",
+      "localizedDescription": "ToonTap uses AI to transform your everyday photos into cartoon-style images. This enhanced build unlocks all premium features, so you can generate cartoon portraits and artwork without restrictions.\n\nAll paid options are available from the start, including advanced cartoon styles and high-quality exports. The app is designed for quick, fun photo transformations with a simple workflow.\n\nThis version includes the full feature set unlocked, giving you access to every AI cartoon effect and tool without needing a subscription or in-app purchase.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14836.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.32",
+      "versionDate": "2026-12-15T18:08:10.468+00:00",
+      "versionDescription": "Version 1.32 includes all premium features unlocked, allowing full access to AI cartoon generation and advanced styles.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14837.ipa",
+      "size": 40933429,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "1.32",
+          "date": "2026-12-15T18:08:10.468+00:00",
+          "localizedDescription": "Version 1.32 includes all premium features unlocked, allowing full access to AI cartoon generation and advanced styles.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14837.ipa",
+          "size": 40933429,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "PixelLab: AI Background Eraser",
       "bundleIdentifier": "net.pixeltouch.bgeraser",
       "developerName": "Sohel Ibna Saad",
@@ -30546,38 +30572,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09026.ipa",
           "size": 53212085,
           "minOSVersion": "12.0"
-        }
-      ]
-    },
-    {
-      "name": "Drama Live",
-      "bundleIdentifier": "com.soccer.dramalive",
-      "developerName": "Drama Live",
-      "subtitle": "Premium unlocked streaming for matches, channels & series",
-      "localizedDescription": "Drama Live is an entertainment app for following live match results, watching select TV channels, and streaming movies and series. This enhanced build unlocks the premium features so you can access the full experience without restrictions.\n\nThe unlocked version is designed to work on iOS 17.0 and later, giving you open access to match scores, channel streams, and on-demand entertainment in one place. No subscription or in-app purchase is required to use the premium features included in this build.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09021.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09018.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09019.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09020.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09023.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09022.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "1.3",
-      "versionDate": "2026-12-14T22:08:32.139+00:00",
-      "versionDescription": "Version 1.3 unlocks the premium features and adds support for following match results and select channels on iOS 17.0 and above.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09024.ipa",
-      "size": 7360464,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.3",
-          "date": "2026-12-14T22:08:32.139+00:00",
-          "localizedDescription": "Version 1.3 unlocks the premium features and adds support for following match results and select channels on iOS 17.0 and above.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09024.ipa",
-          "size": 7360464,
-          "minOSVersion": "10.0"
         }
       ]
     }
