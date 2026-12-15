@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Cinelight Photo & Video Editor",
+      "bundleIdentifier": "com.museworks.FilmApp",
+      "developerName": "MuseWorks, Inc.",
+      "subtitle": "Cinematic photo & video editor with all premium features unlocked",
+      "localizedDescription": "Cinelight is a cinematic photo and video editor that gives your captures a Hollywood-grade look. This enhanced build unlocks all premium features so you can access the full editing toolkit without a subscription or one-time purchase.\n\nApply optional Rec. 709 conversion to your RAW footage, grade photos and videos with cinematic precision, and export your finished work. All premium tools and future updates are unlocked in this version. If the app prompts for a purchase, simply tap Restore Purchases, then Buy and Cancel, close the app completely, and reopen it to activate the unlocked features.\n\nShare your photos and videos with #cinelight for a chance to be featured on the official Instagram feed.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15171.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15169.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15170.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15168.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15172.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.01",
+      "versionDate": "2026-12-15T19:21:40.31+00:00",
+      "versionDescription": "Version 1.01 includes all premium features unlocked, with crash fixes and stability improvements for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15173.ipa",
+      "size": 25511113,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.01",
+          "date": "2026-12-15T19:21:40.31+00:00",
+          "localizedDescription": "Version 1.01 includes all premium features unlocked, with crash fixes and stability improvements for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15173.ipa",
+          "size": 25511113,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Live Wallpapers Trends & Maker",
       "bundleIdentifier": "com.ruchancigirgil.wallpaper",
       "developerName": "Ruchan Cigirgil",
@@ -30751,32 +30782,6 @@
           "localizedDescription": "Initial release of the Nintendo Switch port for iOS, version 1.0.0. Compatible with iPhone 16 and newer running iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09232.ipa",
           "size": 934430344,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Fountains",
-      "bundleIdentifier": "org.nxnative.010063302712a000",
-      "developerName": "Nintendo",
-      "subtitle": "Nintendo Switch game port for iPhone 16 and newer",
-      "localizedDescription": "Fountains is a Nintendo Switch game ported to run on iPhone 16 and newer models. This build requires iOS 26 or later and delivers the full game experience on supported devices.\n\nThis is a direct port of the Nintendo Switch title, optimized for the latest iPhone hardware. No additional tweaks or modifications are included beyond the base game port.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09229.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "2.1.1",
-      "versionDate": "2026-12-15T01:00:15.549+00:00",
-      "versionDescription": "Initial release of Fountains version 2.1.1 for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09230.ipa",
-      "size": 273323530,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "2.1.1",
-          "date": "2026-12-15T01:00:15.549+00:00",
-          "localizedDescription": "Initial release of Fountains version 2.1.1 for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09230.ipa",
-          "size": 273323530,
           "minOSVersion": "26.0"
         }
       ]
