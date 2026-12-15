@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "LeonardoAI: AI Art Generator",
+      "bundleIdentifier": "com.verox.aiartgenerator",
+      "developerName": "Verox",
+      "subtitle": "AI art generator with unlocked premium features",
+      "localizedDescription": "LeonardoAI is an AI-powered art generator that turns your text prompts into detailed images. This enhanced build unlocks the premium features, giving you full access to the app's creative tools without restrictions.\n\nAll premium options are unlocked, so you can generate AI artwork freely. To purchase coins, simply tap the buy option and then cancel the prompt to complete the unlock. Enjoy unrestricted access to the AI art creation experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13845.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.1.3",
+      "versionDate": "2026-12-15T15:00:20.038+00:00",
+      "versionDescription": "Version 2.1.3 includes unlocked premium features and full access to AI art generation tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13846.ipa",
+      "size": 37077278,
+      "minOSVersion": "12.0",
+      "versions": [
+        {
+          "version": "2.1.3",
+          "date": "2026-12-15T15:00:20.038+00:00",
+          "localizedDescription": "Version 2.1.3 includes unlocked premium features and full access to AI art generation tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13846.ipa",
+          "size": 37077278,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
       "name": "Vidz - AI Video Generator",
       "bundleIdentifier": "com.232.sora",
       "developerName": "Vidz",
@@ -30404,38 +30430,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08091.ipa",
           "size": 73749638,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Plants vs. Zombies 3: Evolved",
-      "bundleIdentifier": "com.ea.ios.pvzn3xt",
-      "developerName": "Electronic Arts",
-      "subtitle": "Tower defense with frozen sun, food, and instant plants",
-      "localizedDescription": "Plants vs. Zombies 3: Evolved is a fresh take on the classic tower defense formula, where you merge and upgrade plants to defend Neighborville against Dr. Zomboss and his zombie hordes. This enhanced build includes a set of gameplay tweaks that remove resource constraints and let you focus on strategy.\n\nWith the included modifications, sun is frozen at a high amount, plant food is frozen, promotional offers are frozen, and there is no waiting time for plants to appear. These changes give you immediate access to powerful plants and abilities, making every battle faster and more flexible.\n\nEnjoy the chaotic action and real-time strategy of PvZ 3 with these quality-of-life enhancements that keep the focus on fun and experimentation.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08073.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08072.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08074.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08076.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08075.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08071.jpg"
-      ],
-      "category": "Games",
-      "version": "38.0.27",
-      "versionDate": "2026-12-14T09:34:45.879+00:00",
-      "versionDescription": "Updated to version 38.0.27 with frozen sun, plant food, and promotional offers, plus instant plant availability.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08077.ipa",
-      "size": 160848478,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "38.0.27",
-          "date": "2026-12-14T09:34:45.879+00:00",
-          "localizedDescription": "Updated to version 38.0.27 with frozen sun, plant food, and promotional offers, plus instant plant availability.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08077.ipa",
-          "size": 160848478,
-          "minOSVersion": "17.0"
         }
       ]
     }
