@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo Scan & Colorize - Raven",
+      "bundleIdentifier": "com.ahmetserdarkaradeniz.ravenscanner",
+      "developerName": "RAY INFORMATICS YAZILIM TEKNOLOJI MEDYA DANISMANLIK VE EGITIM TICARET LIMITED SIRKETI",
+      "subtitle": "Scan, colorize, and enhance old photos with unlocked premium features.",
+      "localizedDescription": "Raven turns your iPhone into a powerful photo scanner and colorization tool. Quickly digitize printed memories, restore faded colors, and apply creative templates and filters to bring old photos back to life. This enhanced build unlocks all premium features, giving you full access to advanced colorization, high-quality scanning, and every template and filter without restrictions.\n\nWith the premium features unlocked, you can colorize black-and-white photos with improved quality, use the precise cutout and perspective correction tools, and experiment with a wide range of customizable templates, borders, colors, text, and sizes. Batch colorization is also available for processing multiple photos at once, making it easy to restore entire collections. Enjoy an ad-free experience and save or share your restored memories directly from your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13071.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13072.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13067.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13068.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13070.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13069.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.2.6",
+      "versionDate": "2026-12-15T10:56:18.693+00:00",
+      "versionDescription": "This version includes all premium features unlocked, improved colorization quality, and a smoother batch colorization experience with new customizable templates.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13073.ipa",
+      "size": 219009975,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "1.2.6",
+          "date": "2026-12-15T10:56:18.693+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, improved colorization quality, and a smoother batch colorization experience with new customizable templates.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13073.ipa",
+          "size": 219009975,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "Audio Editor - Music Editor",
       "bundleIdentifier": "com.iuuapp.audiomaker",
       "developerName": "Su Juan Chen",
@@ -30746,38 +30778,6 @@
           "localizedDescription": "Version 1.0.242 includes free in-app purchases, unlocking all premium content instantly. Enjoy the full game without spending real money.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07053.ipa",
           "size": 57489252,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Blast Busters: PVP Mob Battles",
-      "bundleIdentifier": "com.mob.volley",
-      "developerName": "Highcore Labs LLC",
-      "subtitle": "Mod menu with auto win, unlimited currency, god mode & max damage",
-      "localizedDescription": "Blast Busters: PVP Mob Battles is a fast-paced 1v1 PvP shooting game where two squads of soldiers clash on a fully destructible battlefield. Build your squad of four, take aim, and use powerful weapons to wipe out the rival army before they take down yours. This enhanced build includes a built-in mod menu that gives you a major edge in every match.\n\nThe mod menu adds powerful options: Auto Win for instant victory in every battle, Add Currency for unlimited resources to upgrade your team, Never Die for complete immunity during combat, and Damage Max for maximum weapon power to eliminate enemies instantly. These tweaks let you dominate the battlefield and progress faster than ever.\n\nEnjoy the core game with destructible environments, physics-based destruction, and strategic squad building, now supercharged with cheats that make every fight a guaranteed win.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06949.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06953.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06951.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06952.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06950.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06954.jpg"
-      ],
-      "category": "Games",
-      "version": "1.1.0",
-      "versionDate": "2026-12-14T09:12:56.649+00:00",
-      "versionDescription": "Initial release of the modded version with Auto Win, Add Currency, Never Die, and Damage Max cheats.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06955.ipa",
-      "size": 395119374,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2026-12-14T09:12:56.649+00:00",
-          "localizedDescription": "Initial release of the modded version with Auto Win, Add Currency, Never Die, and Damage Max cheats.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06955.ipa",
-          "size": 395119374,
           "minOSVersion": "15.0"
         }
       ]
