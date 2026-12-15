@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Blur Photo Background Changer",
+      "bundleIdentifier": "com.algotwist.blurbackground",
+      "developerName": "AlgoTwist Ltd",
+      "subtitle": "Unlocked photo background blur, replace & remove editor",
+      "localizedDescription": "Blur Photo Background Changer makes it easy to give any photo a polished, professional look in seconds. This enhanced build unlocks the premium features, so you can blur, replace, or remove photo backgrounds without restrictions and apply a wide range of effects right away.\n\nUse the unlocked tools to focus attention on your subject with realistic background blur, swap out dull backgrounds for vibrant colors or clean white, and experiment with mosaic, zoom, and other creative effects. Customize your edits with color adjustments, vintage looks, black-and-white styles, and gradients to match the mood of every shot.\n\nWhether you are editing portraits, product photos, or social media posts, the unlocked feature set lets you transform ordinary images into standout visuals with just a few taps.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14257.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14259.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14258.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14256.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14261.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14260.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.10.2",
+      "versionDate": "2026-12-15T16:43:08.491+00:00",
+      "versionDescription": "Version 1.10.2 includes premium features unlocked along with general bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14262.ipa",
+      "size": 125456289,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.10.2",
+          "date": "2026-12-15T16:43:08.491+00:00",
+          "localizedDescription": "Version 1.10.2 includes premium features unlocked along with general bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14262.ipa",
+          "size": 125456289,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AI Video Maker & Generator",
       "bundleIdentifier": "com.appatio.klinger",
       "developerName": "Appatio",
@@ -30383,32 +30415,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08580.ipa",
           "size": 732290634,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Movlix",
-      "bundleIdentifier": "dev-movlix.player",
-      "developerName": "Movlix",
-      "subtitle": "Ad-free movies and series streaming app",
-      "localizedDescription": "Movlix is a streaming app for watching movies and TV series. This build provides an ad-free viewing experience with no interruptions.\n\nWhen you first open the app, enter the access code 2222 to get started. The interface is simple and focused on browsing and playing films and shows without advertisements.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08581.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.1",
-      "versionDate": "2026-12-14T19:48:09.434+00:00",
-      "versionDescription": "Initial release of Movlix 1.1 with ad-free movie and series streaming. Use access code 2222 on first launch.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08582.ipa",
-      "size": 4097627,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.1",
-          "date": "2026-12-14T19:48:09.434+00:00",
-          "localizedDescription": "Initial release of Movlix 1.1 with ad-free movie and series streaming. Use access code 2222 on first launch.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08582.ipa",
-          "size": 4097627,
-          "minOSVersion": "15.0"
         }
       ]
     }
