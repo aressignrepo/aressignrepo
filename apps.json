@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Video to Photo High Quality",
+      "bundleIdentifier": "com.jarustudios.VideoToPhoto",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Extract high-quality images from videos with premium unlocked",
+      "localizedDescription": "Video to Photo High Quality lets you extract precise frame images from any video without quality loss, even from 4K recordings. This enhanced build unlocks all premium features, giving you full access to high-quality image extraction from your videos.\n\nWith premium activated, you can export images in original resolution and HEIC format for smaller file sizes while maintaining high quality. Easily share extracted images via AirDrop, other apps, or save them directly to your camera roll.\n\nThe simple interface lets you slide through video frames to find the perfect image and export it with a single tap. All premium capabilities are unlocked for a seamless experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11064.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11065.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11063.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11066.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1.325",
+      "versionDate": "2026-12-15T09:46:25.022+00:00",
+      "versionDescription": "Version 1.1.325 includes compatibility improvements and all Pro features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12797.ipa",
+      "size": 11240248,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.1.325",
+          "date": "2026-12-15T09:46:25.022+00:00",
+          "localizedDescription": "Version 1.1.325 includes compatibility improvements and all Pro features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12797.ipa",
+          "size": 11240248,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Video Splitter: Longer Stories",
       "bundleIdentifier": "com.jarustudios.VideoSplit",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -8574,36 +8604,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10992.ipa",
           "size": 1199553069,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Video to Photo High Quality",
-      "bundleIdentifier": "com.jarustudios.VideoToPhoto",
-      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
-      "subtitle": "Extract high-quality images from videos with premium unlocked",
-      "localizedDescription": "Video to Photo High Quality lets you extract precise frame images from any video without quality loss, even from 4K recordings. This enhanced build unlocks all premium features, giving you full access to high-quality image extraction from your videos.\n\nWith premium activated, you can export images in original resolution and HEIC format for smaller file sizes while maintaining high quality. Easily share extracted images via AirDrop, other apps, or save them directly to your camera roll.\n\nThe simple interface lets you slide through video frames to find the perfect image and export it with a single tap. All premium capabilities are unlocked for a seamless experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11064.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11065.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11063.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11066.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.1.323",
-      "versionDate": "2026-12-15T04:43:28.723+00:00",
-      "versionDescription": "Premium features unlocked for high-quality image extraction from videos.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11067.ipa",
-      "size": 10627619,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "1.1.323",
-          "date": "2026-12-15T04:43:28.723+00:00",
-          "localizedDescription": "Premium features unlocked for high-quality image extraction from videos.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11067.ipa",
-          "size": 10627619,
-          "minOSVersion": "15.6"
         }
       ]
     },
