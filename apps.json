@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lyfta Gym Workout Tracker Log",
+      "bundleIdentifier": "com.lyftaios",
+      "developerName": "Lindberg Development AS",
+      "subtitle": "Premium unlocked gym tracker with unlimited routines",
+      "localizedDescription": "Lyfta is a powerful gym and workout tracker that helps you log every set, follow ready-made programs, and build unlimited custom routines. This enhanced build activates premium features so you can access the full training experience without restrictions.\n\nWith premium unlocked, you can learn exercises and sports training, create unlimited workout routines, and track your progress with detailed logs. The app includes automatic rest timers, superset organization, custom exercise support, and the ability to record sets, reps, weight, RPE, and notes.\n\nThis version includes fixes for crashes and in-app purchase acceleration, ensuring a smooth experience while you focus on getting stronger.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10873.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10874.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10875.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10876.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10877.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10878.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.164",
+      "versionDate": "2026-12-15T04:35:24.885+00:00",
+      "versionDescription": "Premium features activated. Includes crash fixes and in-app purchase acceleration.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10879.ipa",
+      "size": 56590192,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.164",
+          "date": "2026-12-15T04:35:24.885+00:00",
+          "localizedDescription": "Premium features activated. Includes crash fixes and in-app purchase acceleration.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10879.ipa",
+          "size": 56590192,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "The Rogue Prince of Persia",
       "bundleIdentifier": "org.nxnative.01008d9022462000",
       "developerName": "Evil Empire",
@@ -30776,38 +30808,6 @@
           "localizedDescription": "Version 6.6.9 includes all premium features unlocked and ads removed for an uninterrupted workout experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04631.ipa",
           "size": 36191046,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Splits Training, Do the Splits",
-      "bundleIdentifier": "com.leapfitness.split",
-      "developerName": "Leap Health",
-      "subtitle": "Unlocked splits training with all pro features",
-      "localizedDescription": "Splits Training is a flexibility app that guides you step by step toward full splits, suitable for all levels from beginner to advanced. This enhanced build unlocks all premium features, giving you full access to every training program and stretch routine without any restrictions.\n\nWith the unlocked version, you can follow personalized 30-day splits plans, mix static and dynamic stretches, and customize your training to your own preferences. All exercises are available with no equipment needed, and you can track your progress as you improve flexibility and balance. Whether your goal is dance, ballet, gymnastics, or martial arts, this app helps you get there faster.\n\nEnjoy unlimited access to all workouts, routines, and features that are normally locked behind a paywall. Just 10 minutes a day can bring you closer to the floor, and this unlocked version removes all barriers so you can focus on your training.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04610.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04604.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04625.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04621.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04602.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04603.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "1.0.14",
-      "versionDate": "2026-12-14T08:15:23.269+00:00",
-      "versionDescription": "Unlocked all premium features for full access to every training program and routine.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04628.ipa",
-      "size": 56313821,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.14",
-          "date": "2026-12-14T08:15:23.269+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to every training program and routine.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04628.ipa",
-          "size": 56313821,
           "minOSVersion": "10.0"
         }
       ]
