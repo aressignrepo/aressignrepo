@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Easy Reverse Video Maker",
+      "bundleIdentifier": "jp.shunsuke-osawa.ReverseVideoCreator",
+      "developerName": "Osawa Shunsuke",
+      "subtitle": "Reverse, rewind, and loop videos with premium features unlocked",
+      "localizedDescription": "Easy Reverse Video Maker turns any video on your iPhone into a reverse, rewind, or ping-pong loop clip in just a tap. This enhanced build unlocks the premium features, so you can create and export your effects without restrictions.\n\nUse it for splash and jump reversals, boomerang-style back-and-forth loops, dramatic slow-motion replays, or quick \"watch that again\" clips for sports, dance, magic tricks, and pets. Pick a video from your library, choose an effect, preview the result, and save or share it straight to social media and short-form video apps.\n\nPremium features are unlocked in this version, giving you full access to the app's creative tools with no account required.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12958.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12961.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12960.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12959.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.2",
+      "versionDate": "2026-12-15T10:29:35.895+00:00",
+      "versionDescription": "Version 4.2 includes unlocked premium features and the refreshed editor with live preview for rewind, back-and-forth, replay, speed, and trim adjustments.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12962.ipa",
+      "size": 10669581,
+      "minOSVersion": "16",
+      "versions": [
+        {
+          "version": "4.2",
+          "date": "2026-12-15T10:29:35.895+00:00",
+          "localizedDescription": "Version 4.2 includes unlocked premium features and the refreshed editor with live preview for rewind, back-and-forth, replay, speed, and trim adjustments.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12962.ipa",
+          "size": 10669581,
+          "minOSVersion": "16"
+        }
+      ]
+    },
+    {
       "name": "Glitch Video Effect - Live VHS",
       "bundleIdentifier": "com.macin.vhs",
       "developerName": "Pinal Shah",
@@ -30745,38 +30775,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06892.ipa",
           "size": 245269130,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Fruit Ninja®",
-      "bundleIdentifier": "com.halfbrick.FruitNinjaLite",
-      "developerName": "Halfbrick Studios",
-      "subtitle": "No bombs, frozen star fruit, infinite boosters & more",
-      "localizedDescription": "Fruit Ninja is the classic fruit-slicing arcade game where you swipe to slice fruit and avoid bombs. This enhanced build removes the bombs entirely, freezes star fruit in place, and gives you unlimited boosters so you can focus on pure slicing fun.\n\nEnjoy additional tweaks like Freeze Madness and extended score multiplier time in Arcade mode. Whether you're chasing high scores in Classic, Arcade, or Zen mode, these modifications make every session more relaxed and rewarding.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06869.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06866.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06870.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06871.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06868.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06867.jpg"
-      ],
-      "category": "Games",
-      "version": "3.98.6",
-      "versionDate": "2026-12-14T09:11:49.804+00:00",
-      "versionDescription": "Enhanced version 3.98.6 includes bomb removal, frozen star fruit, unlimited boosters, and Freeze Madness with extended Arcade multipliers.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06872.ipa",
-      "size": 305057591,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "3.98.6",
-          "date": "2026-12-14T09:11:49.804+00:00",
-          "localizedDescription": "Enhanced version 3.98.6 includes bomb removal, frozen star fruit, unlimited boosters, and Freeze Madness with extended Arcade multipliers.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06872.ipa",
-          "size": 305057591,
-          "minOSVersion": "13.0"
         }
       ]
     }
