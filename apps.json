@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Varlens - DSLR in Phone",
+      "bundleIdentifier": "com.auramarker.varlens",
+      "developerName": "Aura Marker Studio Co., Ltd.",
+      "subtitle": "Pro DSLR camera with all premium features unlocked",
+      "localizedDescription": "Varlens transforms your iPhone into a professional DSLR-style camera with over 100 advanced photography tools. This enhanced build unlocks all premium features, so you can sign in with any account and immediately access the full suite of pro-grade controls, filters, and editing capabilities.\n\nCapture with manual controls, high-fidelity filters, and customizable presets. Import unlimited .cube or .3dl 3D LUTs from Fujifilm, Sony, and other sources to recreate classic film looks. Tune filter intensity, exposure, grain, and frames, and build your own presets with AI Beauty, GND, and Sky Mask examples. The unlocked version removes all restrictions, giving you complete access to every filter, preset, and advanced shooting mode.\n\nWhether you are shooting portraits, landscapes, or street photography, Varlens delivers a refined camera experience with intuitive controls and professional results. All premium features are available without a subscription, making this the complete DSLR-in-phone toolkit.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12191.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12194.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12189.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12192.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12190.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12193.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.5",
+      "versionDate": "2026-12-15T07:24:12.051+00:00",
+      "versionDescription": "Version 8.5 includes all premium features unlocked. Sign in with any account to access the complete camera toolkit, including advanced filters, LUT imports, and customizable presets.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12195.ipa",
+      "size": 321987203,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "8.5",
+          "date": "2026-12-15T07:24:12.051+00:00",
+          "localizedDescription": "Version 8.5 includes all premium features unlocked. Sign in with any account to access the complete camera toolkit, including advanced filters, LUT imports, and customizable presets.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12195.ipa",
+          "size": 321987203,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "No Fusion - Powerful Pro Cam",
       "bundleIdentifier": "com.grey.swiftcamera",
       "developerName": "Raster Field Co., Ltd.",
@@ -30780,38 +30812,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06063.ipa",
           "size": 205801267,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Tower And Bows",
-      "bundleIdentifier": "com.Jaems.TowerAndBows",
-      "developerName": "Jisu Im",
-      "subtitle": "Unlimited gems, gold, god mode & critical damage",
-      "localizedDescription": "Tower And Bows is an old-school hack-and-slash action RPG where you play as an archer climbing 13 monster-filled towers. This enhanced build comes with a powerful mod menu that unlocks unlimited resources and combat advantages, letting you focus on the thrill of ranged combat without grinding.\n\nThe mod includes unlimited gems and gold, so you can freely upgrade gear and abilities. God mode makes you invincible, and critical damage is always active, with multi-critical hits for devastating attacks. Enjoy the full RPG experience with auto-aim and manual aim, hundreds of gear pieces, and endlessly scaling difficulty, now with the freedom to play your way.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06076.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06071.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06073.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06075.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06074.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06072.jpg"
-      ],
-      "category": "Games",
-      "version": "1.50280",
-      "versionDate": "2026-12-14T08:57:51.989+00:00",
-      "versionDescription": "Initial release of the modded version with unlimited gems, gold, god mode, and critical damage.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06089.ipa",
-      "size": 181913682,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.50280",
-          "date": "2026-12-14T08:57:51.989+00:00",
-          "localizedDescription": "Initial release of the modded version with unlimited gems, gold, god mode, and critical damage.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06089.ipa",
-          "size": 181913682,
-          "minOSVersion": "15.0"
         }
       ]
     }
