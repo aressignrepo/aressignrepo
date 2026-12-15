@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "B612 AI Photo & Video Editor",
+      "bundleIdentifier": "com.linecorp.b612",
+      "developerName": "SNOW Corporation",
+      "subtitle": "AI photo & video editor with premium features unlocked",
+      "localizedDescription": "B612 is a powerful all-in-one camera and photo/video editing app that helps you capture and enhance every moment with trendy effects, filters, and AI-powered tools. This enhanced build unlocks premium features, giving you full access to professional AI editing capabilities without restrictions.\n\nWith premium features activated, you can edit photos and videos professionally using advanced AI tools. Enjoy a smarter camera with real-time filters and beauty enhancements, create your own custom filters, and explore daily updated AR effects and seasonal exclusive trends. The app also includes smart beauty recommendations, AR makeup, and a wide range of creative stickers and overlays.\n\nThis version includes all premium editing tools unlocked, allowing you to use AI-driven enhancements, video overlays, animated stickers, text decoration styles, and AI flash models without any limitations. Experience the full potential of B612 with every premium feature available.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11359.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11360.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11361.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11364.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11363.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11362.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "15.5.10",
+      "versionDate": "2026-12-15T06:27:37.344+00:00",
+      "versionDescription": "This version includes the full VIP subscription unlocked, providing access to all premium filters, effects, and editing tools. Enjoy the latest AI-powered features and seasonal content without any restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11990.ipa",
+      "size": 177603893,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "15.5.10",
+          "date": "2026-12-15T06:27:37.344+00:00",
+          "localizedDescription": "This version includes the full VIP subscription unlocked, providing access to all premium filters, effects, and editing tools. Enjoy the latest AI-powered features and seasonal content without any restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11990.ipa",
+          "size": 177603893,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Instories: AI Photo & Video",
       "bundleIdentifier": "ylee.studio.instories",
       "developerName": "Ylee Studio LTD",
@@ -3151,38 +3183,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11372.ipa",
           "size": 154982371,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "B612 AI Photo & Video Editor",
-      "bundleIdentifier": "com.linecorp.b612",
-      "developerName": "SNOW Corporation",
-      "subtitle": "AI photo & video editor with premium features unlocked",
-      "localizedDescription": "B612 is a powerful all-in-one camera and photo/video editing app that helps you capture and enhance every moment with trendy effects, filters, and AI-powered tools. This enhanced build unlocks premium features, giving you full access to professional AI editing capabilities without restrictions.\n\nWith premium features activated, you can edit photos and videos professionally using advanced AI tools. Enjoy a smarter camera with real-time filters and beauty enhancements, create your own custom filters, and explore daily updated AR effects and seasonal exclusive trends. The app also includes smart beauty recommendations, AR makeup, and a wide range of creative stickers and overlays.\n\nThis version includes all premium editing tools unlocked, allowing you to use AI-driven enhancements, video overlays, animated stickers, text decoration styles, and AI flash models without any limitations. Experience the full potential of B612 with every premium feature available.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11359.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11360.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11361.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11364.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11363.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11362.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "15.3.11",
-      "versionDate": "2026-12-15T05:01:05.345+00:00",
-      "versionDescription": "Premium features activated. Edit photos and videos professionally using AI with all premium tools unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11365.ipa",
-      "size": 165265412,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "15.3.11",
-          "date": "2026-12-15T05:01:05.345+00:00",
-          "localizedDescription": "Premium features activated. Edit photos and videos professionally using AI with all premium tools unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11365.ipa",
-          "size": 165265412,
-          "minOSVersion": "16.0"
         }
       ]
     },
