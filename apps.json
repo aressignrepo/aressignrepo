@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Aero The Acro-Bat 2",
+      "bundleIdentifier": "org.nxnative.010012301fbb6000",
+      "developerName": "Nintendo Switch Port",
+      "subtitle": "Classic platformer ported for iPhone 16 and newer",
+      "localizedDescription": "Aero The Acro-Bat 2 brings the classic acrobatic platformer to iPhone, featuring the original side-scrolling action, colorful stages, and challenging gameplay. This build is a Nintendo Switch game port packaged as an IPA for direct installation.\n\nThis version is designed to run on iPhone 16 and newer models and requires iOS 26.0 or later. It includes the full game experience with no additional tweaks or modifications injected.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09242.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T01:19:21.124+00:00",
+      "versionDescription": "Initial release of Aero The Acro-Bat 2 version 1.0.0 for iPhone 16 and newer running iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09243.ipa",
+      "size": 47267848,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T01:19:21.124+00:00",
+          "localizedDescription": "Initial release of Aero The Acro-Bat 2 version 1.0.0 for iPhone 16 and newer running iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09243.ipa",
+          "size": 47267848,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "HeliCity",
       "bundleIdentifier": "org.nxnative.010024c0200f4000",
       "developerName": "NXNative",
@@ -31024,38 +31050,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02861.ipa",
           "size": 55704234,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Azan - Prayer Times",
-      "bundleIdentifier": "com.appskottage.salatminder",
-      "developerName": "Sajid Hussain",
-      "subtitle": "Unlocked premium features for prayer times and Quran reading",
-      "localizedDescription": "Azan - Prayer Times is a comprehensive app for Muslims to stay on top of daily prayers with accurate prayer times for any location worldwide. This enhanced build unlocks all premium features, giving you full access to advanced prayer tracking, customizable alerts, and Quran reading tools without any restrictions.\n\nWith the unlocked features, you can enjoy the complete prayer tracking system to monitor your daily prayers and progress over time, set personal goals, and receive motivational messages. Customize prayer alerts with a range of sounds, vibration patterns, or custom messages to suit your preferences.\n\nThe app also includes Quran reading capabilities, allowing you to read the Holy Quran directly within the app. The user-friendly interface supports both traditional and modern prayer schedule views, and the latest version includes new features, widget UI fixes, and lock screen widget support.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02710.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02709.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02708.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02706.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02711.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02707.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "3.7",
-      "versionDate": "2026-12-14T07:59:40.355+00:00",
-      "versionDescription": "Unlocked all premium features. Includes new features, widget UI fixes, and lock screen widget support.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02712.ipa",
-      "size": 175113961,
-      "minOSVersion": "17",
-      "versions": [
-        {
-          "version": "3.7",
-          "date": "2026-12-14T07:59:40.355+00:00",
-          "localizedDescription": "Unlocked all premium features. Includes new features, widget UI fixes, and lock screen widget support.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02712.ipa",
-          "size": 175113961,
-          "minOSVersion": "17"
         }
       ]
     }
