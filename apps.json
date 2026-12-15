@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Colorize - Color to Old Photos",
+      "bundleIdentifier": "com.photomyne.colorise",
+      "developerName": "Photomyne LTD",
+      "subtitle": "Colorize old photos with AI — premium features unlocked",
+      "localizedDescription": "Colorize brings old black-and-white photos back to life with AI-powered colorization. Simply scan a photo or pick one from your library, tap once, and watch monochromatic memories turn into vibrant, full-color images.\n\nThis enhanced build unlocks the premium features. All colorization limits are removed, so you can colorize as many photos as you like without restrictions. When prompted to purchase, simply tap buy and then cancel to activate the unlocked features.\n\nEnjoy unlimited AI colorization, browse your colorized gallery, and preserve your family history in vivid color.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12156.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12161.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12159.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12160.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12158.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12157.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.12",
+      "versionDate": "2026-12-15T07:15:47.592+00:00",
+      "versionDescription": "Version 3.12 includes premium features unlocked and general improvements for a smoother colorization experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12162.ipa",
+      "size": 207232481,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "3.12",
+          "date": "2026-12-15T07:15:47.592+00:00",
+          "localizedDescription": "Version 3.12 includes premium features unlocked and general improvements for a smoother colorization experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12162.ipa",
+          "size": 207232481,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "FilmBox by Photomyne",
       "bundleIdentifier": "com.photomyne.filmbox",
       "developerName": "Photomyne LTD",
@@ -30781,38 +30813,6 @@
           "localizedDescription": "Initial modded release based on version 0.0.45, featuring unlimited resources, max damage, no death, and enemy speed control.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06145.ipa",
           "size": 210021586,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Tank Defense: Merge Attack",
-      "bundleIdentifier": "com.psvios.tankdefense.mergeattack",
-      "developerName": "Liudmyla Petryshyn",
-      "subtitle": "Unlimited gems, coins, energy & no forced ads",
-      "localizedDescription": "Tank Defense: Merge Attack is a merge-and-defend game where you build a combat machine, combine weapons, and watch it fight off endless waves of soldiers, drones, tanks, and helicopters. This enhanced build removes the grind and the interruptions so you can focus on strategy and upgrades.\n\nAll forced video ads are disabled, and premium and standard currencies are unlocked. You get unlimited gems, coins, battle coins, and energy, so there is no waiting between fights and no cap on in-match rewards. Alternative top-up options for gems, coins, and energy are also included, along with a Last Wave Always option that lets you jump straight to the final showdown with the enemy.\n\nUpgrade armor and modules, experiment with weapon combinations, and push through every location at your own pace. Battles run automatically, so smart preparation and strong builds are what carry you forward.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06118.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06119.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06122.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06120.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06121.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06123.jpg"
-      ],
-      "category": "Games",
-      "version": "1.5.1",
-      "versionDate": "2026-12-14T08:57:22.67+00:00",
-      "versionDescription": "Version 1.5.1 includes the enhanced build with forced ads disabled, unlimited gems, coins, battle coins, and energy, alternative currency top-ups, and the Last Wave Always option.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06130.ipa",
-      "size": 119388950,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.5.1",
-          "date": "2026-12-14T08:57:22.67+00:00",
-          "localizedDescription": "Version 1.5.1 includes the enhanced build with forced ads disabled, unlimited gems, coins, battle coins, and energy, alternative currency top-ups, and the Last Wave Always option.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06130.ipa",
-          "size": 119388950,
           "minOSVersion": "15.0"
         }
       ]
