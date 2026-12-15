@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Smart Receipts Expenses & Tax",
+      "bundleIdentifier": "co.smartreceipts.ios",
+      "developerName": "REACTIVE APPS CORP.",
+      "subtitle": "Premium unlocked receipt scanner, expense & mileage tracker",
+      "localizedDescription": "Smart Receipts turns your phone into a powerful receipt scanner, expense tracker, and mileage tracker all in one app. This enhanced build unlocks all premium features, giving you full access to advanced reporting, unlimited receipt scanning, and professional expense management without any restrictions.\n\nWith premium activated, you can capture every expense with AI-powered OCR, organize receipts into folders, categorize spending, and generate customizable PDF, CSV, and ZIP reports for tax filings, reimbursements, and bookkeeping. The app also includes mileage tracking to maximize IRS deductions and simplify tax season.\n\nEnjoy an ad-free experience with all pro tools unlocked, including background photo processing, advanced column management, and a refreshed interface for settings, distances, payment methods, and more.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10129.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10131.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10133.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10128.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10132.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10130.jpg"
+      ],
+      "category": "Finance",
+      "version": "5.22.2",
+      "versionDate": "2026-12-15T03:55:34.281+00:00",
+      "versionDescription": "Premium features activated. Includes refreshed design for settings, distances, payment methods, and improved PDF/CSV column management with drag-and-drop reordering.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10134.ipa",
+      "size": 44828175,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "5.22.2",
+          "date": "2026-12-15T03:55:34.281+00:00",
+          "localizedDescription": "Premium features activated. Includes refreshed design for settings, distances, payment methods, and improved PDF/CSV column management with drag-and-drop reordering.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10134.ipa",
+          "size": 44828175,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Forza Football - Live Scores",
       "bundleIdentifier": "com.footballaddicts.livescoreaddicts",
       "developerName": "Forza Football AB",
@@ -30801,38 +30833,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03823.ipa",
           "size": 126547672,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Rashaqa: Calories Steps Workouts",
-      "bundleIdentifier": "com.madarsoft.fitness",
-      "developerName": "Madar Al Parmaga",
-      "subtitle": "Unlocked premium fitness app with calorie tracking & workouts",
-      "localizedDescription": "Rashaqa is a comprehensive health and fitness app that helps you manage your diet, track calories, and stay active with personalized workout plans. This enhanced build unlocks all premium features, giving you full access to advanced tools without restrictions.\n\nWith the premium features unlocked, you can enjoy the AI food scanner for instant calorie estimates from photos, personalized diet plans for weight loss, gain, or muscle building, and complete home workout collections tailored to your fitness level. The calorie tracker covers all meals, supports intermittent fasting, and includes healthy recipes for various diets.\n\nSimply log in with any account, exit the app, and re-enter to activate the unlocked features. No additional purchases or subscriptions are required.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03723.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03721.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03724.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03720.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03722.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03719.jpg"
-      ],
-      "category": "Utilities",
-      "version": "23.3",
-      "versionDate": "2026-12-14T08:09:11.26+00:00",
-      "versionDescription": "Unlocked premium features. Log in with any account, exit the app, and re-enter to activate.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03725.ipa",
-      "size": 191184546,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "23.3",
-          "date": "2026-12-14T08:09:11.26+00:00",
-          "localizedDescription": "Unlocked premium features. Log in with any account, exit the app, and re-enter to activate.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03725.ipa",
-          "size": 191184546,
-          "minOSVersion": "15.0"
         }
       ]
     }
