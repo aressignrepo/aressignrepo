@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Loomi: Photo & Video Editor",
+      "bundleIdentifier": "com.loomistudio.loomi",
+      "developerName": "Artur Darbinyan",
+      "subtitle": "Unlocked pro photo & video editor with 600+ filters and effects",
+      "localizedDescription": "Loomi is a photo and video editor built for creators who value aesthetics, simplicity, and control. This enhanced build unlocks the full premium feature set, giving you access to every curated filter, effect, and professional-grade tool without restrictions.\n\nExplore over 600 handpicked filters crafted by pro photographers and top bloggers, covering natural, cinematic, vintage, film-inspired, airy, moody, muted, vivid, warm, cool, and seasonal styles. Add nostalgic Retro, Vintage, VHS, and Polaroid effects to set your content apart, then fine-tune your edits with HSL, Curves, Blur, Exposure, Shadows, Highlights, Contrast, Vibrance, Saturation, Temperature, Clarity, Sharpness, Grain, and more. Curated overlays add atmosphere and texture to complete your look.\n\nAll premium features are unlocked in this version, so you can edit freely and make every photo and video stand out beautifully.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13640.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13644.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13643.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13641.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13645.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13642.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.4",
+      "versionDate": "2026-12-15T13:24:03.354+00:00",
+      "versionDescription": "Version 1.4 with all premium features unlocked, plus performance and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13646.ipa",
+      "size": 196366922,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-15T13:24:03.354+00:00",
+          "localizedDescription": "Version 1.4 with all premium features unlocked, plus performance and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13646.ipa",
+          "size": 196366922,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "AI Photo Editor - AI Morph",
       "bundleIdentifier": "photo.editor.snapai",
       "developerName": "AI Morph",
@@ -30656,38 +30688,6 @@
           "localizedDescription": "This version includes the ad-free modification for uninterrupted gameplay, along with performance improvements and a smoother experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07686.ipa",
           "size": 177184215,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Match Junk: Triple Tile Puzzle",
-      "bundleIdentifier": "games.match.junk",
-      "developerName": "SayGames LTD",
-      "subtitle": "Triple tile matching with free in-app purchases",
-      "localizedDescription": "Match Junk is a relaxing triple tile matching game where you spot three identical objects and tap them to clear the board before the timer runs out. This enhanced build includes a free store, allowing you to make in-app purchases without being charged.\n\nEnjoy the full game with tons of fun items, unique gameplay, and offline play. Use boosters like shuffle to help you when you get stuck, and progress through levels at your own pace. The free store lets you acquire coins and other items to enhance your experience.\n\nPlease note: This version includes a free store feature where purchases are not charged. Use responsibly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07625.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07630.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07626.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07627.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07628.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07629.jpg"
-      ],
-      "category": "Games",
-      "version": "1.11.1",
-      "versionDate": "2026-12-14T09:27:21.636+00:00",
-      "versionDescription": "Version 1.11.1 includes the free store feature and general improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07631.ipa",
-      "size": 161458858,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.11.1",
-          "date": "2026-12-14T09:27:21.636+00:00",
-          "localizedDescription": "Version 1.11.1 includes the free store feature and general improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07631.ipa",
-          "size": 161458858,
           "minOSVersion": "15.0"
         }
       ]
