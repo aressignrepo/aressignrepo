@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Adobe Express: Create Anything",
+      "bundleIdentifier": "com.adobe.post",
+      "developerName": "Adobe Inc.",
+      "subtitle": "Premium unlocked: AI design, video & photo editing",
+      "localizedDescription": "Adobe Express is the quick and easy app for creating on-brand content, from social posts and videos to flyers and logos. This enhanced build unlocks the premium subscription, giving you full access to the complete library of templates, Adobe Stock assets, premium fonts, and advanced AI-powered tools without any cost.\n\nWith the premium features unlocked, you can use Firefly generative AI to create images from text, remove backgrounds in one tap, generate captions automatically, and access exclusive design elements. Enjoy unlimited exports, advanced video editing with transitions and effects, and Photoshop-powered filters. The app is designed for beginners and seasoned creators alike, making it simple to produce high-quality marketing materials and personal projects.\n\nThis version includes all premium benefits, allowing you to explore every feature and asset. Simply sign in with any account, select the top-tier plan, and complete the purchase flow to activate your premium subscription. The app will then be fully unlocked for your use.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11802.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11803.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11805.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11804.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11807.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11806.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "31.3.1",
+      "versionDate": "2026-12-15T05:40:51.443+00:00",
+      "versionDescription": "Version 31.3.1 includes the premium subscription unlock, providing full access to all templates, assets, and AI tools. Sign in with any account and follow the purchase flow to activate the premium features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11808.ipa",
+      "size": 151647176,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "31.3.1",
+          "date": "2026-12-15T05:40:51.443+00:00",
+          "localizedDescription": "Version 31.3.1 includes the premium subscription unlock, providing full access to all templates, assets, and AI tools. Sign in with any account and follow the purchase flow to activate the premium features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11808.ipa",
+          "size": 151647176,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Remove person - Removex",
       "bundleIdentifier": "com.rosenburgergames.Removex",
       "developerName": "Ben Does Apps Ltd",
@@ -30775,38 +30807,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05743.ipa",
           "size": 96865966,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Squishmallows Match",
-      "bundleIdentifier": "com.eastsidegames.squishmallows",
-      "developerName": "Zaibatsu Interactive",
-      "subtitle": "Match-3 puzzle with auto-win and unlimited lives",
-      "localizedDescription": "Squishmallows Match is a relaxing match-3 puzzle game where you collect adorable Squishmallows by solving fun challenges. This enhanced build includes a built-in mod menu that lets you activate auto-win and unlimited lives, making every level a breeze.\n\nWith auto-win enabled, puzzles complete themselves so you can quickly unlock rare Squishmallows and expand your collection without frustration. The unlimited lives feature (set to 0) removes all waiting, letting you play as much as you want without interruptions. Enjoy the cozy world of Squishmallows with these powerful tweaks that put the focus on collecting and customizing your squad.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05664.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05668.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05665.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05666.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05669.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05667.jpg"
-      ],
-      "category": "Games",
-      "version": "1.17.0",
-      "versionDate": "2026-12-14T08:49:52.281+00:00",
-      "versionDescription": "Initial release of the tweaked version with auto-win and unlimited lives features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05670.ipa",
-      "size": 265452345,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.17.0",
-          "date": "2026-12-14T08:49:52.281+00:00",
-          "localizedDescription": "Initial release of the tweaked version with auto-win and unlimited lives features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05670.ipa",
-          "size": 265452345,
-          "minOSVersion": "15.0"
         }
       ]
     }
