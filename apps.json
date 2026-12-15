@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Clearify AI Photo Restorer",
+      "bundleIdentifier": "com.restoreoldphotos",
+      "developerName": "Ege Alp",
+      "subtitle": "AI photo restorer with premium features unlocked",
+      "localizedDescription": "Clearify is a smart photo editor that uses artificial intelligence to improve the quality of old, blurry, or damaged photos. This enhanced build unlocks all premium features, giving you full access to every restoration tool without limitations.\n\nWith premium activated, you can sharpen soft or blurry faces, colorize black and white photos, upscale low-resolution images up to 4x in HD, and compare results with a before/after slider. The app works fast, requires no editing skills, and keeps your photos private.\n\nPerfect for restoring old family photos, faded or scratched prints, and low-quality pictures. Enjoy the complete AI-powered restoration experience with no watermarks or restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09752.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09753.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09757.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09756.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09755.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09754.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.32",
+      "versionDate": "2026-12-15T03:36:32.34+00:00",
+      "versionDescription": "Premium features activated. Compatible with iOS 17 and above.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09764.ipa",
+      "size": 9580938,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "3.32",
+          "date": "2026-12-15T03:36:32.34+00:00",
+          "localizedDescription": "Premium features activated. Compatible with iOS 17 and above.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09764.ipa",
+          "size": 9580938,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Motionleap 3D Photo Animator",
       "bundleIdentifier": "com.lightricks.Enlight-Phoenix",
       "developerName": "Lightricks Ltd.",
@@ -30815,38 +30847,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03454.ipa",
           "size": 150571258,
           "minOSVersion": "18.6"
-        }
-      ]
-    },
-    {
-      "name": "ByeNoise - Video Audio Editor",
-      "bundleIdentifier": "com.ofiry.VideoNoiseCleaner",
-      "developerName": "Ofir Yagil",
-      "subtitle": "AI noise remover for video & audio with unlocked features",
-      "localizedDescription": "ByeNoise combines powerful AI noise reduction with a complete video and audio editor. Remove wind, hiss, hum, buzz, and distracting background sounds, then edit, enhance, volume boost, subtitle, and export your content in one app. This enhanced build unlocks all premium features so you can clean up noisy interviews, podcasts, videos, and recordings without limitations.\n\nWith all features unlocked, you get full access to both AI noise reduction modes, including the one built for speech, plus advanced editing tools. Combine video and audio clips across multiple tracks, trim, split, merge, and arrange with precise timeline controls, and add smooth transitions.\n\nFine-tune audio with noise reduction, auto voice level, volume boost, equalizer, pitch, speed, and reverb. Automatically generate subtitles on your device and customize their text, timing, and style. Export polished, clear content in just a few taps.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03488.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03483.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03495.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03507.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03515.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03492.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.3.44",
-      "versionDate": "2026-12-14T08:04:58.526+00:00",
-      "versionDescription": "Unlocked all premium features for full access to AI noise reduction and advanced editing tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03523.ipa",
-      "size": 31479411,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "1.3.44",
-          "date": "2026-12-14T08:04:58.526+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to AI noise reduction and advanced editing tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03523.ipa",
-          "size": 31479411,
-          "minOSVersion": "15.6"
         }
       ]
     }
