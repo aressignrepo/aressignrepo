@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Athkari Premium",
+      "bundleIdentifier": "com.mbh.athkari",
+      "developerName": "MBH LTD",
+      "subtitle": "Ad-free Athkar, Quran & Dua with premium unlocked",
+      "localizedDescription": "Athkari helps you remember Allah throughout the day with morning and evening athkar, sleep duas, a digital tasbih counter, Quran reading, and Qibla direction. This enhanced build unlocks all premium features so you can focus fully on your worship without interruptions.\n\nPremium features are activated in this version, giving you complete access to reading athkar and the Holy Quran along with many additional benefits. Enjoy an ad-free experience, voice counting for dhikr, customizable tasbih designs, and the ability to add and edit your own athkar and duas.\n\nAll premium capabilities are included, allowing you to use the app seamlessly for daily remembrance, Quran recitation, and spiritual growth.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10777.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10779.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10778.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10780.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10781.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10782.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "3.8.43",
+      "versionDate": "2026-12-15T04:29:02.664+00:00",
+      "versionDescription": "Premium features activated. Enjoy full access to athkar, Quran reading, and all premium benefits.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10783.ipa",
+      "size": 35375343,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.8.43",
+          "date": "2026-12-15T04:29:02.664+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full access to athkar, Quran reading, and all premium benefits.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10783.ipa",
+          "size": 35375343,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Reveri Relief in Minutes",
       "bundleIdentifier": "com.reveri.reverihealth",
       "developerName": "Reveri Health, Inc.",
@@ -30785,38 +30817,6 @@
           "localizedDescription": "Premium features are unlocked in this version, with stability fixes for a smoother workout experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04584.ipa",
           "size": 27229861,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Strava: Run, Bike, Walk",
-      "bundleIdentifier": "com.strava.stravaride",
-      "developerName": "Strava, Inc.",
-      "subtitle": "Fitness tracking with premium features unlocked",
-      "localizedDescription": "Strava is the social fitness app that tracks your runs, rides, walks, hikes, and more than 50 other sport types. This enhanced build unlocks the premium feature set so you can access subscription tools without restrictions.\n\nWith the unlocked features, you can explore routes, analyze your performance with advanced metrics, compare segment efforts on leaderboards, and enjoy the full social experience with friends and clubs. All core tracking and community features remain intact, while the paid tier capabilities are available from the start.\n\nWhether you are training for a race or staying active, this version gives you the complete Strava experience with premium access enabled.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04476.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04457.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04450.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04461.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04473.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04437.jpg"
-      ],
-      "category": "Utilities",
-      "version": "383.0.1",
-      "versionDate": "2026-12-14T08:14:49.258+00:00",
-      "versionDescription": "Version 383.0.1 with premium features unlocked for full access to subscription tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04498.ipa",
-      "size": 125886952,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "383.0.1",
-          "date": "2026-12-14T08:14:49.258+00:00",
-          "localizedDescription": "Version 383.0.1 with premium features unlocked for full access to subscription tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04498.ipa",
-          "size": 125886952,
           "minOSVersion": "10.0"
         }
       ]
