@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Polarr: Photo Filters & Editor",
+      "bundleIdentifier": "co.polarr.ppe",
+      "developerName": "Polarrcan Software Inc",
+      "subtitle": "All premium features unlocked in this photo editor",
+      "localizedDescription": "Polarr is a powerful photo editor with advanced AI tools and millions of filters created by the community. This enhanced build unlocks all premium features, giving you full access to every tool and filter without a subscription. Simply tap on any purchase option and cancel to activate the unlocked features.\n\nWith all features unlocked, you can use Retouch AI for face and skin adjustments, selective AI masks for sky, person, and background, and a wide range of overlays like gradients and weather effects. You also get full access to global adjustments including light, color, HSL, curves, and LUTs, plus the ability to search, create, and share your own filters. All premium filters and tools are available immediately.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14270.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14273.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14272.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14274.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14271.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14275.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.12.1",
+      "versionDate": "2026-12-15T16:47:53.165+00:00",
+      "versionDescription": "Version 6.12.1 includes all premium features unlocked. Tap on any purchase option and cancel to activate.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14276.ipa",
+      "size": 192181321,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "6.12.1",
+          "date": "2026-12-15T16:47:53.165+00:00",
+          "localizedDescription": "Version 6.12.1 includes all premium features unlocked. Tap on any purchase option and cancel to activate.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14276.ipa",
+          "size": 192181321,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "AI Clothes Changer Pro",
       "bundleIdentifier": "com.app.outfitai",
       "developerName": "AI Clothes Changer",
@@ -30387,32 +30419,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08592.ipa",
           "size": 47416778,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Anime Slayer",
-      "bundleIdentifier": "com.rahiazathar.animequest",
-      "developerName": "Rahi Azathar",
-      "subtitle": "All your anime in one place with premium features unlocked",
-      "localizedDescription": "Anime Slayer brings all of your favorite anime together in one convenient app, making it easy to discover, stream, and organize series from a wide range of genres. This enhanced build unlocks the premium features so you can enjoy the full experience without restrictions.\n\nWith the premium features unlocked, you get access to the complete anime library and all advanced capabilities the app offers, with no paywalls or feature limits. Browse, watch, and keep track of your anime in a clean, straightforward interface designed for fans.\n\nThis version is built for iOS 10.0 and later and delivers the full Anime Slayer experience with all premium options enabled from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08585.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "4",
-      "versionDate": "2026-12-14T19:52:18.013+00:00",
-      "versionDescription": "Version 4 of Anime Slayer with all premium features unlocked, giving full access to the anime library and advanced options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08586.ipa",
-      "size": 22282199,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "4",
-          "date": "2026-12-14T19:52:18.013+00:00",
-          "localizedDescription": "Version 4 of Anime Slayer with all premium features unlocked, giving full access to the anime library and advanced options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08586.ipa",
-          "size": 22282199,
-          "minOSVersion": "10.0"
         }
       ]
     }
