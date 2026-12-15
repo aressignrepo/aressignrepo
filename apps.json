@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "QIMA Value - Trading Signals",
+      "bundleIdentifier": "com.qima.finance",
+      "developerName": "QIMA Techhub Limited",
+      "subtitle": "Premium trading signals for stocks, gold & indices",
+      "localizedDescription": "QIMA Value is a comprehensive investment tool covering US stocks, gold, and global indices. This enhanced build activates premium features, giving you full access to real-time market tracking, buy and sell signals, and instant alerts so you can seize opportunities as they appear.\n\nWith premium unlocked, you can follow professional investment strategies and advisory services, receive daily market insights, and make more systematic, professional decisions. The app delivers actionable signals and strategic portfolio ideas to help you capture market moves with greater efficiency.\n\nStay ahead of the market with real-time monitoring of key indices like S&P 500 and Nasdaq, along with gold and US equities. Premium features ensure you never miss important movements with immediate notifications and expert guidance.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11685.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11688.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11686.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11684.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11687.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11689.jpg"
+      ],
+      "category": "Finance",
+      "version": "1.6.63",
+      "versionDate": "2026-12-15T05:22:42.611+00:00",
+      "versionDescription": "Premium features activated in version 1.6.63. Enjoy full access to real-time signals, professional strategies, and daily market insights.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11690.ipa",
+      "size": 54605950,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.6.63",
+          "date": "2026-12-15T05:22:42.611+00:00",
+          "localizedDescription": "Premium features activated in version 1.6.63. Enjoy full access to real-time signals, professional strategies, and daily market insights.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11690.ipa",
+          "size": 54605950,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Verba AI Captions Reels Maker",
       "bundleIdentifier": "ai.verba.ios",
       "developerName": "Verba Creative Inc.",
@@ -30776,38 +30808,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05506.ipa",
           "size": 137986476,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Tenmin - Language Learning",
-      "bundleIdentifier": "ai.tenmin.ios",
-      "developerName": "Viktor Shen",
-      "subtitle": "AI language tutor with all premium features unlocked",
-      "localizedDescription": "Tenmin is your personal AI language tutor, designed to help you master a new language through natural, human-like conversations. This enhanced build unlocks all premium features, giving you full access to every lesson, scenario, and tool without restrictions. Simply sign in with your Google account to start learning.\n\nWith the unlocked version, you can practice speaking live with an AI tutor that adapts to your needs, use the interactive whiteboard for visual vocabulary and lesson plans, correct your pronunciation, roleplay real-life scenarios, discuss trending news, and more. Whether you're learning English, French, Korean, or any other language, Tenmin makes immersive language learning fun and effective.\n\nAll premium content is available immediately, including advanced conversation practice, personalized feedback, and dynamic whiteboard lessons. Enjoy a seamless learning experience with no paywalls or limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05480.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05476.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05474.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05475.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05478.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05477.jpg"
-      ],
-      "category": "Education",
-      "version": "0.2.15",
-      "versionDate": "2026-12-14T08:36:17.546+00:00",
-      "versionDescription": "Enhanced version with all premium features unlocked. Sign in with Google to access the full language learning experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05498.ipa",
-      "size": 73376187,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "0.2.15",
-          "date": "2026-12-14T08:36:17.546+00:00",
-          "localizedDescription": "Enhanced version with all premium features unlocked. Sign in with Google to access the full language learning experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05498.ipa",
-          "size": 73376187,
-          "minOSVersion": "16.0"
         }
       ]
     }
