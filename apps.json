@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MusicSmart - Liner Notes",
+      "bundleIdentifier": "br.com.marcosatanaka.musicwhiz",
+      "developerName": "Loop Apps LTDA",
+      "subtitle": "Premium unlocked music credits, lyrics & liner notes",
+      "localizedDescription": "MusicSmart reveals detailed song and artist credits, including writers, producers, and engineers. It connects with Apple Music, Spotify, and Shazam to explore music creation details. This enhanced build unlocks all premium features, giving you full access to liner notes, credits, lyrics, and more without restrictions.\n\nWith premium activated, you can dive deep into the creative process behind any song. Access high-resolution album covers, booklets, disc art, and inlays. Explore Smart Sections and Roles/Instruments Insights to understand each contributor's role. Share music from Apple Music or Spotify, or use Shazam to identify songs playing around you and instantly view their credits.\n\nThis version also includes song lyrics support, with options to translate lyrics into your preferred language and generate explanations of their meaning using Apple Intelligence on supported devices. Copy and share original lyrics and translations easily. Requires iOS 17 or later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11698.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11700.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11703.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11702.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11699.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11701.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "2.3.7",
+      "versionDate": "2026-12-15T05:23:18.727+00:00",
+      "versionDescription": "Premium features activated. Includes song lyrics support with translation and Apple Intelligence explanations. Requires iOS 17 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11704.ipa",
+      "size": 24532277,
+      "minOSVersion": "17",
+      "versions": [
+        {
+          "version": "2.3.7",
+          "date": "2026-12-15T05:23:18.727+00:00",
+          "localizedDescription": "Premium features activated. Includes song lyrics support with translation and Apple Intelligence explanations. Requires iOS 17 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11704.ipa",
+          "size": 24532277,
+          "minOSVersion": "17"
+        }
+      ]
+    },
+    {
       "name": "MusicBox Catalog and Organize",
       "bundleIdentifier": "br.com.marcosatanaka.musicbox",
       "developerName": "Loop Apps LTDA",
@@ -30776,38 +30808,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05535.ipa",
           "size": 46261917,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Decor AI: Home Interior Design",
-      "bundleIdentifier": "com.homeai.housedesign.designhome",
-      "developerName": "Kien Quyet Vu",
-      "subtitle": "AI room redesign with 35+ styles, all features unlocked",
-      "localizedDescription": "Decor AI: Home Interior Design lets you snap a photo of any room and see it completely redesigned in seconds. This enhanced build comes with all premium features unlocked, so you can explore every design style and tool without restrictions.\n\nKeep your existing layout and experiment with modern, Japandi, Scandinavian, boho, and more than 35 other interior styles applied to your real space before you buy or renovate. Simply upload a photo, choose your preferred style, and generate stunning design concepts for living rooms, bedrooms, kitchens, and bathrooms. Visualize furniture, décor, paint colors, and materials instantly, and discover personalized layouts and trending home design ideas.\n\nWith all features unlocked, you can freely test house design concepts, compare styles, and plan your renovation with confidence. Whether you are refreshing a single room or reimagining an entire home, Decor AI gives you creative inspiration and realistic previews before making costly changes.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05403.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05420.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05410.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05408.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05414.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05438.jpg"
-      ],
-      "category": "AI & Smart Tools",
-      "version": "1.1.0",
-      "versionDate": "2026-12-14T08:36:28.475+00:00",
-      "versionDescription": "Enhanced version 1.1.0 with all features unlocked. Includes the full AI interior design experience with 35+ styles and instant room visualization.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05493.ipa",
-      "size": 96733872,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2026-12-14T08:36:28.475+00:00",
-          "localizedDescription": "Enhanced version 1.1.0 with all features unlocked. Includes the full AI interior design experience with 35+ styles and instant room visualization.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05493.ipa",
-          "size": 96733872,
-          "minOSVersion": "10.0"
         }
       ]
     }
