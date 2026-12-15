@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VDIT - Video Caption Editor",
+      "bundleIdentifier": "me.imgbase.videoday",
+      "developerName": "ImgBase, Inc.",
+      "subtitle": "Premium unlocked AI video editor with captions & effects",
+      "localizedDescription": "VDIT is a powerful AI-powered video editor that turns speech into captions and helps you create polished Reels, Shorts, and vlogs on iPhone and iPad. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without any subscription or in-app purchases.\n\nWith premium activated, you can use AI Auto Cut to automatically edit highlights, generate captions from speech on your device, enhance clarity, remove backgrounds, reduce video and audio noise, and use Object Tracking to make text, stickers, and picture-in-picture layers follow moving subjects. You also get access to AI Templates, Christmas Sticker Pack, and other creative tools.\n\nEdit faster with AI, create videos from text, images, and voiceovers with captions, background music, and sound effects. All premium features are unlocked for a seamless editing experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11623.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11625.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11622.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11626.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11627.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11624.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.3.0",
+      "versionDate": "2026-12-15T05:18:10.793+00:00",
+      "versionDescription": "Premium features activated. Includes AI Templates, Christmas Sticker Pack, and all advanced editing tools unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11628.ipa",
+      "size": 213315947,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "4.3.0",
+          "date": "2026-12-15T05:18:10.793+00:00",
+          "localizedDescription": "Premium features activated. Includes AI Templates, Christmas Sticker Pack, and all advanced editing tools unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11628.ipa",
+          "size": 213315947,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "DataCamp Data Science & AI",
       "bundleIdentifier": "com.datacamp",
       "developerName": "Datacamp",
@@ -30778,37 +30810,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05527.ipa",
           "size": 21099187,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "DermAi",
-      "bundleIdentifier": "ai.skinscanner.molechecker.dermai",
-      "developerName": "PALMX APPS LTD",
-      "subtitle": "AI mole checker & skin scanner with all features unlocked",
-      "localizedDescription": "DermAi is an AI-powered skin analysis and mole monitoring app that helps you stay proactive about your skin health. This enhanced build comes with all premium features unlocked, giving you full access to the complete DermAi toolkit without any restrictions.\n\nUse the AI mole scanner to capture and analyze moles or skin spots directly from your phone, and track changes over time with photo-based monitoring and reminders. The cosmetic scanner and ingredient checker help you evaluate skincare products for suitability with your skin, while the AI chat assistant provides educational skin health information based on your concerns. All reports are presented in a clear, user-friendly format so you can better understand your skin.\n\nThis version unlocks every feature, so you can enjoy the full DermAi experience right away. Please note that DermAi is intended for educational and informational purposes only and is not a substitute for professional medical advice or diagnosis.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05386.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05384.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05383.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05385.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05382.jpg"
-      ],
-      "category": "AI & Smart Tools",
-      "version": "1.7.19",
-      "versionDate": "2026-12-14T08:35:58.004+00:00",
-      "versionDescription": "This build includes all features unlocked, giving you full access to the AI mole scanner, skin tracking, cosmetic scanner, and AI chat assistant. Version 1.7.19 also includes general performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05427.ipa",
-      "size": 30946138,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "1.7.19",
-          "date": "2026-12-14T08:35:58.004+00:00",
-          "localizedDescription": "This build includes all features unlocked, giving you full access to the AI mole scanner, skin tracking, cosmetic scanner, and AI chat assistant. Version 1.7.19 also includes general performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05427.ipa",
-          "size": 30946138,
-          "minOSVersion": "15.5"
         }
       ]
     }
