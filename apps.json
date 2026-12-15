@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "PodBuddy - Podcast Videos",
+      "bundleIdentifier": "io.fadel.socialwave",
+      "developerName": "Fadel.io OU",
+      "subtitle": "Create podcast videos with waveforms, unlocked features",
+      "localizedDescription": "PodBuddy makes it easy to turn your audio content into engaging videos with waveforms and progress bars that react to your audio. This enhanced build unlocks the app's premium features, giving you full access to all design tools and export options without restrictions.\n\nWhether you're a podcaster, radio show producer, or musician, PodBuddy lets you search for podcast episodes or import audio from Files, trim to the perfect segment, and design your post in an interactive editor. Share your generated videos to Instagram, TikTok, Snapchat, Facebook, or any platform that supports video. The app supports Story, Post, Square, and Landscape formats, and all premium features are unlocked in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15150.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15151.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15152.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15153.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.25",
+      "versionDate": "2026-12-15T19:13:58.248+00:00",
+      "versionDescription": "Unlocked all premium features and included stability fixes for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15154.ipa",
+      "size": 11075096,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.25",
+          "date": "2026-12-15T19:13:58.248+00:00",
+          "localizedDescription": "Unlocked all premium features and included stability fixes for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15154.ipa",
+          "size": 11075096,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "GoDaddy Studio",
       "bundleIdentifier": "com.gopotluck.over",
       "developerName": "GoDaddy Mobile LLC",
@@ -30741,32 +30771,6 @@
           "localizedDescription": "Initial release of Trigodpats 1.0.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09221.ipa",
           "size": 202098418,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Epic Empire: Tower Defence",
-      "bundleIdentifier": "org.nxnative.010064002330a000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch tower defense game for iPhone 16 and iOS 26+",
-      "localizedDescription": "Epic Empire: Tower Defence is a Nintendo Switch tower defense game brought to iPhone. This build is designed for iPhone 16 and newer devices and requires iOS 26 or later.\n\nBuild and upgrade your defenses, manage resources, and hold off waves of enemies in a full tower defense experience. The IPA is provided as a direct installable package with no additional tweaks or modifications injected.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09212.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T00:50:19.86+00:00",
-      "versionDescription": "Initial release of Epic Empire: Tower Defence version 1.0.0 for iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09213.ipa",
-      "size": 175012343,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T00:50:19.86+00:00",
-          "localizedDescription": "Initial release of Epic Empire: Tower Defence version 1.0.0 for iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09213.ipa",
-          "size": 175012343,
           "minOSVersion": "26.0"
         }
       ]
