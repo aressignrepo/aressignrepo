@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Windy.com: Weather & Radar",
+      "bundleIdentifier": "com.windytv.ios",
+      "developerName": "Windyty, SE",
+      "subtitle": "Premium weather app with all features unlocked",
+      "localizedDescription": "Windy.com is a powerful weather visualization app that provides highly accurate forecasts using the best available weather models. This enhanced build unlocks all premium features, giving you full access to advanced weather tools without any restrictions.\n\nWith premium activated, you can explore more than 50 weather maps, including rain radar, satellite imagery, wind, temperature, and precipitation layers. Track storms, lightning, and other weather events in real time with high-resolution data from trusted sources like NOAA, ECMWF, and GFS.\n\nEnjoy an ad-free experience and access all premium layers and features, making it easier to monitor weather conditions for any location worldwide.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11634.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11639.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11636.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11635.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11637.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11638.jpg"
+      ],
+      "category": "Utilities",
+      "version": "51.020117.17510201",
+      "versionDate": "2026-12-15T05:18:40.791+00:00",
+      "versionDescription": "Premium features activated in this version. Enjoy full access to all weather tools and layers.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11640.ipa",
+      "size": 54217958,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "51.020117.17510201",
+          "date": "2026-12-15T05:18:40.791+00:00",
+          "localizedDescription": "Premium features activated in this version. Enjoy full access to all weather tools and layers.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11640.ipa",
+          "size": 54217958,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "VDIT - Video Caption Editor",
       "bundleIdentifier": "me.imgbase.videoday",
       "developerName": "ImgBase, Inc.",
@@ -30778,38 +30810,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05472.ipa",
           "size": 44507279,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Omni AI: Chat & GPT Assistant",
-      "bundleIdentifier": "com.ai.chat.bot.assistant",
-      "developerName": "Bridge Softwares",
-      "subtitle": "All-in-one AI chat with premium features unlocked",
-      "localizedDescription": "Omni AI brings the world's leading AI models together in a single, powerful chat app. Ask anything and get clear answers in seconds, with support for ChatGPT, Claude, Gemini, Grok, DeepSeek, and more. This enhanced build unlocks all premium features, giving you unrestricted access to every model and tool without a subscription.\n\nSwitch between top AI models in any conversation, generate images and videos from text prompts, summarize YouTube videos, and upload PDFs or photos to ask questions about them. Use voice input instead of typing, snap a photo of a math problem for step-by-step solutions, and search the web for up-to-date answers. Everything is available with no limits.\n\nThis version removes all paywalls and feature restrictions, so you can enjoy the full Omni AI experience from the moment you open the app. No ads, no subscriptions, just unlimited access to the most advanced AI assistants in one place.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05516.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05517.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05515.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05519.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05520.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05518.jpg"
-      ],
-      "category": "AI & Smart Tools",
-      "version": "11.1.0",
-      "versionDate": "2026-12-14T08:36:03.566+00:00",
-      "versionDescription": "Premium features unlocked in version 11.1.0. Enjoy full access to all AI models and tools without any subscription.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05527.ipa",
-      "size": 21099187,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "11.1.0",
-          "date": "2026-12-14T08:36:03.566+00:00",
-          "localizedDescription": "Premium features unlocked in version 11.1.0. Enjoy full access to all AI models and tools without any subscription.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05527.ipa",
-          "size": 21099187,
-          "minOSVersion": "17.0"
         }
       ]
     }
