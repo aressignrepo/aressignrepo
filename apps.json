@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Ready or Nowhere",
+      "bundleIdentifier": "org.nxnative.0100aaf02813c000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game ported to iPhone 16 and newer",
+      "localizedDescription": "Ready or Nowhere is a Nintendo Switch game brought to iPhone as a standalone IPA. This build is specifically ported for iPhone 16 and newer models and requires iOS 26 or later to run.\n\nExperience the full game on supported devices with no additional tweaks or modifications included. The IPA is ready to install and play on compatible hardware.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09714.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T03:35:10.09+00:00",
+      "versionDescription": "Initial release of Ready or Nowhere for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09715.ipa",
+      "size": 1138151778,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T03:35:10.09+00:00",
+          "localizedDescription": "Initial release of Ready or Nowhere for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09715.ipa",
+          "size": 1138151778,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Football 26 League Superstar",
       "bundleIdentifier": "org.nxnative.0100293027dea000",
       "developerName": "NXNative",
@@ -30816,38 +30842,6 @@
           "localizedDescription": "Premium features unlocked in this build. Enjoy full access to all measurement tools without any purchase.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03518.ipa",
           "size": 6300391,
-          "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Prayer Now : Azan Prayer Times",
-      "bundleIdentifier": "com.Approcks.prayer.time.now",
-      "developerName": "Approcks",
-      "subtitle": "Ad-free Islamic prayer times, Azan, Quran & Qibla app",
-      "localizedDescription": "Prayer Now is a comprehensive Islamic app that provides accurate prayer times, Azan notifications, Quran reading and listening, Qibla direction, and daily remembrances for Muslims worldwide. This enhanced build removes all advertisements, allowing you to focus on your worship without interruptions.\n\nEnjoy ad-free access to all core features including prayer time calculations based on your location, a variety of famous Azan voices, the complete Holy Quran with audio recitations, Qibla finder, and Islamic greeting cards. The app works with or without an internet connection for prayer times, ensuring reliability wherever you are.\n\nThis version is optimized for a clean and seamless experience, with no ads and improved performance, making it easier to maintain your daily spiritual routine.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03353.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03355.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03358.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03354.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03356.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03357.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "3.0.17",
-      "versionDate": "2026-12-14T08:04:54.078+00:00",
-      "versionDescription": "Advertisements removed for a cleaner experience. Bug fixes and performance optimizations included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03359.ipa",
-      "size": 279156150,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "3.0.17",
-          "date": "2026-12-14T08:04:54.078+00:00",
-          "localizedDescription": "Advertisements removed for a cleaner experience. Bug fixes and performance optimizations included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03359.ipa",
-          "size": 279156150,
           "minOSVersion": "15.6"
         }
       ]
