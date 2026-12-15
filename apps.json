@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "DataCamp Data Science & AI",
+      "bundleIdentifier": "com.datacamp",
+      "developerName": "Datacamp",
+      "subtitle": "Premium unlocked AI, Python, SQL & data courses",
+      "localizedDescription": "DataCamp is a leading educational platform for learning data science, AI, programming, and analytics. This enhanced build unlocks all Premium features, giving you full access to the complete course library, interactive exercises, real-world projects, and AI-powered learning tools without any subscription restrictions.\n\nWith Premium activated, you can master Python, SQL, R, data engineering, machine learning, and AI skills through hands-on courses and earn industry-recognized certifications. The app includes AI-driven guidance, personalized learning paths, and offline access to course materials, all ad-free and fully unlocked.\n\nWhether you are a beginner or an experienced professional, this version provides unlimited access to DataCamp's entire curriculum, including advanced AI training and career-focused tracks, so you can learn at your own pace and achieve your goals.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11211.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11214.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11212.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11215.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11213.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11216.jpg"
+      ],
+      "category": "Education",
+      "version": "165.0.0",
+      "versionDate": "2026-12-15T04:50:24.97+00:00",
+      "versionDescription": "Premium features activated. Enjoy full access to all courses, AI tools, and certifications without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11217.ipa",
+      "size": 35139390,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "165.0.0",
+          "date": "2026-12-15T04:50:24.97+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full access to all courses, AI tools, and certifications without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11217.ipa",
+          "size": 35139390,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Paraphrasing Tool Rewriter",
       "bundleIdentifier": "com.tr.paraphrasingtool.rewritertool.textrewriter",
       "developerName": "Talha Rehman",
@@ -30756,38 +30788,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04897.ipa",
           "size": 372607946,
           "minOSVersion": "16.3"
-        }
-      ]
-    },
-    {
-      "name": "TELEceres",
-      "bundleIdentifier": "ph.telegra.Telegraph",
-      "developerName": "Telegram FZ-LLC",
-      "subtitle": "Telegram with anti-delete, ghost mode, downloads & call recorder",
-      "localizedDescription": "TELEceres is an enhanced Telegram client that adds powerful privacy and media tools on top of the fast, synced messaging you already know. This build keeps deleted messages visible, lets you view stories and messages in ghost mode, and removes the usual limits on temporary and self-destructing media.\n\nYou can upload voice notes directly from your studio or files, download stories of every type, and save restricted or locked content with a single tap. A full call recording system is built in, along with advanced appearance customization (experimental). Message translation works both for individual messages and live in-chat, and an edit history log shows how messages have changed over time. Compatibility is maintained with the latest Telegram release, and the restricted media saving system has been refined for reliability.\n\nWhether you want to keep a record of conversations, save media that would otherwise disappear, or simply personalize how Telegram looks and behaves, TELEceres bundles these extras into one clean client.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05067.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05078.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05076.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05068.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05066.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05077.jpg"
-      ],
-      "category": "Social",
-      "version": "1.1",
-      "versionDate": "2026-12-14T08:29:30.961+00:00",
-      "versionDescription": "Version 1.1 adds message translation with live in-chat support, an edit history log for messages, and fixes to the restricted media saving system. Compatibility updated for the latest Telegram release.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05079.ipa",
-      "size": 81250497,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.1",
-          "date": "2026-12-14T08:29:30.961+00:00",
-          "localizedDescription": "Version 1.1 adds message translation with live in-chat support, an edit history log for messages, and fixes to the restricted media saving system. Compatibility updated for the latest Telegram release.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05079.ipa",
-          "size": 81250497,
-          "minOSVersion": "15.0"
         }
       ]
     }
