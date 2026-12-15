@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo Eraser - Remove Objects",
+      "bundleIdentifier": "LB-Software.PhotoEraser",
+      "developerName": "AI Photo Editor Lab SRL",
+      "subtitle": "AI object removal with all premium features unlocked",
+      "localizedDescription": "Photo Eraser is an AI-powered photo editing app that removes unwanted objects, people, and background clutter from your pictures and seamlessly reconstructs the background for a natural, invisible edit. This enhanced build unlocks all premium features, so you can use every tool without being prompted to purchase.\n\nWith the AI Super Eraser, advanced generative models reconstruct intricate backgrounds after an object is removed, delivering professional-quality results in just a few taps. The intuitive editing tools are designed to speed up your workflow, letting you erase distractions and refine your photos quickly and easily.\n\nAll premium tools and features are unlocked in this version, giving you full access to the app's object removal and background reconstruction capabilities with no purchase prompts.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13723.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13724.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13726.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13725.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13727.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13728.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.9",
+      "versionDate": "2026-12-15T13:47:48.787+00:00",
+      "versionDescription": "Version 3.9 includes all premium features unlocked, so no purchase prompts appear, along with general bug fixes and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13729.ipa",
+      "size": 118963302,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "3.9",
+          "date": "2026-12-15T13:47:48.787+00:00",
+          "localizedDescription": "Version 3.9 includes all premium features unlocked, so no purchase prompts appear, along with general bug fixes and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13729.ipa",
+          "size": 118963302,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Background Eraser - Remove BG",
       "bundleIdentifier": "com.backgrounderaser.photoeditor",
       "developerName": "Background Eraser",
@@ -30632,38 +30664,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07721.ipa",
           "size": 238842270,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Auto-Battle Got Me Killed",
-      "bundleIdentifier": "com.kgameboys.abgmk",
-      "developerName": "Sehyeon Heo",
-      "subtitle": "Roguelike auto-battler with damage, defense & gold multipliers",
-      "localizedDescription": "Auto-Battle Got Me Killed is a roguelike extraction auto-battler where your character fights on their own and you decide when to push deeper or escape with your loot. This enhanced build adds a set of gameplay modifiers that let you tune the challenge and rewards to your liking.\n\nIncluded in this version are a damage multiplier that boosts your automatic combat power, a defense multiplier that reduces incoming damage from every hit, and a gold multiplier so you earn more coins each run. The x2 speed mode and auto-play are enabled for faster, uninterrupted battles, and ads have been removed so you can keep playing without breaks.\n\nUse these options to experiment with builds, farm gold more efficiently, and survive deeper dungeon floors while still enjoying the core risk-and-reward extraction loop.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07765.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07768.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07764.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07766.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07769.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07767.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.74",
-      "versionDate": "2026-12-14T09:29:09.907+00:00",
-      "versionDescription": "Version 1.0.74 includes damage, defense, and gold multipliers, enabled x2 speed and auto-play, and an ad-free experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07770.ipa",
-      "size": 158216459,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.0.74",
-          "date": "2026-12-14T09:29:09.907+00:00",
-          "localizedDescription": "Version 1.0.74 includes damage, defense, and gold multipliers, enabled x2 speed and auto-play, and an ad-free experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07770.ipa",
-          "size": 158216459,
-          "minOSVersion": "16.0"
         }
       ]
     }
