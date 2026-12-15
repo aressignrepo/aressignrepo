@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Chat Smith AI Chatbot & Agent",
+      "bundleIdentifier": "co.vulcanlabs.moodtracker",
+      "developerName": "Chat Smith OpCo",
+      "subtitle": "Premium unlocked AI chatbot with unlimited chats and tools",
+      "localizedDescription": "Chat Smith is a powerful AI chatbot and assistant for work, study, and everyday life, built on advanced models like GPT-6 Sol, GPT-5, GPT-4, Claude Sonnet 5, Gemini 3, and more. This enhanced build activates premium features, giving you unlimited AI conversations and access to all creative and productivity tools without subscription fees.\n\nWith premium unlocked, you can chat freely with the AI, use the AI humanizer to make text sound natural, detect AI-generated content, design logos, and leverage deep research and coding assistance. The tweak includes a purchase bypass, so after a simulated purchase, simply close the app from the background and reopen it to enjoy full premium access.\n\nThis version also includes stability fixes and ad acceleration tweaks, ensuring a smoother experience while using all the unlocked AI capabilities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10537.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10538.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10539.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10542.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10540.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10541.jpg"
+      ],
+      "category": "Productivity",
+      "version": "9.261019.2",
+      "versionDate": "2026-12-15T04:19:05.707+00:00",
+      "versionDescription": "Premium features are now unlocked in this build. To activate, perform a simulated purchase, close the app from the background, and reopen it. Stability improvements and ad acceleration tweaks are also included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10543.ipa",
+      "size": 684888012,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "9.261019.2",
+          "date": "2026-12-15T04:19:05.707+00:00",
+          "localizedDescription": "Premium features are now unlocked in this build. To activate, perform a simulated purchase, close the app from the background, and reopen it. Stability improvements and ad acceleration tweaks are also included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10543.ipa",
+          "size": 684888012,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "CarTV - M3U IPTV Player & Cast",
       "bundleIdentifier": "com.lyntra.player",
       "developerName": "Lyntra",
@@ -30797,38 +30829,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04361.ipa",
           "size": 76344815,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Slim Down: Women's Fitness App",
-      "bundleIdentifier": "com.FatBurnWorkouts.30DayCardioChallengeFree",
-      "developerName": "Loyal Health & Fitness, Inc.",
-      "subtitle": "Unlocked premium features for women's fitness and weight loss",
-      "localizedDescription": "Slim Down is a women's fitness app designed to help you lose weight and achieve your fitness goals through effective cardio, HIIT, and aerobic workouts at home. This enhanced build unlocks all premium features, giving you full access to personalized workout plans, diet plans, and advanced tracking without any restrictions.\n\nWith the premium features unlocked, you can set your fitness goal, choose from six workout levels based on your fitness level, and select a diet plan from five types of meal plans. The app provides short, effective cardio and HIIT exercises that require no equipment, helping you burn belly fat and tone your thighs, butt, arms, and legs.\n\nStart your 30-day cardio challenge and workout at least 7 days a week to see results. The app acts as your personal trainer, guiding you through each session to boost your heart rate and improve overall fitness and health.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04189.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04192.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04194.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04183.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04186.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04187.jpg"
-      ],
-      "category": "Utilities",
-      "version": "10.0.2",
-      "versionDate": "2026-12-14T08:13:20.523+00:00",
-      "versionDescription": "Unlocked premium features for full access to all workouts and diet plans.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04211.ipa",
-      "size": 220624634,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "10.0.2",
-          "date": "2026-12-14T08:13:20.523+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all workouts and diet plans.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04211.ipa",
-          "size": 220624634,
-          "minOSVersion": "16.6"
         }
       ]
     }
