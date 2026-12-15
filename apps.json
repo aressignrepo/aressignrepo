@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo Merge & Text Editor",
+      "bundleIdentifier": "com.rommanapps.blendshoparabic",
+      "developerName": "Romman Smart Applications LLC",
+      "subtitle": "Merge photos, add text, and unlock all editing features",
+      "localizedDescription": "Photo Merge & Text Editor lets you combine two or more photos into a single image and add text overlays with ease. This enhanced build comes with all premium features unlocked, so you can access every editing tool without restrictions.\n\nBlend multiple pictures together, write captions or creative text directly on your images, and apply fun photo adjustments. You can also merge photos with stickers and icons, resize images freely, share your creations on social media, and build a creative photo gallery. All features are available immediately with no in-app purchases required.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14523.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14526.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14524.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14527.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14528.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14525.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0",
+      "versionDate": "2026-12-15T17:28:19.41+00:00",
+      "versionDescription": "Initial release with all premium features unlocked, including photo merging, text overlays, stickers, resizing, and social sharing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14529.ipa",
+      "size": 39536631,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T17:28:19.41+00:00",
+          "localizedDescription": "Initial release with all premium features unlocked, including photo merging, text overlays, stickers, resizing, and social sharing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14529.ipa",
+          "size": 39536631,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "MADFUT 27",
       "bundleIdentifier": "com.trivela.madfut",
       "developerName": "Trivela Games",
@@ -30436,38 +30468,6 @@
           "localizedDescription": "Version 1.1.5 delivers ad-free access to encrypted sports channels. Enter code 5129 when opening the app to unlock content.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08834.ipa",
           "size": 12835112,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "PDF Expert",
-      "bundleIdentifier": "com.readdle.PDFExpert5",
-      "developerName": "Readdle Technologies Limited",
-      "subtitle": "Premium PDF editor with unlocked features and tools",
-      "localizedDescription": "PDF Expert is a powerful PDF editor and reader that lets you annotate, fill forms, sign documents, convert files, and manage PDFs with ease. This enhanced build unlocks Premium features, giving you full access to advanced editing tools, conversion options, and more without a subscription.\n\nWith Premium unlocked, you can use converting tools to turn PDFs into other formats, merge and split documents, compress files, and access all pro editing capabilities. Note that converting tools work best when installed via Trollstore, following the recommended steps for full functionality.\n\nEnjoy a seamless PDF experience with all the premium tools at your fingertips, from AI-powered summaries to advanced document management.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08826.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08830.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08828.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08827.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08829.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08831.jpg"
-      ],
-      "category": "Productivity",
-      "version": "7.26.4",
-      "versionDate": "2026-12-14T21:11:30.939+00:00",
-      "versionDescription": "Premium features unlocked. Converting tools require Trollstore for full functionality.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08832.ipa",
-      "size": 144687845,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "7.26.4",
-          "date": "2026-12-14T21:11:30.939+00:00",
-          "localizedDescription": "Premium features unlocked. Converting tools require Trollstore for full functionality.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08832.ipa",
-          "size": 144687845,
           "minOSVersion": "10.0"
         }
       ]
