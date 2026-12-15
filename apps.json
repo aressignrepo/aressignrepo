@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Baby Photo Editor: Story Maker",
+      "bundleIdentifier": "com.BabyPhotoEditorPicsMaker",
+      "developerName": "Jaypalsinh Jadeja",
+      "subtitle": "Ad-free baby photo editor with all premium features unlocked",
+      "localizedDescription": "Baby Photo Editor: Story Maker is a charming photo editing app designed for parents and parents-to-be. It lets you turn pregnancy milestones and your baby's precious moments into beautiful, shareable stories with stickers, fonts, filters, and effects. This enhanced build unlocks all premium features and removes ads, giving you full access to the complete creative toolkit.\n\nWith all features unlocked, you can freely use the entire library of handcrafted stickers, stylish fonts, and filters without restrictions. Create pro-level baby photos, design pregnancy journals from day one through each week or month, and craft adorable stories that you can print or share. The app is fully dynamic, letting you combine stickers, text, and effects to make every photo unique.\n\nThis version includes stability fixes to ensure a smooth editing experience, so you can focus on capturing and celebrating your little one's journey.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15232.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15236.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15234.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15235.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15237.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15233.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.5",
+      "versionDate": "2026-12-15T19:39:33.631+00:00",
+      "versionDescription": "Unlocked all premium features and removed ads. Includes stability improvements and crash fixes for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15238.ipa",
+      "size": 22620043,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-15T19:39:33.631+00:00",
+          "localizedDescription": "Unlocked all premium features and removed ads. Includes stability improvements and crash fixes for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15238.ipa",
+          "size": 22620043,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "RePixel: Enhancer & Analyzer",
       "bundleIdentifier": "com.repixel.photoenhancer",
       "developerName": "RePixel",
@@ -30802,32 +30834,6 @@
           "localizedDescription": "Initial release of GT Racing Pro for iPhone 16 and above, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09255.ipa",
           "size": 2046423220,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Sugardew Island",
-      "bundleIdentifier": "org.nxnative.0100d9501fe7a000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch farming sim ported to iPhone 16 and newer",
-      "localizedDescription": "Sugardew Island is a cozy farming simulation game originally released for Nintendo Switch, now ported to iOS. This build lets you run the full game on iPhone 16 and newer devices, bringing the complete island farming experience to your phone.\n\nGrow crops, raise animals, and build your dream farm on a charming island. The port requires iOS 26.0 or later and is optimized for iPhone 16 and above, delivering the same relaxing gameplay and visual style as the console version.\n\nThis is a direct port of the Nintendo Switch title, with no additional modifications or injected tweaks. Enjoy the authentic Sugardew Island experience on supported iOS devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09252.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T01:31:11.052+00:00",
-      "versionDescription": "Initial iOS port of Sugardew Island version 1.0.0, compatible with iPhone 16 and newer running iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09253.ipa",
-      "size": 1072021069,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T01:31:11.052+00:00",
-          "localizedDescription": "Initial iOS port of Sugardew Island version 1.0.0, compatible with iPhone 16 and newer running iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09253.ipa",
-          "size": 1072021069,
           "minOSVersion": "26.0"
         }
       ]
