@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sky Radar Weather Radar",
+      "bundleIdentifier": "com.skyradarweather.skyRadar",
+      "developerName": "Mohammed Alhassan",
+      "subtitle": "Ad-free live weather radar with rain, satellite & lightning",
+      "localizedDescription": "Sky Radar shows the weather moment by moment on a fast, interactive map. This enhanced build removes all advertisements so you can track rain, storms, clouds, and lightning without interruptions.\n\nFollow live rain radar with animated recent frames across Europe, North America, the Gulf and more. View high-resolution satellite imagery, see lightning strikes as they happen, and get accurate forecasts for temperature, wind, rain, pressure, and humidity from global models like ECMWF, GFS, and ICON.\n\nExplore many layers including animated wind, isobars, clouds, and temperature. Open the app to instantly see local weather conditions. The ad-free experience makes it easier to focus on the weather data you need.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09479.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09484.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09480.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09481.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09483.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09482.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.0.19",
+      "versionDate": "2026-12-15T02:31:52.962+00:00",
+      "versionDescription": "Ads removed for an uninterrupted weather tracking experience. Includes faster map performance, improved radar and satellite layers, and general stability enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09485.ipa",
+      "size": 12752653,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.19",
+          "date": "2026-12-15T02:31:52.962+00:00",
+          "localizedDescription": "Ads removed for an uninterrupted weather tracking experience. Includes faster map performance, improved radar and satellite layers, and general stability enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09485.ipa",
+          "size": 12752653,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "PUSH Workout & Gym Tracker",
       "bundleIdentifier": "com.ADPTVLTD.push",
       "developerName": "ADPTV LIMITED",
@@ -30901,38 +30933,6 @@
           "localizedDescription": "Tarab 5.12 update: Fixed several bugs reported by users, improved performance and navigation, and enhanced stability for a more comfortable listening experience. Ads removed in this build.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03127.ipa",
           "size": 47360940,
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Snap it - Retro Camera & Films",
-      "bundleIdentifier": "com.miiiao.XCam",
-      "developerName": "Mega e Limited",
-      "subtitle": "Pro camera simulation with all premium features unlocked",
-      "localizedDescription": "Snap it is a photo and video editing app that simulates classic retro cameras, recreating authentic colors and textures from over 30 vintage camera models. This enhanced build unlocks all premium features, giving you full access to every camera simulation, film preset, and editing tool without restrictions.\n\nEnjoy the complete collection of star cameras including FJX, GR, Diana, Classic.L, and Dispo.F, each with unique film stocks and RAW editing support. Shoot directly or apply retro styles to existing photos and videos with true-to-life colors and de-sharpened results.\n\nAll locked features are now available, so you can explore every creative option and achieve the perfect film aesthetic for your photography and videography.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02883.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02884.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02885.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02886.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02888.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02887.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2.78",
-      "versionDate": "2026-12-14T08:01:55.013+00:00",
-      "versionDescription": "All premium features unlocked. Optimized for iPhone Duo and added full support for the iPhone 18 Pro series.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02889.ipa",
-      "size": 350419536,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2.78",
-          "date": "2026-12-14T08:01:55.013+00:00",
-          "localizedDescription": "All premium features unlocked. Optimized for iPhone Duo and added full support for the iPhone 18 Pro series.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02889.ipa",
-          "size": 350419536,
           "minOSVersion": "16.0"
         }
       ]
