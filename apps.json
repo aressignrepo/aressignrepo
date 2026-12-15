@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Notability AI Notes & Planner",
+      "bundleIdentifier": "com.gingerlabs.Notability",
+      "developerName": "Ginger Labs",
+      "subtitle": "Premium unlocked note-taking with AI, handwriting & audio",
+      "localizedDescription": "Notability is a powerful note-taking and study app that combines handwriting, typed text, audio recording, and document annotation in one organized workspace. This enhanced build unlocks premium features, giving you full access to advanced tools without a subscription.\n\nWith premium activated, you can use all the AI-powered note features, unlimited edits, and premium templates. Simply tap Restore Purchases after installation to enable the unlocked capabilities. The app supports handwritten notes, PDF markup, audio synced to your notes, and flexible organization for school, work, or personal projects.\n\nEnjoy a seamless note-taking experience with all premium tools available, including advanced handwriting recognition, math conversion, and premium planners. This version is based on Notability 16.13.1 and includes the latest improvements for performance and stability.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10724.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10725.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10727.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10726.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10728.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10729.jpg"
+      ],
+      "category": "Productivity",
+      "version": "16.13",
+      "versionDate": "2026-12-15T04:27:52.763+00:00",
+      "versionDescription": "Premium features activated in this build. Tap Restore Purchases to unlock all premium tools. Based on Notability version 16.13.1 with performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10730.ipa",
+      "size": 233979418,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "16.13",
+          "date": "2026-12-15T04:27:52.763+00:00",
+          "localizedDescription": "Premium features activated in this build. Tap Restore Purchases to unlock all premium tools. Based on Notability version 16.13.1 with performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10730.ipa",
+          "size": 233979418,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Forza Football - Live Scores",
       "bundleIdentifier": "com.footballaddicts.livescoreaddicts",
       "developerName": "Forza Football AB",
@@ -30785,38 +30817,6 @@
           "localizedDescription": "Version 1.3.0 includes all premium features unlocked, along with stability improvements and crash fixes for a smoother meditation experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04504.ipa",
           "size": 97411025,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Workout for Women, Fitness",
-      "bundleIdentifier": "com.workoutforwomen.womenworkout",
-      "developerName": "ohealth apps studio",
-      "subtitle": "Full-featured women's fitness app with all premium unlocked",
-      "localizedDescription": "Workout for Women, Fitness is a complete home workout app designed for women who want to slim down, tone up, and build strength using only bodyweight exercises. This enhanced build comes with all premium features unlocked, so you can access every workout, program, and tool without any restrictions.\n\nInside, you'll find full-body routines that target the core, abs, buttocks, and overall fat burning, along with level-based programs for intermediate and advanced users. The app helps you plan your fitness goals, track your progress, and stay motivated with daily workouts that require no equipment. All premium content is available from the start, giving you unlimited access to the entire exercise library and advanced training plans.\n\nWhether you're a beginner or an experienced athlete, this unlocked version lets you enjoy the full potential of the app and reach your fitness goals faster.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04526.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04527.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04529.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04519.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04524.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04525.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.6.0",
-      "versionDate": "2026-12-14T08:14:41.499+00:00",
-      "versionDescription": "Enhanced version with all premium features unlocked. Includes crash fixes for a smoother experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04539.ipa",
-      "size": 60050364,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.6.0",
-          "date": "2026-12-14T08:14:41.499+00:00",
-          "localizedDescription": "Enhanced version with all premium features unlocked. Includes crash fixes for a smoother experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04539.ipa",
-          "size": 60050364,
           "minOSVersion": "10.0"
         }
       ]
