@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Fluffy Processing",
+      "bundleIdentifier": "com.application.fluffyapp",
+      "developerName": "GIGABUBBLE INC.",
+      "subtitle": "Soft, fluffy photo effects with all features unlocked",
+      "localizedDescription": "Fluffy Processing is a photo editing app that transforms your pictures into soft, dreamy, and fluffy images with just a few taps. This enhanced build unlocks all premium features, giving you full access to every effect and tool without any restrictions.\n\nWith the unlocked version, you can apply the magical fluffy processing effect to any photo instantly, adjust the softness to your liking, and save or share your creations directly to social media. The app is designed for anyone who loves natural, cute aesthetics and wants to make their photos stand out.\n\nAll features are available immediately after installation, with no in-app purchases required. Simply choose a photo, apply the fluffy effect, and enjoy the result.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14176.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14178.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14175.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14177.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.2.3",
+      "versionDate": "2026-12-15T16:21:01.158+00:00",
+      "versionDescription": "Version 1.2.3 includes bug fixes and unlocks all premium features for free.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14179.ipa",
+      "size": 24719159,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2.3",
+          "date": "2026-12-15T16:21:01.158+00:00",
+          "localizedDescription": "Version 1.2.3 includes bug fixes and unlocks all premium features for free.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14179.ipa",
+          "size": 24719159,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "GrainLab Film Grain Editor",
       "bundleIdentifier": "com.mkgames.noisy",
       "developerName": "Marvin Krueger",
@@ -30380,32 +30410,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08510.ipa",
           "size": 94490305,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Hekayat",
-      "bundleIdentifier": "com.waziry.ramadanapp",
-      "developerName": "Waziry",
-      "subtitle": "Ad-free Ramadan series streaming app",
-      "localizedDescription": "Hekayat is a streaming app dedicated to Ramadan TV series and dramas. This enhanced build removes all advertisements so you can watch your favorite shows without interruptions.\n\nEnjoy uninterrupted playback of Ramadan series with a clean, ad-free experience. The app is designed for iOS 15 and later, offering a straightforward way to browse and watch episodes.\n\nThis version focuses on delivering the core viewing experience without any ad breaks, making it ideal for binge-watching during the holy month and beyond.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08495.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "4.0",
-      "versionDate": "2026-12-14T19:30:20.264+00:00",
-      "versionDescription": "Version 4.0 removes all advertisements for an uninterrupted viewing experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08496.ipa",
-      "size": 30591089,
-      "minOSVersion": "15",
-      "versions": [
-        {
-          "version": "4.0",
-          "date": "2026-12-14T19:30:20.264+00:00",
-          "localizedDescription": "Version 4.0 removes all advertisements for an uninterrupted viewing experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08496.ipa",
-          "size": 30591089,
-          "minOSVersion": "15"
         }
       ]
     }
