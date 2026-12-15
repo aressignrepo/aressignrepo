@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Poster Generator: Flyer Maker",
+      "bundleIdentifier": "app.arkStudio.posterMaker",
+      "developerName": "ARK Studio LLC",
+      "subtitle": "Create stunning posters, flyers, cards & collages with unlocked pro features",
+      "localizedDescription": "Poster Generator: Flyer Maker is a powerful design tool that lets you create beautiful posters, flyers, cards, collages, and social media posts in just a few taps. This enhanced build unlocks all premium features, giving you full access to the complete template library, advanced editing tools, and exclusive design elements without any restrictions.\n\nWith the unlocked pro features, you can freely use every template, sticker, font, and graphic asset to craft professional-quality designs for any occasion. Whether you're promoting a business, designing event posters, making holiday cards, or creating eye-catching social media content, this app provides everything you need to bring your creative vision to life. Enjoy an ad-free experience and unlimited access to all design resources.\n\nKey unlocked capabilities include access to all premium templates and layouts, a vast collection of stickers, shapes, and text styles, advanced photo editing and collage tools, and the ability to export high-resolution designs. Perfect for beginners and seasoned designers alike, this app makes graphic design effortless and fun.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14016.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14018.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14020.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14017.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14021.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14019.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.4.1",
+      "versionDate": "2026-12-15T15:39:45.303+00:00",
+      "versionDescription": "Unlocked all premium features and removed restrictions for full access to templates, stickers, and advanced editing tools. Enhanced performance and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14022.ipa",
+      "size": 69537138,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-15T15:39:45.303+00:00",
+          "localizedDescription": "Unlocked all premium features and removed restrictions for full access to templates, stickers, and advanced editing tools. Enhanced performance and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14022.ipa",
+          "size": 69537138,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Blur Photo Background",
       "bundleIdentifier": "kr.co.noonus.BlurBackground",
       "developerName": "SUNWOONG JANG",
@@ -30395,38 +30427,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08324.ipa",
           "size": 186361350,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "IPTV Player - Opus",
-      "bundleIdentifier": "com.handy.optus",
-      "developerName": "BIEL LLC",
-      "subtitle": "Premium IPTV player with unlocked features and enhanced playback",
-      "localizedDescription": "Opus IPTV Player turns your own IPTV playlist into a clean, fast TV experience on iPhone and iPad. Sign in with your Xtream Codes details or paste an M3U/M3U8 link, and Opus organizes everything into Live TV, Movies, and Series in seconds. This enhanced build unlocks all premium features, giving you full access to the complete IPTV experience without restrictions.\n\nEnjoy Live TV with current program info and a per-channel TV guide, custom EPG (XMLTV) URL support, and Movies and Series with seasons, episodes, cast, ratings, and trailers. The app includes Continue Watching, Favorites, Recently Added, and Popular rows, plus fast search across channels, movies, and series. Picture-in-Picture and background audio let you keep watching while multitasking, and you can select subtitles and audio tracks, adjust aspect ratio, and use the Next Episode button for uninterrupted binge sessions.\n\nManage multiple playlists in one app, protect playlists with a PIN lock, hide and reorder categories, and enjoy a dedicated iPad experience. This version also includes catch-up support for channels with archives, a redesigned player with larger, easier-to-press controls, and improved subtitle and audio connectivity. All premium features are activated, so you can explore everything Opus IPTV has to offer.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08304.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08308.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08307.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08309.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08305.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08306.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "2.0.3",
-      "versionDate": "2026-12-14T17:19:15.789+00:00",
-      "versionDescription": "Version 2.0.3 includes premium feature activation, catch-up support for channels with archives, a redesigned player with larger controls, and improved subtitle and audio connectivity.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08310.ipa",
-      "size": 87663554,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "2.0.3",
-          "date": "2026-12-14T17:19:15.789+00:00",
-          "localizedDescription": "Version 2.0.3 includes premium feature activation, catch-up support for channels with archives, a redesigned player with larger controls, and improved subtitle and audio connectivity.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08310.ipa",
-          "size": 87663554,
-          "minOSVersion": "15.1"
         }
       ]
     }
