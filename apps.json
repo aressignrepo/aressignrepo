@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Colorize Photos - Scan Restore",
+      "bundleIdentifier": "com.jarustudios.ColorizeImages",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "AI colorization with all premium features unlocked",
+      "localizedDescription": "Colorize Photos - Scan Restore uses on-device AI to bring black and white photos back to life with realistic color. This enhanced build unlocks all premium features, so you can colorize unlimited images without restrictions.\n\nScan a photo with your camera or pick one from your library, then colorize it in a single tap. Adjust color intensity with a slider to match your preferred style, and save or share the result. All processing happens offline on your device, keeping your photos private. Premium features are unlocked in this version, giving you full access to the app's colorization tools.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13256.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13254.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13255.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13253.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.245",
+      "versionDate": "2026-12-15T11:43:40.191+00:00",
+      "versionDescription": "Version 1.0.245 includes UI improvements and enhanced asset quality, with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13257.ipa",
+      "size": 69458353,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.245",
+          "date": "2026-12-15T11:43:40.191+00:00",
+          "localizedDescription": "Version 1.0.245 includes UI improvements and enhanced asset quality, with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13257.ipa",
+          "size": 69458353,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Audio Maker - MP3 Converter",
       "bundleIdentifier": "com.jarustudios.MP3Maker",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30714,38 +30744,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07255.ipa",
           "size": 273591416,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Jurassic World Alive: Dino RPG",
-      "bundleIdentifier": "com.ludia.jw2",
-      "developerName": "Ludia Games inc.",
-      "subtitle": "Tweaked dino RPG with frozen dinos, infinite battery & VIP",
-      "localizedDescription": "Jurassic World Alive is a location-based dinosaur collecting RPG where you explore your surroundings to discover, collect, and battle with prehistoric creatures. This enhanced build includes a mod menu that freezes dinosaurs in place so they never move, gives you an infinite battery for your drone, and unlocks VIP status for premium perks.\n\nThe tweaks make it easier to collect DNA and build your roster without the usual movement and energy limitations. With frozen dinosaurs, you can target and collect them more easily, while the infinite battery lets you keep scanning and darting without waiting for recharges. VIP access adds exclusive benefits to your account.\n\nExplore, collect, and battle in real-time PvP matches with these quality-of-life modifications that streamline your dinosaur-hunting experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07300.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07299.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07301.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07298.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07297.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07302.jpg"
-      ],
-      "category": "Games",
-      "version": "3.24.42",
-      "versionDate": "2026-12-14T09:18:18.647+00:00",
-      "versionDescription": "Updated to version 3.24.42 with mod features including frozen dinosaurs, infinite battery, and VIP unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07310.ipa",
-      "size": 131722411,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.24.42",
-          "date": "2026-12-14T09:18:18.647+00:00",
-          "localizedDescription": "Updated to version 3.24.42 with mod features including frozen dinosaurs, infinite battery, and VIP unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07310.ipa",
-          "size": 131722411,
-          "minOSVersion": "15.0"
         }
       ]
     }
