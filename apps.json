@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Wallpaper Maker - Notched",
+      "bundleIdentifier": "com.davidcaddy.xWallpaper",
+      "developerName": "Armchair Engineering",
+      "subtitle": "Create custom bordered wallpapers with unlocked Pro features",
+      "localizedDescription": "Wallpaper Maker - Notched is a creative tool for designing distinctive wallpapers for your iPhone. This enhanced build unlocks all premium features, giving you full access to every border style, color option, and export capability without restrictions.\n\nCreate custom wallpapers in just a few steps: import any photo from your library or choose from the included image collection, then customize the border color, style, and opacity. Choose from single line, double line, gradient, or rainbow borders to give your home or lock screen a unique look. Export your finished wallpaper directly to your photo library and apply it via the Photos app's \"Use as Wallpaper\" action.\n\nAll Pro features are unlocked in this version, so you can explore every customization option and create unlimited wallpapers without any in-app purchases.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14000.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13997.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14001.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13999.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13996.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13998.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.5",
+      "versionDate": "2026-12-15T15:34:50.524+00:00",
+      "versionDescription": "Improved color picker and unlocked all premium features for unrestricted wallpaper creation.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14002.ipa",
+      "size": 54203515,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.5",
+          "date": "2026-12-15T15:34:50.524+00:00",
+          "localizedDescription": "Improved color picker and unlocked all premium features for unrestricted wallpaper creation.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14002.ipa",
+          "size": 54203515,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Dreams AI Art Generator",
       "bundleIdentifier": "com.appmagic.texttoart",
       "developerName": "Henry Heisenberg Apps, LLC",
@@ -30396,38 +30428,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08296.ipa",
           "size": 118903122,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Riverside: Record, Edit, Share",
-      "bundleIdentifier": "RVS-Riverside.fm",
-      "developerName": "RIVERSIDEFM, INC",
-      "subtitle": "Premium unlocked: record, edit, and share podcasts and videos",
-      "localizedDescription": "Riverside is a powerful tool for producing podcasts and videos, allowing you to easily record and edit video and audio. This enhanced build unlocks all premium features, giving you full access to the app's advanced recording and editing capabilities without any restrictions.\n\nWith premium features activated, you can record studio-quality video and audio, edit your content with professional tools, and share your finished productions directly from your device. Whether you're creating a podcast, a YouTube video, or social media content, Riverside provides everything you need to produce high-quality results.\n\nThe app includes a range of powerful features such as local recording for crisp audio and video, remote guest support, and intuitive editing tools. This version removes all paywalls, allowing you to enjoy the full Riverside experience with no limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08284.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08287.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08286.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08285.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08283.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08288.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.26.1",
-      "versionDate": "2026-12-14T17:16:36.836+00:00",
-      "versionDescription": "Version 4.26.1 includes premium feature activation, unlocking all advanced recording and editing capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08289.ipa",
-      "size": 122699992,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "4.26.1",
-          "date": "2026-12-14T17:16:36.836+00:00",
-          "localizedDescription": "Version 4.26.1 includes premium feature activation, unlocking all advanced recording and editing capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08289.ipa",
-          "size": 122699992,
-          "minOSVersion": "18.0"
         }
       ]
     }
