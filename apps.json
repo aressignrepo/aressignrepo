@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Lucky Loki: Face Swap",
+      "bundleIdentifier": "com.coinercab.luckyloki",
+      "developerName": "Coinercab",
+      "subtitle": "AI face swap and photo generator with all features unlocked",
+      "localizedDescription": "Lucky Loki: Face Swap is an AI-powered photo creation app that lets you swap faces and generate fun, realistic images. This enhanced build unlocks all premium features, giving you full access to every AI tool and effect without restrictions.\n\nUse the AI image generator to create unique portraits and scenes, swap faces in your photos, and explore a wide range of creative styles. All Pro features are open, so you can enjoy the complete experience right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13416.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.5",
+      "versionDate": "2026-12-15T12:24:35.535+00:00",
+      "versionDescription": "Version 2.5 includes AI image generation and unlocks all premium features for unrestricted use.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13417.ipa",
+      "size": 22821785,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "2.5",
+          "date": "2026-12-15T12:24:35.535+00:00",
+          "localizedDescription": "Version 2.5 includes AI image generation and unlocks all premium features for unrestricted use.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13417.ipa",
+          "size": 22821785,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "MediaBox - Background Remover",
       "bundleIdentifier": "com.media-box.app",
       "developerName": "Yanjun Wu",
@@ -30696,38 +30722,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07123.ipa",
           "size": 1186365025,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Boom Busters: Island Battles",
-      "bundleIdentifier": "com.hexa.wars",
-      "developerName": "SayGames LTD",
-      "subtitle": "Tactical sea battles with god mode, one-hit kills & free iAP",
-      "localizedDescription": "Boom Busters: Island Battles is a tactical artillery game where you build and defend floating island bases while blasting enemy strongholds across the water. This enhanced build adds a powerful mod menu that changes how every battle plays out, giving you a decisive edge in each sea skirmish.\n\nThe tweaks included in this version activate Never Die, which shields your entire squad from taking any damage, and One Hit Kill, which lets a single shot eliminate any enemy on the field. Free in-app purchases are also enabled, so you can grab in-game currency and upgrades without spending anything. Together these mods turn the physics-driven combat into a sandbox where you can experiment freely with base layouts and artillery angles.\n\nUse the mod menu to toggle each feature on or off whenever you like, then jump into the campaign or challenge battles to see the difference. Whether you want to test wild base designs without risk or simply clear waves of opponents in seconds, this build gives you the tools to play your way.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07457.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07458.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07466.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07465.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07459.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07460.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.8",
-      "versionDate": "2026-12-14T09:22:51.598+00:00",
-      "versionDescription": "Version 1.0.8 includes the Never Die, One Hit Kill, and Free iAP mods alongside general gameplay improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07469.ipa",
-      "size": 119972720,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.8",
-          "date": "2026-12-14T09:22:51.598+00:00",
-          "localizedDescription": "Version 1.0.8 includes the Never Die, One Hit Kill, and Free iAP mods alongside general gameplay improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07469.ipa",
-          "size": 119972720,
-          "minOSVersion": "15.0"
         }
       ]
     }
