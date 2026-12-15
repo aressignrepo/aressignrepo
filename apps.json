@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Sniper Warrior Elite",
+      "bundleIdentifier": "org.nxnative.01002ca0254d8000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch shooter ported for iPhone 16 and newer",
+      "localizedDescription": "Sniper Warrior Elite is a tactical sniper shooter originally built for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build requires iOS 26 or later and delivers the full game experience on supported hardware.\n\nTake on precision shooting missions with a focus on long-range combat, careful aiming, and tactical decision-making. The IPA is unmodified and contains no injected tweaks or additional dylibs, preserving the original game build.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09750.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-15T03:44:37.016+00:00",
+      "versionDescription": "Version 1.0.1 of Sniper Warrior Elite for iPhone 16 and newer devices, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09751.ipa",
+      "size": 1363597119,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-15T03:44:37.016+00:00",
+          "localizedDescription": "Version 1.0.1 of Sniper Warrior Elite for iPhone 16 and newer devices, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09751.ipa",
+          "size": 1363597119,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "VideoLUT",
       "bundleIdentifier": "com.xcstudio.LUT-Master",
       "developerName": "Enrique Garcia",
@@ -30805,38 +30831,6 @@
           "localizedDescription": "Unlocked premium features for full access to ranked workouts, custom plans, and community features.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03697.ipa",
           "size": 129765457,
-          "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Boxing Training: Bag Workouts",
-      "bundleIdentifier": "com.opentechiz.heavybagpro",
-      "developerName": "Solid Solutions OU",
-      "subtitle": "Unlocked boxing bag workouts with pro features",
-      "localizedDescription": "Boxing Training: Bag Workouts is your virtual coach for punching bag and shadow boxing training, designed for fighters at every level. This enhanced build unlocks all premium features, giving you full access to hundreds of combos, professional fighter expertise, and guided workouts without restrictions.\n\nWith the pro features unlocked, you can enjoy unlimited training sessions, advanced techniques, and personalized routines that keep you motivated and improving. Whether you are a beginner learning the basics or a seasoned fighter looking for new challenges, this app provides the inspiration and direction you need for effective solo training.\n\nTrain at home or in the gym with confidence, knowing you have a complete boxing coach in your pocket. No subscriptions or hidden paywalls—just pure boxing training unlocked for you.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03776.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03775.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03778.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03779.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03780.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03777.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.6.8",
-      "versionDate": "2026-12-14T08:08:03.209+00:00",
-      "versionDescription": "Unlocked all premium features for full access to boxing training content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03781.ipa",
-      "size": 24393615,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "2.6.8",
-          "date": "2026-12-14T08:08:03.209+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to boxing training content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03781.ipa",
-          "size": 24393615,
           "minOSVersion": "15.1"
         }
       ]
