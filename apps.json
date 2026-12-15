@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lingora",
+      "bundleIdentifier": "com.stebtech.lingora",
+      "developerName": "Alexander Stebner",
+      "subtitle": "Premium language learning unlocked with 30+ languages",
+      "localizedDescription": "Lingora is a comprehensive language-learning app offering highly detailed lessons with step-by-step explanations of vocabulary, grammar, and translations across more than 20 languages. This enhanced build activates premium features, giving you full access to all courses and advanced learning tools without restrictions.\n\nWith premium unlocked, you can dive deep into every sentence with audio replay, slow playback, and thorough word-by-word breakdowns. Each word includes its own dictionary entry with definitions, examples, conjugations, and grammar explanations. The smart review system reinforces your learning, while deep sentence and word analysis helps you master new languages effectively.\n\nEnjoy an ad-free experience and all premium content, including stroke-by-stroke guidance for new scripts and detailed grammar games. Whether you're a beginner or advancing your skills, Lingora provides the tools to learn at your own pace.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10735.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10740.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10736.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10738.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10739.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10737.jpg"
+      ],
+      "category": "Education",
+      "version": "5.9.2",
+      "versionDate": "2026-12-15T04:27:21.842+00:00",
+      "versionDescription": "Premium features activated. Restart the app from the background to apply changes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10741.ipa",
+      "size": 54215916,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "5.9.2",
+          "date": "2026-12-15T04:27:21.842+00:00",
+          "localizedDescription": "Premium features activated. Restart the app from the background to apply changes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10741.ipa",
+          "size": 54215916,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Diamond Finder for Minecraft +",
       "bundleIdentifier": "com.mcdiamondfinder.app",
       "developerName": "Digital App Group GmbH",
@@ -30785,38 +30817,6 @@
           "localizedDescription": "All features unlocked. Includes stability improvements and bug fixes for a better workout experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04537.ipa",
           "size": 67920786,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Plank Workout Challenge",
-      "bundleIdentifier": "com.ohealthappsstudio.plankworkout",
-      "developerName": "ohealth apps studio",
-      "subtitle": "Core plank workouts with all premium features unlocked",
-      "localizedDescription": "Plank Workout Challenge is a focused core-strength training app that guides you through effective plank exercises you can do at home. This enhanced build unlocks all premium features, so you can access every workout, challenge, and variation without a subscription.\n\nThe app offers 30-day plank programs and a wide range of static and dynamic plank variations designed to strengthen your core, back, and shoulders while helping you burn calories and improve posture. Beginners can start with basic holds and gradually progress to advanced routines, with clear timing guidance for each exercise. All levels and challenges are available immediately, giving you full freedom to train at your own pace.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04469.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04487.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04465.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04466.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04458.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04449.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "1.5.2",
-      "versionDate": "2026-12-14T08:14:41.416+00:00",
-      "versionDescription": "Enhanced version 1.5.2 with all premium features unlocked. Includes stability fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04500.ipa",
-      "size": 62923405,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.5.2",
-          "date": "2026-12-14T08:14:41.416+00:00",
-          "localizedDescription": "Enhanced version 1.5.2 with all premium features unlocked. Includes stability fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04500.ipa",
-          "size": 62923405,
           "minOSVersion": "10.0"
         }
       ]
