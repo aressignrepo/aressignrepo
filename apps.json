@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Make Photos Clear - Colorize",
+      "bundleIdentifier": "com.tolunaykan.Unblurify",
+      "developerName": "Tolunay Kandirmaz",
+      "subtitle": "AI photo enhancer with all premium features unlocked",
+      "localizedDescription": "Make Photos Clear - Colorize is an AI-powered photo enhancement app that removes blur, restores old photos, and boosts colors. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nWith the unlocked premium features, you can use the AI blur remover to make any picture crystal clear, restore faded or damaged old photos with vivid colors and recovered details, upscale images to higher resolution while preserving fine details, and colorize black-and-white photos effortlessly. You also get one-click background removal and a sticker maker to turn any image into a custom sticker. All features are available immediately with no paywalls or limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15115.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15120.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15118.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15119.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15116.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15117.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.2.3",
+      "versionDate": "2026-12-15T19:06:35.398+00:00",
+      "versionDescription": "Version 1.2.3 includes all premium features unlocked, along with bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15121.ipa",
+      "size": 43051829,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "1.2.3",
+          "date": "2026-12-15T19:06:35.398+00:00",
+          "localizedDescription": "Version 1.2.3 includes all premium features unlocked, along with bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15121.ipa",
+          "size": 43051829,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Video Translator with Subtitle",
       "bundleIdentifier": "com.appcreativitylab.transvid",
       "developerName": "Mohamed Oufqir",
@@ -30711,32 +30743,6 @@
           "localizedDescription": "Initial release of Wukong Sun: Black Legend for iPhone 16 and newer, requiring iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09205.ipa",
           "size": 125947481,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Cozy Battle Royale 2026",
-      "bundleIdentifier": "org.nxnative.01008820281b4000",
-      "developerName": "NxNative",
-      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
-      "localizedDescription": "Cozy Battle Royale 2026 brings a Nintendo Switch battle royale experience to iPhone. This build is a ported game package designed for iPhone 16 and newer devices running iOS 26 or later.\n\nIt is a standalone game release with no additional tweaks or modifications injected. Enjoy the cozy battle royale gameplay on supported hardware with the original game content intact.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09202.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T00:41:38.123+00:00",
-      "versionDescription": "Initial release version 1.0.0. Compatible with iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09203.ipa",
-      "size": 685026010,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T00:41:38.123+00:00",
-          "localizedDescription": "Initial release version 1.0.0. Compatible with iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09203.ipa",
-          "size": 685026010,
           "minOSVersion": "26.0"
         }
       ]
