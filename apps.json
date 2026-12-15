@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Super Mario RPG",
+      "bundleIdentifier": "org.nxnative.0100BC0018138000",
+      "developerName": "Nintendo",
+      "subtitle": "Classic Mario RPG adventure with enhanced compatibility",
+      "localizedDescription": "Super Mario RPG brings the beloved role-playing adventure to your iPhone, featuring the classic story, turn-based battles, and memorable characters. This enhanced build includes a custom compatibility tweak that allows the game to run on iOS 26 and later, specifically optimized for iPhone 16 and newer devices.\n\nUpon first launch, the game will prompt you to download required game files. Simply tap Download and wait for the process to complete, then close and reopen the game to start playing. The injected tweak ensures smooth operation on supported hardware, letting you enjoy the full RPG experience with timed hits, special moves, and exploration.\n\nThis version is designed for users on iOS 26 or higher with an iPhone 16 or later, providing a seamless way to experience the classic adventure on modern devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10054.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T03:55:41.365+00:00",
+      "versionDescription": "Initial release of Super Mario RPG with a custom tweak for iOS 26 and iPhone 16 compatibility. Includes a guided download process for game files on first launch.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10055.ipa",
+      "size": 2069749774,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T03:55:41.365+00:00",
+          "localizedDescription": "Initial release of Super Mario RPG with a custom tweak for iOS 26 and iPhone 16 compatibility. Includes a guided download process for game files on first launch.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10055.ipa",
+          "size": 2069749774,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Smart Receipts Expenses & Tax",
       "bundleIdentifier": "co.smartreceipts.ios",
       "developerName": "REACTIVE APPS CORP.",
@@ -30801,38 +30827,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03745.ipa",
           "size": 207682942,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "5 Minute Yoga Workouts",
-      "bundleIdentifier": "YOGA5",
-      "developerName": "Olson Applications Limited",
-      "subtitle": "Quick yoga sessions with Pro features unlocked",
-      "localizedDescription": "5 Minute Yoga Workouts is ideal for those wanting quick and regular yoga sessions. Each session is created from a large selection of simple but effective poses, making it perfect for beginners. This enhanced build unlocks the premium features so you can enjoy the full experience without restrictions.\n\nEvery pose features clear images and detailed instructions to ensure correct practice. A built-in timer keeps sessions under 5 minutes, making it easy to fit yoga into your day. Unlocked Pro features provide access to all content and functionality that would normally require a purchase.\n\nRegular yoga practice improves flexibility, increases strength, tones muscles, and reduces stress. With the premium features unlocked, you can fully explore all routines and benefits without interruptions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03820.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03821.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03817.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03819.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03822.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03818.jpg"
-      ],
-      "category": "Utilities",
-      "version": "15.1.15",
-      "versionDate": "2026-12-14T08:09:20.061+00:00",
-      "versionDescription": "Pro features unlocked in this version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03823.ipa",
-      "size": 126547672,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "15.1.15",
-          "date": "2026-12-14T08:09:20.061+00:00",
-          "localizedDescription": "Pro features unlocked in this version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03823.ipa",
-          "size": 126547672,
-          "minOSVersion": "17.6"
         }
       ]
     }
