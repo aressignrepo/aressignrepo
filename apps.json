@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo Eraser - Remove Object",
+      "bundleIdentifier": "com.videotools.removelogo",
+      "developerName": "Yunyun Tang",
+      "subtitle": "Remove objects, clone, and edit photos and videos with Pro unlocked",
+      "localizedDescription": "Photo Eraser - Remove Object is a versatile photo and video editing tool that lets you remove unwanted objects, clone parts of an image, and apply brush-based corrections without erasing the background. This enhanced build unlocks the full professional feature set, giving you access to all premium tools without any in-app purchase.\n\nWith the Pro features unlocked, you can use the automatic object removal tool by swiping over unwanted elements, repair photos with the clone tool, and cover areas using the brush tool on single-color backgrounds. The app also includes a crop tool for photos and videos, a watermark tool to add emojis, pictures, stamps, captions, and text to videos, and a trim tool to cut videos to the perfect length. Additional tools include setting a cover image, reversing video, rotating video, merging videos, and changing video speed.\n\nThis version provides the complete professional experience with all features accessible immediately, making it easy to edit and enhance your photos and videos without restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13903.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13907.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13908.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13904.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13906.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13905.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.8",
+      "versionDate": "2026-12-15T15:13:55.924+00:00",
+      "versionDescription": "Version 1.8 includes all professional features unlocked and available without purchase, along with general bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13909.ipa",
+      "size": 56449959,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.8",
+          "date": "2026-12-15T15:13:55.924+00:00",
+          "localizedDescription": "Version 1.8 includes all professional features unlocked and available without purchase, along with general bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13909.ipa",
+          "size": 56449959,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Corr - Photo Editor & Design",
       "bundleIdentifier": "sh.tyy.corr",
       "developerName": "Shenzhen Yingke Technology Co., Ltd.",
@@ -30399,38 +30431,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08186.ipa",
           "size": 99911684,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "AdVenture Communist",
-      "bundleIdentifier": "com.kongregate.mobile.adventurecommunist",
-      "developerName": "Hyper Hippo Publishing Ltd.",
-      "subtitle": "Frozen currency and unlimited cards for faster progress",
-      "localizedDescription": "AdVenture Communist is the ultimate communism simulator where you dig potatoes, collect science, and climb the ranks to glory. This enhanced build includes two powerful modifications that give you a significant advantage: frozen currency and unlimited cards.\n\nWith frozen currency, your in-game money stays fixed, allowing you to purchase upgrades and resources without worrying about running out. Unlimited cards let you obtain as many cards as you need to boost your researchers and production. These tweaks make progression faster and more enjoyable, whether you're a casual player or aiming for the top of the leaderboards.\n\nEnjoy the classic gameplay with these added benefits and lead your comrades to prosperity!",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08119.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08124.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08121.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08127.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08118.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08117.jpg"
-      ],
-      "category": "Games",
-      "version": "6.60.0",
-      "versionDate": "2026-12-14T09:35:06.007+00:00",
-      "versionDescription": "This version includes frozen currency and unlimited cards to enhance your gameplay experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08138.ipa",
-      "size": 162567653,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "6.60.0",
-          "date": "2026-12-14T09:35:06.007+00:00",
-          "localizedDescription": "This version includes frozen currency and unlimited cards to enhance your gameplay experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08138.ipa",
-          "size": 162567653,
-          "minOSVersion": "15.0"
         }
       ]
     }
