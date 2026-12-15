@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "GoDaddy Studio",
+      "bundleIdentifier": "com.gopotluck.over",
+      "developerName": "GoDaddy Mobile LLC",
+      "subtitle": "Design app with all premium features unlocked",
+      "localizedDescription": "GoDaddy Studio is a powerful design and photo editing app that lets you create stunning visuals for social media, marketing, and personal projects. This enhanced build unlocks all premium features, giving you full access to the complete design toolkit without any restrictions. Simply sign in with any account to start creating.\n\nAll premium templates, graphics, fonts, and editing tools are unlocked, so you can design professional-quality content right from your phone. Enjoy an ad-free experience and access to exclusive assets that are normally reserved for subscribers. Whether you're making posts for Instagram, stories, logos, or promotional materials, everything is available at your fingertips.\n\nThis version includes stability fixes to ensure a smooth and reliable experience. No subscription is required to enjoy the full range of design capabilities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15144.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15143.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15146.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15147.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15148.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15145.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.60.0",
+      "versionDate": "2026-12-15T19:12:32.451+00:00",
+      "versionDescription": "Version 8.60.0 includes all premium features unlocked and stability improvements for a seamless design experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15149.ipa",
+      "size": 38904398,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.60.0",
+          "date": "2026-12-15T19:12:32.451+00:00",
+          "localizedDescription": "Version 8.60.0 includes all premium features unlocked and stability improvements for a seamless design experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15149.ipa",
+          "size": 38904398,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AI Video & Image Generator",
       "bundleIdentifier": "com.ai.text.tovideo.generator.app",
       "developerName": "Umer Usman",
@@ -30735,32 +30767,6 @@
           "localizedDescription": "Initial release of Epic Empire: Tower Defence version 1.0.0 for iPhone 16 and newer devices running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09213.ipa",
           "size": 175012343,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Aidan In Danger",
-      "bundleIdentifier": "org.nxnative.0100c5102050c000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game ported to iPhone 16 and newer",
-      "localizedDescription": "Aidan In Danger is a Nintendo Switch game brought to iPhone as a playable port. This build runs on iPhone 16 and newer models and requires iOS 26 or later.\n\nThis is a direct game port with no additional tweaks or modifications. It delivers the original Nintendo Switch gameplay experience on supported iPhone hardware.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09210.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T00:48:31.01+00:00",
-      "versionDescription": "Initial release of Aidan In Danger version 1.0.0 for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09211.ipa",
-      "size": 161693015,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T00:48:31.01+00:00",
-          "localizedDescription": "Initial release of Aidan In Danger version 1.0.0 for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09211.ipa",
-          "size": 161693015,
           "minOSVersion": "26.0"
         }
       ]
