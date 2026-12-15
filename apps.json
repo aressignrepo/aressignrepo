@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Adobe Lightroom for iPad",
+      "bundleIdentifier": "com.adobe.lrmobile",
+      "developerName": "Adobe Inc.",
+      "subtitle": "Unlocked premium photo editing for iPad",
+      "localizedDescription": "Adobe Lightroom for iPad is a powerful photo and video editor designed to help you create stunning images with ease. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without a subscription. The app is specifically optimized for iPad, taking advantage of the larger screen for precise adjustments.\n\nWith all premium features unlocked, you can enjoy the complete Lightroom experience: advanced masking, healing brush, geometry corrections, and a vast library of premium presets. Edit RAW files, apply AI-powered enhancements, and sync your edits across devices. Whether you're a professional photographer or a casual creator, this version removes all limitations, allowing you to explore every tool Lightroom offers.\n\nThis build is modified to unlock paid features, providing access to the full suite of editing capabilities. Note that this version is intended for iPad only and may not function correctly on iPhone.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12614.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12618.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12616.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12615.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12619.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12617.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "12.0.11",
+      "versionDate": "2026-12-15T09:01:40.375+00:00",
+      "versionDescription": "Version 12.0.11 includes unlocked premium features and is optimized for iPad. Enjoy full access to all editing tools without a subscription.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12620.ipa",
+      "size": 213492463,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "12.0.11",
+          "date": "2026-12-15T09:01:40.375+00:00",
+          "localizedDescription": "Version 12.0.11 includes unlocked premium features and is optimized for iPad. Enjoy full access to all editing tools without a subscription.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12620.ipa",
+          "size": 213492463,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Lightroom Photo Editor & Video",
       "bundleIdentifier": "com.adobe.lrmobilephone",
       "developerName": "Adobe Inc.",
@@ -30782,38 +30814,6 @@
           "localizedDescription": "Version 1.66.0 includes the free purchase mod menu and general bug fixes.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06580.ipa",
           "size": 166331292,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Hole.io - Original Hole Game",
-      "bundleIdentifier": "com.nguyenvh.holeio",
-      "developerName": "Voodoo",
-      "subtitle": "Eat the world with unlimited coins and free in-app purchases",
-      "localizedDescription": "Hole.io is the wildly satisfying eat-the-world game where you start as a tiny black hole and grow big enough to swallow entire cities. This enhanced build includes unlimited coins and free in-app purchases, so you can unlock everything without grinding.\n\nUse the built-in iGMenu toggle to activate free in-app purchases and earn unlimited coins as you play. Swallow cars, lampposts, hot dogs, and even giant skyscrapers across busy New York, a pirate cove, or a sci-fi metropolis. The bigger you get, the louder the crunch.\n\nEasy to learn and instantly satisfying, Hole.io is perfect for short bursts of relaxing fun. Tap, glide, and watch the city crumble into your black hole with no pressure and no stress.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06483.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06484.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06486.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06485.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06488.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06487.jpg"
-      ],
-      "category": "Games",
-      "version": "2.60.2",
-      "versionDate": "2026-12-14T09:04:56.294+00:00",
-      "versionDescription": "Version 2.60.2 includes unlimited coins and free in-app purchases via the iGMenu toggle, along with bug fixes and technical improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06489.ipa",
-      "size": 235775039,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.60.2",
-          "date": "2026-12-14T09:04:56.294+00:00",
-          "localizedDescription": "Version 2.60.2 includes unlimited coins and free in-app purchases via the iGMenu toggle, along with bug fixes and technical improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06489.ipa",
-          "size": 235775039,
           "minOSVersion": "15.0"
         }
       ]
