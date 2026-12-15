@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Video Rotate - Fix Rotation",
+      "bundleIdentifier": "com.jarustudios.VideoRotate",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Rotate and fix video orientation with all premium features unlocked",
+      "localizedDescription": "Video Rotate makes it easy to fix videos recorded in the wrong orientation. Select a clip, choose a rotation option, and export the corrected result in seconds. This enhanced build unlocks all premium features so you can use every rotation and editing option without restrictions.\n\nRotate videos in two ways: Turn to Rotate simply rotates the video 90 degrees, while Crop to Rotate lets you define a landscape or portrait crop area and rotate only the selected portion. The app works fully offline, so your video and audio data never leave your device. All premium features are unlocked in this version, giving you full access to the complete rotation toolkit.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13168.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13171.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13169.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13170.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.324",
+      "versionDate": "2026-12-15T11:19:03.364+00:00",
+      "versionDescription": "Version 1.0.324 includes interface improvements and enhanced asset quality, with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13172.ipa",
+      "size": 8649207,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.324",
+          "date": "2026-12-15T11:19:03.364+00:00",
+          "localizedDescription": "Version 1.0.324 includes interface improvements and enhanced asset quality, with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13172.ipa",
+          "size": 8649207,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Photo Splitter: Picture Grids",
       "bundleIdentifier": "com.jarustudios.PhotoSplitter",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30737,38 +30767,6 @@
           "localizedDescription": "Enhanced with mods to add all currencies and kill all zombies instantly. Includes the latest game improvements and fixes.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07116.ipa",
           "size": 451111058,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "The Kingdom: Medieval Tales",
-      "bundleIdentifier": "com.stratospheregames.The.Kingdom.Medieval.Tales.Strategy.Building.Games",
-      "developerName": "BoomBit, Inc.",
-      "subtitle": "Medieval city builder with damage, defense & god mode",
-      "localizedDescription": "The Kingdom: Medieval Tales is a cozy yet deep life simulation RPG where you build a thriving medieval town, guide unique settlers, and shape their stories of love, struggle, and discovery. This enhanced build includes a powerful mod menu that gives you direct control over combat and survival, making it easier to defend your settlement and progress through the game.\n\nThe mod menu adds three key cheats: a damage multiplier to boost your attacks, a defense multiplier to strengthen your settlers, and a never-die mode that keeps your characters alive no matter what. These options let you focus on building and storytelling without the constant threat of failure, or simply enjoy a more relaxed experience as you expand your kingdom.\n\nWhether you're designing homes, managing relationships, or defending against dangers beyond the walls, this version puts the power in your hands. Build your dream settlement and write your own legend with these unlocked advantages.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06776.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06777.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06774.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06778.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06779.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06775.jpg"
-      ],
-      "category": "Games",
-      "version": "1.3.2",
-      "versionDate": "2026-12-14T09:15:57.89+00:00",
-      "versionDescription": "Version 1.3.2 includes the mod menu with damage multiplier, defense multiplier, and never-die mode for enhanced gameplay.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06781.ipa",
-      "size": 1125600619,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.3.2",
-          "date": "2026-12-14T09:15:57.89+00:00",
-          "localizedDescription": "Version 1.3.2 includes the mod menu with damage multiplier, defense multiplier, and never-die mode for enhanced gameplay.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06781.ipa",
-          "size": 1125600619,
           "minOSVersion": "15.0"
         }
       ]
