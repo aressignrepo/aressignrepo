@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Uplens: Photo & Video Editor",
+      "bundleIdentifier": "app.uplens",
+      "developerName": "UPLENS MCHJ",
+      "subtitle": "Unlocked premium photo & video editing with AI retouch",
+      "localizedDescription": "Uplens is a powerful mobile photo and video editor that uses AI to help you perfect selfies and create stunning visuals in just a few taps. This enhanced build unlocks all premium features, giving you full access to the complete editing suite without any restrictions. Simply tap Restore Purchases to activate all unlocked content.\n\nWith the Magic AI Retouch function, you can achieve flawless skin and natural color correction effortlessly. Explore a wide range of vintage presets to give your visuals a unique, nostalgic vibe, and customize each preset to create your own signature style. The app also includes professional-grade editing tools such as contrast, saturation, noise adjustment, and more, making it suitable for both casual users and professional photographers.\n\nThis version provides unlocked access to all premium features, including advanced retouching tools, video editing capabilities, and the full collection of vintage presets. Whether you're editing photos or videos, Uplens delivers a complete, ad-free experience with everything unlocked from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11832.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11833.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11834.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11831.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11835.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11830.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.5.1",
+      "versionDate": "2026-12-15T05:47:10.519+00:00",
+      "versionDescription": "This build includes all premium features unlocked. Tap Restore Purchases to activate full access. Minor bug fixes and performance improvements are also included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11836.ipa",
+      "size": 173535076,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "4.5.1",
+          "date": "2026-12-15T05:47:10.519+00:00",
+          "localizedDescription": "This build includes all premium features unlocked. Tap Restore Purchases to activate full access. Minor bug fixes and performance improvements are also included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11836.ipa",
+          "size": 173535076,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Crsel: Carousel, Collage Maker",
       "bundleIdentifier": "com.frameoneapps.Crsel",
       "developerName": "Crsel Sp. z o.o.",
@@ -30774,38 +30806,6 @@
           "localizedDescription": "Enhanced version with damage modification for more powerful attacks.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05736.ipa",
           "size": 168228272,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "I Had a Sword",
-      "bundleIdentifier": "com.goweare.ihadasword",
-      "developerName": "Hyeong Seop Lee",
-      "subtitle": "Enhanced sword game with damage, defense & currency multipliers",
-      "localizedDescription": "I Had a Sword is a luck-based sword enhancement game where you upgrade, sell, and battle with your gear. This enhanced build includes a mod menu that lets you multiply your damage, defense, and currency earnings, and removes all in-game ads for uninterrupted play.\n\nThe mod menu gives you direct control over key gameplay values: increase your attack power with the damage multiplier, boost your defense to survive tougher fights, and multiply the currency you earn to speed up upgrades. Ads are completely removed, so you can focus on enhancing your sword and climbing the rankings.\n\nChallenge friends in 1:1 enhancement battles, join guilds, take on weekly bosses, and compete for seasonal rewards. Whether your sword shatters or becomes a legend, the choice is yours.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05761.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05758.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05763.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05759.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05762.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05760.jpg"
-      ],
-      "category": "Games",
-      "version": "1.7.6",
-      "versionDate": "2026-12-14T08:50:24.649+00:00",
-      "versionDescription": "Version 1.7.6 includes a mod menu with damage, defense, and currency multipliers, plus ad removal for a smoother experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05764.ipa",
-      "size": 175390340,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.7.6",
-          "date": "2026-12-14T08:50:24.649+00:00",
-          "localizedDescription": "Version 1.7.6 includes a mod menu with damage, defense, and currency multipliers, plus ad removal for a smoother experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05764.ipa",
-          "size": 175390340,
           "minOSVersion": "15.0"
         }
       ]
