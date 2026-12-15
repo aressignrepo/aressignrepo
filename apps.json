@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "SalaryBud - Salary Manager",
+      "bundleIdentifier": "com.eilon.SalaryBud",
+      "developerName": "Eilon Krauthammer",
+      "subtitle": "Salary tracker with all pro features unlocked",
+      "localizedDescription": "SalaryBud is a sleek and easy-to-use salary management app that helps you track your shifts and see how much you earn daily, weekly, monthly, and yearly. It also includes a smart salary calculator to estimate your earnings in a new job.\n\nThis enhanced build unlocks all premium features, skipping the payment screen so you can access the full experience immediately. If prompted, simply tap Restore Purchases to activate everything. The app also includes an expense tracker to log daily spending, view spending patterns over time, and use widgets for quick insights.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13218.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13222.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13219.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13220.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13223.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13221.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.0",
+      "versionDate": "2026-12-15T11:34:04.633+00:00",
+      "versionDescription": "Version 2.0 includes the new Expense Tracker with widgets, a design update, and bug fixes. All premium features are unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13224.ipa",
+      "size": 1372063,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-15T11:34:04.633+00:00",
+          "localizedDescription": "Version 2.0 includes the new Expense Tracker with widgets, a design update, and bug fixes. All premium features are unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13224.ipa",
+          "size": 1372063,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Video Anonymizer Camera",
       "bundleIdentifier": "com.jarustudios.Anonymizer",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30718,38 +30750,6 @@
           "localizedDescription": "Version 1.51.10 includes unlimited coins, hats, and gems via a built-in mod. Use with caution as it may cause crashes; testing on an old account is advised.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07080.ipa",
           "size": 601499568,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Loot Adventure - Battle Run",
-      "bundleIdentifier": "com.loot.adventure.idle",
-      "developerName": "SayGames LTD",
-      "subtitle": "Idle RPG with god mode and max damage",
-      "localizedDescription": "Loot Adventure - Battle Run is an idle RPG where you become an elemental mage, battling monsters and collecting loot automatically. This enhanced build includes two powerful mods: Never Die, which grants immunity to damage during combat, and Damage Max, which ensures you deal maximum damage with every hit.\n\nWith these tweaks, you can progress through the game effortlessly, defeat tough enemies, and gather treasures without the risk of falling in battle. The automatic combat and idle progression remain intact, but now you have the upper hand in every encounter.\n\nEnjoy the fantasy adventure with boosted capabilities and dominate the leaderboards.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07218.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07217.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07215.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07216.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07214.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07219.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.9",
-      "versionDate": "2026-12-14T09:17:04.258+00:00",
-      "versionDescription": "Initial release of the modded version with Never Die and Damage Max features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07220.ipa",
-      "size": 176175172,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.9",
-          "date": "2026-12-14T09:17:04.258+00:00",
-          "localizedDescription": "Initial release of the modded version with Never Die and Damage Max features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07220.ipa",
-          "size": 176175172,
           "minOSVersion": "15.0"
         }
       ]
