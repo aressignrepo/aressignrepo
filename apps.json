@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Airbrush: Face Photo Editor",
+      "bundleIdentifier": "com.magicv.AirBrush",
+      "developerName": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+      "subtitle": "AI photo editor with premium features unlocked",
+      "localizedDescription": "Airbrush is a powerful AI-powered photo and video editor designed to enhance your portraits and selfies with professional-grade tools. This enhanced build unlocks all premium features, giving you full access to advanced AI retouching, blemish removal, skin smoothing, eye enhancement, teeth whitening, and more without any subscription or limitations.\n\nWith premium activated, you can edit and add effects to photos using artificial intelligence, professionally retouch images, and even animate parts of your photos as you desire. The AI-driven tools let you fine-tune every detail, remove imperfections, and create stunning, natural-looking results. Whether you're perfecting a selfie or creating dynamic content, all pro features are available right away.\n\nEnjoy an ad-free experience with no watermarks, and take advantage of the full suite of editing tools including highlighter, eye color changer, and advanced filters. This version ensures you have everything needed to master your photo editing game with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09536.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09541.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09537.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09538.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09540.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09539.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.22.0",
+      "versionDate": "2026-12-15T02:35:53.365+00:00",
+      "versionDescription": "Premium features activated. Edit and add effects to photos with AI, professionally retouch images, and animate parts of photos as you desire.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09542.ipa",
+      "size": 248187420,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.22.0",
+          "date": "2026-12-15T02:35:53.365+00:00",
+          "localizedDescription": "Premium features activated. Edit and add effects to photos with AI, professionally retouch images, and animate parts of photos as you desire.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09542.ipa",
+          "size": 248187420,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Video Up! Video Editor & Maker",
       "bundleIdentifier": "video.up.editor.maker",
       "developerName": "Video Editor & Maker App",
@@ -30905,38 +30937,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03296.ipa",
           "size": 43353971,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Weather+",
-      "bundleIdentifier": "com.itwcalculator.weatherplusfree",
-      "developerName": "Impala Studios",
-      "subtitle": "Ad-free weather with premium video backgrounds unlocked",
-      "localizedDescription": "Weather+ delivers detailed weather forecasts with beautiful video backgrounds that change based on your local conditions. This enhanced build unlocks premium features, giving you a completely ad-free experience and full access to all weather videos without a subscription.\n\nEnjoy daily and 3-hourly forecasts, humidity, precipitation, pressure, wind details, visibility, and customizable forecast layouts. The app includes animated flip clock, weather widgets, split view multitasking, and full Apple Watch support, all with premium features unlocked for free.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03184.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03196.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03182.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03191.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03183.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03192.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.18.23",
-      "versionDate": "2026-12-14T08:02:41.794+00:00",
-      "versionDescription": "Premium features unlocked, including ad-free experience and full access to all weather videos.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03204.ipa",
-      "size": 100022671,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.18.23",
-          "date": "2026-12-14T08:02:41.794+00:00",
-          "localizedDescription": "Premium features unlocked, including ad-free experience and full access to all weather videos.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03204.ipa",
-          "size": 100022671,
-          "minOSVersion": "15.0"
         }
       ]
     }
