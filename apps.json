@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "SlideShow Maker Photo to Video",
+      "bundleIdentifier": "com.spacegab.slideshow",
+      "developerName": "Mosaic S.r.l.",
+      "subtitle": "Create slideshows with unlocked premium features",
+      "localizedDescription": "SlideShow Maker Photo to Video lets you turn your favorite photos and videos into polished slideshows in just a few taps. Choose from a wide collection of moods, filters, and transitions, add your own music or pick from the built-in gallery, and customize the length, aspect ratio, and video trims before saving and sharing.\n\nThis enhanced build unlocks the premium features, giving you full access to the app's creative tools without a subscription. Design videos with text and stickers, apply professional-looking effects, and export your finished slideshow to your camera roll or share it directly on social media. Whether you're making a birthday montage, a family memory, or a stylish travel recap, everything is available right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12659.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12662.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12661.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12663.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12660.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.6.49",
+      "versionDate": "2026-12-15T09:12:07.018+00:00",
+      "versionDescription": "This version includes the full premium feature set unlocked, with minor polish and bug fixes for a smoother slideshow creation experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12664.ipa",
+      "size": 117509646,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.6.49",
+          "date": "2026-12-15T09:12:07.018+00:00",
+          "localizedDescription": "This version includes the full premium feature set unlocked, with minor polish and bug fixes for a smoother slideshow creation experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12664.ipa",
+          "size": 117509646,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "TOK CAM - Instant, CCD & Film",
       "bundleIdentifier": "com.muyin.camera",
       "developerName": "Yingyu Xu",
@@ -30778,38 +30809,6 @@
           "localizedDescription": "Version 6.4.1 includes the frozen coins mod, allowing you to enjoy the game with unlimited coins.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06635.ipa",
           "size": 166585830,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Digi Merge",
-      "bundleIdentifier": "com.gibygames.digimerge",
-      "developerName": "Rollic Games",
-      "subtitle": "Idle merge game with iGameGod cheat tools built in",
-      "localizedDescription": "Digi Merge is an addictive idle puzzle game where you merge bumpers, earn money, and upgrade your way to bigger rewards. This enhanced build includes iGameGod Jailed, giving you access to powerful cheat tools directly on your device.\n\nWith iGameGod Jailed injected, you can use Cheat Engine to modify game values, Speed Hack Manager to adjust the game speed, and Auto Touch Recorder to automate repetitive actions. These tools let you customize your experience, whether you want to speed through progress or fine-tune your gameplay.\n\nEnjoy the core merge mechanics with the added flexibility of these integrated utilities. Merge bumpers, watch your earnings grow, and use the built-in tools to play your way.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06618.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06616.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06617.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06615.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06619.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06620.jpg"
-      ],
-      "category": "Games",
-      "version": "3.36.1",
-      "versionDate": "2026-12-14T09:06:00.916+00:00",
-      "versionDescription": "Updated to version 3.36.1 with iGameGod Jailed included for cheat engine, speed hack, and auto touch features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06626.ipa",
-      "size": 126257442,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.36.1",
-          "date": "2026-12-14T09:06:00.916+00:00",
-          "localizedDescription": "Updated to version 3.36.1 with iGameGod Jailed included for cheat engine, speed hack, and auto touch features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06626.ipa",
-          "size": 126257442,
           "minOSVersion": "15.0"
         }
       ]
