@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Reel Maker",
+      "bundleIdentifier": "co.videobakery.ReelsEditor",
+      "developerName": "Video Bakery Ltd.",
+      "subtitle": "Premium unlocked AI reel editor for Instagram & TikTok",
+      "localizedDescription": "Reel Maker is a powerful video editing app designed for creating Reels and Stories for social media platforms like Instagram and TikTok. This enhanced build unlocks all premium features, giving you full access to AI video tools, beat sync, and advanced editing capabilities without any restrictions.\n\nWith premium activated, you can use AI text-to-video, photo-to-video, talking avatar, audio-to-video, and AI effects to create stunning content. The AI beat sync automatically cuts your clips to the music, and the AI library saves all your creations for easy reuse. Enjoy a seamless editing experience with no watermarks or limitations.\n\nCreate high-quality reels and stories that stand out, gain more likes and followers, and express your ideas with professional-grade tools. Whether you're a content creator or just having fun, this unlocked version gives you everything you need to make a splash on social media.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10405.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10407.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10410.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10408.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10406.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10409.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.5.3",
+      "versionDate": "2026-12-15T06:31:53.493+00:00",
+      "versionDescription": "This version includes all premium features unlocked, providing full access to AI video tools, beat sync, and the complete music library.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12005.ipa",
+      "size": 56529577,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.5.3",
+          "date": "2026-12-15T06:31:53.493+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, providing full access to AI video tools, beat sync, and the complete music library.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12005.ipa",
+          "size": 56529577,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Memes.com: Funny Meme Maker",
       "bundleIdentifier": "com.moses.meme",
       "developerName": "Memes Apps LLC",
@@ -7802,38 +7834,6 @@
           "localizedDescription": "Premium features activated for version 10.2.5. Enjoy unlimited access to all radio stations and podcasts.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10439.ipa",
           "size": 96693688,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Reel Maker",
-      "bundleIdentifier": "co.videobakery.ReelsEditor",
-      "developerName": "Video Bakery Ltd.",
-      "subtitle": "Premium unlocked AI reel editor for Instagram & TikTok",
-      "localizedDescription": "Reel Maker is a powerful video editing app designed for creating Reels and Stories for social media platforms like Instagram and TikTok. This enhanced build unlocks all premium features, giving you full access to AI video tools, beat sync, and advanced editing capabilities without any restrictions.\n\nWith premium activated, you can use AI text-to-video, photo-to-video, talking avatar, audio-to-video, and AI effects to create stunning content. The AI beat sync automatically cuts your clips to the music, and the AI library saves all your creations for easy reuse. Enjoy a seamless editing experience with no watermarks or limitations.\n\nCreate high-quality reels and stories that stand out, gain more likes and followers, and express your ideas with professional-grade tools. Whether you're a content creator or just having fun, this unlocked version gives you everything you need to make a splash on social media.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10405.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10407.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10410.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10408.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10406.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10409.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.5.2",
-      "versionDate": "2026-12-15T04:07:30.052+00:00",
-      "versionDescription": "Premium features activated. Enjoy full access to all AI tools and editing capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10411.ipa",
-      "size": 56809111,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.5.2",
-          "date": "2026-12-15T04:07:30.052+00:00",
-          "localizedDescription": "Premium features activated. Enjoy full access to all AI tools and editing capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10411.ipa",
-          "size": 56809111,
           "minOSVersion": "17.0"
         }
       ]
