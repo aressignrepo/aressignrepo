@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "NieR: Automata - The End of YoRHa Edition",
+      "bundleIdentifier": "org.nxnative.0100B8E016F76000",
+      "developerName": "NxNative",
+      "subtitle": "Play NieR: Automata on iPhone with a simple data download setup.",
+      "localizedDescription": "NieR: Automata - The End of YoRHa Edition brings the acclaimed action RPG to iPhone. This build includes a streamlined setup: when you first launch the game, a prompt appears to download the required game files. Tap download, wait for the process to finish, then close and reopen the game to start playing.\n\nThis edition is designed for iPhone 16 and newer models running iOS 26 or later. The included tweak handles the initial data download flow so you can get into the game quickly. Once the files are installed, the full YoRHa Edition experience is ready to play.\n\nNote: A stable internet connection is required for the initial file download. Performance and compatibility depend on your device model and iOS version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09696.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T02:57:45.882+00:00",
+      "versionDescription": "Initial release of NieR: Automata - The End of YoRHa Edition for iPhone. Includes the in-game data download prompt and setup instructions for iPhone 16 and newer on iOS 26+.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09697.ipa",
+      "size": 95961860,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T02:57:45.882+00:00",
+          "localizedDescription": "Initial release of NieR: Automata - The End of YoRHa Edition for iPhone. Includes the in-game data download prompt and setup instructions for iPhone 16 and newer on iOS 26+.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09697.ipa",
+          "size": 95961860,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Last Night of Winter",
       "bundleIdentifier": "org.nxnative.0100d1e019c72000",
       "developerName": "NXNative",
@@ -30870,38 +30896,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03282.ipa",
           "size": 236187205,
           "minOSVersion": "18.6"
-        }
-      ]
-    },
-    {
-      "name": "Fing - Network Scanner",
-      "bundleIdentifier": "overlook.fing",
-      "developerName": "Fing Limited",
-      "subtitle": "Unlocked premium network scanner with advanced tools",
-      "localizedDescription": "Fing is the trusted network scanner that helps you discover every device connected to your WiFi, identify unknown devices, run speed tests, and secure your network. This enhanced build unlocks premium features so you can access advanced tools without restrictions.\n\nWith the premium features unlocked, you can perform deeper network analysis, detect hidden devices, and use all professional utilities that are normally behind a subscription. The app provides accurate device recognition, IP and MAC address details, and comprehensive network security insights.\n\nWhether you are checking for intruders on your WiFi, troubleshooting slow connections, or verifying your internet speed, this version gives you full access to Fing's powerful scanning and monitoring capabilities.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03229.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03217.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03208.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03213.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03219.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03210.jpg"
-      ],
-      "category": "Utilities",
-      "version": "12.13.6",
-      "versionDate": "2026-12-14T08:04:10.6+00:00",
-      "versionDescription": "Premium features unlocked in this version. Bug fixes and improvements included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03252.ipa",
-      "size": 193713749,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "12.13.6",
-          "date": "2026-12-14T08:04:10.6+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Bug fixes and improvements included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03252.ipa",
-          "size": 193713749,
-          "minOSVersion": "16.4"
         }
       ]
     }
