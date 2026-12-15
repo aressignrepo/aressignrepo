@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "InShot - Video Editor",
+      "bundleIdentifier": "com.camerasideas.InstaShot",
+      "developerName": "SHANTANU PTE. LTD.",
+      "subtitle": "Premium unlocked AI video & photo editor",
+      "localizedDescription": "InShot is a powerful video and photo editor that makes it easy to create stunning content with professional tools and AI-powered features. This enhanced build unlocks all premium features, giving you full access to advanced editing capabilities without any restrictions.\n\nWith premium activated, you can create images and videos in multiple ways using AI, including AI-powered editing tools for professional photo and video enhancement. Enjoy features like auto captions, AI speech, AI cut, and video enhancement to take your content to the next level.\n\nEdit photos and videos with professional methods supported by artificial intelligence, making it perfect for social media creators, vloggers, and anyone who wants high-quality results without watermarks or limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11388.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11391.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11392.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11389.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11393.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11390.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.0.0",
+      "versionDate": "2026-12-15T05:03:39.041+00:00",
+      "versionDescription": "Premium features activated. Create images and videos in multiple ways using AI. Edit photos and videos with professional AI-supported methods.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11394.ipa",
+      "size": 157089190,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-15T05:03:39.041+00:00",
+          "localizedDescription": "Premium features activated. Create images and videos in multiple ways using AI. Edit photos and videos with professional AI-supported methods.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11394.ipa",
+          "size": 157089190,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Lyfta Gym Workout Tracker Log",
       "bundleIdentifier": "com.lyftaios",
       "developerName": "Lindberg Development AS",
@@ -30747,38 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05151.ipa",
           "size": 257693323,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Jodel Sy",
-      "bundleIdentifier": "com.go-tellm.tellm",
-      "developerName": "The Jodel Venture GmbH",
-      "subtitle": "Ad-free Jodel with Jodel Plus, UUID tools & more",
-      "localizedDescription": "Jodel is a hyperlocal community app that lets you connect with people nearby, share thoughts, ask questions, and discover what's happening around you in real time. This enhanced build, Jodel Sy, removes ads and adds a suite of powerful tweaks to give you more control and flexibility.\n\nWith Jodel Sy, you can enjoy an ad-free experience, copy and paste any text in posts, and remove the blur from images. The tweak also includes location spoofing, the ability to view and change your UUID, and a confirmation prompt before executing any command. You can save images directly from the in-app button, upload photos from your gallery, and unlock Jodel Plus features. Additionally, the tweak spoofs your karma count to 999999 and disables screenshot protection, allowing you to capture and share content freely.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05219.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05216.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05215.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05214.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05218.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05217.jpg"
-      ],
-      "category": "Social",
-      "version": "7.168",
-      "versionDate": "2026-12-14T08:31:17.634+00:00",
-      "versionDescription": "Initial release of Jodel Sy based on Jodel version 7.168, featuring ad removal, Jodel Plus unlock, UUID tools, location spoofing, and more.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05220.ipa",
-      "size": 56425934,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "7.168",
-          "date": "2026-12-14T08:31:17.634+00:00",
-          "localizedDescription": "Initial release of Jodel Sy based on Jodel version 7.168, featuring ad removal, Jodel Plus unlock, UUID tools, location spoofing, and more.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05220.ipa",
-          "size": 56425934,
-          "minOSVersion": "16.0"
         }
       ]
     }
