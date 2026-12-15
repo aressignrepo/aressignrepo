@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Node Video",
+      "bundleIdentifier": "com.shallwaystudio.nodevideo",
+      "developerName": "Shallway Studio",
+      "subtitle": "Pro video editor with full subscription unlocked",
+      "localizedDescription": "Node Video is a professional-grade, all-in-one video editing studio designed for creators, bringing advanced tools like 3D camera tracking, optical flow frame interpolation, and AI-powered smart matting directly to your phone. This enhanced build unlocks the full subscription, giving you unrestricted access to every premium feature and tool without any in-app purchases.\n\nWith the full subscription unlocked, you can explore the complete suite of high-end editing capabilities, including advanced compositing, motion graphics, color grading, and AI-driven effects. The app remains 100% offline and ad-free, ensuring a seamless and private creative workflow. Whether you're a seasoned editor or a passionate beginner, this version removes all limitations so you can fully realize your creative vision.\n\nThis build is based on version 9.1.0 and includes the latest improvements, such as the upgraded AI Smart Matting 2.0 and fixes for project and font stability. Enjoy a fully unlocked, professional editing experience with no compromises.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12022.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12024.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12025.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12023.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12027.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12026.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "9.1.0",
+      "versionDate": "2026-12-15T06:39:44.581+00:00",
+      "versionDescription": "This version includes the full subscription unlocked, providing access to all premium features. It also features the upgraded AI Smart Matting 2.0 and fixes for project and font stability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12028.ipa",
+      "size": 119241687,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "9.1.0",
+          "date": "2026-12-15T06:39:44.581+00:00",
+          "localizedDescription": "This version includes the full subscription unlocked, providing access to all premium features. It also features the upgraded AI Smart Matting 2.0 and fixes for project and font stability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12028.ipa",
+          "size": 119241687,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "VDIT AI Captions & Subtitles",
       "bundleIdentifier": "me.imgbase.videoday",
       "developerName": "ImgBase, Inc.",
@@ -30788,38 +30820,6 @@
           "localizedDescription": "Initial release of the modded version with damage, defense, fire rate, game speed, experience, and coin multipliers, plus season ticket and achievement unlocks, and no ads.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05991.ipa",
           "size": 141917828,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Mika: Dungeon Backpacker",
-      "bundleIdentifier": "com.davestudio.mika",
-      "developerName": "Tae won Go",
-      "subtitle": "Roguelike dungeon crawler with damage & reward multipliers",
-      "localizedDescription": "Mika: Dungeon Backpacker is a roguelike dungeon-crawling backpack RPG where you explore grid-based dungeons, manage your food, and fill your bag with loot. This enhanced build includes a set of gameplay modifiers that make every run more rewarding and customizable.\n\nThe mod menu lets you toggle a damage multiplier to boost your combat power, a reward multiplier to increase loot and items from chests and enemies, and extra coins whenever you spend resources. You can also adjust the game speed to control the pace of dungeon exploration, and enjoy the entire adventure without any ads interrupting your run.\n\nWhether you are a veteran backpacker or new to the dungeon, these tweaks let you tailor the challenge and rewards to your liking while keeping the core roguelike strategy intact.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05902.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05906.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05903.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05905.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05904.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05907.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.15",
-      "versionDate": "2026-12-14T08:54:41.987+00:00",
-      "versionDescription": "Initial release of the enhanced build with damage and reward multipliers, extra coins on spending, adjustable game speed, and ad-free play.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05908.ipa",
-      "size": 293693515,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.15",
-          "date": "2026-12-14T08:54:41.987+00:00",
-          "localizedDescription": "Initial release of the enhanced build with damage and reward multipliers, extra coins on spending, adjustable game speed, and ad-free play.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05908.ipa",
-          "size": 293693515,
           "minOSVersion": "15.0"
         }
       ]
