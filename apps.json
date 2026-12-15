@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Almohtaref Photo Editor",
+      "bundleIdentifier": "com.rommanapps.almohtaref",
+      "developerName": "Romman Smart Applications LLC",
+      "subtitle": "Unlocked photo editor with filters, frames, fonts & stickers",
+      "localizedDescription": "Almohtaref Photo Editor is a powerful Arabic photo editing app that lets you transform your social media photos with a unique, professional touch. This enhanced build unlocks all premium features, giving you full access to the complete editing suite without any restrictions.\n\nEnjoy a huge collection of collages and frames, beautiful creative backgrounds, and stunning filters. Take full control of your image dimensions, choose from a comprehensive set of Arabic and English fonts, and add a wide variety of stickers, many of which are designed for Arabic content. You can also crop photos, focus on specific areas, apply numerous effects, and add borders with adjustable tilt and color. All premium features are unlocked, so you can explore every tool and make your photos stand out.\n\nWith Almohtaref, you can import photos from your device, social media, or Instagram and reimagine them with endless creative possibilities. Download now and discover the full potential of your photos.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14573.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14578.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14577.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14574.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14576.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14575.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.4",
+      "versionDate": "2026-12-15T17:36:29.103+00:00",
+      "versionDescription": "This version includes all premium features unlocked and fixes a crash when sharing photos on social media.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14579.ipa",
+      "size": 111757303,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-15T17:36:29.103+00:00",
+          "localizedDescription": "This version includes all premium features unlocked and fixes a crash when sharing photos on social media.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14579.ipa",
+          "size": 111757303,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photo - Text on Photos",
       "bundleIdentifier": "com.rommanapps.Phonto",
       "developerName": "Romman Smart Applications LLC",
@@ -30471,32 +30503,6 @@
           "localizedDescription": "Added currency hack accessible from the settings menu. Instantly boost your resources for upgrades.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08863.ipa",
           "size": 818804759,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Procreate & Mood Play",
-      "bundleIdentifier": "com.chillep.mood",
-      "developerName": "Chillep",
-      "subtitle": "Ad-free movies and series streaming",
-      "localizedDescription": "Procreate & Mood Play is a streaming app for watching movies and TV series. This enhanced build removes all advertisements, giving you an uninterrupted viewing experience from start to finish.\n\nEnjoy your favorite films and shows without pop-ups, banners, or video ads interrupting playback. The ad-free modification is applied directly to the app, so you can browse and stream content smoothly with no extra steps required.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08864.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.6",
-      "versionDate": "2026-12-14T21:26:23.83+00:00",
-      "versionDescription": "Version 1.6 includes the ad-free modification for uninterrupted movie and series streaming.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08865.ipa",
-      "size": 11763570,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.6",
-          "date": "2026-12-14T21:26:23.83+00:00",
-          "localizedDescription": "Version 1.6 includes the ad-free modification for uninterrupted movie and series streaming.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08865.ipa",
-          "size": 11763570,
           "minOSVersion": "10.0"
         }
       ]
