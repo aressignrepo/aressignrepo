@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "InCollage",
+      "bundleIdentifier": "PhotoEditor.PhotoCollage.inCollage",
+      "developerName": "InCollage",
+      "subtitle": "Premium photo collage maker with all features unlocked",
+      "localizedDescription": "InCollage is a powerful photo editing and collage creation app that lets you combine multiple photos into stunning collages, design posters, and enhance your images with a wide range of creative tools. This enhanced build unlocks all premium features, giving you full access to every editing option without any restrictions.\n\nWith premium activated, you can enjoy advanced photo editing capabilities, exclusive collage templates, poster creation tools, and many other great features that are normally locked behind a subscription. Create beautiful collages, apply professional filters, add text and stickers, and customize your designs with ease.\n\nWhether you're making a photo grid for social media, designing a poster for an event, or simply editing your pictures to perfection, InCollage provides all the tools you need in one convenient app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10380.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.2.81",
+      "versionDate": "2026-12-15T04:06:35.755+00:00",
+      "versionDescription": "Premium features activated for version 2.2.81. Enjoy full access to photo editing, poster creation, and all other great features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10381.ipa",
+      "size": 93298971,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.2.81",
+          "date": "2026-12-15T04:06:35.755+00:00",
+          "localizedDescription": "Premium features activated for version 2.2.81. Enjoy full access to photo editing, poster creation, and all other great features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10381.ipa",
+          "size": 93298971,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Canvas for Logo & Poster Maker",
       "bundleIdentifier": "com.mkapps.logoMakerApp",
       "developerName": "Jagwinder Singh",
@@ -30789,38 +30815,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04139.ipa",
           "size": 35909708,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "GymStreak: AI Personal Trainer",
-      "bundleIdentifier": "com.gymstreak.GymStreakAI",
-      "developerName": "GymStreak Ltd",
-      "subtitle": "AI personal trainer with unlocked premium features",
-      "localizedDescription": "GymStreak is an AI-powered personal trainer and workout tracker that creates personalized training plans and provides smart nutrition tracking. This enhanced build unlocks premium features, giving you full access to the app's comprehensive fitness and nutrition tools without restrictions.\n\nWith the premium features unlocked, you can enjoy the complete AI workout creator that adapts to your progress, advanced fitness analytics with detailed charts and insights, and the smart nutrition tracker that estimates macros and calories from meal photos. All core capabilities are available for a seamless fitness experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04067.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04062.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04064.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04063.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04066.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04065.jpg"
-      ],
-      "category": "Utilities",
-      "version": "6.4.3",
-      "versionDate": "2026-12-14T08:11:43.56+00:00",
-      "versionDescription": "Premium features unlocked for full access to AI training and nutrition tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04086.ipa",
-      "size": 115554837,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "6.4.3",
-          "date": "2026-12-14T08:11:43.56+00:00",
-          "localizedDescription": "Premium features unlocked for full access to AI training and nutrition tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04086.ipa",
-          "size": 115554837,
-          "minOSVersion": "17.6"
         }
       ]
     }
