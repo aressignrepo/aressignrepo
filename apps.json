@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "RetroFix - Old Picture Restore",
+      "bundleIdentifier": "com.aismartapps.retrofix",
+      "developerName": "Denys Shevchenko",
+      "subtitle": "AI photo restoration with all premium features unlocked",
+      "localizedDescription": "RetroFix is an AI-powered photo restoration app that brings old, faded, or damaged pictures back to life. This enhanced build includes all premium features unlocked, so you can restore, colorize, and enhance your cherished memories without restrictions.\n\nWith the full feature set unlocked, you can remove scratches, repair blur, colorize black-and-white photos, and improve overall image clarity using advanced AI. The app is designed to make old photos look clear and vibrant again, with no paywalls or limits on the restoration tools.\n\nWhether you are preserving family history or reviving vintage snapshots, RetroFix gives you instant access to every restoration and enhancement capability in the app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12168.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12169.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12170.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12171.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12172.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12173.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.46",
+      "versionDate": "2026-12-15T07:18:47.043+00:00",
+      "versionDescription": "Version 1.0.46 includes all premium features unlocked for unrestricted AI photo restoration and enhancement.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12174.ipa",
+      "size": 118764157,
+      "minOSVersion": "15.5.0",
+      "versions": [
+        {
+          "version": "1.0.46",
+          "date": "2026-12-15T07:18:47.043+00:00",
+          "localizedDescription": "Version 1.0.46 includes all premium features unlocked for unrestricted AI photo restoration and enhancement.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12174.ipa",
+          "size": 118764157,
+          "minOSVersion": "15.5.0"
+        }
+      ]
+    },
+    {
       "name": "Blur-Video",
       "bundleIdentifier": "hhp.BlurVideo",
       "developerName": "Alan Cushway",
@@ -30779,38 +30811,6 @@
           "localizedDescription": "Premium unlocked in this version. Enjoy the full Dune! experience with all paid features accessible.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06117.ipa",
           "size": 121688700,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Wizard Survival: Pixel Rogue",
-      "bundleIdentifier": "com.smoothie.WizardSurvival",
-      "developerName": "Segeon Hwang",
-      "subtitle": "Roguelike survival RPG with damage, defense, XP & gold multipliers",
-      "localizedDescription": "Wizard Survival: Pixel Rogue is a fast-paced survival roguelike where you lead a wizard and his allies against endless waves of monsters under the full moon. Every level-up lets you choose new weapons and elemental spells, so each run becomes a unique build. This enhanced build includes a set of gameplay multipliers that let you tailor the challenge and progress faster.\n\nIncluded in this version are damage and defense multipliers to boost your spell and weapon power or reduce incoming enemy damage, plus XP and gold multipliers so you level up quicker and earn currency faster. All ads have been removed, so you can play without interruptions. These tweaks are designed to give you more control over the difficulty and pace of your runs while keeping the core roguelike experience intact.\n\nCombine fire, ice, lightning, water, wind, and stone magic to trigger powerful reactions, unlock 12 heroes with unique abilities, and battle through 5 distinct areas with their own twists. With 50 stages and a hard mode, there is plenty of content to master.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05944.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05948.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05945.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05943.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05946.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05947.jpg"
-      ],
-      "category": "Games",
-      "version": "2.10.51",
-      "versionDate": "2026-12-14T08:57:41.448+00:00",
-      "versionDescription": "This build includes damage, defense, XP, and gold multipliers, along with ad removal for uninterrupted play. Based on version 2.10.51.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05949.ipa",
-      "size": 590928158,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.10.51",
-          "date": "2026-12-14T08:57:41.448+00:00",
-          "localizedDescription": "This build includes damage, defense, XP, and gold multipliers, along with ad removal for uninterrupted play. Based on version 2.10.51.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05949.ipa",
-          "size": 590928158,
           "minOSVersion": "15.0"
         }
       ]
