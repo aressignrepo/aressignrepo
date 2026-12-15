@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Blur Photo: Portrait Mode Blur",
+      "bundleIdentifier": "com.shadiosta.radtextvideo",
+      "developerName": "Shadi Osta",
+      "subtitle": "Unlocked portrait blur editor with all premium features",
+      "localizedDescription": "Blur Photo is a photo editing app that lets you add realistic portrait-mode depth blur to any picture. This enhanced build unlocks all premium features, giving you full access to every blur tool and effect without restrictions.\n\nUse the unlocked premium features to apply adjustable background blur, fine-tune focus areas, and create professional-looking depth-of-field effects on portraits and everyday photos. All advanced editing options are available from the start, with no paywalls or locked tools.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13782.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.10.0",
+      "versionDate": "2026-12-15T14:11:25.682+00:00",
+      "versionDescription": "Version 2.10.0 includes all premium features unlocked and stability improvements for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13783.ipa",
+      "size": 18954326,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.10.0",
+          "date": "2026-12-15T14:11:25.682+00:00",
+          "localizedDescription": "Version 2.10.0 includes all premium features unlocked and stability improvements for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13783.ipa",
+          "size": 18954326,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Voice Changer - AI Voice App",
       "bundleIdentifier": "com.neutronlabs.voiceai.VoiceAI",
       "developerName": "Neutron Labs",
@@ -30578,38 +30604,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07881.ipa",
           "size": 203900291,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Junk Hero: Idle",
-      "bundleIdentifier": "com.superpixel.scrap",
-      "developerName": "SUPERBOX. Inc",
-      "subtitle": "Idle zombie RPG with damage multiplier & god mode",
-      "localizedDescription": "Junk Hero: Idle is a crafting idle RPG set in a zombie apocalypse where you collect scrap, craft weapons, and grow from a lone survivor into a powerful commander. This enhanced build includes two major gameplay modifiers: a damage multiplier that dramatically boosts your attack power and a no-death mode that grants complete immunity in combat.\n\nWith the damage multiplier active, every hit lands with overwhelming force, letting you tear through endless zombie waves and scale progression faster than ever. The no-death feature ensures you never fall in battle, so you can push through tougher stages and clan wars without interruption. Together, these tweaks turn the grind into a fast, satisfying power fantasy while keeping the core crafting and upgrade loop intact.\n\nBuild your ultimate loadout with critical hits, attack speed, and lifesteal, upgrade your Workbench, and dominate the apocalypse with these built-in advantages.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07834.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07837.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07838.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07835.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07839.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07836.jpg"
-      ],
-      "category": "Games",
-      "version": "1.05.03",
-      "versionDate": "2026-12-14T09:31:18.8+00:00",
-      "versionDescription": "Version 1.05.03 includes the damage multiplier and no-death enhancements for a more powerful idle RPG experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07840.ipa",
-      "size": 244741272,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.05.03",
-          "date": "2026-12-14T09:31:18.8+00:00",
-          "localizedDescription": "Version 1.05.03 includes the damage multiplier and no-death enhancements for a more powerful idle RPG experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07840.ipa",
-          "size": 244741272,
-          "minOSVersion": "15.0"
         }
       ]
     }
