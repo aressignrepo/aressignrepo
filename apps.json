@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Video Editor & Text",
+      "bundleIdentifier": "com.rommanapps.vidshop",
+      "developerName": "Romman Smart Applications LLC",
+      "subtitle": "Unlocked video editor with text, filters, music & effects",
+      "localizedDescription": "Video Editor & Text is a comprehensive video editing app that makes it easy to add stylish text, filters, music, sound effects, and photos to your videos. This enhanced build unlocks all premium features, giving you full access to every editing tool without restrictions.\n\nWith the unlocked version, you can freely use all text styles, filters, music tracks, sound effects, and photo overlays. Add your own voice recordings and combine multiple media elements to create polished videos. All pro features are available immediately, with no in-app purchases required.\n\nWhether you're creating social media content or personal projects, Video Editor & Text provides a simple yet powerful editing experience with everything unlocked.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14513.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14509.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14510.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14512.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14514.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14511.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.2",
+      "versionDate": "2026-12-15T17:26:48.832+00:00",
+      "versionDescription": "Version 1.2 includes bug fixes and performance improvements, with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14515.ipa",
+      "size": 41116759,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-15T17:26:48.832+00:00",
+          "localizedDescription": "Version 1.2 includes bug fixes and performance improvements, with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14515.ipa",
+          "size": 41116759,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Last Animals: Zombie Survival",
       "bundleIdentifier": "com.wishclay.lastanimals",
       "developerName": "WishClay",
@@ -30431,38 +30463,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08825.ipa",
           "size": 35697429,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Acrobat Reader: PDF Editor",
-      "bundleIdentifier": "com.adobe.Adobe-Reader",
-      "developerName": "Adobe Inc.",
-      "subtitle": "Unlocked Adobe Studio with premium PDF tools",
-      "localizedDescription": "Adobe Acrobat Reader is the world's most trusted PDF reader, editor, and maker. This enhanced build unlocks Adobe Studio features, allowing you to sign in with any account and access premium PDF tools without a subscription. Converting tools are also enabled for TrollStore users on iOS 15 and above.\n\nWith Adobe Studio unlocked, you can create PDFs from photos and files, edit text, convert PDFs to Word, Excel, or PowerPoint, combine PDFs into one file, and reorder pages. The tweaked version includes injected modifications that activate these premium capabilities, giving you a full-featured PDF editor on your iPhone or iPad.\n\nPlease note that Adobe Cloud storage is server-sided and not available in this build. Avoid saving files to Adobe Cloud to prevent crashes. For TrollStore installation, follow the recommended steps: install the App Store version, sign in, then force install this IPA over it without deleting the original app.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08817.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08818.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08822.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08821.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08819.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08820.jpg"
-      ],
-      "category": "Productivity",
-      "version": "26.10.51",
-      "versionDate": "2026-12-14T21:10:25.499+00:00",
-      "versionDescription": "Unlocked Adobe Studio features and enabled converting tools for TrollStore users. iOS 15+ required.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08823.ipa",
-      "size": 298218452,
-      "minOSVersion": "18.3",
-      "versions": [
-        {
-          "version": "26.10.51",
-          "date": "2026-12-14T21:10:25.499+00:00",
-          "localizedDescription": "Unlocked Adobe Studio features and enabled converting tools for TrollStore users. iOS 15+ required.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08823.ipa",
-          "size": 298218452,
-          "minOSVersion": "18.3"
         }
       ]
     }
