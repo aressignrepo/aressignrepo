@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Fury Unleashed",
+      "bundleIdentifier": "org.nxnative.0100ece00c0c4000",
+      "developerName": "Nintendo Switch Port",
+      "subtitle": "Nintendo Switch action roguelike port for iPhone 16 and iOS 26+",
+      "localizedDescription": "Fury Unleashed is a fast-paced action roguelike where you blast through procedurally generated comic-book levels, upgrade your hero, and take down towering bosses. This build is a Nintendo Switch game port packaged as an IPA for iPhone 16 and newer devices.\n\nIt requires iOS 26.0 or later and is intended for modern iPhone hardware. The game delivers the full run-based action experience with dynamic combat, weapon upgrades, and replayable stages. No additional tweaks or modifications are injected in this build.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09272.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.8.9",
+      "versionDate": "2026-12-15T02:01:02.489+00:00",
+      "versionDescription": "Version 1.8.9 of the Nintendo Switch port, compatible with iPhone 16 and newer devices running iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09273.ipa",
+      "size": 826986740,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.8.9",
+          "date": "2026-12-15T02:01:02.489+00:00",
+          "localizedDescription": "Version 1.8.9 of the Nintendo Switch port, compatible with iPhone 16 and newer devices running iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09273.ipa",
+          "size": 826986740,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Tiny Crown",
       "bundleIdentifier": "org.nxnative.010078902841e000",
       "developerName": "NXNative",
@@ -30934,38 +30960,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02944.ipa",
           "size": 70441205,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "The Time Zone Converter",
-      "bundleIdentifier": "com.vdugnist.timezones",
-      "developerName": "Vladislav Dugnist",
-      "subtitle": "World clock and time zone converter with premium features unlocked",
-      "localizedDescription": "The Time Zone Converter helps you know what time it is anywhere in the world at a glance. Add any city or time zone and see the current local time for every location in one list. Scroll the timeline to see what time it will be in every location at once, and plan meetings across time zones with the calendar view.\n\nThis enhanced build unlocks premium features, giving you full access to all the app's capabilities without restrictions. Enjoy the complete world clock, time scroll, and scheduling tools with no limitations.\n\nWhether you work on a remote team, travel often, or just need to keep track of friends and family across the globe, this app makes time zone conversion simple and intuitive.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02998.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03002.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03001.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03000.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03003.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02999.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.13.8",
-      "versionDate": "2026-12-14T08:00:24.32+00:00",
-      "versionDescription": "Premium features unlocked. Includes confirmation dialog for deleting events, fixed widget background in dark theme, and other minor design fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03004.ipa",
-      "size": 16405384,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.13.8",
-          "date": "2026-12-14T08:00:24.32+00:00",
-          "localizedDescription": "Premium features unlocked. Includes confirmation dialog for deleting events, fixed widget background in dark theme, and other minor design fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03004.ipa",
-          "size": 16405384,
-          "minOSVersion": "26.0"
         }
       ]
     }
