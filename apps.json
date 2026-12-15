@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "QIMA Value - Trading Signals",
+      "bundleIdentifier": "com.qima.finance",
+      "developerName": "QIMA Techhub Limited",
+      "subtitle": "Premium trading signals for stocks, gold & indices",
+      "localizedDescription": "QIMA Value is a comprehensive investment tool covering US stocks, gold, and global indices. This enhanced build activates premium features, giving you full access to real-time tracking, buy and sell signals, and instant alerts so you can seize market opportunities as they happen.\n\nWith premium unlocked, you get professional investment strategies, advisory services, and daily market insights. The app helps you make more systematic and professional decisions by explaining not just what to buy, but why, backed by multi-dimensional strategic models.\n\nMonitor live signals for US stocks, gold, and major indices like S&P 500 and Nasdaq. Receive immediate notifications when opportunities appear, and follow curated portfolios and strategies from professional advisors to build a more disciplined trading approach.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11345.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11348.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11347.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11350.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11349.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11346.jpg"
+      ],
+      "category": "Finance",
+      "version": "1.6.72",
+      "versionDate": "2026-12-15T04:59:38.164+00:00",
+      "versionDescription": "Premium features activated in version 1.6.72. Enjoy full access to real-time signals, alerts, and professional investment strategies.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11351.ipa",
+      "size": 55016589,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.6.72",
+          "date": "2026-12-15T04:59:38.164+00:00",
+          "localizedDescription": "Premium features activated in version 1.6.72. Enjoy full access to real-time signals, alerts, and professional investment strategies.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11351.ipa",
+          "size": 55016589,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "CutStory Reels & Story Maker",
       "bundleIdentifier": "com.highglossy.cutStory",
       "developerName": "Highglossy FZE",
@@ -30746,38 +30778,6 @@
           "localizedDescription": "Initial release of TikTok DL based on TikTok 48.0.0, featuring watermark-free downloads, ad removal, extended comments, region change, and many customization options.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04981.ipa",
           "size": 539505310,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Snapchat",
-      "bundleIdentifier": "com.toyopagroup.picaboo",
-      "developerName": "Snap, Inc.",
-      "subtitle": "Snapchat 14.27.0 clean IPA for sideloading",
-      "localizedDescription": "Snapchat is a fast and fun way to share the moment with your friends and family. This is a clean, unmodified IPA of Snapchat version 14.27.0, provided for sideloading and testing purposes. It contains no injected tweaks or modifications.\n\nUse this build to install Snapchat on compatible devices running iOS 15.0 or later. All standard Snapchat features are included: snapping photos and videos, Lenses and Filters, Chat, Stories, Spotlight, and more. No additional features or unlocks are present in this package.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05103.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05104.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05107.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05105.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05108.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05106.jpg"
-      ],
-      "category": "Social",
-      "version": "14.27.0",
-      "versionDate": "2026-12-14T08:30:55.178+00:00",
-      "versionDescription": "Clean build of Snapchat version 14.27.0 with no modifications.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05109.ipa",
-      "size": 173551278,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "14.27.0",
-          "date": "2026-12-14T08:30:55.178+00:00",
-          "localizedDescription": "Clean build of Snapchat version 14.27.0 with no modifications.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05109.ipa",
-          "size": 173551278,
           "minOSVersion": "15.0"
         }
       ]
