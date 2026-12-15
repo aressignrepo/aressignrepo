@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Warhammer Survivors",
+      "bundleIdentifier": "com.AurochDigital.WarhammerSurvivors",
+      "developerName": "Auroch Digital Ltd",
+      "subtitle": "God Mode, damage & XP multipliers, no cooldowns, unlimited coins",
+      "localizedDescription": "Warhammer Survivors brings the addictive bullet heaven survival action to the grim darkness of the 41st Millennium and the Mortal Realms. This enhanced build adds powerful gameplay modifiers that let you dominate every run with boosted damage, reduced incoming harm, and instant leveling.\n\nUnlock the full potential of your champions with a suite of tweaks including God Mode for invulnerability, move speed and XP multipliers for faster progression, and the ability to freeze or instantly kill all enemies on screen. Skill cooldowns are removed so you can cast abilities without waiting, and unlimited coins ensure you never run out of currency for upgrades.\n\nExperience over 40 iconic Warhammer characters, 75+ weapons, and multiple modes and stages, all meticulously handcrafted in animated pixel glory and optimized for mobile.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14724.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14728.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14725.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14727.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14726.jpg"
+      ],
+      "category": "Games",
+      "version": "2.1.7",
+      "versionDate": "2026-12-15T18:05:23.572+00:00",
+      "versionDescription": "This build includes all hack features: damage, defence, move speed, and XP multipliers, God Mode, freeze and kill all enemies, no skill cooldown, and unlimited coins.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14729.ipa",
+      "size": 474431733,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.1.7",
+          "date": "2026-12-15T18:05:23.572+00:00",
+          "localizedDescription": "This build includes all hack features: damage, defence, move speed, and XP multipliers, God Mode, freeze and kill all enemies, no skill cooldown, and unlimited coins.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14729.ipa",
+          "size": 474431733,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Compress Photos Size Image",
       "bundleIdentifier": "dzm.imageResizer.ios",
       "developerName": "Dzine Media",
@@ -30529,32 +30560,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09004.ipa",
           "size": 25370504,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Moflex: Movies & Series",
-      "bundleIdentifier": "com.entertainment.moflex",
-      "developerName": "Moflex",
-      "subtitle": "Ad-free streaming for movies and TV series",
-      "localizedDescription": "Moflex is a streaming app for watching movies and TV series. This enhanced build removes advertisements so you can browse and watch without interruptions.\n\nEnjoy a cleaner, uninterrupted viewing experience with ad-free playback across the app. The interface stays focused on discovering and streaming movies and shows, with no ad banners or video ads getting in the way.\n\nThis version is based on Moflex 3.1.0 and requires iOS 17.6 or later.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08996.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "3.1.0",
-      "versionDate": "2026-12-14T21:56:30.254+00:00",
-      "versionDescription": "Moflex 3.1.0 with advertisements removed for uninterrupted movie and series streaming.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08997.ipa",
-      "size": 22149788,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "3.1.0",
-          "date": "2026-12-14T21:56:30.254+00:00",
-          "localizedDescription": "Moflex 3.1.0 with advertisements removed for uninterrupted movie and series streaming.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08997.ipa",
-          "size": 22149788,
-          "minOSVersion": "17.6"
         }
       ]
     }
