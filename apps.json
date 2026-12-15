@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Sonic 1 SMS Remake",
+      "bundleIdentifier": "org.nxnative.0500595c59ca0000",
+      "developerName": "Sonic SMS Remake Team",
+      "subtitle": "Classic Sonic remade for Switch, now on iPhone 16 and newer",
+      "localizedDescription": "Sonic 1 SMS Remake brings the classic 8-bit Sonic the Hedgehog adventure to a modern remake built for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build requires iOS 26 or later and delivers the full remade experience with updated visuals, refined controls, and the familiar zones fans remember.\n\nRun, spin, and dash through remade stages as Sonic, collect rings, free captured animals, and face Dr. Eggman in a faithful yet refreshed take on the original Master System classic. The remake preserves the fast-paced platforming and iconic soundtrack while modernizing presentation and playability for touchscreen devices.\n\nThis release is version 1.9.0 and is intended for iPhone 16 and above running iOS 26 or higher. No additional tweaks or modifications are injected; it is the standard remake build prepared for sideloading.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09191.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.9.0",
+      "versionDate": "2026-12-15T00:27:50.23+00:00",
+      "versionDescription": "Version 1.9.0 of Sonic 1 SMS Remake, packaged for iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09192.ipa",
+      "size": 52472079,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.9.0",
+          "date": "2026-12-15T00:27:50.23+00:00",
+          "localizedDescription": "Version 1.9.0 of Sonic 1 SMS Remake, packaged for iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09192.ipa",
+          "size": 52472079,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "ReTurn - Runaway",
       "bundleIdentifier": "org.nxnative.01006ed015bd4000",
       "developerName": "NXNative",
@@ -31150,38 +31176,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02621.ipa",
           "size": 134513784,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "AI Presentation Maker: Slides",
-      "bundleIdentifier": "top.slidio.slidio",
-      "developerName": "Dmitriy Migunov",
-      "subtitle": "Unlocked premium AI presentation maker with full features",
-      "localizedDescription": "AI Presentation Maker: Slides (Slaidio) turns a topic, PDF, Word file, or photo of handwritten notes into a finished presentation in about a minute. This enhanced build unlocks all premium features, giving you full access to AI slide generation, real photos, charts, and speaker notes without restrictions.\n\nWith the premium features unlocked, you can create unlimited presentations for school, university, and work. Generate slides in your language, pick styles that fit your content, and export to PowerPoint (PPTX) or PDF. The app plans the deck, writes every slide, and finds a real photo for each slide automatically.\n\nIdeal for students, teachers, and professionals who need polished presentations fast. Create book reports, science projects, lesson slides with quizzes, seminar talks, research summaries, pitch decks, and team updates with real charts. All premium capabilities are available in this unlocked version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02690.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02685.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02687.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02686.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02688.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02689.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.8.1",
-      "versionDate": "2026-12-14T07:58:18.845+00:00",
-      "versionDescription": "Premium features unlocked in this version. Includes smoother slide editing and general fixes and polish.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02697.ipa",
-      "size": 25452460,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "3.8.1",
-          "date": "2026-12-14T07:58:18.845+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Includes smoother slide editing and general fixes and polish.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02697.ipa",
-          "size": 25452460,
-          "minOSVersion": "17.0"
         }
       ]
     }
