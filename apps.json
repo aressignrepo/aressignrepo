@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "World Clock Time Zone Widget",
+      "bundleIdentifier": "com.lasmit.World-Time",
+      "developerName": "Lasmit TLB Ltd",
+      "subtitle": "Premium world clock with widgets, Apple Watch & 8 time zones",
+      "localizedDescription": "World Clock Time Zone Widget keeps you in sync with people across the globe by showing multiple cities and time zones with clear day and night status, so you always know the best time to communicate. This enhanced build unlocks all Premium features, letting you organize meetings and track up to 8 time zones quickly without any purchase prompts.\n\nWith Premium activated, you can add unlimited clocks, label them meaningfully, and filter your list. Widgets for iPhone home screen, lock screen, and StandBy display your most important times at a glance, while Apple Watch integration keeps everything on your wrist. The world map now includes time zone borders, and you can tap any zone to see its time and UTC offset.\n\nCompatible with iOS 17 and above, this version bypasses the purchase page so all Pro capabilities are available immediately after installation.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09284.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09289.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09288.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09286.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09287.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09285.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2026.19",
+      "versionDate": "2026-12-15T02:16:19.562+00:00",
+      "versionDescription": "Premium features are now activated, including unlimited clocks, labels, and all widget options. The purchase page is bypassed for immediate access to Pro capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09291.ipa",
+      "size": 44962280,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2026.19",
+          "date": "2026-12-15T02:16:19.562+00:00",
+          "localizedDescription": "Premium features are now activated, including unlimited clocks, labels, and all widget options. The purchase page is bypassed for immediate access to Pro capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09291.ipa",
+          "size": 44962280,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "FPS Bullet Storm",
       "bundleIdentifier": "org.nxnative.010035502462a000",
       "developerName": "NXNative",
@@ -30901,38 +30933,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02976.ipa",
           "size": 123921818,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Network Analyzer: WiFi Scanner",
-      "bundleIdentifier": "com.appsinception.networkinfo",
-      "developerName": "SETUP TECH",
-      "subtitle": "Advanced WiFi scanner and network tool with unlocked features",
-      "localizedDescription": "Network Analyzer is an advanced network tool designed as a WiFi analyzer, WiFi scanner, network scanner, WiFi speed tester, internet speed tester, and port scanner to troubleshoot and improve network security, connectivity issues, and performance. This enhanced build unlocks all premium features, giving you full access to every diagnostic tool without restrictions.\n\nWith the unlocked version, you can perform comprehensive network analysis, scan WiFi networks and devices, test internet and WiFi speeds, scan ports, and diagnose problems in your home or office network, router, internet connection, and remote servers. All advanced capabilities are available immediately.\n\nExplore detailed network information including current connection details, WiFi network analysis, cell/mobile network data, VPN and hotspot details, and more. The app provides in-depth insights to help you optimize performance and security.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03011.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03014.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03016.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03013.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03012.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03015.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.11.2",
-      "versionDate": "2026-12-14T08:00:37.324+00:00",
-      "versionDescription": "This version unlocks all premium features for complete network analysis. Includes the latest improvements for faster, more reliable scans and better device detection.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03017.ipa",
-      "size": 16645480,
-      "minOSVersion": "15",
-      "versions": [
-        {
-          "version": "2.11.2",
-          "date": "2026-12-14T08:00:37.324+00:00",
-          "localizedDescription": "This version unlocks all premium features for complete network analysis. Includes the latest improvements for faster, more reliable scans and better device detection.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03017.ipa",
-          "size": 16645480,
-          "minOSVersion": "15"
         }
       ]
     }
