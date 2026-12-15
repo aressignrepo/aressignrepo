@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MyVocab - Learn new words",
+      "bundleIdentifier": "vladchechura.VocabularyEN",
+      "developerName": "Positive Mindset sp. z o. o.",
+      "subtitle": "Premium vocabulary builder with all features unlocked",
+      "localizedDescription": "MyVocab helps you expand your vocabulary, discover advanced English words, and actually remember what you learn. This enhanced build unlocks all premium features, giving you full access to every learning tool without restrictions.\n\nWith premium activated, you can choose your level, save words you want to learn, listen to correct pronunciation, and use widgets and daily reminders to keep your learning on track. Explore thousands of curated words across topics like psychology, literature, science, and business, with clear definitions, example sentences, and pronunciation guides.\n\nImprove your writing and expression with confidence. Save interesting words, review them until they stick, and build your vocabulary naturally one word at a time. All premium features are ready to use immediately in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10244.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10246.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10248.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10247.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10245.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10249.jpg"
+      ],
+      "category": "Education",
+      "version": "2.0.1",
+      "versionDate": "2026-12-15T04:01:04.076+00:00",
+      "versionDescription": "Premium features activated. Enjoy full access to all learning tools, including level selection, saved words, pronunciation, widgets, and daily reminders.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10250.ipa",
+      "size": 110755776,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-15T04:01:04.076+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full access to all learning tools, including level selection, saved words, pronunciation, widgets, and daily reminders.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10250.ipa",
+          "size": 110755776,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "StudyCards",
       "bundleIdentifier": "com.cameronshemilt.StudyCards",
       "developerName": "Cameron Shemilt",
@@ -30787,38 +30819,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04046.ipa",
           "size": 16953512,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Pedometer++",
-      "bundleIdentifier": "com.crossforward.pedometer",
-      "developerName": "Cross Forward Consulting, LLC",
-      "subtitle": "Unlocked premium step tracking with map routes",
-      "localizedDescription": "Pedometer++ is a comprehensive step counter and fitness tracker for iPhone and Apple Watch. This enhanced build unlocks premium features so you can track your steps on the map while exercising, review walking distance, active calories, heart rate data, and flights climbed without restrictions.\n\nWith the premium features unlocked, you can set custom step goals, view detailed graphs of your progress, earn badges for motivation, and access full-featured widgets on your lock screen and home screen. The Apple Watch app and complications put your daily activity right on your wrist, while map tracking adds a visual layer to your outdoor workouts.\n\nAll data stays private and syncs seamlessly between devices, making it easy to monitor trends and share your achievements over time.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03989.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03990.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03992.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03993.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03994.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03991.jpg"
-      ],
-      "category": "Utilities",
-      "version": "8.2.1",
-      "versionDate": "2026-12-14T08:10:32.717+00:00",
-      "versionDescription": "Premium features unlocked for full step tracking and map routes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03995.ipa",
-      "size": 102428033,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "8.2.1",
-          "date": "2026-12-14T08:10:32.717+00:00",
-          "localizedDescription": "Premium features unlocked for full step tracking and map routes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03995.ipa",
-          "size": 102428033,
-          "minOSVersion": "15.0"
         }
       ]
     }
