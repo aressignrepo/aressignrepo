@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PixVibe: AI Edit Photo Editing",
+      "bundleIdentifier": "com.gaft.photoeraser",
+      "developerName": "EverPixel Yazilim Anonim Sirketi",
+      "subtitle": "AI photo editor with all premium features unlocked",
+      "localizedDescription": "PixVibe is a powerful AI photo editor that lets you remove objects, retouch portraits, enhance image quality, and generate AI art. This enhanced build unlocks all premium features, giving you full access to every editing tool without restrictions.\n\nWith the premium features unlocked, you can use the AI object eraser and inpainting tools to remove unwanted people, text, and blemishes with precision. The background remover and cutout tools let you create transparent backgrounds, change backgrounds, or extract objects from any image. You also get access to portrait retouching, image enhancement, and AI art generation — all available without any paywalls or limits.\n\nThis version includes all the core editing capabilities of PixVibe with every premium feature enabled, so you can enjoy the complete photo editing experience right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13425.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13427.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13429.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13428.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13430.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13426.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.1.1",
+      "versionDate": "2026-12-15T12:27:34.35+00:00",
+      "versionDescription": "This build unlocks all premium features in PixVibe 3.1.1, including the AI object eraser, background remover, and all advanced editing tools. Performance improvements and bug fixes from the latest update are also included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13431.ipa",
+      "size": 82498091,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.1.1",
+          "date": "2026-12-15T12:27:34.35+00:00",
+          "localizedDescription": "This build unlocks all premium features in PixVibe 3.1.1, including the AI object eraser, background remover, and all advanced editing tools. Performance improvements and bug fixes from the latest update are also included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13431.ipa",
+          "size": 82498091,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Fixer & Restore: Goru AI",
       "bundleIdentifier": "com.ahmetserdarkaradeniz.Goru",
       "developerName": "RAY INFORMATICS",
@@ -30689,38 +30721,6 @@
           "localizedDescription": "Enhanced version with unlocked in-app purchases and no ads. Enable mod features from the mod menu to access all premium content.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07455.ipa",
           "size": 176411154,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "My Supermarket Simulator 3D",
-      "bundleIdentifier": "com.playspare.store",
-      "developerName": "Game District LLC",
-      "subtitle": "Unlimited money, energy & ad-free store management",
-      "localizedDescription": "My Supermarket Simulator 3D lets you build and run your own supermarket from scratch. Order products, stock shelves, hire staff, and check out customers as you grow from a small grocery store into a retail empire. This enhanced build includes powerful modifications that make managing your store easier and more enjoyable.\n\nIn this version, you get unlimited money that increases instead of decreases, so you can invest in upgrades, products, and staff without worrying about your budget. Unlimited energy also increases rather than depletes, letting you play as long as you want without waiting for refills. Additionally, ads are removed when you go to Settings and toggle the support button, giving you a cleaner, uninterrupted experience.\n\nEnjoy the full supermarket simulation with these tweaks that remove the usual limits and let you focus on building the best store in town.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07368.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07367.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07372.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07369.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07371.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07370.jpg"
-      ],
-      "category": "Games",
-      "version": "2.5.0",
-      "versionDate": "2026-12-14T09:22:53.946+00:00",
-      "versionDescription": "Version 2.5.0 includes unlimited money and energy modifications, plus an ad-free option via the Settings support toggle.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07373.ipa",
-      "size": 399783635,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.5.0",
-          "date": "2026-12-14T09:22:53.946+00:00",
-          "localizedDescription": "Version 2.5.0 includes unlimited money and energy modifications, plus an ad-free option via the Settings support toggle.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07373.ipa",
-          "size": 399783635,
           "minOSVersion": "15.0"
         }
       ]
