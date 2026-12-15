@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Add Music to Video, Maker",
+      "bundleIdentifier": "com.hhp.musicVideo",
+      "developerName": "Alan Cushway",
+      "subtitle": "Add music to any video with premium features unlocked",
+      "localizedDescription": "Add Music to Video, Maker lets you turn photos and video clips into polished music videos in minutes. This enhanced build unlocks the premium features, so you can add audio to any video without restrictions.\n\nMix photos and videos from your library, choose from a library of music for every mood or use songs you already own, and record your own voice over the top. Add words in beautiful styles and fonts, move between shots with smooth transitions, and frame every shot exactly how you like it. Output in vertical, square, or widescreen formats while keeping the quality of your footage, then save straight to Photos and share anywhere.\n\nPremium features are unlocked in this version, giving you full access to the app's creative tools without a subscription.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12898.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12899.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12901.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12900.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12896.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12897.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.0.2",
+      "versionDate": "2026-12-15T10:11:44.414+00:00",
+      "versionDescription": "Version 3.0.2 includes premium features unlocked and general performance improvements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12902.ipa",
+      "size": 23973502,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "3.0.2",
+          "date": "2026-12-15T10:11:44.414+00:00",
+          "localizedDescription": "Version 3.0.2 includes premium features unlocked and general performance improvements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12902.ipa",
+          "size": 23973502,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Copy Replace Photo Face Swap",
       "bundleIdentifier": "com.revosoft.supermodelfacelift",
       "developerName": "Revosoft Technologies PTY LTD",
@@ -30754,38 +30786,6 @@
           "localizedDescription": "Initial release of the enhanced build based on version 1.310. Includes full game unlock, god mode, infinite resources, 9999 ball damage, and all heroes, skills, stages, and upgrades unlocked via the hidden mod menu.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06753.ipa",
           "size": 315750466,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Parking Order!",
-      "bundleIdentifier": "com.pbgames.parkingorder",
-      "developerName": "Rollic Games",
-      "subtitle": "Parking puzzle game with free in-app purchases",
-      "localizedDescription": "Parking Order! is a puzzle game where you tap to drive cars into their matching parking spots. This enhanced build includes a free store, allowing you to make in-app purchases without being charged.\n\nTest your logic and reflexes as you navigate barriers, pedestrians, traffic lights, and long trucks. Each level increases in difficulty, challenging you to plan your moves and park every car efficiently. With the free store, you can unlock new levels, cars, and upgrades instantly.\n\nEnjoy smooth gameplay and a variety of obstacles that keep the parking challenge fresh. Whether you're a casual player or a puzzle enthusiast, Parking Order! offers hours of engaging fun.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06741.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06739.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06735.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06733.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06736.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06734.jpg"
-      ],
-      "category": "Games",
-      "version": "1.20.5",
-      "versionDate": "2026-12-14T09:10:14.076+00:00",
-      "versionDescription": "Updated to version 1.20.5 with minor improvements and the free store feature enabled.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06746.ipa",
-      "size": 319220145,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.20.5",
-          "date": "2026-12-14T09:10:14.076+00:00",
-          "localizedDescription": "Updated to version 1.20.5 with minor improvements and the free store feature enabled.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06746.ipa",
-          "size": 319220145,
           "minOSVersion": "15.0"
         }
       ]
