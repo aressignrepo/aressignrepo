@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Mojo AI Video & Reels Editor",
+      "bundleIdentifier": "archery.storify",
+      "developerName": "Archery Inc.",
+      "subtitle": "Premium unlocked AI video editor with templates & stories",
+      "localizedDescription": "Mojo is a powerful AI video and reels editor designed for creating trending social content for Instagram, TikTok, and more. This enhanced build unlocks all premium features, giving you full access to professional video editing tools, ready-made templates, and story designs without any restrictions.\n\nWith premium activated, you can explore over 1,200 unique templates, add auto-captions, text effects, filters, and create grids. The app includes trending templates paired with popular sounds, making it easy to produce engaging videos and stories. All pro editing capabilities are available immediately, so you can resize and share your content to any social platform with a single tap.\n\nThis version is optimized for professional editing and design, offering a seamless experience for creating high-quality videos and reels. Whether you are a content creator or just getting started, Mojo provides the tools you need to stand out on social media.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09438.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09435.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09434.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09436.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09440.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09437.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.286.0",
+      "versionDate": "2026-12-15T02:31:31.757+00:00",
+      "versionDescription": "Premium features activated. Includes professional video editing, ready-made templates, and story designs.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09443.ipa",
+      "size": 172811589,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.286.0",
+          "date": "2026-12-15T02:31:31.757+00:00",
+          "localizedDescription": "Premium features activated. Includes professional video editing, ready-made templates, and story designs.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09443.ipa",
+          "size": 172811589,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "AlOula Ad-Free",
       "bundleIdentifier": "com.aloula",
       "developerName": "Saudi Broadcasting Corporation",
@@ -30902,38 +30934,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02733.ipa",
           "size": 473243866,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Flacbox: Hi-Res Music Player",
-      "bundleIdentifier": "com.leshko.flap",
-      "developerName": "EVERAPPZ SL",
-      "subtitle": "Hi-Res music player with all premium features unlocked",
-      "localizedDescription": "Flacbox is a Hi-Res music player designed for audiophiles who demand the best sound quality. This enhanced build unlocks all premium features, giving you full access to lossless playback, streaming from NAS and cloud services, and advanced audio customization without any restrictions.\n\nEnjoy full lossless and Hi-Res audio support for FLAC, ALAC, WAV, AIFF, DSF (DSD), PCM, and more. Stream your music library directly from network storage or cloud drives, save songs for offline listening, and manage your collection with smart search, playlists, and a built-in file manager. The built-in equalizer includes genre presets, manual controls, and a loudness booster, with the ability to save and share your own presets.\n\nAll premium features are unlocked in this version, so you can experience the complete Flacbox audio engine, including signal processing effects, gapless playback, and the audio converter, without any in-app purchases or ads.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03061.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03066.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03063.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03064.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03065.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03062.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "7.8",
-      "versionDate": "2026-12-14T08:01:54.957+00:00",
-      "versionDescription": "All premium features unlocked. Enjoy full Hi-Res audio playback, streaming, equalizer, signal processing, and audio converter without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03073.ipa",
-      "size": 84595257,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "7.8",
-          "date": "2026-12-14T08:01:54.957+00:00",
-          "localizedDescription": "All premium features unlocked. Enjoy full Hi-Res audio playback, streaming, equalizer, signal processing, and audio converter without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03073.ipa",
-          "size": 84595257,
-          "minOSVersion": "15.5"
         }
       ]
     }
