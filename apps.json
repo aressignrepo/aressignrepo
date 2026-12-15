@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VocaCircle Vocabulary Builder",
+      "bundleIdentifier": "com.genau.MemoryCircle",
+      "developerName": "Genau Factory",
+      "subtitle": "AI-powered vocabulary builder with premium features unlocked",
+      "localizedDescription": "VocaCircle is a personalized vocabulary app that helps you collect and study words from books, articles, videos, classes, and everyday life. Enter a word, and the app automatically provides its definition, pronunciation, and example sentences. This enhanced build unlocks all premium features, giving you full access to AI-powered smart flashcards, word definitions, example sentences, pronunciation, and synonyms without any restrictions.\n\nWith premium activated, you can build unlimited vocabulary lists from your own content, extract words and expressions from photos of books and articles, and generate AI images to create visual memory cues for difficult words. The app also includes quizzes and review tools to help you remember words longer, all ad-free and fully unlocked.\n\nEnjoy a seamless learning experience with all advanced features available from the start, including automatic vocabulary extraction from text and personalized study tools designed to expand your language skills efficiently.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11464.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11465.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11468.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11469.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11466.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11467.jpg"
+      ],
+      "category": "Education",
+      "version": "3.5.6",
+      "versionDate": "2026-12-15T05:09:52.693+00:00",
+      "versionDescription": "Premium features activated in version 3.5.6. Enjoy full access to AI-powered vocabulary tools, smart flashcards, and all unlocked content.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11470.ipa",
+      "size": 15139444,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "3.5.6",
+          "date": "2026-12-15T05:09:52.693+00:00",
+          "localizedDescription": "Premium features activated in version 3.5.6. Enjoy full access to AI-powered vocabulary tools, smart flashcards, and all unlocked content.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11470.ipa",
+          "size": 15139444,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Threads",
       "bundleIdentifier": "com.burbn.barcelona",
       "developerName": "Instagram, Inc.",
@@ -30754,38 +30786,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05368.ipa",
           "size": 12196856,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "X Sy",
-      "bundleIdentifier": "com.atebits.Tweetie2",
-      "developerName": "X Corp.",
-      "subtitle": "Ad-free X with media downloader, quick save & more",
-      "localizedDescription": "X (formerly Twitter) is the social media app where you follow breaking news, live events, and trending topics as they happen. This enhanced build, X Sy, adds a powerful set of tweaks that improve how you browse, save, and interact with content on X.\n\nWith X Sy, you can download media directly from posts using a button that appears on images and videos, and choose the download quality you prefer. Long-press any image to save it instantly without extra steps. All ads are completely removed from the app, so your timeline stays clean and uninterrupted. Search history is no longer recorded, giving you more privacy. These modifications are built into the app and work seamlessly.\n\nEnjoy a faster, cleaner, and more private X experience with X Sy.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05285.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05286.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05287.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05289.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05288.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05290.jpg"
-      ],
-      "category": "Social",
-      "version": "11.50",
-      "versionDate": "2026-12-14T08:32:46.074+00:00",
-      "versionDescription": "Initial release of X Sy based on X version 11.50. Includes media downloader, quick save, ad removal, and search history hiding.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05292.ipa",
-      "size": 151357562,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "11.50",
-          "date": "2026-12-14T08:32:46.074+00:00",
-          "localizedDescription": "Initial release of X Sy based on X version 11.50. Includes media downloader, quick save, ad removal, and search history hiding.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05292.ipa",
-          "size": 151357562,
-          "minOSVersion": "15.0"
         }
       ]
     }
