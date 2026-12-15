@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Urban Jungle Photo Editor",
+      "bundleIdentifier": "com.brainfevermedia.urbanjungle",
+      "developerName": "James Grote",
+      "subtitle": "Surreal photo editor with unlocked premium features",
+      "localizedDescription": "Urban Jungle is an easy-to-use photo editor that lets you turn your photos into stunning works of art. This enhanced build unlocks all premium features, giving you full access to the complete creative toolkit without restrictions.\n\nBuild your own surreal world with a wide selection of natural elements, creative filters, and adjustments. Use the masking mode to blend objects seamlessly, start from customizable templates, or begin a project from scratch. The app is designed to make advanced photo compositing accessible to everyone, so you can create professional-looking surreal art in seconds.\n\nThis version includes stability fixes for a smoother editing experience and removes all feature limitations, so every tool, element, and template is available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15205.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15207.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15206.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15208.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15203.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15204.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.1",
+      "versionDate": "2026-12-15T19:32:29.924+00:00",
+      "versionDescription": "Version 4.1 includes all premium features unlocked, along with stability improvements and crash fixes for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15209.ipa",
+      "size": 510212438,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.1",
+          "date": "2026-12-15T19:32:29.924+00:00",
+          "localizedDescription": "Version 4.1 includes all premium features unlocked, along with stability improvements and crash fixes for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15209.ipa",
+          "size": 510212438,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "TastyCam - Food Photo Editor",
       "bundleIdentifier": "com.tastycam",
       "developerName": "TastyCam",
@@ -30779,32 +30811,6 @@
           "localizedDescription": "Initial release of Farlands Journey for iOS, version 1.0.0. Compatible with iPhone 16 and above running iOS 26+.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09245.ipa",
           "size": 215944087,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Aero The Acro-Bat 2",
-      "bundleIdentifier": "org.nxnative.010012301fbb6000",
-      "developerName": "Nintendo Switch Port",
-      "subtitle": "Classic platformer ported for iPhone 16 and newer",
-      "localizedDescription": "Aero The Acro-Bat 2 brings the classic acrobatic platformer to iPhone, featuring the original side-scrolling action, colorful stages, and challenging gameplay. This build is a Nintendo Switch game port packaged as an IPA for direct installation.\n\nThis version is designed to run on iPhone 16 and newer models and requires iOS 26.0 or later. It includes the full game experience with no additional tweaks or modifications injected.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09242.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T01:19:21.124+00:00",
-      "versionDescription": "Initial release of Aero The Acro-Bat 2 version 1.0.0 for iPhone 16 and newer running iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09243.ipa",
-      "size": 47267848,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T01:19:21.124+00:00",
-          "localizedDescription": "Initial release of Aero The Acro-Bat 2 version 1.0.0 for iPhone 16 and newer running iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09243.ipa",
-          "size": 47267848,
           "minOSVersion": "26.0"
         }
       ]
