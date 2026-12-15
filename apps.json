@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Forza Football - Live Scores",
+      "bundleIdentifier": "com.footballaddicts.livescoreaddicts",
+      "developerName": "Forza Football AB",
+      "subtitle": "Premium live soccer scores with ad-free coverage",
+      "localizedDescription": "Forza Football delivers lightning-fast live scores, lineups, and match events for over 1450 soccer leagues and cups worldwide. This enhanced build activates premium features, giving you an uninterrupted, ad-free experience with full access to advanced coverage and notifications.\n\nEnjoy real-time goal alerts, detailed match stats, and comprehensive women's soccer coverage. The premium activation unlocks all features without restrictions, so you can follow your favorite teams and leagues with no interruptions.\n\nStay ahead with instant updates on goals, cards, substitutions, and final results, all in a clean, user-friendly interface.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11559.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11558.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11561.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11562.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11557.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11560.jpg"
+      ],
+      "category": "Utilities",
+      "version": "7.1.2",
+      "versionDate": "2026-12-15T05:14:43.056+00:00",
+      "versionDescription": "Premium features activated for an ad-free experience with full live coverage.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11563.ipa",
+      "size": 163036207,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "7.1.2",
+          "date": "2026-12-15T05:14:43.056+00:00",
+          "localizedDescription": "Premium features activated for an ad-free experience with full live coverage.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11563.ipa",
+          "size": 163036207,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Glass Wallpapers OS 27 - 4K",
       "bundleIdentifier": "com.contactposter.wallpaper.app",
       "developerName": "Nishan Singh",
@@ -30776,32 +30808,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05327.ipa",
           "size": 297314369,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "TikTok Dark",
-      "bundleIdentifier": "com.zhiliaoapp.musicallydark",
-      "developerName": "TikTok Pte. Ltd.",
-      "subtitle": "Ad-free TikTok with no-watermark downloads & hidden UI",
-      "localizedDescription": "TikTok Dark is an enhanced build of TikTok that integrates the Dark tool to unlock a range of useful modifications. This version removes annoying ads and lets you save videos without any watermark, so you can enjoy and share content freely.\n\nKey enhancements include the ability to save videos without a watermark, share videos easily, hide the user interface for a cleaner viewing experience, and show a progress bar for videos. You can also save profile pictures, hide intrusive ads, and change your location. These tweaks are designed to improve your TikTok experience with more control and fewer distractions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05249.jpg",
-      "screenshotURLs": [],
-      "category": "Social",
-      "version": "37.0.0",
-      "versionDate": "2026-12-14T08:33:46.328+00:00",
-      "versionDescription": "Initial release of TikTok Dark based on TikTok version 37.0.0, featuring ad removal, no-watermark downloads, UI hiding, and other enhancements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05256.ipa",
-      "size": 310573784,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "37.0.0",
-          "date": "2026-12-14T08:33:46.328+00:00",
-          "localizedDescription": "Initial release of TikTok Dark based on TikTok version 37.0.0, featuring ad removal, no-watermark downloads, UI hiding, and other enhancements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05256.ipa",
-          "size": 310573784,
-          "minOSVersion": "10.0"
         }
       ]
     }
