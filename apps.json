@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Stolen Realm",
+      "bundleIdentifier": "org.nxnative.010092c01b976000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch RPG ported for iPhone 16 and newer",
+      "localizedDescription": "Stolen Realm is a tactical turn-based RPG originally released for Nintendo Switch, now packaged as an iOS IPA for direct installation. This build is specifically adapted to run on iPhone 16 and newer devices and requires iOS 26.0 or later.\n\nExplore a rich fantasy world, build your party, and engage in strategic grid-based combat. The game features deep character customization, loot-driven progression, and challenging encounters. This port brings the full Nintendo Switch experience to supported iPhones without any additional modifications or injected tweaks.\n\nNote: This IPA is intended for iPhone 16 and above running iOS 26 or higher. Ensure your device meets these requirements before installation.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09260.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T01:46:39.334+00:00",
+      "versionDescription": "Initial release of Stolen Realm for iOS, ported from Nintendo Switch. Compatible with iPhone 16 and newer devices running iOS 26.0 or higher.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09261.ipa",
+      "size": 1327884318,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T01:46:39.334+00:00",
+          "localizedDescription": "Initial release of Stolen Realm for iOS, ported from Nintendo Switch. Compatible with iPhone 16 and newer devices running iOS 26.0 or higher.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09261.ipa",
+          "size": 1327884318,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Trash Punk",
       "bundleIdentifier": "org.nxnative.01008d801d9e6000",
       "developerName": "NxNative",
@@ -30970,38 +30996,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02951.ipa",
           "size": 21734990,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Dictionary & Translator",
-      "bundleIdentifier": "com.bravolol.bravoLang.chineseDictionary",
-      "developerName": "Bravolol Limited",
-      "subtitle": "Unlocked premium dictionary & translator features",
-      "localizedDescription": "Dictionary & Translator gives you trusted definitions, thesaurus, and pronunciations across dozens of bilingual dictionaries, designed for language learners. This enhanced build unlocks all premium features so you can access the full dictionary and translation experience without restrictions.\n\nEnjoy unlocked premium capabilities including ad-free usage, offline dictionary downloads, and advanced translation tools. The app supports English, Chinese, Japanese, Korean, Spanish, French, German, Italian, Russian, Portuguese, Dutch, Greek, Turkish, Arabic, Thai, Hindi, Indonesian, Vietnamese, Swedish, Czech, Finnish, Serbian, and Croatian dictionaries.\n\nWith all features unlocked, you can look up words, hear accurate pronunciations, and translate seamlessly across languages. The clean interface and comprehensive content make it a powerful companion for students, travelers, and anyone learning a new language.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02917.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02920.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02915.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02919.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02918.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02916.jpg"
-      ],
-      "category": "Education",
-      "version": "36.7",
-      "versionDate": "2026-12-14T08:00:07.147+00:00",
-      "versionDescription": "Unlocked all premium features for full access to dictionary and translation tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02930.ipa",
-      "size": 10028069,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "36.7",
-          "date": "2026-12-14T08:00:07.147+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to dictionary and translation tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02930.ipa",
-          "size": 10028069,
-          "minOSVersion": "15.0"
         }
       ]
     }
