@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Healthy Air Fryer Recipes",
+      "bundleIdentifier": "com.contentarcade.AirFryerRecipes",
+      "developerName": "Content Arcade Dubai Ltd FZE",
+      "subtitle": "Healthy air fryer recipes with all premium features unlocked",
+      "localizedDescription": "Healthy Air Fryer Recipes is a comprehensive recipe app designed for air fryer owners who want to enjoy delicious, healthier versions of their favorite fried foods. This enhanced build unlocks all premium features, giving you full access to the entire recipe collection and advanced tools without any restrictions.\n\nWith all features unlocked, you can browse and prepare a wide variety of easy air fryer recipes that require 70-80% less oil. The app provides detailed instructions, nutritional information, and serving adjustments to help you cook healthier meals at home. Enjoy a clean, ad-free experience with every premium feature available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14143.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14145.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14144.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14142.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14146.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14141.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "11.1",
+      "versionDate": "2026-12-15T16:12:11.818+00:00",
+      "versionDescription": "This version includes all premium features unlocked and fixes an issue where total servings and calories were not displaying correctly on recipe pages.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14147.ipa",
+      "size": 53031195,
+      "minOSVersion": "12.1",
+      "versions": [
+        {
+          "version": "11.1",
+          "date": "2026-12-15T16:12:11.818+00:00",
+          "localizedDescription": "This version includes all premium features unlocked and fixes an issue where total servings and calories were not displaying correctly on recipe pages.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14147.ipa",
+          "size": 53031195,
+          "minOSVersion": "12.1"
+        }
+      ]
+    },
+    {
       "name": "Invitation Maker Wedding Cards",
       "bundleIdentifier": "net.digitley.invito",
       "developerName": "DIGITLEY, MB",
@@ -30375,37 +30407,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08473.ipa",
           "size": 389190010,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Maraya",
-      "bundleIdentifier": "com.Semicolon.Maraya",
-      "developerName": "Sharjah Broadcasting Authority",
-      "subtitle": "Ad-free movies, series, TV, podcasts & Arabic channels",
-      "localizedDescription": "Maraya is the video-on-demand app from the Sharjah Broadcasting Authority, offering movies, series, TV programs, podcasts, and Arabic channels in one place. This enhanced build removes ads so you can browse and watch without interruptions.\n\nEnjoy on-demand movies and series, catch up on TV shows and programs, listen to podcasts, and stream Arabic channels. A built-in download option lets you save movies for offline viewing, and the ad-free experience keeps playback clean and uninterrupted.\n\nThis version is designed for iOS 16.0 and later and focuses on smooth browsing and playback across the app's entertainment catalog.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08461.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08462.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08465.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08464.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08463.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "12.3",
-      "versionDate": "2026-12-14T19:24:17.491+00:00",
-      "versionDescription": "Version 12.3 delivers an ad-free experience with movie downloads and access to movies, series, TV programs, podcasts, and Arabic channels.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08466.ipa",
-      "size": 25156958,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "12.3",
-          "date": "2026-12-14T19:24:17.491+00:00",
-          "localizedDescription": "Version 12.3 delivers an ad-free experience with movie downloads and access to movies, series, TV programs, podcasts, and Arabic channels.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08466.ipa",
-          "size": 25156958,
-          "minOSVersion": "16.0"
         }
       ]
     }
