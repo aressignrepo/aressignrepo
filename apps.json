@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Photo Blur: Background Effect",
+      "bundleIdentifier": "com.jarustudios.PhotoBlur",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Blur parts of photos with AI background effects, unlocked",
+      "localizedDescription": "Photo Blur: Background Effect transforms any photo into a striking portrait by adding realistic background blur and depth effects. This enhanced build unlocks all premium features, so you can apply selective blur to specific parts of an image without restrictions.\n\nUse smart AI segmentation to isolate your subject and blur the background with precision, or manually brush blur onto chosen areas for creative control. All Pro tools and effects are available out of the box, giving you full access to professional-looking edits with just a few taps.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13231.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13230.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13233.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13232.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13234.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.160",
+      "versionDate": "2026-12-15T11:37:26.846+00:00",
+      "versionDescription": "Unlocked all premium features and added the ability to blur selected parts of photos. Includes performance improvements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13235.ipa",
+      "size": 34193418,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.160",
+          "date": "2026-12-15T11:37:26.846+00:00",
+          "localizedDescription": "Unlocked all premium features and added the ability to blur selected parts of photos. Includes performance improvements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13235.ipa",
+          "size": 34193418,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Video Captions - Text on Video",
       "bundleIdentifier": "com.jarustudios.VideoCaptions",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30717,38 +30748,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06593.ipa",
           "size": 1854156681,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Double Money",
-      "bundleIdentifier": "com.ksenastranger.moneyx2",
-      "developerName": "Voodoo",
-      "subtitle": "Premium unlocked, unlimited cash for cosmetic cards",
-      "localizedDescription": "Double Money is a fast-paced card game where you and your opponent battle to grow the biggest money stack. Play rock-paper-scissors to see who goes first, then tap cards to boost your own cash or hit your rival with red cards that shrink their pile. This enhanced build unlocks the premium experience and gives you unlimited money for cosmetic card purchases, so you can customize your deck freely without grinding.\n\nThe premium unlock is activated through the in-game settings menu under haptic feedback, floating icon, and in-app purchases, opening all VoodooPremium benefits. With unlimited cash for appearance cards, every cosmetic card is available to buy whenever you want, letting you personalize your collection and stand out in every match. All the core rock-paper-scissors strategy and card-tapping action remains intact, just with the premium extras and cosmetic freedom included.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07221.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07225.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07224.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07223.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07222.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07226.jpg"
-      ],
-      "category": "Games",
-      "version": "3.52.18",
-      "versionDate": "2026-12-14T09:17:19.846+00:00",
-      "versionDescription": "Enhanced build with premium unlocked and unlimited cash for cosmetic cards. Based on version 3.52.18.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07227.ipa",
-      "size": 132967858,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.52.18",
-          "date": "2026-12-14T09:17:19.846+00:00",
-          "localizedDescription": "Enhanced build with premium unlocked and unlimited cash for cosmetic cards. Based on version 3.52.18.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07227.ipa",
-          "size": 132967858,
-          "minOSVersion": "15.0"
         }
       ]
     }
