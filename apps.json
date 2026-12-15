@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Slow Motion Video Maker Editor",
+      "bundleIdentifier": "com.picshift.slowmotion",
+      "developerName": "Loyal Foundry, Inc.",
+      "subtitle": "Create super slow-motion videos with premium features unlocked",
+      "localizedDescription": "Slow Motion Video Maker Editor lets you turn everyday clips into dramatic super slow-motion videos with speed control, freeze frames, and cinematic color filters. This enhanced build unlocks all premium features, so you can access the full editing toolkit without restrictions.\n\nWith all premium features unlocked, you can adjust playback speed up to 240fps or slow footage by up to 12x, highlight key moments, and add freeze frames for extra impact. Apply any of the 40+ color filters to set the mood, import music from your library, and export polished videos ready to share on social media.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13124.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13128.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13126.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13127.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13125.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13123.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.4",
+      "versionDate": "2026-12-15T11:07:02.13+00:00",
+      "versionDescription": "Version 3.4 includes all premium features unlocked, along with minor bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13129.ipa",
+      "size": 15987586,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "3.4",
+          "date": "2026-12-15T11:07:02.13+00:00",
+          "localizedDescription": "Version 3.4 includes all premium features unlocked, along with minor bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13129.ipa",
+          "size": 15987586,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Video Editor .",
       "bundleIdentifier": "com.wenjie.VideoEditor",
       "developerName": "Chuanbin Dai",
@@ -30748,38 +30780,6 @@
           "localizedDescription": "Version 0.9.0 includes the mod menu with damage and defense multipliers, no-death, one-hit kill, auto-win, and enemy freeze options.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07100.ipa",
           "size": 125905259,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Kamnyang Knight : Idle RPG",
-      "bundleIdentifier": "com.cloverdy.cat",
-      "developerName": "Cloverdy",
-      "subtitle": "Idle cat-knight RPG with max attack, HP and gold mods",
-      "localizedDescription": "Kamnyang Knight is a charming idle RPG starring a small black cat with the heart of a knight. Battle through a colorful fantasy world, defeat waves of monsters, and keep growing even while you are away. This enhanced build includes a built-in mod menu that unlocks powerful combat and progression boosts so you can push further, faster.\n\nThe mod menu lets you maximize your attack power, raise your health to the limit, and land devastating critical hits. You can also increase attack speed for faster combat, boost movement speed to explore the world more quickly, and earn gold at an accelerated rate. Additional enhancements are available inside the menu for even more control over your run.\n\nUse these boosts responsibly to keep the adventure fun and avoid account restrictions. Collect and upgrade weapons, necklaces, skills, and avatars, challenge dungeons for valuable growth materials, and build your own combination of skills and equipment while enjoying colorful effects, cheerful music, and a playful cat-knight adventure.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07061.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07063.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07062.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07064.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07065.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07066.jpg"
-      ],
-      "category": "Games",
-      "version": "1.1.5",
-      "versionDate": "2026-12-14T09:14:18.113+00:00",
-      "versionDescription": "Version 1.1.5 includes the enhanced mod menu with max attack, max health, critical hit, attack speed, movement speed, and gold boost options, plus additional enhancements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07067.ipa",
-      "size": 146139812,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.1.5",
-          "date": "2026-12-14T09:14:18.113+00:00",
-          "localizedDescription": "Version 1.1.5 includes the enhanced mod menu with max attack, max health, critical hit, attack speed, movement speed, and gold boost options, plus additional enhancements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07067.ipa",
-          "size": 146139812,
           "minOSVersion": "15.0"
         }
       ]
