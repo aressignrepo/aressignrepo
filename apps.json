@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Uniscore - Live Sports Scores",
+      "bundleIdentifier": "com.unity.uniscore",
+      "developerName": "Unity Future Bright Sport Limited",
+      "subtitle": "Premium live scores with AI-powered stats & no ads",
+      "localizedDescription": "Uniscore delivers real-time live score updates, match statistics, and schedules across football, basketball, tennis, and more. This enhanced build unlocks all premium features, giving you ad-free access to accurate, AI-powered match results including goals, cards, lineups, head-to-head records, and instant notifications.\n\nWith premium activated, you can enjoy comprehensive coverage of major and minor tournaments worldwide, from Premier League to Serie A, La Liga, Bundesliga, and beyond. Track ongoing matches, view detailed team and player statistics, and stay ahead with faster-than-TV updates.\n\nSign in with your account to access the full premium experience. The app supports a wide range of sports and provides extensive information on results, statistics, and schedules, all powered by AI for accuracy.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09373.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09375.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09377.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09374.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09376.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09372.jpg"
+      ],
+      "category": "Games",
+      "version": "2.0.5",
+      "versionDate": "2026-12-15T02:26:59.08+00:00",
+      "versionDescription": "Premium features activated. Enjoy ad-free access to AI-powered live scores, detailed statistics, and match schedules.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09378.ipa",
+      "size": 87961090,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2026-12-15T02:26:59.08+00:00",
+          "localizedDescription": "Premium features activated. Enjoy ad-free access to AI-powered live scores, detailed statistics, and match schedules.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09378.ipa",
+          "size": 87961090,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Silver Axe",
       "bundleIdentifier": "org.nxnative.01006d601f594000",
       "developerName": "NXNative",
@@ -30900,38 +30932,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03130.ipa",
           "size": 34717092,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Note Bounce – Sheet Music Game",
-      "bundleIdentifier": "com.creativetechnology.notebounce",
-      "developerName": "Cihad Turhan",
-      "subtitle": "Unlocked music game with all premium features",
-      "localizedDescription": "Make learning music fun and interactive with Note Bounce! Tap bouncing balls on sheet music to play relaxing songs while learning to recognize musical notes and rhythm. This enhanced build unlocks all premium features, giving you full access to the complete song library, 4K sheet-music video rendering, custom level creation with MIDI files, and all subscription content without restrictions.\n\nEnjoy ad-free gameplay and every song, including piano, classical, and orchestral tunes. Train your timing and note-reading skills offline, earn coins to unlock additional content, and build your own levels using your own MIDI files. All premium capabilities are available immediately, so you can focus on improving your musical skills and sharing your best performances.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02932.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02935.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02937.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02933.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02936.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02934.jpg"
-      ],
-      "category": "Games",
-      "version": "1.6.10",
-      "versionDate": "2026-12-14T08:01:15.175+00:00",
-      "versionDescription": "Unlocked all premium features for full access to songs, 4K rendering, and custom MIDI levels.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02938.ipa",
-      "size": 249023192,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.6.10",
-          "date": "2026-12-14T08:01:15.175+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to songs, 4K rendering, and custom MIDI levels.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02938.ipa",
-          "size": 249023192,
-          "minOSVersion": "15.0"
         }
       ]
     }
