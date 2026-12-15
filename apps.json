@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "TapeKit - Lab of Top Widgets & GIF",
+      "bundleIdentifier": "com.widget-kid",
+      "developerName": "Pavel Serdziukou",
+      "subtitle": "Premium unlocked widget maker with GIF, video, photo & clock widgets",
+      "localizedDescription": "TapeKit lets you customize your iPhone or iPad home screen with creative widgets like GIFs, videos, photos, and clocks. This enhanced build unlocks all premium features, so you can access the full widget library and customization options without restrictions.\n\nWith premium activated, you can bring your favorite animations to life using GIPHY's massive library, add dynamic video clips, showcase your best photos, and choose from a variety of clock designs. Personalize calendars with themes like anime, gaming, or minimalistic styles, and enjoy longer GIF loops with pinch-to-zoom timeline trimming.\n\nSimply tap Restore Purchases to activate the premium features and start transforming your device into a unique reflection of your style.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11073.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11070.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11068.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11071.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11069.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11072.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.7.0",
+      "versionDate": "2026-12-15T04:44:13.125+00:00",
+      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all widget customization options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11074.ipa",
+      "size": 121531649,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.7.0",
+          "date": "2026-12-15T04:44:13.125+00:00",
+          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all widget customization options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11074.ipa",
+          "size": 121531649,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Tears of the Kingdom",
       "bundleIdentifier": "org.nxnative.0100F2C0115B6000",
       "developerName": "NXNative",
@@ -30763,38 +30795,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04862.ipa",
           "size": 140618769,
           "minOSVersion": "16.3"
-        }
-      ]
-    },
-    {
-      "name": "Discord - Talk, Play, Hang Out",
-      "bundleIdentifier": "com.hammerandchisel.discord",
-      "developerName": "Discord Inc.",
-      "subtitle": "Discord with plugin and theme support for a customized chat experience",
-      "localizedDescription": "Discord is the go-to place for voice, video, and text chat with friends and communities. This enhanced build adds the ability to install plugins and apply custom themes, giving you more control over how the app looks and works.\n\nWith plugin support, you can extend Discord's functionality beyond the standard experience, while custom themes let you personalize the interface to match your style. Everything else you love about Discord—group chats, low-latency streaming, custom emoji and stickers—remains fully intact.\n\nWhether you're gaming, hanging out, or building a community, this version lets you tailor the app to your preferences with plugins and themes.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04861.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04856.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04857.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04860.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04859.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04858.jpg"
-      ],
-      "category": "Social",
-      "version": "357.1",
-      "versionDate": "2026-12-14T08:26:09.648+00:00",
-      "versionDescription": "This version includes support for installing plugins and adding custom themes to Discord, along with the standard bug fixes and performance improvements from version 357.1.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04863.ipa",
-      "size": 118981141,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "357.1",
-          "date": "2026-12-14T08:26:09.648+00:00",
-          "localizedDescription": "This version includes support for installing plugins and adding custom themes to Discord, along with the standard bug fixes and performance improvements from version 357.1.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04863.ipa",
-          "size": 118981141,
-          "minOSVersion": "16.0"
         }
       ]
     }
