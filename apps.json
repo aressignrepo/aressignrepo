@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Racing Champions",
+      "bundleIdentifier": "org.nxnative.010054a0210bc000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch racing game for iPhone 16 and iOS 26+",
+      "localizedDescription": "Racing Champions is a Nintendo Switch racing game ported to run on iPhone 16 and newer devices. This build brings the full racing experience to iOS, requiring iOS 26 or later for compatibility.\n\nExperience high-speed racing with responsive controls and immersive gameplay. The game is optimized for the latest iPhone hardware, delivering smooth performance and detailed visuals. Note that this version is specifically designed for iPhone 16 and above, and requires iOS 26 or higher to run.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09238.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T01:13:34.201+00:00",
+      "versionDescription": "Initial release of Racing Champions for iOS, compatible with iPhone 16 and above running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09239.ipa",
+      "size": 727011855,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T01:13:34.201+00:00",
+          "localizedDescription": "Initial release of Racing Champions for iOS, compatible with iPhone 16 and above running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09239.ipa",
+          "size": 727011855,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Arcade Tanks World II: Tank Battle Simulator",
       "bundleIdentifier": "org.nxnative.0100de501ae5c000",
       "developerName": "NxNative",
@@ -31036,38 +31062,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02779.ipa",
           "size": 129590286,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Countdowns: Widgets & Timer",
-      "bundleIdentifier": "com.shayesapps.countdownApp",
-      "developerName": "Shayes Apps LLC",
-      "subtitle": "Countdown to events with unlocked premium features",
-      "localizedDescription": "Countdowns helps you count down to events you're looking forward to, whether it's a wedding, birthday, or a new iPhone. This enhanced build unlocks premium features so you can enjoy the full experience without limitations.\n\nWith premium features unlocked, you can create unlimited countdowns and timers, customize them with gorgeous widgets on iPhone, iPad, and Mac, and sync your timers across all your devices. Count up from past events or down to future ones, and keep track of everything that matters to you.\n\nEnjoy an ad-free experience and access all the advanced customization options that make Countdowns the perfect tool for staying on top of your important dates.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02842.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02841.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02845.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02844.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02843.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02846.jpg"
-      ],
-      "category": "Productivity",
-      "version": "12.4.2",
-      "versionDate": "2026-12-14T07:59:35.947+00:00",
-      "versionDescription": "Premium features unlocked in this version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02847.ipa",
-      "size": 42472952,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "12.4.2",
-          "date": "2026-12-14T07:59:35.947+00:00",
-          "localizedDescription": "Premium features unlocked in this version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02847.ipa",
-          "size": 42472952,
-          "minOSVersion": "17.0"
         }
       ]
     }
