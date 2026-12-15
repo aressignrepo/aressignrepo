@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Video Looper - Replay Videos",
+      "bundleIdentifier": "com.jarustudios.VideoLooper",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Loop videos with unlocked premium features",
+      "localizedDescription": "Video Looper is a powerful tool that lets you loop a video or a playlist of videos to play, stream, or export as a video file. This enhanced build unlocks the premium features, giving you full access to all looping and editing capabilities without restrictions.\n\nWith Video Looper, simply select your video or videos, choose how many times you want them to loop, and you're done. You can play the looped video locally on your device, stream it via AirPlay to an external screen, or export it as an MP4 file. The app works entirely offline, using your device's computational power to convert videos, so your video and audio data never leaves your device, respecting your privacy.\n\nThis version includes unlocked premium features. If the features do not activate automatically, simply tap Restore Purchases to enable them.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13202.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13205.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13204.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13203.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.338",
+      "versionDate": "2026-12-15T11:29:34.85+00:00",
+      "versionDescription": "Unlocked premium features. If features do not activate automatically, tap Restore Purchases to enable them.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13206.ipa",
+      "size": 8483868,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.338",
+          "date": "2026-12-15T11:29:34.85+00:00",
+          "localizedDescription": "Unlocked premium features. If features do not activate automatically, tap Restore Purchases to enable them.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13206.ipa",
+          "size": 8483868,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Portrait Video - Blurry Effect",
       "bundleIdentifier": "com.jarustudios.PortraitVideo",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30722,38 +30752,6 @@
           "localizedDescription": "Enhanced version 1.11.1 with automatic ads disabled, unlimited coins, and unlimited resources for faster progression.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07136.ipa",
           "size": 314890775,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Tap Away 3D",
-      "bundleIdentifier": "com.jctswbglsm.SwipeAway",
-      "developerName": "Popcore GmbH",
-      "subtitle": "Ad-free 3D block puzzle with VIP, all puzzles unlocked",
-      "localizedDescription": "Tap Away 3D is a relaxing and addictive 3D block puzzle game where you tap blocks to make them fly away and clear the screen. This enhanced build removes all ads and unlocks premium features so you can enjoy uninterrupted puzzle solving with extra power-ups and customization.\n\nThis version includes a VIP unlock, all puzzles available from the start, and a variety of special blocks and boosts. You get appearance bombs and coin blocks to help clear levels, plus special appearance blocks for extra flair. Challenge timers can be frozen or disabled, and you can enjoy infinite moves for stress-free play. Added symbols let you personalize your experience even further.\n\nWhether you're a casual player or a puzzle enthusiast, this tweaked version gives you more freedom, more moves, and more fun without any interruptions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07165.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07170.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07167.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07168.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07166.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07169.jpg"
-      ],
-      "category": "Games",
-      "version": "169.5.14",
-      "versionDate": "2026-12-14T09:17:01.461+00:00",
-      "versionDescription": "Enhanced version with ad removal, VIP unlock, all puzzles available, infinite moves, and challenge timer controls.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07177.ipa",
-      "size": 192576920,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "169.5.14",
-          "date": "2026-12-14T09:17:01.461+00:00",
-          "localizedDescription": "Enhanced version with ad removal, VIP unlock, all puzzles available, infinite moves, and challenge timer controls.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07177.ipa",
-          "size": 192576920,
           "minOSVersion": "15.0"
         }
       ]
