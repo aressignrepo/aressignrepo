@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Blur Image Background - Editor",
+      "bundleIdentifier": "com.outthinking.picblur",
+      "developerName": "out thinking limited",
+      "subtitle": "Blur photo backgrounds with precision brush control",
+      "localizedDescription": "Blur Image Background - Editor is a powerful photo editing app that lets you create stunning blur backgrounds for your photos with ease. This enhanced build unlocks all premium features, giving you full access to every blur tool and effect without restrictions. You can also selectively hide specific blur areas from your images, allowing for precise control over exactly where the blur effect appears.\n\nWith this unlocked version, you can choose any photo from your library or capture a new one with the camera, then apply a blur effect to the background by adjusting the brush size. Use the erase tool to remove the blur effect from any part of the photo you want to keep sharp. The exclusive feature to hide specific blur areas lets you fine-tune your edits for a natural, professional look. Once you're happy with the result, save the blurred photo to your phone or share it directly with friends on social media.\n\nWhether you want to highlight a subject by blurring the background or create artistic depth-of-field effects, this app provides all the tools you need. All premium features are unlocked, so you can enjoy the full editing experience without any limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13032.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13036.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13034.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13035.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13033.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13037.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.4",
+      "versionDate": "2026-12-15T10:48:28.408+00:00",
+      "versionDescription": "This version includes all premium features unlocked and adds the ability to hide specific blur areas from your photos for more precise editing control.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13038.ipa",
+      "size": 170288749,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "2.4",
+          "date": "2026-12-15T10:48:28.408+00:00",
+          "localizedDescription": "This version includes all premium features unlocked and adds the ability to hide specific blur areas from your photos for more precise editing control.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13038.ipa",
+          "size": 170288749,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "MatchColors AI",
       "bundleIdentifier": "com.xcstudio.matchcolours",
       "developerName": "talonsodev",
@@ -30747,38 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06962.ipa",
           "size": 156986248,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Cat Landlord: Idle Sim Tycoon",
-      "bundleIdentifier": "com.nep.tr.tycoon1.idle.cat.apt",
-      "developerName": "Neptune Company",
-      "subtitle": "Idle cat landlord sim with unlimited coins, free IAP & no ads",
-      "localizedDescription": "Cat Landlord: Idle Sim Tycoon is a heartwarming idle management game where a jobless cat inherits a run-down apartment building and becomes a landlord. Build rooms, welcome adorable cat tenants, and fill each space with furniture to raise the rent and turn the building into the coziest home in the neighborhood.\n\nThis enhanced build includes a set of gameplay modifications designed to remove limits and let you focus on decorating and expanding. Coins are frozen so your balance never drops, and you also get a large starting stock of coins to spend. A second unlimited-coins mode makes your balance grow instead of decrease over time. In-app purchases are free, so premium items and upgrades can be unlocked without any cost, and all ads have been removed for a clean, uninterrupted experience.\n\nRecruit tenants from the streets, sign leases, decorate rooms with furniture and skins, and watch the rent roll in as your apartment empire grows. With the tweaks in this version, you can build and customize freely without worrying about currency or ads.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06965.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06964.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06963.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06967.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06966.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06974.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.1",
-      "versionDate": "2026-12-14T09:12:23.054+00:00",
-      "versionDescription": "Version 1.0.1 includes frozen coins, unlimited coin modes, free in-app purchases, and ad removal for a smoother idle landlord experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06981.ipa",
-      "size": 152498996,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "date": "2026-12-14T09:12:23.054+00:00",
-          "localizedDescription": "Version 1.0.1 includes frozen coins, unlimited coin modes, free in-app purchases, and ad removal for a smoother idle landlord experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06981.ipa",
-          "size": 152498996,
-          "minOSVersion": "15.0"
         }
       ]
     }
