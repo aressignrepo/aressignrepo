@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Unfold: Reels & Story Maker",
+      "bundleIdentifier": "com.moonlab.unfoldstories",
+      "developerName": "Squarespace, Inc.",
+      "subtitle": "Pro unlocked: templates, filters, AI tools & more",
+      "localizedDescription": "Unfold is an all-in-one creative toolkit for social media, helping creators, brands, and everyday users design standout stories, reels, posts, and videos. This enhanced build unlocks all premium features, giving you full access to the complete Unfold Studio without a subscription. Simply sign in with any account to start creating.\n\nWith Pro features unlocked, you can explore hundreds of award-winning templates for Instagram Stories, Reels, TikTok, Snapchat, Pinterest, and Facebook. Apply scroll-stopping filters and effects, use exclusive fonts and styles, and add royalty-free music and audio to your content. Professional-grade editing tools, AI-powered features like background removal, and an animated doodle brush are all available. You can also create and manage custom brand assets for a consistent look across your social channels.\n\nWhether you're a photographer, entrepreneur, small business owner, or just having fun, this build removes creative limits so you can produce polished, engaging content quickly and easily.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11869.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11870.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11868.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11865.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11867.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11866.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.170.0",
+      "versionDate": "2026-12-15T05:57:47.559+00:00",
+      "versionDescription": "Version 8.170.0 includes all premium features unlocked. Sign in with any account to access the full Unfold Studio.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11871.ipa",
+      "size": 223045539,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "8.170.0",
+          "date": "2026-12-15T05:57:47.559+00:00",
+          "localizedDescription": "Version 8.170.0 includes all premium features unlocked. Sign in with any account to access the full Unfold Studio.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11871.ipa",
+          "size": 223045539,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Canvas for Logo & Poster Maker",
       "bundleIdentifier": "com.mkapps.logoMakerApp",
       "developerName": "Jagwinder Singh",
@@ -30779,32 +30811,6 @@
           "localizedDescription": "Version 3.5.1 includes the mod menu with fake purchase, game speed boost, and ad removal. Enable the mod menu in-game to activate the hacks.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05844.ipa",
           "size": 71795821,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Vardian",
-      "bundleIdentifier": "com.redveilone.vardian",
-      "developerName": "Redveil One",
-      "subtitle": "Modded action RPG with damage, defense & speed multipliers",
-      "localizedDescription": "Vardian is an action RPG where you battle through dungeons and towers, upgrading your hero and taking on increasingly powerful enemies. This enhanced build includes a built-in mod menu that lets you adjust core combat values on the fly, making it easier to progress and experiment with different playstyles.\n\nThe mod menu adds a damage multiplier to boost your attack power, a defense multiplier to reduce incoming damage, an attack speed multiplier for faster strikes in combat, and a movement speed multiplier to traverse dungeons more quickly. It also includes a no-aim mode that lets you play without interruption, giving you more freedom during fights.\n\nWhether you want to speed through content or simply enjoy a more forgiving experience, these tweaks are designed to be toggled as needed, so you can tailor the challenge to your preference.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05693.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.31.0",
-      "versionDate": "2026-12-14T08:50:58.668+00:00",
-      "versionDescription": "Initial release of the modded build for Vardian version 1.31.0, featuring damage, defense, attack speed, and movement speed multipliers, plus a no-aim mode.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05694.ipa",
-      "size": 439418481,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.31.0",
-          "date": "2026-12-14T08:50:58.668+00:00",
-          "localizedDescription": "Initial release of the modded build for Vardian version 1.31.0, featuring damage, defense, attack speed, and movement speed multipliers, plus a no-aim mode.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05694.ipa",
-          "size": 439418481,
           "minOSVersion": "15.0"
         }
       ]
