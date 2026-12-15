@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dragon City: Battle Adventure!",
+      "bundleIdentifier": "es.socialpoint.dragoncity",
+      "developerName": "Socialpoint",
+      "subtitle": "God Mode & One-Hit Kill for Dragon City battles",
+      "localizedDescription": "Dragon City: Battle Adventure! is the ultimate mobile game where players build a magical floating city, collect and breed over 2,000 unique dragons, and battle other Dragon Masters in action-packed, real-time PvP combat. This enhanced build adds powerful battle modifications to give you a decisive edge in every fight.\n\nWith the included tweaks, you can activate God Mode to make your dragons invincible and enable One-Hit Kill to defeat any opponent instantly. These modifications let you breeze through battles, dominate PvP arenas, and progress through the game without the usual grind.\n\nEnjoy the full Dragon City experience with these unlocked advantages, making it easier than ever to collect, breed, and battle your way to the top of the Dragonverse.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14701.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14700.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14702.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14698.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14703.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14699.jpg"
+      ],
+      "category": "Games",
+      "version": "26.15.0",
+      "versionDate": "2026-12-15T18:01:09.932+00:00",
+      "versionDescription": "Added God Mode and One-Hit Kill modifications for enhanced battle performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14704.ipa",
+      "size": 213165438,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "26.15.0",
+          "date": "2026-12-15T18:01:09.932+00:00",
+          "localizedDescription": "Added God Mode and One-Hit Kill modifications for enhanced battle performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14704.ipa",
+          "size": 213165438,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Geometry Dash",
       "bundleIdentifier": "com.robtop.geometryjump",
       "developerName": "RobTop Games AB",
@@ -30498,32 +30530,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08982.ipa",
           "size": 36983540,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Buz TV Football & Sports Score",
-      "bundleIdentifier": "com.cldscoreapp.liveones",
-      "developerName": "Buz Sports",
-      "subtitle": "Ad-free live football scores and match updates",
-      "localizedDescription": "Buz TV Football & Sports Score is a fast, reliable companion for following live football and sports results. This enhanced build removes all advertisements so you can check scores, fixtures, and match updates without interruptions.\n\nStay on top of live match scores, upcoming fixtures, and real-time updates across your favorite leagues and competitions. The ad-free experience keeps the interface clean and responsive, making it quick and easy to glance at results whenever you need them.\n\nWhether you are tracking a single match or following multiple competitions, Buz TV Football & Sports Score delivers timely score information in a streamlined, distraction-free layout.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08979.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "2.0.0",
-      "versionDate": "2026-12-14T21:48:28.269+00:00",
-      "versionDescription": "Version 2.0.0 delivers an ad-free experience for following live football and sports scores with real-time match updates.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08980.ipa",
-      "size": 13746286,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.0.0",
-          "date": "2026-12-14T21:48:28.269+00:00",
-          "localizedDescription": "Version 2.0.0 delivers an ad-free experience for following live football and sports scores with real-time match updates.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08980.ipa",
-          "size": 13746286,
-          "minOSVersion": "10.0"
         }
       ]
     }
