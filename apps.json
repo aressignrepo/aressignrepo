@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "3D Modeling: Blender Shapeyard",
+      "bundleIdentifier": "app.chudo",
+      "developerName": "Magic Unicorn Inc.",
+      "subtitle": "Unlocked 3D modeling with intuitive tools for all skill levels",
+      "localizedDescription": "Shapeyard is a powerful 3D modeling app designed for iPhone and iPad, making 3D creation accessible to beginners, kids, and professionals alike. This enhanced build unlocks all premium features, giving you full access to the complete toolset without any subscription.\n\nWith Shapeyard, you can create detailed 3D models using intuitive tools that simplify the modeling process. Whether you're designing for games, 3D printing, or just exploring your creativity, Shapeyard provides everything you need. Export your creations in OBJ or STL formats to use in Roblox Studio, Unity, Unreal Engine, or your 3D printer.\n\nThis unlocked version removes all restrictions, allowing you to enjoy the full Shapeyard experience: all modeling tools, lessons, and export options are available from the start. Dive into guided lessons that make learning easy, and bring your imagination to life with precision and ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11791.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11789.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11788.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11792.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11793.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11790.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.35.5",
+      "versionDate": "2026-12-15T05:38:01.946+00:00",
+      "versionDescription": "This update includes all premium features unlocked, along with improved lesson guidance and faster, more reliable app startup.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11794.ipa",
+      "size": 135821044,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "5.35.5",
+          "date": "2026-12-15T05:38:01.946+00:00",
+          "localizedDescription": "This update includes all premium features unlocked, along with improved lesson guidance and faster, more reliable app startup.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11794.ipa",
+          "size": 135821044,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "SnapEdit: Photo Editor AI",
       "bundleIdentifier": "com.sfun.snapedit",
       "developerName": "SilverAI Joint Stock Company",
@@ -30775,38 +30807,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05690.ipa",
           "size": 259194616,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Chaos Survivors: Merge RPG",
-      "bundleIdentifier": "com.mehmetbir.chaossurvivors",
-      "developerName": "Mehmet Bir",
-      "subtitle": "Merge RPG survival with god mode, max damage & all weapons",
-      "localizedDescription": "Chaos Survivors: Merge RPG blends pixel-art roguelike horde survival with weapon merging, RPG talent trees, and competitive leaderboards. This enhanced build adds a powerful offline mod menu that lets you survive indefinitely, deal maximum damage, and unlock every weapon from the start.\n\nThe mod includes god mode so you never take damage, max damage on every attack, adjustable game speed, max luck for better loot drops, guaranteed 100% critical hit chance, and instant access to all weapons. These options are available only in offline mode, giving you full control over your runs without affecting online play.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05710.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05713.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05712.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05709.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05708.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05711.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.6",
-      "versionDate": "2026-12-14T08:49:21.883+00:00",
-      "versionDescription": "Version 1.0.6 includes the offline mod menu with god mode, max damage, game speed control, max luck, 100% crit chance, and all weapons unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05715.ipa",
-      "size": 74929969,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.6",
-          "date": "2026-12-14T08:49:21.883+00:00",
-          "localizedDescription": "Version 1.0.6 includes the offline mod menu with god mode, max damage, game speed control, max luck, 100% crit chance, and all weapons unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05715.ipa",
-          "size": 74929969,
-          "minOSVersion": "15.0"
         }
       ]
     }
