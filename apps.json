@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Concepts",
+      "bundleIdentifier": "com.tophatch.Concepts",
+      "developerName": "TopHatch, Inc.",
+      "subtitle": "Unlocked Pro features for vector sketching and design",
+      "localizedDescription": "Concepts is a flexible vector-based sketchbook that lets you take ideas from concept to reality on an infinite canvas. This enhanced build unlocks the app's premium features, giving you full access to the complete creative toolkit without restrictions.\n\nAll Pro features are unlocked, including advanced brushes, the full toolset, and the ability to export your work. The unlock is applied through a one-time purchase flow that is then cancelled, so you can enjoy the full experience immediately. Whether you're sketching plans, designing products, or creating storyboards, every stroke remains editable and scalable with the Nudge, Slice, and Select tools.\n\nWith the infinite canvas and unlocked premium capabilities, you can iterate and explore ideas freely, organize your thoughts, and experiment with designs just like professional creators.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11492.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11496.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11494.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11495.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11493.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11497.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.38.1",
+      "versionDate": "2026-12-15T05:11:32.726+00:00",
+      "versionDescription": "Version 6.38.1 includes the unlocked Pro features and general bug fixes and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11498.ipa",
+      "size": 159231984,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "6.38.1",
+          "date": "2026-12-15T05:11:32.726+00:00",
+          "localizedDescription": "Version 6.38.1 includes the unlocked Pro features and general bug fixes and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11498.ipa",
+          "size": 159231984,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Athkari Premium",
       "bundleIdentifier": "com.mbh.athkari",
       "developerName": "MBH LTD",
@@ -30770,32 +30802,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05381.ipa",
           "size": 52302934,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Tube X - Without Ads",
-      "bundleIdentifier": "app.tubex.tube",
-      "developerName": "Tube X",
-      "subtitle": "Ad-free YouTube viewing with a clean, distraction-free player",
-      "localizedDescription": "Tube X is a streamlined YouTube client that lets you watch videos without interruptions. This enhanced build removes advertisements entirely, so you can enjoy your favorite content, music videos, tutorials, and more without pre-roll, mid-roll, or banner ads.\n\nThe app provides a clean, distraction-free viewing experience with a familiar interface. Simply open Tube X, search for any video, and watch it instantly with no ad breaks. The ad-free modification is applied throughout the app, ensuring uninterrupted playback whether you're browsing trending videos, watching subscriptions, or exploring new channels.\n\nThis version is ideal for users who want a simple, no-frills YouTube viewer focused on pure video enjoyment. No account required, no ads, just the content you want to watch.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05350.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.7.5",
-      "versionDate": "2026-12-14T08:33:08.967+00:00",
-      "versionDescription": "Initial release of Tube X version 1.7.5 with full ad-blocking for uninterrupted YouTube playback.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05351.ipa",
-      "size": 41429749,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.7.5",
-          "date": "2026-12-14T08:33:08.967+00:00",
-          "localizedDescription": "Initial release of Tube X version 1.7.5 with full ad-blocking for uninterrupted YouTube playback.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05351.ipa",
-          "size": 41429749,
-          "minOSVersion": "15.0"
         }
       ]
     }
