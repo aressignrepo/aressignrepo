@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "djay - DJ App & AI Mixer",
+      "bundleIdentifier": "com.algoriddim.djay-iphone-free",
+      "developerName": "Algoriddim GmbH",
+      "subtitle": "Premium unlocked DJ app with AI mixing & controller support",
+      "localizedDescription": "djay transforms your iOS device into a full-featured DJ system with seamless integration with your music library, Spotify, and Apple Music. This enhanced build unlocks all premium features, giving you full access to professional mixing tools, AI-powered mixing, and advanced performance capabilities without any subscription or in-app purchases.\n\nThis version includes support for new DJ controllers such as the Hercules DJControl Impulse 200 MK3 and adds the ability to read track artwork from WAV files. It also addresses several bugs and improves overall performance, stability, and the mixing experience.\n\nTo activate the premium features, simply tap Restore Purchases within the app. Enjoy unlimited access to all pro features, including advanced effects, samples, loops, and more.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10700.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10701.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10697.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10699.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10698.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10696.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "5.6.10",
+      "versionDate": "2026-12-15T04:24:01.51+00:00",
+      "versionDescription": "Premium features activated. Added support for Hercules DJControl Impulse 200 MK3 and WAV artwork reading. Various bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10702.ipa",
+      "size": 188878841,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.6.10",
+          "date": "2026-12-15T04:24:01.51+00:00",
+          "localizedDescription": "Premium features activated. Added support for Hercules DJControl Impulse 200 MK3 and WAV artwork reading. Various bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10702.ipa",
+          "size": 188878841,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Tenada Graphic Design Editor",
       "bundleIdentifier": "com.tenada.ios",
       "developerName": "TENADA Corp.",
@@ -30802,32 +30834,6 @@
           "localizedDescription": "This version includes all premium features unlocked, giving you full access to every training plan and exercise. Bug fixes and performance improvements are also included.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04492.ipa",
           "size": 20623976,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Fitenium: AI Workout & Gym Log",
-      "bundleIdentifier": "com.fitenium",
-      "developerName": "Fitenium",
-      "subtitle": "AI workout planner and gym log with all premium features unlocked",
-      "localizedDescription": "Fitenium is an AI-powered workout and gym logging app that helps you plan, track, and optimize your training. This enhanced build comes with all premium features unlocked, giving you full access to the app's advanced tools without any subscription.\n\nInside this version, every paid feature is available from the start. You can generate personalized AI workout plans, log your sets and reps, track your progress over time, and access detailed exercise insights. The app also includes crash fixes for a smoother, more stable experience, so you can focus on your fitness goals without interruptions.\n\nWhether you are a beginner or an experienced lifter, Fitenium provides the structure and data you need to train smarter. Enjoy the complete premium experience with no restrictions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04440.jpg",
-      "screenshotURLs": [],
-      "category": "Lifestyle",
-      "version": "1.1.5",
-      "versionDate": "2026-12-14T08:14:13.231+00:00",
-      "versionDescription": "Version 1.1.5 includes all premium features unlocked and crash fixes for a more stable workout tracking experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04495.ipa",
-      "size": 25003255,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.1.5",
-          "date": "2026-12-14T08:14:13.231+00:00",
-          "localizedDescription": "Version 1.1.5 includes all premium features unlocked and crash fixes for a more stable workout tracking experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04495.ipa",
-          "size": 25003255,
           "minOSVersion": "10.0"
         }
       ]
