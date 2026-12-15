@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Filmic Pro",
+      "bundleIdentifier": "com.cinegenix.filmic.pro",
+      "developerName": "Bending Spoons Operations SPA",
+      "subtitle": "Pro video camera with all premium features unlocked",
+      "localizedDescription": "Filmic Pro transforms your iPhone or iPad into a professional cinema camera, letting you capture the highest quality video with intuitive manual controls. This enhanced build unlocks all premium features, giving you full access to the complete professional toolkit without any restrictions.\n\nWith all features unlocked, you can take advantage of advanced manual controls including focus peaking, zebra stripes, false color, and waveform monitors. Shoot in multiple frame rates, use cinematic log profiles, and fine-tune every aspect of your video with dedicated focus and exposure modes. The unlocked version also includes support for external monitors, anamorphic adapters, and advanced audio controls, making it a complete solution for filmmakers, vloggers, and content creators.\n\nWhether you're shooting a short film, a music video, or a documentary, Filmic Pro with all features unlocked provides the power and flexibility you need to achieve professional results right from your mobile device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13487.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13491.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13489.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13488.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13490.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "7.5.35",
+      "versionDate": "2026-12-15T12:44:29.506+00:00",
+      "versionDescription": "This version includes all premium features unlocked, providing full access to the complete professional video camera toolkit.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13492.ipa",
+      "size": 142991969,
+      "minOSVersion": "14.1",
+      "versions": [
+        {
+          "version": "7.5.35",
+          "date": "2026-12-15T12:44:29.506+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, providing full access to the complete professional video camera toolkit.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13492.ipa",
+          "size": 142991969,
+          "minOSVersion": "14.1"
+        }
+      ]
+    },
+    {
       "name": "Tone Studio Photo & Video Editor",
       "bundleIdentifier": "com.toneapp.tone",
       "developerName": "Jack Morris",
@@ -30681,38 +30712,6 @@
           "localizedDescription": "Version 2.02.0001 includes unlimited Sky Coins, allowing you to earn or spend freely and use Sky Coins to purchase in-game cash.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07512.ipa",
           "size": 212776489,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Last Shelter: War Z",
-      "bundleIdentifier": "com.more.lastshelter.warz",
-      "developerName": "LAST ORIGIN STUDIO LIMITED",
-      "subtitle": "Survive and one-hit kill in PVE with this enhanced build",
-      "localizedDescription": "Last Shelter: War Z is a post-apocalyptic strategy game where you command survivors, build an underground shelter, and fight to reclaim the wasteland from the zombie horde. This enhanced build includes two powerful PVE modifications: God Mode (No Death) and One-Hit Kill, giving you a significant advantage in campaign battles and story missions.\n\nWith No Death enabled, your units survive any encounter during campaign battles, making your forces nearly invincible in PVE scenarios. One-Hit Kill lets you instantly eliminate enemies in story missions, speeding up your progress and allowing you to focus on base building and resource management. These tweaks are designed for PVE content only and do not affect multiplayer or competitive modes.\n\nExperience the game with these modifications that make PVE combat more forgiving and efficient, while still enjoying the core mechanics of shelter building, exploration, and strategy.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07178.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07182.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07183.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07184.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07179.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07181.jpg"
-      ],
-      "category": "Games",
-      "version": "26.1202.001",
-      "versionDate": "2026-12-14T09:24:27.89+00:00",
-      "versionDescription": "Updated to version 26.1202.001 with PVE tweaks: No Death and One-Hit Kill for campaign and story missions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07190.ipa",
-      "size": 1261245029,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "26.1202.001",
-          "date": "2026-12-14T09:24:27.89+00:00",
-          "localizedDescription": "Updated to version 26.1202.001 with PVE tweaks: No Death and One-Hit Kill for campaign and story missions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07190.ipa",
-          "size": 1261245029,
           "minOSVersion": "15.0"
         }
       ]
