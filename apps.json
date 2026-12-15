@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Tiny Crown",
+      "bundleIdentifier": "org.nxnative.010078902841e000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
+      "localizedDescription": "Tiny Crown is a Nintendo Switch game brought to iPhone as a standalone IPA. This build lets you play the game directly on supported devices without needing a Nintendo Switch console.\n\nThis version is designed for iPhone 16 and newer models and requires iOS 26.0 or later. No additional tweaks or modifications are included; it is a direct port of the original game.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09270.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T01:57:10.417+00:00",
+      "versionDescription": "Initial release of Tiny Crown for iPhone 16 and newer, requiring iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09271.ipa",
+      "size": 97806802,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T01:57:10.417+00:00",
+          "localizedDescription": "Initial release of Tiny Crown for iPhone 16 and newer, requiring iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09271.ipa",
+          "size": 97806802,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Zumba World - The Marble Monster Adventure",
       "bundleIdentifier": "org.nxnative.0100bfc02401e000",
       "developerName": "NXNATIVE",
@@ -30940,38 +30966,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03004.ipa",
           "size": 16405384,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "KiddoVerse: Preschool Games",
-      "bundleIdentifier": "com.foxieplay.trace.ordering.kids.games",
-      "developerName": "Craox Technologies LLP.",
-      "subtitle": "Unlocked preschool learning games for toddlers and kids",
-      "localizedDescription": "KiddoVerse: Preschool Games is a fun and interactive learning adventure designed especially for toddlers, preschoolers, and kindergarten children. This enhanced build unlocks all premium features, giving young learners full access to every educational activity without restrictions.\n\nChildren can practice ABC letter tracing to build early writing confidence, enjoy letter coloring pages that reinforce vocabulary and creativity, and explore big and small concepts through playful comparison activities. The app also includes a new Complete The Pattern module to develop logical thinking and pattern recognition skills.\n\nWith all features unlocked, kids can freely enjoy a safe, ad-free environment that turns early education into an exciting journey of discovery and skill-building.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02897.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02898.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02899.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02900.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02901.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02902.jpg"
-      ],
-      "category": "Education",
-      "version": "1.5",
-      "versionDate": "2026-12-14T08:00:22.637+00:00",
-      "versionDescription": "Unlocked all premium features. Includes the new Complete The Pattern module and gameplay bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02921.ipa",
-      "size": 83643444,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.5",
-          "date": "2026-12-14T08:00:22.637+00:00",
-          "localizedDescription": "Unlocked all premium features. Includes the new Complete The Pattern module and gameplay bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02921.ipa",
-          "size": 83643444,
-          "minOSVersion": "15.0"
         }
       ]
     }
