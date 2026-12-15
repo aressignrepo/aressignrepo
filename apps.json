@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "No Fusion - Powerful Pro Cam",
+      "bundleIdentifier": "com.grey.swiftcamera",
+      "developerName": "Raster Field Co., Ltd.",
+      "subtitle": "Unlock all pro camera features with natural photo processing",
+      "localizedDescription": "No Fusion is a powerful pro camera app that unlocks the full potential of your iPhone camera. It removes over-sharpening to deliver natural-looking photos, and supports Live Photo and Portrait Mode in any format. This enhanced build unlocks all premium features, giving you access to every pro tool and film simulation without restrictions.\n\nWith all features unlocked, you can enjoy manual controls for every setting, multiple built-in film simulation recipes, and advanced Effector parameters. The app also includes a rebuilt grain effect, an improved Quick Slider design, and an optimized iPhone Duo experience. Memory usage has been improved for smoother performance, and various bug fixes ensure a reliable shooting experience.\n\nWhether you're a professional photographer or an enthusiast, No Fusion provides the creative freedom to capture stunning, natural images with complete control over your camera settings.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12182.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12186.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12184.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12183.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12185.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12187.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.5.63",
+      "versionDate": "2026-12-15T07:21:35.34+00:00",
+      "versionDescription": "This version includes advanced Effector parameters, a rebuilt grain effect, an improved Quick Slider design, and an enhanced iPhone Duo experience. Memory usage has been optimized, and bug fixes and performance improvements have been applied.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12188.ipa",
+      "size": 112029481,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "2.5.63",
+          "date": "2026-12-15T07:21:35.34+00:00",
+          "localizedDescription": "This version includes advanced Effector parameters, a rebuilt grain effect, an improved Quick Slider design, and an enhanced iPhone Duo experience. Memory usage has been optimized, and bug fixes and performance improvements have been applied.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12188.ipa",
+          "size": 112029481,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "SlideScan by Photomyne",
       "bundleIdentifier": "com.photomyne.slidescan",
       "developerName": "Photomyne LTD",
@@ -30779,38 +30811,6 @@
           "localizedDescription": "Initial release of the modded version with unlimited gems, gold, god mode, and critical damage.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06089.ipa",
           "size": 181913682,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Yaksha Hunter: Yokai Idle RPG",
-      "bundleIdentifier": "com.kokokopam.yachakiyugi",
-      "developerName": "Dongseong Yi",
-      "subtitle": "Idle Yokai RPG with damage, defense & gold multipliers",
-      "localizedDescription": "Yaksha Hunter: Yokai Idle RPG is a pixel-art idle adventure where a small Yaksha chases the Ghost King through 26 chapters of Korean folklore. Your hero walks, fights, and collects gold automatically, so progress continues even while you are away. This enhanced build adds a set of gameplay multipliers that let you push through stages faster and grow your power more quickly.\n\nThe tweaked version includes a damage multiplier that boosts your attack output, a defense multiplier that increases damage reduction, and an attack speed multiplier that accelerates the pace of combat. A movement speed multiplier lets your Yaksha travel faster between encounters, and a currency multiplier doubles the gold you earn from battles. Together these adjustments make idle grinding smoother and more rewarding without changing the core auto-battle loop.\n\nAll the original content remains intact, including regional soundtracks, illustrated story chapters, stage and region bosses, elite monsters, and the Samsara replay system. Whether you are returning to the game or starting fresh, the multipliers help you experience more of the journey with less waiting.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06146.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06147.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06148.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06151.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06149.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06150.jpg"
-      ],
-      "category": "Games",
-      "version": "1.1.4",
-      "versionDate": "2026-12-14T08:57:51.977+00:00",
-      "versionDescription": "Version 1.1.4 includes the Winter Solstice outfit preview, improved shop recommendations, a new power-up result screen, next goals for Pact allies, returning player goals, and owned outfit markers in the Season Pass. This build also adds damage, defense, attack speed, movement speed, and currency multipliers.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06152.ipa",
-      "size": 201197571,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.1.4",
-          "date": "2026-12-14T08:57:51.977+00:00",
-          "localizedDescription": "Version 1.1.4 includes the Winter Solstice outfit preview, improved shop recommendations, a new power-up result screen, next goals for Pact allies, returning player goals, and owned outfit markers in the Season Pass. This build also adds damage, defense, attack speed, movement speed, and currency multipliers.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06152.ipa",
-          "size": 201197571,
           "minOSVersion": "15.0"
         }
       ]
