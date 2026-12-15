@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "GIF to Video",
+      "bundleIdentifier": "com.macro.giftovideo",
+      "developerName": "Bhavinaben Prajapati",
+      "subtitle": "Convert GIFs to videos with unlocked premium features",
+      "localizedDescription": "GIF to Video makes it easy to turn your favorite animated GIFs into shareable video files. This enhanced build unlocks all premium features, so you can convert, customize, and export without restrictions.\n\nWith the premium features unlocked, you can adjust playback speed, choose the video length, and save or share converted videos freely. The app supports selecting one or more GIFs from your gallery, applying speed and duration controls, and exporting videos ready for social apps that do not support GIF format.\n\nAll premium purchase restrictions are removed in this version, giving you full access to the conversion tools and video controls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12503.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12501.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12502.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12504.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.0",
+      "versionDate": "2026-12-15T08:35:33.313+00:00",
+      "versionDescription": "Version 3.0 includes premium features unlocked and general bug fixes and UI improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12505.ipa",
+      "size": 22421512,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-15T08:35:33.313+00:00",
+          "localizedDescription": "Version 3.0 includes premium features unlocked and general bug fixes and UI improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12505.ipa",
+          "size": 22421512,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Dehancer Film Emulation",
       "bundleIdentifier": "com.dehancer.film.ios-app",
       "developerName": "Dehancer L.L.C-FZ",
@@ -30782,38 +30812,6 @@
           "localizedDescription": "Version 1.0.4 includes the mod menu with unlimited coins, increased damage, no-death mode, enemy elimination, instant win, and ad skipping. Core gameplay and progression systems remain unchanged.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06357.ipa",
           "size": 284950253,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Merge Sweets",
-      "bundleIdentifier": "com.spcomes.emerge",
-      "developerName": "Springcomes Co., Ltd.",
-      "subtitle": "Unlimited gems, coins, energy & max level unlocked",
-      "localizedDescription": "Merge Sweets is a cozy merge puzzle game where you help Jenny restore her grandmother's old bakery by merging desserts, completing orders, and rebuilding the bakery floor by floor. This enhanced build comes with unlimited resources and progression shortcuts so you can enjoy the story and creativity without grinding.\n\nAll premium currencies and limits have been removed. You get unlimited gems to spend freely on premium purchases, unlimited coins to buy and merge without resource restrictions, and unlimited energy so you can play continuously without waiting. Additionally, the highest level is unlocked, letting you skip progression and access all content right away.\n\nWhether you want to decorate every floor, unlock all recipes, or simply relax with endless merging, this version gives you the freedom to play at your own pace with no barriers.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06355.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06358.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06350.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06356.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06354.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06353.jpg"
-      ],
-      "category": "Games",
-      "version": "93.0",
-      "versionDate": "2026-12-14T09:02:28.803+00:00",
-      "versionDescription": "Enhanced version with unlimited gems, coins, energy, and max level unlocked for unrestricted gameplay.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06361.ipa",
-      "size": 277406431,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "93.0",
-          "date": "2026-12-14T09:02:28.803+00:00",
-          "localizedDescription": "Enhanced version with unlimited gems, coins, energy, and max level unlocked for unrestricted gameplay.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06361.ipa",
-          "size": 277406431,
           "minOSVersion": "15.0"
         }
       ]
