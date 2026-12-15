@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Royal Match",
+      "bundleIdentifier": "com.dreamgames.royalmatch",
+      "developerName": "Dream Games",
+      "subtitle": "Match-3 puzzle with unlimited coins, lives, boosters & VIP",
+      "localizedDescription": "Royal Match is a delightful match-3 puzzle adventure where you help King Robert restore his castle by solving colorful and challenging levels. This enhanced build unlocks powerful gameplay advantages so you can enjoy the game without limits.\n\nWith this tweaked version, you get unlimited coins, frozen stars, and free lives, letting you play as long as you want. The VIP frame, badge, and name style are unlocked, and your moves and boosters are maxed out. You can also spawn any color you need to clear levels with ease.\n\nExplore new rooms, royal chambers, and splendid gardens while collecting rewards and unlocking powerful boosters. Whether you're a casual player or a puzzle master, this version gives you the freedom to enjoy Royal Match to the fullest.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14820.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14823.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14826.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14821.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14824.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14825.jpg"
+      ],
+      "category": "Games",
+      "version": "40700",
+      "versionDate": "2026-12-15T18:09:22.156+00:00",
+      "versionDescription": "Enhanced build with unlimited coins, free lives, max boosters, and VIP features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14827.ipa",
+      "size": 209909394,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "40700",
+          "date": "2026-12-15T18:09:22.156+00:00",
+          "localizedDescription": "Enhanced build with unlimited coins, free lives, max boosters, and VIP features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14827.ipa",
+          "size": 209909394,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Travel Town - Merge Adventure",
       "bundleIdentifier": "io.randomco.travel",
       "developerName": "Moon Active",
@@ -30558,32 +30590,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09032.ipa",
           "size": 11884574,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Nuts Screw",
-      "bundleIdentifier": "ItsScrewedNuta",
-      "developerName": "Nuts Screw",
-      "subtitle": "Ad-free movies and series streaming with simple setup",
-      "localizedDescription": "Nuts Screw is a streaming app for watching movies and TV series. This build removes ads so you can browse and watch without interruptions.\n\nTo get started, open the app and tap Play, then go to Settings and tap the Sound button to enable playback. The interface stays simple and focused on getting you to your content quickly.\n\nEnjoy ad-free movie and series streaming with a straightforward setup flow designed for smooth viewing.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09029.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "2.0.0",
-      "versionDate": "2026-12-14T22:14:52.981+00:00",
-      "versionDescription": "Version 2.0.0 delivers an ad-free streaming experience for movies and series, with a quick setup using Play followed by the Sound button in Settings.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09030.ipa",
-      "size": 36759580,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.0.0",
-          "date": "2026-12-14T22:14:52.981+00:00",
-          "localizedDescription": "Version 2.0.0 delivers an ad-free streaming experience for movies and series, with a quick setup using Play followed by the Sound button in Settings.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09030.ipa",
-          "size": 36759580,
-          "minOSVersion": "10.0"
         }
       ]
     }
