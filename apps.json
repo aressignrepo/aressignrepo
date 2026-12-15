@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Hell Blood: Inferno Retro Shooter",
+      "bundleIdentifier": "org.nxnative.01005a9025330000",
+      "developerName": "NXNative",
+      "subtitle": "Retro arcade shooter with intense hellish action",
+      "localizedDescription": "Hell Blood: Inferno Retro Shooter is a fast-paced retro-style shooter that pits you against hordes of demonic enemies in a fiery underworld. This build is a Nintendo Switch game ported to iOS, designed to run on iPhone 16 and newer models with iOS 26 or later.\n\nDive into classic arcade action with pixel-art visuals, intense bullet-hell gameplay, and a relentless challenge. The game captures the spirit of old-school shooters while delivering smooth performance on modern hardware. No additional tweaks or modifications are included; this is the original game experience.\n\nNote: This game requires an iPhone 16 or later and iOS 26 or higher to run properly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09168.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T00:08:51.062+00:00",
+      "versionDescription": "Initial release of Hell Blood: Inferno Retro Shooter for iOS, ported from Nintendo Switch. Requires iPhone 16 or later and iOS 26 or higher.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09169.ipa",
+      "size": 1308593887,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T00:08:51.062+00:00",
+          "localizedDescription": "Initial release of Hell Blood: Inferno Retro Shooter for iOS, ported from Nintendo Switch. Requires iPhone 16 or later and iOS 26 or higher.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09169.ipa",
+          "size": 1308593887,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Soul Stealer: Devouring Blade",
       "bundleIdentifier": "net.gameduo.jt",
       "developerName": "Game Duo Co.,Ltd.",
@@ -31192,37 +31218,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02676.ipa",
           "size": 13729817,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "PDF Editor Pro",
-      "bundleIdentifier": "com.smmservice.pdfeditor",
-      "developerName": "SMM Service",
-      "subtitle": "Edit, sign, and annotate PDFs with all premium features unlocked.",
-      "localizedDescription": "PDF Editor Pro is a powerful tool for viewing, editing, annotating, and signing PDF documents on your iPhone or iPad. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without any restrictions.\n\nWith all features unlocked, you can scan paper documents into high-quality PDFs, annotate files with sticky notes and drawing tools, highlight text, fill out forms, and sign documents using your finger or Apple Pencil. The app also includes a built-in translator, Live Text selection, and an AI chat assistant for quick file insights.\n\nEnjoy a seamless PDF workflow with automatic crop tools, perspective transformation, and color adjustments for scanned documents. Whether you're managing business contracts or personal files, PDF Editor Pro provides everything you need in one ad-free, fully unlocked package.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02589.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02590.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02592.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02588.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02591.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.6.0",
-      "versionDate": "2026-12-14T07:57:55.198+00:00",
-      "versionDescription": "All premium features unlocked. Includes PDF translation, Live Text selection, AI chat, new handwriting fonts, and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02599.ipa",
-      "size": 100146240,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "3.6.0",
-          "date": "2026-12-14T07:57:55.198+00:00",
-          "localizedDescription": "All premium features unlocked. Includes PDF translation, Live Text selection, AI chat, new handwriting fonts, and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02599.ipa",
-          "size": 100146240,
-          "minOSVersion": "17.0"
         }
       ]
     }
