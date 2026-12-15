@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Kebab Bar Tycoon",
+      "bundleIdentifier": "org.nxnative.010026101dab4000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game port for iPhone 16 and newer",
+      "localizedDescription": "Kebab Bar Tycoon is a restaurant management game where you run your own kebab shop, serve customers, and grow your business. This build is a Nintendo Switch game port packaged as an IPA for iPhone 16 and newer devices.\n\nIt requires iOS 26 or later to run. No additional tweaks or modifications are included; this is the original game experience adapted for sideloading on supported iPhones.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09264.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T01:49:39.163+00:00",
+      "versionDescription": "Initial release of Kebab Bar Tycoon version 1.0.0 for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09265.ipa",
+      "size": 376266952,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T01:49:39.163+00:00",
+          "localizedDescription": "Initial release of Kebab Bar Tycoon version 1.0.0 for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09265.ipa",
+          "size": 376266952,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Sherlock Holmes: The Hunt for Moriarty",
       "bundleIdentifier": "org.nxnative.01004fd01b50c000",
       "developerName": "NXNative",
@@ -30957,38 +30983,6 @@
           "localizedDescription": "Premium features unlocked in this build. Includes small adjustments and maintenance in the Sleep Aid content along with performance improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02440.ipa",
           "size": 593656684,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "LED Banner Pro: Marquee maker",
-      "bundleIdentifier": "com.clidoapps.ledbannerpro",
-      "developerName": "Nico Schroeder",
-      "subtitle": "Unlocked Pro features for LED banner creation and sharing",
-      "localizedDescription": "LED Banner Pro turns your iPhone or iPad into a bright, scrolling LED sign for communicating in loud places, classrooms, meetings, or anywhere you need to get a message across without speaking. This enhanced build unlocks the full Pro feature set, so you can access all premium tools without restrictions.\n\nWith the Pro features unlocked, you can save your LED banner animations as templates, MP4 videos, or animated GIFs, and share them via email. Customize your banners with a wide range of colors, fonts, and scrolling effects, and set up vibration, sound, or flash notifications after playback. The app is optimized for the latest iOS versions and delivers smooth performance on all compatible devices.\n\nSimply type your message, tap play, and hold up your screen to display a large, readable banner that can be seen from a distance. Whether you're ordering at a bar, flirting across a room, or making an announcement in a noisy environment, LED Banner Pro makes communication effortless and fun.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02980.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02982.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02984.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02979.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02981.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02983.jpg"
-      ],
-      "category": "Utilities",
-      "version": "5.3.1",
-      "versionDate": "2026-12-14T08:00:14.46+00:00",
-      "versionDescription": "Unlocked Pro features in this build. Performance and miscellaneous optimizations included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02985.ipa",
-      "size": 10291934,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "5.3.1",
-          "date": "2026-12-14T08:00:14.46+00:00",
-          "localizedDescription": "Unlocked Pro features in this build. Performance and miscellaneous optimizations included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02985.ipa",
-          "size": 10291934,
           "minOSVersion": "17.0"
         }
       ]
