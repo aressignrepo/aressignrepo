@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Stampify: Stamp Photo Collage",
+      "bundleIdentifier": "com.stampverse.app",
+      "developerName": "Berkay Gemici",
+      "subtitle": "Turn photos into vintage stamp collages with all features unlocked",
+      "localizedDescription": "Stampify transforms your favorite moments into aesthetic stamp collages, turning everyday photos into charming, vintage-inspired keepsakes. This enhanced build comes with all premium features unlocked, so you can explore every frame, layout, and creative tool without restrictions.\n\nCreate beautiful digital scrapbooks and memory journals with detailed stamp frames that instantly give your pictures a retro, artistic feel. Arrange your stamps on custom grids and scrapbook pages with complete creative control, then organize your favorites into curated memory boards and albums. Whether you are building a daily visual diary or designing shareable retro layouts, Stampify offers an elegant and easy-to-use experience with every feature available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14068.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14070.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14069.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14071.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T15:53:06.428+00:00",
+      "versionDescription": "Initial release of Stampify with all premium features unlocked, including vintage stamp frames, custom collage layouts, and memory boards.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14072.ipa",
+      "size": 18871946,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T15:53:06.428+00:00",
+          "localizedDescription": "Initial release of Stampify with all premium features unlocked, including vintage stamp frames, custom collage layouts, and memory boards.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14072.ipa",
+          "size": 18871946,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Viral Video Templates Maker",
       "bundleIdentifier": "com.AlonNasi.Reel-Templates-Video-Maker",
       "developerName": "Alon Nasi",
@@ -30382,38 +30412,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08394.ipa",
           "size": 45449054,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Upflix - Streaming Tracker",
-      "bundleIdentifier": "com.douglas.upflix",
-      "developerName": "Douglas Alves",
-      "subtitle": "Ad-free streaming tracker for new movies and series",
-      "localizedDescription": "Upflix is a streaming companion that alerts you as soon as new movies and series arrive on your favorite platforms. This enhanced build removes all advertisements, so you can browse release calendars and discover what premiered today without interruptions.\n\nSimply tap the purchase option and cancel to dismiss any prompt and enjoy the app completely ad-free. Upflix helps you stop endless scrolling by showing what is new on Netflix, Disney+, Prime Video, Max, Hulu, and more, with smart review summaries and clear availability information. Please note that Upflix is an informational guide and does not stream or host movies.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08383.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08385.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08384.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08386.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08381.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08382.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "3.16.4",
-      "versionDate": "2026-12-14T19:04:14.371+00:00",
-      "versionDescription": "Version 3.16.4 includes an ad-free build with bug fixes, refreshed interface screens, and improved compatibility with the latest iPhone models.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08387.ipa",
-      "size": 62607165,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.16.4",
-          "date": "2026-12-14T19:04:14.371+00:00",
-          "localizedDescription": "Version 3.16.4 includes an ad-free build with bug fixes, refreshed interface screens, and improved compatibility with the latest iPhone models.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08387.ipa",
-          "size": 62607165,
-          "minOSVersion": "15.0"
         }
       ]
     }
