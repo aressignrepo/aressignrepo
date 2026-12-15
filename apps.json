@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "QIMA Value - Trading Signals",
+      "bundleIdentifier": "com.qima.finance",
+      "developerName": "QIMA Techhub Limited",
+      "subtitle": "Premium trading signals for stocks, gold & indices",
+      "localizedDescription": "QIMA Value is a comprehensive investment tool covering US stocks, gold, and global indices. This enhanced build activates premium features, giving you full access to real-time tracking, buy and sell signals, and instant alerts so you can seize market opportunities as they happen.\n\nWith premium unlocked, you get professional investment strategies, advisory services, and daily market insights. The app helps you make more professional and systematic decisions by explaining not just what to buy, but why, building a more disciplined trading logic instead of relying on emotional choices.\n\nMonitor live signals based on multi-dimensional strategic models, receive immediate notifications when opportunities appear, and follow key markets like the S&P 500 and Nasdaq with continuous updates.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11478.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11481.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11479.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11480.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11482.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11483.jpg"
+      ],
+      "category": "Finance",
+      "version": "1.6.70",
+      "versionDate": "2026-12-15T05:10:55.854+00:00",
+      "versionDescription": "Premium features activated in version 1.6.70. Enjoy full access to real-time signals, strategies, and market insights.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11490.ipa",
+      "size": 56699330,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.6.70",
+          "date": "2026-12-15T05:10:55.854+00:00",
+          "localizedDescription": "Premium features activated in version 1.6.70. Enjoy full access to real-time signals, strategies, and market insights.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11490.ipa",
+          "size": 56699330,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Crypto Signals & Trade Signals",
       "bundleIdentifier": "com.temtek.csapp",
       "developerName": "CSTechnology LLC",
@@ -30756,38 +30788,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05377.ipa",
           "size": 19509257,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Instagram Rocket",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "Instagram, Inc.",
-      "subtitle": "Instagram with media saving, HD previews & no ads",
-      "localizedDescription": "Instagram is the social app for sharing photos, videos, and Stories with friends and discovering content from creators you love. This enhanced build integrates the Rocket tweak, adding powerful media-saving and privacy tools directly into the app.\n\nWith Rocket, you can save any photo or video from feed, Stories, or direct messages straight to your Camera Roll. Long-press any image or video to preview it in high resolution before saving. The tweak also hides sponsored and promotional posts, lets you view direct messages without triggering read receipts, and shows a confirmation alert when you double-tap to like a post. You can browse Stories without marking them as seen and download photos and videos from Stories with ease.\n\nAll original Instagram features remain intact, including Reels, Stories, Notes, group chats, and personalized content discovery. This build simply adds convenience and privacy-focused enhancements for a smoother, more control-filled experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05165.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05166.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05170.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05169.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05167.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05168.jpg"
-      ],
-      "category": "Social",
-      "version": "440.0.0",
-      "versionDate": "2026-12-14T08:32:59.766+00:00",
-      "versionDescription": "Updated to Instagram version 440.0.0 with the Rocket tweak integrated, bringing media saving, HD previews, ad hiding, and privacy enhancements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05172.ipa",
-      "size": 319559510,
-      "minOSVersion": "16.3",
-      "versions": [
-        {
-          "version": "440.0.0",
-          "date": "2026-12-14T08:32:59.766+00:00",
-          "localizedDescription": "Updated to Instagram version 440.0.0 with the Rocket tweak integrated, bringing media saving, HD previews, ad hiding, and privacy enhancements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05172.ipa",
-          "size": 319559510,
-          "minOSVersion": "16.3"
         }
       ]
     }
