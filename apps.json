@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VideoLUT",
+      "bundleIdentifier": "com.xcstudio.LUT-Master",
+      "developerName": "Enrique Garcia",
+      "subtitle": "Premium unlocked: 6000+ LUTs, custom filters, import/export",
+      "localizedDescription": "VideoLUT is a professional color grading app for videos and photos, offering thousands of ready-made LUTs and powerful editing tools. This enhanced build unlocks all premium features, giving you full access to the complete LUT library, custom filter creation, and advanced import/export options without any restrictions.\n\nWith premium activated, you can import and export LUT files in over 20 formats, including .cube, .3dl, .look, and Lightroom presets, and use them directly while recording or editing. The app is fully compatible with professional editing software like DaVinci Resolve and LumaFusion, making it easy to integrate your custom looks into any workflow.\n\nCreate your own LUTs, apply film emulations such as Kodak Portra, Fuji Velvia, and Ilford HP5, and enjoy seamless color grading on the go. Simply tap Restore Purchases to activate all premium features instantly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11550.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11554.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11552.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11555.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11553.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11551.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.55",
+      "versionDate": "2026-12-15T05:14:00.785+00:00",
+      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all LUTs and tools. Improved stability when saving videos.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11556.ipa",
+      "size": 184667680,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "4.55",
+          "date": "2026-12-15T05:14:00.785+00:00",
+          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all LUTs and tools. Improved stability when saving videos.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11556.ipa",
+          "size": 184667680,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Peachy - AI Face & Body Editor",
       "bundleIdentifier": "com.camerasideas.Peachy",
       "developerName": "Cameras Ideas",
@@ -30770,38 +30802,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05234.ipa",
           "size": 439834189,
           "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "Nicegram: Dual Telegram x AI",
-      "bundleIdentifier": "app.nicegram",
-      "developerName": "Appvillis",
-      "subtitle": "Modded Telegram with instant translation & unlocked perks",
-      "localizedDescription": "Nicegram is an independent Telegram client that lets you run multiple accounts in one messenger, chat with an AI assistant, and translate conversations on the fly. This enhanced build goes further with unlocked premium features and instant in-chat translation enabled out of the box, so you can read and reply in any language without extra steps.\n\nThe modified version also includes a set of practical extras: a screenshot bypass so your chats stay private, an auto-scroll helper, background process support, and a black screen fix for smoother performance. A dedicated settings panel puts these tweaks within easy reach. To activate the added features, open Settings, tap Nicegram Wallet, create your profile, and tap Continue.\n\nEverything you expect from Nicegram is still here, including multi-account switching, AI-powered summaries and reply drafting, and a built-in translator for incoming and outgoing messages. This build simply removes the friction and adds useful tools on top.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05357.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05354.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05355.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05356.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05353.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05352.jpg"
-      ],
-      "category": "Social",
-      "version": "2.2.4",
-      "versionDate": "2026-12-14T08:33:40.52+00:00",
-      "versionDescription": "Version 2.2.4 includes unlocked features, instant translation, screenshot bypass, auto-scroll, background process support, and a black screen fix. Activate the extras via Settings, Nicegram Wallet, create a profile, and tap Continue.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05362.ipa",
-      "size": 171630382,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.2.4",
-          "date": "2026-12-14T08:33:40.52+00:00",
-          "localizedDescription": "Version 2.2.4 includes unlocked features, instant translation, screenshot bypass, auto-scroll, background process support, and a black screen fix. Activate the extras via Settings, Nicegram Wallet, create a profile, and tap Continue.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05362.ipa",
-          "size": 171630382,
-          "minOSVersion": "10.0"
         }
       ]
     }
