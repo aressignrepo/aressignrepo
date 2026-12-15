@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "AI Dreamer - AI Art Creator",
+      "bundleIdentifier": "gs.dreamer",
+      "developerName": "AI Dreamer",
+      "subtitle": "AI art generator with all premium features unlocked",
+      "localizedDescription": "AI Dreamer is an AI-powered image generation app that turns your ideas into unique artwork. This enhanced build unlocks all premium features, giving you full access to the complete AI art creation toolkit without any in-app purchases.\n\nAll paid features are unlocked and ready to use from the moment you launch the app. Generate AI images from text prompts, explore creative styles, and enjoy the full feature set with no restrictions. The build also includes stability fixes to keep the experience smooth and reliable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13812.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "6.1",
+      "versionDate": "2026-12-15T14:34:08.147+00:00",
+      "versionDescription": "Version 6.1 includes all premium features unlocked and stability improvements for a smoother AI art creation experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13813.ipa",
+      "size": 51310856,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6.1",
+          "date": "2026-12-15T14:34:08.147+00:00",
+          "localizedDescription": "Version 6.1 includes all premium features unlocked and stability improvements for a smoother AI art creation experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13813.ipa",
+          "size": 51310856,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "OC2 AI",
       "bundleIdentifier": "com.oc2ai.headshot.ios",
       "developerName": "OC2 AI",
@@ -30487,38 +30513,6 @@
           "localizedDescription": "Version 1.0.39 includes the mod menu with never-die, damage multiplier, coin multiplier, and coin freeze options. Also adds Stage 8 and Bounty Auto Mode.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08006.ipa",
           "size": 184478099,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Arrows & Cats: Rescue Puzzle",
-      "bundleIdentifier": "com.Nanali.ArrowsAndCats",
-      "developerName": "Nanali Inc.",
-      "subtitle": "Relaxing arrow puzzles with debug menu and no ads",
-      "localizedDescription": "Arrows & Cats: Rescue Puzzle is a cozy puzzle game where you untangle arrows to free trapped kittens and grow your own cat village. This enhanced build adds a debug menu that gives you access to debugging and cheat tools, and it removes all advertisements so you can play without interruption.\n\nSolve satisfying arrow puzzles at your own pace with no timers or pressure. Rescue cats of every personality, collect them, name them, and watch your sleepy little town fill up with purring feline friends. The debug menu lets you explore and adjust the game freely, while the ad-free experience keeps every session smooth and uninterrupted.\n\nWhether you are here for the relaxing puzzles or to build the ultimate cat sanctuary, this version gives you extra tools and a cleaner, distraction-free way to enjoy the game.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08019.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08017.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08016.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08020.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08018.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08015.jpg"
-      ],
-      "category": "Games",
-      "version": "1.7.2",
-      "versionDate": "2026-12-14T09:33:41.69+00:00",
-      "versionDescription": "Version 1.7.2 includes the debug menu for debugging and cheat tools, and removes all advertisements for uninterrupted play.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08021.ipa",
-      "size": 173660932,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.7.2",
-          "date": "2026-12-14T09:33:41.69+00:00",
-          "localizedDescription": "Version 1.7.2 includes the debug menu for debugging and cheat tools, and removes all advertisements for uninterrupted play.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08021.ipa",
-          "size": 173660932,
           "minOSVersion": "15.0"
         }
       ]
