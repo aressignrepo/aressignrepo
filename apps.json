@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PhotoApp - AI Photo Enhancer",
+      "bundleIdentifier": "com.scaleup.photofx",
+      "developerName": "SCALEUP YAZILIM HIZMETLERI",
+      "subtitle": "AI photo enhancer with all premium features unlocked",
+      "localizedDescription": "PhotoApp uses advanced AI to turn old, blurry, or low-quality photos into sharp, high-resolution images with just one tap. This enhanced build unlocks all premium features, so you can restore, unblur, and upscale your photos without any restrictions or paywalls.\n\nWith every premium tool unlocked, you can enhance photo quality and clarity, fix blurry portraits, selfies, and group shots, and bring old or damaged photos back to life in HD. The AI-powered enhancer sharpens details, reduces blur, and improves resolution automatically, making it easy to get professional-looking results from any picture.\n\nWhether you want to improve recently taken photos or restore cherished memories, PhotoApp gives you instant access to the full suite of AI enhancement features with no limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12822.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12820.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12821.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12823.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12825.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12824.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.9.1",
+      "versionDate": "2026-12-15T09:54:42.131+00:00",
+      "versionDescription": "Version 2.9.1 includes all premium features unlocked, along with general bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12826.ipa",
+      "size": 248019053,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.9.1",
+          "date": "2026-12-15T09:54:42.131+00:00",
+          "localizedDescription": "Version 2.9.1 includes all premium features unlocked, along with general bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12826.ipa",
+          "size": 248019053,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Blend: Combine Photo Layers",
       "bundleIdentifier": "com.totoventures.blend",
       "developerName": "Owen Schick",
@@ -30756,38 +30788,6 @@
           "localizedDescription": "Version 2.12.0 includes unlimited coins and boosters, auto-win level completion, ad removal and skipping, and unlocked in-app purchases.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06767.ipa",
           "size": 229607912,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Last Stand: Zombie Defense",
-      "bundleIdentifier": "com.lastwar.survival.zombie.battle",
-      "developerName": "ABI GLOBAL LTD.",
-      "subtitle": "Unlimited coins, max attack & fire rate in this modded zombie shooter",
-      "localizedDescription": "Last Stand: Zombie Defense drops you into a post-apocalyptic world overrun by the undead, where you must survive relentless waves of zombies and protect what remains of humanity. This enhanced build comes with powerful modifications that give you a major advantage: unlimited coins, maximum attack power, and maximum fire rate, so you can blast through hordes with ease.\n\nWith unlimited coins, you can upgrade your weapons and equipment without worrying about resources. The max attack power ensures every shot hits harder, while the max fire rate lets you unleash a continuous stream of bullets. These tweaks make survival easier and more satisfying as you explore hazardous locations and take down fierce zombie bosses.\n\nEnjoy the original thrilling gameplay with simple controls, diverse weapons, and challenging missions, now supercharged with these mods. Fight smarter, survive longer, and become the ultimate zombie slayer.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06788.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06793.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06791.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06792.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06789.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06790.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.17",
-      "versionDate": "2026-12-14T09:09:24.841+00:00",
-      "versionDescription": "Initial release of the modded version with unlimited coins, max attack power, and max fire rate.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06795.ipa",
-      "size": 166066312,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.17",
-          "date": "2026-12-14T09:09:24.841+00:00",
-          "localizedDescription": "Initial release of the modded version with unlimited coins, max attack power, and max fire rate.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06795.ipa",
-          "size": 166066312,
           "minOSVersion": "15.0"
         }
       ]
