@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Zebra: Carousel & Story Maker",
+      "bundleIdentifier": "biser.zebra",
+      "developerName": "Biser",
+      "subtitle": "Photo editor with filters and unlocked premium features",
+      "localizedDescription": "Zebra is a creative photo editing app designed for making carousel posts, stories, and standout social media visuals. This enhanced build unlocks the premium features, giving you full access to the complete editing toolkit without restrictions.\n\nEdit your photos with a wide collection of filters and creative tools to quickly transform images for carousels, stories, and posts. All premium options are open, so you can explore every filter and feature freely and export polished results ready to share.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12147.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "3.70",
+      "versionDate": "2026-12-15T07:12:34.171+00:00",
+      "versionDescription": "Version 3.70 with premium features unlocked and full access to the photo editing filters and carousel/story creation tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12148.ipa",
+      "size": 62666454,
+      "minOSVersion": "18.6",
+      "versions": [
+        {
+          "version": "3.70",
+          "date": "2026-12-15T07:12:34.171+00:00",
+          "localizedDescription": "Version 3.70 with premium features unlocked and full access to the photo editing filters and carousel/story creation tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12148.ipa",
+          "size": 62666454,
+          "minOSVersion": "18.6"
+        }
+      ]
+    },
+    {
       "name": "3D Model Viewer - AR & Print",
       "bundleIdentifier": "com.jarustudios.ModelViewer",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30786,38 +30812,6 @@
           "localizedDescription": "Version 0.779.2 includes the mod menu with damage multiplier, never-die mode, and drop multiplier for enhanced roguelike runs.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05921.ipa",
           "size": 590449551,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Nova Colony: Frontier",
-      "bundleIdentifier": "com.novacolony.game",
-      "developerName": "Cacti Pacti",
-      "subtitle": "Cozy sci-fi colony builder with unlimited resources & VIP",
-      "localizedDescription": "Nova Colony: Frontier is a cozy sci-fi colony builder where your escape pod crash-lands on a beautiful alien world. Gather wood, raise a shelter, welcome fellow survivors, and grow a humble camp into a gleaming Titanium super-colony. This enhanced build gives you a massive head start with added resources, premium currency, and research points, plus VIP membership activated.\n\nJump straight into building and expanding without grinding for materials. The mod includes instant resource boosts to fuel your construction, premium currency to spend freely on upgrades and cosmetic items, and research points to unlock technologies without delay. VIP membership is also enabled, granting you exclusive perks and features.\n\nWith over 150 buildings, 90 technologies, and seven tiers of colony architecture, you can shape your colony exactly as you envision. Recruit survivors with unique traits, assign them to jobs, and watch your settlement thrive. Whether you're designing a sprawling utopia or a efficient machine, this version lets you focus on the fun of creation.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05995.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05994.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05992.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05996.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05993.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05997.jpg"
-      ],
-      "category": "Games",
-      "version": "2.0.0",
-      "versionDate": "2026-12-14T08:56:53.878+00:00",
-      "versionDescription": "Version 2.0.0 includes the enhanced mod with added resources, premium currency, research points, and VIP membership activated. Enjoy the rebuilt 3D world and smoother interface with all the benefits unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06004.ipa",
-      "size": 311844681,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.0.0",
-          "date": "2026-12-14T08:56:53.878+00:00",
-          "localizedDescription": "Version 2.0.0 includes the enhanced mod with added resources, premium currency, research points, and VIP membership activated. Enjoy the rebuilt 3D world and smoother interface with all the benefits unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06004.ipa",
-          "size": 311844681,
           "minOSVersion": "15.0"
         }
       ]
