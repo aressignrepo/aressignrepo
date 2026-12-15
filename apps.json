@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Kitaba - Arabic Fonts & Design",
+      "bundleIdentifier": "com.merait.quicktxt",
+      "developerName": "3rabapp LTD",
+      "subtitle": "Premium unlocked Arabic photo text & design app with AI tools",
+      "localizedDescription": "Kitaba is an Arabic-first design app that lets you write on photos with over 1,000 Arabic, English, and Persian fonts, create greeting cards, wedding invitations, and social posts in minutes. This enhanced build unlocks all premium features, so you can access every font, texture, AI tool, and design asset without restrictions.\n\nThe premium activation removes paywalls and unlocks the full creative suite, including AI-powered writing on images, greeting message generation, and advanced editing tools. You can stretch Arabic letters with Maad, apply gold and artistic textures, use photo filters, batch edit with AI Studio, and expand your canvas freely.\n\nEnjoy an ad-free experience with all pro features enabled, letting you design and share beautiful Arabic typography and calligraphy without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09816.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09821.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09817.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09820.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09819.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09818.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "12.13",
+      "versionDate": "2026-12-15T03:38:17.408+00:00",
+      "versionDescription": "Premium features activated. Unlocked AI writing tools, all fonts, textures, and pro editing capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09823.ipa",
+      "size": 92416959,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "12.13",
+          "date": "2026-12-15T03:38:17.408+00:00",
+          "localizedDescription": "Premium features activated. Unlocked AI writing tools, all fonts, textures, and pro editing capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09823.ipa",
+          "size": 92416959,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Live Photo Converter - Intolive",
       "bundleIdentifier": "com.shipinshikuang.good",
       "developerName": "Juanjuan Guo",
@@ -30810,38 +30842,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03551.ipa",
           "size": 41598360,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Toolbox & Calculator - BoltBox",
-      "bundleIdentifier": "com.senolc.PowerTools",
-      "developerName": "Senol Cagir",
-      "subtitle": "60+ everyday tools in one app with all premium features unlocked",
-      "localizedDescription": "BoltBox combines a wide range of essential tools for daily and professional use in one fast, simple app. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nCalculate, convert, scan, record, and focus without hunting for a separate app for every small job. The unlocked version includes QR code scanning and generation, document scanning, OCR text extraction, photo background removal, image resizing, watermarking, and grid splitting.\n\nYou also get all calculators and converters for tips, discounts, percentages, VAT, loans, BMI, age, currency, length, weight, volume, temperature, data, and power. Text and developer tools such as word counter, case converter, text cleaner, sorter, comparator, JSON formatter, regex tester, Base64, URL encoder, hash generator, and Lorem Ipsum are fully available. Sound and measurement tools including voice recording are included.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03557.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03559.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03555.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03553.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03552.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03558.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.0.9",
-      "versionDate": "2026-12-14T08:05:26.862+00:00",
-      "versionDescription": "Unlocked all premium features for full access to every tool in BoltBox.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03564.ipa",
-      "size": 21865399,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.0.9",
-          "date": "2026-12-14T08:05:26.862+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to every tool in BoltBox.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03564.ipa",
-          "size": 21865399,
-          "minOSVersion": "17.0"
         }
       ]
     }
