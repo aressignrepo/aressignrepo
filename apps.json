@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Sugardew Island",
+      "bundleIdentifier": "org.nxnative.0100d9501fe7a000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch farming sim ported to iPhone 16 and newer",
+      "localizedDescription": "Sugardew Island is a cozy farming simulation game originally released for Nintendo Switch, now ported to iOS. This build lets you run the full game on iPhone 16 and newer devices, bringing the complete island farming experience to your phone.\n\nGrow crops, raise animals, and build your dream farm on a charming island. The port requires iOS 26.0 or later and is optimized for iPhone 16 and above, delivering the same relaxing gameplay and visual style as the console version.\n\nThis is a direct port of the Nintendo Switch title, with no additional modifications or injected tweaks. Enjoy the authentic Sugardew Island experience on supported iOS devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09252.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T01:31:11.052+00:00",
+      "versionDescription": "Initial iOS port of Sugardew Island version 1.0.0, compatible with iPhone 16 and newer running iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09253.ipa",
+      "size": 1072021069,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T01:31:11.052+00:00",
+          "localizedDescription": "Initial iOS port of Sugardew Island version 1.0.0, compatible with iPhone 16 and newer running iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09253.ipa",
+          "size": 1072021069,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Forrader Hero",
       "bundleIdentifier": "org.nxnative.01007c801d5b8000",
       "developerName": "NXNative",
@@ -30994,38 +31020,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02854.ipa",
           "size": 91394923,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Preschool Games: Island Kids",
-      "bundleIdentifier": "com.foxieplay.drag.puzzle.kids.learning",
-      "developerName": "Craox Technologies LLP.",
-      "subtitle": "Unlocked educational island adventure for toddlers and preschoolers",
-      "localizedDescription": "Kids Learning: Island World is an exciting educational adventure designed for toddlers, preschoolers, and kindergarten children. This enhanced build unlocks all premium features, giving your child full access to every learning activity on the colorful island without restrictions.\n\nYour child can explore a vibrant learning island filled with fun games that teach essential early learning skills through play. Learn the alphabet from A to Z by dragging letters, matching words, and identifying objects. Develop counting and early math skills through interactive number activities, object matching, and counting practice. All content is fully unlocked for a complete learning experience.\n\nWith all features open, children can enjoy letter recognition, vocabulary building, word association, fun picture puzzles, number recognition, and counting practice featuring animals, fruits, vehicles, and more. No in-app purchases or locked levels—just pure educational fun.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02827.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02830.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02832.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02829.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02828.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02831.jpg"
-      ],
-      "category": "Education",
-      "version": "1.4",
-      "versionDate": "2026-12-14T07:59:44.341+00:00",
-      "versionDescription": "All premium features unlocked in this version. Enjoy the complete educational island adventure with no restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02833.ipa",
-      "size": 62573428,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.4",
-          "date": "2026-12-14T07:59:44.341+00:00",
-          "localizedDescription": "All premium features unlocked in this version. Enjoy the complete educational island adventure with no restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02833.ipa",
-          "size": 62573428,
-          "minOSVersion": "15.0"
         }
       ]
     }
