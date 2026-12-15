@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "TapeKit - Lab of Top Widgets & GIF",
+      "bundleIdentifier": "com.widget-kid",
+      "developerName": "Pavel Serdziukou",
+      "subtitle": "Premium unlocked widget maker with GIF, video, photo & clock widgets",
+      "localizedDescription": "TapeKit lets you customize your iPhone or iPad home screen with creative widgets like GIFs, videos, photos, clocks, and calendars. This enhanced build unlocks all premium features, so you can access every widget style and customization option without restrictions.\n\nWith premium activated, you can bring your favorite animations to life using GIPHY's massive library, add dynamic video clips, showcase your best photos, and choose from timeless or modern clock designs. Personalize calendars with themes like anime, gaming, or minimalistic styles to match your mood and personality.\n\nSimply tap Restore Purchases to activate the premium features and start transforming your device into a unique creative canvas.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11578.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11579.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11581.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11583.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11582.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11580.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.6.0",
+      "versionDate": "2026-12-15T05:15:05.291+00:00",
+      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all widget styles and customization options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11584.ipa",
+      "size": 138744642,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "3.6.0",
+          "date": "2026-12-15T05:15:05.291+00:00",
+          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all widget styles and customization options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11584.ipa",
+          "size": 138744642,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "CarTV - M3U IPTV Player & Cast",
       "bundleIdentifier": "com.lyntra.player",
       "developerName": "Lyntra",
@@ -30770,38 +30802,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05247.ipa",
           "size": 399948346,
           "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "TikTok Plus",
-      "bundleIdentifier": "com.zhiliaoapp.musically",
-      "developerName": "TikTok Ltd.",
-      "subtitle": "TikTok with downloads, fake badges, region change & more",
-      "localizedDescription": "TikTok is the global platform for short videos, LIVE streaming, and shopping, where over a billion people discover creators, trends, and communities. This enhanced build adds a set of popular mods on top of the standard TikTok experience, giving you extra tools and customization options that are not available in the official app.\n\nInside this version you can download videos in high quality, save profile pictures directly to your device, and change your region or country to explore content from different areas. The mod also includes fun cosmetic extras such as a fake verification badge, fake follower count, and fake like count, plus a like/follow confirmation option. Comment and bio character limits are increased to 240 characters each, so you can express yourself with more room. There are even more features included that you can discover on your own as you explore the app.\n\nAll the core TikTok features remain intact, including the For You feed, video creation and editing tools, sounds and effects, LIVE streaming, and shopping. This tweaked edition is designed for users who want additional flexibility and playful customization while enjoying the same short-video experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05308.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05307.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05309.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05311.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05312.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05310.jpg"
-      ],
-      "category": "Social",
-      "version": "43.0.0",
-      "versionDate": "2026-12-14T08:33:53.995+00:00",
-      "versionDescription": "Updated to version 43.0.0 with the full set of mods including high-quality video downloads, fake verification badge, fake follower and like counts, region change, profile picture saving, and extended comment and bio limits.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05313.ipa",
-      "size": 404838532,
-      "minOSVersion": "12.0",
-      "versions": [
-        {
-          "version": "43.0.0",
-          "date": "2026-12-14T08:33:53.995+00:00",
-          "localizedDescription": "Updated to version 43.0.0 with the full set of mods including high-quality video downloads, fake verification badge, fake follower and like counts, region change, profile picture saving, and extended comment and bio limits.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05313.ipa",
-          "size": 404838532,
-          "minOSVersion": "12.0"
         }
       ]
     }
