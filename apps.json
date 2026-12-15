@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Exam Countdown - School & Uni",
+      "bundleIdentifier": "com.root38.ExamOrganiser2014",
+      "developerName": "ROOT38 LIMITED",
+      "subtitle": "Exam planner with countdown widgets, unlocked premium features",
+      "localizedDescription": "Exam Countdown is the beautifully simple countdown, planner, and widget app for every exam that matters. Used by students, teachers, and schools in over 100 countries, it helps you track matric prelims, trials, GCSE and A Level papers, IB, university finals, coursework deadlines, and every test in between.\n\nThis enhanced build unlocks all premium features, giving you full access to the complete exam planning toolkit. See your whole semester on a color-coded calendar grid, add live countdown widgets to your Home Screen and Lock Screen, and follow your next exam with Live Activities in the Dynamic Island. The app also includes stability fixes to ensure a smooth experience.\n\nWith all features unlocked, you can create unlimited exam entries, customize your countdowns, and stay on top of every deadline without restrictions. Whether you are preparing for school, university, or professional certifications, Exam Countdown keeps you organized and motivated.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14114.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14118.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14116.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14117.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14115.jpg"
+      ],
+      "category": "Education",
+      "version": "5.2",
+      "versionDate": "2026-12-15T16:06:10.691+00:00",
+      "versionDescription": "Version 5.2 includes all premium features unlocked, along with stability improvements and crash fixes for a reliable exam planning experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14119.ipa",
+      "size": 50814139,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "5.2",
+          "date": "2026-12-15T16:06:10.691+00:00",
+          "localizedDescription": "Version 5.2 includes all premium features unlocked, along with stability improvements and crash fixes for a reliable exam planning experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14119.ipa",
+          "size": 50814139,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Sky Editor - SkyPic",
       "bundleIdentifier": "sky.photo.editor.filters.skypic",
       "developerName": "YAWAI LLC",
@@ -30375,32 +30406,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08446.ipa",
           "size": 62656111,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Dragon W: Forbidden Magic",
-      "bundleIdentifier": "com.mo.krlqs",
-      "developerName": "KamoHacks",
-      "subtitle": "Enhanced RPG with no skill cooldowns, speed & jump boosts",
-      "localizedDescription": "Dragon W: Forbidden Magic is an action RPG where you battle using powerful skills and magic. This enhanced build adds several gameplay modifications to give you an edge in combat and exploration. You can now use skills without waiting for cooldowns, move faster, jump higher, and zoom out for a wider view of the battlefield.\n\nThe included tweaks remove skill cooldowns entirely, letting you chain abilities without delay. A move speed multiplier boosts your character's movement, while a jump height multiplier lets you reach higher areas. The zoom out feature expands your field of view, making it easier to spot enemies and navigate the environment. These changes are designed to make the game more fluid and enjoyable.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08438.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.1",
-      "versionDate": "2026-12-14T19:22:14.808+00:00",
-      "versionDescription": "Initial release with no skill cooldown, move speed multiplier, jump height multiplier, and zoom out mods.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08439.ipa",
-      "size": 792176976,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "date": "2026-12-14T19:22:14.808+00:00",
-          "localizedDescription": "Initial release with no skill cooldown, move speed multiplier, jump height multiplier, and zoom out mods.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08439.ipa",
-          "size": 792176976,
-          "minOSVersion": "10.0"
         }
       ]
     }
