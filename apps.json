@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VN: Photo & Video Editor",
+      "bundleIdentifier": "com.frontrow.vlog",
+      "developerName": "Ubiquiti Labs, LLC",
+      "subtitle": "Pro video & photo editor with all premium features unlocked",
+      "localizedDescription": "VN is a professional video and photo editing app that lets you create high-quality content with an intuitive multi-track timeline, beat-synced templates, and powerful creative tools. This enhanced build unlocks all premium features, giving you full access to every tool and effect without any restrictions or watermarks.\n\nWith all features unlocked, you can enjoy advanced editing capabilities such as auto captions with filler word removal, text-to-speech voiceovers, one-tap background removal for videos and photos, and smooth slow motion via frame interpolation. The multi-track timeline supports precise trimming, merging, and layering, while beat-synced templates help you create engaging edits quickly. Additional unlocked tools include a vast library of filters, effects, transitions, and text styles, plus support for high-resolution export and HDR content.\n\nWhether you're a beginner or a professional, VN provides a complete editing suite with no limits. This version removes all paywalls, allowing you to use every premium feature freely and export your projects without watermarks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11939.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11937.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11934.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11938.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11935.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11936.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.27.0",
+      "versionDate": "2026-12-15T06:14:54.705+00:00",
+      "versionDescription": "Unlocked all premium features and removed watermarks. Includes the latest editing tools and improvements from version 2.27.0.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11940.ipa",
+      "size": 499040575,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.27.0",
+          "date": "2026-12-15T06:14:54.705+00:00",
+          "localizedDescription": "Unlocked all premium features and removed watermarks. Includes the latest editing tools and improvements from version 2.27.0.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11940.ipa",
+          "size": 499040575,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Muse: Reels Video Editor",
       "bundleIdentifier": "com.bigrowth.templates",
       "developerName": "Bigrowth",
@@ -30789,38 +30821,6 @@
           "localizedDescription": "Updated to version 1.2.27 with mod menu support for damage, defense, and reward multipliers.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05901.ipa",
           "size": 225927591,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Basketball Master: Slam Hero",
-      "bundleIdentifier": "com.udogames.dunkmasters",
-      "developerName": "UDO GAMES",
-      "subtitle": "Unlimited money, gold & energy with no ads",
-      "localizedDescription": "Basketball Master: Slam Hero brings fast real-time 1v1 basketball duels to your phone. This enhanced build removes all advertisements and unlocks unlimited in-game currency, so you can focus on timing your shot and beating rivals instead of grinding or watching ads.\n\nThe mod includes unlimited money for upgrades and arena entry, unlimited gold (untested) for premium purchases, and unlimited energy so you can play match after match without waiting. Jump into quick multiplayer duels, enter bigger arenas with coin pots, and climb the leagues with no interruptions.\n\nWhether you are chaining fire balls, stealing the backboard bonus, or drawing up plays in Career Mode, this version gives you the resources to play your way from rookie to MVP.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05766.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05765.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05770.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05769.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05767.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05768.jpg"
-      ],
-      "category": "Games",
-      "version": "3.3.6",
-      "versionDate": "2026-12-14T08:53:07.919+00:00",
-      "versionDescription": "Version 3.3.6 includes the ad-free experience with unlimited money, gold, and energy unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05771.ipa",
-      "size": 497163520,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.3.6",
-          "date": "2026-12-14T08:53:07.919+00:00",
-          "localizedDescription": "Version 3.3.6 includes the ad-free experience with unlimited money, gold, and energy unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05771.ipa",
-          "size": 497163520,
           "minOSVersion": "15.0"
         }
       ]
