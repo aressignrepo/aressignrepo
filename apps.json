@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Age of Origins - KamoHacks",
+      "bundleIdentifier": "com.camelgames.aoz",
+      "developerName": "Hong Kong Ke Mo software Co., Limited",
+      "subtitle": "Tower defense with high damage heroes and towers",
+      "localizedDescription": "Age of Origins: Tower Defense is a zombie strategy game where you build armies, recruit heroes, and defend your city. This enhanced build adds powerful hacks to give you a major advantage in battle.\n\nWith this tweaked version, your heroes deal significantly increased damage in Campaign Mode, allowing you to clear stages with ease. In Tower Defense Mode, your towers also deal high damage, making it much easier to hold off zombie waves and protect your base.\n\nThese modifications are designed to help you progress faster and dominate the game without the usual grind.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14497.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14496.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14495.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14498.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14500.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14499.jpg"
+      ],
+      "category": "Games",
+      "version": "1.3.884",
+      "versionDate": "2026-12-15T17:31:53.006+00:00",
+      "versionDescription": "Added high damage hacks for heroes in Campaign Mode and towers in Tower Defense Mode.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14501.ipa",
+      "size": 1191511313,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.3.884",
+          "date": "2026-12-15T17:31:53.006+00:00",
+          "localizedDescription": "Added high damage hacks for heroes in Campaign Mode and towers in Tower Defense Mode.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14501.ipa",
+          "size": 1191511313,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Studio Arabic",
       "bundleIdentifier": "com.rommanapps.photoshotarabic",
       "developerName": "Romman Smart Applications LLC",
@@ -30458,32 +30490,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08848.ipa",
           "size": 45530717,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Yacine",
-      "bundleIdentifier": "com.retimo",
-      "developerName": "Yacine",
-      "subtitle": "Ad-free encrypted channels and live match results",
-      "localizedDescription": "Yacine is a streaming app for following encrypted TV channels and checking live match results. This enhanced build removes all advertisements so you can browse channels and scores without interruptions.\n\nEnjoy an ad-free experience throughout the app, with clean navigation for encrypted channel streams and up-to-date match results. The interface stays focused on content, letting you move quickly between channels and scores without pop-ups or banners.\n\nThis version is built for users who want reliable access to encrypted channels and match results in a streamlined, distraction-free environment.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08845.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.2.0",
-      "versionDate": "2026-12-14T21:20:33.092+00:00",
-      "versionDescription": "Version 1.2.0 delivers an ad-free experience for watching encrypted channels and checking match results.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08846.ipa",
-      "size": 36093114,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.2.0",
-          "date": "2026-12-14T21:20:33.092+00:00",
-          "localizedDescription": "Version 1.2.0 delivers an ad-free experience for watching encrypted channels and checking match results.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08846.ipa",
-          "size": 36093114,
-          "minOSVersion": "10.0"
         }
       ]
     }
