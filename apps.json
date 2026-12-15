@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Windy.com: Weather & Radar",
+      "bundleIdentifier": "com.windytv.ios",
+      "developerName": "Windyty, SE",
+      "subtitle": "Premium unlocked weather app with advanced forecast maps",
+      "localizedDescription": "Windy.com is a powerful weather visualization app that provides detailed forecasts, radar, satellite imagery, and more than 50 weather maps. This enhanced build unlocks all premium features, giving you full access to the most accurate weather models and advanced tools without any subscription.\n\nWith premium activated, you can explore high-resolution weather models, precipitation and lightning trackers, and trusted radar sources from NOAA, Met Office, and other global providers. The app includes unique layers like avalanche danger, floating seaweed, and fog coverage, ensuring you have the most comprehensive weather data available.\n\nStay ahead of the weather with live updates, customizable map layers, and detailed forecasts for any location. Whether you're planning a trip or monitoring local conditions, Windy.com delivers professional-grade weather intelligence right to your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10230.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10234.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10231.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10232.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10235.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10233.jpg"
+      ],
+      "category": "Utilities",
+      "version": "51.030131.31510302",
+      "versionDate": "2026-12-15T04:00:25.396+00:00",
+      "versionDescription": "Premium features activated. Includes latest weather model updates and new layers such as floating seaweed and improved avalanche danger reports.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10242.ipa",
+      "size": 70751049,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "51.030131.31510302",
+          "date": "2026-12-15T04:00:25.396+00:00",
+          "localizedDescription": "Premium features activated. Includes latest weather model updates and new layers such as floating seaweed and improved avalanche danger reports.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10242.ipa",
+          "size": 70751049,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "PureStatus: ByeBye Blur Status",
       "bundleIdentifier": "com.damtechdesigns.wa.story",
       "developerName": "DamTech Designs",
@@ -30792,38 +30824,6 @@
           "localizedDescription": "Unlocked premium features for full access to all workout plans and tools.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03892.ipa",
           "size": 189455843,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Thenics",
-      "bundleIdentifier": "com.innothenics.thenics",
-      "developerName": "Innothenics GmbH",
-      "subtitle": "Unlocked Pro calisthenics skills and training features",
-      "localizedDescription": "Thenics is a specialized fitness app that helps you master impressive calisthenics skills and build functional muscle through structured progressions and workouts. This enhanced build unlocks all premium features, giving you full access to every Pro skill and advanced training content without restrictions.\n\nWith the Pro features unlocked, you can train advanced skills like One Arm Pull Up, Human Flag, One Arm Push Up, One Arm Handstand, Shrimp Squat, Hefesto, and Dragon Flag. Each skill includes detailed descriptions, technique explanations, and step-by-step progressions adapted to your current level, so you can learn safely and effectively.\n\nThe app also includes free foundational skills such as Muscle Up, Planche, Front Lever, Back Lever, Pistol Squat, Handstand Push Up, and V-Sit. Whether you are into Street Workout, CrossFit, or general calisthenics, Thenics provides a clear path to achieving your goals.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03938.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03941.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03940.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03939.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03942.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03943.jpg"
-      ],
-      "category": "Utilities",
-      "version": "7.1.4",
-      "versionDate": "2026-12-14T08:10:21.42+00:00",
-      "versionDescription": "Unlocked all premium features and Pro skills. Bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03952.ipa",
-      "size": 82062277,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "7.1.4",
-          "date": "2026-12-14T08:10:21.42+00:00",
-          "localizedDescription": "Unlocked all premium features and Pro skills. Bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03952.ipa",
-          "size": 82062277,
           "minOSVersion": "15.0"
         }
       ]
