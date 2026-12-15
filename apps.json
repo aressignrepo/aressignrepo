@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "TapeKit - Lab of Top Widgets & GIF",
+      "bundleIdentifier": "com.widget-kid",
+      "developerName": "Pavel Serdziukou",
+      "subtitle": "Premium unlocked widget maker for GIFs, videos, photos & clocks",
+      "localizedDescription": "TapeKit lets you customize your iPhone or iPad home screen with creative widgets like GIFs, videos, photos, and clocks. This enhanced build unlocks all premium features, so you can access the full widget library and customization options without restrictions. Simply tap Restore Purchases to activate premium features.\n\nWith premium unlocked, you can add animated GIFs powered by GIPHY's massive library, dynamic video widgets, personal photos, stylish clocks, and themed calendars. Create unique home screen setups that match your style, mood, and personality. The app supports longer GIF loops, pinch-to-zoom timeline trimming, and optimized animation-heavy widgets.\n\nExplore new holiday widgets and enjoy a seamless, ad-free experience with all pro features available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09847.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09845.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09848.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09846.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09849.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09850.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.8.4",
+      "versionDate": "2026-12-15T03:39:14.483+00:00",
+      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all pro widgets and customization options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09851.ipa",
+      "size": 127024552,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.8.4",
+          "date": "2026-12-15T03:39:14.483+00:00",
+          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all pro widgets and customization options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09851.ipa",
+          "size": 127024552,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Reveri Relief in Minutes",
       "bundleIdentifier": "com.reveri.reverihealth",
       "developerName": "Reveri Health, Inc.",
@@ -30818,38 +30850,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03655.ipa",
           "size": 32429623,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "RepCount - Gym Workout Tracker",
-      "bundleIdentifier": "com.simonpersson.repsapp",
-      "developerName": "Siper Apps AB",
-      "subtitle": "Premium unlocked workout tracker for strength training",
-      "localizedDescription": "RepCount is a powerful workout tracker for strength training, now with Premium features unlocked in this enhanced build. Log weights, reps, bodyweight exercises, timed holds, cardio, and more with no ads and no limits on workouts, routines, or exercises.\n\nThis version activates Premium capabilities, giving you access to advanced charts, personal records, supersets, drop sets, and data export. If Premium does not activate automatically, simply close the app from the background and reopen it to apply the unlock.\n\nTrack your progress with warm-up sets, notes, rest timers, Siri and Shortcuts integration, and Apple Health sync. Perfect for any training program, from 5x5 and upper/lower splits to bodybuilding, calisthenics, or home gym workouts.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03567.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03570.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03568.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03571.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03566.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03569.jpg"
-      ],
-      "category": "Utilities",
-      "version": "10.16.0",
-      "versionDate": "2026-12-14T08:06:56.687+00:00",
-      "versionDescription": "Premium features are unlocked in this build. If Premium does not activate automatically, close the app from the background and reopen it.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03578.ipa",
-      "size": 41419577,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "10.16.0",
-          "date": "2026-12-14T08:06:56.687+00:00",
-          "localizedDescription": "Premium features are unlocked in this build. If Premium does not activate automatically, close the app from the background and reopen it.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03578.ipa",
-          "size": 41419577,
-          "minOSVersion": "18.0"
         }
       ]
     }
