@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Nomad Sculpt",
+      "bundleIdentifier": "com.stephaneginier.Nomad",
+      "developerName": "Hexanomad",
+      "subtitle": "All premium features unlocked in this 3D sculpting studio",
+      "localizedDescription": "Nomad Sculpt is a powerful 3D sculpting and painting app designed for artists and designers. This enhanced build unlocks all premium features, giving you full access to the complete toolset without any restrictions. Simply tap on any purchase option and cancel to activate the unlocked content.\n\nWith all features open, you can explore the full range of sculpting brushes, including clay, flatten, smooth, mask, and trim boolean cutting tools. Customize strokes with falloff, alphas, tilings, and pencil pressure, and save your favorite tool presets. Paint with vertex colors, roughness, and metalness, and manage material presets easily. Record sculpting and painting operations in separate layers for flexible iteration, switch between multiple resolutions with multiresolution sculpting, and quickly remesh with voxel remeshing. This version removes all paywalls, so you can enjoy every creative tool immediately.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14960.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14957.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14961.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14956.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14958.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14959.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.2",
+      "versionDate": "2026-12-15T18:24:56.173+00:00",
+      "versionDescription": "Version 2.2 includes all premium features unlocked. Tap on any purchase option and cancel to access the full toolset.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14962.ipa",
+      "size": 119120341,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-15T18:24:56.173+00:00",
+          "localizedDescription": "Version 2.2 includes all premium features unlocked. Tap on any purchase option and cancel to access the full toolset.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14962.ipa",
+          "size": 119120341,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Floor Plan Creator Room Wizard",
       "bundleIdentifier": "com.heliogram.FloorPlanScanner",
       "developerName": "Heliogram Labs",
@@ -30640,36 +30672,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09100.ipa",
           "size": 1415707548,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Projeto Grau 2",
-      "bundleIdentifier": "com.InsanityGroup.ProjetoGrau2",
-      "developerName": "Anderson Mateus de Lima",
-      "subtitle": "Unlimited money for upgrades and customization",
-      "localizedDescription": "Projeto Grau 2 is a street motorcycle game where you ride through an open city, perform wheelies and stunts, and take on jobs to earn cash. This enhanced build includes unlimited money, so you can spend freely on bike upgrades, customization, and new vehicles without grinding.\n\nWith unlimited money, you can unlock all motorcycles and cars, upgrade performance, and personalize wheels, sound systems, and visual style in the garage. Explore the city day and night, complete delivery jobs, and master stunts like wheelies, stoppies, and burnouts without worrying about costs.\n\nThe game features a dynamic open world with traffic, weather effects, GPS navigation, and a photo mode with drone. Take on jobs such as deliveries, fruit picking, and electrician work, or attend driving school to get your license. This tweaked version removes financial barriers so you can focus on the ride.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09094.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09096.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09095.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09097.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.14",
-      "versionDate": "2026-12-14T23:38:17.009+00:00",
-      "versionDescription": "Unlimited money enabled for unrestricted upgrades and customization.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09098.ipa",
-      "size": 664269534,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.14",
-          "date": "2026-12-14T23:38:17.009+00:00",
-          "localizedDescription": "Unlimited money enabled for unrestricted upgrades and customization.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09098.ipa",
-          "size": 664269534,
-          "minOSVersion": "10.0"
         }
       ]
     }
