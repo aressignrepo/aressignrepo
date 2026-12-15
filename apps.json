@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VideoLUT",
+      "bundleIdentifier": "com.xcstudio.LUT-Master",
+      "developerName": "Enrique Garcia",
+      "subtitle": "Premium unlocked color grading with 6000+ LUTs",
+      "localizedDescription": "VideoLUT is a professional color grading app for videos and photos, now with premium features fully unlocked. This enhanced build activates all paid capabilities, giving you unrestricted access to thousands of ready-made LUTs and advanced color tools.\n\nCreate cinematic looks with over 6000 presets, import and export LUT files in popular formats like .cube, .3dl, and .look, and use your custom filters live while recording or editing. The app supports professional workflows with compatibility for DaVinci Resolve and LumaFusion.\n\nSimply tap Restore Purchases to activate premium features and enjoy the complete editing experience without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11227.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11232.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11231.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11229.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11230.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11228.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.59",
+      "versionDate": "2026-12-15T04:51:16.291+00:00",
+      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11233.ipa",
+      "size": 185536527,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "4.59",
+          "date": "2026-12-15T04:51:16.291+00:00",
+          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11233.ipa",
+          "size": 185536527,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "CarTV - M3U IPTV Player & Cast",
       "bundleIdentifier": "com.lyntra.player",
       "developerName": "Lyntra",
@@ -30749,38 +30781,6 @@
           "localizedDescription": "Initial release of Instagram Regram based on Instagram version 457.0.0. Includes privacy enhancements, message retention, profile picture downloads, and text copying tools.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04953.ipa",
           "size": 381977245,
-          "minOSVersion": "16.3"
-        }
-      ]
-    },
-    {
-      "name": "Threads Sy",
-      "bundleIdentifier": "com.burbn.barcelona",
-      "developerName": "Instagram, Inc.",
-      "subtitle": "Threads with video downloader, audio export & app lock",
-      "localizedDescription": "Threads Sy is an enhanced version of the Threads social app that lets you download videos directly from posts, export audio from any thread, and lock the app with a passcode for added privacy. It builds on the core Threads experience of sharing thoughts, joining conversations, and discovering what's trending.\n\nThis tweaked build adds practical tools not found in the standard app. A download button appears inside videos so you can save them to your device. You can also extract and export audio from any post that contains sound. For extra security, the app can be locked with a passcode, keeping your private conversations and activity away from prying eyes.\n\nAll the original Threads features remain intact, including text and image posts, polls, ghost posts, replies, and community discovery. Whether you're saving inspiration or keeping your threads private, Threads Sy gives you more control over your experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05039.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05043.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05041.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05040.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05038.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05042.jpg"
-      ],
-      "category": "Social",
-      "version": "454.0.0",
-      "versionDate": "2026-12-14T08:29:33.116+00:00",
-      "versionDescription": "Initial release of Threads Sy based on Threads version 454.0.0, featuring video downloads, audio export, and passcode lock.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05056.ipa",
-      "size": 123718880,
-      "minOSVersion": "16.3",
-      "versions": [
-        {
-          "version": "454.0.0",
-          "date": "2026-12-14T08:29:33.116+00:00",
-          "localizedDescription": "Initial release of Threads Sy based on Threads version 454.0.0, featuring video downloads, audio export, and passcode lock.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05056.ipa",
-          "size": 123718880,
           "minOSVersion": "16.3"
         }
       ]
