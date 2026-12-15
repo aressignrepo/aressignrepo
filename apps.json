@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Threads Plus",
+      "bundleIdentifier": "com.burbn.barcelona",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Ad-free Threads with privacy tweaks and custom themes",
+      "localizedDescription": "Threads Plus is an enhanced version of the Threads social app that brings a range of privacy and customization improvements. This build includes tweaks that disable autoplay for videos in the feed, block analytics tracking, and prevent screenshot detection, giving you more control over your experience.\n\nThe mod also lets you open links in an external browser, hide the Instagram button on profiles, and remove suggested accounts from your feed and profile. You can switch between multiple accent colors instantly and access a dedicated settings menu by long-pressing the home tab. All these features are designed to make your Threads experience cleaner and more private.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04850.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04855.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04854.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04853.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04852.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04851.jpg"
+      ],
+      "category": "Social",
+      "version": "459.0.0",
+      "versionDate": "2026-12-15T05:08:32.848+00:00",
+      "versionDescription": "Initial release of Threads Plus based on Threads 459.0.0, featuring autoplay control, analytics blocking, external browser link handling, hidden suggestions, screenshot detection blocking, theme colors, and a long-press settings shortcut.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11425.ipa",
+      "size": 140952834,
+      "minOSVersion": "16.3",
+      "versions": [
+        {
+          "version": "459.0.0",
+          "date": "2026-12-15T05:08:32.848+00:00",
+          "localizedDescription": "Initial release of Threads Plus based on Threads 459.0.0, featuring autoplay control, analytics blocking, external browser link handling, hidden suggestions, screenshot detection blocking, theme colors, and a long-press settings shortcut.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11425.ipa",
+          "size": 140952834,
+          "minOSVersion": "16.3"
+        }
+      ]
+    },
+    {
       "name": "Reveri Relief in Minutes",
       "bundleIdentifier": "com.reveri.reverihealth",
       "developerName": "Reveri Health",
@@ -30747,38 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05264.ipa",
           "size": 147449402,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Instagram Sy",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "Instagram, Inc.",
-      "subtitle": "Ad-free Instagram with media downloads, sharing & more",
-      "localizedDescription": "Instagram Sy is an enhanced version of Instagram that adds powerful media tools and removes distractions. With this build, you can download photos and videos directly from the app, share media with others, and copy media links with ease. It also blocks in-app ads and hides unwanted suggestions, giving you a cleaner, more focused browsing experience.\n\nThe tweaks go beyond downloads: enjoy expanded Reels playback, confirmation prompts when you like or save posts to prevent accidental taps, and a streamlined interface that puts your content first. Whether you're saving inspiration or sharing moments, Instagram Sy makes everyday Instagram use faster and more convenient.\n\nAll core Instagram features remain intact—feed, stories, reels, and direct messages—but with the added flexibility and control that power users love.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05130.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05132.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05135.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05131.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05133.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05134.jpg"
-      ],
-      "category": "Social",
-      "version": "454.0.0",
-      "versionDate": "2026-12-14T08:32:34.727+00:00",
-      "versionDescription": "Initial release of Instagram Sy based on Instagram v454.0.0. Includes media downloader, ad blocking, suggestion hiding, and confirmation prompts for likes and saves.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05143.ipa",
-      "size": 312992571,
-      "minOSVersion": "16.3",
-      "versions": [
-        {
-          "version": "454.0.0",
-          "date": "2026-12-14T08:32:34.727+00:00",
-          "localizedDescription": "Initial release of Instagram Sy based on Instagram v454.0.0. Includes media downloader, ad blocking, suggestion hiding, and confirmation prompts for likes and saves.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05143.ipa",
-          "size": 312992571,
-          "minOSVersion": "16.3"
         }
       ]
     }
