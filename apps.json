@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Infltr - Infinite Filters",
+      "bundleIdentifier": "com.Yooshr.Infltr",
+      "developerName": "Yooshr Ltd",
+      "subtitle": "Unlocked premium photo editor with infinite filters",
+      "localizedDescription": "Infltr is a powerful photo editing app that offers infinite filters for your photos, videos, Live Photos, animated GIFs, and Portrait Mode shots. This enhanced build unlocks all premium features, giving you full access to the complete filter library and advanced editing tools without any restrictions.\n\nWith Infltr, you can change filters simply by dragging your finger across the screen in any direction. The app includes over 7 million filter combinations, professional adjustment tools, and support for multiple media types. This unlocked version removes all paywalls, allowing you to enjoy every feature, including collage creation, animated GIF export, and the Projects tab for saving and sharing your work.\n\nWhether you're a beginner or a professional, Infltr provides an intuitive yet powerful editing experience. The tweaked build ensures you can explore all filters, effects, and creative options freely.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15129.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15134.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15132.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15131.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15130.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15133.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.15",
+      "versionDate": "2026-12-15T19:10:16.251+00:00",
+      "versionDescription": "Version 6.15 includes all premium features unlocked, with enhanced collage tools and the Projects tab for saving and sharing your edits.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15135.ipa",
+      "size": 221900168,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "6.15",
+          "date": "2026-12-15T19:10:16.251+00:00",
+          "localizedDescription": "Version 6.15 includes all premium features unlocked, with enhanced collage tools and the Projects tab for saving and sharing your edits.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15135.ipa",
+          "size": 221900168,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Sublimation Designer Printer",
       "bundleIdentifier": "com.logotemplates.app.ios",
       "developerName": "Umer Usman",
@@ -30723,32 +30755,6 @@
           "localizedDescription": "Initial release of Defend The Rook version 1.13 for iPhone 16 and above, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09209.ipa",
           "size": 462152941,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Prison Escape Simulator 2026",
-      "bundleIdentifier": "org.nxnative.010059e027d4e000",
-      "developerName": "NxNative",
-      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
-      "localizedDescription": "Prison Escape Simulator 2026 is a Nintendo Switch game brought to iPhone, offering a tense prison escape experience on mobile. This build is specifically adapted to run on iPhone 16 and newer models.\n\nPlease note that this version requires iOS 26 or later to launch. No additional tweaks or modifications are included beyond the base game port.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09206.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T00:46:01.353+00:00",
-      "versionDescription": "Initial release of Prison Escape Simulator 2026 for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09207.ipa",
-      "size": 894846828,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T00:46:01.353+00:00",
-          "localizedDescription": "Initial release of Prison Escape Simulator 2026 for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09207.ipa",
-          "size": 894846828,
           "minOSVersion": "26.0"
         }
       ]
