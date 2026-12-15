@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Invitation Maker Wedding Cards",
+      "bundleIdentifier": "net.digitley.invito",
+      "developerName": "DIGITLEY, MB",
+      "subtitle": "Design wedding, birthday & graduation cards with all features unlocked",
+      "localizedDescription": "Invitation Maker Wedding Cards helps you create personalized invitations and greeting cards for weddings, birthdays, graduations, anniversaries, parties, and save-the-date events. Choose from a wide range of ready-made templates, customize wording, design, and event details, then send your cards online or print them.\n\nThis enhanced build unlocks the premium features. After opening the app, tap Restore Purchases to activate the unlocked content and access the full collection of invitation templates and customization options without restrictions.\n\nCreate wedding invitations with RSVP cards, destination wedding save-the-dates, graduation celebration invites, birthday cards, anniversary invitations, and party invites. Personalize every detail to make each event memorable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14135.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14134.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14136.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14138.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14137.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14139.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.4.6",
+      "versionDate": "2026-12-15T16:10:55.662+00:00",
+      "versionDescription": "Version 1.4.6 includes stability and performance improvements. Premium features are unlocked in this build; tap Restore Purchases to activate them.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14140.ipa",
+      "size": 55964948,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4.6",
+          "date": "2026-12-15T16:10:55.662+00:00",
+          "localizedDescription": "Version 1.4.6 includes stability and performance improvements. Premium features are unlocked in this build; tap Restore Purchases to activate them.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14140.ipa",
+          "size": 55964948,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Blur Video & Photo - AI Pix App",
       "bundleIdentifier": "com.alexey.pixely",
       "developerName": "Aliaksei Yarmalovich",
@@ -30374,38 +30406,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08466.ipa",
           "size": 25156958,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "End Camp: Zombie Survival",
-      "bundleIdentifier": "com.iamlukethedev.dead-days",
-      "developerName": "Libiny Solutions LLC",
-      "subtitle": "Unlimited money, all bundles, and god mode in zombie survival",
-      "localizedDescription": "End Camp is a survival game set in a quarantine zone overrun by the infected. Scavenge, build, and fight to stay alive in Halden Valley, where every trip out costs something and every night survived is earned. This enhanced build adds powerful tweaks that remove the usual grind and let you focus on surviving the horde.\n\nWith unlimited money, you will never run short of funds for building materials, weapons, medicine, and supplies. All bundles are treated as already purchased, so every premium pack and exclusive item is available from the start. God mode keeps your character from taking damage, letting you explore, build, and fight without fear of death.\n\nBuild a camp that holds against hordes and raiders, scavenge a dead county for resources, and survive as long as you can. This tweaked version gives you the freedom to experience everything End Camp has to offer without the usual limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08454.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08455.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08458.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08456.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08459.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08457.jpg"
-      ],
-      "category": "Games",
-      "version": "1.28.0",
-      "versionDate": "2026-12-14T19:24:17.412+00:00",
-      "versionDescription": "This version includes unlimited money, all bundles owned, and god mode for an enhanced survival experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08460.ipa",
-      "size": 144598950,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.28.0",
-          "date": "2026-12-14T19:24:17.412+00:00",
-          "localizedDescription": "This version includes unlimited money, all bundles owned, and god mode for an enhanced survival experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08460.ipa",
-          "size": 144598950,
-          "minOSVersion": "10.0"
         }
       ]
     }
