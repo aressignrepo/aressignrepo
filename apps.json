@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photoleap: AI Photo Generator",
+      "bundleIdentifier": "com.lightricks.Enlight-Editor",
+      "developerName": "Lightricks Ltd.",
+      "subtitle": "AI photo editor with all premium features unlocked",
+      "localizedDescription": "Photoleap is a powerful AI-driven photo editing app that lets you transform images with generative AI, creative effects, and advanced editing tools. This enhanced build comes with all premium features fully unlocked, giving you unrestricted access to the complete Photoleap experience without any paywalls or subscriptions.\n\nWith all premium features unlocked, you can generate AI images from text prompts, apply first-in-class AI tools to create stunning digital art, speed up your editing with AI baseline creation, add motion to your photos with 3D effects, and use the photo animator to bring your pictures to life. Every advanced tool, effect, and creative option is available to you from the start.\n\nWhether you're an artist or simply love editing and creating, Photoleap provides a sophisticated suite of tools packed with creative possibilities. Use your AI art creations as album covers, selfie backgrounds, or share them with the world.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12358.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12360.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12357.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12356.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12359.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12361.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.125",
+      "versionDate": "2026-12-15T08:01:40.351+00:00",
+      "versionDescription": "Version 2.125 includes all premium features unlocked, with the updated AI Transform featuring Generative Fill for improved results when recreating image areas with text prompts.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12362.ipa",
+      "size": 409116966,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "2.125",
+          "date": "2026-12-15T08:01:40.351+00:00",
+          "localizedDescription": "Version 2.125 includes all premium features unlocked, with the updated AI Transform featuring Generative Fill for improved results when recreating image areas with text prompts.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12362.ipa",
+          "size": 409116966,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Collage Montage & Layout",
       "bundleIdentifier": "com.cushwayapps.FotoCollage",
       "developerName": "Alan Cushway",
@@ -30779,38 +30811,6 @@
           "localizedDescription": "Version 2.100 includes stability and performance improvements. This build also unlocks the full game, giving access to all puzzles and themes without any purchases.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06278.ipa",
           "size": 117260955,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Turret Defense King",
-      "bundleIdentifier": "com.mobirix.tdwt",
-      "developerName": "MOBIRIX",
-      "subtitle": "Tower defense with no ads, unlimited gold, and easy win mods",
-      "localizedDescription": "Turret Defense King is a strategic tower defense game where you place and upgrade towers to defend against waves of enemies. This enhanced build removes all ads and unlocks a range of gameplay modifiers that make progression faster and battles easier to control.\n\nThe mod includes free rewards, the ability to claim gold on demand, and battle coins earned when enemies are killed. Tower costs can be adjusted to earn battle coins, and you can modify enemy max power and wave max power for easy stage wins. Tower damage, attack range, and fire rate can also be adjusted when rebuilding or upgrading towers, giving you full control over your defense strategy.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06265.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06266.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06268.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06267.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06269.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06270.jpg"
-      ],
-      "category": "Games",
-      "version": "1.2.47",
-      "versionDate": "2026-12-14T09:00:14.325+00:00",
-      "versionDescription": "Version 1.2.47 includes the mod menu with no ads, gold and battle coin adjustments, and tower stat modifiers for easier stage clears.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06277.ipa",
-      "size": 123204569,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.2.47",
-          "date": "2026-12-14T09:00:14.325+00:00",
-          "localizedDescription": "Version 1.2.47 includes the mod menu with no ads, gold and battle coin adjustments, and tower stat modifiers for easier stage clears.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06277.ipa",
-          "size": 123204569,
           "minOSVersion": "15.0"
         }
       ]
