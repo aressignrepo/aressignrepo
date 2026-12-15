@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Scrolling Text - LED Sign",
+      "bundleIdentifier": "com.bannertest.bannertest",
+      "developerName": "Appcano LLC",
+      "subtitle": "Create animated LED banners with all premium features unlocked",
+      "localizedDescription": "Scrolling Text - LED Sign is a banner creation tool that turns your iPhone or iPad into a bright, scrolling LED display. Type any message, customize its look, and start the banner to show it in landscape mode as it scrolls across the screen from right to left, making it easy to read from a distance.\n\nThis enhanced build unlocks all premium features so you can design beautiful, animated banners without restrictions. Change the text, font, and size, pick background colors, add emojis, and apply animated backgrounds to make your message stand out. If the premium features do not appear immediately after launch, simply close the app from the background and open it again.\n\nWhether you want to grab attention, share a message silently, or have fun with friends, this unlocked version gives you the full set of customization tools to create eye-catching LED signs.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15026.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15029.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15028.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15027.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.2",
+      "versionDate": "2026-12-15T18:42:47.68+00:00",
+      "versionDescription": "Version 1.2 includes all premium features unlocked for creating animated LED banners, along with general bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15030.ipa",
+      "size": 63957823,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-15T18:42:47.68+00:00",
+          "localizedDescription": "Version 1.2 includes all premium features unlocked for creating animated LED banners, along with general bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15030.ipa",
+          "size": 63957823,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Remove BG - Background Remover",
       "bundleIdentifier": "dzinemedia-BGRemover-ios",
       "developerName": "Dzine Media",
@@ -30654,32 +30684,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09158.ipa",
           "size": 1346827247,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Oceanhorn",
-      "bundleIdentifier": "org.nxnative.01007d7001d0e000",
-      "developerName": "Cornfox & Bros.",
-      "subtitle": "Nintendo Switch port of the action-adventure RPG",
-      "localizedDescription": "Oceanhorn is an action-adventure RPG where you explore a mysterious island world, solve puzzles, battle monsters, and uncover the secrets of the Oceanhorn. This build is a Nintendo Switch game port packaged as an IPA for iOS.\n\nThis version is designed to run on iPhone 16 and newer devices and requires iOS 26.0 or later. It delivers the full Oceanhorn experience with touch controls, optimized for modern iPhones.\n\nExplore dungeons, upgrade your gear, sail between islands, and enjoy a classic Zelda-inspired adventure on your iPhone.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09160.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.1",
-      "versionDate": "2026-12-15T00:03:39.993+00:00",
-      "versionDescription": "Initial release of Oceanhorn version 1.0.1 for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09161.ipa",
-      "size": 292246197,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "date": "2026-12-15T00:03:39.993+00:00",
-          "localizedDescription": "Initial release of Oceanhorn version 1.0.1 for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09161.ipa",
-          "size": 292246197,
-          "minOSVersion": "26.0"
         }
       ]
     }
