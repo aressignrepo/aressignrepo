@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "3D Photo Editor",
+      "bundleIdentifier": "co.videobakery.Image3DMaker",
+      "developerName": "Video Bakery Ltd.",
+      "subtitle": "Create 3D photos with filters, layers, and effects",
+      "localizedDescription": "3D Photo Editor is a powerful cinemagraph maker that turns your static photos into stunning animated videos using AI. This enhanced build unlocks all premium features, giving you full access to the complete creative toolkit without restrictions.\n\nWith all features unlocked, you can add 3D layers, apply dozens of motion animations, and enhance your photos with powerful filters and effects. Create dynamic compositions with animated overlays, add text and stickers, and choose from over 250,000 music tracks. Export your creations in high quality as Live Photos or videos, all without watermarks or ads.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13685.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13687.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13684.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13686.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.2.0",
+      "versionDate": "2026-12-15T13:35:23.196+00:00",
+      "versionDescription": "Unlocked all premium features for full access to 3D layers, filters, and effects. Sticker functionality has been fixed.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13688.ipa",
+      "size": 94457480,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-15T13:35:23.196+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to 3D layers, filters, and effects. Sticker functionality has been fixed.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13688.ipa",
+          "size": 94457480,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Pixai: Logo AI & AI Art",
       "bundleIdentifier": "com.kaanozge.restorator",
       "developerName": "Kaan Ozge",
@@ -30650,38 +30680,6 @@
           "localizedDescription": "Initial release of the modded version with god mode and coin adder.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07714.ipa",
           "size": 139984542,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Cube Smash - Puzzle Game",
-      "bundleIdentifier": "com.combo.cubesmash",
-      "developerName": "Combo Games",
-      "subtitle": "Unlimited coins, boosters & lives in every puzzle",
-      "localizedDescription": "Cube Smash is a satisfying 3D puzzle game where every tap removes matching cubes, gradually breaking down colorful creations one piece at a time. This enhanced build removes the usual resource limits so you can focus purely on the puzzle.\n\nAll in-game currencies and helpers are unlocked from the start. Spend coins freely without ever running out, use boosters whenever you need a hand, and keep playing with unlimited lives so there is no waiting between attempts. Every level, animation, and mechanic from the original game is intact, just without the restrictions.\n\nWhether you are looking for a relaxing one-tap puzzle or want to clear every cube creation without interruption, this version lets you play at your own pace with everything you need already available.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07738.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07736.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07740.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07737.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07739.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07741.jpg"
-      ],
-      "category": "Games",
-      "version": "1.21.0",
-      "versionDate": "2026-12-14T09:28:46.988+00:00",
-      "versionDescription": "Version 1.21.0 includes unlimited coins, boosters, and lives so you can enjoy every puzzle without resource limits, along with the latest game improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07742.ipa",
-      "size": 152068998,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.21.0",
-          "date": "2026-12-14T09:28:46.988+00:00",
-          "localizedDescription": "Version 1.21.0 includes unlimited coins, boosters, and lives so you can enjoy every puzzle without resource limits, along with the latest game improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07742.ipa",
-          "size": 152068998,
           "minOSVersion": "15.0"
         }
       ]
