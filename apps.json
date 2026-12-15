@@ -12,6 +12,64 @@
   },
   "apps": [
     {
+      "name": "Unzip - zip,rar,7z file opener",
+      "bundleIdentifier": "com.cuilingshi.fileextract",
+      "developerName": "Li Ma",
+      "subtitle": "Premium unlocked archive extractor for ZIP, RAR, 7Z & more",
+      "localizedDescription": "Unzip is a powerful file opener and extractor that handles ZIP, RAR, 7Z, TAR, GZIP, and many other archive formats. This enhanced build unlocks all premium features, giving you full access to advanced compression and extraction tools without any restrictions.\n\nWith premium activated, you can create password-protected ZIP files, batch compress photos and videos from your library, and extract multi-volume archives with ease. The app supports a wide range of formats including ZIP, RAR, 7Z, TAR, GZIP, BZIP2, LHA, CAB, LZX, BZ2, BIN, LZMA, ZIPX, ISO, ACE, AES, MSI, CBZ, CBR, and more.\n\nAdditionally, you can open and view documents like DOC, Excel, PPT, PDF, TXT, RTF, CHM, EPUB, and images, as well as play videos and audio files in formats such as MP4, AVI, MKV, WMA, FLV, MOV, 3GP, M4A, WAV, WMV, and RMVB. Convert JPG and PNG images directly within the app for a complete file management experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11119.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11121.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11124.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11123.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11120.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11122.jpg"
+      ],
+      "category": "Productivity",
+      "version": "6.1",
+      "versionDate": "2026-12-15T04:47:16.774+00:00",
+      "versionDescription": "Premium features activated. Open and extract compressed files with full access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11125.ipa",
+      "size": 51027823,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6.1",
+          "date": "2026-12-15T04:47:16.774+00:00",
+          "localizedDescription": "Premium features activated. Open and extract compressed files with full access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11125.ipa",
+          "size": 51027823,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Link's Awakening",
+      "bundleIdentifier": "org.nxnative.01006BB00C6F0000",
+      "developerName": "NxNative",
+      "subtitle": "Nintendo Switch classic running on iPhone with setup guide",
+      "localizedDescription": "Link's Awakening brings the beloved Nintendo Switch adventure to your iPhone. This build includes a custom injected tweak that enables the game to run on iOS devices, with a straightforward first-launch setup process.\n\nWhen you open the game for the first time, a prompt will appear asking you to download the required game files. Tap Download and wait for the process to complete. Once finished, close the game completely and reopen it to start playing. The game is designed to work on iPhone 16 and newer models running iOS 26 or later.\n\nThis version is pre-configured with the necessary runtime components so you can get into the action quickly. Follow the on-screen download step carefully to ensure all game data is properly installed before your first play session.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11089.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T04:47:06.332+00:00",
+      "versionDescription": "Initial release of Link's Awakening for iOS with injected tweak support. Includes first-launch game file download and setup instructions for iPhone 16 and newer devices on iOS 26+.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11090.ipa",
+      "size": 426562890,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T04:47:06.332+00:00",
+          "localizedDescription": "Initial release of Link's Awakening for iOS with injected tweak support. Includes first-launch game file download and setup instructions for iPhone 16 and newer devices on iOS 26+.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11090.ipa",
+          "size": 426562890,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Chat Smith AI Chatbot & Agent",
       "bundleIdentifier": "co.vulcanlabs.moodtracker",
       "developerName": "Chat Smith OpCo",
@@ -30732,69 +30790,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04912.ipa",
           "size": 129615058,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Instagram LRD",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "Instagram, Inc.",
-      "subtitle": "Enhanced Instagram with downloads, privacy tools & app lock",
-      "localizedDescription": "Instagram LRD is a modified version of Instagram that adds powerful privacy and media-saving features on top of the familiar social experience. This build includes the InstaLRD tweak, which unlocks the ability to save photos, videos, Reels, and profile pictures directly to your device, along with several privacy enhancements and customization options.\n\nWith Instagram LRD, you can view stories anonymously, keep deleted messages, and disable screenshot notifications so you can browse without alerting others. The tweak also prevents videos from looping after they end, lets you see follow status, and adds confirmation prompts for likes and follows to prevent accidental actions. For added security, you can lock the entire app with a password.\n\nAll standard Instagram features remain intact, including Reels, Stories, Direct Messages, and the Explore page. Whether you want to save content for offline viewing or simply enjoy more control over your privacy, Instagram LRD provides a seamless enhanced experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04843.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04848.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04845.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04844.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04847.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04846.jpg"
-      ],
-      "category": "Social",
-      "version": "458.0.0",
-      "versionDate": "2026-12-14T08:27:38.23+00:00",
-      "versionDescription": "Initial release of Instagram LRD based on Instagram version 458.0.0. Includes media saving, anonymous story viewing, deleted message retention, screenshot notification disabling, app lock, and more.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04849.ipa",
-      "size": 361961947,
-      "minOSVersion": "16.3",
-      "versions": [
-        {
-          "version": "458.0.0",
-          "date": "2026-12-14T08:27:38.23+00:00",
-          "localizedDescription": "Initial release of Instagram LRD based on Instagram version 458.0.0. Includes media saving, anonymous story viewing, deleted message retention, screenshot notification disabling, app lock, and more.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04849.ipa",
-          "size": 361961947,
-          "minOSVersion": "16.3"
-        }
-      ]
-    },
-    {
-      "name": "Easy Lens by Snap Inc.",
-      "bundleIdentifier": "com.snapchat.secret.LensMaker",
-      "developerName": "Snap, Inc.",
-      "subtitle": "AI-powered AR lens creator with no coding required",
-      "localizedDescription": "Easy Lens by Snap Inc. is an intuitive AR lens maker that lets you create custom augmented reality filters and effects for Snapchat in seconds. Using simple text prompts, you can design viral face filters, immersive AR worlds, and interactive games without any coding or design skills. This build is the original, unmodified version of the app, provided as a clean copy for duplication purposes.\n\nWith Easy Lens, you can explore a vast library of thousands of Snapchat lenses, including trending beauty filters and funny effects, and use them as inspiration for your own creations. The advanced AI effects engine transforms your ideas into reality, turning your mobile camera into a professional-grade AR camera. Join a global community of creators redefining digital self-expression on Snapchat.\n\nKey features include AI-powered lens creation, a rich discovery library, and seamless integration with Snapchat. Whether you're a beginner or an experienced creator, Easy Lens makes AR creation accessible and fun.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04961.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04960.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04963.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04962.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04964.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.4.5",
-      "versionDate": "2026-12-14T08:27:29.788+00:00",
-      "versionDescription": "This is the original, unmodified version 3.4.5 of Easy Lens, provided as a clean copy for duplication. It includes the latest bug fixes and improvements from the official release.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04979.ipa",
-      "size": 85219680,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "3.4.5",
-          "date": "2026-12-14T08:27:29.788+00:00",
-          "localizedDescription": "This is the original, unmodified version 3.4.5 of Easy Lens, provided as a clean copy for duplication. It includes the latest bug fixes and improvements from the official release.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04979.ipa",
-          "size": 85219680,
-          "minOSVersion": "16.0"
         }
       ]
     }
