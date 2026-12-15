@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Airbrush: Face Photo Editor",
+      "bundleIdentifier": "com.magicv.AirBrush",
+      "developerName": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+      "subtitle": "Pro features unlocked for the ultimate photo and video editor",
+      "localizedDescription": "Airbrush is a powerful photo and video editor designed to enhance your natural beauty while maintaining authentic charm. This enhanced build unlocks Pro features, giving you access to advanced editing tools without restrictions. Please note that some features may be server-sided and may not work if they require online verification.\n\nWith Pro features unlocked, you can master your selfie game using AI Retouch, blemish removal, skin smoothing, highlighter, eye enhancer, and teeth whitening. Edit videos with the same professional tools and create stunning portraits effortlessly.\n\nEnjoy an ad-free experience and full access to premium editing capabilities, making Airbrush the ultimate tool for perfecting your photos and videos.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14467.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14472.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14471.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14468.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14470.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14469.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.22.0",
+      "versionDate": "2026-12-15T17:25:23.714+00:00",
+      "versionDescription": "Pro features unlocked in this build. Some features may be server-sided and may not work if they require online verification.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14473.ipa",
+      "size": 246069035,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.22.0",
+          "date": "2026-12-15T17:25:23.714+00:00",
+          "localizedDescription": "Pro features unlocked in this build. Some features may be server-sided and may not work if they require online verification.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14473.ipa",
+          "size": 246069035,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Invitation Maker - Invites RSVP",
       "bundleIdentifier": "dzm.invitationmaker.ios",
       "developerName": "Dzine Media",
@@ -30431,32 +30463,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08809.ipa",
           "size": 348771619,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Anime Cloud",
-      "bundleIdentifier": "com.animecloud.rm",
-      "developerName": "Anime Cloud",
-      "subtitle": "Anime streaming with enhanced playback and unlocked features",
-      "localizedDescription": "Anime Cloud is a streaming app for anime movies and series, and this enhanced build includes injected tweaks that unlock premium playback features and remove restrictions. The original app was removed from the App Store, but this version restores access with additional modifications.\n\nThe tweaked build includes the animecloudisfunny and ACplus dylibs, which unlock premium content, remove ads, and enable enhanced playback options such as background audio and picture-in-picture. Users can enjoy a smoother, ad-free viewing experience with all features accessible without a subscription.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08801.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "6.5.1",
-      "versionDate": "2026-12-14T21:06:22.179+00:00",
-      "versionDescription": "Version 6.5.1 includes the latest injected tweaks for unlocked premium features and ad-free viewing.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08802.ipa",
-      "size": 8186557,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "6.5.1",
-          "date": "2026-12-14T21:06:22.179+00:00",
-          "localizedDescription": "Version 6.5.1 includes the latest injected tweaks for unlocked premium features and ad-free viewing.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08802.ipa",
-          "size": 8186557,
-          "minOSVersion": "15.0"
         }
       ]
     }
