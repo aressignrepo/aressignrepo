@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sunrise Sunset Time SolarWatch",
+      "bundleIdentifier": "com.fifteenjugglers.solarwatch",
+      "developerName": "Fifteen Jugglers Software UG",
+      "subtitle": "Premium unlocked solar tracker with AR, maps & alerts",
+      "localizedDescription": "SolarWatch is the ultimate companion for outdoor enthusiasts and photographers, providing accurate sunrise, sunset, twilight times, and solar eclipse information. This enhanced build unlocks all premium features, giving you full access to interactive maps, augmented reality, and customizable alerts to help you choose the best time and location for viewing and photography.\n\nWith premium activated, you can plan your day with confidence using accurate sun-tracking for your location, AR mode and map overlays for perfect photo planning, and convenient widgets for your Home Screen, Lock Screen, and Watch. The app also includes a new Map tab showing day, night, and twilight across the globe, with 3D sunlight and shadow visualization for any city.\n\nNever miss a perfect moment again with customizable solar alarms and detailed eclipse information, all without ads or limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10866.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10871.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10867.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10870.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10869.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10868.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2026.28",
+      "versionDate": "2026-12-15T04:34:53.619+00:00",
+      "versionDescription": "Premium features activated. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10872.ipa",
+      "size": 75335335,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2026.28",
+          "date": "2026-12-15T04:34:53.619+00:00",
+          "localizedDescription": "Premium features activated. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10872.ipa",
+          "size": 75335335,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Ai Photo Enhancer - Fix photos",
       "bundleIdentifier": "com.jarustudios.PhotoEnhancer",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30782,38 +30814,6 @@
           "localizedDescription": "Enhanced version with all features unlocked and ads removed. Based on version 2.1.5.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04634.ipa",
           "size": 33067378,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Run Tracker - GPS Run Trainer",
-      "bundleIdentifier": "com.leapfitness.runningplan",
-      "developerName": "Leap Health",
-      "subtitle": "GPS run tracker with unlocked premium training plans",
-      "localizedDescription": "Run Tracker is a comprehensive GPS activity tracker that monitors distance, speed, duration, and calories burned during your runs and workouts. It clearly maps your routes in real time and helps you stay on top of your fitness goals. This enhanced build comes with all premium features unlocked, giving you full access to every training plan and advanced tool without any restrictions.\n\nWith the unlocked premium content, you can follow interval walking plans, beginner running programs, and 5K training schedules tailored to your level. The app is designed to support weight loss and fitness improvement by mixing running, jogging, walking, and sprinting. All activity details are displayed live, and your progress is tracked accurately on the map. Enjoy the complete Run Tracker experience with no paywalls or locked content.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04599.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04624.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04598.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04596.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04607.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04620.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.0.2",
-      "versionDate": "2026-12-14T08:15:19.036+00:00",
-      "versionDescription": "Enhanced version with all premium features unlocked. Includes performance improvements and minor bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04627.ipa",
-      "size": 18560966,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.2",
-          "date": "2026-12-14T08:15:19.036+00:00",
-          "localizedDescription": "Enhanced version with all premium features unlocked. Includes performance improvements and minor bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04627.ipa",
-          "size": 18560966,
           "minOSVersion": "10.0"
         }
       ]
