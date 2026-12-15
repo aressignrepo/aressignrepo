@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Cozy Battle Royale 2026",
+      "bundleIdentifier": "org.nxnative.01008820281b4000",
+      "developerName": "NxNative",
+      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
+      "localizedDescription": "Cozy Battle Royale 2026 brings a Nintendo Switch battle royale experience to iPhone. This build is a ported game package designed for iPhone 16 and newer devices running iOS 26 or later.\n\nIt is a standalone game release with no additional tweaks or modifications injected. Enjoy the cozy battle royale gameplay on supported hardware with the original game content intact.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09202.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T00:41:38.123+00:00",
+      "versionDescription": "Initial release version 1.0.0. Compatible with iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09203.ipa",
+      "size": 685026010,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T00:41:38.123+00:00",
+          "localizedDescription": "Initial release version 1.0.0. Compatible with iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09203.ipa",
+          "size": 685026010,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Kynseed",
       "bundleIdentifier": "org.nxnative.0100783020a1a000",
       "developerName": "Nintendo",
@@ -31120,38 +31146,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02798.ipa",
           "size": 53943625,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Real Piano Score - Sheet Music",
-      "bundleIdentifier": "com.kappsmart.Real-Piano-Score",
-      "developerName": "Ketan Appa",
-      "subtitle": "Unlocked premium features for realistic sheet music practice",
-      "localizedDescription": "Real Piano Score is the premier app for learning and practising music sheets, perfect for students, classical pianists, and music enthusiasts. This enhanced build unlocks all premium features, giving you full access to realistic sheet music representation and advanced practice tools without any restrictions.\n\nWith the premium features unlocked, you can enjoy waiting mode that waits for correct key presses via MIDI connection, play with each hand separately or together, and listen to pieces with piano, organ, or guitar voices. Additional unlocked capabilities include solfege sight-singing, metronome, looping, BPM modification, and sustain support, making real music sheets more familiar and less daunting.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02813.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02814.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02815.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02818.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02817.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02816.jpg"
-      ],
-      "category": "Education",
-      "version": "7.4",
-      "versionDate": "2026-12-14T07:58:57.359+00:00",
-      "versionDescription": "Premium features unlocked. Bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02819.ipa",
-      "size": 33555935,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "7.4",
-          "date": "2026-12-14T07:58:57.359+00:00",
-          "localizedDescription": "Premium features unlocked. Bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02819.ipa",
-          "size": 33555935,
-          "minOSVersion": "16.0"
         }
       ]
     }
