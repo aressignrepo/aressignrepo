@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "PXPlay Remote Play",
+      "bundleIdentifier": "com.grill.psplay",
+      "developerName": "Florian Grill",
+      "subtitle": "Premium unlocked remote play with 4K upscaling & low latency",
+      "localizedDescription": "PXPlay lets you stream and play your console games remotely on iPhone, iPad, and Apple TV with high quality, minimal latency, full controller support, and 3D spatial audio. This enhanced build unlocks all premium features, so you can enjoy the complete remote play experience without restrictions.\n\nWith premium activated, you get access to advanced capabilities like 4K and 2K upscaling, smooth low-latency streaming over Wi-Fi or mobile data, and full support for external controllers. Play titles like GTA V, Fortnite, The Last of Us, FIFA, and more from anywhere.\n\nThis version includes stability fixes, iCloud settings sync, improved UI navigation, and external display support with Metal or MetalFX upscaling. All premium features are unlocked and ready to use.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09678.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09674.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09675.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09676.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09677.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "3.1.0",
+      "versionDate": "2026-12-15T02:40:59.625+00:00",
+      "versionDescription": "Premium features activated. Includes external display fixes, iCloud sync, UI improvements, and stability enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09679.ipa",
+      "size": 23653680,
+      "minOSVersion": "14",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-15T02:40:59.625+00:00",
+          "localizedDescription": "Premium features activated. Includes external display fixes, iCloud sync, UI improvements, and stability enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09679.ipa",
+          "size": 23653680,
+          "minOSVersion": "14"
+        }
+      ]
+    },
+    {
       "name": "Math AI Homework Helper, Solver",
       "bundleIdentifier": "com.plusminusone.math.hero.answer.scanner.solver",
       "developerName": "Must Have Apps",
@@ -30894,38 +30925,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03344.ipa",
           "size": 48510500,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Zen IPTV Player",
-      "bundleIdentifier": "app.zeniptv.mobile",
-      "developerName": "Romain Guyonvarch",
-      "subtitle": "Unlocked IPTV player with premium features for all subscriptions",
-      "localizedDescription": "Zen IPTV Player is a smart and polished IPTV player that loads your subscriptions and presents them in a clear, beautiful interface across all your devices. This enhanced build unlocks premium features, giving you full access to advanced playback and organization tools without restrictions.\n\nEnjoy all the core IPTV functions including TV channels, catchup, movies, and series with support for 4K, HDR, and Dolby Vision. Multi-language subtitles and audio tracks are available, along with a full electronic program guide. Unique features like picture-in-picture, automatic grouping of different versions of content, and popular or latest additions are all included.\n\nWith the unlocked premium capabilities, you can create multiple watch profiles and take advantage of every advanced feature normally reserved for paid upgrades. This version delivers a complete, ad-free IPTV experience with no limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03365.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03361.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03360.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03364.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03363.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03362.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "2.1.1",
-      "versionDate": "2026-12-14T08:03:30.78+00:00",
-      "versionDescription": "Unlocked premium features for full IPTV playback. Includes all core functions and advanced capabilities without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03366.ipa",
-      "size": 39348345,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "2.1.1",
-          "date": "2026-12-14T08:03:30.78+00:00",
-          "localizedDescription": "Unlocked premium features for full IPTV playback. Includes all core functions and advanced capabilities without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03366.ipa",
-          "size": 39348345,
-          "minOSVersion": "17.0"
         }
       ]
     }
