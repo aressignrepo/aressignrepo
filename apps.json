@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lyfta Gym Workout Tracker",
+      "bundleIdentifier": "com.lyftaios",
+      "developerName": "Lindberg Development AS",
+      "subtitle": "Premium unlocked gym tracker with unlimited routines",
+      "localizedDescription": "Lyfta is a powerful gym and workout tracker used by millions to log sets, track progress, and follow structured training programs. This enhanced build unlocks all premium features, giving you full access to advanced workout planning, unlimited routines, and every training tool without any subscription or in-app purchases.\n\nWith premium activated, you can create unlimited custom routines, access all ready-made programs, and log every set with detailed metrics like weight, reps, RPE, and notes. The app includes automatic rest timers, superset and drop set organization, and the ability to add custom exercises tailored to your training style.\n\nThis version also includes fixes for stability and smooth in-app purchase handling, ensuring a seamless experience as you track your strength progress and make every gym session count.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10359.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10363.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10362.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10364.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10361.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10360.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.165",
+      "versionDate": "2026-12-15T04:06:00.135+00:00",
+      "versionDescription": "Premium features activated. Includes stability fixes and improved in-app purchase handling.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10365.ipa",
+      "size": 56757918,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.165",
+          "date": "2026-12-15T04:06:00.135+00:00",
+          "localizedDescription": "Premium features activated. Includes stability fixes and improved in-app purchase handling.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10365.ipa",
+          "size": 56757918,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "MusicHarbor - Track New Music",
       "bundleIdentifier": "br.com.marcosatanaka.music-harbor",
       "developerName": "Loop Apps LTDA",
@@ -30789,38 +30821,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04045.ipa",
           "size": 144413357,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Abs Workout - Lose Belly Fat",
-      "bundleIdentifier": "com.dreamteampl.perfectabs",
-      "developerName": "DREAMTEAM APPS sp. z o.o.",
-      "subtitle": "Unlocked premium abs workout plans and tracking",
-      "localizedDescription": "Abs Workout - Lose Belly Fat helps you strengthen your core and reach your fitness goals with guided press training exercises, tutorials, and personalized programs. This enhanced build unlocks all premium features, so you can access the complete workout library and tracking tools without a subscription.\n\nAll paid content is available immediately. Enjoy full access to personalized abs programs, progress tracking, and exercise tutorials with no ads or purchase prompts. Simply install and start your core transformation right away.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04147.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04152.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04151.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04148.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04149.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04150.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.0.2",
-      "versionDate": "2026-12-14T08:11:33.245+00:00",
-      "versionDescription": "Premium features unlocked in this build. No purchase or subscription needed.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04153.ipa",
-      "size": 25064054,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.0.2",
-          "date": "2026-12-14T08:11:33.245+00:00",
-          "localizedDescription": "Premium features unlocked in this build. No purchase or subscription needed.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04153.ipa",
-          "size": 25064054,
-          "minOSVersion": "17.0"
         }
       ]
     }
