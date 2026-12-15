@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Jdwal - Soccer Simply",
+      "bundleIdentifier": "com.jdwel.app",
+      "developerName": "Mohammed Kishmiri",
+      "subtitle": "Premium unlocked: live match stats, lineups & more",
+      "localizedDescription": "Jdwal is a simple and easy-to-use soccer app for following live scores, stats, standings, matches, and more. This enhanced build unlocks premium features, giving you full access to match statistics and other advanced capabilities without restrictions.\n\nWith premium activated, you can follow detailed match statistics, view team lineups and formations, track player transfers, and enjoy live updates for results, standings, and scorers. The app also supports widgets, notifications for favorite teams and leagues, and works offline.\n\nStay on top of major competitions including Champions League, Premier League, La Liga, Serie A, Ligue 1, Bundesliga, MLS, and more, all in a clean and accessible interface.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10383.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10382.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10385.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10384.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10387.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10386.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.5.5",
+      "versionDate": "2026-12-15T04:06:44.038+00:00",
+      "versionDescription": "Premium features activated. Follow match statistics and enjoy full access to all advanced capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10388.ipa",
+      "size": 25804763,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "3.5.5",
+          "date": "2026-12-15T04:06:44.038+00:00",
+          "localizedDescription": "Premium features activated. Follow match statistics and enjoy full access to all advanced capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10388.ipa",
+          "size": 25804763,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "InCollage",
       "bundleIdentifier": "PhotoEditor.PhotoCollage.inCollage",
       "developerName": "InCollage",
@@ -30783,38 +30815,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04054.ipa",
           "size": 145602693,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Football Live TV: Match Score",
-      "bundleIdentifier": "com.rp.kickxfootball",
-      "developerName": "Ramesh Patel",
-      "subtitle": "Live match scores with unlocked premium features",
-      "localizedDescription": "Football Live TV: Match Score is your all-in-one companion for everything football, delivering real-time match updates, live scores, daily schedules, league standings, and top player stats. This enhanced build unlocks premium features so you can follow match results first-hand without restrictions.\n\nStay connected to the heart of global football with a sleek, easy-to-use interface that delivers lightning-fast data and insights. With unlocked premium features, you'll never miss a match, a goal, or a performance highlight.\n\nKey features include real-time match updates with minute-by-minute commentary, daily match schedules for all major competitions, top player statistics, and a built-in BMI calculator to track your fitness like a pro.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04136.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04134.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04138.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04137.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04135.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04133.jpg"
-      ],
-      "category": "Utilities",
-      "version": "6.0",
-      "versionDate": "2026-12-14T08:11:44.095+00:00",
-      "versionDescription": "Unlocked premium features for unrestricted access to live scores and match updates.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04139.ipa",
-      "size": 35909708,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "6.0",
-          "date": "2026-12-14T08:11:44.095+00:00",
-          "localizedDescription": "Unlocked premium features for unrestricted access to live scores and match updates.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04139.ipa",
-          "size": 35909708,
-          "minOSVersion": "15.0"
         }
       ]
     }
