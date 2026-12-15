@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Background Eraser: Remove BG",
+      "bundleIdentifier": "com.ca.bg.remover.image",
+      "developerName": "Tausif Akram",
+      "subtitle": "Remove image backgrounds instantly with AI",
+      "localizedDescription": "Background Eraser: Remove BG uses advanced AI to remove unwanted backgrounds from your photos in just a couple of taps. This enhanced build unlocks all premium features, so you can access the full editing toolkit without restrictions.\n\nTo activate the unlocked features, simply tap Restore Purchases after opening the app. Once enabled, you can remove backgrounds cleanly, refine edges, and export polished results for profiles, product shots, presentations, and creative projects. The app is designed for quick, professional-looking edits without the need for complex manual masking.\n\nEnjoy a streamlined background removal workflow with all premium tools available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14028.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14024.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14026.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14023.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14027.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14025.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.12",
+      "versionDate": "2026-12-15T15:41:21.079+00:00",
+      "versionDescription": "Version 1.12 includes performance improvements and bug fixes, with all premium features unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14029.ipa",
+      "size": 42008880,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.12",
+          "date": "2026-12-15T15:41:21.079+00:00",
+          "localizedDescription": "Version 1.12 includes performance improvements and bug fixes, with all premium features unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14029.ipa",
+          "size": 42008880,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Poster Generator: Flyer Maker",
       "bundleIdentifier": "app.arkStudio.posterMaker",
       "developerName": "ARK Studio LLC",
@@ -30395,38 +30427,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08338.ipa",
           "size": 66451844,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Solitaire Associations Journey",
-      "bundleIdentifier": "com.hitappsgames.wordsolitaire",
-      "developerName": "Hitapps Games LTD",
-      "subtitle": "Ad-free word solitaire with unlimited coins, jokers, hints & moves",
-      "localizedDescription": "Solitaire Associations Journey is a fresh twist on classic solitaire that blends relaxing card mechanics with clever word association puzzles. Sort word cards, discover hidden connections, and group them into the right categories across hundreds of engaging levels.\n\nThis enhanced build removes all advertisements and unlocks unlimited coins, unlimited wild jokers, unlimited undo, unlimited hints, and unlimited moves. You can play through every puzzle without interruptions, experiment freely with different card combinations, and never get stuck thanks to endless hints and undos.\n\nWhether you enjoy word games, brain teasers, or classic solitaire, this version lets you focus entirely on the logic and satisfaction of solving each association puzzle at your own pace.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08318.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08320.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08322.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08321.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08323.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08319.jpg"
-      ],
-      "category": "Games",
-      "version": "1.29.0",
-      "versionDate": "2026-12-14T18:15:36.203+00:00",
-      "versionDescription": "Version 1.29.0 includes new content and improvements. This build also features all ads removed and unlimited coins, wild jokers, undo, hints, and moves.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08324.ipa",
-      "size": 186361350,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.29.0",
-          "date": "2026-12-14T18:15:36.203+00:00",
-          "localizedDescription": "Version 1.29.0 includes new content and improvements. This build also features all ads removed and unlimited coins, wild jokers, undo, hints, and moves.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08324.ipa",
-          "size": 186361350,
-          "minOSVersion": "15.0"
         }
       ]
     }
