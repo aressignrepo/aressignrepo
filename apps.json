@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "StudyCards",
+      "bundleIdentifier": "com.cameronshemilt.StudyCards",
+      "developerName": "Cameron Shemilt",
+      "subtitle": "Premium unlocked flashcard app with iCloud storage optimization",
+      "localizedDescription": "StudyCards is a powerful flashcard app that helps you create and memorize information using spaced repetition. This enhanced build unlocks all premium features, giving you full access to advanced tools for a more efficient learning experience.\n\nWith premium activated, you can archive individual flashcards to keep your deck organized, improve iCloud storage management, and compress imported images and sketch previews to save valuable storage space. These enhancements make it easier to manage large collections of study materials across your devices.\n\nEnjoy seamless navigation with intuitive swipe controls, import and export flashcards to share with others, track your progress with detailed statistics, and personalize cards with Markdown formatting and images. Available on iPhone, iPad, and Mac with automatic syncing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10252.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10255.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10251.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10253.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10256.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10254.jpg"
+      ],
+      "category": "Education",
+      "version": "3.3.3",
+      "versionDate": "2026-12-15T04:00:58.46+00:00",
+      "versionDescription": "Premium features activated, including individual flashcard archiving, improved iCloud storage management, and image compression to save space.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10257.ipa",
+      "size": 74198332,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.3.3",
+          "date": "2026-12-15T04:00:58.46+00:00",
+          "localizedDescription": "Premium features activated, including individual flashcard archiving, improved iCloud storage management, and image compression to save space.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10257.ipa",
+          "size": 74198332,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Monument Valley 3",
       "bundleIdentifier": "org.nxnative.0100ec70226f0000",
       "developerName": "ustwo games",
@@ -30787,38 +30819,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03995.ipa",
           "size": 102428033,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Intermittent Fasting Tracker",
-      "bundleIdentifier": "com.leapfitness.fasting",
-      "developerName": "Leap Health",
-      "subtitle": "Unlocked fasting & water tracker with all premium features",
-      "localizedDescription": "Intermittent Fasting Tracker helps you monitor fasting hours and daily water intake needs. This enhanced build unlocks all premium features so you can access the complete fasting and hydration tracking experience without restrictions.\n\nWith the premium features unlocked, you can fully utilize the fasting timer, personalized fasting plans, water tracker, and detailed insights to support your health and weight management goals. The app provides a simple and effective way to stay on track with your intermittent fasting routine and daily hydration.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03859.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03861.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03860.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03864.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03863.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03862.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.6.7",
-      "versionDate": "2026-12-14T08:10:24.683+00:00",
-      "versionDescription": "Premium features unlocked in this version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03883.ipa",
-      "size": 166586318,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "2.6.7",
-          "date": "2026-12-14T08:10:24.683+00:00",
-          "localizedDescription": "Premium features unlocked in this version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03883.ipa",
-          "size": 166586318,
-          "minOSVersion": "15.5"
         }
       ]
     }
