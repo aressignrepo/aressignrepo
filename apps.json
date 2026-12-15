@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "IPTV Player M3U8 Xtream EPG",
+      "bundleIdentifier": "if.player.com",
+      "developerName": "Oleksandr Danchenko",
+      "subtitle": "Premium IPTV player with M3U, Xtream & EPG unlocked",
+      "localizedDescription": "Vixo is a powerful IPTV player for iPhone and iPad that supports M3U, M3U8, Xtream Codes, and EPG. This enhanced build unlocks all premium features, giving you full access to live TV, movies, series, catch-up archives, subtitles, Chromecast, and AirPlay without any restrictions.\n\nWith premium activated, you can add multiple playlists and EPG sources, use parental controls, browse movies and series from Xtream sources, and enjoy background playback, viewing history, favorites, and search across channels. The player also includes flexible settings, landscape mode, one-tap rotation, playback timer, and preview mode while browsing content.\n\nThis version is ready to use immediately after installation, with no ads or limitations. Simply add your IPTV subscription or playlist and start streaming your favorite channels in high quality.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10972.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10974.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10973.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10970.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10971.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10975.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.37.0",
+      "versionDate": "2026-12-15T04:38:59.285+00:00",
+      "versionDescription": "Premium features activated. Includes IPTV subscription player with full M3U, Xtream, and EPG support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10976.ipa",
+      "size": 61095069,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "2.37.0",
+          "date": "2026-12-15T04:38:59.285+00:00",
+          "localizedDescription": "Premium features activated. Includes IPTV subscription player with full M3U, Xtream, and EPG support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10976.ipa",
+          "size": 61095069,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Renovate AI - Home Remodel App",
       "bundleIdentifier": "app.renovateai",
       "developerName": "Trial and Error, Inc",
@@ -30770,38 +30802,6 @@
           "localizedDescription": "Now supports analog stick for improved control.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04711.ipa",
           "size": 487900440,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Tiny Wings+",
-      "bundleIdentifier": "com.andreasilliger.tinywingsarcade",
-      "developerName": "Andreas Illiger",
-      "subtitle": "One-tap arcade flying game with daily hills",
-      "localizedDescription": "Tiny Wings+ is a charming one-tap arcade game about the dream of flying with tiny wings. Slide down beautiful hills, flap at the right moment, and soar through the air before gravity pulls you back down. This enhanced build delivers the complete Tiny Wings experience with no modifications, staying true to the original award-winning gameplay.\n\nUse the hills as jumps to gain speed and fly as far as you can. The world changes every day with procedurally generated graphics, so each session looks and feels different. Watch out for the night and keep your momentum going to avoid losing your flying dream. Enjoy four game modes, daily challenges, and support for Games app challenges in the iOS 26 Beta Games app.\n\nOriginally chosen as iPhone Game of the Year in App Store Rewind 2011, Tiny Wings+ remains a simple, beautiful, and addictive arcade classic that is easy to pick up and hard to put down.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04768.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04772.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04771.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04769.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04773.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04770.jpg"
-      ],
-      "category": "Games",
-      "version": "1.2.1",
-      "versionDate": "2026-12-14T08:20:07.54+00:00",
-      "versionDescription": "This version includes bug fixes and adds support for Games app challenges in the iOS 26 Beta Games app.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04774.ipa",
-      "size": 40609722,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.2.1",
-          "date": "2026-12-14T08:20:07.54+00:00",
-          "localizedDescription": "This version includes bug fixes and adds support for Games app challenges in the iOS 26 Beta Games app.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04774.ipa",
-          "size": 40609722,
           "minOSVersion": "10.0"
         }
       ]
