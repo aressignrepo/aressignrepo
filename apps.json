@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "ImagineArt: AI Video Generator",
+      "bundleIdentifier": "com.vyro.Imagine",
+      "developerName": "vyro.ai pvt ltd",
+      "subtitle": "AI video & image generator with all premium features unlocked",
+      "localizedDescription": "ImagineArt is an AI-powered creative studio that turns your photos and text prompts into stunning videos, portraits, and artwork. This enhanced build unlocks all premium features, giving you unrestricted access to the full suite of AI generation and editing tools without any paywalls or subscription limits.\n\nWith all features unlocked, you can generate AI videos from images, create original artwork from text prompts, apply professional photo effects, remove backgrounds, and try viral effects like face swap and the Muscle Effect. The app is designed for creators making content for TikTok, Instagram, and YouTube Shorts, with fast image upload and quick startup times.\n\nThis version includes share-intent support for Imagine Agent, allowing you to share video or reel links from external apps to generate similar videos with custom modifications. The keyboard now opens automatically when the Agent screen or a New Chat is opened, and image upload performance has been optimized for faster transfer times.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15095.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15099.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15098.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15094.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15097.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15096.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "423",
+      "versionDate": "2026-12-15T19:02:15.16+00:00",
+      "versionDescription": "This build unlocks all premium features and includes share-intent support for Imagine Agent, optimized image upload performance, faster cold launch, and automatic keyboard opening on the Agent and New Chat screens.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15100.ipa",
+      "size": 86181492,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "423",
+          "date": "2026-12-15T19:02:15.16+00:00",
+          "localizedDescription": "This build unlocks all premium features and includes share-intent support for Imagine Agent, optimized image upload performance, faster cold launch, and automatic keyboard opening on the Agent and New Chat screens.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15100.ipa",
+          "size": 86181492,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Watermark Maker: Text On Photo",
       "bundleIdentifier": "com.watermark.www",
       "developerName": "Watermark",
@@ -30693,32 +30725,6 @@
           "localizedDescription": "Initial release of Zero the Kamikaze Squirrel version 1.0.3 for iPhone 16 and newer devices running iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09199.ipa",
           "size": 46189111,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "AM2R",
-      "bundleIdentifier": "org.nxnative.05450b00ba020000",
-      "developerName": "Nintendo Switch Games",
-      "subtitle": "Metroid fan game ported to iPhone with enhanced controls",
-      "localizedDescription": "AM2R (Another Metroid 2 Remake) is a fan-made remake of the classic Metroid II: Return of Samus, now ported to iPhone. This build brings the full adventure to mobile with optimized touch controls and support for newer devices.\n\nThis version is specifically built for iPhone 16 and newer models, requiring iOS 26 or later. It includes the complete game with all areas, bosses, and upgrades intact, along with touch-friendly controls and support for external gamepads. The port maintains the original's high-quality pixel art, soundtrack, and smooth gameplay.\n\nExperience Samus's mission to eradicate the Metroids on SR388 in this faithful remake, now playable on your iPhone with enhanced performance and compatibility.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09195.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.5.2",
-      "versionDate": "2026-12-15T00:31:13.443+00:00",
-      "versionDescription": "Initial release of AM2R 1.5.2 for iPhone, optimized for iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09196.ipa",
-      "size": 123820985,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.5.2",
-          "date": "2026-12-15T00:31:13.443+00:00",
-          "localizedDescription": "Initial release of AM2R 1.5.2 for iPhone, optimized for iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09196.ipa",
-          "size": 123820985,
           "minOSVersion": "26.0"
         }
       ]
