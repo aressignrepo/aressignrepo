@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Camera360-Selfie Editor",
+      "bundleIdentifier": "com.vstudio.camera360",
+      "developerName": "PinGuo Technology (HK) Co., Limited",
+      "subtitle": "Pro photo editing and selfie retouching with all features unlocked",
+      "localizedDescription": "Camera360 is a professional yet easy-to-use photo editing and selfie retouching app. This enhanced build unlocks all premium features and skips the payment page, giving you full access to every editing tool without any subscription or in-app purchase.\n\nUse Camera360 to retouch selfies with smooth skin, blemish removal, and natural-looking face and body reshaping. Apply a wide variety of filters, including Magic Sky, painting effects, anime styles, and cinematic movie filters. Add stickers and makeup to complete your look. All premium filters, stickers, and beautification tools are fully unlocked in this version.\n\nWith its intuitive interface and powerful editing suite, Camera360 makes it easy to turn any photo into a polished masterpiece. Enjoy unlimited access to all features with no paywalls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12903.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12908.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12904.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12907.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12905.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12906.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "10.02.33",
+      "versionDate": "2026-12-15T10:14:25.677+00:00",
+      "versionDescription": "Version 10.02.33 includes all premium features unlocked and the payment page bypassed, along with general bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12909.ipa",
+      "size": 360763109,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "10.02.33",
+          "date": "2026-12-15T10:14:25.677+00:00",
+          "localizedDescription": "Version 10.02.33 includes all premium features unlocked and the payment page bypassed, along with general bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12909.ipa",
+          "size": 360763109,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Add Music to Video, Maker",
       "bundleIdentifier": "com.hhp.musicVideo",
       "developerName": "Alan Cushway",
@@ -30755,38 +30787,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06858.ipa",
           "size": 175956836,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "BALL x PIT",
-      "bundleIdentifier": "com.devolverdigital.ballxpit",
-      "developerName": "Devolver",
-      "subtitle": "Unlocked roguelite with mod menu, god mode & 9999 damage",
-      "localizedDescription": "BALL x PIT is a brick-breaking, ball-fusing, base-building survival roguelite where you batter hordes of enemies with ricocheting balls and gather riches to expand your homestead. This enhanced build unlocks the full game and adds a powerful mod menu, giving you complete control over your run from the very first plunge.\n\nThe mod menu includes god mode so you never die, infinite resources with gold and materials that are never deducted, and a massive ball damage multiplier set to 9999 for instant enemy clears. All heroes, skills, stages, and upgrades are unlocked from the start, letting you experiment with every character and ability without grinding. To open the mod menu, simply tap the screen twice with three fingers.\n\nWhether you are looking to breeze through the pit or just want to test every hero and upgrade combination, this version delivers the full BALL x PIT experience with every restriction removed.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06747.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06748.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06751.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06750.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06749.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06752.jpg"
-      ],
-      "category": "Games",
-      "version": "1.310",
-      "versionDate": "2026-12-14T09:10:15.624+00:00",
-      "versionDescription": "Initial release of the enhanced build based on version 1.310. Includes full game unlock, god mode, infinite resources, 9999 ball damage, and all heroes, skills, stages, and upgrades unlocked via the hidden mod menu.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06753.ipa",
-      "size": 315750466,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.310",
-          "date": "2026-12-14T09:10:15.624+00:00",
-          "localizedDescription": "Initial release of the enhanced build based on version 1.310. Includes full game unlock, god mode, infinite resources, 9999 ball damage, and all heroes, skills, stages, and upgrades unlocked via the hidden mod menu.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06753.ipa",
-          "size": 315750466,
-          "minOSVersion": "15.0"
         }
       ]
     }
