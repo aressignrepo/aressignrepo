@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Yan - Glitch Art Photo Editor",
+      "bundleIdentifier": "com.hugo.glitch",
+      "developerName": "Chengdu Yichen Technology Co., Ltd",
+      "subtitle": "Glitch art photo editor with VHS, digicam & Y2K effects",
+      "localizedDescription": "Yan turns your photos into retro glitch art with 28 effects inspired by 90s VHS tapes, 2005 CCD digicams, CRT screens, and Y2K aesthetics. This enhanced build unlocks all Pro features, giving you full access to every effect and export option without restrictions.\n\nApply VHS tracking noise, color bleeds, and date stamps; recreate the bloom and light streaks of a point-and-shoot camera; add scanlines and phosphor glow; or melt your image with datamosh and time warp effects. The new ASCII Wind effect makes characters follow your photo's grain and sway like a breeze, with seamless looping video export and face detection to keep portraits still. All effects work live in the camera or on any photo from your library.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11891.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11892.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11896.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11894.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11893.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11895.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.9.0",
+      "versionDate": "2026-12-15T06:03:01.582+00:00",
+      "versionDescription": "Version 3.9.0 includes the new ASCII Wind Pro effect with seamless looping video export and face detection, plus all Pro features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11897.ipa",
+      "size": 45369860,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.9.0",
+          "date": "2026-12-15T06:03:01.582+00:00",
+          "localizedDescription": "Version 3.9.0 includes the new ASCII Wind Pro effect with seamless looping video export and face detection, plus all Pro features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11897.ipa",
+          "size": 45369860,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Video Remover: Storage Cleaner",
       "bundleIdentifier": "jp.shunsuke-osawa.VideoRemover",
       "developerName": "Osawa Shunsuke",
@@ -30783,38 +30815,6 @@
           "localizedDescription": "Version 1.0.11 includes the god mode, double damage, and movement speed mods. The base game also brings smoother practice matches, smarter bots, tablet layout fixes, and improved room code handling.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05778.ipa",
           "size": 332090881,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Mystic Messenger",
-      "bundleIdentifier": "com.Cheritz.MysticMessenger",
-      "developerName": "Cheritz Co., Ltd",
-      "subtitle": "Unlimited hourglasses, hearts & VIP unlocked",
-      "localizedDescription": "Mystic Messenger is an interactive story game where you chat with charming characters through a simulated messaging app. This enhanced build comes with a mod that gives you 8,988 hourglasses and 8,988 hearts, plus VIP activated, so you can unlock premium content and progress faster without grinding.\n\nWith the injected tweak, you can enjoy the full romance experience without worrying about resource limits. The mod provides a huge stash of hourglasses and hearts from the start, and VIP status is enabled, giving you access to exclusive features and perks. Dive into the story and make choices that shape your relationships, now with the freedom to explore all routes and content.\n\nWhether you're new to the game or replaying your favorite routes, this version lets you focus on the story and characters. The mod is seamlessly integrated, so you can play as usual while enjoying the benefits of unlimited resources and VIP access.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05804.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05801.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05797.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05795.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05796.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05798.jpg"
-      ],
-      "category": "Games",
-      "version": "1.24.17",
-      "versionDate": "2026-12-14T08:52:13.621+00:00",
-      "versionDescription": "Enhanced version with 8,988 hourglasses, 8,988 hearts, and VIP activated.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05807.ipa",
-      "size": 176407238,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.24.17",
-          "date": "2026-12-14T08:52:13.621+00:00",
-          "localizedDescription": "Enhanced version with 8,988 hourglasses, 8,988 hearts, and VIP activated.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05807.ipa",
-          "size": 176407238,
           "minOSVersion": "15.0"
         }
       ]
