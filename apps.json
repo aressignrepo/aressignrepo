@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Adobe Premiere: Video Editor",
+      "bundleIdentifier": "com.adobe.premiere.ios",
+      "developerName": "Adobe Inc.",
+      "subtitle": "Unlocked Premium video editor with AI tools & no watermark",
+      "localizedDescription": "Adobe Premiere mobile is a fast, AI-powered video editor built for creators who want professional results without complexity. This enhanced build unlocks the full Premium subscription, giving you access to all advanced editing tools, AI features, and exclusive content with no ads or watermarks.\n\nWith the Premium tier unlocked, you can edit on a precise multi-track timeline, apply AI-powered enhancements, and access Adobe's extensive library of free assets, templates, and sound effects. The app includes studio-quality audio tools, auto captions, and keyframe presets for polished animations. Simply sign in with any account, select the highest plan, and the Premium features will be activated after restarting the app.\n\nEnjoy a seamless editing experience with all Premium benefits available from the start, including advanced AI video generation, exclusive templates, and the ability to export without watermarks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12427.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12431.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12426.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12429.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12428.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12430.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "26.25.0",
+      "versionDate": "2026-12-15T08:16:29.284+00:00",
+      "versionDescription": "This version includes the Premium subscription unlock, providing access to all advanced editing tools, AI features, and exclusive content without ads or watermarks.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12432.ipa",
+      "size": 118965548,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "26.25.0",
+          "date": "2026-12-15T08:16:29.284+00:00",
+          "localizedDescription": "This version includes the Premium subscription unlock, providing access to all advanced editing tools, AI features, and exclusive content without ads or watermarks.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12432.ipa",
+          "size": 118965548,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Boomerang - Video Maker",
       "bundleIdentifier": "co.videobakery.BoomerangMaker",
       "developerName": "Video Bakery Ltd.",
@@ -30787,38 +30819,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06394.ipa",
           "size": 124448318,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Food Hunt: Pixel Puzzle",
-      "bundleIdentifier": "com.vigafun.funfinity.foodhunt",
-      "developerName": "FUNFINITY PTE. LTD",
-      "subtitle": "Unlimited coins, lives, boosts, instant win & free IAP",
-      "localizedDescription": "Food Hunt: Pixel Puzzle is a satisfying color-sort puzzle where the board itself is a hand-crafted pixel art image. Send your ants to devour matching colored blocks and clear the picture block by block. This enhanced build removes the grind and unlocks the full experience from the start.\n\nInside this version you get unlimited coins to spend freely, unlimited lives so you can keep playing without waiting, and unlimited boosters and speed boosts whenever you need them. An instant win option lets you clear a level with a tap, and all in-app purchases are unlocked for free so premium content is available without spending.\n\nEnjoy the pixel art puzzles with no resource limits, no paywalls, and no interruptions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06329.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06327.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06328.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06330.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06325.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06326.jpg"
-      ],
-      "category": "Games",
-      "version": "0.67",
-      "versionDate": "2026-12-14T09:01:15.031+00:00",
-      "versionDescription": "Version 0.67 includes unlimited coins, lives, boosters, and speed boosts, plus instant win and free in-app purchases for an unrestricted puzzle experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06332.ipa",
-      "size": 200178063,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.67",
-          "date": "2026-12-14T09:01:15.031+00:00",
-          "localizedDescription": "Version 0.67 includes unlimited coins, lives, boosters, and speed boosts, plus instant win and free in-app purchases for an unrestricted puzzle experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06332.ipa",
-          "size": 200178063,
-          "minOSVersion": "15.0"
         }
       ]
     }
