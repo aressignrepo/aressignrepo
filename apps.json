@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Photo - Text on Photos",
+      "bundleIdentifier": "com.rommanapps.Phonto",
+      "developerName": "Romman Smart Applications LLC",
+      "subtitle": "Arabic photo editor with unlocked premium features",
+      "localizedDescription": "Photo is a powerful Arabic photo editing app that lets you add text, stickers, and creative effects to your images. This enhanced build unlocks all premium features, giving you full access to every tool and option without any in-app purchases.\n\nAll paid features are unlocked, including advanced text styling, fonts, filters, and editing tools. The app provides a complete photo editing experience with no restrictions, allowing you to create and customize images freely.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14570.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14569.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14567.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14568.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14571.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0",
+      "versionDate": "2026-12-15T17:34:15.582+00:00",
+      "versionDescription": "Initial release with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14572.ipa",
+      "size": 16846933,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T17:34:15.582+00:00",
+          "localizedDescription": "Initial release with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14572.ipa",
+          "size": 16846933,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Design - Text & Emoji Editor",
       "bundleIdentifier": "com.rommanapps.photoshotred",
       "developerName": "Romman Smart Applications LLC",
@@ -30466,32 +30497,6 @@
           "localizedDescription": "Version 1.6 includes the ad-free modification for uninterrupted movie and series streaming.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08865.ipa",
           "size": 11763570,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Streameast",
-      "bundleIdentifier": "com.dreamora",
-      "developerName": "Dreamora",
-      "subtitle": "Ad-free live sports channels and streaming",
-      "localizedDescription": "Streameast is a streaming app for watching live sports and encrypted sports channels. This enhanced build removes advertisements for a cleaner, uninterrupted viewing experience.\n\nEnjoy access to premium sports channels without intrusive ads. The app is designed for smooth playback on iOS devices running iOS 10.0 or later, making it easy to follow live matches and events on the go.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08855.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.1.1",
-      "versionDate": "2026-12-14T21:24:29.745+00:00",
-      "versionDescription": "Initial release of Streameast 1.1.1 with ad-free sports channel streaming.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08856.ipa",
-      "size": 35233490,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.1.1",
-          "date": "2026-12-14T21:24:29.745+00:00",
-          "localizedDescription": "Initial release of Streameast 1.1.1 with ad-free sports channel streaming.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08856.ipa",
-          "size": 35233490,
           "minOSVersion": "10.0"
         }
       ]
