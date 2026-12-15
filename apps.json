@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Drawing: Sketch Pad & Paint",
+      "bundleIdentifier": "com.kairoos.sketch",
+      "developerName": "Kairoos Solutions SL",
+      "subtitle": "Unlocked art studio with watercolor, sketch, oils & PDF drawing",
+      "localizedDescription": "Drawing is a complete art studio for iPad and iPhone, letting you draw and write on PDFs, paint watercolors that flow and dry like the real thing, sketch in graphite and charcoal, and build up thick oil and acrylic paint using Apple Pencil, another stylus, or your finger. This enhanced build comes with all premium features unlocked, so you can access every tool and lesson without restrictions.\n\nWith the full feature set unlocked, you can explore four distinct ways to create: PDF Drawing for marking up any PDF or one of 200+ paper templates, Watercolor with wet paint that spreads, blooms, and dries on textured paper, Sketch for dry media on real paper grain from graphite to soft pastel, and Oils & Acrylics for thick paint with brush marks, ridges, and impasto. Apple Pencil pressure and tilt, palm rejection, and support for other styluses and fingers are available in every editor. Step-by-step lessons help you start, and your tools grow as you learn.\n\nAll premium tools, lessons, and creative modes are unlocked in this version, giving you the complete drawing experience without any in-app purchase barriers.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12272.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12273.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12274.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12275.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12276.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12277.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.0.2",
+      "versionDate": "2026-12-15T07:43:14.785+00:00",
+      "versionDescription": "Version 2.0.2 includes all premium features unlocked, with full access to PDF drawing, watercolor, sketch, and oils & acrylics modes. Optimized for the latest iOS and iPhone models.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12278.ipa",
+      "size": 315172480,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2.0.2",
+          "date": "2026-12-15T07:43:14.785+00:00",
+          "localizedDescription": "Version 2.0.2 includes all premium features unlocked, with full access to PDF drawing, watercolor, sketch, and oils & acrylics modes. Optimized for the latest iOS and iPhone models.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12278.ipa",
+          "size": 315172480,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Filmm: One-Tap Video Editor",
       "bundleIdentifier": "com.filmm.filmm",
       "developerName": "Midtone LLC",
@@ -30779,38 +30811,6 @@
           "localizedDescription": "Enhanced version 1.5.2 includes a mod menu with max health, max damage, speed boost, and free golden chest. Enjoy the latest multiplayer trials and chat system with added advantages.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06242.ipa",
           "size": 90882531,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Travel Town - Merge Adventure",
-      "bundleIdentifier": "io.randomco.travel",
-      "developerName": "Moon Active",
-      "subtitle": "Merge adventure with unlimited energy, coins & gems",
-      "localizedDescription": "Travel Town is a relaxing merge game where you combine objects to restore a charming seaside town, complete villager requests, and discover hundreds of items. This enhanced build adds powerful quality-of-life tweaks that remove the usual grind and let you focus on merging and building.\n\nWith this version, spending energy grants extra energy, so you can keep playing longer without waiting. You can merge any item to level up other items, making progression faster and more flexible. Bubbles and coins drop consistently, and opening any chest or bubble costs just one gem, so rare rewards are always within reach.\n\nWhether you are decorating the town or chasing rare merges, these tweaks make every session smoother and more rewarding.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06187.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06188.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06192.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06190.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06191.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06189.jpg"
-      ],
-      "category": "Games",
-      "version": "2.12.1871",
-      "versionDate": "2026-12-14T08:58:51.542+00:00",
-      "versionDescription": "Enhanced build with energy-on-spend, flexible merging, guaranteed bubble and coin drops, and one-gem chest and bubble unlocks.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06194.ipa",
-      "size": 152212519,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.12.1871",
-          "date": "2026-12-14T08:58:51.542+00:00",
-          "localizedDescription": "Enhanced build with energy-on-spend, flexible merging, guaranteed bubble and coin drops, and one-gem chest and bubble unlocks.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06194.ipa",
-          "size": 152212519,
           "minOSVersion": "15.0"
         }
       ]
