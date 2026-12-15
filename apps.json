@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Athkari Premium",
+      "bundleIdentifier": "com.mbh.athkari",
+      "developerName": "MBH LTD",
+      "subtitle": "Premium unlocked: Athkar, Quran, tasbih & reminders",
+      "localizedDescription": "Athkari helps you remember Allah throughout the day with morning and evening athkar, sleep duas, a digital tasbih counter, Quran reading, personal duas, and an offline Qibla compass. This enhanced build unlocks all premium features so you can focus fully on your worship without interruptions.\n\nPremium features are activated in this version, giving you complete access to reading athkar and the Holy Quran along with many additional benefits. You can set reminders for your daily remembrances, use voice counting for tasbih, customize your own athkar categories, and enjoy a seamless ad-free experience.\n\nEverything is included: morning, evening, and sleep athkar with individual counters, session mode for focused dhikr, multiple tasbih designs, the ability to add and edit your own athkar, and Ruqyah access right from the More page.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11032.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11031.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11027.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11029.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11028.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11025.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "3.8.40",
+      "versionDate": "2026-12-15T04:41:59.525+00:00",
+      "versionDescription": "Premium features activated. Full access to athkar, Quran, and all premium benefits.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11034.ipa",
+      "size": 33310544,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.8.40",
+          "date": "2026-12-15T04:41:59.525+00:00",
+          "localizedDescription": "Premium features activated. Full access to athkar, Quran, and all premium benefits.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11034.ipa",
+          "size": 33310544,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AI Captions for Videos: VidCap",
       "bundleIdentifier": "io.fadel.VidCap",
       "developerName": "Fadel.io OU",
@@ -30770,38 +30802,6 @@
           "localizedDescription": "Version 1.3.1 includes the full game with all core content and improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04795.ipa",
           "size": 770874280,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Sonic Racing",
-      "bundleIdentifier": "com.sega.kartios",
-      "developerName": "SEGA",
-      "subtitle": "Fast-paced multiplayer kart racing with Sonic characters",
-      "localizedDescription": "Sonic Racing brings the world's fastest hedgehog to the track in a high-speed multiplayer kart racing experience. Choose from 15 characters from the Sonic universe, each with unique abilities, and compete in races filled with power-ups, traps, and intense competition.\n\nThis version offers the complete arcade racing experience with single-player, local multiplayer, and online multiplayer modes. Collect wisps, set traps, and attack rivals as you speed through 15 tracks across 5 zones. Build your team to combine special abilities and gain the upper hand.\n\nKeep racing to earn rewards, complete challenges, and unlock more content. Whether you're playing solo or with friends around the world, Sonic Racing delivers fast, fun, and chaotic racing action.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04775.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04779.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04778.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04777.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04776.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04780.jpg"
-      ],
-      "category": "Games",
-      "version": "2.13.1",
-      "versionDate": "2026-12-14T08:23:05.304+00:00",
-      "versionDescription": "Bug fixes and refinements for a smoother racing experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04781.ipa",
-      "size": 518165462,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.13.1",
-          "date": "2026-12-14T08:23:05.304+00:00",
-          "localizedDescription": "Bug fixes and refinements for a smoother racing experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04781.ipa",
-          "size": 518165462,
           "minOSVersion": "10.0"
         }
       ]
