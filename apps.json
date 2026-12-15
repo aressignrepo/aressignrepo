@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Weardrobe - AI Virtual Try On",
+      "bundleIdentifier": "com.weardrobe.app",
+      "developerName": "Weardrobe",
+      "subtitle": "AI virtual try-on with all premium features unlocked",
+      "localizedDescription": "Weardrobe is an AI-powered virtual try-on app that lets you swap outfits in photos and preview new looks instantly. This enhanced build unlocks the premium features so you can explore the full AI wardrobe experience without restrictions.\n\nUse AI to change clothing in your photos, experiment with different styles, and see how outfits look before you buy. All premium options are unlocked in this version, giving you access to the complete set of virtual try-on tools and effects.\n\nThis build also includes stability fixes to help the app run smoothly on your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13622.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.0.6",
+      "versionDate": "2026-12-15T13:17:21.149+00:00",
+      "versionDescription": "Version 1.0.6 includes all premium features unlocked and stability improvements for a smoother AI virtual try-on experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13623.ipa",
+      "size": 45708689,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-15T13:17:21.149+00:00",
+          "localizedDescription": "Version 1.0.6 includes all premium features unlocked and stability improvements for a smoother AI virtual try-on experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13623.ipa",
+          "size": 45708689,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "SmoothCapture",
       "bundleIdentifier": "com.smoothcapture.ios",
       "developerName": "Vu Nguyen",
@@ -30668,37 +30694,6 @@
           "localizedDescription": "Version 3.24.1 includes the mod menu with free in-app purchase activation and general bug fixes.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07624.ipa",
           "size": 160749464,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Payback 2",
-      "bundleIdentifier": "net.apex-designs.payback2free",
-      "developerName": "Apex Designs Games LLP",
-      "subtitle": "GTA-style action with free in-game store purchases",
-      "localizedDescription": "Payback 2 is an action-packed open-world game that brings classic GTA-style gameplay to your mobile device. This enhanced version includes a free store feature, allowing you to make in-game purchases without spending real money—simply buy items and then cancel the transaction to unlock them for free.\n\nDive into a massive campaign with fifty varied events, from gang battles to rocket car races and tank duels. Take the action online to compete with friends or players worldwide in multiplayer modes. With the free store modification, you can access premium content, vehicles, and upgrades without any cost, giving you a significant advantage as you build your criminal empire.\n\nThe game offers intuitive controls, impressive visuals, and endless replayability. Whether you're completing missions, causing chaos in the city, or challenging others online, Payback 2 delivers non-stop excitement. This tweaked build ensures you can enjoy all the game's offerings without worrying about in-app expenses.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07639.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07640.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07641.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07638.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07642.jpg"
-      ],
-      "category": "Games",
-      "version": "2.106.19",
-      "versionDate": "2026-12-14T09:27:13.337+00:00",
-      "versionDescription": "Updated to version 2.106.19 with free store purchases enabled. Includes improved chat settings and multiplayer robustness.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07644.ipa",
-      "size": 156614381,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.106.19",
-          "date": "2026-12-14T09:27:13.337+00:00",
-          "localizedDescription": "Updated to version 2.106.19 with free store purchases enabled. Includes improved chat settings and multiplayer robustness.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07644.ipa",
-          "size": 156614381,
           "minOSVersion": "15.0"
         }
       ]
