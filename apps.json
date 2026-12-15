@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Discord - Talk, Play, Hang Out",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "Discord Inc.",
+      "subtitle": "Discord with plugin and theme support for a customized chat experience",
+      "localizedDescription": "Discord is the go-to place for voice, video, and text chat with friends and communities. This enhanced build adds the ability to install plugins and apply custom themes, giving you more control over how the app looks and works.\n\nWith plugin support, you can extend Discord's functionality beyond the standard experience, while custom themes let you personalize the interface to match your style. Everything else you love about Discord—group chats, low-latency streaming, custom emoji and stickers—remains fully intact.\n\nWhether you're gaming, hanging out, or building a community, this version lets you tailor the app to your preferences with plugins and themes.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04861.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04856.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04857.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04860.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04859.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04858.jpg"
+      ],
+      "category": "Social",
+      "version": "358.0",
+      "versionDate": "2026-12-15T05:06:30.387+00:00",
+      "versionDescription": "Version 358.0 includes support for installing add-ons and applying custom themes, along with the standard Discord bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11417.ipa",
+      "size": 114254477,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "358.0",
+          "date": "2026-12-15T05:06:30.387+00:00",
+          "localizedDescription": "Version 358.0 includes support for installing add-ons and applying custom themes, along with the standard Discord bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11417.ipa",
+          "size": 114254477,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "djay - DJ App & AI Mixer",
       "bundleIdentifier": "com.algoriddim.djay-iphone-free",
       "developerName": "Algoriddim GmbH",
@@ -30747,38 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05257.ipa",
           "size": 120494786,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Facebook Glow",
-      "bundleIdentifier": "com.facebook.Facebook",
-      "developerName": "Meta Platforms, Inc.",
-      "subtitle": "Ad-free Facebook with story saving, video downloads & more",
-      "localizedDescription": "Facebook Glow is an enhanced version of the Facebook app that removes ads and unwanted clutter while adding powerful saving and privacy tools. Built on the official Facebook experience, this tweaked build lets you browse without interruptions and take control of your feed.\n\nThe mod includes ad removal, hides People You May Know suggestions, and removes Reels from the home feed for a cleaner timeline. You can save videos, Reels, and stories directly to your device, confirm likes before they post, and hide interface buttons for a minimalist look. Long-press to save content quickly, view stories anonymously, disable auto-advance so stories don't skip, and automatically clear temporary files each time the app launches.\n\nEnjoy Facebook with fewer distractions, more privacy, and convenient saving options—all in one enhanced app.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05200.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05198.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05197.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05199.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05196.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05201.jpg"
-      ],
-      "category": "Social",
-      "version": "566.1.0",
-      "versionDate": "2026-12-14T08:32:10.344+00:00",
-      "versionDescription": "Updated to Facebook version 566.1.0 with all Glow tweaks included: ad removal, feed cleanup, story and video saving, anonymous story viewing, and more.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05202.ipa",
-      "size": 220182027,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "566.1.0",
-          "date": "2026-12-14T08:32:10.344+00:00",
-          "localizedDescription": "Updated to Facebook version 566.1.0 with all Glow tweaks included: ad removal, feed cleanup, story and video saving, anonymous story viewing, and more.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05202.ipa",
-          "size": 220182027,
-          "minOSVersion": "15.1"
         }
       ]
     }
