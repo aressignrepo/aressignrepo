@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "AR Drawing: Sketch & Draw",
+      "bundleIdentifier": "bhs.ardrawingtracetosketch.com",
+      "developerName": "AR Drawing",
+      "subtitle": "AR tracing app with all premium features unlocked",
+      "localizedDescription": "AR Drawing: Sketch & Draw turns your phone into an augmented reality tracing assistant. Point your camera at paper and overlay any reference image in real time, then follow the on-screen guide to sketch accurate outlines and proportions.\n\nThis enhanced build unlocks all premium features, so you can access the full set of tracing tools, image overlays, and drawing guides without restrictions. Stability fixes are also included to keep the camera overlay smooth and reliable while you draw.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13817.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.0",
+      "versionDate": "2026-12-15T14:38:24.965+00:00",
+      "versionDescription": "Initial release of the enhanced build with all premium features unlocked and stability fixes applied.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13818.ipa",
+      "size": 30649402,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T14:38:24.965+00:00",
+          "localizedDescription": "Initial release of the enhanced build with all premium features unlocked and stability fixes applied.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13818.ipa",
+          "size": 30649402,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Song AI - Music Generator",
       "bundleIdentifier": "com.eleven.music",
       "developerName": "Eleven Music",
@@ -30469,38 +30495,6 @@
           "localizedDescription": "Version 1.10.1 includes the full mod menu with damage, defense, attack speed, EXP, and currency multipliers, instant monster clear, and ad removal.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08003.ipa",
           "size": 188661693,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Heroine's Porter: Backpack RPG",
-      "bundleIdentifier": "com.villainchango.porter",
-      "developerName": "Jungho Jang",
-      "subtitle": "Backpack auto-battler RPG with one-hit kills & unlimited gold",
-      "localizedDescription": "Heroine's Porter: Backpack RPG is a roguelike backpack auto-battler where you pack items into a bag and your heroine fights on her own. This enhanced build adds a powerful set of gameplay modifiers that make every run effortless and rewarding.\n\nWith the included tweaks, you can defeat enemies in a single hit, become immune to death, take no damage, and guarantee victory in every battle. You also get unlimited gold to buy anything from the shop, so you can freely experiment with item combinations and heroines without any grind.\n\nPack wands, boomerangs, potions, and shields, merge identical items to level them up, and discover recipe combinations. Ten heroines and ten areas await, and with these enhancements you can enjoy the full experience without limits.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07985.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07983.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07988.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07998.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07995.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07984.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.8",
-      "versionDate": "2026-12-14T09:33:56.165+00:00",
-      "versionDescription": "Initial release of the enhanced build with one-hit kills, immortality, no damage, guaranteed wins, and unlimited gold.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08005.ipa",
-      "size": 211034573,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.8",
-          "date": "2026-12-14T09:33:56.165+00:00",
-          "localizedDescription": "Initial release of the enhanced build with one-hit kills, immortality, no damage, guaranteed wins, and unlimited gold.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08005.ipa",
-          "size": 211034573,
           "minOSVersion": "15.0"
         }
       ]
