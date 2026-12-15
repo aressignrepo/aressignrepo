@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "KoTranslate: Korean Translator",
+      "bundleIdentifier": "com.translate.korean",
+      "developerName": "Xingyan Cao",
+      "subtitle": "Korean-English translator with all premium features unlocked",
+      "localizedDescription": "KoTranslate is a professional Korean to English translation app that makes communication effortless. This enhanced build unlocks all premium features, giving you full access to every translation tool without any in-app purchases.\n\nEnjoy instant voice-to-voice conversations, accurate text translation, and fast photo translation by simply pointing your camera at Korean text. The app also includes transliteration, favorites, history, and the ability to listen to translations in male or female voices. Whether you're studying Korean or traveling, KoTranslate is your essential companion.\n\nAll features are fully unlocked in this version, so you can translate, learn, and communicate without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15078.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15080.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15077.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15081.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15079.jpg"
+      ],
+      "category": "Education",
+      "version": "1.0.1",
+      "versionDate": "2026-12-15T18:55:22.365+00:00",
+      "versionDescription": "Version 1.0.1 includes all premium features unlocked for free, providing full access to voice, text, and photo translation.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15082.ipa",
+      "size": 9686077,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-15T18:55:22.365+00:00",
+          "localizedDescription": "Version 1.0.1 includes all premium features unlocked for free, providing full access to voice, text, and photo translation.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15082.ipa",
+          "size": 9686077,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AI Photo Enhancer and Upscaler",
       "bundleIdentifier": "com.ai.photo.enhancer.enhance.blurry.image.quality",
       "developerName": "Asad Ahsan",
@@ -30682,32 +30713,6 @@
           "localizedDescription": "Initial release of ReTurn - Runaway for iPhone 16 and newer, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09189.ipa",
           "size": 322366280,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Knightin'+",
-      "bundleIdentifier": "org.nxnative.01005f8010d98000",
-      "developerName": "NxNative",
-      "subtitle": "Nintendo Switch action game ported for iPhone 16 and newer",
-      "localizedDescription": "Knightin'+ is a fast-paced action game originally released for Nintendo Switch, now available as a ported IPA for iPhone. This build brings the full game experience to mobile, with no injected tweaks or modifications — it is a direct port of the original title.\n\nThis version is specifically built for iPhone 16 and newer models and requires iOS 26.0 or later to run. It delivers the same core gameplay, controls, and content as the Switch release, optimized for the latest iPhone hardware. No additional features, unlocks, or changes have been added beyond the base game.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09186.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T00:22:57.843+00:00",
-      "versionDescription": "Initial release of Knightin'+ version 1.0.0 for iPhone 16 and newer, requiring iOS 26.0 or later. This is a direct port of the Nintendo Switch game with no additional modifications.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09187.ipa",
-      "size": 52640702,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T00:22:57.843+00:00",
-          "localizedDescription": "Initial release of Knightin'+ version 1.0.0 for iPhone 16 and newer, requiring iOS 26.0 or later. This is a direct port of the Nintendo Switch game with no additional modifications.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09187.ipa",
-          "size": 52640702,
           "minOSVersion": "26.0"
         }
       ]
