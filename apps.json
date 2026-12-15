@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sunrise Sunset Time SolarWatch",
+      "bundleIdentifier": "com.fifteenjugglers.solarwatch",
+      "developerName": "Fifteen Jugglers Software UG",
+      "subtitle": "Premium unlocked solar tracker with AR, maps & alerts",
+      "localizedDescription": "SolarWatch is the ultimate companion for outdoor enthusiasts and photographers, providing accurate sunrise, sunset, twilight times, and solar eclipse information. This enhanced build unlocks all premium features, giving you full access to interactive maps, augmented reality, and customizable alerts to help you choose the best time and location for viewing and photography.\n\nWith premium activated, you can plan your day with confidence using accurate sun-tracking for your location, AR mode and map overlays for perfect photo planning, and convenient widgets for your Home Screen, Lock Screen, and Watch. Never miss a perfect moment again with customizable solar alarms.\n\nExplore the new Map tab showing day, night, and twilight across the globe, zoom in to see sunlight and shadows in 3D, and jump to sunrise, solar noon, sunset, or the solstices to see which way each location faces.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10523.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10524.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10528.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10525.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10527.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10526.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2026.28",
+      "versionDate": "2026-12-15T04:14:35.403+00:00",
+      "versionDescription": "Premium features unlocked. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10529.ipa",
+      "size": 75335335,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2026.28",
+          "date": "2026-12-15T04:14:35.403+00:00",
+          "localizedDescription": "Premium features unlocked. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10529.ipa",
+          "size": 75335335,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "TapeKit - Lab of Top Widgets & GIF",
       "bundleIdentifier": "com.widget-kid",
       "developerName": "Pavel Serdziukou",
@@ -30794,38 +30826,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04314.ipa",
           "size": 30204901,
           "minOSVersion": "12.0"
-        }
-      ]
-    },
-    {
-      "name": "Abs Workout: Six Pack Training",
-      "bundleIdentifier": "absworkout.sixpack.abs",
-      "developerName": "Vladica Stankovic",
-      "subtitle": "Unlocked premium features for six pack abs training",
-      "localizedDescription": "Abs Workout is a personal trainer app that helps you build an amazing six pack body and core strength using personalized abs challenges. This enhanced build unlocks premium features, giving you full access to all workout plans and advanced training tools without restrictions.\n\nWith the premium features unlocked, you can enjoy personalized abs workout plans tailored to your goal and fitness level, belly fat burning workouts that combine low and high-intensity exercises, and scientifically proven HIIT and Tabata training techniques. Lose belly fat, burn calories, and get a flat stomach with the complete flat stomach workout.\n\nAll exercises, including sit ups, crunches, and other ab exercises, are available in this unlocked version, ensuring you have everything you need to achieve ripped abs and improve your cardiovascular health.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04279.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04277.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04276.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04280.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04281.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04278.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.0.5",
-      "versionDate": "2026-12-14T08:12:52.363+00:00",
-      "versionDescription": "Unlocked premium features for full access to all workout plans and training tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04302.ipa",
-      "size": 32496350,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "1.0.5",
-          "date": "2026-12-14T08:12:52.363+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all workout plans and training tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04302.ipa",
-          "size": 32496350,
-          "minOSVersion": "13.0"
         }
       ]
     }
