@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Invitation Maker & RSVP",
+      "bundleIdentifier": "com.invitation.maker.poster.cards.template",
+      "developerName": "CONTENT ARCADE (UK) LTD.",
+      "subtitle": "Design custom invitations with all premium features unlocked",
+      "localizedDescription": "Invitation Maker & RSVP is a powerful design tool for creating beautiful invitations and greeting cards for birthdays, weddings, parties, baby showers, and all your special occasions. This enhanced build unlocks all premium features, giving you full access to every template, design element, and export option without any restrictions.\n\nAll premium content is unlocked, including exclusive invitation templates, advanced editing tools, and the ability to remove watermarks. You can freely customize cards with your own text, stickers, and backgrounds, and export high-quality designs ready to share. The app also supports RSVP tracking for your events, making it easy to manage guest responses.\n\nWith the premium features unlocked, you can enjoy an ad-free experience and create unlimited invitations with no limitations. Whether you're planning a small gathering or a large celebration, this app provides everything you need to design stunning cards that impress your guests.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13311.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13312.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13314.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13315.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13313.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13316.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.5.3",
+      "versionDate": "2026-12-15T11:59:20.587+00:00",
+      "versionDescription": "This version includes all premium features unlocked, allowing you to design and export invitations without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13317.ipa",
+      "size": 237402692,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.5.3",
+          "date": "2026-12-15T11:59:20.587+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, allowing you to design and export invitations without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13317.ipa",
+          "size": 237402692,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Mural Maker by Da Vinci Eye",
       "bundleIdentifier": "com.cubemg.muralmaker",
       "developerName": "Da Vinci Eye LLC",
@@ -30701,38 +30733,6 @@
           "localizedDescription": "Updated to version 20.5.3 with the mod menu including one-hit kill, skip enemy turn, always 3 stars, no skill cost, double attack, and double defense.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07366.ipa",
           "size": 143817938,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Micro RPG",
-      "bundleIdentifier": "com.joliyeti.microrpg",
-      "developerName": "JoliYeti Games inc.",
-      "subtitle": "Turn-based RPG with damage, defense & coin multipliers",
-      "localizedDescription": "Micro RPG is a turn-based adventure that blends reflex, strategy, and luck with a unique spinning combat system. This enhanced build includes a mod menu that gives you powerful multipliers and removes ads, letting you focus on the fun.\n\nThe mod menu adds damage multiplier, defense multiplier, and coin multiplier, so you can boost your combat stats and earnings. Coins increase when you spend them, and the King's Ticket has been purchased for you. Ads are completely removed for uninterrupted play.\n\nEnjoy the campaign across 13 worlds with boss fights, collect amazing weapons and heroes, and take on special events with your enhanced abilities.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07353.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07356.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07354.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07355.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07357.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07358.jpg"
-      ],
-      "category": "Games",
-      "version": "1.31.5",
-      "versionDate": "2026-12-14T09:19:51.484+00:00",
-      "versionDescription": "Version 1.31.5 includes the mod menu with damage, defense, and coin multipliers, coin gain on spending, King's Ticket unlocked, and all ads removed.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07365.ipa",
-      "size": 135512227,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.31.5",
-          "date": "2026-12-14T09:19:51.484+00:00",
-          "localizedDescription": "Version 1.31.5 includes the mod menu with damage, defense, and coin multipliers, coin gain on spending, King's Ticket unlocked, and all ads removed.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07365.ipa",
-          "size": 135512227,
           "minOSVersion": "15.0"
         }
       ]
