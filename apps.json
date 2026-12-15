@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "FreePDF - PDF Editor & Reader",
+      "bundleIdentifier": "com.kairoos.freepdf",
+      "developerName": "Kairoos Solutions SL",
+      "subtitle": "Unlocked PDF editor with scanning, annotation, signing & AI tools",
+      "localizedDescription": "FreePDF is a comprehensive PDF editor and reader for iPhone, iPad, and Mac, designed for professionals, students, and anyone who works with documents. This enhanced build unlocks the app's premium features, giving you full access to advanced editing, scanning, conversion, and AI-powered tools without restrictions.\n\nWith the unlocked features, you can scan physical documents and photos into editable PDFs, annotate and highlight files, fill out forms, add signatures, and insert rich text, images, and tables. The app also includes an AI Assistant and Writing Helper to speed up document work, while all processing stays on your device for privacy and security.\n\nWhether you need to manage contracts, study materials, or everyday paperwork, FreePDF provides a complete, secure PDF workflow with a clean and intuitive interface.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13389.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13388.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13391.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13393.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13392.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13390.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.7.0",
+      "versionDate": "2026-12-15T12:19:03.382+00:00",
+      "versionDescription": "Version 1.7.0 with all premium features unlocked, including scanning, advanced PDF editing, annotation, signing, and AI-powered writing tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13394.ipa",
+      "size": 194772649,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-15T12:19:03.382+00:00",
+          "localizedDescription": "Version 1.7.0 with all premium features unlocked, including scanning, advanced PDF editing, annotation, signing, and AI-powered writing tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13394.ipa",
+          "size": 194772649,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "eLogoMaker - Gaming Logo Maker",
       "bundleIdentifier": "com.azmobile.esport.gaming.logo.maker",
       "developerName": "MAXLABS COMPANY LIMITED",
@@ -30695,38 +30727,6 @@
           "localizedDescription": "Version 3.58 includes the full mod menu with free IAP, unlimited auto-revive, health/damage adjustments, skill disc controls, and avatar/frame options.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07387.ipa",
           "size": 290179525,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Candy Crush Solitaire",
-      "bundleIdentifier": "com.midasplayer.apps.candysolitaire",
-      "developerName": "King",
-      "subtitle": "TriPeaks solitaire with unlimited gifts and mod menu",
-      "localizedDescription": "Candy Crush Solitaire is a TriPeaks solitaire card game from the makers of Candy Crush Saga, combining classic solitaire gameplay with candy-themed blockers and boosters. This enhanced build includes a built-in mod menu that unlocks a wide range of premium and progression features, giving you more control over your solitaire experience.\n\nThe mod menu is accessed through the Settings, where you can enable one feature at a time using the \"?\" button. Available options include unlimited free gifts from the store, a purchased season ticket, and the ability to add coins, energy, and various boosters such as color bomb boosters, UFO boosters, and lollipops. You can also add swap cards, undo options, extra moves, free entries, win streak slot boosters, and album cards. Additional tools let you advance to the next level, complete postcards, add stars to the leaderboard, and complete the season ticket instantly.\n\nEnjoy the familiar Candy Crush Solitaire gameplay with the added flexibility of these mod features, designed to enhance your progression and customization.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07430.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07431.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07434.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07432.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07433.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07435.jpg"
-      ],
-      "category": "Games",
-      "version": "1.39.31",
-      "versionDate": "2026-12-14T09:22:21.964+00:00",
-      "versionDescription": "Updated to version 1.39.31 with a built-in mod menu that includes unlimited free gifts, a purchased season ticket, and options to add coins, energy, boosters, and more.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07436.ipa",
-      "size": 248646173,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.39.31",
-          "date": "2026-12-14T09:22:21.964+00:00",
-          "localizedDescription": "Updated to version 1.39.31 with a built-in mod menu that includes unlimited free gifts, a purchased season ticket, and options to add coins, energy, boosters, and more.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07436.ipa",
-          "size": 248646173,
           "minOSVersion": "15.0"
         }
       ]
