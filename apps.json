@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Reveri Relief in Minutes",
+      "bundleIdentifier": "com.reveri.reverihealth",
+      "developerName": "Reveri Health, Inc.",
+      "subtitle": "Premium unlocked: guided self-hypnosis for stress, pain & sleep",
+      "localizedDescription": "Reveri delivers guided, interactive self-hypnosis sessions developed with Stanford's Dr. David Spiegel, grounded in over 50 years of clinical research. This enhanced build unlocks all Premium features, giving you full access to every session and tool designed to reduce stress, relieve pain, and improve sleep—without drugs or side effects.\n\nThe app adapts to you in real time. Close your eyes, answer a few questions, and let your mind calm your body. Most users feel meaningful relief in their first 10-minute session. With Premium activated, you can explore the complete library of clinically-based sessions and personalized experiences, all ad-free and fully unlocked.\n\nNo subscription required. Experience the full power of clinical self-hypnosis, backed by science, and take control of your well-being today.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11220.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11223.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11224.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11222.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11221.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11225.jpg"
+      ],
+      "category": "Utilities",
+      "version": "4.19.0",
+      "versionDate": "2026-12-15T04:51:39.293+00:00",
+      "versionDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep improvement.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11226.ipa",
+      "size": 94689938,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "4.19.0",
+          "date": "2026-12-15T04:51:39.293+00:00",
+          "localizedDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep improvement.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11226.ipa",
+          "size": 94689938,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "VideoLUT",
       "bundleIdentifier": "com.xcstudio.LUT-Master",
       "developerName": "Enrique Garcia",
@@ -30750,38 +30782,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05057.ipa",
           "size": 178923673,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Instagram Regram",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "Instagram, Inc.",
-      "subtitle": "Enhanced Instagram with privacy tools, downloads & more",
-      "localizedDescription": "Instagram Regram is a modified version of Instagram that adds powerful privacy and convenience features on top of the familiar photo and video sharing experience. This enhanced build lets you browse, chat, and share while giving you more control over your content and interactions.\n\nWith Regram, you can keep deleted messages, read direct messages without the sender knowing, hide your typing indicator in chats, and stop stories from automatically advancing to the next one. You can also view and download profile pictures, copy text from captions, comments, bios, and usernames, and enjoy many other tweaks designed to improve your everyday Instagram use.\n\nSimply log in with any account to start using the enhanced features. If some options are not active right away, change the app language in the tool's settings to refresh them.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04941.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04942.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04944.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04943.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04945.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04946.jpg"
-      ],
-      "category": "Social",
-      "version": "457.0.0",
-      "versionDate": "2026-12-14T08:29:37.415+00:00",
-      "versionDescription": "Initial release of Instagram Regram based on Instagram version 457.0.0. Includes privacy enhancements, message retention, profile picture downloads, and text copying tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04953.ipa",
-      "size": 381977245,
-      "minOSVersion": "16.3",
-      "versions": [
-        {
-          "version": "457.0.0",
-          "date": "2026-12-14T08:29:37.415+00:00",
-          "localizedDescription": "Initial release of Instagram Regram based on Instagram version 457.0.0. Includes privacy enhancements, message retention, profile picture downloads, and text copying tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04953.ipa",
-          "size": 381977245,
-          "minOSVersion": "16.3"
         }
       ]
     }
