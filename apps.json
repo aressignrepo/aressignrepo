@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo To Artwork",
+      "bundleIdentifier": "com.photoeditor.PhotoArtWork",
+      "developerName": "Vineeta Yadav",
+      "subtitle": "Turn photos into pencil sketches, paintings & artist styles",
+      "localizedDescription": "Photo To Artwork transforms your photos into stunning artwork in seconds. This enhanced build unlocks the premium features, giving you full access to pencil sketch, oil painting, cartoon, cross-stitch, and famous artist styles such as Van Gogh, Picasso, Monet, and Da Vinci.\n\nPowered by machine learning and neural networks, the app also includes a complete photo editing toolkit with text overlays, filters, effects, frames, borders, and stickers to refine your creations. All premium options are unlocked in this version, so you can explore every artistic style and editing tool without restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14984.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14986.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14989.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14985.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14987.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14988.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.9",
+      "versionDate": "2026-12-15T18:30:40.439+00:00",
+      "versionDescription": "Version 2.9 includes all premium features unlocked, with access to every artistic style and editing tool.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14990.ipa",
+      "size": 18576710,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.9",
+          "date": "2026-12-15T18:30:40.439+00:00",
+          "localizedDescription": "Version 2.9 includes all premium features unlocked, with access to every artistic style and editing tool.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14990.ipa",
+          "size": 18576710,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Photo to Sketch - Drawify",
       "bundleIdentifier": "pencil.sketch.pencilsketch.pencilsketchphotoeditor.sketchpic",
       "developerName": "YAWAI LLC",
@@ -30658,32 +30690,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09117.ipa",
           "size": 507786597,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Cramped Room of Death",
-      "bundleIdentifier": "org.nxnative.01002a3017de2000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch dungeon crawler ported for iPhone 16 and newer",
-      "localizedDescription": "Cramped Room of Death is a challenging dungeon-crawling puzzle game where every move counts. This build is a Nintendo Switch game ported to run on iPhone 16 and newer devices, requiring iOS 26 or later.\n\nNavigate tight, trap-filled rooms, solve environmental puzzles, and survive deadly encounters as you push your way through each level. The port preserves the original Switch gameplay experience for supported iPhones.\n\nCompatibility is limited to iPhone 16 and above running iOS 26 or higher. No additional tweaks or modifications are included in this IPA.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09118.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "0.22.5",
-      "versionDate": "2026-12-14T23:44:52.703+00:00",
-      "versionDescription": "Version 0.22.5 brings the Nintendo Switch port of Cramped Room of Death to iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09119.ipa",
-      "size": 143081812,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "0.22.5",
-          "date": "2026-12-14T23:44:52.703+00:00",
-          "localizedDescription": "Version 0.22.5 brings the Nintendo Switch port of Cramped Room of Death to iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09119.ipa",
-          "size": 143081812,
-          "minOSVersion": "26.0"
         }
       ]
     }
