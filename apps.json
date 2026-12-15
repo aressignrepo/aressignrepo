@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MatchColors AI",
+      "bundleIdentifier": "com.xcstudio.matchcolours",
+      "developerName": "talonsodev",
+      "subtitle": "AI color matching and grading with all premium features unlocked",
+      "localizedDescription": "MatchColors AI is a powerful color grading app that uses advanced AI to transfer color palettes between images and videos, colorize black-and-white photos, and fine-tune your creations with professional editing tools. This enhanced build comes with all premium features unlocked, giving you full access to the complete color matching and editing toolkit without any restrictions.\n\nWith MatchColors AI, you can effortlessly match colors from a reference image or video to your target media in just a few taps. The AI engine leverages millions of pre-calculated variables to apply hues with precision, ensuring consistent, high-quality results whether you're unifying the look of multiple shots or creating a cohesive aesthetic. You can also bring historical black-and-white photos to life with accurate colorization, and use the intuitive editing tools to adjust and perfect every detail.\n\nAll premium features are unlocked in this version. If the features do not activate automatically after installation, simply tap Restore Purchases to enable them. Enjoy unlimited access to AI color transfer, colorization, and professional-grade editing tools.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13025.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13028.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13029.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13030.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13027.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13026.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.64",
+      "versionDate": "2026-12-15T10:47:08.708+00:00",
+      "versionDescription": "Version 2.64 includes stability improvements and bug fixes, with all premium features unlocked. If features do not activate automatically, use Restore Purchases.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13031.ipa",
+      "size": 221885418,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "2.64",
+          "date": "2026-12-15T10:47:08.708+00:00",
+          "localizedDescription": "Version 2.64 includes stability improvements and bug fixes, with all premium features unlocked. If features do not activate automatically, use Restore Purchases.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13031.ipa",
+          "size": 221885418,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Brow Stylist - Perfect Brows",
       "bundleIdentifier": "com.ftw-labs.perfectbrowsai",
       "developerName": "ALAATTIN OZKAYA",
@@ -30747,38 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06981.ipa",
           "size": 152498996,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Hockey All Stars 24",
-      "bundleIdentifier": "com.distinctivegames.hockeyallstars2",
-      "developerName": "Distinctive Games",
-      "subtitle": "Debug menu unlocked for advanced game testing",
-      "localizedDescription": "Hockey All Stars 24 brings fast-paced hockey action to your device. Build your dream team, customize jerseys and logos, and compete in the All-Star League or Club Mode against players worldwide. This enhanced build includes a hidden Debug Menu that gives you access to developer tools and settings normally unavailable in the standard version.\n\nThe Debug Menu allows you to tweak various game parameters, test features, and explore behind-the-scenes options. Whether you're curious about game mechanics or want to experiment with different settings, this version provides additional flexibility beyond the standard gameplay.\n\nEnjoy the core hockey experience with the added benefit of developer-level access. Deke, slap shot, and fight your way to victory while exploring the extra tools included in this modified IPA.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06889.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06886.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06887.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06891.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06890.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06888.jpg"
-      ],
-      "category": "Games",
-      "version": "2.4.0",
-      "versionDate": "2026-12-14T09:12:20.336+00:00",
-      "versionDescription": "Version 2.4.0 includes the Debug Menu, providing access to hidden development tools and settings.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06893.ipa",
-      "size": 360828359,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "2.4.0",
-          "date": "2026-12-14T09:12:20.336+00:00",
-          "localizedDescription": "Version 2.4.0 includes the Debug Menu, providing access to hidden development tools and settings.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06893.ipa",
-          "size": 360828359,
-          "minOSVersion": "13.0"
         }
       ]
     }
