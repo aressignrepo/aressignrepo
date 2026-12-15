@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Moon Phase Calendar Plus",
+      "bundleIdentifier": "nz.co.petesmith.moonphasefree",
+      "developerName": "Fascinating Projects",
+      "subtitle": "Premium unlocked moon phases, rise/set times & alerts",
+      "localizedDescription": "Moon Phase Calendar Plus gives you accurate lunar information for your exact location, including the current moon phase, real-time appearance, moonrise and moonset times, and a countdown to the next lunar phase. This enhanced build unlocks all premium features so you can access every tool without restrictions.\n\nWith premium activated, you get full access to detailed moon data, a calendar view of past and future phases, a moon locator compass, and notifications for upcoming lunar events. The app provides precise timing down to the minute for full moons, new moons, and quarter phases, helping you plan lunar activities with confidence.\n\nEnjoy a clean, ad-free experience with all advanced features available immediately. Whether you're an astronomer, photographer, or simply moon-curious, this version delivers the complete lunar toolkit.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11641.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11642.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11644.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11646.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11643.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11645.jpg"
+      ],
+      "category": "Utilities",
+      "version": "8.10.1",
+      "versionDate": "2026-12-15T05:19:14.856+00:00",
+      "versionDescription": "Premium features activated. Includes accurate moon information, phase countdown, and lunar event notifications.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11647.ipa",
+      "size": 43939641,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "8.10.1",
+          "date": "2026-12-15T05:19:14.856+00:00",
+          "localizedDescription": "Premium features activated. Includes accurate moon information, phase countdown, and lunar event notifications.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11647.ipa",
+          "size": 43939641,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Windy.com: Weather & Radar",
       "bundleIdentifier": "com.windytv.ios",
       "developerName": "Windyty, SE",
@@ -30778,38 +30810,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05495.ipa",
           "size": 56395277,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Text Summarizer",
-      "bundleIdentifier": "com.summarisingtool.textsummarizer",
-      "developerName": "Clixade Ltd",
-      "subtitle": "AI summarizer with all premium features unlocked",
-      "localizedDescription": "Text Summarizer is a powerful AI-powered tool that instantly condenses long articles, documents, videos, and web pages into clear, concise summaries. This enhanced build comes with all premium features unlocked, giving you full access to the complete AI toolkit without any restrictions.\n\nWith this version, you can generate bullet-point summaries, create complete AI reports, build quizzes and study notes, paraphrase text in any tone, translate results into any language, and ask AI follow-up questions directly from the summary screen. Everything is available from the start, so you can dive straight into summarizing and rewriting content without encountering paywalls or limits.\n\nWhether you're a student, researcher, or professional, this unlocked version lets you process text, articles, online videos, websites, and ebooks effortlessly. Enjoy the full power of AI-driven summarization and paraphrasing with no feature locks.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05388.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05400.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05396.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05389.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05390.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05387.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.4.5",
-      "versionDate": "2026-12-14T08:36:04.507+00:00",
-      "versionDescription": "Version 1.4.5 includes all premium features unlocked, allowing unlimited access to AI summarization, paraphrasing, translation, and report generation.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05472.ipa",
-      "size": 44507279,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "1.4.5",
-          "date": "2026-12-14T08:36:04.507+00:00",
-          "localizedDescription": "Version 1.4.5 includes all premium features unlocked, allowing unlimited access to AI summarization, paraphrasing, translation, and report generation.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05472.ipa",
-          "size": 44507279,
-          "minOSVersion": "15.6"
         }
       ]
     }
