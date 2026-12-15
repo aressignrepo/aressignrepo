@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Mural Maker by Da Vinci Eye",
+      "bundleIdentifier": "com.cubemg.muralmaker",
+      "developerName": "Da Vinci Eye LLC",
+      "subtitle": "Unlocked pro features for AR mural projection and design",
+      "localizedDescription": "Mural Maker by Da Vinci Eye is the ultimate app for artists who want to create massive drawings and paintings on walls, canvases, sidewalks, buildings, streets, signs, chalkboards, and even rugs. This enhanced build unlocks all premium features, giving you full access to the app's advanced tools without any restrictions.\n\nWith the unlocked pro features, you can use the app's powerful AR tracking to remember the exact position of your project and re-align your reference image over your artwork, making it easy to take breaks and resume work. The app also includes image design tools to help you prepare and project your artwork with precision. Whether you're a professional muralist or a hobbyist, this version provides the complete experience with all features enabled.\n\nNote that to use Mural Maker, you will need two iOS devices: one to function as a video camera and the other to display the live video feed in your hand. The app works with any combination of iPads and iPhones.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13304.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13305.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13307.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13306.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13308.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13309.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.1.3",
+      "versionDate": "2026-12-15T11:57:17.359+00:00",
+      "versionDescription": "This version includes all premium features unlocked, allowing full access to AR tracking and image design tools for mural creation.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13310.ipa",
+      "size": 145369262,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "2.1.3",
+          "date": "2026-12-15T11:57:17.359+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, allowing full access to AR tracking and image design tools for mural creation.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13310.ipa",
+          "size": 145369262,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Vmoon - Video Editor & Maker",
       "bundleIdentifier": "com.csj.video",
       "developerName": "Su Juan Chen",
@@ -30701,38 +30733,6 @@
           "localizedDescription": "Version 1.31.5 includes the mod menu with damage, defense, and coin multipliers, coin gain on spending, King's Ticket unlocked, and all ads removed.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07365.ipa",
           "size": 135512227,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Bloons Blitz",
-      "bundleIdentifier": "com.ninjakiwi.bloonsblitz",
-      "developerName": "Ninja Kiwi",
-      "subtitle": "Unlimited energy, gold, bloodstones & one-hit kills",
-      "localizedDescription": "Bloons Blitz is an action-packed roguelike where you battle endless waves of Bloons across the universe. This enhanced build includes a powerful mod menu that gives you a huge advantage: never die, kill enemies in one hit, and enjoy unlimited resources.\n\nThe mod menu lets you toggle god mode so you never die, activate one-hit kills to destroy any Bloon instantly, and get unlimited gold, bloodstones, and energy. Simply earn some of each resource in-game to see your totals become unlimited. These cheats make it easy to progress faster, unlock upgrades, and dominate the leaderboards.\n\nWhether you're a seasoned player or new to the Bloons universe, this tweaked version offers a stress-free way to experience all the action and strategy of Bloons Blitz with maximum power at your fingertips.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07291.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07295.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07292.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07296.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07293.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07294.jpg"
-      ],
-      "category": "Games",
-      "version": "2.0.0",
-      "versionDate": "2026-12-14T09:19:50.927+00:00",
-      "versionDescription": "Initial release of the modded version with god mode, one-hit kills, and unlimited resources.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07303.ipa",
-      "size": 303049802,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.0.0",
-          "date": "2026-12-14T09:19:50.927+00:00",
-          "localizedDescription": "Initial release of the modded version with god mode, one-hit kills, and unlimited resources.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07303.ipa",
-          "size": 303049802,
           "minOSVersion": "15.0"
         }
       ]
