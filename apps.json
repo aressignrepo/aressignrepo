@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo Overlays - Blender FX",
+      "bundleIdentifier": "photo.overlays.blender",
+      "developerName": "Shital Gorasiya",
+      "subtitle": "Creative photo blending and overlay editor with all features unlocked",
+      "localizedDescription": "Photo Overlays - Blender FX is a creative photo editing app that lets you blend, mix, and transform images like a pro. This enhanced build unlocks all premium features, giving you full access to every tool without any in-app purchases.\n\nCreate stunning double or multi-exposure effects, enhance image quality, and add stylish overlays with ease. The app offers professional-grade blending options, brightness, contrast, and color adjustments, plus the ability to add text, stickers, and frames. You can also crop images for perfect social media posts and upgrade sharpness and clarity to HD.\n\nWith all features unlocked, you can turn ordinary pictures into eye-catching posters, artistic collages, and HD-quality edits in just a few taps. No subscriptions or hidden costs—just pure creative freedom.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14630.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14632.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14634.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14633.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14635.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14631.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0",
+      "versionDate": "2026-12-15T17:49:19.773+00:00",
+      "versionDescription": "Initial release with all features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14636.ipa",
+      "size": 31679314,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T17:49:19.773+00:00",
+          "localizedDescription": "Initial release with all features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14636.ipa",
+          "size": 31679314,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AirVid-AI Quality Enhancer Pro",
       "bundleIdentifier": "com.airbrush.video",
       "developerName": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
@@ -30478,32 +30510,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08920.ipa",
           "size": 15503383,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Osamh TV",
-      "bundleIdentifier": "com.osamhTV",
-      "developerName": "Osamh TV",
-      "subtitle": "Ad-free movies, series, and encrypted TV channels",
-      "localizedDescription": "Osamh TV is a streaming app for watching movies, series, and encrypted TV channels. This enhanced build removes advertisements so you can browse and watch without interruptions.\n\nEnjoy a cleaner viewing experience with ad-free playback across movies, series, and live encrypted channels. The app is designed for smooth streaming on iPhone and iPad with support for iOS 12.0 and later.\n\nThis version includes the core Osamh TV experience with all ads blocked, giving you uninterrupted access to the content library.",
-      "iconURL": "",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "12.0.12",
-      "versionDate": "2026-12-14T21:34:34.48+00:00",
-      "versionDescription": "Version 12.0.12 delivers an ad-free experience for watching movies, series, and encrypted TV channels without interruptions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08918.ipa",
-      "size": 47474163,
-      "minOSVersion": "12.0",
-      "versions": [
-        {
-          "version": "12.0.12",
-          "date": "2026-12-14T21:34:34.48+00:00",
-          "localizedDescription": "Version 12.0.12 delivers an ad-free experience for watching movies, series, and encrypted TV channels without interruptions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08918.ipa",
-          "size": 47474163,
-          "minOSVersion": "12.0"
         }
       ]
     }
