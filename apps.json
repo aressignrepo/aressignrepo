@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Grab HD Video Frames - VidGrab",
+      "bundleIdentifier": "com.framegrabber.app",
+      "developerName": "Jordan Zeleny",
+      "subtitle": "Extract HD video frames with all premium features unlocked",
+      "localizedDescription": "VidGrab makes it simple to turn any video into high-quality still images. Scrub through footage frame by frame, save the exact moment you want, and enhance it with AI upscaling up to 4K. This enhanced build unlocks all premium features so you can use the full toolkit without restrictions.\n\nIf the unlocked features do not appear immediately after launch, simply close the app from the background and reopen it to refresh the premium state. Once active, you can enjoy frame-accurate navigation, all-frames view, AI upscaling, and every other Pro capability without limits.\n\nVidGrab is designed for action shots, sports clips, slow-motion moments, and perfect freeze frames. The focused workflow keeps everything fast and precise, whether you are extracting a single frame or browsing every frame in a clip.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13696.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13698.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13697.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13699.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.3.0",
+      "versionDate": "2026-12-15T13:39:54.446+00:00",
+      "versionDescription": "Version 1.3.0 includes the AI upscale feature, bug fixes, performance improvements, and all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13700.ipa",
+      "size": 27536860,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-15T13:39:54.446+00:00",
+          "localizedDescription": "Version 1.3.0 includes the AI upscale feature, bug fixes, performance improvements, and all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13700.ipa",
+          "size": 27536860,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "AI Art Generator: Image Maker",
       "bundleIdentifier": "ia.aiart.generator",
       "developerName": "AI Art Generator",
@@ -30640,38 +30670,6 @@
           "localizedDescription": "Version 3.0.0 includes damage and defense multipliers, unlimited magic points, frozen currencies, and unlimited coins. Enjoy a boosted idle RPG experience with these enhancements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07763.ipa",
           "size": 213904758,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Mr Autofire",
-      "bundleIdentifier": "games.lightheart.mrautofire",
-      "developerName": "Lightheart Entertainment",
-      "subtitle": "Ad-free retro shooter with damage, health & pet mods",
-      "localizedDescription": "Mr Autofire is a fast-paced retro action shooter where you blast endless alien hordes, unlock new worlds, and upgrade your hero with powerful weapons and gear. This enhanced build removes all ads and adds a set of gameplay modifiers that make every run more explosive.\n\nThe mod includes a free reward bonus with no ads, increased damage and health for your hero, boosted pet damage, and a one-wave clear option for Roma. You also get access to back-level rewards including gems, silver, pet cards, hero cards, and weapon cards. These tweaks let you progress faster and customize your loadout without grinding.\n\nJump into the action with bigger firepower, tougher heroes, and faster rewards. Whether you are dodging bullets or clearing waves, this version gives you the edge to become the ultimate Defender of Everything.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07729.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07733.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07734.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07731.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07730.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07732.jpg"
-      ],
-      "category": "Games",
-      "version": "5.2.0",
-      "versionDate": "2026-12-14T09:28:57.502+00:00",
-      "versionDescription": "Updated to version 5.2.0 with ad-free gameplay, damage and health boosts, pet damage increase, one-wave clear, and back-level rewards.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07735.ipa",
-      "size": 215379088,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.2.0",
-          "date": "2026-12-14T09:28:57.502+00:00",
-          "localizedDescription": "Updated to version 5.2.0 with ad-free gameplay, damage and health boosts, pet damage increase, one-wave clear, and back-level rewards.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07735.ipa",
-          "size": 215379088,
           "minOSVersion": "15.0"
         }
       ]
