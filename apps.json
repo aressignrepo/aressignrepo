@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "TastyCam - Food Photo Editor",
+      "bundleIdentifier": "com.tastycam",
+      "developerName": "TastyCam",
+      "subtitle": "Edit food photos with filters and turn them into videos",
+      "localizedDescription": "TastyCam is a food photo editor that lets you enhance your meals with filters and transform them into stunning videos in just a few taps. This enhanced build comes with all premium features unlocked from the start, so you can enjoy the full editing experience without any purchase prompts.\n\nUse the filter collection to make your dishes look more appetizing, then convert your edited photos into eye-catching videos to share with friends and followers. All pro tools and effects are available immediately, giving you complete creative freedom.\n\nWhether you are a food blogger or simply love sharing your culinary creations, TastyCam provides a fast and fun way to make your food photos and videos stand out.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15201.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T19:29:41.741+00:00",
+      "versionDescription": "Initial release of TastyCam with all premium features unlocked and ready to use.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15202.ipa",
+      "size": 79467636,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T19:29:41.741+00:00",
+          "localizedDescription": "Initial release of TastyCam with all premium features unlocked and ready to use.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15202.ipa",
+          "size": 79467636,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "PDF Hero - PDF Editor & Reader",
       "bundleIdentifier": "com.apalonapps.pdfeditor",
       "developerName": "Mosaic S.r.l.",
@@ -30779,32 +30805,6 @@
           "localizedDescription": "Initial release of Aero The Acro-Bat 2 version 1.0.0 for iPhone 16 and newer running iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09243.ipa",
           "size": 47267848,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "HeliCity",
-      "bundleIdentifier": "org.nxnative.010024c0200f4000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game port for iPhone 16 and iOS 26+",
-      "localizedDescription": "HeliCity is a Nintendo Switch game ported to run on iPhone 16 and newer devices. This build requires iOS 26 or later and delivers the full game experience on supported iPhones.\n\nThis is a direct port of the Nintendo Switch title, optimized for modern iPhone hardware. No additional tweaks or modifications are included beyond the base game port.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09240.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "0",
-      "versionDate": "2026-12-15T01:19:00.546+00:00",
-      "versionDescription": "Initial port of HeliCity for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09241.ipa",
-      "size": 1459771213,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "0",
-          "date": "2026-12-15T01:19:00.546+00:00",
-          "localizedDescription": "Initial port of HeliCity for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09241.ipa",
-          "size": 1459771213,
           "minOSVersion": "26.0"
         }
       ]
