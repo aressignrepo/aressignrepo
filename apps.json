@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Becastled",
+      "bundleIdentifier": "org.nxnative.010066c024aa8000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch strategy game ported for iPhone 16 and newer",
+      "localizedDescription": "Becastled is a real-time strategy and castle defense game where you build your kingdom, manage resources, and defend against waves of enemies. This build is a Nintendo Switch game port that runs on iPhone 16 and newer models, requiring iOS 26 or later.\n\nExperience the full game on your iPhone with touch controls optimized for the device. Construct buildings, train armies, and expand your territory while fending off attacks. The port brings the complete Nintendo Switch experience to supported iPhones, with no additional modifications or tweaks included.\n\nPlease note that this version is specifically designed for iPhone 16 and above and requires iOS 26 or higher to run properly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09181.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.4",
+      "versionDate": "2026-12-15T00:13:25.183+00:00",
+      "versionDescription": "Initial release of Becastled version 1.4 for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09182.ipa",
+      "size": 537205964,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-15T00:13:25.183+00:00",
+          "localizedDescription": "Initial release of Becastled version 1.4 for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09182.ipa",
+          "size": 537205964,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Animal Crossing",
       "bundleIdentifier": "org.nxnative.01006F8002326000",
       "developerName": "Nintendo",
@@ -31174,38 +31200,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02677.ipa",
           "size": 26670202,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Brain Out - Tricky Riddle Games",
-      "bundleIdentifier": "com.mind.quiz.brain.out",
-      "developerName": "EYEWIND LIMITED",
-      "subtitle": "Unlimited hints for tricky riddles and brain teasers",
-      "localizedDescription": "Brain Out is a tricky puzzle game filled with brain teasers and riddles that challenge your logic, reflexes, memory, and creativity. This enhanced build includes unlimited hints, so you can get past any tricky level without waiting or spending coins.\n\nWith unlimited hints, you can reveal solutions instantly whenever you get stuck. The game still offers the same absurd and humorous puzzles that subvert normal thinking, but now you have a safety net to keep the fun going without frustration.\n\nEnjoy the full experience with all levels accessible and no hint limitations. Perfect for players who want to explore every clever solution and boost their brain power without interruptions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02567.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02571.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02569.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02570.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02568.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02572.jpg"
-      ],
-      "category": "Games",
-      "version": "1.6.11",
-      "versionDate": "2026-12-14T07:58:01.506+00:00",
-      "versionDescription": "Unlimited hints enabled for all puzzles. Enjoy solving every tricky riddle without limitations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02573.ipa",
-      "size": 160878649,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.6.11",
-          "date": "2026-12-14T07:58:01.506+00:00",
-          "localizedDescription": "Unlimited hints enabled for all puzzles. Enjoy solving every tricky riddle without limitations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02573.ipa",
-          "size": 160878649,
-          "minOSVersion": "15.0"
         }
       ]
     }
