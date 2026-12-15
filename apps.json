@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PixelLab: AI Background Eraser",
+      "bundleIdentifier": "net.pixeltouch.bgeraser",
+      "developerName": "Sohel Ibna Saad",
+      "subtitle": "AI background remover with all premium features unlocked",
+      "localizedDescription": "PixelLab: AI Background Eraser is a powerful photo editing tool that instantly removes backgrounds from images, letting you create transparent cutouts or replace backgrounds with colors, filters, borders, and text. This enhanced build unlocks all premium features, giving you full access to the complete background removal and editing toolkit without restrictions.\n\nWith one-tap AI background removal, you can automatically cut out people or objects from any photo. The manual eraser and restore tools let you fine-tune edges for perfect results. You can also crop, rotate, and flip images, add custom text and emojis, apply border outlines in different colors, change background colors, and use a variety of photo filters. The new ID Photo feature helps you create passport, visa, and ID photos aligned with country requirements. All premium features are unlocked in this version, so you can enjoy every editing capability immediately.\n\nWhether you need clean product shots, profile pictures, or creative compositions, PixelLab delivers fast, high-quality results with an intuitive interface. Save your edited images as high-quality PNG or JPEG files directly to your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14800.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14801.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14802.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14804.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14805.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14803.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.2.6",
+      "versionDate": "2026-12-15T18:06:38.841+00:00",
+      "versionDescription": "This version includes the new ID Photo feature for creating passport, visa, and ID photos, along with bug fixes and performance improvements. All premium features are unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14806.ipa",
+      "size": 78650590,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "1.2.6",
+          "date": "2026-12-15T18:06:38.841+00:00",
+          "localizedDescription": "This version includes the new ID Photo feature for creating passport, visa, and ID photos, along with bug fixes and performance improvements. All premium features are unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14806.ipa",
+          "size": 78650590,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Subcap: Captions AI, Subtitles",
       "bundleIdentifier": "com.ratel.subcap",
       "developerName": "RATEL",
@@ -30546,32 +30578,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09024.ipa",
           "size": 7360464,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Nuvio Streaming",
-      "bundleIdentifier": "com.nuvio.app",
-      "developerName": "Nuvio",
-      "subtitle": "Stream movies and series on your iPhone and iPad",
-      "localizedDescription": "Nuvio Streaming is a media app designed for watching movies and TV series on iPhone and iPad. This beta build provides a streamlined way to browse and enjoy film and series content in one place.\n\nVersion 0.6.0-beta.11 focuses on the core streaming experience for movies and series. The app requires iOS 15.1 or later and is intended for users who want a simple, dedicated hub for their film and television viewing.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09016.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "0.6.0-beta.11",
-      "versionDate": "2026-12-14T22:06:38.066+00:00",
-      "versionDescription": "Beta 0.6.0-beta.11 of Nuvio Streaming, focused on the movies and series viewing experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09017.ipa",
-      "size": 30354345,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "0.6.0-beta.11",
-          "date": "2026-12-14T22:06:38.066+00:00",
-          "localizedDescription": "Beta 0.6.0-beta.11 of Nuvio Streaming, focused on the movies and series viewing experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09017.ipa",
-          "size": 30354345,
-          "minOSVersion": "15.1"
         }
       ]
     }
