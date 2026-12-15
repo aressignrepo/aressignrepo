@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Ages of Mages: the Last Keeper",
+      "bundleIdentifier": "org.nxnative.0100e4700e040000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch action RPG ported for iPhone 16 and newer",
+      "localizedDescription": "Ages of Mages: The Last Keeper is a fast-paced action role-playing game where you control a powerful mage defending the realm from waves of enemies. This build is a Nintendo Switch port that runs on iPhone 16 and newer devices and requires iOS 26 or later.\n\nBattle through challenging stages, upgrade your spells and abilities, and face off against formidable bosses. The game features intuitive touch controls and a vibrant fantasy world designed for mobile play.\n\nThis version is specifically packaged for modern iPhones and delivers the full Switch experience without any additional modifications.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09183.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T00:19:17.113+00:00",
+      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09184.ipa",
+      "size": 1869556159,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T00:19:17.113+00:00",
+          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09184.ipa",
+          "size": 1869556159,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Becastled",
       "bundleIdentifier": "org.nxnative.010066c024aa8000",
       "developerName": "NXNative",
@@ -31168,38 +31194,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02663.ipa",
           "size": 26710904,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "EXIF Metadata Editor & IPTC",
-      "bundleIdentifier": "com.andrespizabuckmann.MetadataEditor",
-      "developerName": "Andres Piza Buckmann",
-      "subtitle": "Unlocked pro features for editing photo metadata",
-      "localizedDescription": "EXIF Metadata Editor & IPTC lets you view and edit photo metadata on iPhone and iPad. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without restrictions.\n\nYou can edit EXIF, IPTC, GPS, TIFF, PNG, and other metadata directly from your Photos Library and Files. Adjust GPS location, capture date, time zone, camera details, and more. Batch edit multiple photos at once and work with RAW formats including DNG, CR2, CR3, ARW, NEF, RAF, RW2, and ORF. XMP template import is also available for faster professional workflows.\n\nAll pro features are unlocked in this version, so you can manage metadata without limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02670.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02674.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02673.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02671.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02675.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02672.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.4.1",
-      "versionDate": "2026-12-14T07:58:01.901+00:00",
-      "versionDescription": "Unlocked all premium features for full metadata editing capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02677.ipa",
-      "size": 26670202,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "4.4.1",
-          "date": "2026-12-14T07:58:01.901+00:00",
-          "localizedDescription": "Unlocked all premium features for full metadata editing capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02677.ipa",
-          "size": 26670202,
-          "minOSVersion": "18.0"
         }
       ]
     }
