@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Football 26 League Superstar",
+      "bundleIdentifier": "org.nxnative.0100293027dea000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch football game ported for iPhone 16 and newer",
+      "localizedDescription": "Football 26 League Superstar is a Nintendo Switch football game ported to run on iPhone 16 and newer devices. This build brings the full console football experience to iOS, with no injected tweaks or modifications.\n\nPlease note that this port requires iOS 26.0 or later and is designed specifically for iPhone 16 and above. It delivers the complete game as-is, with no additional unlocked features or changes.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09712.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T03:31:22.348+00:00",
+      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09713.ipa",
+      "size": 1031916901,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T03:31:22.348+00:00",
+          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09713.ipa",
+          "size": 1031916901,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "SOLATERIA",
       "bundleIdentifier": "org.nxnative.01000d7024c08000",
       "developerName": "NXNative",
@@ -30823,38 +30849,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03359.ipa",
           "size": 279156150,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Planner & Journal - Zinnia",
-      "bundleIdentifier": "com.pixite.Zinnia",
-      "developerName": "Pixite Inc.",
-      "subtitle": "Unlocked premium features for weekly tasks and goals",
-      "localizedDescription": "Zinnia is a creative digital journal and planner that helps you organize weekly tasks, goals, and schedules with calendars, trackers, stickers, and more. This enhanced build unlocks premium features so you can enjoy the full experience without subscription limits.\n\nWith premium features unlocked, you get access to the complete Zinnia Studio content, including ready-to-use journals, planners, trackers, stickers, washi tape, journal cards, frames, and templates. New themed content collections are added every month, and you can save and organize your handmade designs or favorite selections in My Stuff.\n\nStay productive with event syncing to your digital calendar and enjoy the latest creative tools, including new brushes like Glitter, Splatter, and Oil. Export pages or PDFs with live links intact, and take advantage of iPhone Duo support for flexible creation on Apple's newest device.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03433.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03424.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03417.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03436.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03428.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03421.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "1.50",
-      "versionDate": "2026-12-14T08:04:48.64+00:00",
-      "versionDescription": "Unlocked premium features for full access to Zinnia Studio content and creative tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03449.ipa",
-      "size": 88262834,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "1.50",
-          "date": "2026-12-14T08:04:48.64+00:00",
-          "localizedDescription": "Unlocked premium features for full access to Zinnia Studio content and creative tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03449.ipa",
-          "size": 88262834,
-          "minOSVersion": "15.5"
         }
       ]
     }
