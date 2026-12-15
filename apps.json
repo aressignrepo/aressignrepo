@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Room Scanner: Floor Plan Maker",
+      "bundleIdentifier": "com.jarustudios.RoomScanner",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Scan rooms, create floor plans & 3D models with LiDAR",
+      "localizedDescription": "Room Scanner: Floor Plan Maker turns your device into a powerful spatial measurement tool. Using advanced LiDAR scanning, it captures precise room dimensions, generates detailed floor plans, and builds 3D models of any interior space. This enhanced build unlocks all premium features, giving you full access to every scanning and design capability without restrictions.\n\nWith all features unlocked, you can scan unlimited rooms, export floor plans, and visualize layouts in 3D. The intuitive interface makes it easy for architects, designers, and homeowners to measure and document spaces accurately. All data is stored locally on your device for privacy, and the app works seamlessly with LiDAR-equipped iPhones and iPads.\n\nWhether you're planning a renovation, creating a real estate listing, or simply measuring a room, Room Scanner provides the precision and convenience you need. Enjoy ad-free use and all pro tools unlocked in this special edition.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13272.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13273.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13274.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13276.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13275.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.0.129",
+      "versionDate": "2026-12-15T11:49:21.574+00:00",
+      "versionDescription": "This version includes all premium features unlocked and improvements to the user interface and asset quality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13277.ipa",
+      "size": 16018379,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.0.129",
+          "date": "2026-12-15T11:49:21.574+00:00",
+          "localizedDescription": "This version includes all premium features unlocked and improvements to the user interface and asset quality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13277.ipa",
+          "size": 16018379,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Automatic Screenshot Stitcher",
       "bundleIdentifier": "com.jarustudios.StitchPhotos",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30704,38 +30735,6 @@
           "localizedDescription": "Version 2.2.1 includes unlimited coins and premium unlocked features.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07234.ipa",
           "size": 416580250,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Hatch Dragons",
-      "bundleIdentifier": "com.runawayplay.dragons",
-      "developerName": "Runaway",
-      "subtitle": "Dragon hatching game with pre-activated mod menu",
-      "localizedDescription": "Hatch Dragons is a cozy dragon collection game where you summon, hatch, and raise hundreds of unique dragons alongside Liv the Elf, lifting the fog to restore an enchanted forest. This enhanced build includes a pre-activated mod menu that gives you direct access to game modifications.\n\nThe mod menu is already enabled on launch. To use it, simply open the in-game Settings and tap the Debug option to reveal the available tweaks and cheats. From there you can adjust gameplay to your liking, making it easier to collect dragons, speed up progress, and explore the forest at your own pace.\n\nAll core features of the original game remain intact, including dragon summoning, evolution, customization, and limited-time events. Whether you want a relaxed experience or a faster route to rare dragons, this version puts the controls in your hands.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07242.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07245.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07244.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07243.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07247.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07246.jpg"
-      ],
-      "category": "Games",
-      "version": "1.8.6",
-      "versionDate": "2026-12-14T09:19:01.765+00:00",
-      "versionDescription": "Version 1.8.6 includes the pre-activated mod menu. Open Settings and tap Debug to access the available modifications.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07254.ipa",
-      "size": 376683384,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.8.6",
-          "date": "2026-12-14T09:19:01.765+00:00",
-          "localizedDescription": "Version 1.8.6 includes the pre-activated mod menu. Open Settings and tap Debug to access the available modifications.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07254.ipa",
-          "size": 376683384,
           "minOSVersion": "15.0"
         }
       ]
