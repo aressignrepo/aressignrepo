@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Focos",
+      "bundleIdentifier": "com.focos",
+      "developerName": "Mosaic S.r.l.",
+      "subtitle": "Unlocked pro photo editing with adjustable depth of field",
+      "localizedDescription": "Focos brings DSLR-like depth of field and bokeh effects to your iPhone and iPad, letting you refocus photos after capture, adjust aperture, and add realistic 3D lighting. This enhanced build unlocks all premium features so you can explore the full creative toolkit without restrictions.\n\nWith the unlocked pro features, you can make unlimited changes to your photos, focus after the fact, change the aperture repeatedly, and add multiple lights in 3D space. If the unlocked features do not appear immediately, simply close and reopen the app to activate them.\n\nEnjoy the complete Focos experience with all advanced editing capabilities available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14120.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14125.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14121.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14123.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14124.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14122.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.11.38",
+      "versionDate": "2026-12-15T16:08:46.724+00:00",
+      "versionDescription": "Version 2.11.38 includes unlocked premium features and minor bug fixes. If unlocked features do not activate immediately, restart the app.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14126.ipa",
+      "size": 328635759,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "2.11.38",
+          "date": "2026-12-15T16:08:46.724+00:00",
+          "localizedDescription": "Version 2.11.38 includes unlocked premium features and minor bug fixes. If unlocked features do not activate immediately, restart the app.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14126.ipa",
+          "size": 328635759,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Exam Countdown - School & Uni",
       "bundleIdentifier": "com.root38.ExamOrganiser2014",
       "developerName": "ROOT38 LIMITED",
@@ -30374,38 +30406,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08453.ipa",
           "size": 319602106,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "TV Plus",
-      "bundleIdentifier": "tv.plus.shahid.watch.ios",
-      "developerName": "LIMEX MIDDLE EAST L.L.C-FZ",
-      "subtitle": "Live TV, movies & series with premium unlocked",
-      "localizedDescription": "TV Plus is a free live TV and on-demand streaming app that brings together news, sports, series, movies, music, cartoons, and family-friendly channels in one place. This enhanced build unlocks the premium features so you can watch channels and films without restrictions.\n\nPremium access is enabled through the purchase-and-cancel unlock method, giving you full access to the app's paid content and features. Enjoy HD streaming, bookmark your favorite channels, and browse a wide selection of live TV and on-demand entertainment on iPhone and iPad.\n\nThis version focuses on stability improvements for a smoother viewing experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08440.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08441.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08444.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08445.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08442.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08443.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "2.8.0",
-      "versionDate": "2026-12-14T19:22:25.303+00:00",
-      "versionDescription": "Version 2.8.0 includes stability improvements and the premium features unlocked for unrestricted access to channels and movies.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08446.ipa",
-      "size": 62656111,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.8.0",
-          "date": "2026-12-14T19:22:25.303+00:00",
-          "localizedDescription": "Version 2.8.0 includes stability improvements and the premium features unlocked for unrestricted access to channels and movies.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08446.ipa",
-          "size": 62656111,
-          "minOSVersion": "15.0"
         }
       ]
     }
