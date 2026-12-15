@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Slideshow Maker Video & Photo",
+      "bundleIdentifier": "hhp.SlideshowMaker",
+      "developerName": "Alan Cushway",
+      "subtitle": "Create slideshows with music, text, filters & templates",
+      "localizedDescription": "Slideshow Maker Video & Photo helps you turn photos and videos into polished slideshows with transitions, music, text, filters, and ready-made themes. This enhanced build unlocks the premium features so you can use the full editing toolkit without restrictions.\n\nCombine up to 200 photos and videos, reorder clips, trim and cut video, flip or rotate media, set photo durations, and mute video audio. Choose from 26 template themes, add your own music or use included tracks, customize text with many fonts and styles, and export in Square, IG Story, IG Full, IG Landscape, Facebook, or Pinterest canvas sizes. Fit or fill the canvas with a blurred background for a clean look.\n\nPremium features are unlocked in this version, giving you access to the complete slideshow creation experience on iPhone and iPad.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12223.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12228.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12224.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12226.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12227.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12225.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.52.1",
+      "versionDate": "2026-12-15T07:31:01.051+00:00",
+      "versionDescription": "Version 1.52.1 includes the unlocked premium feature set for full slideshow creation and editing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12229.ipa",
+      "size": 95282295,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.52.1",
+          "date": "2026-12-15T07:31:01.051+00:00",
+          "localizedDescription": "Version 1.52.1 includes the unlocked premium feature set for full slideshow creation and editing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12229.ipa",
+          "size": 95282295,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Pocket Finish: Color Grading",
       "bundleIdentifier": "com.logflowtools.pocketfinish",
       "developerName": "Tobia Montanari Lughi",
@@ -30780,38 +30812,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06159.ipa",
           "size": 172518871,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Boxing Manager",
-      "bundleIdentifier": "com.worldtitleboxingmanager.boxingmanager",
-      "developerName": "Sport and Financial Limited",
-      "subtitle": "Unlimited money, XP, potential & free IAP in this boxing sim",
-      "localizedDescription": "Boxing Manager is a deep boxing simulation where you build a gym, manage fighters, and guide careers from amateur bouts to world titles. This enhanced build removes the grind and paywalls, giving you unlimited resources and free in-app purchases so you can focus on strategy, matchmaking, and watching your fighters rise through the ranks.\n\nAll in-app purchase restrictions are removed, and you start with unlimited cash to spend on events, upgrades, and facilities. Experience points and fighter XP are unlimited, letting you max out stats instantly. Potential points for both fighters and managers are also unlimited, so you can unlock every attribute and ability without waiting. Manager XP is unlimited as well, allowing you to level up your management skills immediately and take full control of your boxing empire.\n\nWhether you want to create custom fighters, run title eliminators, or build your own fight cards, this version gives you the freedom to play without limits. The core simulation remains intact, including the 3D fight engine, detailed fighter statistics, and full career progression, but with all the resource constraints lifted.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05980.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05983.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05979.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05981.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05978.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05982.jpg"
-      ],
-      "category": "Games",
-      "version": "27.0.4",
-      "versionDate": "2026-12-14T08:58:29.898+00:00",
-      "versionDescription": "This version includes unlimited money, XP, and potential points, plus free in-app purchases. All purchase restrictions have been removed for an unrestricted boxing management experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05984.ipa",
-      "size": 532790521,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "27.0.4",
-          "date": "2026-12-14T08:58:29.898+00:00",
-          "localizedDescription": "This version includes unlimited money, XP, and potential points, plus free in-app purchases. All purchase restrictions have been removed for an unrestricted boxing management experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05984.ipa",
-          "size": 532790521,
-          "minOSVersion": "17.0"
         }
       ]
     }
