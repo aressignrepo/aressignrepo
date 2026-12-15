@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Deathly Dangerous",
+      "bundleIdentifier": "org.nxnative.01009ec01d930000",
+      "developerName": "NxNative",
+      "subtitle": "Nintendo Switch game port for iPhone 16 and iOS 26+",
+      "localizedDescription": "Deathly Dangerous is a Nintendo Switch game ported to run on iPhone 16 and newer devices. This build brings the full game experience to iOS, requiring iOS 26 or later to run.\n\nThis is a direct port of the Nintendo Switch title, optimized for iPhone 16 and above. No additional tweaks or modifications are included; it delivers the original game as intended for compatible iOS hardware.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09248.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T01:25:21.562+00:00",
+      "versionDescription": "Initial release of Deathly Dangerous for iOS, ported from Nintendo Switch. Compatible with iPhone 16 and above running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09249.ipa",
+      "size": 155689524,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T01:25:21.562+00:00",
+          "localizedDescription": "Initial release of Deathly Dangerous for iOS, ported from Nintendo Switch. Compatible with iPhone 16 and above running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09249.ipa",
+          "size": 155689524,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Special Forces Strike: Tactical SWAT Shooter",
       "bundleIdentifier": "org.nxnative.010008801d7ee000",
       "developerName": "NxNative",
@@ -31006,38 +31032,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02882.ipa",
           "size": 22285133,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Goal: Habits & Tasks",
-      "bundleIdentifier": "ru.george.targetApp",
-      "developerName": "George Ivanov",
-      "subtitle": "Unlocked premium features for habit and task tracking",
-      "localizedDescription": "Goal: Habits & Tasks helps you plan daily habits and one-time tasks with an intuitive interface, smart progress tracking, Apple Watch support, community features, and a personal AI coach. This enhanced build unlocks premium features so you can access the full experience without restrictions.\n\nThe unlocked version includes all premium capabilities, such as advanced planning tools, personalized AI recommendations, direct messaging, and community sharing. You can track your progress with interactive widgets, use Siri voice control, and customize interface colors to match your style.\n\nStay focused on what matters most with a thoughtful design that makes habit tracking and task planning effortless. Whether you are building new routines or managing daily to-dos, this version gives you everything you need to succeed.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02774.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02777.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02773.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02775.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02776.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02778.jpg"
-      ],
-      "category": "Productivity",
-      "version": "7.7.1",
-      "versionDate": "2026-12-14T07:59:41.197+00:00",
-      "versionDescription": "Unlocked premium features for full access to habit and task tracking tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02782.ipa",
-      "size": 147308503,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "7.7.1",
-          "date": "2026-12-14T07:59:41.197+00:00",
-          "localizedDescription": "Unlocked premium features for full access to habit and task tracking tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02782.ipa",
-          "size": 147308503,
-          "minOSVersion": "16.4"
         }
       ]
     }
