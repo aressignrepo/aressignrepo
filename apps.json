@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "SketchMe - Sketch Photo Editor",
+      "bundleIdentifier": "com.cutestudio.cartoon.photo.editor",
+      "developerName": "MAXLABS COMPANY LIMITED",
+      "subtitle": "Turn photos into sketch art with all premium features unlocked",
+      "localizedDescription": "SketchMe is a powerful photo editor that transforms your everyday pictures into stunning sketch and cartoon-style artwork. This enhanced build unlocks all premium features, giving you full access to every artistic effect and tool without any restrictions.\n\nWith all features unlocked, you can convert your photos into cartoon images, apply professional pencil sketch effects, explore 3D sketch styles, and use AI Magic Art to generate creative illustrations from portraits and selfies. The app offers a wide range of artistic filters and customization options to turn any photo into a gallery-worthy piece in seconds.\n\nWhether you want a timeless pencil drawing or a fun cartoon look, SketchMe provides an effortless way to create unique visual statements. All premium tools and effects are available immediately, with no in-app purchases required.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12554.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12556.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12555.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12558.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12559.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12557.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.3.7",
+      "versionDate": "2026-12-15T08:47:43.206+00:00",
+      "versionDescription": "This version includes all premium features unlocked, allowing full access to cartoon conversion, sketch effects, and AI art tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12560.ipa",
+      "size": 73726046,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.3.7",
+          "date": "2026-12-15T08:47:43.206+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, allowing full access to cartoon conversion, sketch effects, and AI art tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12560.ipa",
+          "size": 73726046,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Picsew - Screenshot Stitching",
       "bundleIdentifier": "com.sugarmo.ScrollClip",
       "developerName": "Yojio, Ltd.",
@@ -30785,38 +30817,6 @@
           "localizedDescription": "Enhanced version 1.23.1 with unlimited bag capacity, infinite free daily claims, and workers that require no resources and never die.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06459.ipa",
           "size": 405451819,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "TideWild: Adventure RPG & PvP",
-      "bundleIdentifier": "com.ghostbytegames.tidewild",
-      "developerName": "roman zaikin",
-      "subtitle": "Modded RPG with attack, XP, and heal multipliers",
-      "localizedDescription": "TideWild is an action adventure RPG set on a wild fantasy island where you hatch and ride dragons, battle giant bosses, loot over 200 items, and fight real players in the PvP Arena. This enhanced build includes a mod menu that accelerates your progression and combat power.\n\nThe mod menu adds powerful multipliers and quality-of-life tweaks: a healing rate multiplier to recover health faster in combat, an attack multiplier for much higher damage per hit, increased attack speed for faster weapon use and spellcasting, removal of ability cooldowns so you can use skills instantly, and an XP multiplier to level up and gain power at an accelerated pace. These changes let you progress faster and dominate both the story chapters and PvP battles.\n\nExplore six chapters from sunny beaches to frozen snowfields and a dark dungeon, collect elemental dragons, and customize your hero with looted gear. Whether you play offline or compete online, this tweaked version gives you a significant edge.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06169.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06171.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06170.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06172.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06168.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06167.jpg"
-      ],
-      "category": "Games",
-      "version": "4.0.1",
-      "versionDate": "2026-12-14T09:03:34.11+00:00",
-      "versionDescription": "Version 4.0.1 includes the mod menu with healing, attack, attack speed, cooldown removal, and XP multipliers. Also includes the latest game updates and improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06173.ipa",
-      "size": 888590056,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.0.1",
-          "date": "2026-12-14T09:03:34.11+00:00",
-          "localizedDescription": "Version 4.0.1 includes the mod menu with healing, attack, attack speed, cooldown removal, and XP multipliers. Also includes the latest game updates and improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06173.ipa",
-          "size": 888590056,
           "minOSVersion": "15.0"
         }
       ]
