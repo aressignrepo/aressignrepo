@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sublimation Designer Printer",
+      "bundleIdentifier": "com.logotemplates.app.ios",
+      "developerName": "Umer Usman",
+      "subtitle": "Design images for sublimation printers with all features unlocked",
+      "localizedDescription": "Sublimation Designer Printer is a creative design tool built for sublimation printing, helping you craft custom artwork for t-shirts, mugs, home decor, and more. This enhanced build unlocks all premium features, giving you full access to the complete design suite without restrictions.\n\nAll paid features are unlocked, including the full library of ready-made templates and the comprehensive editing tools. Adjust colors, fonts, and layouts with precision, and export your designs for printing. Whether you're a professional or just starting out, this version removes paywalls so you can explore every tool and template freely.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15122.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15127.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15124.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15123.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15126.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15125.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.4",
+      "versionDate": "2026-12-15T19:07:56.309+00:00",
+      "versionDescription": "Version 3.4 includes new templates and minor bug fixes, with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15128.ipa",
+      "size": 10327871,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "3.4",
+          "date": "2026-12-15T19:07:56.309+00:00",
+          "localizedDescription": "Version 3.4 includes new templates and minor bug fixes, with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15128.ipa",
+          "size": 10327871,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Make Photos Clear - Colorize",
       "bundleIdentifier": "com.tolunaykan.Unblurify",
       "developerName": "Tolunay Kandirmaz",
@@ -30717,32 +30749,6 @@
           "localizedDescription": "Initial release of Prison Escape Simulator 2026 for iPhone 16 and newer, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09207.ipa",
           "size": 894846828,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Wukong Sun: Black Legend",
-      "bundleIdentifier": "org.nxnative.01004ab0214ca000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch action game ported for iPhone 16 and newer",
-      "localizedDescription": "Wukong Sun: Black Legend is an action-packed adventure game featuring the legendary Monkey King. This build brings the Nintendo Switch experience to iPhone, letting you dive into fast-paced combat and exploration on the go.\n\nThis version is specifically optimized for iPhone 16 and newer models and requires iOS 26.0 or later to run. No additional tweaks or modifications are included; it is a direct port of the original game for compatible devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09204.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T00:42:23.499+00:00",
-      "versionDescription": "Initial release of Wukong Sun: Black Legend for iPhone 16 and newer, requiring iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09205.ipa",
-      "size": 125947481,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T00:42:23.499+00:00",
-          "localizedDescription": "Initial release of Wukong Sun: Black Legend for iPhone 16 and newer, requiring iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09205.ipa",
-          "size": 125947481,
           "minOSVersion": "26.0"
         }
       ]
