@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Home Design 3D Room Plan",
+      "bundleIdentifier": "com.spruce3d.homedesign",
+      "developerName": "Spruce3D",
+      "subtitle": "Design, furnish, and decorate your home in 3D with all features unlocked.",
+      "localizedDescription": "Home Design 3D Room Plan lets you create, design, and decorate your home with intuitive 3D tools. This enhanced build unlocks all premium features, giving you full access to every design option without restrictions.\n\nWith all features unlocked, you can freely explore advanced room planning, furniture placement, and customization tools. Design your space exactly as you envision it, with no paywalls or limitations holding you back.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15157.jpg",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "4.4.4",
+      "versionDate": "2026-12-15T19:17:36.068+00:00",
+      "versionDescription": "Version 4.4.4 includes all features unlocked for unrestricted home design and decoration.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15158.ipa",
+      "size": 123931856,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.4.4",
+          "date": "2026-12-15T19:17:36.068+00:00",
+          "localizedDescription": "Version 4.4.4 includes all features unlocked for unrestricted home design and decoration.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15158.ipa",
+          "size": 123931856,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Home Design 3D - Spruce",
       "bundleIdentifier": "com.lepstepg.sprucelandscape",
       "developerName": "Spruce",
@@ -30745,32 +30771,6 @@
           "localizedDescription": "Initial release of Akita: Legends Squad version 1.0 for iPhone 16 and newer devices running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09226.ipa",
           "size": 969833753,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Well Dweller",
-      "bundleIdentifier": "org.nxnative.0100217023f6c000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
-      "localizedDescription": "Well Dweller is a Nintendo Switch game brought to iPhone as a standalone IPA. This build is designed for iPhone 16 and newer models and requires iOS 26 or later to run.\n\nExperience the full game on supported devices with no additional tweaks or modifications included. The package preserves the original game content and is intended for users with compatible hardware and firmware.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09223.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.2",
-      "versionDate": "2026-12-15T00:54:02.029+00:00",
-      "versionDescription": "Initial release of Well Dweller version 1.0.2 for iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09224.ipa",
-      "size": 597812166,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.2",
-          "date": "2026-12-15T00:54:02.029+00:00",
-          "localizedDescription": "Initial release of Well Dweller version 1.0.2 for iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09224.ipa",
-          "size": 597812166,
           "minOSVersion": "26.0"
         }
       ]
