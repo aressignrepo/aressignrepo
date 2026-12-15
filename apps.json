@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Rage Swarm",
+      "bundleIdentifier": "org.nxnative.0100827020752000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch action game ported to iPhone 16 and newer",
+      "localizedDescription": "Rage Swarm is a fast-paced action game originally released for Nintendo Switch, now packaged as an IPA for iPhone. This build is a direct port of the Nintendo Switch version, bringing the full game experience to mobile.\n\nThis release is specifically designed for iPhone 16 and newer models and requires iOS 26.0 or later. It includes the complete Rage Swarm gameplay with no additional modifications or injected tweaks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09599.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-15T02:37:44.494+00:00",
+      "versionDescription": "Initial release of Rage Swarm version 1.0.1 for iPhone 16 and newer, requiring iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09600.ipa",
+      "size": 176778099,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-15T02:37:44.494+00:00",
+          "localizedDescription": "Initial release of Rage Swarm version 1.0.1 for iPhone 16 and newer, requiring iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09600.ipa",
+          "size": 176778099,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Athkar - Azkar",
       "bundleIdentifier": "com.fares.net.athkar",
       "developerName": "Fares.net",
@@ -30898,38 +30924,6 @@
           "localizedDescription": "Premium features unlocked. Faster compression, improved resizing and conversion, bug fixes, and optimized interface.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03331.ipa",
           "size": 23619683,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Audiomack - Play Music Offline",
-      "bundleIdentifier": "com.audiomack.iphone",
-      "developerName": "Audiomack, Inc.",
-      "subtitle": "Stream and download music offline with premium features unlocked",
-      "localizedDescription": "Audiomack is a music streaming and discovery app that lets you play songs, mixtapes, albums, and playlists. This enhanced build unlocks premium features so you can enjoy music without interruptions and download tracks for offline listening without restrictions.\n\nWith the premium features opened, you can play music offline without an internet connection, download songs and albums for offline playback, and enjoy an ad-free experience. The app supports background playback, unlimited skips, and playlist creation, giving you full control over your music library.\n\nDiscover trending tracks across hip-hop, Afrobeats, R&B, amapiano, Latin, reggae, dancehall, pop, rock, and country. Stream full songs, repeat favorites, and build custom playlists with no subscription needed.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03215.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03225.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03220.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03232.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03218.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03212.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "8.12.1",
-      "versionDate": "2026-12-14T08:03:05.276+00:00",
-      "versionDescription": "Premium features unlocked for offline playback and ad-free listening.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03250.ipa",
-      "size": 92276923,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "8.12.1",
-          "date": "2026-12-14T08:03:05.276+00:00",
-          "localizedDescription": "Premium features unlocked for offline playback and ad-free listening.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03250.ipa",
-          "size": 92276923,
           "minOSVersion": "15.0"
         }
       ]
