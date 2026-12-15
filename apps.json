@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Invitation Maker - Invites RSVP",
+      "bundleIdentifier": "dzm.invitationmaker.ios",
+      "developerName": "Dzine Media",
+      "subtitle": "Create custom invitations with all features unlocked",
+      "localizedDescription": "Invitation Maker helps you design beautiful, personalized invitations for any occasion—from weddings and birthdays to corporate events and holidays. This enhanced build unlocks all premium features, giving you full access to every template, customization tool, and export option without restrictions.\n\nWith all features unlocked, you can create unlimited invitations, remove watermarks, and enjoy the complete library of professionally designed templates. Customize colors, fonts, backgrounds, and add your own text and images to make each invitation unique. The app supports a wide range of event categories, making it easy to find the perfect design for your celebration.\n\nNote: If the unlocked features do not appear immediately, simply close the app from the background and reopen it to activate them.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14474.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14475.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14477.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14476.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14479.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14478.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1.6",
+      "versionDate": "2026-12-15T17:23:59.018+00:00",
+      "versionDescription": "This version includes all premium features unlocked. If features are not visible after installation, close the app from the background and reopen it.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14480.ipa",
+      "size": 34725064,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-15T17:23:59.018+00:00",
+          "localizedDescription": "This version includes all premium features unlocked. If features are not visible after installation, close the app from the background and reopen it.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14480.ipa",
+          "size": 34725064,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Sticker Maker Hub - WASticker",
       "bundleIdentifier": "net.dreamdownloader.stickermaker",
       "developerName": "Dream Downloader",
@@ -30425,32 +30457,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08802.ipa",
           "size": 8186557,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Turkish Drama",
-      "bundleIdentifier": "com.turkishDrama.rm",
-      "developerName": "Turkish Drama",
-      "subtitle": "Watch Turkish movies and series ad-free",
-      "localizedDescription": "Turkish Drama is a streaming app for watching Turkish movies and TV series. This enhanced build removes all advertisements, giving you uninterrupted playback from start to finish.\n\nEnjoy a clean, ad-free viewing experience with no pop-ups, banners, or video ads interrupting your favorite Turkish dramas and films. The app is lightweight and compatible with iOS 10.0 and later.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08792.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.0",
-      "versionDate": "2026-12-14T21:04:22.64+00:00",
-      "versionDescription": "Initial release of the ad-free Turkish Drama app, featuring Turkish movies and series with all advertisements removed.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08793.ipa",
-      "size": 3973884,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-14T21:04:22.64+00:00",
-          "localizedDescription": "Initial release of the ad-free Turkish Drama app, featuring Turkish movies and series with all advertisements removed.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08793.ipa",
-          "size": 3973884,
-          "minOSVersion": "10.0"
         }
       ]
     }
