@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Lord Ambermaze",
+      "bundleIdentifier": "org.nxnative.0100e89026b82000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch dungeon-crawler port for iPhone 16 and iOS 26+",
+      "localizedDescription": "Lord Ambermaze is a dungeon-crawling adventure game ported from Nintendo Switch to iPhone. Explore labyrinthine levels, solve environmental puzzles, and battle enemies in a dark fantasy world.\n\nThis build is a direct port of the Nintendo Switch version, designed to run on iPhone 16 and newer models. It requires iOS 26.0 or later to install and play. No additional tweaks or modifications are included; the experience matches the original Switch release.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09227.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T00:58:51.367+00:00",
+      "versionDescription": "Initial release of Lord Ambermaze version 1.0.0 for iPhone 16 and newer, requiring iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09228.ipa",
+      "size": 268688607,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T00:58:51.367+00:00",
+          "localizedDescription": "Initial release of Lord Ambermaze version 1.0.0 for iPhone 16 and newer, requiring iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09228.ipa",
+          "size": 268688607,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Akita: Legends Squad",
       "bundleIdentifier": "org.nxnative.01006f0027e56000",
       "developerName": "NxNative",
@@ -31066,38 +31092,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02840.ipa",
           "size": 19141893,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Der Die Das - Artikelly",
-      "bundleIdentifier": "com.berkekeser.DerDieDas",
-      "developerName": "Berke Keser",
-      "subtitle": "Learn German articles with all premium features unlocked",
-      "localizedDescription": "Master German articles with confidence using Der Die Das - Artikelly. This enhanced build unlocks all premium features, giving you full access to every learning tool without restrictions.\n\nTrain with five game modes including Classic, Fun Way, Spelling, Time Attack, and Match Pairs. Progress through structured levels from beginner to advanced, practice pronunciation with built-in audio, and use the adaptive Daily Lesson to review mistakes and learn new words. Search over 50,000 German nouns with autocomplete, view clear declension details, and get AI-powered explanations and example sentences in your selected language.\n\nAll premium capabilities are unlocked in this version, so you can enjoy the complete learning experience without any paywalls or limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02820.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02821.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02824.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02825.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02822.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02823.jpg"
-      ],
-      "category": "Education",
-      "version": "4.4.1",
-      "versionDate": "2026-12-14T07:59:25.098+00:00",
-      "versionDescription": "Premium features unlocked. Includes support for 10 additional languages and improved example sentences and translations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02826.ipa",
-      "size": 48988739,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "4.4.1",
-          "date": "2026-12-14T07:59:25.098+00:00",
-          "localizedDescription": "Premium features unlocked. Includes support for 10 additional languages and improved example sentences and translations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02826.ipa",
-          "size": 48988739,
-          "minOSVersion": "18.0"
         }
       ]
     }
