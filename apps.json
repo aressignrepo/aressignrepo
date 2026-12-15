@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Forrader Hero",
+      "bundleIdentifier": "org.nxnative.01007c801d5b8000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
+      "localizedDescription": "Forrader Hero brings the Nintendo Switch action experience to iPhone. This build is a direct port of the game, allowing you to play on supported devices without needing a console.\n\nThis version is designed specifically for iPhone 16 and newer models and requires iOS 26 or later. It delivers the full Forrader Hero gameplay with touch controls optimized for modern iPhones. No additional tweaks or modifications are included in this release.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09250.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T01:27:22.609+00:00",
+      "versionDescription": "Initial release of Forrader Hero for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09251.ipa",
+      "size": 281830991,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T01:27:22.609+00:00",
+          "localizedDescription": "Initial release of Forrader Hero for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09251.ipa",
+          "size": 281830991,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Deathly Dangerous",
       "bundleIdentifier": "org.nxnative.01009ec01d930000",
       "developerName": "NxNative",
@@ -31000,38 +31026,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02833.ipa",
           "size": 62573428,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Scan to PDF: Converter Scanner",
-      "bundleIdentifier": "com.musthaveapps.easy.scanner",
-      "developerName": "Must Have Apps",
-      "subtitle": "Powerful PDF scanner with unlocked premium features",
-      "localizedDescription": "Turn your phone into a powerful PDF scanner and converter in seconds. This enhanced build unlocks premium features so you can scan documents, receipts, photos, business cards, and QR codes without limitations.\n\nEnjoy automatic edge detection, perspective correction, advanced image enhancement, multi-page batch scanning, and export to PDF, JPEG, or TXT. Share via email, print, fax, or upload to cloud services like Dropbox, Google Drive, and iCloud.\n\nAll premium capabilities are unlocked for a seamless scanning experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02878.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02876.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02880.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02879.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02877.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02881.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.8.9",
-      "versionDate": "2026-12-14T07:59:44.34+00:00",
-      "versionDescription": "Premium features unlocked in this version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02882.ipa",
-      "size": 22285133,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "3.8.9",
-          "date": "2026-12-14T07:59:44.34+00:00",
-          "localizedDescription": "Premium features unlocked in this version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02882.ipa",
-          "size": 22285133,
-          "minOSVersion": "16.0"
         }
       ]
     }
