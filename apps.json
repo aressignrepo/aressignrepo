@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Secret Photo Vault Keepsafe",
+      "bundleIdentifier": "com.keepsafe.KeepSafe",
+      "developerName": "KeepSafe Software, Inc",
+      "subtitle": "Premium unlocked photo vault with PIN, fingerprint & encryption",
+      "localizedDescription": "Secret Photo Vault Keepsafe is a trusted photo locker and album vault that secures your personal photos and videos with PIN protection, fingerprint touch ID, and military-grade encryption. This enhanced build activates premium features, giving you full access to private albums, advanced organization tools, and storage-saving options without any limitations.\n\nWith premium features unlocked, you can protect your memories and important documents in private albums with an easy-to-use interface. Organize your photos and videos effortlessly while freeing up storage space on your phone. Enjoy the peace of mind that comes with military-grade encryption and biometric security, all in a beautifully designed app trusted by millions.\n\nThis version includes all premium capabilities activated, ensuring you can store family photos, preserve special memories, protect copies of IDs and credit cards, and organize important documents with complete privacy and security.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11112.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11115.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11116.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11117.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11114.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11113.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "13.33.0",
+      "versionDate": "2026-12-15T04:46:47.523+00:00",
+      "versionDescription": "Premium features activated. Protect your photos and videos with PIN or fingerprint lock and military-grade encryption. Organize memories and documents in private albums while saving storage space.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11118.ipa",
+      "size": 98151277,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "13.33.0",
+          "date": "2026-12-15T04:46:47.523+00:00",
+          "localizedDescription": "Premium features activated. Protect your photos and videos with PIN or fingerprint lock and military-grade encryption. Organize memories and documents in private albums while saving storage space.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11118.ipa",
+          "size": 98151277,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photoroom AI Photo Editor",
       "bundleIdentifier": "com.dr1ven.eraser",
       "developerName": "Photoroom",
@@ -30763,38 +30795,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04926.ipa",
           "size": 114001562,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "OVF Editor",
-      "bundleIdentifier": "com.mutaeb.OVF-Editor",
-      "developerName": "Ghost Technology LLC",
-      "subtitle": "Edit, save and share photos & videos to Snapchat",
-      "localizedDescription": "OVF Editor is a versatile photo and video editing app that lets you crop, straighten, rotate, and flip your media, fine-tune exposure, brightness, contrast, and more, and apply filters and focus effects. It also allows you to trim videos, adjust or mute audio, and preview and save media from supported social media links. This build focuses on seamless sharing to Snapchat, making it easy to upload your edited photos and videos directly to the platform.\n\nWith OVF Editor, you can import media from Photos or Files into your Library, keep related items together in groups, and edit, save, and share directly from your Library. The app includes a dedicated option to send a photo or video to Snapchat, or share multiple items through other apps. Whether you're creating content for social media or just having fun with edits, OVF Editor provides a smooth and efficient workflow.\n\nThis version is the official release from Ghost Technology LLC, with no additional tweaks or modifications. It offers a clean, ad-free experience (as per standard App Store version) and is designed for iPhone and iPad.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04998.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05000.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05001.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04996.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04997.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04999.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "7.0.6",
-      "versionDate": "2026-12-14T08:27:23.703+00:00",
-      "versionDescription": "Bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05002.ipa",
-      "size": 47281179,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "7.0.6",
-          "date": "2026-12-14T08:27:23.703+00:00",
-          "localizedDescription": "Bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05002.ipa",
-          "size": 47281179,
-          "minOSVersion": "10.0"
         }
       ]
     }
