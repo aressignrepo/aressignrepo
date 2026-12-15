@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Artstudio Pro: Draw, Paint",
+      "bundleIdentifier": "com.luckyclan.artstudio2.ios",
+      "developerName": "Lucky Clan",
+      "subtitle": "Unlocked painting and photo editing with all pro features",
+      "localizedDescription": "Artstudio Pro is a powerful painting and photo editing app for iOS, built on the GPU-accelerated ArtEngine. It supports multiple documents, large canvas sizes up to 64 megapixels, and an unlimited number of layers, delivering smooth performance even on complex projects. This enhanced build unlocks all premium features, giving you full access to every tool and capability without restrictions.\n\nWith all features unlocked, you can enjoy the complete professional toolkit: realistic color pigment blending, 27 tools including wet paint, smudge, and selection tools, unlimited layers, and support for Apple Pencil and iCloud Drive. The app is optimized for 64-bit multi-core processors and Metal, ensuring a responsive workflow for artists and designers. Whether you're sketching, painting, or retouching photos, Artstudio Pro provides the flexibility and power you need.\n\nThis version includes all pro features unlocked, so you can explore the full potential of the app without any limitations. From advanced brush customization to seamless import and export, everything is available to help you create stunning artwork.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14603.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14602.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14605.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14607.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14604.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14606.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.2.9",
+      "versionDate": "2026-12-15T17:44:10.318+00:00",
+      "versionDescription": "Version 5.2.9 includes all pro features unlocked. Fixed the issue with missing thumbnails and improved import/export speed.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14608.ipa",
+      "size": 271414577,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "5.2.9",
+          "date": "2026-12-15T17:44:10.318+00:00",
+          "localizedDescription": "Version 5.2.9 includes all pro features unlocked. Fixed the issue with missing thumbnails and improved import/export speed.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14608.ipa",
+          "size": 271414577,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "SnapCut - Video & Photo Editor",
       "bundleIdentifier": "com.HSPhoenix.VideoEditor",
       "developerName": "HSPHOENIX PRIVATE LIMITED",
@@ -30466,32 +30498,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08901.ipa",
           "size": 217135985,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "MerlMovie",
-      "bundleIdentifier": "com.NOUVANNET.merlmovie",
-      "developerName": "NOUVANNET",
-      "subtitle": "Ad-free movie and series streaming app",
-      "localizedDescription": "MerlMovie is a streaming app for watching movies and TV series on your iPhone or iPad. This enhanced build removes all advertisements, giving you an uninterrupted viewing experience from start to finish.\n\nWith ads stripped out, you can browse and watch content without pop-ups, banners, or video commercials interrupting playback. The app requires iOS 16.6 or later and is ready to install on your device.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08893.png",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "10.1.1",
-      "versionDate": "2026-12-14T21:30:39.367+00:00",
-      "versionDescription": "Version 10.1.1 removes all advertisements for an uninterrupted movie and series streaming experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08894.ipa",
-      "size": 25596076,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "10.1.1",
-          "date": "2026-12-14T21:30:39.367+00:00",
-          "localizedDescription": "Version 10.1.1 removes all advertisements for an uninterrupted movie and series streaming experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08894.ipa",
-          "size": 25596076,
-          "minOSVersion": "16.6"
         }
       ]
     }
