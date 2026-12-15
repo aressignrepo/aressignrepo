@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sun Tracker SolarWatch",
+      "bundleIdentifier": "com.fifteenjugglers.solarwatch",
+      "developerName": "Fifteen Jugglers Software UG",
+      "subtitle": "Premium solar tracking with AR, maps, and eclipse alerts",
+      "localizedDescription": "Sun Tracker SolarWatch is the ultimate companion for outdoor enthusiasts and photographers, providing accurate sunrise, sunset, twilight, and solar eclipse information. This enhanced build unlocks all premium features, giving you full access to interactive maps, augmented reality views, and customizable alerts to help you choose the best time and location for viewing and photography.\n\nWith premium activated, you can plan your day with confidence using precise sun-tracking for your location, AR mode and map overlays for perfect photo planning, and convenient widgets for your Home Screen, Lock Screen, and Apple Watch. The app also includes a world map showing day, night, and twilight across the globe, plus 3D sunlight and shadow visualization for any city.\n\nNever miss a perfect moment again with customizable solar alarms and detailed eclipse information, all ad-free and fully unlocked in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09875.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09876.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09880.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09877.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09878.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09879.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2026.29.3",
+      "versionDate": "2026-12-15T03:40:06.069+00:00",
+      "versionDescription": "Premium features activated. Includes accurate solar information, interactive maps, AR mode, and customizable alerts for viewing and photography.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09881.ipa",
+      "size": 76766718,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2026.29.3",
+          "date": "2026-12-15T03:40:06.069+00:00",
+          "localizedDescription": "Premium features activated. Includes accurate solar information, interactive maps, AR mode, and customizable alerts for viewing and photography.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09881.ipa",
+          "size": 76766718,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Liquid Player Save Video",
       "bundleIdentifier": "ru.alex-gra.LiquidPlayer",
       "developerName": "Alexandr Graschenkov",
@@ -30818,38 +30850,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03647.ipa",
           "size": 67345530,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Bearable - Symptom Tracker",
-      "bundleIdentifier": "co.codeleap.bearable",
-      "developerName": "Bearable Ltd",
-      "subtitle": "Unlocked premium symptom tracking & health insights",
-      "localizedDescription": "Bearable is a comprehensive symptom tracker that helps you understand what makes your symptoms, pain, migraine, and mental health better or worse. This enhanced build unlocks premium features, giving you full access to advanced tracking and insights without restrictions.\n\nWith premium unlocked, you can log your daily activity, symptoms, mood, medication, and habits, and Bearable will show correlations to help you identify triggers. If the premium features do not activate immediately, simply close the app from the background and reopen it.\n\nTake control of your health with detailed tracking, personalized insights, and a user-friendly interface designed to make symptom management easier.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03667.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03662.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03664.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03663.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03665.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03666.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.0.620",
-      "versionDate": "2026-12-14T08:07:22.063+00:00",
-      "versionDescription": "Premium features unlocked. If premium does not activate, close the app from the background and reopen it.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03669.ipa",
-      "size": 66148451,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "1.0.620",
-          "date": "2026-12-14T08:07:22.063+00:00",
-          "localizedDescription": "Premium features unlocked. If premium does not activate, close the app from the background and reopen it.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03669.ipa",
-          "size": 66148451,
-          "minOSVersion": "15.1"
         }
       ]
     }
