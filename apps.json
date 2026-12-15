@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Tears of the Kingdom",
+      "bundleIdentifier": "org.nxnative.0100F2C0115B6000",
+      "developerName": "NXNative",
+      "subtitle": "Switch emulator port of the epic open-world adventure",
+      "localizedDescription": "Tears of the Kingdom brings the acclaimed open-world adventure to your iPhone through a custom emulator wrapper. This build is designed for iPhone 16 and newer models running iOS 26 or later, delivering the full game experience on mobile.\n\nOn first launch, the app will prompt you to download the required game files. Simply tap Download and wait for the process to complete. Once finished, close the app completely and reopen it to start playing. The included emulator layer handles the game data and provides a streamlined setup so you can jump into the adventure quickly.\n\nExplore a vast world, solve intricate puzzles, and experience the complete game on supported devices. Note that this is a custom emulator-based release and requires the initial file download to function.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10991.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T04:44:08.572+00:00",
+      "versionDescription": "Initial release of the emulator-based port. Requires iPhone 16 or newer with iOS 26 or later. Download game files on first launch, then restart the app to play.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10992.ipa",
+      "size": 1199553069,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T04:44:08.572+00:00",
+          "localizedDescription": "Initial release of the emulator-based port. Requires iPhone 16 or newer with iOS 26 or later. Download game files on first launch, then restart the app to play.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10992.ipa",
+          "size": 1199553069,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Video to Photo High Quality",
       "bundleIdentifier": "com.jarustudios.VideoToPhoto",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30768,38 +30794,6 @@
           "localizedDescription": "This version includes support for installing plugins and adding custom themes to Discord, along with the standard bug fixes and performance improvements from version 357.1.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04863.ipa",
           "size": 118981141,
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Reddit Deluxe",
-      "bundleIdentifier": "com.reddit.Reddit",
-      "developerName": "REDDIT, INC.",
-      "subtitle": "Reddit with Deluxe enhancements and unlocked perks",
-      "localizedDescription": "Reddit is where millions of real people gather to talk, ask, and debate across 100,000+ communities, from breaking news and sports to gaming, finance, and every hobby in between. This enhanced build integrates the Deluxe tool, adding a layer of customization and unlocked capabilities on top of the standard Reddit experience.\n\nWith Reddit Deluxe, you can enjoy a more tailored browsing experience. The Deluxe integration is designed to enhance your access to communities, discussions, and content while providing additional flexibility and control over how you interact with the app. Dive into trending topics, deep-dive comment threads, and AMAs with a refined interface that puts more power in your hands.\n\nWhether you're exploring r/worldnews, sharing memes, or following your favorite creators, Reddit Deluxe offers a smoother, more personalized way to stay connected to the conversations that matter to you.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04870.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04871.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04874.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04872.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04873.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04875.jpg"
-      ],
-      "category": "Social",
-      "version": "2026.49.0",
-      "versionDate": "2026-12-14T08:26:07.97+00:00",
-      "versionDescription": "Updated to version 2026.49.0 with Deluxe integration for improved performance and additional features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04877.ipa",
-      "size": 150844319,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2026.49.0",
-          "date": "2026-12-14T08:26:07.97+00:00",
-          "localizedDescription": "Updated to version 2026.49.0 with Deluxe integration for improved performance and additional features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04877.ipa",
-          "size": 150844319,
           "minOSVersion": "16.0"
         }
       ]
