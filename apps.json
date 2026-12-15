@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Live Stream Saver - GREC",
+      "bundleIdentifier": "com.igliverec.app",
+      "developerName": "Martynas Ramonas",
+      "subtitle": "Record and save live streams with all premium features unlocked",
+      "localizedDescription": "Live Stream Saver - GREC lets you watch, track, record, and download live videos from social networks all in one place. This enhanced build comes with all premium features fully unlocked, so you can access every capability without restrictions.\n\nTrack unlimited profiles and get instant notifications whenever someone goes live. Record multiple live streams simultaneously, rewatch saved streams in HD, and save them directly to your device. The built-in HD video player makes it easy to revisit your recordings anytime, and cloud storage options are available for managing your stream library.\n\nAll premium features are unlocked in this version, giving you full access to unlimited tracking, simultaneous recording, HD playback, and the complete GREC experience with no paywalls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14765.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14767.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14769.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14766.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14768.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14770.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.9.8",
+      "versionDate": "2026-12-15T18:03:29.627+00:00",
+      "versionDescription": "Version 4.9.8 with all premium features unlocked. Includes storage error fixes, video thumbnail previews, and direct video link sharing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14771.ipa",
+      "size": 30846095,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.9.8",
+          "date": "2026-12-15T18:03:29.627+00:00",
+          "localizedDescription": "Version 4.9.8 with all premium features unlocked. Includes storage error fixes, video thumbnail previews, and direct video link sharing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14771.ipa",
+          "size": 30846095,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Funpix AI Future Baby Video",
       "bundleIdentifier": "co.fun.pix",
       "developerName": "Ferhat Barlas",
@@ -30510,32 +30542,6 @@
           "localizedDescription": "Updated to version 6.33.0 with KamoHacks modifications including one-hit kill, no Ki cost, no cooldowns, and auto-complete challenges.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08993.ipa",
           "size": 172201472,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Hi TV: Movies & TV Shows AI",
-      "bundleIdentifier": "com.recaa.ninio.aps",
-      "developerName": "Recaa Ninio",
-      "subtitle": "Ad-free streaming for movies and TV shows",
-      "localizedDescription": "Hi TV is an AI-powered entertainment app for discovering and watching movies and TV shows. This enhanced build removes advertisements so you can browse and stream without interruptions.\n\nEnjoy a cleaner, faster viewing experience with all ad content stripped out. The app's core movie and TV show discovery features remain fully accessible, letting you find and watch content without pop-ups or banner ads getting in the way.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08990.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "3.0",
-      "versionDate": "2026-12-14T21:52:29.318+00:00",
-      "versionDescription": "Version 3.0 delivers an ad-free experience for watching movies and TV shows, removing all advertisements from the app.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08991.ipa",
-      "size": 11800087,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "3.0",
-          "date": "2026-12-14T21:52:29.318+00:00",
-          "localizedDescription": "Version 3.0 delivers an ad-free experience for watching movies and TV shows, removing all advertisements from the app.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08991.ipa",
-          "size": 11800087,
           "minOSVersion": "10.0"
         }
       ]
