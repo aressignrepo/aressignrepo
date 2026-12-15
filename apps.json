@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AI Photo Eraser & Smart Editor",
+      "bundleIdentifier": "remover.erase.object.on.photo.ai.detect.peole.tool.retouch",
+      "developerName": "Natallia Minvaleyeva",
+      "subtitle": "Unlocked AI photo eraser with all premium tools",
+      "localizedDescription": "AI Photo Eraser & Smart Editor is a powerful photo cleanup tool that uses advanced AI to remove unwanted objects, people, and distractions from your images in seconds. This enhanced build unlocks all premium features, giving you full access to every editing tool without restrictions.\n\nWith the premium features unlocked, you can erase photobombers, clean up messy backgrounds, remove text or blemishes, and retouch photos with professional precision. The smart editor also includes AI Replace, Background Swap, and canvas expansion tools to help you create polished, seamless results. Whether you need a quick fix or detailed retouching, all tools are available immediately.\n\nEnjoy a streamlined editing experience with no paywalls or locked options. Simply select the area you want to remove, and the AI fills it naturally with realistic edges. Perfect for cleaning up vacation photos, product shots, or social media images.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13758.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13759.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13757.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13756.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13754.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13755.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.12",
+      "versionDate": "2026-12-15T13:56:25.568+00:00",
+      "versionDescription": "This version includes all premium features unlocked, providing full access to AI object removal, background swap, AI replace, and canvas expansion tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13760.ipa",
+      "size": 78327253,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.12",
+          "date": "2026-12-15T13:56:25.568+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, providing full access to AI object removal, background swap, AI replace, and canvas expansion tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13760.ipa",
+          "size": 78327253,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Faceover: AI Photo Face Swap",
       "bundleIdentifier": "com.revelary.faceoverlite",
       "developerName": "Revelary",
@@ -30618,38 +30650,6 @@
           "localizedDescription": "Version 1.3.146 includes the damage multiplier, never-die mode, and gem multiplier for enhanced gameplay.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07852.ipa",
           "size": 133336093,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Idle Slayer: Addictive Clicker",
-      "bundleIdentifier": "com.PabloLeban.IdleSlayer",
-      "developerName": "Pablo Leban",
-      "subtitle": "Idle clicker RPG with unlimited gems and endless progression",
-      "localizedDescription": "Idle Slayer is an addictive idle clicker RPG where your hero battles monsters, earns coins, and ascends to become unstoppable. This enhanced build includes a mod that gives you an unlimited supply of gems, so you can power up faster and enjoy the game without worrying about running out of premium currency.\n\nDive into endless progression with a massive skill tree, powerful gear, and hundreds of upgrades, quests, and achievements. Every ascension makes you stronger, and every choice reshapes your journey. Explore epic worlds, defeat deadly bosses, and watch your power grow even while you're away.\n\nWith unlimited gems, you can unlock boosts, accelerate your progress, and customize your build freely. Whether you're actively slaying or idling, this version lets you focus on the fun of constant growth and discovery.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07806.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07809.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07807.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07811.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07810.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07808.jpg"
-      ],
-      "category": "Games",
-      "version": "7.4.0",
-      "versionDate": "2026-12-14T09:30:21.185+00:00",
-      "versionDescription": "Version 7.4.0 includes the unlimited gems mod and general bug fixes for a smoother idle experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07818.ipa",
-      "size": 126500621,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "7.4.0",
-          "date": "2026-12-14T09:30:21.185+00:00",
-          "localizedDescription": "Version 7.4.0 includes the unlimited gems mod and general bug fixes for a smoother idle experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07818.ipa",
-          "size": 126500621,
           "minOSVersion": "15.0"
         }
       ]
