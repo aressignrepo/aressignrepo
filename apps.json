@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Form Extractor - Scan & Export",
+      "bundleIdentifier": "com.jarustudios.FormExtractor",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Scan forms, extract text, and export data with all features unlocked.",
+      "localizedDescription": "Form Extractor is a powerful productivity tool that lets you scan images, extract specific data, build a local database, and export it in multiple formats including CSV. This enhanced build comes with all premium features unlocked, allowing you to use the full capabilities without any restrictions.\n\nWith Form Extractor, you can easily create templates to specify the location and name of each data field, then scan images to capture the information. All extracted data is stored in a local database that can be exported as CSV or other formats for use in spreadsheet programs. The app works entirely offline, ensuring your data privacy and security. This version includes all paid features unlocked, giving you access to unlimited scans, exports, and advanced template options.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13278.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13280.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13281.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13279.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.0.320",
+      "versionDate": "2026-12-15T11:50:52.089+00:00",
+      "versionDescription": "Version 1.0.320 includes all premium features unlocked, along with performance improvements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13282.ipa",
+      "size": 20290431,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.320",
+          "date": "2026-12-15T11:50:52.089+00:00",
+          "localizedDescription": "Version 1.0.320 includes all premium features unlocked, along with performance improvements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13282.ipa",
+          "size": 20290431,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Room Scanner: Floor Plan Maker",
       "bundleIdentifier": "com.jarustudios.RoomScanner",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30703,38 +30733,6 @@
           "localizedDescription": "This version includes unlimited money and premium unlocked, giving you full access to all in-game content and purchases.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07276.ipa",
           "size": 267946966,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Chinese Parents",
-      "bundleIdentifier": "com.cig.testparents",
-      "developerName": "Littoral Games",
-      "subtitle": "Unlimited coins & premium unlocked in this life sim",
-      "localizedDescription": "Chinese Parents is a unique life simulation game that follows a child from birth through high school, culminating in the critical Gaokao exam. This enhanced version comes with unlimited coins and all premium features unlocked, allowing you to spend freely and enjoy the complete experience without restrictions.\n\nIn this modded build, you can use unlimited coins to boost your stats, buy items, and customize your character's journey without worrying about in-game currency. All premium content is available from the start, giving you full access to every feature and storyline. Dive into a heartwarming and realistic portrayal of growing up in a Chinese family, making choices that shape your future.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07228.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07229.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07231.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07232.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07233.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07230.jpg"
-      ],
-      "category": "Games",
-      "version": "2.2.1",
-      "versionDate": "2026-12-14T09:19:02.789+00:00",
-      "versionDescription": "Version 2.2.1 includes unlimited coins and premium unlocked features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07234.ipa",
-      "size": 416580250,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.2.1",
-          "date": "2026-12-14T09:19:02.789+00:00",
-          "localizedDescription": "Version 2.2.1 includes unlimited coins and premium unlocked features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07234.ipa",
-          "size": 416580250,
           "minOSVersion": "15.0"
         }
       ]
