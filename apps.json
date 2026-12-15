@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MediaBox - Background Remover",
+      "bundleIdentifier": "com.media-box.app",
+      "developerName": "Yanjun Wu",
+      "subtitle": "Unlocked photo & video tools: background removal, compression, frame capture",
+      "localizedDescription": "MediaBox is a fast, private, and distraction-free photo and video processing toolkit with no ads, no pop-ups, and no account required. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nRemove backgrounds from photos and videos automatically, extract high-resolution frames from any video, and compress both images and videos to save storage while preserving visual quality. You can also stitch long screenshots, strip metadata and location data, and more. Everything works offline and instantly, so you can focus on creating rather than waiting.\n\nThis version includes all Pro features unlocked, so you can use the complete suite of editing and optimization tools right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13410.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13412.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13414.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13411.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13413.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13409.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.7",
+      "versionDate": "2026-12-15T12:22:57.309+00:00",
+      "versionDescription": "Version 1.0.7 includes bug fixes and performance improvements, with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13415.ipa",
+      "size": 21950001,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-12-15T12:22:57.309+00:00",
+          "localizedDescription": "Version 1.0.7 includes bug fixes and performance improvements, with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13415.ipa",
+          "size": 21950001,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Watermarks4U - Add Watermark",
       "bundleIdentifier": "com.thmobile.add.watermark",
       "developerName": "MAXLABS COMPANY LIMITED",
@@ -30695,38 +30727,6 @@
           "localizedDescription": "Version 1.0.8 includes the Never Die, One Hit Kill, and Free iAP mods alongside general gameplay improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07469.ipa",
           "size": 119972720,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Top Force: Commander",
-      "bundleIdentifier": "com.project.idle.cd",
-      "developerName": "Century Games Innovation Pte. Ltd.",
-      "subtitle": "Unlimited troop deployment & fast hero skills",
-      "localizedDescription": "Top Force: Commander is a relaxing military strategy game where you build a frontline base, train soldiers, and defeat enemies to grow your empire. This enhanced build includes a mod menu that removes key restrictions, letting you deploy troops without limits and use hero skills with almost no cooldown.\n\nThe tweaks are designed to speed up your progress and make battles more dynamic. Unlimited troop deployment means you can send as many units as you want without worrying about limits, while the reduced hero skill cooldown of just 1.5 seconds lets you trigger abilities far more often. These changes are applied automatically through the integrated mod menu, giving you a more flexible and fast-paced experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07151.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07154.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07152.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07149.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07153.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07150.jpg"
-      ],
-      "category": "Games",
-      "version": "3.5.5",
-      "versionDate": "2026-12-14T09:22:40.919+00:00",
-      "versionDescription": "Version 3.5.5 includes the mod menu with unlimited troop deployment and a 1.5-second hero skill cooldown. Also includes general improvements and Arabic language support.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07163.ipa",
-      "size": 1006831279,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.5.5",
-          "date": "2026-12-14T09:22:40.919+00:00",
-          "localizedDescription": "Version 3.5.5 includes the mod menu with unlimited troop deployment and a 1.5-second hero skill cooldown. Also includes general improvements and Arabic language support.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07163.ipa",
-          "size": 1006831279,
           "minOSVersion": "15.0"
         }
       ]
