@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "JB Filmshop",
+      "bundleIdentifier": "com.jellybus.Filmshop",
+      "developerName": "JellyBus Inc.",
+      "subtitle": "Analog film camera with unlocked premium filters",
+      "localizedDescription": "JB Filmshop brings the charm of analog 35mm film photography to your iPhone. This enhanced build unlocks all premium features, giving you full access to the complete collection of film effects, filters, and editing tools without any restrictions.\n\nCapture photos and videos with authentic 80s and 90s film looks, or import existing media from your library to apply realistic film grain, lens aberrations, faded colors, and print textures. With all premium filters unlocked, you can experiment freely with every available film stock and effect.\n\nEnjoy a streamlined editing experience with no paywalls or locked content. Whether you're shooting new moments or editing old favorites, JB Filmshop delivers the nostalgic aesthetic of classic film cameras right on your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12315.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12316.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12317.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12319.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12314.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12318.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.4.6",
+      "versionDate": "2026-12-15T07:51:10.08+00:00",
+      "versionDescription": "Version 1.4.6 includes all premium features unlocked, giving you full access to every film effect and editing tool.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12320.ipa",
+      "size": 46330463,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.4.6",
+          "date": "2026-12-15T07:51:10.08+00:00",
+          "localizedDescription": "Version 1.4.6 includes all premium features unlocked, giving you full access to every film effect and editing tool.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12320.ipa",
+          "size": 46330463,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Photo To Sketch - Drawing book",
       "bundleIdentifier": "com.dsrtech.phototosketch",
       "developerName": "pixel force private limited",
@@ -30780,38 +30812,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06166.ipa",
           "size": 293693847,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Undead Slayer: Offline Action",
-      "bundleIdentifier": "com.undeadslayer.athree.epl.as",
-      "developerName": "Enigma Publishing Limited",
-      "subtitle": "Horde survival RPG with unlocked resources and no ads",
-      "localizedDescription": "Undead Slayer: Offline Action is an intense horde survival roguelike RPG where you become the Slayer standing against endless waves of undead in the cursed Kingdom of Devora. This enhanced build removes all advertisements and grants free rewards, letting you focus entirely on the fast-paced one-thumb combat and roguelite strategy.\n\nThe modded version unlocks a generous stash of premium resources from the start, including gems, spirit coins, abyss keys, rune keys, golden keys, red dust, blue dust, master coins, and daily stars. You also get boosted health and attack stats after upgrading and equipping your weapon, plus a dumb enemy toggle and an active skill option to customize your runs. With no ads interrupting your progress, every dodge, slash, and skill cast keeps you immersed in the fight.\n\nMaster over 1000 skill combos, discover massive synergies, and craft your build on the fly with flames, lightning, or shadow blades. Unlock multiple heroes and classes, collect epic gear, and survive the endless undead horde in this action-packed roguelike.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06135.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06132.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06136.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06137.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06133.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06134.jpg"
-      ],
-      "category": "Games",
-      "version": "3.68.3",
-      "versionDate": "2026-12-14T08:59:12.69+00:00",
-      "versionDescription": "This version includes the ad-free mod with unlocked resources such as gems, spirit coins, keys, dust, and master coins. It also adds boosted stats, a dumb enemy toggle, and an active skill option for a customized experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06138.ipa",
-      "size": 325933010,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "3.68.3",
-          "date": "2026-12-14T08:59:12.69+00:00",
-          "localizedDescription": "This version includes the ad-free mod with unlocked resources such as gems, spirit coins, keys, dust, and master coins. It also adds boosted stats, a dumb enemy toggle, and an active skill option for a customized experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06138.ipa",
-          "size": 325933010,
-          "minOSVersion": "16.0"
         }
       ]
     }
