@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Captions AI Edits Your Video",
+      "bundleIdentifier": "boomer.Smart-Video",
+      "developerName": "Captions, LLC",
+      "subtitle": "AI video editor with premium features unlocked",
+      "localizedDescription": "Captions is an AI-powered video editor that makes professional-quality editing accessible to everyone. This enhanced build unlocks premium features, giving you full access to AI video editing tools without restrictions. Import videos or generate content from scratch using text-to-video, create AI actors or personal avatars, and let the AI editor handle cuts, B-roll, and sound design automatically.\n\nWith premium features activated, you can use the AI edit feature to automatically refine your videos, describe desired changes to the chat-based editor, and produce polished content effortlessly. The app applies editorial intelligence to cut scenes, overlay B-roll, and integrate sounds based on your video, saving you hours of manual editing.\n\nNote: Features that require points may not work; use the restore purchases option to enable premium capabilities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09500.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09505.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09501.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09503.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09502.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09504.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "13.47.0",
+      "versionDate": "2026-12-15T06:35:10.009+00:00",
+      "versionDescription": "Version 13.47.0 includes the full Pro unlock with all AI editing features enabled and general bug fixes and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12013.ipa",
+      "size": 140824693,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "13.47.0",
+          "date": "2026-12-15T06:35:10.009+00:00",
+          "localizedDescription": "Version 13.47.0 includes the full Pro unlock with all AI editing features enabled and general bug fixes and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12013.ipa",
+          "size": 140824693,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Reels Editor Story Maker BLISK",
       "bundleIdentifier": "co.creat1ve.app",
       "developerName": "Creat1ve Sp. z o.o.",
@@ -12386,38 +12418,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09464.ipa",
           "size": 262883501,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Captions AI Edits Your Video",
-      "bundleIdentifier": "boomer.Smart-Video",
-      "developerName": "Captions, LLC",
-      "subtitle": "AI video editor with premium features unlocked",
-      "localizedDescription": "Captions is an AI-powered video editor that makes professional-quality editing accessible to everyone. This enhanced build unlocks premium features, giving you full access to AI video editing tools without restrictions. Import videos or generate content from scratch using text-to-video, create AI actors or personal avatars, and let the AI editor handle cuts, B-roll, and sound design automatically.\n\nWith premium features activated, you can use the AI edit feature to automatically refine your videos, describe desired changes to the chat-based editor, and produce polished content effortlessly. The app applies editorial intelligence to cut scenes, overlay B-roll, and integrate sounds based on your video, saving you hours of manual editing.\n\nNote: Features that require points may not work; use the restore purchases option to enable premium capabilities.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09500.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09505.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09501.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09503.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09502.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09504.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "13.46.0",
-      "versionDate": "2026-12-15T02:33:10.556+00:00",
-      "versionDescription": "Premium features activated. Use restore purchases if needed.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09506.ipa",
-      "size": 120710798,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "13.46.0",
-          "date": "2026-12-15T02:33:10.556+00:00",
-          "localizedDescription": "Premium features activated. Use restore purchases if needed.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09506.ipa",
-          "size": 120710798,
-          "minOSVersion": "16.0"
         }
       ]
     },
