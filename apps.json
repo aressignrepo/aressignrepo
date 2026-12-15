@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Amazing Flash Cards",
+      "bundleIdentifier": "com.wegenerlabs.Flash-Cards",
+      "developerName": "Erik Wegener",
+      "subtitle": "Create and study flash cards with AI, audio, and smart modes",
+      "localizedDescription": "Amazing Flash Cards is a powerful flash card creation and study app that helps you learn faster without distractions. This build unlocks the full paid version, giving you access to every premium feature with no ads and no in-app purchases.\n\nCreate cards with an easy-to-use editor, generate them from PDFs, images, and prompts using AI, and enrich them with images and audio. Organize related decks with subdecks, browse and search your collection, and import or export CSV files and ZIP archives to share decks with friends. Study with intelligent modes including Mark Correct/Incorrect, Type Answer, Multiple Choice, and Match Sides, and focus on cards you last marked incorrect. Dark mode and iCloud sync across iPhone, iPad, and Mac keep your study sessions seamless.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11962.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11963.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11964.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11965.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11966.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11967.jpg"
+      ],
+      "category": "Education",
+      "version": "2.17.9",
+      "versionDate": "2026-12-15T06:21:09.513+00:00",
+      "versionDescription": "Version 2.17.9 includes quality enhancements and unlocks the full paid version with all premium features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11968.ipa",
+      "size": 16216011,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.17.9",
+          "date": "2026-12-15T06:21:09.513+00:00",
+          "localizedDescription": "Version 2.17.9 includes quality enhancements and unlocks the full paid version with all premium features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11968.ipa",
+          "size": 16216011,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "AI Recipe - Genius",
       "bundleIdentifier": "ai.food.recipe.generator",
       "developerName": "Riafy Technologies Pvt. Ltd.",
@@ -30789,38 +30821,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05963.ipa",
           "size": 85841141,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Hole Em All: Black Hole Game",
-      "bundleIdentifier": "com.brainworks.holeemall",
-      "developerName": "BRAINWORKS PUBLISHING PTE. LTD.",
-      "subtitle": "Ad-free black hole puzzle with free in-app purchases",
-      "localizedDescription": "Hole Em All is a relaxing black hole puzzle game where you guide a tiny black hole to swallow objects, grow bigger, and clear every target before time runs out. This enhanced build removes all advertisements and unlocks free in-app purchases, so you can enjoy the full experience without interruptions or paywalls.\n\nA built-in mod menu lets you toggle the hack feature on demand, giving you access to the free purchase capability whenever you need it. The ad-free environment keeps every level, challenge, and tournament smooth and uninterrupted, whether you are playing solo or teaming up with friends.\n\nCompete in limited-time events, climb the leaderboard with your crew, and enjoy the oddly satisfying physics of a growing black hole. With purchases unlocked and ads gone, you can focus purely on the fast, strategic fun of swallowing everything in sight.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05752.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05750.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05756.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05751.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05754.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05753.jpg"
-      ],
-      "category": "Games",
-      "version": "2.22.0",
-      "versionDate": "2026-12-14T08:53:28.886+00:00",
-      "versionDescription": "Version 2.22.0 includes free in-app purchases and removes all ads. Activate the hack feature from the mod menu to enable unlocked purchases.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05757.ipa",
-      "size": 611075278,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.22.0",
-          "date": "2026-12-14T08:53:28.886+00:00",
-          "localizedDescription": "Version 2.22.0 includes free in-app purchases and removes all ads. Activate the hack feature from the mod menu to enable unlocked purchases.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05757.ipa",
-          "size": 611075278,
-          "minOSVersion": "15.0"
         }
       ]
     }
