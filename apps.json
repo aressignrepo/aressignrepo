@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Reveri Relief in Minutes",
+      "bundleIdentifier": "com.reveri.reverihealth",
+      "developerName": "Reveri Health",
+      "subtitle": "Premium unlocked self-hypnosis for stress, pain & sleep",
+      "localizedDescription": "Reveri offers guided, interactive self-hypnosis sessions developed with Stanford's Dr. David Spiegel to reduce stress, relieve pain, and improve sleep without drugs or side effects. This enhanced build unlocks all premium features, giving you full access to the complete library of clinically-based sessions that adapt to you in real time for fast results.\n\nWith premium activated, you can explore every guided session designed to help your mind directly change how your body feels. The experience asks what you need and adjusts moment by moment, so you can close your eyes, answer a few questions, and let your mind calm your body. No ads, no limitations, just the full therapeutic experience.\n\nBacked by over 50 years of research and clinical experience, Reveri is the real thing—not a stage trick. You don't need to believe in it for it to work. Most users feel meaningful relief in their first 10-minute session.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09997.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10001.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10000.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10002.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09999.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09998.jpg"
+      ],
+      "category": "Utilities",
+      "version": "4.24.0",
+      "versionDate": "2026-12-15T03:46:43.889+00:00",
+      "versionDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10003.ipa",
+      "size": 98942637,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "4.24.0",
+          "date": "2026-12-15T03:46:43.889+00:00",
+          "localizedDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10003.ipa",
+          "size": 98942637,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "GPTalk AI Chat Assistant",
       "bundleIdentifier": "labs.mehmet.gptalk",
       "developerName": "TAMERZA LLC",
@@ -30800,38 +30832,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03696.ipa",
           "size": 145654138,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "YouCan",
-      "bundleIdentifier": "com.tonedllc.youcan",
-      "developerName": "Toned LLC",
-      "subtitle": "Fitness planner with unlocked premium features",
-      "localizedDescription": "YouCan is a comprehensive fitness and workout planning app that turns workouts you find online into structured plans you can actually follow. This enhanced build unlocks premium features so you can access the full experience without restrictions.\n\nImport workouts from Instagram, TikTok, or YouTube links and let AI convert them into structured routines with exercises, sets, and reps. Plan your weekly schedule with training, rest, and recovery days, target specific muscles using the body map, and train with guided logging, rest timers, and progression targets.\n\nWith premium features unlocked, you can enjoy all the advanced tools and personalization options without any paywalls, making it easier to stay consistent and reach your fitness goals.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03739.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03741.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03740.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03743.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03744.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03742.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.8",
-      "versionDate": "2026-12-14T08:08:32.637+00:00",
-      "versionDescription": "Premium features unlocked for full access to all fitness planning tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03752.ipa",
-      "size": 63241539,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.8",
-          "date": "2026-12-14T08:08:32.637+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all fitness planning tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03752.ipa",
-          "size": 63241539,
-          "minOSVersion": "17.0"
         }
       ]
     }
