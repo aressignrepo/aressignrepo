@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Tiny Hunter: Hunt & Explore",
+      "bundleIdentifier": "com.qiiwi.tinyhunter",
+      "developerName": "Qiiwi Games AB",
+      "subtitle": "Enhanced hunting with assist, XP boost, stamina regen & more",
+      "localizedDescription": "Tiny Hunter: Hunt & Explore is a cozy outdoor adventure where you stalk wildlife, cast your line in quiet waters, and build a hunting camp of your own. This enhanced build adds powerful tweaks to improve your hunting experience, including Hunt Assist for better targeting and tracking accuracy, Hunt Chance to increase successful hunts, and Stamina Regen to restore stamina faster during pursuits.\n\nAdditionally, XP gains are activated and adjustable, allowing you to control the rate of experience point accumulation. Explore beautiful low-poly hunting grounds, follow tracks through meadows and forests, and bring every catch home to camp with these exclusive enhancements.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14502.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14505.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14507.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14504.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14503.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14506.jpg"
+      ],
+      "category": "Games",
+      "version": "1.2.1",
+      "versionDate": "2026-12-15T17:29:26.833+00:00",
+      "versionDescription": "Enhanced build with Hunt Assist, Hunt Chance, Stamina Regen, and adjustable XP gains.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14508.ipa",
+      "size": 328826871,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-15T17:29:26.833+00:00",
+          "localizedDescription": "Enhanced build with Hunt Assist, Hunt Chance, Stamina Regen, and adjustable XP gains.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14508.ipa",
+          "size": 328826871,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Merge & Text Editor",
       "bundleIdentifier": "com.rommanapps.blendshoparabic",
       "developerName": "Romman Smart Applications LLC",
@@ -30442,32 +30474,6 @@
           "localizedDescription": "Version 9.0.0 includes general stability improvements and support for watching Arabic and foreign movies and series.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08836.ipa",
           "size": 54490718,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Rodjo Black",
-      "bundleIdentifier": "Rodjo-BlackRodjo-BlackRodjo-Black.Rodjo-Black",
-      "developerName": "Rodjo",
-      "subtitle": "Ad-free encrypted sports channels streaming",
-      "localizedDescription": "Rodjo Black is a streaming app focused on encrypted sports channels. This enhanced build removes advertisements for a cleaner viewing experience and includes a simple access gate: enter the code 5129 when you open the app to unlock the content.\n\nEnjoy uninterrupted sports streaming with no ad breaks or promotional interruptions. The interface stays straightforward, letting you get straight to the channels after entering the access code. This version is designed for users who want quick, ad-free access to encrypted sports broadcasts.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08833.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.1.5",
-      "versionDate": "2026-12-14T21:12:25.849+00:00",
-      "versionDescription": "Version 1.1.5 delivers ad-free access to encrypted sports channels. Enter code 5129 when opening the app to unlock content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08834.ipa",
-      "size": 12835112,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.1.5",
-          "date": "2026-12-14T21:12:25.849+00:00",
-          "localizedDescription": "Version 1.1.5 delivers ad-free access to encrypted sports channels. Enter code 5129 when opening the app to unlock content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08834.ipa",
-          "size": 12835112,
           "minOSVersion": "10.0"
         }
       ]
