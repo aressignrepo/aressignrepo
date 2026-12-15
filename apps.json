@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "CarTV - M3U IPTV Player & Cast",
+      "bundleIdentifier": "com.lyntra.player",
+      "developerName": "Lyntra",
+      "subtitle": "Premium M3U IPTV player with casting, subtitles & HEVC",
+      "localizedDescription": "CarTV is a comprehensive media player for M3U/M3U8 playlists and HLS/HTTP streams, now with all premium features unlocked. Enjoy seamless playback of your favorite IPTV channels and local media with support for HEVC, MKV, DTS, embedded and external subtitles, plus hardware acceleration for smooth performance.\n\nThis enhanced build activates the full premium experience, removing limitations and giving you access to advanced playback capabilities. Cast content effortlessly to your TV and enjoy a complete IPTV solution designed for iOS 18 and above.\n\nWhether you're streaming live TV, movies, or personal media, CarTV delivers a robust and versatile player with high-quality audio and video support, making it the perfect companion for all your entertainment needs.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10500.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.1.6",
+      "versionDate": "2026-12-15T04:12:22.517+00:00",
+      "versionDescription": "Premium features activated in version 1.1.6. Full M3U/M3U8 and HLS/HTTP playback with HEVC, MKV, DTS, subtitles, and hardware acceleration. Requires iOS 18 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10501.ipa",
+      "size": 28036263,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-15T04:12:22.517+00:00",
+          "localizedDescription": "Premium features activated in version 1.1.6. Full M3U/M3U8 and HLS/HTTP playback with HEVC, MKV, DTS, subtitles, and hardware acceleration. Requires iOS 18 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10501.ipa",
+          "size": 28036263,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Paraphrasing Tool Rewriter",
       "bundleIdentifier": "com.tr.paraphrasingtool.rewritertool.textrewriter",
       "developerName": "Talha Rehman",
@@ -30791,37 +30817,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04275.ipa",
           "size": 107443919,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Butt Home Workout: Booty Lift",
-      "bundleIdentifier": "com.verblike.butts",
-      "developerName": "ZipoApps",
-      "subtitle": "Unlocked premium booty workouts for women",
-      "localizedDescription": "Butt Home Workout: Booty Lift is a fitness app designed to help women sculpt and tone their glutes with targeted exercises and routines. This enhanced build unlocks all premium features, giving you full access to the complete workout library and advanced training plans without any subscription or in-app purchases.\n\nSimply tap the restore purchases option to activate the unlocked premium content. Enjoy every booty-building workout, from squats and leg lifts to specialized bubble butt routines, all available offline and without restrictions.\n\nTrain at home with guided exercises, track your progress, and achieve your fitness goals faster with this fully unlocked version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04193.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04190.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04191.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04195.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04196.jpg"
-      ],
-      "category": "Utilities",
-      "version": "10.2",
-      "versionDate": "2026-12-14T08:12:33.805+00:00",
-      "versionDescription": "Premium features unlocked. Tap restore purchases to activate all content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04210.ipa",
-      "size": 61758616,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "10.2",
-          "date": "2026-12-14T08:12:33.805+00:00",
-          "localizedDescription": "Premium features unlocked. Tap restore purchases to activate all content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04210.ipa",
-          "size": 61758616,
-          "minOSVersion": "13.0"
         }
       ]
     }
