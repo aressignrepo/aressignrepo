@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Pocket Finish: Color Grading",
+      "bundleIdentifier": "com.logflowtools.pocketfinish",
+      "developerName": "Tobia Montanari Lughi",
+      "subtitle": "Pro color grading with unlocked features and LUT tools",
+      "localizedDescription": "Pocket Finish is a professional color grading and finishing app for iPhone and iPad, designed by a colorist for grading wherever you are. Import clips, apply precise corrections, combine sequences, and export finished videos. This enhanced build unlocks all premium features, giving you full access to the complete color grading toolkit without restrictions.\n\nImport and organize custom .cube LUTs, combine technical conversion LUTs with creative looks, adjust LUT strength, and compare with the original. Export compatible color adjustments and Looks as 33-point or 65-point .cube LUTs. Correct with precision using exposure, contrast, temperature, tint, color density, lift, gamma, gain, shadows, blacks, and highlights. Color wheels with RGB, hue/saturation, and luminance controls, linked and per-channel YRGB curves, and selective HSL across eight color ranges are all available. Masking tools include radial, linear, and custom shapes with tracking and refinement.\n\nThis version also includes video sequences for arranging, reordering, and combining multiple clips into a single video with customizable aspect ratios, frame rates, and individual framing. Flexible batch export lets you export your entire sequence as one video or export and re-export clips individually. All premium features are unlocked in this build.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12218.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12216.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12220.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12217.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12221.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12219.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.6",
+      "versionDate": "2026-12-15T07:30:08.138+00:00",
+      "versionDescription": "Version 1.6 adds video sequences for combining multiple clips with customizable aspect ratios and frame rates, LUT export for color adjustments and Looks, and flexible batch export options. All premium features are unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12222.ipa",
+      "size": 278353091,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-12-15T07:30:08.138+00:00",
+          "localizedDescription": "Version 1.6 adds video sequences for combining multiple clips with customizable aspect ratios and frame rates, LUT export for color adjustments and Looks, and flexible batch export options. All premium features are unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12222.ipa",
+          "size": 278353091,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Video Editor & Maker: VibeCut",
       "bundleIdentifier": "com.zenbyte.vibecuteditor",
       "developerName": "ZENBYTE DIJITAL TEKNOLOJILER LIMITED SIRKETI",
@@ -30780,38 +30812,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05984.ipa",
           "size": 532790521,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Modern Command Mayhem TD",
-      "bundleIdentifier": "net.blastbit.mcm",
-      "developerName": "Blast Bit Enterprises AB",
-      "subtitle": "Tower defense RPG with unlimited resources and mod menu",
-      "localizedDescription": "Modern Command Mayhem TD is a roguelike tower defense RPG where you survive endless waves with auto-firing turrets and upgrade cards. This enhanced build includes a built-in mod menu that unlocks premium resources and boosts, giving you a major advantage in every battle.\n\nThe mod menu lets you toggle unlimited Platinum, Gold, Energy, Technology, Bricks, Battle Vouchers, Command Points, Blueprints, Materials, and Damage. You also get extra Keys and other perks to accelerate your progress. Use these cheats to upgrade turrets, unlock weapons, and dominate PvP arenas without grinding.\n\nEnjoy the full game with all features accessible, including roguelike runs, PvP battles, alliances, and seasonal leaderboards. The mod menu is easy to use and can be toggled on or off as needed.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06084.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06083.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06086.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06088.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06087.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06085.jpg"
-      ],
-      "category": "Games",
-      "version": "0.99.912",
-      "versionDate": "2026-12-14T08:58:20.128+00:00",
-      "versionDescription": "Initial release of the modded version with unlimited resources and a built-in mod menu. Includes all game content and features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06093.ipa",
-      "size": 241511015,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.99.912",
-          "date": "2026-12-14T08:58:20.128+00:00",
-          "localizedDescription": "Initial release of the modded version with unlimited resources and a built-in mod menu. Includes all game content and features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06093.ipa",
-          "size": 241511015,
-          "minOSVersion": "15.0"
         }
       ]
     }
