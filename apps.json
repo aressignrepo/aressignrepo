@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "KapiCam - Filters for Pictures",
+      "bundleIdentifier": "net.pixeltouch.filters",
+      "developerName": "Sohel Ibna Saad",
+      "subtitle": "Photo filters app with all premium features unlocked",
+      "localizedDescription": "KapiCam is a powerful photo filter app that lets you add stunning visual effects to your pictures. This enhanced build comes with all premium features unlocked, giving you full access to the complete filter library and editing tools without any restrictions.\n\nWith KapiCam, you can browse over 150 free photo filters, adjust filter intensity to achieve the perfect look, and import photos from your library or camera. Mark your favorite filters for quick access and easily save or share your edited photos on social media. All premium features are unlocked in this version, so you can enjoy the full experience right away.\n\nWhether you're a casual photographer or a creative enthusiast, KapiCam provides the tools you need to make your photos stand out. The app is designed for simplicity and speed, letting you apply filters and fine-tune your images in seconds.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14924.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14929.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14928.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14927.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14926.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14925.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.7",
+      "versionDate": "2026-12-15T18:17:26.607+00:00",
+      "versionDescription": "This version includes all premium features unlocked, along with general bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14930.ipa",
+      "size": 79074058,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-12-15T18:17:26.607+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, along with general bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14930.ipa",
+          "size": 79074058,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Gliza-Healing Aesthetic Editor",
       "bundleIdentifier": "com.tbps.blingplus",
       "developerName": "TBPS INTERNATIONAL",
@@ -30619,32 +30651,6 @@
           "localizedDescription": "Initial 1.0.0 release of the Nintendo Switch port. Works on iPhone 16 and newer devices with iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09085.ipa",
           "size": 781651996,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Farming Tractor Simulator 2023",
-      "bundleIdentifier": "org.nxnative.010034c01b4e8000",
-      "developerName": "NXNative",
-      "subtitle": "Drive tractors, trucks & combines on iPhone 16 and later",
-      "localizedDescription": "Farming Tractor Simulator 2023 is a farming simulation game where you drive tractors, trucks, and combine harvesters across expansive fields. This build is a Nintendo Switch game ported for iOS, letting you experience the full farming simulation on your iPhone.\n\nThis version is specifically built for iPhone 16 and newer models and requires iOS 26.0 or later. It delivers the complete tractor and truck driving experience with combine harvesting, realistic vehicle handling, and open-field farming gameplay.\n\nNote: This is a Nintendo Switch game port. It runs only on iPhone 16 and above with iOS 26 or higher installed.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09080.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T23:16:03.841+00:00",
-      "versionDescription": "Initial release of Farming Tractor Simulator 2023 for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09081.ipa",
-      "size": 552631927,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-14T23:16:03.841+00:00",
-          "localizedDescription": "Initial release of Farming Tractor Simulator 2023 for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09081.ipa",
-          "size": 552631927,
           "minOSVersion": "26.0"
         }
       ]
