@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Corr - Photo Editor & Design",
+      "bundleIdentifier": "sh.tyy.corr",
+      "developerName": "Shenzhen Yingke Technology Co., Ltd.",
+      "subtitle": "Pro photo editor with lens correction, unlocked features",
+      "localizedDescription": "Corr is a powerful and professional photo editor for iOS that lets you take great photos without lens distortion. This enhanced build unlocks all premium features, giving you full access to the complete editing toolkit without any in-app purchases.\n\nWith Corr, you can correct perspective using guides, bulge/pinch adjustments to eliminate fish-eye effects, tilt and free transform tools, stretch and rotation controls, plus standard crop and flip options. The color section offers brightness, exposure, saturation, hue, contrast, warmth, and more. All pro features are unlocked and ready to use immediately.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13898.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13901.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13897.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13896.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13900.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13899.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.6.0",
+      "versionDate": "2026-12-15T15:12:22.222+00:00",
+      "versionDescription": "Version 1.6.0 includes all premium features unlocked, with improved editor performance and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13902.ipa",
+      "size": 19564601,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-15T15:12:22.222+00:00",
+          "localizedDescription": "Version 1.6.0 includes all premium features unlocked, with improved editor performance and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13902.ipa",
+          "size": 19564601,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Remini - AI Photo Enhancer",
       "bundleIdentifier": "com.bigwinepot.nwdn.international",
       "developerName": "Bending Spoons Operations SPA",
@@ -30398,38 +30430,6 @@
           "localizedDescription": "This version includes frozen currency and unlimited cards to enhance your gameplay experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08138.ipa",
           "size": 162567653,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Tap Titans 2 - Hero Legends",
-      "bundleIdentifier": "com.gamehivecorp.taptitans2",
-      "developerName": "Game Hive Corp.",
-      "subtitle": "Idle RPG with free upgrades, no mana costs & instant wave skips",
-      "localizedDescription": "Tap Titans 2 is an award-winning idle RPG where you lead the Sword Master and a team of heroes against mighty Titan Lords across thousands of levels. This enhanced build includes a powerful set of mods that remove the grind and let you progress faster than ever.\n\nEnjoy free level upgrades and free upgrades for hired heroes, cast skills with zero mana cost and no cooldown, and skip waves instantly—every kill acts like a boss, pushing you to the next stage without waiting. Monsters have reduced health so you defeat them quickly, ad rewards can be collected without watching videos, and gold is added whenever you spend. These tweaks make it easy to build your ultimate team and climb the ranks.\n\nJump into the action with unlimited convenience and focus on the fun of tapping, upgrading, and conquering Titans.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08092.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08095.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08097.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08093.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08100.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08094.jpg"
-      ],
-      "category": "Games",
-      "version": "8.5.0",
-      "versionDate": "2026-12-14T09:35:05.62+00:00",
-      "versionDescription": "Updated to version 8.5.0 with all mod features included: free upgrades, zero mana skills, no cooldowns, instant wave skips, low HP monsters, ad-free rewards, and gold on spending.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08104.ipa",
-      "size": 206898075,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "8.5.0",
-          "date": "2026-12-14T09:35:05.62+00:00",
-          "localizedDescription": "Updated to version 8.5.0 with all mod features included: free upgrades, zero mana skills, no cooldowns, instant wave skips, low HP monsters, ad-free rewards, and gold on spending.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08104.ipa",
-          "size": 206898075,
           "minOSVersion": "15.0"
         }
       ]
