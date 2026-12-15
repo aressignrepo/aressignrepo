@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Monument Valley 3",
+      "bundleIdentifier": "org.nxnative.0100ec70226f0000",
+      "developerName": "ustwo games",
+      "subtitle": "Nintendo Switch game port for iPhone 16 and iOS 26+",
+      "localizedDescription": "Monument Valley 3 is the acclaimed puzzle adventure where you guide a young architect through surreal, impossible architecture and mind-bending optical illusions. This build is a Nintendo Switch game port packaged for iPhone 16 and newer devices running iOS 26 or later.\n\nExplore beautifully crafted worlds filled with hidden paths, rotating structures, and perspective puzzles. The game delivers the full Monument Valley 3 experience with its signature minimalist art style, atmospheric soundtrack, and intuitive touch controls, optimized for modern iPhone hardware.\n\nPlease note that this port requires an iPhone 16 or newer model and iOS 26 or higher to run properly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10199.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.5.20160",
+      "versionDate": "2026-12-15T04:00:48.809+00:00",
+      "versionDescription": "Version 1.5.20160 brings the Nintendo Switch port of Monument Valley 3 to iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10201.ipa",
+      "size": 588074483,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.5.20160",
+          "date": "2026-12-15T04:00:48.809+00:00",
+          "localizedDescription": "Version 1.5.20160 brings the Nintendo Switch port of Monument Valley 3 to iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10201.ipa",
+          "size": 588074483,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "AI Photo Generator ImgAI",
       "bundleIdentifier": "com.idevtal.Wallpapers",
       "developerName": "ImgAI",
@@ -30793,38 +30819,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03883.ipa",
           "size": 166586318,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Lose Weight at Home in 30 Days",
-      "bundleIdentifier": "com.abishkking.loseweight",
-      "developerName": "ABISHKKING LIMITED.",
-      "subtitle": "Unlocked premium features for fast, safe home weight loss",
-      "localizedDescription": "Lose Weight at Home in 30 Days is a fitness app designed to help you lose weight quickly and safely with systematic workouts and hundreds of diet plans. This enhanced build unlocks all premium features, giving you full access to every workout and diet without restrictions.\n\nYou get complete access to arm, butt, abdominal, and leg workouts with animations and video guidance, no equipment needed. Track your progress with graphs, count calories, and sync data with Apple Health. All premium content is unlocked for a seamless experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03975.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03976.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03978.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03977.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03980.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03979.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.1.89",
-      "versionDate": "2026-12-14T08:10:23.846+00:00",
-      "versionDescription": "Unlocked all premium features for full access to workouts and diets.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03987.ipa",
-      "size": 158640537,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.1.89",
-          "date": "2026-12-14T08:10:23.846+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to workouts and diets.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03987.ipa",
-          "size": 158640537,
-          "minOSVersion": "15.0"
         }
       ]
     }
