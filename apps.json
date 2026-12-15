@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Reel Max: Video Templates",
+      "bundleIdentifier": "net.fleet-tech.ReelMaker",
+      "developerName": "Imobi Joint Stock Company",
+      "subtitle": "Unlocked premium video templates and editing tools",
+      "localizedDescription": "Reel Max is a powerful video creation companion for vloggers and reel enthusiasts, offering a vast collection of pre-made templates and trending audio tracks to help you produce engaging, professional-looking videos effortlessly. This enhanced build unlocks all premium features, giving you full access to the entire template library and advanced editing tools without any restrictions.\n\nWith all features unlocked, you can explore over 650 trending reel templates covering every occasion and style, from summer vibes and birthdays to travel and more. Enjoy unlimited access to premium templates, exclusive audio tracks, and advanced customization options that are normally locked behind in-app purchases. Create viral-ready content with ease and stand out on social media.\n\nThis version includes all premium features unlocked, allowing you to use every template, effect, and tool without limitations. Whether you're a casual creator or a professional vlogger, Reel Max provides everything you need to make stunning reels quickly and easily.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15063.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15065.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15068.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15067.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15064.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15066.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.1.4",
+      "versionDate": "2026-12-15T18:53:06.23+00:00",
+      "versionDescription": "All premium features unlocked. Bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15069.ipa",
+      "size": 177537396,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2.1.4",
+          "date": "2026-12-15T18:53:06.23+00:00",
+          "localizedDescription": "All premium features unlocked. Bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15069.ipa",
+          "size": 177537396,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Infinite Skies Photo Editor",
       "bundleIdentifier": "com.brainfevermedia.infiniteskies",
       "developerName": "James Grote",
@@ -30670,32 +30702,6 @@
           "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09184.ipa",
           "size": 1869556159,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Becastled",
-      "bundleIdentifier": "org.nxnative.010066c024aa8000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch strategy game ported for iPhone 16 and newer",
-      "localizedDescription": "Becastled is a real-time strategy and castle defense game where you build your kingdom, manage resources, and defend against waves of enemies. This build is a Nintendo Switch game port that runs on iPhone 16 and newer models, requiring iOS 26 or later.\n\nExperience the full game on your iPhone with touch controls optimized for the device. Construct buildings, train armies, and expand your territory while fending off attacks. The port brings the complete Nintendo Switch experience to supported iPhones, with no additional modifications or tweaks included.\n\nPlease note that this version is specifically designed for iPhone 16 and above and requires iOS 26 or higher to run properly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09181.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.4",
-      "versionDate": "2026-12-15T00:13:25.183+00:00",
-      "versionDescription": "Initial release of Becastled version 1.4 for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09182.ipa",
-      "size": 537205964,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.4",
-          "date": "2026-12-15T00:13:25.183+00:00",
-          "localizedDescription": "Initial release of Becastled version 1.4 for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09182.ipa",
-          "size": 537205964,
           "minOSVersion": "26.0"
         }
       ]
