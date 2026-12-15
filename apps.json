@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Tico: Cutout, Collage & Scrapbook",
+      "bundleIdentifier": "com.miiiao.MySticker",
+      "developerName": "Jing Li",
+      "subtitle": "Unlocked sticker maker with smart cutout and collage tools",
+      "localizedDescription": "Tico makes it easy to create stickers, collages, and scrapbooks right on your iPhone. This enhanced build unlocks the premium features, giving you full access to the sticker-making tools without restrictions.\n\nCut out subjects with lightning speed using Smart Cutout or by long-pressing a photo in Photos and dragging it onto the canvas. All cutout processing happens locally on your device for enhanced privacy. Once you have your cutouts, drag and drop unlimited elements, add strokes, shadows, and fancy outlines, apply filters and color adjustments, and rotate, flip, or copy them freely. Customize the canvas with background colors, intelligent color suggestions, patterns, and text to finish your design.\n\nThis version is ideal for sticker creators who want every feature unlocked, including unlimited drag-and-drop, advanced cutout styling, and full canvas customization.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13717.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13714.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13718.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13715.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13719.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13716.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.8",
+      "versionDate": "2026-12-15T13:45:00.75+00:00",
+      "versionDescription": "Version 5.8 includes the unlocked premium feature set for sticker making, along with the latest collage and scrapbook tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13720.ipa",
+      "size": 274492906,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "5.8",
+          "date": "2026-12-15T13:45:00.75+00:00",
+          "localizedDescription": "Version 5.8 includes the unlocked premium feature set for sticker making, along with the latest collage and scrapbook tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13720.ipa",
+          "size": 274492906,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Retouch Photo - Remove Objects",
       "bundleIdentifier": "com.ai.editor",
       "developerName": "Yalex FZC LLC",
@@ -30638,38 +30670,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07791.ipa",
           "size": 138749186,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Citampi Stories: Love and Life",
-      "bundleIdentifier": "com.ikanasinproduction.cintadicitampi",
-      "developerName": "NOCTUA GAMES INTERNATIONAL PTE. LTD.",
-      "subtitle": "Modded life sim with instant crafting, price editor & no ads",
-      "localizedDescription": "Citampi Stories: Love and Life is a pixel-art life and dating simulation where you move to the town of Citampi to pay off your family's debt, build a new life, and meet a cast of charming characters. This enhanced build includes a set of gameplay modifiers that make progression faster and more flexible, so you can focus on the story, romance, and town life without the usual grind.\n\nThe mod includes a purchase price editor and a selling price editor, letting you adjust the economy to your liking. Crafting is made instant and no longer consumes energy, so you can create items freely whenever you need them. The build is also completely ad-free, giving you an uninterrupted experience as you explore, work, and build relationships.\n\nWhether you are wooing one of the eleven heroines, helping neighbors with their daily lives, or simply decorating your home, these tweaks let you play at your own pace with fewer restrictions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07743.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07744.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07746.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07747.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07745.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07748.jpg"
-      ],
-      "category": "Games",
-      "version": "1.89.0",
-      "versionDate": "2026-12-14T09:29:00.893+00:00",
-      "versionDescription": "Updated to version 1.89.0 with the mod menu including purchase and selling price editors, instant crafting, energy-free crafting, and ad removal.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07749.ipa",
-      "size": 219231057,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.89.0",
-          "date": "2026-12-14T09:29:00.893+00:00",
-          "localizedDescription": "Updated to version 1.89.0 with the mod menu including purchase and selling price editors, instant crafting, energy-free crafting, and ad removal.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07749.ipa",
-          "size": 219231057,
-          "minOSVersion": "15.0"
         }
       ]
     }
