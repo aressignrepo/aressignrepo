@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Unreels: AI Reel Video Editor",
+      "bundleIdentifier": "app.unreels",
+      "developerName": "StoryPath Apps Ltd",
+      "subtitle": "AI reel editor with all premium features unlocked",
+      "localizedDescription": "Unreels is an AI-powered video editor built for creating scroll-stopping short-form content for Instagram Reels, TikTok, and YouTube Shorts. This enhanced build unlocks all premium features, giving you full access to the complete creative toolkit without restrictions.\n\nTurn your photos and clips into beat-synced videos with AI-powered editing, hundreds of ready-made templates, and trend-inspired AI video templates that transform a single photo into a viral-ready scene. Customize every layer with text, music, effects, and precise cuts. Auto captions convert your speech into on-screen text right on your phone, and the home screen search lets you browse 800+ templates instantly. The new + button puts your most useful tools one tap away.\n\nWhether you're a content creator, business owner, or social media manager, this unlocked version delivers speed and creative control in one place. All premium features are open, so you can export without limits and explore every template, effect, and AI tool.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12700.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12699.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12702.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12704.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12703.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12701.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.5.2",
+      "versionDate": "2026-12-15T09:23:13.991+00:00",
+      "versionDescription": "Version 3.5.2 includes all premium features unlocked, auto captions, home screen template search for 800+ templates, a new + button for quick tool access, and UI improvements with bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12705.ipa",
+      "size": 196923573,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.5.2",
+          "date": "2026-12-15T09:23:13.991+00:00",
+          "localizedDescription": "Version 3.5.2 includes all premium features unlocked, auto captions, home screen template search for 800+ templates, a new + button for quick tool access, and UI improvements with bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12705.ipa",
+          "size": 196923573,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Photo to Sketch Drawing Maker",
       "bundleIdentifier": "com.skysoft.pencilsketch",
       "developerName": "LIE KUN JI",
@@ -30777,38 +30809,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06655.ipa",
           "size": 186375898,
           "minOSVersion": "13"
-        }
-      ]
-    },
-    {
-      "name": "Endless Wander - Roguelike RPG",
-      "bundleIdentifier": "com.FirstPickStudios.Endless-Wander",
-      "developerName": "First Pick Studios",
-      "subtitle": "Roguelike RPG with god mode and unlimited coins",
-      "localizedDescription": "Endless Wander is an offline pixel-art roguelike RPG where you guide Novu through a mysterious portal to rescue his sister and rebuild the Wanderer's Guild. This enhanced build includes a built-in mod that makes the adventure far more forgiving and rewarding.\n\nThe tweak adds three major perks: you never die, so you can explore and fight without fear of losing progress; you always have enough currency for purchases; and your coin count is unlimited and keeps increasing. These changes let you focus on experimenting with weapon abilities, magical runes, and character builds without grinding.\n\nEnjoy the challenging real-time combat, smart auto-aim, and infinite replayability of the original game, now with the freedom to play at your own pace. Unlock unique characters, upgrade them, and dive into a world filled with fierce enemies and bosses.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06541.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06540.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06543.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06544.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06542.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06539.jpg"
-      ],
-      "category": "Games",
-      "version": "4.3.8",
-      "versionDate": "2026-12-14T09:06:28.86+00:00",
-      "versionDescription": "Enhanced version 4.3.8 includes god mode, always enough currency, and unlimited increasing coins.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06545.ipa",
-      "size": 410434398,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.3.8",
-          "date": "2026-12-14T09:06:28.86+00:00",
-          "localizedDescription": "Enhanced version 4.3.8 includes god mode, always enough currency, and unlimited increasing coins.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06545.ipa",
-          "size": 410434398,
-          "minOSVersion": "15.0"
         }
       ]
     }
