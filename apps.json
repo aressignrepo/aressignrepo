@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "AirStrike Command: Tactical Assault Operation",
+      "bundleIdentifier": "org.nxnative.0100fc301fb3e000",
+      "developerName": "NxNative",
+      "subtitle": "Tactical air combat game for iPhone 16 and iOS 26+",
+      "localizedDescription": "AirStrike Command: Tactical Assault Operation is a tactical air combat game that puts you in command of precision strike missions. This build is a Nintendo Switch game ported for iPhone 16 and newer devices, requiring iOS 26 or later to run.\n\nTake control of advanced aircraft and execute high-stakes assault operations with strategic planning and real-time action. The game delivers a focused tactical experience built for modern iPhone hardware, with no additional tweaks or modifications applied to this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09689.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T02:50:20.237+00:00",
+      "versionDescription": "Initial release version 1.0.0 of the Nintendo Switch port, compatible with iPhone 16 and newer running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09690.ipa",
+      "size": 1703639926,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T02:50:20.237+00:00",
+          "localizedDescription": "Initial release version 1.0.0 of the Nintendo Switch port, compatible with iPhone 16 and newer running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09690.ipa",
+          "size": 1703639926,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "StepsApp Pedometer",
       "bundleIdentifier": "com.gunthermarktl.stepapp",
       "developerName": "StepsApp GmbH",
@@ -30888,38 +30914,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03406.ipa",
           "size": 126659130,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Sunlitt: Sun Tracker & Seeker",
-      "bundleIdentifier": "eu.sun.litt",
-      "developerName": "Flipping Hues Srls",
-      "subtitle": "Unlocked sun tracking, shadows, AR path & solar events",
-      "localizedDescription": "Sunlitt is your all-in-one tool for tracking the sun’s position, movements, and shadows, anywhere and anytime. This enhanced build unlocks all premium features, giving you full access to precise sun tracking data, sunlight and shadow analysis, augmented reality visualization, and solar event times without restrictions.\n\nExplore the sun’s path with up-to-the-minute tracking tailored to your location, even offline. Analyze how sunlight interacts with shadows for architecture, photography, or outdoor planning. Use AR to see the sun’s path in your environment and visualize real-time shadow movement with the Monolitt. Stay informed about sunrise, sunset, golden hour, blue hour, solstices, and equinoxes.\n\nAll premium capabilities are unlocked in this version, providing a complete solar tracking experience for enthusiasts and professionals alike.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03385.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03386.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03387.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03390.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03388.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03389.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.11.4",
-      "versionDate": "2026-12-14T08:04:09.585+00:00",
-      "versionDescription": "This build unlocks all premium features of Sunlitt, providing full access to sun tracking, shadow analysis, AR visualization, and solar event times.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03403.ipa",
-      "size": 153961383,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "4.11.4",
-          "date": "2026-12-14T08:04:09.585+00:00",
-          "localizedDescription": "This build unlocks all premium features of Sunlitt, providing full access to sun tracking, shadow analysis, AR visualization, and solar event times.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03403.ipa",
-          "size": 153961383,
-          "minOSVersion": "18.0"
         }
       ]
     }
