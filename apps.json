@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VideoLUT",
+      "bundleIdentifier": "com.xcstudio.LUT-Master",
+      "developerName": "Enrique Garcia",
+      "subtitle": "Premium unlocked color grading with 6000+ LUTs",
+      "localizedDescription": "VideoLUT is a professional color grading app for videos and photos, now with premium features fully unlocked. This enhanced build activates all paid capabilities, giving you unrestricted access to thousands of ready-made LUTs and advanced color tools.\n\nCreate cinematic looks with over 6000 presets, import and export LUT files in popular formats like .cube, .3dl, and .look, and use your custom filters live while recording or editing. The app supports professional workflows with compatibility for DaVinci Resolve and LumaFusion.\n\nSimply tap Restore Purchases to activate premium features and enjoy the complete editing experience without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11227.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11232.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11231.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11229.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11230.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11228.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.69",
+      "versionDate": "2026-12-15T08:27:11.577+00:00",
+      "versionDescription": "Enhanced version with all premium features unlocked. Improved stability when saving videos.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12471.ipa",
+      "size": 167901334,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "4.69",
+          "date": "2026-12-15T08:27:11.577+00:00",
+          "localizedDescription": "Enhanced version with all premium features unlocked. Improved stability when saving videos.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12471.ipa",
+          "size": 167901334,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "Kosaku - Beautify the content",
       "bundleIdentifier": "com.hugo.card",
       "developerName": "Chengdu Yichen Technology Co., Ltd",
@@ -6163,38 +6195,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11226.ipa",
           "size": 94689938,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "VideoLUT",
-      "bundleIdentifier": "com.xcstudio.LUT-Master",
-      "developerName": "Enrique Garcia",
-      "subtitle": "Premium unlocked color grading with 6000+ LUTs",
-      "localizedDescription": "VideoLUT is a professional color grading app for videos and photos, now with premium features fully unlocked. This enhanced build activates all paid capabilities, giving you unrestricted access to thousands of ready-made LUTs and advanced color tools.\n\nCreate cinematic looks with over 6000 presets, import and export LUT files in popular formats like .cube, .3dl, and .look, and use your custom filters live while recording or editing. The app supports professional workflows with compatibility for DaVinci Resolve and LumaFusion.\n\nSimply tap Restore Purchases to activate premium features and enjoy the complete editing experience without limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11227.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11232.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11231.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11229.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11230.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11228.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.59",
-      "versionDate": "2026-12-15T04:51:16.291+00:00",
-      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11233.ipa",
-      "size": 185536527,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "4.59",
-          "date": "2026-12-15T04:51:16.291+00:00",
-          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11233.ipa",
-          "size": 185536527,
-          "minOSVersion": "16.6"
         }
       ]
     },
