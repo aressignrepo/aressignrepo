@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Gradira: Photo Color Editor",
+      "bundleIdentifier": "xiabob.com.LUT-Alchemist",
+      "developerName": "Feng Xia",
+      "subtitle": "Unlocked photo color editor with LUTs, masks & RAW support",
+      "localizedDescription": "Gradira is a professional photo color editor that brings cinematic color grading to your RAW and standard images. This enhanced build unlocks all premium features, giving you full access to advanced color tools, selective adjustments, and a wide range of supported formats including RAW, JPG, HEIC, PNG, TIFF, and WebP.\n\nWith Gradira, you can create masks for your subject, background, or sky and adjust exposure, white balance, contrast, and color within each mask. Refine selections with add and erase brushes, and control the intensity of each layer. Apply built-in looks, import custom .cube LUTs, or use Auto Color and Reference Color to achieve the perfect mood. All premium features are unlocked, so you can explore every tool without restrictions.\n\nKey features include cinematic color grading for RAW and standard formats, selective color and light adjustments with masks, AI-powered Auto Color and Reference Color, support for importing .cube LUTs, and a wide range of supported file types. This version includes all premium features unlocked, allowing you to fully customize your photos with professional-grade tools.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13236.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13240.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13241.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13237.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13239.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13238.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.8.0",
+      "versionDate": "2026-12-15T11:39:09.683+00:00",
+      "versionDescription": "This version includes all premium features unlocked, providing full access to advanced color grading tools, selective adjustments, and support for a wide range of image formats.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13242.ipa",
+      "size": 87284948,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-15T11:39:09.683+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, providing full access to advanced color grading tools, selective adjustments, and support for a wide range of image formats.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13242.ipa",
+          "size": 87284948,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Blur: Background Effect",
       "bundleIdentifier": "com.jarustudios.PhotoBlur",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30716,38 +30748,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07274.ipa",
           "size": 160740467,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Drag Sim: King Of The Racing 2",
-      "bundleIdentifier": "ro.PitStopGames.KingOfTheRacing2",
-      "developerName": "Calin Tanasa",
-      "subtitle": "Unlimited coins, all IAP packs unlocked, and no ads",
-      "localizedDescription": "Drag Sim: King Of The Racing 2 is the ultimate drag racing simulation where deep customization meets precision driving. Build your dream car, tune it to the limit, and compete to become the undisputed King of Speed. This enhanced build removes the grind and paywalls so you can focus on racing and building.\n\nThis version comes with unlimited coins, all in-app purchase packs unlocked (except the premium membership, which is excluded due to a known game bug), and all ads removed for a clean, uninterrupted experience. You get instant access to the full garage, tuning parts, and customization options without spending or waiting.\n\nChoose from over 100 detailed cars across Muscle, JDM, Classics, Supercars, Hypercars, Electric vehicles, SUVs, and Sports categories. Install 100+ tuning parts including turbo and supercharger kits, NOS, drivetrain conversions, and engine swaps with over 100 unique engines. Customize with 90+ wheel models, visual upgrades, and more. With unlimited resources and no ads, you can build, tune, and race without limits.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06587.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06586.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06585.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06581.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06583.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06582.jpg"
-      ],
-      "category": "Games",
-      "version": "2.26294",
-      "versionDate": "2026-12-14T09:17:51.647+00:00",
-      "versionDescription": "Enhanced version 2.26294 includes unlimited coins, all IAP packs unlocked (except premium membership), and ad removal. Based on the latest game update with new cars and visual customization options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06593.ipa",
-      "size": 1854156681,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2.26294",
-          "date": "2026-12-14T09:17:51.647+00:00",
-          "localizedDescription": "Enhanced version 2.26294 includes unlimited coins, all IAP packs unlocked (except premium membership), and ad removal. Based on the latest game update with new cars and visual customization options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06593.ipa",
-          "size": 1854156681,
-          "minOSVersion": "16.0"
         }
       ]
     }
