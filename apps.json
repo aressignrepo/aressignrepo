@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "D4D Shopping Offers & Coupons",
+      "bundleIdentifier": "com.seeroo.D4D",
+      "developerName": "VOIX ME TECHNOLOGIES",
+      "subtitle": "Ad-free shopping offers & coupons across the Middle East",
+      "localizedDescription": "D4D Shopping brings together the latest shopping offers and discounts from stores and supermarkets across the Middle East, covering categories like electronics, fashion, and home essentials. This enhanced build removes all ads for a cleaner, uninterrupted browsing experience.\n\nBrowse high-definition digital flyers and catalogs to discover weekly deals on groceries, electronics, home and kitchen gadgets, and more. Select your country to find hypermarket offers with ease, and use handy tools like a shopping list maker and loyalty card keeper to save money and stay organized.\n\nWith ads removed, you can explore offers, compare prices, and plan your shopping without distractions. The app also supports sharing lists with family and friends, grouping items by aisle, and finding deals for any item on your list in one tap.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09445.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09449.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09448.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09444.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09446.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09447.jpg"
+      ],
+      "category": "Shopping",
+      "version": "11.3.0",
+      "versionDate": "2026-12-15T02:30:24.869+00:00",
+      "versionDescription": "Ads removed for a cleaner browsing experience. Includes the latest offers and discounts from stores across the Middle East, with improved performance and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09450.ipa",
+      "size": 58898814,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "11.3.0",
+          "date": "2026-12-15T02:30:24.869+00:00",
+          "localizedDescription": "Ads removed for a cleaner browsing experience. Includes the latest offers and discounts from stores across the Middle East, with improved performance and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09450.ipa",
+          "size": 58898814,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "Detail AI Video Editor",
       "bundleIdentifier": "co.detail.duo",
       "developerName": "Detail Technologies B.V.",
@@ -30902,38 +30934,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03049.ipa",
           "size": 69877996,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Driver: Dash Cam & Trip Log",
-      "bundleIdentifier": "com.trydriver.driver",
-      "developerName": "Driver Technologies Inc.",
-      "subtitle": "Unlocked premium dash cam features for safer driving",
-      "localizedDescription": "Turn your phone into a powerful dual-camera dash cam with Driver. This enhanced build unlocks premium features so you can record trips, back them up to Driver Cloud, and share proof when you need it. Enjoy automatic trip recording, dual camera support on iPhone XS and newer, and AI coaching that flags hard braking, speeding, stop signs, and near-misses.\n\nWith premium features unlocked, you get full access to Clip Capture for saving 1-minute trip clips, DriverScore and trends to track your habits, and Driver Cloud backup with shareable trip links for insurance, work, or family. Pocket Drives let you log trips, speed, and events even when your phone stays in your pocket.\n\nThis version is optimized for iOS 18 and includes all the latest fixes and performance improvements, giving you a seamless dash cam experience without a bulky camera.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03056.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03058.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03067.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03060.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03059.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03057.jpg"
-      ],
-      "category": "Utilities",
-      "version": "7.1.6",
-      "versionDate": "2026-12-14T08:01:28.331+00:00",
-      "versionDescription": "Premium features unlocked for full dash cam recording and trip logging. Includes latest fixes and performance improvements for iOS 18.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03075.ipa",
-      "size": 48345999,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "7.1.6",
-          "date": "2026-12-14T08:01:28.331+00:00",
-          "localizedDescription": "Premium features unlocked for full dash cam recording and trip logging. Includes latest fixes and performance improvements for iOS 18.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03075.ipa",
-          "size": 48345999,
-          "minOSVersion": "18.0"
         }
       ]
     }
