@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Athkari Premium",
+      "bundleIdentifier": "com.mbh.athkari",
+      "developerName": "MBH LTD",
+      "subtitle": "Ad-free Athkari with premium features unlocked",
+      "localizedDescription": "Athkari is your companion for daily Islamic remembrances, Quran reading, and spiritual peace. This enhanced build unlocks all premium features, giving you full access to morning and evening athkar, sleep duas, a voice-activated tasbih counter, and the complete Quran without any ads or interruptions.\n\nWith premium activated, you can enjoy every feature without limitations. Use the smart tasbih counter that responds to your voice or taps, customize your own athkar categories, and find the Qibla with an offline compass. The app also includes Ruqyah access, editable personal athkar, and backup support for your data.\n\nThis version ensures a seamless experience with all premium capabilities unlocked, allowing you to focus entirely on your worship and remembrance of Allah.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10553.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10551.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10554.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10550.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10555.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10552.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "3.8.45",
+      "versionDate": "2026-12-15T04:16:00.515+00:00",
+      "versionDescription": "Premium features activated. Enjoy full access to all athkar, Quran reading, and advanced tools without ads.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10557.ipa",
+      "size": 35456569,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.8.45",
+          "date": "2026-12-15T04:16:00.515+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full access to all athkar, Quran reading, and advanced tools without ads.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10557.ipa",
+          "size": 35456569,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "InFrame - Photo Editor Collage",
       "bundleIdentifier": "com.snaperfect.inframe",
       "developerName": "INFRAME CO., LIMITED",
@@ -30800,32 +30832,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04217.ipa",
           "size": 168962091,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "9holes - Golf Scorecard Editor",
-      "bundleIdentifier": "com.9Holesgolf.app",
-      "developerName": "9Holes Golf",
-      "subtitle": "Golf scorecard editor with all premium features unlocked",
-      "localizedDescription": "9holes is a dedicated golf scorecard editor that lets you create, edit, and manage your golf scorecards with ease. This enhanced build comes with all premium features unlocked, giving you full access to the app's advanced editing tools without any restrictions.\n\nWith the unlocked version, you can freely customize your scorecards, track your rounds, and make full use of every feature the app offers. If the app does not respond after installation, simply force close it from the background and reopen it to activate the unlocked features.\n\nWhether you are playing a casual round or competing in a tournament, 9holes provides a clean and straightforward way to keep your golf scores organized and accessible.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04315.jpg",
-      "screenshotURLs": [],
-      "category": "Utilities",
-      "version": "1.2.6",
-      "versionDate": "2026-12-14T08:12:56.527+00:00",
-      "versionDescription": "Version 1.2.6 includes all premium features unlocked. If the app does not work properly after installation, force close it from the background and reopen it.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04326.ipa",
-      "size": 6905875,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.2.6",
-          "date": "2026-12-14T08:12:56.527+00:00",
-          "localizedDescription": "Version 1.2.6 includes all premium features unlocked. If the app does not work properly after installation, force close it from the background and reopen it.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04326.ipa",
-          "size": 6905875,
-          "minOSVersion": "15.0"
         }
       ]
     }
