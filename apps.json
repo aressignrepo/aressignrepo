@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Instant Prompter: Teleprompter",
+      "bundleIdentifier": "com.jarustudios.Teleprompter",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Pro teleprompter with all premium features unlocked",
+      "localizedDescription": "Instant Prompter is a professional teleprompter app that helps you deliver polished, confident videos by scrolling your script right in front of the camera. This enhanced build unlocks all premium features, giving you full access to every customization option and advanced capability without any in-app purchases.\n\nWith the premium features unlocked, you can enjoy unlimited scripts, advanced text and scroll speed controls, high-quality video recording, and seamless sharing to your camera roll or other apps. The Apple Watch extension lets you start and stop recording sessions remotely, while the ability to save and edit scripts makes rehearsing and refining your content effortless. Whether you're creating Stories, vlogs, or professional presentations, Instant Prompter delivers a smooth, reliable prompting experience.\n\nThis version includes the latest improvements, such as saved slider values, refined dialog interfaces, and automatic script reset before the countdown begins.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13137.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13139.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13141.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13140.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13138.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.7.318",
+      "versionDate": "2026-12-15T11:10:13.24+00:00",
+      "versionDescription": "This build includes all premium features unlocked, along with the latest improvements: saved slider values, refined dialog interfaces, and automatic script reset before the countdown begins.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13142.ipa",
+      "size": 14156293,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "1.7.318",
+          "date": "2026-12-15T11:10:13.24+00:00",
+          "localizedDescription": "This build includes all premium features unlocked, along with the latest improvements: saved slider values, refined dialog interfaces, and automatic script reset before the countdown begins.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13142.ipa",
+          "size": 14156293,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "Photo Tune - Photo Editor",
       "bundleIdentifier": "com.fitnesslabs.airtag",
       "developerName": "Face & Body Tune Photo Editor, Societatea cu Raspundere Limitata",
@@ -30748,38 +30779,6 @@
           "localizedDescription": "Version 0.4.2 includes the damage and defense multipliers, always-ready skills, removed cooldown indicator, and auto-play, along with general stability improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07102.ipa",
           "size": 172947770,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Punch TV",
-      "bundleIdentifier": "com.fourfats.punchTV",
-      "developerName": "Four Fats",
-      "subtitle": "Team fight game with freeze coins, damage & defense multipliers",
-      "localizedDescription": "Punch TV is the ultimate team fight show where you focus on combat without the chaos. Ascend the tower of champions through sixty-five stages of varying challenges and game modes including FFA, 1 on 1, and Tag Teams. This enhanced build includes a mod menu that gives you powerful advantages to dominate every fight.\n\nThe mod menu adds freeze coins, damage multiplier, defense multiplier, and never-die mode so you can survive any battle. You can also get unlimited coins by simply earning some in the game. These tweaks let you customize your experience and progress faster while enjoying the core fighting gameplay.\n\nWith 60 playable fighters of every shape and combat style, online PVP with balanced stats, real-time co-op, and both Rollback and Async netcode, Punch TV delivers a complete fighting experience. This tweaked version adds extra tools to make every match go your way.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07038.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07035.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07040.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07037.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07039.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07036.jpg"
-      ],
-      "category": "Games",
-      "version": "2612.09",
-      "versionDate": "2026-12-14T09:14:27.732+00:00",
-      "versionDescription": "This version includes a mod menu with freeze coins, damage and defense multipliers, never-die mode, and unlimited coins by earning some. Enjoy enhanced combat with these tweaks.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07041.ipa",
-      "size": 347364559,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2612.09",
-          "date": "2026-12-14T09:14:27.732+00:00",
-          "localizedDescription": "This version includes a mod menu with freeze coins, damage and defense multipliers, never-die mode, and unlimited coins by earning some. Enjoy enhanced combat with these tweaks.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07041.ipa",
-          "size": 347364559,
           "minOSVersion": "15.0"
         }
       ]
