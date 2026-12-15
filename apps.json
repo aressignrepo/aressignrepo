@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Forza Football - Live Scores",
+      "bundleIdentifier": "com.footballaddicts.livescoreaddicts",
+      "developerName": "Forza Football AB",
+      "subtitle": "Premium live football scores with all features unlocked",
+      "localizedDescription": "Forza Football delivers fast, reliable live scores, lineups, and match events for football leagues and cups worldwide. This enhanced build activates premium features, giving you full access to live coverage of football match results without restrictions.\n\nEnjoy comprehensive live match tracking with instant goal alerts, detailed event feeds including goals, cards, and substitutions, and coverage of over 1450 leagues and cups. The premium activation unlocks all features so you can follow your favorite teams and competitions seamlessly.\n\nStay ahead with real-time updates and in-depth match data, all in a clean, ad-free experience designed for passionate football fans.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11250.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11253.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11254.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11251.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11252.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11255.jpg"
+      ],
+      "category": "Utilities",
+      "version": "7.1.3",
+      "versionDate": "2026-12-15T04:52:38.747+00:00",
+      "versionDescription": "Premium features activated for full live football coverage.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11256.ipa",
+      "size": 150224706,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "7.1.3",
+          "date": "2026-12-15T04:52:38.747+00:00",
+          "localizedDescription": "Premium features activated for full live football coverage.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11256.ipa",
+          "size": 150224706,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "INTVL",
       "bundleIdentifier": "com.intvl.app",
       "developerName": "INTVL PTY LTD",
@@ -30750,38 +30782,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04939.ipa",
           "size": 411543488,
           "minOSVersion": "16.3"
-        }
-      ]
-    },
-    {
-      "name": "Instagram Sparkle",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "Instagram, Inc.",
-      "subtitle": "Ad-free Instagram with downloads, private gallery & more",
-      "localizedDescription": "Instagram Sparkle is a tweaked version of Instagram that enhances your social media experience with powerful media downloading, a private gallery, advanced editing tools, and much more. This build includes the Sparkle tweak, giving you features that the official app doesn't offer.\n\nDownload photos and videos from Feed, Reels, Stories, DMs, Instants, and comments with a single tap. The advanced download manager supports queues, retries, duplicate detection, and adjustable concurrent downloads, with high-quality DASH video and audio merging via FFmpegKit. All saved media goes to a secure Private Gallery with folders, search, metadata, and password or biometric protection. You can also import media from Files, edit metadata, and browse saved Instants by user.\n\nSparkle also brings built-in editing tools to trim videos, extract frames, or keep audio only; an image editor with crop, pan/zoom, rotate, and flip; and fully customizable action buttons across Feed, Reels, Stories, DMs, Instants, and profiles. Keep deleted messages and interactions with a browsable log, hide conversations with passcode or biometric lock, get activity notifications for online status and typing, use a fake location on the Friends Map, analyze your profile with follower insights, and enjoy per-account settings for a personalized experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04933.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04934.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04935.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04937.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04938.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04936.jpg"
-      ],
-      "category": "Social",
-      "version": "458.0.0",
-      "versionDate": "2026-12-14T08:29:51.096+00:00",
-      "versionDescription": "Initial release of Instagram Sparkle based on Instagram version 458.0.0. Includes all Sparkle tweak features such as media downloading, private gallery, editing tools, customizable action buttons, deleted message retention, hidden chats, activity notifications, fake location, and profile analyzer.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04940.ipa",
-      "size": 406327739,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "458.0.0",
-          "date": "2026-12-14T08:29:51.096+00:00",
-          "localizedDescription": "Initial release of Instagram Sparkle based on Instagram version 458.0.0. Includes all Sparkle tweak features such as media downloading, private gallery, editing tools, customizable action buttons, deleted message retention, hidden chats, activity notifications, fake location, and profile analyzer.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04940.ipa",
-          "size": 406327739,
-          "minOSVersion": "15.0"
         }
       ]
     }
