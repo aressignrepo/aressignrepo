@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Verba AI Captions Reels Maker",
+      "bundleIdentifier": "ai.verba.ios",
+      "developerName": "Verba Creative Inc.",
+      "subtitle": "Premium AI video editor with captions, translations & effects",
+      "localizedDescription": "Verba is an AI-powered video editor and caption generator for short-form video creators who want to record, edit, and publish polished videos faster. This enhanced build unlocks all premium features, giving you full access to AI translations for videos in over 30 languages, advanced video editing tools, quality improvements, and a wide range of effects.\n\nWith premium activated, you can generate AI translations for your videos in more than 30 languages, edit videos and improve their quality, add effects, and enjoy many more awesome features. Whether you're adding dynamic AI captions, cleaning up background noise, or styling subtitles to match your brand, Verba handles it all in one place.\n\nThis version includes all premium capabilities without restrictions, so you can create professional-looking content with studio-quality audio, publish in 1080p or 4K, and customize captions with 50+ presets, custom fonts, colors, animations, and gradient styles.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11672.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11673.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11674.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11669.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11671.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11670.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.67.0",
+      "versionDate": "2026-12-15T05:22:34.434+00:00",
+      "versionDescription": "Premium features activated. Generate AI translations for videos in over 30 languages, edit videos and improve their quality, add effects, and enjoy many more awesome features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11675.ipa",
+      "size": 412100092,
+      "minOSVersion": "16.1",
+      "versions": [
+        {
+          "version": "3.67.0",
+          "date": "2026-12-15T05:22:34.434+00:00",
+          "localizedDescription": "Premium features activated. Generate AI translations for videos in over 30 languages, edit videos and improve their quality, add effects, and enjoy many more awesome features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11675.ipa",
+          "size": 412100092,
+          "minOSVersion": "16.1"
+        }
+      ]
+    },
+    {
       "name": "Videoleap AI Video Editor",
       "bundleIdentifier": "com.lightricks.Enlight-Video",
       "developerName": "Lightricks Ltd.",
@@ -30776,38 +30808,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05498.ipa",
           "size": 73376187,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Miqat AI: Smart Fajr Alarm",
-      "bundleIdentifier": "com.hamzasaas.miqat",
-      "developerName": "GOLDEN HANDS CENTER LLC",
-      "subtitle": "Unlocked Fajr alarm with AI wudu check & streaks",
-      "localizedDescription": "Miqat AI helps you build a more consistent Fajr routine. Set your Fajr alarm, then when it rings, scan your wudu area with the camera and let on-device AI verify the scene to complete your wake-up routine. This enhanced build comes with all premium features unlocked, so you can use the Fajr alarm and every smart feature without a subscription.\n\nWith the unlocked version you get full access to the smart Fajr alarm and custom alarm sounds, the camera-based wudu check powered by on-device AI, daily progress and streak tracking, and the community Fajr challenge for extra encouragement. The app is available in Arabic, English, French, and Malay, and all premium functionality is enabled from the start.\n\nBuild your habit one morning at a time with a fully unlocked experience and no subscription required.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05433.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05430.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05419.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05418.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05422.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05443.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "1.0.22",
-      "versionDate": "2026-12-14T08:36:14.05+00:00",
-      "versionDescription": "Version 1.0.22 includes bug fixes and unlocks all premium features, including the Fajr alarm and AI wudu check.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05490.ipa",
-      "size": 83279303,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.22",
-          "date": "2026-12-14T08:36:14.05+00:00",
-          "localizedDescription": "Version 1.0.22 includes bug fixes and unlocks all premium features, including the Fajr alarm and AI wudu check.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05490.ipa",
-          "size": 83279303,
-          "minOSVersion": "26.0"
         }
       ]
     }
