@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AI Avatar & Photo Enhancer",
+      "bundleIdentifier": "com.personal.aiavatar",
+      "developerName": "Zulqarnain Mustafa",
+      "subtitle": "AI avatar creator and photo enhancer with all premium features unlocked.",
+      "localizedDescription": "AI Avatar & Photo Enhancer uses artificial intelligence to turn your everyday photos into polished portraits and professional profile pictures. This enhanced build unlocks all premium features, giving you full access to every AI avatar style and photo enhancement tool without restrictions.\n\nCreate stunning avatars in a variety of styles, including Glamour, Watercolor, Business, LinkedIn, and Pen Sketch. The AI Photo Enhancer improves image quality in a single tap by automatically adjusting brightness, contrast, and color while removing noise and sharpening details for crystal-clear results. All premium styles and enhancement capabilities are unlocked in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15159.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15164.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15163.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15162.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15160.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15161.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1.5",
+      "versionDate": "2026-12-15T19:18:40.513+00:00",
+      "versionDescription": "Version 1.1.5 includes AI prompt enhancement and unlocks all premium features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15165.ipa",
+      "size": 82761071,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1.5",
+          "date": "2026-12-15T19:18:40.513+00:00",
+          "localizedDescription": "Version 1.1.5 includes AI prompt enhancement and unlocks all premium features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15165.ipa",
+          "size": 82761071,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Home Design 3D Room Plan",
       "bundleIdentifier": "com.spruce3d.homedesign",
       "developerName": "Spruce3D",
@@ -30745,32 +30777,6 @@
           "localizedDescription": "Initial release of Lord Ambermaze version 1.0.0 for iPhone 16 and newer, requiring iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09228.ipa",
           "size": 268688607,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Akita: Legends Squad",
-      "bundleIdentifier": "org.nxnative.01006f0027e56000",
-      "developerName": "NxNative",
-      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
-      "localizedDescription": "Akita: Legends Squad is a Nintendo Switch game brought to iPhone as a standalone IPA. This build is specifically adapted for iPhone 16 and newer hardware and requires iOS 26 or later to run.\n\nIt delivers the full Legends Squad experience on supported devices with no additional tweaks or modifications injected. Launch the game directly after installation and enjoy the adventure on your iPhone.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09225.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T00:57:33.804+00:00",
-      "versionDescription": "Initial release of Akita: Legends Squad version 1.0 for iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09226.ipa",
-      "size": 969833753,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T00:57:33.804+00:00",
-          "localizedDescription": "Initial release of Akita: Legends Squad version 1.0 for iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09226.ipa",
-          "size": 969833753,
           "minOSVersion": "26.0"
         }
       ]
