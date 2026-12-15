@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo Scan App by Photomyne",
+      "bundleIdentifier": "com.photomyne.photomyneapplite",
+      "developerName": "Photomyne LTD",
+      "subtitle": "Unlocked premium photo scanning with AI restoration",
+      "localizedDescription": "Photo Scan App by Photomyne is the fastest way to digitize printed photos, slides, negatives, and keepsakes into a beautiful digital library. This enhanced build unlocks the full premium membership, giving you access to every advanced scanning, restoration, and organization feature without restrictions.\n\nWith the premium features fully unlocked, you can scan multiple photos in a single shot, automatically crop and color-correct each image, and restore faded or damaged memories with AI-powered tools. Enjoy unlimited high-resolution exports, ad-free use, and access to the complete suite of editing and enhancement options that normally require a paid subscription.\n\nWhether you are preserving family albums or digitizing a box of old snapshots, this build removes all paywalls so you can scan, restore, and share your memories freely.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12486.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12490.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12488.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12489.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12487.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12491.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "35.8",
+      "versionDate": "2026-12-15T08:31:56.324+00:00",
+      "versionDescription": "Version 35.8 includes general improvements and bug fixes, with all premium features fully unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12492.ipa",
+      "size": 193468834,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "35.8",
+          "date": "2026-12-15T08:31:56.324+00:00",
+          "localizedDescription": "Version 35.8 includes general improvements and bug fixes, with all premium features fully unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12492.ipa",
+          "size": 193468834,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "Alight Motion",
       "bundleIdentifier": "com.alightcreative.motion",
       "developerName": "Bending Spoons Operations SPA",
@@ -30783,38 +30815,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06395.ipa",
           "size": 190187521,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Lil Laundry Lane",
-      "bundleIdentifier": "com.smoketreestudios.lillaundrylane",
-      "developerName": "Smoketree Studios",
-      "subtitle": "Unlimited cash, all items unlocked, instant wash & dry",
-      "localizedDescription": "Lil Laundry Lane is a cozy laundromat simulation game where you run your own hand-painted shop, take orders from neighborhood regulars, and clean each garment with care. This enhanced build comes with unlimited cash, all items unlocked from the start, infinite automatic baskets, and instant wash and dry cycles so you can focus on decorating and growing your shop without the grind.\n\nSpend freely on upgrades and decorations with unlimited cash, and access every tool and decoration right away thanks to all items being unlocked. You will never run out of baskets for incoming orders, and each wash and dry cycle completes in moments, letting you breeze through tasks and keep customers happy.\n\nEnjoy the soothing rhythm of cleaning clothes with none of the waiting, and make your laundromat truly yours with every customization option available from the beginning.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06406.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06407.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06405.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06404.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06409.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06408.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-14T09:02:27.391+00:00",
-      "versionDescription": "Initial release of the enhanced build featuring unlimited cash, all items unlocked, infinite baskets, and instant wash and dry cycles.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06416.ipa",
-      "size": 162034426,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-14T09:02:27.391+00:00",
-          "localizedDescription": "Initial release of the enhanced build featuring unlimited cash, all items unlocked, infinite baskets, and instant wash and dry cycles.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06416.ipa",
-          "size": 162034426,
-          "minOSVersion": "15.0"
         }
       ]
     }
