@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Slideshow Maker & Video Intro",
+      "bundleIdentifier": "com.Andor.VideoMaker.ProVideo",
+      "developerName": "Andor",
+      "subtitle": "Create video slideshows and intros with all premium features unlocked.",
+      "localizedDescription": "Slideshow Maker & Video Intro is a creative video editing app that lets you turn photos and clips into polished slideshows and intros. This enhanced build comes with all premium features unlocked from the start, so you can use every template, effect, and export option without being asked to purchase anything.\n\nAll paid tools and advanced editing capabilities are available immediately. Simply open the app and start designing videos with the full set of unlocked features, with no in-app purchase prompts or restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13808.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.0.5",
+      "versionDate": "2026-12-15T14:31:05.883+00:00",
+      "versionDescription": "Version 1.0.5 includes all premium features unlocked, allowing unrestricted access to slideshow creation and video intro tools without any purchase prompts.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13809.ipa",
+      "size": 78124653,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-15T14:31:05.883+00:00",
+          "localizedDescription": "Version 1.0.5 includes all premium features unlocked, allowing unrestricted access to slideshow creation and video intro tools without any purchase prompts.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13809.ipa",
+          "size": 78124653,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Gemix - AI Photo Generator",
       "bundleIdentifier": "com.starii.genme",
       "developerName": "Starii",
@@ -30500,38 +30526,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07560.ipa",
           "size": 1250334050,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "New Star Soccer",
-      "bundleIdentifier": "com.newstargames.newstarsoccer",
-      "developerName": "New Star Games",
-      "subtitle": "Free in-app purchases and all premium features unlocked",
-      "localizedDescription": "New Star Soccer is the award-winning sports RPG where you live the life of a professional footballer from a promising 16-year-old to retirement. This enhanced build includes a mod menu that lets you activate free in-app purchases, so you can unlock all premium content without spending any money.\n\nWith the mod activated, every in-app purchase is free, giving you access to all premium features, boosts, and items. Build your skills, manage relationships with teammates, coaches, partners, and sponsors, and enjoy the full career experience with no paywalls. The mod menu must be enabled first to apply the free purchase feature.\n\nExperience the roller-coaster of a footballer's life with all the twists and dilemmas, and enjoy the complete game with everything unlocked from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07979.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07982.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07986.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07981.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07987.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07980.jpg"
-      ],
-      "category": "Games",
-      "version": "2.35",
-      "versionDate": "2026-12-14T09:32:53.135+00:00",
-      "versionDescription": "Version 2.35 includes improvements and fixes to the 2026 league data, including for different teams sharing the same acronyms. New careers only.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08004.ipa",
-      "size": 77933441,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "2.35",
-          "date": "2026-12-14T09:32:53.135+00:00",
-          "localizedDescription": "Version 2.35 includes improvements and fixes to the 2026 league data, including for different teams sharing the same acronyms. New careers only.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08004.ipa",
-          "size": 77933441,
-          "minOSVersion": "15.6"
         }
       ]
     }
