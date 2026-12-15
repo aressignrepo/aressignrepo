@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Artist.ai - AI Art Generator",
+      "bundleIdentifier": "com.livintis.aiartapp",
+      "developerName": "Livintis W.L.L.",
+      "subtitle": "AI art generator with all premium features unlocked",
+      "localizedDescription": "Artist.ai is an AI-powered art generator that turns your text prompts into unique, stunning artwork in seconds. Simply describe what you imagine, choose a style, and let the app create something original. This enhanced build unlocks all premium features so you can explore the full creative potential without restrictions.\n\nAll paid features are unlocked in this version. To activate them, tap Restore Purchases, close the app completely, and reopen it. You will then have access to the complete set of styles, AI portrait and avatar creation tools, and unlimited generation options. Create realistic or artistic avatars, experiment with different art styles, and generate as many images as you like.\n\nWhether you want to design a lion in a suit, reimagine a city as a jungle, or create a 90s yearbook-style portrait, Artist.ai gives you the tools to bring your ideas to life. The unlocked premium features ensure you can enjoy every style and capability the app offers.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13968.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13973.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13972.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13971.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13970.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13969.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "39",
+      "versionDate": "2026-12-15T15:29:14.496+00:00",
+      "versionDescription": "Version 39 includes all premium features unlocked. Tap Restore Purchases, close the app, and reopen to activate.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13974.ipa",
+      "size": 214742815,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "39",
+          "date": "2026-12-15T15:29:14.496+00:00",
+          "localizedDescription": "Version 39 includes all premium features unlocked. Tap Restore Purchases, close the app, and reopen to activate.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13974.ipa",
+          "size": 214742815,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "OviCut Video Editor",
       "bundleIdentifier": "com.qumeng.vmix.pro",
       "developerName": "Vivalive(Hong Kong) Limited",
@@ -30396,38 +30428,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08261.ipa",
           "size": 99912130,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "OBDeleven – OBD2 Car Scanner",
-      "bundleIdentifier": "com.voltasit.obdeleven.ios.basic",
-      "developerName": "OBDeleven UAB",
-      "subtitle": "Premium unlocked: read/clear fault codes, live data & more",
-      "localizedDescription": "OBDeleven is a comprehensive OBD2 car scanner and diagnostics companion for drivers. This enhanced build unlocks the Premium features, giving you full access to advanced vehicle diagnostics without a subscription. Read and clear fault codes, monitor live engine data, and access essential vehicle information directly from your iPhone.\n\nWith Premium activated, you can perform in-depth scans, view real-time metrics such as engine speed, temperature, and load, and retrieve detailed vehicle information. The app works with OBDeleven 3 and ELM327 devices, supporting basic OBD2 diagnostics as well as advanced coding and customization when paired with OBDeleven 3 hardware.\n\nNote: Some options in the app settings may cause crashes on certain iOS versions. This build is intended for personal use and requires a compatible OBD2 adapter for full functionality.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08248.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08253.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08252.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08250.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08251.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08249.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.17.0",
-      "versionDate": "2026-12-14T17:13:48.269+00:00",
-      "versionDescription": "Version 2.17.0 includes Premium feature activation, enabling full access to advanced diagnostics, live data monitoring, and vehicle information without a subscription.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08254.ipa",
-      "size": 109242453,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.17.0",
-          "date": "2026-12-14T17:13:48.269+00:00",
-          "localizedDescription": "Version 2.17.0 includes Premium feature activation, enabling full access to advanced diagnostics, live data monitoring, and vehicle information without a subscription.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08254.ipa",
-          "size": 109242453,
-          "minOSVersion": "10.0"
         }
       ]
     }
