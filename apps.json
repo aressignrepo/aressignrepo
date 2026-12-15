@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Tiksave - Save Video Info",
+      "bundleIdentifier": "com.ksunana.favtik",
+      "developerName": "European Apps Solutions",
+      "subtitle": "Video editor with unlocked premium features",
+      "localizedDescription": "Tiksave is your all-in-one video toolkit for editing, converting, and analyzing videos. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nWith Tiksave, you can add filters to enhance your videos, convert videos to MP3 audio, change playback speed, reverse clips, merge multiple videos, extract frames as photos, and trim unwanted sections. The app also provides detailed video stats and information. All premium features are unlocked, so you can enjoy the complete editing suite immediately.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12770.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12772.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12774.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12773.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12771.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.2.1",
+      "versionDate": "2026-12-15T09:39:06.258+00:00",
+      "versionDescription": "Unlocked all premium features for full access to the video editing toolkit.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12775.ipa",
+      "size": 59360508,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-12-15T09:39:06.258+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to the video editing toolkit.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12775.ipa",
+          "size": 59360508,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Bass Booster - Sound Equalizer",
       "bundleIdentifier": "com.jarustudios.BassBooster",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30771,38 +30802,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06625.ipa",
           "size": 400221842,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Idle Distiller: Tycoon Games",
-      "bundleIdentifier": "com.kanoapps.bz",
-      "developerName": "KANO/APPS",
-      "subtitle": "Idle brewery tycoon with unlimited diamonds",
-      "localizedDescription": "Idle Distiller: Tycoon Games is an idle tycoon game where you build a brewery empire from the ground up. Start by brewing your first beer, then expand into distilleries and wineries as you hire managers, automate production, and invest your profits to grow your factory empire. This enhanced build includes unlimited diamonds, giving you the freedom to accelerate your progress and unlock premium upgrades without grinding.\n\nWith unlimited diamonds, you can speed up production, hire managers instantly, and invest in upgrades that would normally take hours of idle play to afford. Build your brewery, distillery, and winery faster, outpace the corrupt mayor trying to shut you down, and watch your empire grow even while you're away. The core idle mechanics remain intact, but the unlimited diamonds remove the usual resource constraints so you can focus on expansion and strategy.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06685.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06686.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06689.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06688.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06687.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06690.jpg"
-      ],
-      "category": "Games",
-      "version": "3.52.1",
-      "versionDate": "2026-12-14T09:07:55.022+00:00",
-      "versionDescription": "Version 3.52.1 includes unlimited diamonds and general bug fixes for a smoother tycoon experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06691.ipa",
-      "size": 139586908,
-      "minOSVersion": "15.2",
-      "versions": [
-        {
-          "version": "3.52.1",
-          "date": "2026-12-14T09:07:55.022+00:00",
-          "localizedDescription": "Version 3.52.1 includes unlimited diamonds and general bug fixes for a smoother tycoon experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06691.ipa",
-          "size": 139586908,
-          "minOSVersion": "15.2"
         }
       ]
     }
