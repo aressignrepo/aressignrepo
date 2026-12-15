@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Persona Beauty Camera",
+      "bundleIdentifier": "com.tickettothemoon.video.persona",
+      "developerName": "Ticket To The Moon, Inc.",
+      "subtitle": "AI beauty camera with premium features unlocked",
+      "localizedDescription": "Persona Beauty Camera is an AI-powered beauty camera and editor that lets you create stunning images and videos with professional-grade tools. This enhanced build unlocks all premium features, giving you full access to advanced AI-driven editing capabilities without restrictions.\n\nWith premium activated, you can create and edit photos and videos in multiple ways using artificial intelligence. Enjoy professional retouching, beauty filters, and AI-powered enhancements that make every shot look flawless. The app supports iOS 17 and above, ensuring smooth performance on modern devices.\n\nUnlock the full potential of your creativity with AI-backed tools for professional photo and video editing, all in one intuitive app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11299.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11304.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11301.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11303.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11300.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11302.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "10.16.10",
+      "versionDate": "2026-12-15T04:55:36.467+00:00",
+      "versionDescription": "Premium features activated. Create and edit images and videos with AI-powered professional tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11305.ipa",
+      "size": 202511999,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "10.16.10",
+          "date": "2026-12-15T04:55:36.467+00:00",
+          "localizedDescription": "Premium features activated. Create and edit images and videos with AI-powered professional tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11305.ipa",
+          "size": 202511999,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Sunrise Sunset Time SolarWatch",
       "bundleIdentifier": "com.fifteenjugglers.solarwatch",
       "developerName": "Fifteen Jugglers Software UG",
@@ -30750,38 +30782,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05088.ipa",
           "size": 154395297,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "WhatsApp Business All",
-      "bundleIdentifier": "net.whatsapp.WhatsAppSMB",
-      "developerName": "WhatsApp Inc.",
-      "subtitle": "WhatsApp Business with Watusi, Stalky, ContactSync & OnlineNotify",
-      "localizedDescription": "WhatsApp Business All is an enhanced build of WhatsApp Business that bundles four powerful companion tools into a single app: Watusi, Stalky, ContactSync, and OnlineNotify. It keeps everything you expect from WhatsApp Business, including free messaging and calling, business profiles, labels, quick replies, and away messages, while adding deep customization and insight features on top.\n\nWatusi unlocks a wide range of privacy and personalization options, such as hiding your online status, blue ticks, typing indicators, and read receipts, along with custom themes, chat customizations, and more. Stalky lets you view and save statuses and media discreetly, while ContactSync helps you keep your contacts organized and up to date. OnlineNotify provides detailed online and last-seen activity tracking for your contacts, so you can stay informed about when they are active.\n\nSimply log in with any account to activate all the included features. This build is designed for users who want the full WhatsApp Business experience with extra control, privacy, and insight tools built in.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05097.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05101.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05098.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05096.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05100.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05099.jpg"
-      ],
-      "category": "Social",
-      "version": "26.40.10",
-      "versionDate": "2026-12-14T08:30:12.33+00:00",
-      "versionDescription": "Updated to WhatsApp Business version 26.40.10 with the integrated Watusi, Stalky, ContactSync, and OnlineNotify tools. Log in with any account to activate all included features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05102.ipa",
-      "size": 175122994,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "26.40.10",
-          "date": "2026-12-14T08:30:12.33+00:00",
-          "localizedDescription": "Updated to WhatsApp Business version 26.40.10 with the integrated Watusi, Stalky, ContactSync, and OnlineNotify tools. Log in with any account to activate all included features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05102.ipa",
-          "size": 175122994,
-          "minOSVersion": "15.1"
         }
       ]
     }
