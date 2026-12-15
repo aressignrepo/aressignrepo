@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Akita: Legends Squad",
+      "bundleIdentifier": "org.nxnative.01006f0027e56000",
+      "developerName": "NxNative",
+      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
+      "localizedDescription": "Akita: Legends Squad is a Nintendo Switch game brought to iPhone as a standalone IPA. This build is specifically adapted for iPhone 16 and newer hardware and requires iOS 26 or later to run.\n\nIt delivers the full Legends Squad experience on supported devices with no additional tweaks or modifications injected. Launch the game directly after installation and enjoy the adventure on your iPhone.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09225.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T00:57:33.804+00:00",
+      "versionDescription": "Initial release of Akita: Legends Squad version 1.0 for iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09226.ipa",
+      "size": 969833753,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T00:57:33.804+00:00",
+          "localizedDescription": "Initial release of Akita: Legends Squad version 1.0 for iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09226.ipa",
+          "size": 969833753,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Well Dweller",
       "bundleIdentifier": "org.nxnative.0100217023f6c000",
       "developerName": "NXNative",
@@ -31072,38 +31098,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02826.ipa",
           "size": 48988739,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Pencil - PDF Notes with Pencil",
-      "bundleIdentifier": "com.kairoos.goodpencilapp",
-      "developerName": "Kairoos Solutions SL",
-      "subtitle": "Unlocked premium features for PDF notes and sketching",
-      "localizedDescription": "Pencil brings handwriting, sketching, PDF annotation and watercolor painting to iPad and iPhone. Designed especially for Apple Pencil on iPad, it also works with other compatible styluses and your finger. This enhanced build unlocks premium features so you can take notes in class, mark up a document, plan your week or paint an idea while it is still fresh without restrictions.\n\nWith the premium features unlocked, you can write and sketch your way using Apple Pencil on iPad, or write and draw with a compatible stylus or your finger on iPad and iPhone. Start a PDF note from a paper template, choose your ink colors and add typed text, images and shapes. Use lined or grid backgrounds to give your notes structure.\n\nMake your PDFs useful by highlighting passages, adding comments, writing in the margins and inserting your signature. Search inside a document, bookmark important pages and rearrange, duplicate or rotate pages as your work develops.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02478.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02479.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02474.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02477.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02476.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02475.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.0.6",
-      "versionDate": "2026-12-14T07:59:23.865+00:00",
-      "versionDescription": "Premium features unlocked in this build. Fully optimized for iOS 27 and the all-new iPhone Duo, with major UI/UX updates and best Apple Pencil support.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02488.ipa",
-      "size": 373749321,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "3.0.6",
-          "date": "2026-12-14T07:59:23.865+00:00",
-          "localizedDescription": "Premium features unlocked in this build. Fully optimized for iOS 27 and the all-new iPhone Duo, with major UI/UX updates and best Apple Pencil support.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02488.ipa",
-          "size": 373749321,
-          "minOSVersion": "26.0"
         }
       ]
     }
