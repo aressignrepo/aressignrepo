@@ -12,6 +12,35 @@
   },
   "apps": [
     {
+      "name": "Photo Design - Text & Emoji Editor",
+      "bundleIdentifier": "com.rommanapps.photoshotred",
+      "developerName": "Romman Smart Applications LLC",
+      "subtitle": "Add emojis, text & captions to photos in three taps",
+      "localizedDescription": "Photo Design - Text & Emoji Editor is an Arabic photo editing app that lets you add emojis, captions, and text overlays to your pictures in just three quick taps. This enhanced build unlocks all premium features, giving you full access to the complete design toolkit without restrictions.\n\nWith a wide collection of ready-made emojis and text stickers covering poetry, prayers, morning greetings, and more, you can quickly decorate and personalize any photo. The streamlined three-tap workflow makes it easy to create beautiful, shareable images even if you have no design experience. All premium options are unlocked in this version, so you can explore every sticker, font, and editing tool freely.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14557.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14556.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14558.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0",
+      "versionDate": "2026-12-15T17:32:57.194+00:00",
+      "versionDescription": "Initial release of the enhanced build with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14559.ipa",
+      "size": 38594164,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T17:32:57.194+00:00",
+          "localizedDescription": "Initial release of the enhanced build with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14559.ipa",
+          "size": 38594164,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Age of Origins - KamoHacks",
       "bundleIdentifier": "com.camelgames.aoz",
       "developerName": "Hong Kong Ke Mo software Co., Limited",
@@ -30464,32 +30493,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08856.ipa",
           "size": 35233490,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Reel TV - Watch Short Drama",
-      "bundleIdentifier": "watch.drama.short.tv",
-      "developerName": "Reel TV",
-      "subtitle": "Premium unlocked short drama streaming with all features",
-      "localizedDescription": "Reel TV is a streaming app for watching short dramas, movies, and series. This enhanced build unlocks the premium features, giving you full access to the entire library without restrictions.\n\nAll premium perks are enabled, so you can enjoy unlimited viewing of short dramas and series with no paywalls or locked episodes. The app is designed for quick, vertical-format storytelling, making it easy to binge episodes on the go.\n\nThis version includes the exclusive unlocked feature set, providing a complete and unrestricted viewing experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08847.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "2.0.51",
-      "versionDate": "2026-12-14T21:22:29.925+00:00",
-      "versionDescription": "Version 2.0.51 includes the exclusive unlocked premium features for unrestricted access to all short dramas and series.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08848.ipa",
-      "size": 45530717,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "2.0.51",
-          "date": "2026-12-14T21:22:29.925+00:00",
-          "localizedDescription": "Version 2.0.51 includes the exclusive unlocked premium features for unrestricted access to all short dramas and series.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08848.ipa",
-          "size": 45530717,
-          "minOSVersion": "13.0"
         }
       ]
     }
