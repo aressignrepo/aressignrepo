@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "djay - DJ App & AI Mixer",
+      "bundleIdentifier": "com.algoriddim.djay-iphone-free",
+      "developerName": "Algoriddim GmbH",
+      "subtitle": "Premium unlocked DJ app with AI mixing & controller support",
+      "localizedDescription": "djay transforms your iOS device into a full-featured DJ system, letting you mix your favorite songs and playlists with seamless integration to your music library. This enhanced build unlocks all premium features, giving you full access to advanced mixing tools, AI-powered mixing, and professional-grade performance capabilities without any subscription.\n\nPremium features are fully activated in this version. It now supports new DJ controllers such as the Hercules DJControl Impulse 200 MK3 and adds the ability to read track artwork from WAV files. The update also addresses several issues and improves overall performance, stability, and the mixing experience.\n\nTo activate premium features, simply tap Restore Purchases within the app. Enjoy an ad-free, unrestricted DJ experience with all pro tools unlocked.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10073.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10075.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10070.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10072.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10071.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10074.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "5.6.11",
+      "versionDate": "2026-12-15T03:51:33.739+00:00",
+      "versionDescription": "Premium features activated. Added support for Hercules DJControl Impulse 200 MK3 and WAV artwork reading. Various bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10076.ipa",
+      "size": 188994740,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.6.11",
+          "date": "2026-12-15T03:51:33.739+00:00",
+          "localizedDescription": "Premium features activated. Added support for Hercules DJControl Impulse 200 MK3 and WAV artwork reading. Various bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10076.ipa",
+          "size": 188994740,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Sunrise Sunset Time SolarWatch",
       "bundleIdentifier": "com.fifteenjugglers.solarwatch",
       "developerName": "Fifteen Jugglers Software UG",
@@ -30799,38 +30831,6 @@
           "localizedDescription": "Unlocked premium features for full access to all sessions and reminders.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03850.ipa",
           "size": 34523665,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "5 Minute Ab Workout",
-      "bundleIdentifier": "uk.co.olsonapps.5Abs",
-      "developerName": "Olson Applications Limited",
-      "subtitle": "Unlocked premium ab workouts in 5-minute guided sessions",
-      "localizedDescription": "5 Minute Ab Workout is an abdominal and core exercise app for iPhone and iPad that guides you through short, effective home workouts using crunches, planks, and other bodyweight exercises. This enhanced build unlocks all premium features, giving you full access to every workout session without any subscription or purchase required.\n\nAll sessions include timed rest periods and specific exercises to ensure each workout takes no more than five minutes. You can follow clear voice cues and automatic exercise transitions, with adjustable difficulty levels to match your fitness level. The app supports 22 languages for both the interface and workout instructions.\n\nWith the premium features unlocked, you can enjoy the complete workout library, adaptive targets based on your previous results, and animated demonstrations for every exercise. Build a consistent core routine with no ads or paywalls interrupting your training.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03844.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03848.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03849.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03847.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03846.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03845.jpg"
-      ],
-      "category": "Utilities",
-      "version": "9.1.0",
-      "versionDate": "2026-12-14T08:09:01.709+00:00",
-      "versionDescription": "Unlocked all premium features for full access to every workout session.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03851.ipa",
-      "size": 55201331,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "9.1.0",
-          "date": "2026-12-14T08:09:01.709+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to every workout session.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03851.ipa",
-          "size": 55201331,
           "minOSVersion": "15.0"
         }
       ]
