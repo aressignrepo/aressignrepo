@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Uniscore - Live Sports Scores",
+      "bundleIdentifier": "com.unity.uniscore",
+      "developerName": "Unity Future Bright Sport Limited",
+      "subtitle": "Premium live scores with AI-powered real-time match data",
+      "localizedDescription": "Uniscore delivers real-time live score updates with fast, accurate match data across football, basketball, tennis, and more. This enhanced build unlocks all premium features, giving you full access to AI-powered results, goals, cards, statistics, lineups, head-to-head records, and match schedules without restrictions.\n\nWith premium activated, you can follow every major and minor tournament worldwide, including Premier League, Serie A, La Liga, Bundesliga, and Ligue 1. Get instant goal notifications, red and yellow cards, team and player statistics, and detailed match insights faster than TV viewers.\n\nSign in with your account to enjoy the complete premium experience, including player comparisons, notification inbox, team details, and customizable alerts for your favorite matches and tournaments.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09543.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09544.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09546.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09547.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09548.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09545.jpg"
+      ],
+      "category": "Games",
+      "version": "2.0.4",
+      "versionDate": "2026-12-15T02:34:53.459+00:00",
+      "versionDescription": "Premium features activated. Enjoy AI-powered real-time scores, detailed match statistics, and full tournament coverage.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09549.ipa",
+      "size": 86290834,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.0.4",
+          "date": "2026-12-15T02:34:53.459+00:00",
+          "localizedDescription": "Premium features activated. Enjoy AI-powered real-time scores, detailed match statistics, and full tournament coverage.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09549.ipa",
+          "size": 86290834,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "QIMA Value - Trading Signals",
       "bundleIdentifier": "com.qima.finance",
       "developerName": "QIMA Techhub Limited",
@@ -30904,38 +30936,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03248.ipa",
           "size": 22076124,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Zest: Meal Planner & Recipes",
-      "bundleIdentifier": "co.zestapp.mobile",
-      "developerName": "Culi, Inc.",
-      "subtitle": "Unlocked cooking education with premium recipes and features",
-      "localizedDescription": "Zest integrates mind-blowing cooking education into your daily routine, teaching foundational cooking concepts in under 10 minutes with recipes from former Michelin star chefs. This enhanced build unlocks premium features, giving you full access to the complete learning experience. Simply sign in with your Google account to activate all unlocked content.\n\nExplore step-by-step cooking lessons that explain the how's and why's behind each dish, so you can confidently navigate the kitchen even without a recipe. Enjoy creator pages, shared folders with live updates, and a username generator, all without restrictions.\n\nDiscover new recipes from creators, collaborate in shared folders, and generate short share links. With all premium features unlocked, you can focus on improving your cooking skills and tasting the difference.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03193.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03189.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03190.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03195.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03197.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03186.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "9.18.0",
-      "versionDate": "2026-12-14T08:02:21.064+00:00",
-      "versionDescription": "Unlocked premium features. Sign in with Google to access all content. Includes creator pages, live shared folders, username generator, and shorter share links.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03203.ipa",
-      "size": 79804287,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "9.18.0",
-          "date": "2026-12-14T08:02:21.064+00:00",
-          "localizedDescription": "Unlocked premium features. Sign in with Google to access all content. Includes creator pages, live shared folders, username generator, and shorter share links.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03203.ipa",
-          "size": 79804287,
-          "minOSVersion": "17.0"
         }
       ]
     }
