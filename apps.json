@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Detail AI Video Editor",
+      "bundleIdentifier": "co.detail.duo",
+      "developerName": "Detail Technologies B.V.",
+      "subtitle": "AI video editor with premium features unlocked",
+      "localizedDescription": "Detail combines the simplicity of a camera app with the power of a professional AI video editor. This enhanced build unlocks premium features, giving you full access to AI-powered video design and editing tools without restrictions.\n\nWith premium activated, you can use AI Auto-Edit to automatically find the best moments, remove silences, and create ready-to-share shorts and reels. AI Director acts as your personal teleprompter, keeping you on script for every take. Multicam recording turns your iPhone and iPad into a multi-camera studio, and the built-in editor lets you fine-tune your videos with professional tools.\n\nThis version is compatible with iOS 17 and above, delivering a seamless editing experience for creators, educators, and presenters.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09593.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09594.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09595.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09592.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09596.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09597.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.1.2",
+      "versionDate": "2026-12-15T02:38:35.252+00:00",
+      "versionDescription": "Premium features activated in version 6.1.2. Enjoy full access to AI video editing tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09598.ipa",
+      "size": 207182559,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "6.1.2",
+          "date": "2026-12-15T02:38:35.252+00:00",
+          "localizedDescription": "Premium features activated in version 6.1.2. Enjoy full access to AI video editing tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09598.ipa",
+          "size": 207182559,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Background Remover: BG Eraser",
       "bundleIdentifier": "com.nero.erasee.remove.background",
       "developerName": "Nero AG",
@@ -30892,38 +30924,6 @@
           "localizedDescription": "Premium features unlocked for full access to all sounds and tracking. Includes under-the-hood improvements for smooth all-night playback and better performance.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03324.ipa",
           "size": 126934377,
-          "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "GPS Speedometer: Track Speed",
-      "bundleIdentifier": "com.appaspect.speedometer",
-      "developerName": "AppAspect Technologies Pvt. Ltd.",
-      "subtitle": "Unlocked premium GPS speedometer with trip tracking",
-      "localizedDescription": "GPS Speedometer: Track Speed is a comprehensive speed monitoring and trip tracking app for cycling, driving, boating, and flying. This enhanced build unlocks all premium features, giving you full access to advanced speed metrics, customizable alerts, and detailed trip history without any restrictions.\n\nWith the premium features unlocked, you can enjoy the complete speedometer experience. Switch between analog and digital displays, track maximum and average speed, set speed limit alarms, and use the app in bike or car modes with speed ranges up to 360 km/h. The app also includes music integration and weather updates to enhance your travel experience.\n\nIf the premium features do not activate automatically, simply tap the Restore Purchases option to unlock everything. This version ensures you get the full functionality of the app without any additional purchases.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03308.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03303.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03306.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03304.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03300.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03307.jpg"
-      ],
-      "category": "Utilities",
-      "version": "19.6",
-      "versionDate": "2026-12-14T08:03:09.622+00:00",
-      "versionDescription": "Premium features unlocked in this version. If features are not active, use Restore Purchases.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03310.ipa",
-      "size": 81938190,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "19.6",
-          "date": "2026-12-14T08:03:09.622+00:00",
-          "localizedDescription": "Premium features unlocked in this version. If features are not active, use Restore Purchases.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03310.ipa",
-          "size": 81938190,
           "minOSVersion": "15.6"
         }
       ]
