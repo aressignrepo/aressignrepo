@@ -12,6 +12,35 @@
   },
   "apps": [
     {
+      "name": "Video to Live Wallpaper",
+      "bundleIdentifier": "com.jarustudios.VideoToLive",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Convert videos and photos to Live Photos with all premium features unlocked.",
+      "localizedDescription": "Video to Live Wallpaper lets you transform any video or sequence of photos into a Live Photo for your lock screen wallpaper. This enhanced build comes with all premium features unlocked, so you can enjoy the full experience without restrictions.\n\nWith the unlocked version, you can convert videos of any length into Live Photos with no 5-second limit, combine up to 10 photos into a dynamic Live Photo, and create stunning animated wallpapers for your iPhone. The app works entirely offline, using your device's processing power to keep your data private and secure.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12798.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12799.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12800.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.304",
+      "versionDate": "2026-12-15T09:47:48.662+00:00",
+      "versionDescription": "Version 1.0.304 includes all premium features unlocked and compatibility with iPhone Duo.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12801.ipa",
+      "size": 30586690,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.304",
+          "date": "2026-12-15T09:47:48.662+00:00",
+          "localizedDescription": "Version 1.0.304 includes all premium features unlocked and compatibility with iPhone Duo.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12801.ipa",
+          "size": 30586690,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Video to Photo High Quality",
       "bundleIdentifier": "com.jarustudios.VideoToPhoto",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30762,38 +30791,6 @@
           "localizedDescription": "Version 5.1.1 includes the mod menu with damage multiplier, defense multiplier, and unlimited coins. Enjoy enhanced gameplay with these tweaks.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06573.ipa",
           "size": 689647937,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Revolver Rush",
-      "bundleIdentifier": "revolver.rush",
-      "developerName": "Rollic Games",
-      "subtitle": "Action runner with free in-app purchases unlocked",
-      "localizedDescription": "Revolver Rush is a fast-paced action runner where you shoot obstacles, blast through gates, and dodge threats while sprinting through chaotic levels. This enhanced build includes a free store tweak, letting you make in-app purchases without being charged.\n\nUse the free store to grab ammo packs, weapon upgrades, and other boosts at no cost. Simply complete a purchase and cancel the payment prompt to receive the items instantly. All the core gameplay remains intact: tap to shoot, collect ammo, upgrade your revolver, and race to the finish line with sharp reflexes and precision.\n\nWhether you are dodging enemy traps or breaking down locked doors, every run tests your timing and accuracy. With the free purchase tweak, you can upgrade your firepower faster and enjoy the game without spending real money.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06721.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06722.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06724.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06719.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06720.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06723.jpg"
-      ],
-      "category": "Games",
-      "version": "5.13.8",
-      "versionDate": "2026-12-14T09:08:51.737+00:00",
-      "versionDescription": "Version 5.13.8 includes the free store tweak, allowing you to obtain in-app purchases without being charged. Gameplay remains unchanged with smooth performance and responsive controls.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06731.ipa",
-      "size": 171509977,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.13.8",
-          "date": "2026-12-14T09:08:51.737+00:00",
-          "localizedDescription": "Version 5.13.8 includes the free store tweak, allowing you to obtain in-app purchases without being charged. Gameplay remains unchanged with smooth performance and responsive controls.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06731.ipa",
-          "size": 171509977,
           "minOSVersion": "15.0"
         }
       ]
