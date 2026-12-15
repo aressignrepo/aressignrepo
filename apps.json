@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Splice - Video Editor & Maker",
+      "bundleIdentifier": "com.path36.SpliceFree",
+      "developerName": "Bending Spoons Operations SPA",
+      "subtitle": "Unlocked Pro video editor with all premium features",
+      "localizedDescription": "Splice is a powerful mobile video editor that brings desktop-level editing to your iPhone and iPad. This enhanced build unlocks all premium features, giving you full access to every tool and effect without a subscription. After launching the app and dismissing the initial subscription prompt, simply close the app from the background and reopen it to activate all unlocked features.\n\nWith Splice, you can trim, cut, and crop clips, adjust exposure, contrast, and saturation, and apply speed ramping for dynamic slow-motion or fast-motion effects. Overlay photos and videos, use masks for creative transitions, remove backgrounds with Chroma Key, and animate clips with the Ken Burns effect. Apply filters, customize background colors, and fine-tune orientation to make your videos truly professional. All premium tools are available immediately, so you can edit like a pro on the go.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11774.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11775.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11779.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11777.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11776.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11778.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.28.76",
+      "versionDate": "2026-12-15T05:34:42.369+00:00",
+      "versionDescription": "This version includes all premium features unlocked. After dismissing the subscription prompt, close and reopen the app to activate full access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11780.ipa",
+      "size": 99743929,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.28.76",
+          "date": "2026-12-15T05:34:42.369+00:00",
+          "localizedDescription": "This version includes all premium features unlocked. After dismissing the subscription prompt, close and reopen the app to activate full access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11780.ipa",
+          "size": 99743929,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Invitation Card Maker . RSVP",
       "bundleIdentifier": "com.textArtApp",
       "developerName": "MK Apps Private Limited",
@@ -30774,38 +30806,6 @@
           "localizedDescription": "Version 1.3.0 includes the enhanced tweaks: unlimited gold, lives, immortality, one-hit kills, enemy freeze, and no cooldowns. Also adds new language support and improved text layout for small iPhones and iPad.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05714.ipa",
           "size": 91732067,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Elemental Adventurer",
-      "bundleIdentifier": "com.elementsadventurer.ios",
-      "developerName": "SkyRise Digital Pte. Ltd.",
-      "subtitle": "Rogue-lite ARPG with unlimited gems, coins & max stats",
-      "localizedDescription": "Elemental Adventurer is a casual rogue-lite ARPG where you command a squad of heroes wielding fire, water, electricity, and wind. This enhanced build comes with a powerful mod menu that unlocks unlimited resources and maxes out your combat stats, letting you dive straight into the action without grinding.\n\nThe mod menu includes unlimited gems and coins, maximum health and damage, adjustable skill cooldown, attack range, pickup range, and movement speed, plus the ability to reselect skills at will. These tweaks give you full control over your hero's power and pacing, making every run a stress-free power fantasy.\n\nExplore randomly generated levels, unleash elemental skills, and defeat hordes of monsters with the freedom to customize your experience. Whether you want to breeze through challenges or fine-tune your build, this version puts all the tools at your fingertips.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05650.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05652.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05651.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05654.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05653.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05655.jpg"
-      ],
-      "category": "Games",
-      "version": "1.22.0",
-      "versionDate": "2026-12-14T08:49:04.998+00:00",
-      "versionDescription": "Initial release of the modded version 1.22.0 with unlimited gems and coins, max health and damage, adjustable skill cooldown, attack range, pickup range, movement speed, and skill reselection.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05656.ipa",
-      "size": 455094710,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.22.0",
-          "date": "2026-12-14T08:49:04.998+00:00",
-          "localizedDescription": "Initial release of the modded version 1.22.0 with unlimited gems and coins, max health and damage, adjustable skill cooldown, attack range, pickup range, movement speed, and skill reselection.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05656.ipa",
-          "size": 455094710,
           "minOSVersion": "15.0"
         }
       ]
