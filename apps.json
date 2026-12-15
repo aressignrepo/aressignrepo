@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Video Translator with Subtitle",
+      "bundleIdentifier": "com.appcreativitylab.transvid",
+      "developerName": "Mohamed Oufqir",
+      "subtitle": "Translate videos with subtitles, Pro features unlocked",
+      "localizedDescription": "Video Translator with Subtitle helps you create subtitled videos in the language you want. This enhanced build unlocks all Pro features, giving you full access to the app's translation and subtitle tools without any in-app purchases or subscription.\n\nWith Pro features unlocked, you can translate videos into many popular languages, add subtitles directly to your videos, and play or share the finished result. The app offers fast, professional-quality translation and an easy-to-use interface, making it simple to subtitle any video for a global audience.\n\nThis version includes support for a wide range of languages, including Hindi, Japanese, German, and Italian, along with a redesigned interface for a smoother experience. All premium capabilities are available immediately upon installation.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15108.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15109.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15110.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15113.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15111.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15112.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.5",
+      "versionDate": "2026-12-15T19:04:57.839+00:00",
+      "versionDescription": "Unlocked all Pro features for free. Includes support for additional languages and a redesigned user interface.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15114.ipa",
+      "size": 9616422,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.5",
+          "date": "2026-12-15T19:04:57.839+00:00",
+          "localizedDescription": "Unlocked all Pro features for free. Includes support for additional languages and a redesigned user interface.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15114.ipa",
+          "size": 9616422,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AI Anime Drawing - Wallpaper",
       "bundleIdentifier": "com.tolunaykan.StabAi",
       "developerName": "Tolunay Kandirmaz",
@@ -30705,32 +30737,6 @@
           "localizedDescription": "Initial release version 1.0.0. Compatible with iPhone 16 and newer devices running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09203.ipa",
           "size": 685026010,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Kynseed",
-      "bundleIdentifier": "org.nxnative.0100783020a1a000",
-      "developerName": "Nintendo",
-      "subtitle": "Nintendo Switch RPG ported for iPhone 16 and newer",
-      "localizedDescription": "Kynseed is a charming life simulation RPG where you build a legacy across generations. This build is a Nintendo Switch game ported to iOS, allowing you to play the full experience on your iPhone.\n\nThis version is specifically designed to run on iPhone 16 and newer models and requires iOS 26 or later. It includes the complete game with no additional tweaks or modifications, offering the authentic Kynseed adventure on your device.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09200.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T00:39:19.235+00:00",
-      "versionDescription": "Initial release of Kynseed for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09201.ipa",
-      "size": 626558840,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T00:39:19.235+00:00",
-          "localizedDescription": "Initial release of Kynseed for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09201.ipa",
-          "size": 626558840,
           "minOSVersion": "26.0"
         }
       ]
