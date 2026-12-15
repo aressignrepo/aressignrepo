@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Learn Arabic Reading for Kids",
+      "bundleIdentifier": "com.noorletters.app",
+      "developerName": "Najla Yahya",
+      "subtitle": "Unlocked Arabic reading lessons for kids with Noor",
+      "localizedDescription": "Learn Arabic Reading for Kids, also known as Noor Letters, helps children learn to read Arabic step by step. Noor, a friendly guide, talks to your child in Arabic through every lesson, from recognizing letters to blending sounds, reading words, and enjoying stories. This enhanced build unlocks all premium features, giving your child full access to the complete learning path without restrictions.\n\nThe app covers Arabic letters and their sounds, harakat including fatha, kasra, damma, sukoon, madd, shadda, and tanween, blending sounds to build words, and reading words fluently. With all features unlocked, your child can progress through every stage and enjoy stories designed to reinforce reading skills.\n\nPlease note that the entire app, including menus, is in Arabic, making it ideal for families who speak Arabic at home.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-00801.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00802.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00799.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00803.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00800.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-00804.jpg"
+      ],
+      "category": "Education",
+      "version": "2.0.6",
+      "versionDate": "2026-12-15T03:56:06.159+00:00",
+      "versionDescription": "Premium features activated. General improvements and fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10099.ipa",
+      "size": 429138659,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "2.0.6",
+          "date": "2026-12-15T03:56:06.159+00:00",
+          "localizedDescription": "Premium features activated. General improvements and fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10099.ipa",
+          "size": 429138659,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Super Mario RPG",
       "bundleIdentifier": "org.nxnative.0100BC0018138000",
       "developerName": "Nintendo",
@@ -30795,38 +30827,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03813.ipa",
           "size": 171955835,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Zing AI: Home & Gym Workouts",
-      "bundleIdentifier": "com.coach.zing",
-      "developerName": "Zing Coach Inc.",
-      "subtitle": "AI-powered personalized workouts with premium features unlocked",
-      "localizedDescription": "Zing is the ultimate AI Coach, revolutionizing fitness with AI-powered, personalized workouts designed by top health and fitness experts. This enhanced build unlocks premium features, giving you full access to all advanced AI coaching capabilities without restrictions.\n\nEnjoy the complete Zing experience with all premium features unlocked. The AI Coach engages proactively, suggesting goals, scheduling workouts, and providing real-time form monitoring and feedback. It checks in daily about your energy levels, mood, and sleep, adjusting your workout plan in real-time to ensure continuous improvement.\n\nAccess advanced technologies including Zing Vision, which uses your smartphone's camera to track movements in real-time for detailed technique insights, and AI Body Scan, which analyzes your body composition using your smartphone's camera. All features are fully unlocked for a transformative fitness journey.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03733.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03736.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03734.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03738.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03737.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03735.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.130.0",
-      "versionDate": "2026-12-14T08:09:24.614+00:00",
-      "versionDescription": "Premium features unlocked for full access to all AI coaching capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03745.ipa",
-      "size": 207682942,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.130.0",
-          "date": "2026-12-14T08:09:24.614+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all AI coaching capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03745.ipa",
-          "size": 207682942,
-          "minOSVersion": "17.0"
         }
       ]
     }
