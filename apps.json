@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "SlideScan by Photomyne",
+      "bundleIdentifier": "com.photomyne.slidescan",
+      "developerName": "Photomyne LTD",
+      "subtitle": "Scan old slides with AI and unlock all premium features",
+      "localizedDescription": "SlideScan by Photomyne is an AI-powered app that turns your old photo slides into digital memories. Simply hold a slide in front of a backlight, capture it, and the app automatically crops, rotates, enhances, and saves the image. This enhanced build unlocks all premium features, so you can scan and edit your old photos without limits.\n\nAll paid features are unlocked, including unlimited scanning, advanced enhancement tools, and full access to editing options. The app's smart algorithm handles cropping, rotation, and image restoration automatically, while the unlocked premium tools let you fine-tune and perfect every scanned slide. Enjoy the complete SlideScan experience with no restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12175.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12176.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12178.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12177.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12180.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12179.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.20",
+      "versionDate": "2026-12-15T07:20:27.732+00:00",
+      "versionDescription": "Version 3.20 includes all premium features unlocked and general improvements for a smoother scanning experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12181.ipa",
+      "size": 140994029,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "3.20",
+          "date": "2026-12-15T07:20:27.732+00:00",
+          "localizedDescription": "Version 3.20 includes all premium features unlocked and general improvements for a smoother scanning experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12181.ipa",
+          "size": 140994029,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "RetroFix - Old Picture Restore",
       "bundleIdentifier": "com.aismartapps.retrofix",
       "developerName": "Denys Shevchenko",
@@ -30779,38 +30811,6 @@
           "localizedDescription": "Version 1.1.4 includes the Winter Solstice outfit preview, improved shop recommendations, a new power-up result screen, next goals for Pact allies, returning player goals, and owned outfit markers in the Season Pass. This build also adds damage, defense, attack speed, movement speed, and currency multipliers.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06152.ipa",
           "size": 201197571,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Dune!",
-      "bundleIdentifier": "io.voodoo.dune",
-      "developerName": "Voodoo",
-      "subtitle": "Premium unlocked endless dune-jumping game",
-      "localizedDescription": "Dune! is a fast-paced endless arcade game where you launch your ball above the line to score points, but the higher you go, the harder the landing becomes. This enhanced build unlocks the premium experience, giving you full access to the game's paid content and perks without restrictions.\n\nJump into smooth, one-touch gameplay that challenges your timing and precision. With premium activated, you can enjoy the complete Dune! experience as intended, free from the usual limitations of the free version. Keep your runs going, chase high scores, and master the art of the perfect landing.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06110.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06109.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06111.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06114.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06112.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06113.jpg"
-      ],
-      "category": "Games",
-      "version": "5.11.0",
-      "versionDate": "2026-12-14T08:57:47.087+00:00",
-      "versionDescription": "Premium unlocked in this version. Enjoy the full Dune! experience with all paid features accessible.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06117.ipa",
-      "size": 121688700,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.11.0",
-          "date": "2026-12-14T08:57:47.087+00:00",
-          "localizedDescription": "Premium unlocked in this version. Enjoy the full Dune! experience with all paid features accessible.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06117.ipa",
-          "size": 121688700,
           "minOSVersion": "15.0"
         }
       ]
