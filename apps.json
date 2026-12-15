@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Blur Photo Editor",
+      "bundleIdentifier": "net.twinbit.photoblur",
+      "developerName": "Sohel Ibna Saad",
+      "subtitle": "Blur, mosaic, and redact photos with all premium features unlocked",
+      "localizedDescription": "Blur Photo Editor is the easiest way to blur backgrounds, pixelate faces, and redact sensitive information in your photos. This enhanced build unlocks all premium features, giving you full access to every blur and mosaic effect, AI-powered tools, and creative templates without any restrictions.\n\nWith all features unlocked, you can use motion blur, point blur, bokeh, and mosaic effects to hide license plates, credit card numbers, or any private details. The AI-powered face blur and background blur let you achieve professional-looking results in seconds. You can also remove backgrounds, apply split color effects, and explore a massive library of ready-to-use templates to take your edits beyond privacy.\n\nThis version includes the latest PDF Blur feature for redacting sensitive information in documents, as well as the ability to remove photo metadata before sharing on social media. All premium tools are available immediately, with no subscriptions or in-app purchases required.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12561.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12563.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12566.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12564.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12562.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12565.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.9.8",
+      "versionDate": "2026-12-15T08:49:49.129+00:00",
+      "versionDescription": "This build includes the new PDF Blur feature for redacting sensitive information in PDF documents, the ability to remove photo metadata before sharing, and all premium features unlocked. Bug fixes and performance improvements are also included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12567.ipa",
+      "size": 140302091,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.9.8",
+          "date": "2026-12-15T08:49:49.129+00:00",
+          "localizedDescription": "This build includes the new PDF Blur feature for redacting sensitive information in PDF documents, the ability to remove photo metadata before sharing, and all premium features unlocked. Bug fixes and performance improvements are also included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12567.ipa",
+          "size": 140302091,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "SketchMe - Sketch Photo Editor",
       "bundleIdentifier": "com.cutestudio.cartoon.photo.editor",
       "developerName": "MAXLABS COMPANY LIMITED",
@@ -30785,38 +30817,6 @@
           "localizedDescription": "Version 1.23.1 includes the free store feature, allowing you to make in-app purchases at no cost by purchasing and then canceling the transaction.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06431.ipa",
           "size": 404739002,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Little Farm Story: Idle Tycoon",
-      "bundleIdentifier": "com.littlefarm.story",
-      "developerName": "SayGames LTD",
-      "subtitle": "Idle farming tycoon with unlimited bag and free rewards",
-      "localizedDescription": "Little Farm Story: Idle Tycoon is a charming arcade-style farming simulator where you build and customize your own farm, grow crops, open workshops, and expand your land. This enhanced build includes powerful modifications that make farming even more relaxing and rewarding.\n\nWith this tweaked version, your bag capacity is unlimited, so you can collect and store as many resources as you want without worrying about space. You also get an infinite number of free daily claims, allowing you to collect rewards as often as you like. Additionally, workers no longer consume any resources and never die, so your farm runs smoothly without interruptions.\n\nEnjoy a stress-free farming experience with these quality-of-life improvements that let you focus on growing your farm empire.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06442.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06441.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06446.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06443.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06444.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06445.jpg"
-      ],
-      "category": "Games",
-      "version": "1.23.1",
-      "versionDate": "2026-12-14T09:03:48.698+00:00",
-      "versionDescription": "Enhanced version 1.23.1 with unlimited bag capacity, infinite free daily claims, and workers that require no resources and never die.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06459.ipa",
-      "size": 405451819,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.23.1",
-          "date": "2026-12-14T09:03:48.698+00:00",
-          "localizedDescription": "Enhanced version 1.23.1 with unlimited bag capacity, infinite free daily claims, and workers that require no resources and never die.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06459.ipa",
-          "size": 405451819,
           "minOSVersion": "15.0"
         }
       ]
