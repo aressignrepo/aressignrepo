@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Paraphrasing Tool Rewriter",
+      "bundleIdentifier": "com.tr.paraphrasingtool.rewritertool.textrewriter",
+      "developerName": "Talha Rehman",
+      "subtitle": "Premium AI paraphrasing unlocked for unlimited rewriting",
+      "localizedDescription": "Paraphrasing Tool Rewriter is an AI-powered writing assistant that helps you rephrase sentences, paragraphs, and entire articles with natural, context-aware results. This enhanced build unlocks all premium features, giving you unlimited access to every paraphrasing mode without restrictions.\n\nWith premium activated, you can use unlimited AI paraphrasing modes including standard, fluency, formal, and more. There are no word limits, so you can rewrite long texts effortlessly. The app understands context and meaning, delivering polished and engaging rewrites that go beyond simple synonym replacement.\n\nWhether you need to rephrase speech, improve clarity, or adjust tone, this version provides the full premium experience for free. Enjoy seamless rewriting for academic, professional, or creative writing tasks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09729.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09721.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09731.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09718.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09727.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09722.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.8.2",
+      "versionDate": "2026-12-15T03:35:15.926+00:00",
+      "versionDescription": "Premium features activated. Unlimited paraphrasing modes and no word limits.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09736.ipa",
+      "size": 11050021,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.8.2",
+          "date": "2026-12-15T03:35:15.926+00:00",
+          "localizedDescription": "Premium features activated. Unlimited paraphrasing modes and no word limits.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09736.ipa",
+          "size": 11050021,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Ready or Nowhere",
       "bundleIdentifier": "org.nxnative.0100aaf02813c000",
       "developerName": "NXNative",
@@ -30811,37 +30843,6 @@
           "localizedDescription": "Premium features unlocked for full access to all audio conversion tools.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03519.ipa",
           "size": 13858155,
-          "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "GPS Measure - Area & Length",
-      "bundleIdentifier": "com.jarustudios.GPSArea",
-      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
-      "subtitle": "Measure distances and areas on maps with unlocked features",
-      "localizedDescription": "GPS Measure lets you easily take accurate distance and area measurements using satellite images, so you don't need a tape measure. This enhanced build unlocks premium features, allowing you to access all capabilities without any purchase or subscription.\n\nSimply tap the map to add markers and instantly see the distance between them and the enclosed area. Search any address, switch between multiple units like square feet or square meters, and save your measurements for future reference. All premium features are fully unlocked in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03456.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03472.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03460.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03466.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03468.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.0.287",
-      "versionDate": "2026-12-14T08:04:57.042+00:00",
-      "versionDescription": "Premium features unlocked in this build. Enjoy full access to all measurement tools without any purchase.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03518.ipa",
-      "size": 6300391,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "1.0.287",
-          "date": "2026-12-14T08:04:57.042+00:00",
-          "localizedDescription": "Premium features unlocked in this build. Enjoy full access to all measurement tools without any purchase.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03518.ipa",
-          "size": 6300391,
           "minOSVersion": "15.6"
         }
       ]
