@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Background Remover: BG Eraser",
+      "bundleIdentifier": "com.nero.erasee.remove.background",
+      "developerName": "Nero AG",
+      "subtitle": "AI background remover with premium features unlocked",
+      "localizedDescription": "Background Remover: BG Eraser lets you remove image backgrounds in one tap using powerful AI, edit photos by chatting with AI, and create studio-quality product photos for your online store. This enhanced build activates premium features, giving you full access to all AI tools without restrictions.\n\nWith premium unlocked, you can use the one-tap background remover for clean cutouts even around hair, generate any background scene with AI, remove unwanted objects and people, and access the Product Studio tools like clothing try-on, shoe try-on, ghost mannequin, and wrinkle removal. The collage and photo stitch features are also fully available.\n\nEnjoy an ad-free experience and all advanced editing capabilities without any subscription or watermark limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09606.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09608.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09609.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09611.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09607.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09612.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.11.2",
+      "versionDate": "2026-12-15T02:38:15.762+00:00",
+      "versionDescription": "Premium features activated. Enjoy full access to all AI background removal and editing tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09614.ipa",
+      "size": 87209447,
+      "minOSVersion": "15",
+      "versions": [
+        {
+          "version": "2.11.2",
+          "date": "2026-12-15T02:38:15.762+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full access to all AI background removal and editing tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09614.ipa",
+          "size": 87209447,
+          "minOSVersion": "15"
+        }
+      ]
+    },
+    {
       "name": "Rage Swarm",
       "bundleIdentifier": "org.nxnative.0100827020752000",
       "developerName": "NXNative",
@@ -30893,38 +30925,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03310.ipa",
           "size": 81938190,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Video Compressor Video Resizer",
-      "bundleIdentifier": "com.manufacturingbiss.vidcompress",
-      "developerName": "Liger Infotech",
-      "subtitle": "Compress videos without quality loss, premium unlocked",
-      "localizedDescription": "Video Compressor Video Resizer lets you reduce video file sizes, resize videos, and convert formats quickly on your iPhone. This enhanced build unlocks premium features so you can compress any video without losing quality and access all tools without restrictions.\n\nYou can shrink large videos from your camera or downloads while keeping original clarity, making it easier to save storage and share faster. The app includes smart compression, resizing, and format conversion, all processed locally for privacy.\n\nWith premium features unlocked, you get full access to high-quality compression, resizing, and conversion tools without ads or limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03330.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03327.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03329.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03326.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03325.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03328.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2.8",
-      "versionDate": "2026-12-14T08:03:08.685+00:00",
-      "versionDescription": "Premium features unlocked. Faster compression, improved resizing and conversion, bug fixes, and optimized interface.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03331.ipa",
-      "size": 23619683,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.8",
-          "date": "2026-12-14T08:03:08.685+00:00",
-          "localizedDescription": "Premium features unlocked. Faster compression, improved resizing and conversion, bug fixes, and optimized interface.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03331.ipa",
-          "size": 23619683,
-          "minOSVersion": "15.0"
         }
       ]
     }
