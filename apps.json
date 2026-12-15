@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PDF Hero - PDF Editor & Reader",
+      "bundleIdentifier": "com.apalonapps.pdfeditor",
+      "developerName": "Mosaic S.r.l.",
+      "subtitle": "Unlocked PDF editor with all premium features",
+      "localizedDescription": "PDF Hero is a convenient and easy-to-use PDF editor that lets you view, edit, and manage PDF files on the go. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nWith all features unlocked, you can create PDFs from scratch, annotate and edit documents, fill and sign forms, and share files hassle-free. Enjoy advanced editing capabilities, unlimited access to premium tools, and a completely ad-free experience. Whether you're at the office, working remotely, or at home, PDF Hero helps you take control of your paperwork.\n\nKey unlocked capabilities include creating PDFs, viewing and zooming, text search, Read Mode with bookmarks, editing and annotating, form filling, signing, and sharing. All premium features are available immediately upon installation.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15195.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15198.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15194.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15199.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15197.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15196.jpg"
+      ],
+      "category": "Productivity",
+      "version": "2.14.23",
+      "versionDate": "2026-12-15T19:28:34.206+00:00",
+      "versionDescription": "Version 2.14.23 includes all premium features unlocked, with minor bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15200.ipa",
+      "size": 373299152,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.14.23",
+          "date": "2026-12-15T19:28:34.206+00:00",
+          "localizedDescription": "Version 2.14.23 includes all premium features unlocked, with minor bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15200.ipa",
+          "size": 373299152,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Remove Objects & Photo Eraser",
       "bundleIdentifier": "remove.objects.erase.photo.remv",
       "developerName": "PRODEKS",
@@ -30773,32 +30805,6 @@
           "localizedDescription": "Initial port of HeliCity for iPhone 16 and newer, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09241.ipa",
           "size": 1459771213,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Racing Champions",
-      "bundleIdentifier": "org.nxnative.010054a0210bc000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch racing game for iPhone 16 and iOS 26+",
-      "localizedDescription": "Racing Champions is a Nintendo Switch racing game ported to run on iPhone 16 and newer devices. This build brings the full racing experience to iOS, requiring iOS 26 or later for compatibility.\n\nExperience high-speed racing with responsive controls and immersive gameplay. The game is optimized for the latest iPhone hardware, delivering smooth performance and detailed visuals. Note that this version is specifically designed for iPhone 16 and above, and requires iOS 26 or higher to run.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09238.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T01:13:34.201+00:00",
-      "versionDescription": "Initial release of Racing Champions for iOS, compatible with iPhone 16 and above running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09239.ipa",
-      "size": 727011855,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T01:13:34.201+00:00",
-          "localizedDescription": "Initial release of Racing Champions for iOS, compatible with iPhone 16 and above running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09239.ipa",
-          "size": 727011855,
           "minOSVersion": "26.0"
         }
       ]
