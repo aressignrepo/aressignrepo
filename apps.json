@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "QIMA Value - Trading Signals",
+      "bundleIdentifier": "com.qima.finance",
+      "developerName": "QIMA Techhub Limited",
+      "subtitle": "Premium trading signals for stocks, gold & indices",
+      "localizedDescription": "QIMA Value is a comprehensive investment tool covering US stocks, gold, and global indices. This enhanced build activates premium features, giving you full access to real-time tracking, buy and sell signals, and instant alerts so you can seize market opportunities as they happen.\n\nWith premium unlocked, you can follow professional investment strategies and advisory services, receive daily market insights, and make more systematic decisions. The purchase page is bypassed, so all premium capabilities are available immediately without any additional steps.\n\nMonitor real-time signals based on multi-dimensional strategic models, get instant notifications when opportunities appear, and understand not just what to buy but why, helping you build a more disciplined trading approach.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10325.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10328.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10326.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10324.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10327.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10329.jpg"
+      ],
+      "category": "Finance",
+      "version": "1.7.11",
+      "versionDate": "2026-12-15T04:04:09.729+00:00",
+      "versionDescription": "Premium features activated in version 1.7.11. Purchase page bypassed for direct access to all premium capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10330.ipa",
+      "size": 63466502,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.7.11",
+          "date": "2026-12-15T04:04:09.729+00:00",
+          "localizedDescription": "Premium features activated in version 1.7.11. Purchase page bypassed for direct access to all premium capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10330.ipa",
+          "size": 63466502,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Dancebit Home Dance Workouts",
       "bundleIdentifier": "dance.fitness.app",
       "developerName": "Gismart Limited",
@@ -30795,38 +30827,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04094.ipa",
           "size": 62992832,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "StatMuse",
-      "bundleIdentifier": "com.statmuse.convo",
-      "developerName": "StatMuse Inc.",
-      "subtitle": "Ad-free AI sports stats, scores, records & fantasy answers",
-      "localizedDescription": "StatMuse delivers instant answers to trillions of sports questions, powered by artificial intelligence and deep historical data. This enhanced build removes all advertisements, letting you search stats, scores, records, bios, betting lines, fantasy insights, and more without interruptions.\n\nExplore comprehensive coverage across the NBA, NFL, MLB, NHL, college football, PGA, and European football. From live scores to inaugural seasons, StatMuse combines world-class data with beautiful visuals to answer any sports query instantly.\n\nEnjoy a clean, ad-free experience with all core features intact, making it easier than ever to dive into the numbers behind your favorite teams and players.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04091.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04089.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04092.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04088.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04090.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04093.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.5.7",
-      "versionDate": "2026-12-14T08:11:19.686+00:00",
-      "versionDescription": "This version removes all advertisements for an uninterrupted StatMuse experience. Includes performance improvements and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04114.ipa",
-      "size": 49768360,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "3.5.7",
-          "date": "2026-12-14T08:11:19.686+00:00",
-          "localizedDescription": "This version removes all advertisements for an uninterrupted StatMuse experience. Includes performance improvements and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04114.ipa",
-          "size": 49768360,
-          "minOSVersion": "16.4"
         }
       ]
     }
