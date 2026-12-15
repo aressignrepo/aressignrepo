@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Funny Movie Maker - FMM",
+      "bundleIdentifier": "com.electricfrenchfries.masquerade",
+      "developerName": "Appcano LLC",
+      "subtitle": "Create hilarious talking movies with unlocked features",
+      "localizedDescription": "Funny Movie Maker lets you instantly create hilarious movies to share with friends. Choose any face from your photos or the web, record videos replacing their mouth or entire face with yours, adjust voice pitch, and add music to complete your movie. This enhanced build comes with all premium features unlocked, so you can enjoy the full experience without restrictions.\n\nWith all features unlocked, you can make any picture talk, create funny series, lip-sync songs, and share the laughs with friends. The app includes stability fixes to ensure a smooth and crash-free experience while you create and share your movies.\n\nKey features include the ability to use any photo, record new pictures, adjust voice pitch, add music, and instantly share your creations. Whether you're making your pets talk, pranking friends, or creating funny product reviews, Funny Movie Maker makes it fast and easy.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15255.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15253.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15257.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15258.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15256.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15254.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.20",
+      "versionDate": "2026-12-15T19:44:05.958+00:00",
+      "versionDescription": "Version 2.20 includes all premium features unlocked and stability improvements for a better user experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15259.ipa",
+      "size": 37789721,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.20",
+          "date": "2026-12-15T19:44:05.958+00:00",
+          "localizedDescription": "Version 2.20 includes all premium features unlocked and stability improvements for a better user experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15259.ipa",
+          "size": 37789721,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Vocal Remover Music - AI Vocy",
       "bundleIdentifier": "tshah.aivocalremovervocy.com",
       "developerName": "Tejas Shah",
@@ -30820,32 +30852,6 @@
           "localizedDescription": "Version 1.0.40 delivers an ad-free experience with all advertisements and pop-up alerts removed for uninterrupted movie, series, and channel streaming.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08712.ipa",
           "size": 45200886,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "DramaMATRIX",
-      "bundleIdentifier": "com.dramaflix.co",
-      "developerName": "DramaMATRIX",
-      "subtitle": "Ad-free movies and series streaming app",
-      "localizedDescription": "DramaMATRIX is a streaming app for watching movies and TV series on your iPhone or iPad. This enhanced build removes all advertisements, giving you an uninterrupted viewing experience from start to finish.\n\nEnjoy browsing and watching films and series without pop-ups, banners, or video ads interrupting your entertainment. The ad-free modification keeps the interface clean and responsive so you can get straight to what you want to watch.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1264/icon/APP-1264-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.1.0",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 1.1.0 delivers an ad-free experience for watching movies and series without interruptions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08714.ipa",
-      "size": 15948653,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 1.1.0 delivers an ad-free experience for watching movies and series without interruptions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08714.ipa",
-          "size": 15948653,
           "minOSVersion": "10.0"
         }
       ]
