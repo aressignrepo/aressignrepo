@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "QIMA Value - Trading Signals",
+      "bundleIdentifier": "com.qima.finance",
+      "developerName": "QIMA Techhub Limited",
+      "subtitle": "Premium trading signals for stocks, gold & indices",
+      "localizedDescription": "QIMA Value is a comprehensive investment tool covering US stocks, gold, and global indices. This enhanced build activates premium features, giving you full access to real-time tracking, buy and sell signals, and instant alerts so you can seize market opportunities as they happen.\n\nWith premium unlocked, you can follow professional advisor strategies and portfolio combinations, receive daily market insights, and use advisory services that explain not just what to buy, but why. The purchase page is bypassed, so all premium capabilities are available immediately without any in-app payments.\n\nStay ahead of the market with real-time monitoring of key indices like S&P 500 and Nasdaq, along with professional readings that help you make more systematic and professional trading decisions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09529.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09530.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09534.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09533.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09531.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09532.jpg"
+      ],
+      "category": "Finance",
+      "version": "1.7.63",
+      "versionDate": "2026-12-15T02:34:18.742+00:00",
+      "versionDescription": "Premium features activated in version 1.7.63. Purchase page bypassed for immediate access to all trading signals and insights.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09535.ipa",
+      "size": 59314773,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.7.63",
+          "date": "2026-12-15T02:34:18.742+00:00",
+          "localizedDescription": "Premium features activated in version 1.7.63. Purchase page bypassed for immediate access to all trading signals and insights.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09535.ipa",
+          "size": 59314773,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Serializd Premium",
       "bundleIdentifier": "org.name.serializdmobile",
       "developerName": "Serializd",
@@ -30904,38 +30936,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03203.ipa",
           "size": 79804287,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "CleanUp Now - Free Up Storage",
-      "bundleIdentifier": "com.prettyboa.phonecleaner",
-      "developerName": "Pretty Boa Media Ltd",
-      "subtitle": "Unlock all premium cleanup features for free",
-      "localizedDescription": "CleanUp Now is an essential tool for maximizing your iPhone's storage. It effortlessly identifies duplicate photos and videos, flags blurry images, and assists in selecting the best for a high-quality, organized gallery. This enhanced build unlocks all premium features, giving you full access to every cleanup tool without restrictions.\n\nWith all premium features unlocked, you can detect and remove duplicate photos and videos, flag blurry photos for review, manage unnecessary screenshots, merge duplicate contacts, and locate incomplete contacts for edits or deletions. The app provides a user-friendly interface for quick and effective cleanup, including swipe to clean and a private album to hide photos and videos.\n\nEnjoy a clutter-free device with advanced storage management, all at no cost. This version ensures you get the complete CleanUp Now experience with every feature available from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03178.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03171.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03176.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03170.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03167.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03172.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.0",
-      "versionDate": "2026-12-14T08:02:16.88+00:00",
-      "versionDescription": "Unlocked all premium features for free. Enjoy full access to duplicate photo cleaning, contact management, and private album tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03187.ipa",
-      "size": 68761724,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.0",
-          "date": "2026-12-14T08:02:16.88+00:00",
-          "localizedDescription": "Unlocked all premium features for free. Enjoy full access to duplicate photo cleaning, contact management, and private album tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03187.ipa",
-          "size": 68761724,
-          "minOSVersion": "15.0"
         }
       ]
     }
