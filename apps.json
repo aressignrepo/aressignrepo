@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AI Photo Enhancer and Upscaler",
+      "bundleIdentifier": "com.ai.photo.enhancer.enhance.blurry.image.quality",
+      "developerName": "Asad Ahsan",
+      "subtitle": "Unlocked AI photo enhancer with one-tap upscaling",
+      "localizedDescription": "AI Photo Enhancer and Upscaler uses artificial intelligence to turn blurry, old, or low-quality photos into sharp, high-definition images. This enhanced build unlocks all premium features, giving you full access to the app's professional-grade enhancement tools without restrictions.\n\nWith the unlocked features, you can restore and colorize old family photos, upscale images to higher resolution, and fix poorly lit or dull pictures in a single tap. The app's intelligent algorithms automatically detect and correct blur, noise, and compression artifacts, bringing cherished memories back to life with vibrant, timeless quality.\n\nDesigned for ease of use, the app offers a clean, user-friendly interface that makes advanced photo restoration accessible to everyone. Whether you're enhancing portraits, landscapes, or vintage photographs, the unlocked tools deliver fast, accurate, and stunning results.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15070.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15074.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15075.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15071.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15072.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15073.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.3.1",
+      "versionDate": "2026-12-15T18:54:18.375+00:00",
+      "versionDescription": "Version 1.3.1 includes unlocked premium features, improved enhancement performance, and bug fixes for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15076.ipa",
+      "size": 28947177,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-15T18:54:18.375+00:00",
+          "localizedDescription": "Version 1.3.1 includes unlocked premium features, improved enhancement performance, and bug fixes for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15076.ipa",
+          "size": 28947177,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Reel Max: Video Templates",
       "bundleIdentifier": "net.fleet-tech.ReelMaker",
       "developerName": "Imobi Joint Stock Company",
@@ -30676,32 +30708,6 @@
           "localizedDescription": "Initial release of Knightin'+ version 1.0.0 for iPhone 16 and newer, requiring iOS 26.0 or later. This is a direct port of the Nintendo Switch game with no additional modifications.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09187.ipa",
           "size": 52640702,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Ages of Mages: the Last Keeper",
-      "bundleIdentifier": "org.nxnative.0100e4700e040000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch action RPG ported for iPhone 16 and newer",
-      "localizedDescription": "Ages of Mages: The Last Keeper is a fast-paced action role-playing game where you control a powerful mage defending the realm from waves of enemies. This build is a Nintendo Switch port that runs on iPhone 16 and newer devices and requires iOS 26 or later.\n\nBattle through challenging stages, upgrade your spells and abilities, and face off against formidable bosses. The game features intuitive touch controls and a vibrant fantasy world designed for mobile play.\n\nThis version is specifically packaged for modern iPhones and delivers the full Switch experience without any additional modifications.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09183.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T00:19:17.113+00:00",
-      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09184.ipa",
-      "size": 1869556159,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T00:19:17.113+00:00",
-          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09184.ipa",
-          "size": 1869556159,
           "minOSVersion": "26.0"
         }
       ]
