@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Remove BG - Background Remover",
+      "bundleIdentifier": "dzinemedia-BGRemover-ios",
+      "developerName": "Dzine Media",
+      "subtitle": "Instant background removal with all premium features unlocked",
+      "localizedDescription": "Remove BG - Background Remover lets you erase backgrounds from photos instantly and replace them with clean, transparent, or custom backdrops. This enhanced build comes with all premium features unlocked, so you can use the full background removal toolkit without restrictions.\n\nIf the unlocked features do not appear right away, simply close the app from the background and reopen it to activate them. The app is designed for quick, precise cutouts and works well for product photos, profile pictures, and creative edits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15024.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.2.1",
+      "versionDate": "2026-12-15T18:41:33.538+00:00",
+      "versionDescription": "Version 1.2.1 includes the unlocked premium feature set. If features do not activate immediately, close the app from the background and reopen it.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15025.ipa",
+      "size": 48177733,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-15T18:41:33.538+00:00",
+          "localizedDescription": "Version 1.2.1 includes the unlocked premium feature set. If features do not activate immediately, close the app from the background and reopen it.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15025.ipa",
+          "size": 48177733,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Blur Photo",
       "bundleIdentifier": "com.blurphoto.editor",
       "developerName": "Artur Darbinyan",
@@ -30654,38 +30680,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09161.ipa",
           "size": 292246197,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "STNDRD Workout & Fitness Plans",
-      "bundleIdentifier": "uni.cbum",
-      "developerName": "Set The Standard LLC",
-      "subtitle": "Premium unlocked strength training by Chris Bumstead",
-      "localizedDescription": "STNDRD is a strength training app coached by 6x Mr. Olympia Chris Bumstead, offering real programs, real coaches, and real progress. This enhanced build unlocks all premium features so you can access every workout plan, coaching insight, and tracking tool without a subscription.\n\nWith premium unlocked, you get full access to bodybuilding programs built around classic physique principles, hypertrophy, and progressive overload. Train with structured plans designed by champions, track your lifts, and follow nutrition guidance to get bigger, leaner, and stronger.\n\nSet your standard with a complete training experience. No ads, no paywalls, just the tools you need to show up with a real plan and real coaching.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09152.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09151.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09150.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09155.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09154.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09153.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.1.66",
-      "versionDate": "2026-12-14T23:55:30.602+00:00",
-      "versionDescription": "Premium features unlocked for full access to all programs and coaching tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09156.ipa",
-      "size": 95789072,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "4.1.66",
-          "date": "2026-12-14T23:55:30.602+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all programs and coaching tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09156.ipa",
-          "size": 95789072,
-          "minOSVersion": "10.0"
         }
       ]
     }
