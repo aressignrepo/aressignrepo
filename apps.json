@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MADFUT 27",
+      "bundleIdentifier": "com.trivela.madfut",
+      "developerName": "Trivela Games",
+      "subtitle": "MADFUT 27 with unlimited coins, LTM points & trading unlocked",
+      "localizedDescription": "MADFUT 27 is the ultimate football card collecting and squad building game. Build drafts, complete SBCs, compete in Fatal modes, and collect unique cards. This enhanced build unlocks unlimited coins, unlimited LTM points, and trading, giving you full freedom to build your dream squad without restrictions.\n\nWith unlimited coins, you can earn or spend freely on packs and upgrades. Unlimited LTM points let you spend without limits on limited-time modes and rewards. Trading is fully unlocked, allowing you to exchange cards with other players to complete your collection faster. Enjoy the game without the usual grind and focus on building the best team possible.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14896.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14901.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14900.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14898.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14899.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14897.jpg"
+      ],
+      "category": "Games",
+      "version": "27.0.6",
+      "versionDate": "2026-12-15T18:15:15.93+00:00",
+      "versionDescription": "Unlimited coins, unlimited LTM points, and trading unlocked for MADFUT 27.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14902.ipa",
+      "size": 177868579,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "27.0.6",
+          "date": "2026-12-15T18:15:15.93+00:00",
+          "localizedDescription": "Unlimited coins, unlimited LTM points, and trading unlocked for MADFUT 27.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14902.ipa",
+          "size": 177868579,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Dead Impact",
       "bundleIdentifier": "games.synthez.zombie.survival.multiplayer",
       "developerName": "SYNTHEZ GAMES LIMITED",
@@ -30607,32 +30639,6 @@
           "localizedDescription": "Initial release of Last Mage Survivors for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09077.ipa",
           "size": 29802319,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Betomis",
-      "bundleIdentifier": "org.nxnative.0100fd201ae92000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
-      "localizedDescription": "Betomis is a Nintendo Switch game brought to iPhone, delivering the full experience on mobile. This build is specifically ported for iPhone 16 and newer devices and requires iOS 26 or later to run.\n\nEnjoy the complete game on your iPhone with no additional modifications or injected tweaks. The IPA is a direct port of the original Switch title, optimized for the latest iPhone hardware and iOS version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09074.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T23:08:52.412+00:00",
-      "versionDescription": "Initial release of Betomis for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09075.ipa",
-      "size": 66486057,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-14T23:08:52.412+00:00",
-          "localizedDescription": "Initial release of Betomis for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09075.ipa",
-          "size": 66486057,
           "minOSVersion": "26.0"
         }
       ]
