@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Summarify AI For YouTube",
+      "bundleIdentifier": "nz.digitaltools.Tube-GPT",
+      "developerName": "Digital Tools Ltd",
+      "subtitle": "AI YouTube summaries with premium features unlocked",
+      "localizedDescription": "Summarify uses advanced AI to generate concise, accurate summaries of YouTube videos, helping you save time and grasp key insights instantly. This enhanced build unlocks all premium features, giving you full access to AI-powered summaries, question asking, video searching, chapter summaries, and export options without any restrictions.\n\nWith premium activated, you can enjoy over 15 summary styles, from simple overviews to detailed data extraction, and export your summaries to PDF or Markdown. Chat with videos to ask specific questions, search for key moments, and tap to play or view transcripts. The app supports iPhone Duo and runs on iOS 16.6 and above.\n\nThis tweaked version removes limitations and provides a seamless, ad-free experience, letting you focus on learning and productivity with the power of AI.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11719.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11723.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11724.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11722.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11721.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11720.jpg"
+      ],
+      "category": "Productivity",
+      "version": "3.14.159265",
+      "versionDate": "2026-12-15T05:24:17.727+00:00",
+      "versionDescription": "Premium features activated. Summarize YouTube clips using AI. Compatible with iOS 16.6 and above.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11725.ipa",
+      "size": 28964800,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "3.14.159265",
+          "date": "2026-12-15T05:24:17.727+00:00",
+          "localizedDescription": "Premium features activated. Summarize YouTube clips using AI. Compatible with iOS 16.6 and above.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11725.ipa",
+          "size": 28964800,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Meta Meme: Video/Image Maker",
       "bundleIdentifier": "com.partrivedi.MetaMeme",
       "developerName": "Meta App Labs LLC",
@@ -30776,38 +30808,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05642.ipa",
           "size": 182477479,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "DaVinci - Image Generator AI",
-      "bundleIdentifier": "com.hubx.imagination",
-      "developerName": "HUBX",
-      "subtitle": "AI art, photos & videos with unlocked premium features",
-      "localizedDescription": "DaVinci is an AI creative studio that turns your text prompts and images into artwork, photos, videos, avatars, logos, tattoo designs, and more. This enhanced build unlocks the premium feature set so you can explore every AI tool without paywalls or coin restrictions.\n\nAll generation modes are available from the start, including AI art, AI photos, AI video creation, avatar generation, logo and signature design, and tattoo concepts. The coin system is bypassed, so you can keep creating freely. If you ever run out of coins, simply go to Profile, open Settings, and tap Delete Account to reset your balance and continue generating.\n\nEverything runs on the same clean, easy-to-use interface as the original app, with your creations saved and ready to export. Whether you are designing artwork for your home, prototyping a brand logo, or experimenting with AI video, this build gives you unrestricted access to the full DaVinci toolkit.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05465.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05455.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05461.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05454.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05462.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05458.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "5.0.14",
-      "versionDate": "2026-12-14T08:36:32.233+00:00",
-      "versionDescription": "Version 5.0.14 with unlocked premium features and bypassed coin limits. Includes performance and stability improvements from the base app.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05499.ipa",
-      "size": 111881830,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "5.0.14",
-          "date": "2026-12-14T08:36:32.233+00:00",
-          "localizedDescription": "Version 5.0.14 with unlocked premium features and bypassed coin limits. Includes performance and stability improvements from the base app.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05499.ipa",
-          "size": 111881830,
-          "minOSVersion": "16.0"
         }
       ]
     }
