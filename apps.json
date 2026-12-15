@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "GIF Maker – GIFs for Texting",
+      "bundleIdentifier": "net.dreamdownloader.gifmaker",
+      "developerName": "Dream Downloader Infotech Ltd.",
+      "subtitle": "Create animated GIFs with unlocked premium features",
+      "localizedDescription": "GIF Maker is the best app to create high-quality GIFs on your iPhone from photos, videos, or instant captures. Transform your moments into smooth, expressive animations or import trending content directly from GIPHY. Enhance your GIFs with text, playful stickers, precise speed controls, and more, then share your creations across your favorite platforms.\n\nThis enhanced build unlocks all premium features, giving you full access to every tool without restrictions. Enjoy unlimited GIF creation, advanced editing options, and exclusive stickers and effects. Create GIFs from photos and videos, capture and save videos as GIFs, rotate, flip, or trim with the built-in editor, add captions and animated stickers, draw over your GIFs, use GIPHY stickers, transform favorite moments into GIFs, remove backgrounds with AI Cutout, adjust brightness, contrast, exposure, saturation, and play with GIF speed. All features are fully unlocked for a seamless creative experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13675.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13677.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13679.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13676.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13678.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13680.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.4.4",
+      "versionDate": "2026-12-15T13:31:17.547+00:00",
+      "versionDescription": "Version 1.4.4 includes all premium features unlocked, along with bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13681.ipa",
+      "size": 156044757,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.4.4",
+          "date": "2026-12-15T13:31:17.547+00:00",
+          "localizedDescription": "Version 1.4.4 includes all premium features unlocked, along with bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13681.ipa",
+          "size": 156044757,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Lightleap by Lightricks",
       "bundleIdentifier": "com.lightricks.Enlight-Photos",
       "developerName": "Lightricks Ltd.",
@@ -30657,38 +30689,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07728.ipa",
           "size": 118866107,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Basketball Agent Manager Star",
-      "bundleIdentifier": "chimpanzee.2025.BasketballAgent",
-      "developerName": "Chimpanzee, LLC",
-      "subtitle": "Unlimited coins to sign stars and grow your agency",
-      "localizedDescription": "Basketball Agent Manager Star is a basketball agent simulator where you sign players, negotiate contracts, find endorsements, and build your own sports agency. This enhanced build includes unlimited coins, so you can spend freely on signing players and upgrading your agency without worrying about in-game currency.\n\nPlay through Classic career mode or jump into AGENCY mode, where you spin to pick a team and season, then sign clients from real rosters across eras. With unlimited coins, you can pursue top talent, negotiate better deals, and expand your agency faster than ever. Every run is different, and now you have the resources to make the most of it.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07695.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07697.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07696.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07699.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07694.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07698.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.54",
-      "versionDate": "2026-12-14T09:27:57.129+00:00",
-      "versionDescription": "Version 1.0.54 includes unlimited coins, allowing you to spend freely on player contracts and agency upgrades.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07700.ipa",
-      "size": 62628792,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "1.0.54",
-          "date": "2026-12-14T09:27:57.129+00:00",
-          "localizedDescription": "Version 1.0.54 includes unlimited coins, allowing you to spend freely on player contracts and agency upgrades.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07700.ipa",
-          "size": 62628792,
-          "minOSVersion": "15.6"
         }
       ]
     }
