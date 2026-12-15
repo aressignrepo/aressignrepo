@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Text on Pictures",
+      "bundleIdentifier": "com.apphouse.textonpictures2",
+      "developerName": "Boomhand, LLC",
+      "subtitle": "Add Arabic text to photos with unlocked premium features",
+      "localizedDescription": "Text on Pictures is a simple and easy-to-use app for adding your message to any photo. Save and share your creations via WhatsApp or update your status with expressive phrases and quotes. This enhanced build unlocks all premium features, giving you full access to every font, style, and tool without restrictions.\n\nWith this tweaked version, all in-app purchases are unlocked, so you can enjoy the complete collection of over 20 Arabic fonts, custom colors, and ready-made styles. The magic wand lets you apply 12 complete looks (font, color, and effect) to your text with a single tap. All fonts are free to use, and new fonts are added regularly. Share your edited images directly to Facebook, Twitter, Instagram, and other social networks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12807.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12809.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12808.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12811.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12810.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.3.11",
+      "versionDate": "2026-12-15T09:51:03.86+00:00",
+      "versionDescription": "Unlocked all premium features. Includes ready-made styles, improved message of the day, and general stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12812.ipa",
+      "size": 37803979,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.3.11",
+          "date": "2026-12-15T09:51:03.86+00:00",
+          "localizedDescription": "Unlocked all premium features. Includes ready-made styles, improved message of the day, and general stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12812.ipa",
+          "size": 37803979,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "BoomReplay Loop Video Maker",
       "bundleIdentifier": "com.jarustudios.BoomerangMaker",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30757,38 +30788,6 @@
           "localizedDescription": "Version 3.18.7 includes the free store modification, allowing in-app purchases to be claimed at no cost. Gameplay polish and stability improvements are also included.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06830.ipa",
           "size": 116709156,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Tiny Hunter: Hunt & Explore",
-      "bundleIdentifier": "com.qiiwi.tinyhunter",
-      "developerName": "Qiiwi Games AB",
-      "subtitle": "Hunt smarter with aim assist, XP boost & stamina",
-      "localizedDescription": "Tiny Hunter: Hunt & Explore is a cozy low-poly outdoor adventure where you stalk wildlife, cast your line in quiet waters, and build your own hunting camp. This enhanced build adds a set of gameplay tweaks that make every expedition smoother and more rewarding.\n\nInside this version you get hunting assistance to line up your shots, improved hunt probability so animals are easier to encounter, and restored stamina so you can keep exploring without long waits. Experience points are also activated and boosted, letting you level up faster as you track deer, boar, foxes, moose, and bears across Pinewood Reserve.\n\nAll the original charm is intact: read the wind, follow tracks through meadows and forests, and bring every catch home to camp. The tweaks simply remove the grind and let you focus on the hunt.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06711.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06712.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06716.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06714.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06715.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06713.jpg"
-      ],
-      "category": "Games",
-      "version": "1.2.6",
-      "versionDate": "2026-12-14T09:09:08.627+00:00",
-      "versionDescription": "Version 1.2.6 includes hunting assistance, improved hunt probability, restored stamina, and activated XP with increased XP gain.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06718.ipa",
-      "size": 311876690,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.2.6",
-          "date": "2026-12-14T09:09:08.627+00:00",
-          "localizedDescription": "Version 1.2.6 includes hunting assistance, improved hunt probability, restored stamina, and activated XP with increased XP gain.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06718.ipa",
-          "size": 311876690,
           "minOSVersion": "15.0"
         }
       ]
