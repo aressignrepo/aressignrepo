@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Photo Collage Maker InCollage",
+      "bundleIdentifier": "PhotoEditor.PhotoCollage.inCollage",
+      "developerName": "InCollage",
+      "subtitle": "Premium unlocked photo editor & collage maker",
+      "localizedDescription": "InCollage is a powerful photo editing and collage creation app that lets you combine multiple photos into stunning layouts, design posters, and enhance your images with professional tools. This enhanced build unlocks all premium features, giving you full access to advanced editing options, exclusive filters, and premium collage templates without any restrictions.\n\nWith premium activated, you can enjoy ad-free editing, unlimited access to all collage grids and frames, advanced photo effects, text overlays, stickers, and background removal tools. Create beautiful posters, social media graphics, and artistic photo compositions with ease.\n\nAll premium content is unlocked, so you can use every feature without watermarks or limitations. Perfect for social media creators, photographers, and anyone who loves creative photo projects.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10498.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.2.81",
+      "versionDate": "2026-12-15T10:27:09.107+00:00",
+      "versionDescription": "Version 2.2.81 includes all premium features unlocked for unrestricted collage creation.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12950.ipa",
+      "size": 100277981,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.2.81",
+          "date": "2026-12-15T10:27:09.107+00:00",
+          "localizedDescription": "Version 2.2.81 includes all premium features unlocked for unrestricted collage creation.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12950.ipa",
+          "size": 100277981,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "ReLens DSLR Beauty Focus Cam",
       "bundleIdentifier": "com.risingcabbage.pro.camera",
       "developerName": "Rising Cabbage",
@@ -11951,32 +11977,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10522.ipa",
           "size": 39021833,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Photo Collage Maker InCollage",
-      "bundleIdentifier": "PhotoEditor.PhotoCollage.inCollage",
-      "developerName": "InCollage",
-      "subtitle": "Premium unlocked photo editor & collage maker",
-      "localizedDescription": "InCollage is a powerful photo editing and collage creation app that lets you combine multiple photos into stunning layouts, design posters, and enhance your images with professional tools. This enhanced build unlocks all premium features, giving you full access to advanced editing options, exclusive filters, and premium collage templates without any restrictions.\n\nWith premium activated, you can enjoy ad-free editing, unlimited access to all collage grids and frames, advanced photo effects, text overlays, stickers, and background removal tools. Create beautiful posters, social media graphics, and artistic photo compositions with ease.\n\nAll premium content is unlocked, so you can use every feature without watermarks or limitations. Perfect for social media creators, photographers, and anyone who loves creative photo projects.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10498.jpg",
-      "screenshotURLs": [],
-      "category": "Photo & Video",
-      "version": "2.2.80",
-      "versionDate": "2026-12-15T04:12:36.049+00:00",
-      "versionDescription": "Premium features activated for version 2.2.80. Enjoy full access to all editing tools, collage templates, and poster creation features without ads or watermarks.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10499.ipa",
-      "size": 93279002,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.2.80",
-          "date": "2026-12-15T04:12:36.049+00:00",
-          "localizedDescription": "Premium features activated for version 2.2.80. Enjoy full access to all editing tools, collage templates, and poster creation features without ads or watermarks.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10499.ipa",
-          "size": 93279002,
-          "minOSVersion": "10.0"
         }
       ]
     },
