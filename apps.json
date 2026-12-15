@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "1Blocker Ad Blocker",
+      "bundleIdentifier": "com.khanov.BlockerX",
+      "developerName": "1Blocker LLC",
+      "subtitle": "Premium ad blocker with all features unlocked",
+      "localizedDescription": "1Blocker lets you block obtrusive ads, sneaky trackers, and annoying elements on sites. With 1Blocker, you’re safe online and nothing will distract you from enjoying sites. This enhanced build unlocks all premium features, giving you full access to the complete ad-blocking experience without any limitations.\n\nAll premium capabilities are activated, including the powerful ad blocker that removes intrusive ads and trackers across Safari. Enjoy a cleaner, faster browsing experience with no interruptions. The app is fully native, lightweight, and designed to extend Safari naturally without draining your battery.\n\nSimply flip a couple of switches to start blocking ads and trackers. The app automatically receives cloud updates to built-in filters, so you can set it and forget it. With premium unlocked, you get the best possible protection and performance.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11178.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11180.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11181.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11183.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11182.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11179.jpg"
+      ],
+      "category": "Utilities",
+      "version": "6.6.5",
+      "versionDate": "2026-12-15T04:49:59.851+00:00",
+      "versionDescription": "Premium features activated. Ad blocker and tracker blocking fully unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11187.ipa",
+      "size": 63025612,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "6.6.5",
+          "date": "2026-12-15T04:49:59.851+00:00",
+          "localizedDescription": "Premium features activated. Ad blocker and tracker blocking fully unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11187.ipa",
+          "size": 63025612,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Diamond Finder for Minecraft +",
       "bundleIdentifier": "com.mcdiamondfinder.app",
       "developerName": "Digital App Group GmbH",
@@ -30750,38 +30782,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05081.ipa",
           "size": 87995375,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "X NeoFreeBird",
-      "bundleIdentifier": "com.atebits.Tweetie2",
-      "developerName": "X Corp.",
-      "subtitle": "Enhanced X with BHTwitter tweaks, downloads & no ads",
-      "localizedDescription": "X (formerly Twitter) is the social media app where you follow breaking news, live events, and trending conversations as they happen. This enhanced NeoFreeBird build is a modified version of the BHTwitter tweak, adding a wide set of power-user features and customizations on top of the official X experience.\n\nInside this build you get a tweaked X client with BHTwitter enhancements: an ad-free timeline, built-in media downloading for photos and videos, the ability to copy tweet text, and options to hide unwanted interface elements such as spaces, trends, and promoted content. It also includes a built-in FLEX debugging and inspection tool for advanced users who want to explore the app's internals.\n\nThe tweak adds flexible customization controls so you can tailor the app to your liking, including options for saving media, customizing the tab bar, and unlocking experimental features. Everything runs on top of the standard X app, so your account, timeline, and direct messages work as usual while the extra tools are layered in.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04988.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04990.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04993.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04992.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04991.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04989.jpg"
-      ],
-      "category": "Social",
-      "version": "12.49",
-      "versionDate": "2026-12-14T08:29:17.91+00:00",
-      "versionDescription": "Updated to X version 12.49 with the latest BHTwitter tweak enhancements, including ad blocking, media downloads, and interface customization options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04995.ipa",
-      "size": 289913462,
-      "minOSVersion": "15.4",
-      "versions": [
-        {
-          "version": "12.49",
-          "date": "2026-12-14T08:29:17.91+00:00",
-          "localizedDescription": "Updated to X version 12.49 with the latest BHTwitter tweak enhancements, including ad blocking, media downloads, and interface customization options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04995.ipa",
-          "size": 289913462,
-          "minOSVersion": "15.4"
         }
       ]
     }
