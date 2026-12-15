@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sunrise Sunset Time SolarWatch",
+      "bundleIdentifier": "com.fifteenjugglers.solarwatch",
+      "developerName": "Fifteen Jugglers Software UG",
+      "subtitle": "Premium unlocked solar tracker with AR, maps & eclipse alerts",
+      "localizedDescription": "SolarWatch is the ultimate companion for outdoor enthusiasts and photographers, providing accurate sunrise, sunset, twilight, and solar eclipse information. This enhanced build unlocks all premium features, giving you full access to interactive maps, augmented reality, and customizable alerts to help you choose the best time and location for viewing and photography.\n\nWith premium activated, you can plan your day with confidence using accurate sun-tracking for your location, AR mode and map overlays for perfect photo planning, and convenient widgets for your Home Screen, Lock Screen, and Apple Watch. The new Map tab shows day, night, and twilight across the globe, while zooming in reveals sunlight and shadows in 3D.\n\nNever miss a perfect moment again with customizable solar alarms and detailed eclipse information, all without any limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11175.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11177.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11176.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11185.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11186.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11184.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2026.27.6",
+      "versionDate": "2026-12-15T04:49:30.78+00:00",
+      "versionDescription": "Premium features activated. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11188.ipa",
+      "size": 66018611,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2026.27.6",
+          "date": "2026-12-15T04:49:30.78+00:00",
+          "localizedDescription": "Premium features activated. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11188.ipa",
+          "size": 66018611,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "MusicSmart - Liner Notes",
       "bundleIdentifier": "br.com.marcosatanaka.musicwhiz",
       "developerName": "Loop Apps LTDA",
@@ -30749,38 +30781,6 @@
           "localizedDescription": "Initial release of YouTube 21.46.3 with YTKillerPlus integrated and unlocked. No license needed.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05022.ipa",
           "size": 147090707,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "YouTube Music Ultimate",
-      "bundleIdentifier": "com.google.ios.youtubemusic",
-      "developerName": "Google",
-      "subtitle": "Ad-free YouTube Music with background play, PiP & more",
-      "localizedDescription": "YouTube Music Ultimate is an enhanced version of the official YouTube Music app, built with the YTMusicUltimate tweak. It brings a host of premium features and customizations that elevate your music streaming experience, including ad-free listening, background playback, and full Arabic language support.\n\nThis modded build unlocks the ability to play music in the background while using other apps, blocks all audio and video ads, and adds a suite of extra features accessible from the in-app settings. You can enable Picture-in-Picture mode, view return YouTube Music dislikes, boost volume, and enjoy a cleaner, more personalized interface. All features can be toggled on or off from the tweak's settings menu.\n\nWith YouTube Music Ultimate, you get the best of YouTube Music without interruptions, plus powerful enhancements that give you more control over your listening experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05020.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05018.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05016.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05010.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05011.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05012.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "9.47.2",
-      "versionDate": "2026-12-14T08:28:38.2+00:00",
-      "versionDescription": "Updated to version 9.47.2 with YTMusicUltimate tweak. Includes ad-blocking, background play, PiP, dislike returns, volume boost, and Arabic language support. Enable features from the tweak settings.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05023.ipa",
-      "size": 110132743,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "9.47.2",
-          "date": "2026-12-14T08:28:38.2+00:00",
-          "localizedDescription": "Updated to version 9.47.2 with YTMusicUltimate tweak. Includes ad-blocking, background play, PiP, dislike returns, volume boost, and Arabic language support. Enable features from the tweak settings.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05023.ipa",
-          "size": 110132743,
           "minOSVersion": "17.0"
         }
       ]
