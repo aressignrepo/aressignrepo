@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Voice Over Video: Dub Videos",
+      "bundleIdentifier": "com.jarustudios.VideoNarration",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Dub videos with unlimited voice tracks, unlocked pro features",
+      "localizedDescription": "Voice Over Video lets you add narration and voice-overs to any video with a simple, intuitive interface. This enhanced build unlocks all premium features, so you can record unlimited audio tracks, mix them with your existing footage, and export without restrictions.\n\nPosition your video at the exact moment you want to narrate, tap REC, and record your voice while watching the footage play. Each narration track has its own volume control that can be adjusted and previewed in real time for a perfect mix. Export your finished videos in MP4 with HEVC encoding for high quality and smaller file sizes, or in raw MP4 to preserve the original video quality, even in 4K. All pro features are unlocked in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13193.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13195.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13192.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13194.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1.323",
+      "versionDate": "2026-12-15T11:26:36.442+00:00",
+      "versionDescription": "Unlocked all premium features in version 1.1.323. Includes interface improvements and enhanced asset quality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13196.ipa",
+      "size": 10635873,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.1.323",
+          "date": "2026-12-15T11:26:36.442+00:00",
+          "localizedDescription": "Unlocked all premium features in version 1.1.323. Includes interface improvements and enhanced asset quality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13196.ipa",
+          "size": 10635873,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Watermark Maker: Add Copyright",
       "bundleIdentifier": "com.jarustudios.WatermarkCreator",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30726,38 +30756,6 @@
           "localizedDescription": "Version 1.4.0 includes unlimited money, god mode, and max damage modifications for effortless hunting and tavern management.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07241.ipa",
           "size": 122168536,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Castle Crush: Clash Cards Game",
-      "bundleIdentifier": "com.fungames.epiccardgamebeta",
-      "developerName": "Wildlife Studios",
-      "subtitle": "Unlimited Mana mod for epic card battles",
-      "localizedDescription": "Castle Crush is a real-time strategy card game where you duel players worldwide, collect and upgrade powerful troops and spells, and destroy enemy castles to climb the global rankings. This enhanced build includes a tweak that gives you unlimited mana, allowing you to deploy cards without resource constraints.\n\nWith unlimited mana, you can freely summon your strongest warriors and cast spells continuously, giving you a significant advantage in every match. Build your ultimate deck, experiment with different strategies, and overwhelm opponents with relentless attacks. Collect chests, unlock legendary cards, and progress faster than ever.\n\nEnjoy the core gameplay with this modded version that removes mana limitations, making every battle more intense and rewarding.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07142.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07138.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07146.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07148.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07147.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07140.jpg"
-      ],
-      "category": "Games",
-      "version": "6.8.3",
-      "versionDate": "2026-12-14T09:16:56.352+00:00",
-      "versionDescription": "Version 6.8.3 includes unlimited mana modification and general bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07161.ipa",
-      "size": 239358970,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "6.8.3",
-          "date": "2026-12-14T09:16:56.352+00:00",
-          "localizedDescription": "Version 6.8.3 includes unlimited mana modification and general bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07161.ipa",
-          "size": 239358970,
           "minOSVersion": "15.0"
         }
       ]
