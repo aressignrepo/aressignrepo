@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dehancer Film Emulation",
+      "bundleIdentifier": "com.dehancer.film.ios-app",
+      "developerName": "Dehancer L.L.C-FZ",
+      "subtitle": "Pro film emulation with all features unlocked",
+      "localizedDescription": "Dehancer Film Emulation brings authentic analog film looks to your photos and videos, built on years of color science. This enhanced build unlocks all premium features, giving you full access to the complete color grading suite and film simulation tools without restrictions.\n\nExplore a wide collection of film presets modeled after iconic stocks like Kodak, Fuji, and Cinestill. Fine-tune every look with realistic grain, bloom, and halation controls in the Lab. Advanced color grading tools let you adjust every aspect of your image, while Projects and batch editing help you manage and apply grades across multiple photos and videos efficiently. RAW support and built-in video editing tools—trim, cut, and arrange clips—make this a complete mobile film emulation studio.\n\nAll pro features are unlocked in this version, so you can enjoy the full range of presets, effects, and editing capabilities without any limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12494.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12496.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12498.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12499.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12495.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12497.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "7.3",
+      "versionDate": "2026-12-15T08:34:59.695+00:00",
+      "versionDescription": "Version 7.3 includes iPhone Duo support, new app settings for switching to Films on project open and applying the last film for new media, fixes for Gate Weave, Film Breath, and Overscan export, plus other optimizations. All premium features are unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12500.ipa",
+      "size": 201610314,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "7.3",
+          "date": "2026-12-15T08:34:59.695+00:00",
+          "localizedDescription": "Version 7.3 includes iPhone Duo support, new app settings for switching to Films on project open and applying the last film for new media, fixes for Gate Weave, Film Breath, and Overscan export, plus other optimizations. All premium features are unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12500.ipa",
+          "size": 201610314,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "GIF Maker ◐",
       "bundleIdentifier": "com.smoothmobile.gifcreator",
       "developerName": "Float Tech, LLC",
@@ -30783,38 +30815,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06361.ipa",
           "size": 277406431,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Cozy Brew Café: Coffee Shop",
-      "bundleIdentifier": "com.akkram.littlebean",
-      "developerName": "Kredo Technologies OPC",
-      "subtitle": "Run your café with free in-app purchases and bonus coins",
-      "localizedDescription": "Cozy Brew Café: Coffee Shop lets you run the coziest coffee shop on the block. Take orders, pull espresso shots, steam silky milk, and build every drink by hand at real machines. This enhanced build includes free in-app purchases and a bonus in-game currency boost, so you can grow and decorate your café without spending extra.\n\nMake every drink by hand from a menu of 20 beverages including espresso, americano, latte, cappuccino, flat white, mocha, caramel macchiato, iced lattes, and matcha. Catch each shot at the perfect moment and steam the milk just right for bigger tips. Bake cookies, croissants, muffins, and cinnamon rolls for the pastry case, and keep every recipe you learn in your Recipe book. Grow your café from a tiny corner spot to a window nook, sidewalk patio, upstairs loft, and rooftop garden by adding new machines, drinks, and supplies.\n\nDecorate your café your way with a new counter, sign, windows, and walls you arrange yourself. Unlock the Brick Basement room from Day 15, and explore three new sets including Cherry Blossom, Retro Diner, and Vintage in the Shop. With over 200 new pieces for coins, from paintings to big trees, plus walls, archways, layout saving, an easier Catalog, and big sofas and booths, this version gives you more freedom to build the café of your dreams.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06387.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06386.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06390.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06388.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06389.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06392.jpg"
-      ],
-      "category": "Games",
-      "version": "1.2.0",
-      "versionDate": "2026-12-14T09:02:27.392+00:00",
-      "versionDescription": "This version includes free in-app purchases and a bonus in-game currency boost. It also adds new café restyling options, the Brick Basement room, three new décor sets, and over 200 new pieces for coins.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06395.ipa",
-      "size": 190187521,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.2.0",
-          "date": "2026-12-14T09:02:27.392+00:00",
-          "localizedDescription": "This version includes free in-app purchases and a bonus in-game currency boost. It also adds new café restyling options, the Brick Basement room, three new décor sets, and over 200 new pieces for coins.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06395.ipa",
-          "size": 190187521,
-          "minOSVersion": "17.0"
         }
       ]
     }
