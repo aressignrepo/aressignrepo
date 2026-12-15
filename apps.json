@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Adobe Premiere Rush",
+      "bundleIdentifier": "com.adobe.rush",
+      "developerName": "Adobe",
+      "subtitle": "Video editing with unlocked premium features",
+      "localizedDescription": "Adobe Premiere Rush is a fast, all-in-one video editing app for creating and sharing professional-looking videos on the go. This enhanced build unlocks the premium features, giving you access to the full editing toolkit without a subscription.\n\nPremium features are unlocked by default. If they do not activate automatically, simply sign in with any account, tap the purchase option, and then cancel the prompt to enable the unlocked tools. You can edit with advanced controls, apply premium effects and templates, and export high-quality videos without restrictions.\n\nEnjoy a streamlined editing workflow with multi-track timelines, color presets, motion graphics, and direct sharing to social platforms, all with the premium tier unlocked.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13835.png",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.10",
+      "versionDate": "2026-12-15T14:49:25.283+00:00",
+      "versionDescription": "Version 2.10 with premium features unlocked. If features do not activate automatically, sign in with any account, tap purchase, and cancel the prompt.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13836.ipa",
+      "size": 172904940,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.10",
+          "date": "2026-12-15T14:49:25.283+00:00",
+          "localizedDescription": "Version 2.10 with premium features unlocked. If features do not activate automatically, sign in with any account, tap purchase, and cancel the prompt.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13836.ipa",
+          "size": 172904940,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Auto Captions: Video Threads",
       "bundleIdentifier": "com.highteqsolutions.captionapp",
       "developerName": "Highteq Solutions",
@@ -30433,38 +30459,6 @@
           "localizedDescription": "Initial release of the enhanced build with a built-in debug menu featuring over 20 cheats.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08014.ipa",
           "size": 263666392,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "RELLION: NPC Survival",
-      "bundleIdentifier": "com.daerigame.rellion",
-      "developerName": "DAERI SOFT",
-      "subtitle": "Damage, defense & currency multipliers in this modded RPG",
-      "localizedDescription": "RELLION: NPC Survival is a strategic RPG set in a forgotten realm ruled by NPCs, where you step in as the True Player and shape your own destiny. This enhanced build includes a built-in mod menu that lets you multiply your damage, defense, and currency, giving you a powerful edge in every battle and progression system.\n\nWith the damage multiplier active, your heroes hit significantly harder, making even the toughest tactical encounters more manageable. The defense multiplier keeps your team resilient against enemy assaults, while the currency multiplier accelerates your resource accumulation for faster upgrades and unlocks. These tweaks are designed to let you experience the game's deep team-building and formation mechanics without the usual grind.\n\nBeyond the mods, the core game offers legendary login rewards, an alchemy gem system with offline auto-growth, and tactical battles where traits and formations can flip the outcome. Dive into a world of high-quality illustrations and skill animations as you lead your heroes through 900 loops of strategic combat.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07896.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07900.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07898.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07895.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07897.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07901.jpg"
-      ],
-      "category": "Games",
-      "version": "1.64.6",
-      "versionDate": "2026-12-14T09:34:28.615+00:00",
-      "versionDescription": "This version includes the mod menu with damage, defense, and currency multipliers. It also brings the latest game content, including a new hero, new DLC, expanded content, a new event, and various bug fixes and quality-of-life improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07902.ipa",
-      "size": 693252873,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.64.6",
-          "date": "2026-12-14T09:34:28.615+00:00",
-          "localizedDescription": "This version includes the mod menu with damage, defense, and currency multipliers. It also brings the latest game content, including a new hero, new DLC, expanded content, a new event, and various bug fixes and quality-of-life improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07902.ipa",
-          "size": 693252873,
           "minOSVersion": "15.0"
         }
       ]
