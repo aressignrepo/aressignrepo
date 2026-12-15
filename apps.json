@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Kynseed",
+      "bundleIdentifier": "org.nxnative.0100783020a1a000",
+      "developerName": "Nintendo",
+      "subtitle": "Nintendo Switch RPG ported for iPhone 16 and newer",
+      "localizedDescription": "Kynseed is a charming life simulation RPG where you build a legacy across generations. This build is a Nintendo Switch game ported to iOS, allowing you to play the full experience on your iPhone.\n\nThis version is specifically designed to run on iPhone 16 and newer models and requires iOS 26 or later. It includes the complete game with no additional tweaks or modifications, offering the authentic Kynseed adventure on your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09200.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T00:39:19.235+00:00",
+      "versionDescription": "Initial release of Kynseed for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09201.ipa",
+      "size": 626558840,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T00:39:19.235+00:00",
+          "localizedDescription": "Initial release of Kynseed for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09201.ipa",
+          "size": 626558840,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Zero the Kamikaze Squirrel",
       "bundleIdentifier": "org.nxnative.010076201fbb8000",
       "developerName": "Nintendo Switch Port",
@@ -31126,38 +31152,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02819.ipa",
           "size": 33555935,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Learn English Easily - iStoria",
-      "bundleIdentifier": "sa.com.istoria",
-      "developerName": "Learn English Easily - iStoria",
-      "subtitle": "Unlocked premium features for ad-free English learning",
-      "localizedDescription": "Learn English Easily - iStoria is an immersive language learning app that helps you improve your English through captivating storytelling, vocabulary building, and progress tracking. This enhanced build unlocks all premium features, so you can sign in with any account and enjoy the full learning experience without restrictions.\n\nWith the premium features unlocked, you get access to all educational levels, continuous progress tracking, practice tests for word reinforcement, intelligent alerts for habit formation, instant word translation, and simultaneous sentence translation for beginners. Dive into immersive English stories for reading and listening, and acquire over 400 words monthly while honing your vocabulary and grammar.\n\nWhether you're learning for academics, travel, university, profession, or personal growth, this tweaked version ensures you can relish learning English effortlessly, with no ads or paywalls holding you back.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02720.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02722.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02723.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02725.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02721.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02724.jpg"
-      ],
-      "category": "Education",
-      "version": "5.7.0",
-      "versionDate": "2026-12-14T07:58:51.743+00:00",
-      "versionDescription": "Premium features unlocked. Sign in with any account to access all content ad-free.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02726.ipa",
-      "size": 80660842,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.7.0",
-          "date": "2026-12-14T07:58:51.743+00:00",
-          "localizedDescription": "Premium features unlocked. Sign in with any account to access all content ad-free.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02726.ipa",
-          "size": 80660842,
-          "minOSVersion": "15.0"
         }
       ]
     }
