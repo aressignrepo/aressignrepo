@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Collage Maker - Combine Photo",
+      "bundleIdentifier": "com.livintis.collagemakerplus",
+      "developerName": "Livintis W.L.L.",
+      "subtitle": "Unlocked premium collage templates and photo editing tools",
+      "localizedDescription": "Collage Maker - Combine Photo is an all-in-one photo editor and collage creator that lets you turn your favorite memories into stunning visual stories. This enhanced build unlocks all premium features, giving you full access to every template, layout, and design tool without restrictions.\n\nWith the premium features unlocked, you can place your photos into beautiful pre-designed templates, combine multiple images into creative collages, and customize every detail with filters, stickers, text, borders, and effects. Whether you are creating social media content, growing a business, or simply having fun, this version removes all paywalls so you can explore the entire collection of layouts and styles freely.\n\nEnjoy a seamless editing experience with no locked content, no watermarks, and no limits on your creativity. Design professional-looking collages in seconds with an intuitive interface that requires no design skills or complex software.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14406.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14409.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14407.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14408.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14411.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14410.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.3",
+      "versionDate": "2026-12-15T17:13:19.077+00:00",
+      "versionDescription": "This version includes all premium features unlocked, giving you full access to every collage template, layout, and editing tool.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14412.ipa",
+      "size": 45136530,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "8.3",
+          "date": "2026-12-15T17:13:19.077+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, giving you full access to every collage template, layout, and editing tool.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14412.ipa",
+          "size": 45136530,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Travel Town - Merge Adventure",
       "bundleIdentifier": "io.randomco.travel",
       "developerName": "Moon Active",
@@ -30413,32 +30445,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08747.ipa",
           "size": 238871168,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Nado Play",
-      "bundleIdentifier": "devplayer.Nado-Play",
-      "developerName": "Nado Play",
-      "subtitle": "Ad-free World Cup streaming with simple access code",
-      "localizedDescription": "Nado Play is a streaming app for watching World Cup matches and other live sports. This enhanced build removes all advertisements for uninterrupted viewing and includes a simple access code to unlock the full experience.\n\nEnter the code 1919 to activate the app and start streaming matches without pop-ups or video ads. The interface is clean and straightforward, letting you jump straight into live events with minimal setup. Whether you are following the World Cup or other sports content, Nado Play delivers a smooth, ad-free viewing experience on iOS 17.6 and later.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08748.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.2",
-      "versionDate": "2026-12-14T20:52:21.591+00:00",
-      "versionDescription": "Initial release of Nado Play 1.2 featuring ad-free World Cup streaming and simple code-based activation.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08749.ipa",
-      "size": 15936234,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "1.2",
-          "date": "2026-12-14T20:52:21.591+00:00",
-          "localizedDescription": "Initial release of Nado Play 1.2 featuring ad-free World Cup streaming and simple code-based activation.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08749.ipa",
-          "size": 15936234,
-          "minOSVersion": "17.6"
         }
       ]
     }
