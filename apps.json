@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Passport Photo - ID Photo App",
+      "bundleIdentifier": "io.yarsa.app.ID-Passport-Photo-Maker",
+      "developerName": "Yarsa Labs",
+      "subtitle": "Create ID & passport photos with background removal and print layouts",
+      "localizedDescription": "Passport Photo - ID Photo App is a powerful tool for creating official passport, ID, visa, and license photos right from your phone. This enhanced build includes all premium features unlocked, allowing you to remove backgrounds, arrange photos into print-ready sheets, and export without restrictions.\n\nWith the full feature set unlocked, you can easily remove backgrounds from your photos, resize them to meet the exact requirements of any country, and combine multiple photos onto a single sheet of 3x4, 4x4, 4x6, 5x7, or A4 paper for printing. The app supports official photo sizes for the USA, Spain, Germany, France, India, Italy, Korea, Brazil, and many more. Whether you're taking a photo at home or preparing a baby's passport photo, this app gives you professional results with no watermarks or limitations.\n\nAll premium options are available from the start, so you can access every size, background removal tool, and layout without any in-app purchases. Simply take or import a photo, let the app handle the background and sizing, and export a print-ready sheet to take to your local print shop.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14212.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14213.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14211.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14215.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14216.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14214.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.9.0",
+      "versionDate": "2026-12-15T16:30:36.653+00:00",
+      "versionDescription": "Version 1.9.0 includes all premium features unlocked, with background removal and print layout tools fully accessible.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14217.ipa",
+      "size": 55445862,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.9.0",
+          "date": "2026-12-15T16:30:36.653+00:00",
+          "localizedDescription": "Version 1.9.0 includes all premium features unlocked, with background removal and print layout tools fully accessible.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14217.ipa",
+          "size": 55445862,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Designer Templates - Invitations & Video",
       "bundleIdentifier": "com.musamem.templates",
       "developerName": "Husain Khalaf",
@@ -30375,38 +30407,6 @@
           "localizedDescription": "Version 3.0.0 includes all premium features unlocked for unrestricted access to Turkish and Korean series. A VPN may be required for optimal playback.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08538.ipa",
           "size": 20244373,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Bleach: Brave Souls Anime Game",
-      "bundleIdentifier": "com.klab.bleach",
-      "developerName": "KLab Inc.",
-      "subtitle": "Enhanced Bleach action RPG with damage, defense & God Mode",
-      "localizedDescription": "Bleach: Brave Souls brings the BLEACH universe to life with 3D action RPG battles, iconic characters, and special moves. This enhanced build adds powerful gameplay tweaks that give you a major advantage in every fight.\n\nWith the included mod menu, you can boost your damage multiplier to deal massive damage, increase your defense multiplier to withstand enemy attacks, and activate God Mode to become invulnerable in battle. These tweaks let you clear difficult stages, events, and raids with ease.\n\nEnjoy the full BLEACH experience with all your favorite characters, now with enhanced combat capabilities that make the game more fun and accessible.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08535.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08533.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08534.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08530.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08531.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08532.jpg"
-      ],
-      "category": "Games",
-      "version": "18.3.0",
-      "versionDate": "2026-12-14T19:38:02.423+00:00",
-      "versionDescription": "This enhanced build includes damage multiplier, defence multiplier, and God Mode tweaks for Bleach: Brave Souls.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08536.ipa",
-      "size": 160496298,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "18.3.0",
-          "date": "2026-12-14T19:38:02.423+00:00",
-          "localizedDescription": "This enhanced build includes damage multiplier, defence multiplier, and God Mode tweaks for Bleach: Brave Souls.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08536.ipa",
-          "size": 160496298,
           "minOSVersion": "10.0"
         }
       ]
