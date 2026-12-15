@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Athkari Premium",
+      "bundleIdentifier": "com.mbh.athkari",
+      "developerName": "MBH LTD",
+      "subtitle": "Ad-free Athkar, Quran & Dua with premium unlocked",
+      "localizedDescription": "Athkari helps you remember Allah throughout the day with morning and evening athkar, sleep duas, a digital tasbih counter, Quran reading, and a Qibla compass that works offline. This enhanced build unlocks all premium features so you can focus fully on your worship without interruptions.\n\nPremium features are activated in this version, giving you complete access to reading athkar and the Holy Quran along with many additional benefits. Enjoy an ad-free experience and all the tools you need for dhikr, dua, and spiritual growth in one place.\n\nSet personalized reminders for your daily athkar, use voice counting or tap the tasbih counter, save your own duas, and find the Qibla direction with ease. Everything is unlocked for a seamless and enriching experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11506.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11508.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11507.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11511.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11510.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11509.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "3.8.38",
+      "versionDate": "2026-12-15T05:11:23.34+00:00",
+      "versionDescription": "Premium features are now activated, providing full access to athkar, Quran reading, and all additional benefits without ads.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11512.ipa",
+      "size": 31160705,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.8.38",
+          "date": "2026-12-15T05:11:23.34+00:00",
+          "localizedDescription": "Premium features are now activated, providing full access to athkar, Quran reading, and all additional benefits without ads.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11512.ipa",
+          "size": 31160705,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "YouCam Perfect AI Photo Editor",
       "bundleIdentifier": "com.cyberlink.youperfect",
       "developerName": "PERFECT MOBILE CORP.",
@@ -30764,36 +30796,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05351.ipa",
           "size": 41429749,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "TicDown: Tic Video Saver",
-      "bundleIdentifier": "com.mercan.tik-bookmarker-app",
-      "developerName": "Meryem Ercan",
-      "subtitle": "Save TikTok videos with all premium features unlocked",
-      "localizedDescription": "TicDown is a powerful tool for saving and organizing your favorite TikTok videos and content. This enhanced version comes with all premium features unlocked, giving you full access to the app's capabilities without any restrictions.\n\nWith TicDown, you can easily download videos from TikTok and build unlimited collections to keep your content organized. Save images, videos, and websites, and access them anytime you want. The unlocked premium features ensure you can enjoy the app to its fullest, with no limitations on collections or saves.\n\nExperience the convenience of having all your saved content in one place, with a clean and intuitive interface. Whether you're collecting ideas, inspiration, or just want to keep your favorite videos handy, TicDown makes it simple and efficient.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05358.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05359.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05360.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05361.jpg"
-      ],
-      "category": "Social",
-      "version": "1.2.7",
-      "versionDate": "2026-12-14T08:33:08.674+00:00",
-      "versionDescription": "Version 1.2.7 includes all premium features unlocked and general bug fixes for improved performance.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05363.ipa",
-      "size": 70920238,
-      "minOSVersion": "13.1",
-      "versions": [
-        {
-          "version": "1.2.7",
-          "date": "2026-12-14T08:33:08.674+00:00",
-          "localizedDescription": "Version 1.2.7 includes all premium features unlocked and general bug fixes for improved performance.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05363.ipa",
-          "size": 70920238,
-          "minOSVersion": "13.1"
         }
       ]
     }
