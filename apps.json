@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Croc's World 5",
+      "bundleIdentifier": "org.nxnative.0100248029fa8000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch platformer ported to iPhone 16 and newer",
+      "localizedDescription": "Croc's World 5 is a classic side-scrolling platformer where you guide Croc through colorful worlds filled with enemies, obstacles, and collectibles. This build brings the Nintendo Switch version to iPhone 16 and newer devices, requiring iOS 26 or later.\n\nRun, jump, and stomp your way through challenging stages, defeat enemies, and collect gems as you progress. The game features responsive touch controls and a vibrant retro-inspired art style that captures the spirit of classic platformers.\n\nThis release is specifically optimized for iPhone 16 and above, delivering smooth performance and full compatibility with the latest iOS 26 firmware.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09234.webp",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T01:09:23.156+00:00",
+      "versionDescription": "Initial release of Croc's World 5 for iPhone 16 and newer devices, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09235.ipa",
+      "size": 368187334,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T01:09:23.156+00:00",
+          "localizedDescription": "Initial release of Croc's World 5 for iPhone 16 and newer devices, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09235.ipa",
+          "size": 368187334,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Werewolf Hunter: Survive The Howl",
       "bundleIdentifier": "org.nxnative.010079c02352a000",
       "developerName": "NXNative",
@@ -31048,38 +31074,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02781.ipa",
           "size": 105395441,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Remote Mouse",
-      "bundleIdentifier": "com.remotemouse.remotemouse4free",
-      "developerName": "Yao Ruan",
-      "subtitle": "Control your PC or Mac with premium features unlocked",
-      "localizedDescription": "Remote Mouse turns your mobile device into a powerful remote control for your PC or Mac, letting you use your phone or tablet as a wireless mouse, keyboard, and touchpad with multi-touch gestures and media controls. This enhanced build unlocks all premium features, so you can enjoy the full experience without limitations.\n\nSimply tap Restore Purchases to activate the unlocked features. You get full access to advanced controls, including gyro mouse, left-handed mode, voice input, system shortcuts, and more. Whether you're controlling a presentation, browsing from the couch, or managing media playback, everything is ready to use.\n\nWith over 20 million users and recognition from CNET, Mashable, and Product Hunt, Remote Mouse offers an elegant way to control your computer remotely. This version removes restrictions, giving you the complete toolset for seamless remote control.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02874.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02871.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02873.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02870.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02869.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02872.jpg"
-      ],
-      "category": "Utilities",
-      "version": "5.335",
-      "versionDate": "2026-12-14T07:59:33.027+00:00",
-      "versionDescription": "Premium features unlocked. Tap Restore Purchases to activate all capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02875.ipa",
-      "size": 35366951,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.335",
-          "date": "2026-12-14T07:59:33.027+00:00",
-          "localizedDescription": "Premium features unlocked. Tap Restore Purchases to activate all capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02875.ipa",
-          "size": 35366951,
-          "minOSVersion": "15.0"
         }
       ]
     }
