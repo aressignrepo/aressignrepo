@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Blur Photo Background",
+      "bundleIdentifier": "kr.co.noonus.BlurBackground",
+      "developerName": "SUNWOONG JANG",
+      "subtitle": "Blur photos with unlocked premium effects and tools",
+      "localizedDescription": "Blur Photo Background is the easiest way to add professional blur effects to your photos. This enhanced build unlocks all premium features, giving you full access to every blur tool, effect, and editing option without restrictions.\n\nUse the Blur and UnBlur brush to precisely blur or reveal any part of your image with simple touch controls. Apply unique blur effects like Gaussian Blur, Zoom Blur, and Motion Blur to create DSLR-style depth. Hide faces, objects, or sensitive information with Mosaic effects including Pixel, Crystalize, Dots, and Glass. Zoom and rotate your photo for detailed editing, then export in full resolution. All premium features are unlocked in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14011.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14012.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14010.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14014.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14013.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.0.1",
+      "versionDate": "2026-12-15T15:37:55.855+00:00",
+      "versionDescription": "Version 3.0.1 includes all premium features unlocked, providing full access to every blur tool, effect, and editing option.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14015.ipa",
+      "size": 46036777,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "3.0.1",
+          "date": "2026-12-15T15:37:55.855+00:00",
+          "localizedDescription": "Version 3.0.1 includes all premium features unlocked, providing full access to every blur tool, effect, and editing option.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14015.ipa",
+          "size": 46036777,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "Facetune: Photo & Video Editor",
       "bundleIdentifier": "com.lightricks.Facetune2",
       "developerName": "Lightricks Ltd.",
@@ -30396,38 +30427,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08310.ipa",
           "size": 87663554,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "WallPics - Live Wallpapers 4K",
-      "bundleIdentifier": "com.kyragames.AestheticSadWallppapers",
-      "developerName": "IgKnight Technologies Ltd",
-      "subtitle": "Premium unlocked: 4K & 8K live wallpapers, downloads",
-      "localizedDescription": "WallPics transforms your iPhone into a personal masterpiece with a vast library of stunning live wallpapers, DIY wallpaper maker, charging animations, photo widgets, and true 4K quality backgrounds. This enhanced build unlocks all premium features, giving you full access to high-resolution wallpaper downloads and the ability to save dynamic live wallpapers in stunning 8K quality.\n\nWith premium activated, you can download wallpapers in high resolution and enjoy exclusive live wallpapers at up to 8K clarity. Browse categories from abstract art and nature scenes to futuristic cityscapes, all rendered in ultra-high definition for crisp, vibrant visuals. Customize your lockscreen and home screen with fluid animations and perfect compatibility with iOS Live Photo lockscreen features.\n\nThis version includes all premium perks without restrictions, so you can explore the entire collection and download your favorites in the highest available quality.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08297.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08298.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08299.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08300.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08302.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08301.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.2.9",
-      "versionDate": "2026-12-14T17:17:13.196+00:00",
-      "versionDescription": "Version 4.2.9 includes premium feature activation, enabling high-resolution wallpaper downloads and 8K live wallpaper downloads.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08303.ipa",
-      "size": 112566115,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.2.9",
-          "date": "2026-12-14T17:17:13.196+00:00",
-          "localizedDescription": "Version 4.2.9 includes premium feature activation, enabling high-resolution wallpaper downloads and 8K live wallpaper downloads.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08303.ipa",
-          "size": 112566115,
-          "minOSVersion": "15.0"
         }
       ]
     }
