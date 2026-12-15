@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "CarTV - M3U IPTV Player & Cast",
+      "bundleIdentifier": "com.lyntra.player",
+      "developerName": "Lyntra",
+      "subtitle": "Premium M3U IPTV player with casting, subtitles & HEVC",
+      "localizedDescription": "CarTV is a comprehensive IPTV player for M3U/M3U8 playlists and HLS/HTTP streams. This enhanced build activates premium features, giving you full access to advanced playback capabilities without restrictions.\n\nEnjoy support for HEVC and MKV formats, DTS audio, embedded and external subtitles, and hardware acceleration for smooth streaming. The app also includes casting functionality, allowing you to send content to compatible devices.\n\nWith all premium features unlocked, you can manage your playlists and enjoy high-quality video playback with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10903.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.1.2",
+      "versionDate": "2026-12-15T04:36:34.215+00:00",
+      "versionDescription": "Premium features activated in version 1.1.2. Full support for M3U/M3U8 playlists, HLS/HTTP streams, HEVC, MKV, DTS, subtitles, and hardware acceleration.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10904.ipa",
+      "size": 26104841,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2026-12-15T04:36:34.215+00:00",
+          "localizedDescription": "Premium features activated in version 1.1.2. Full support for M3U/M3U8 playlists, HLS/HTTP streams, HEVC, MKV, DTS, subtitles, and hardware acceleration.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10904.ipa",
+          "size": 26104841,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Persona Beauty Camera",
       "bundleIdentifier": "com.tickettothemoon.video.persona",
       "developerName": "Ticket To The Moon, Inc.",
@@ -30782,38 +30808,6 @@
           "localizedDescription": "Enhanced version with all puzzles and features unlocked, including ad-free experience and full archive access.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04676.ipa",
           "size": 120337402,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Fitness Coach: Workout Trainer",
-      "bundleIdentifier": "com.leapfitness.Coach",
-      "developerName": "Leap Health",
-      "subtitle": "Personalized home workouts with all premium features unlocked",
-      "localizedDescription": "Fitness Coach: Workout Trainer is your private fitness coach at home, designing professional training plans to help you lose weight, tone muscles, or stay fit without a gym. This enhanced build comes with all premium features unlocked, giving you full access to the app's complete training experience from the start.\n\nWith the premium features unlocked, you can enjoy personalized workout plans, AI-powered adjustments based on your feedback, and a wide range of exercises for every goal. Whether you're a beginner or advanced, the app adapts to your needs, offering equipment-optional routines you can do anytime, anywhere. All the core coaching tools and content are available without restrictions, so you can focus on your fitness journey.\n\nExperience the full potential of your personal digital coach with no limitations. This version removes paywalls, allowing you to explore all workouts, plans, and features freely. Stay motivated and achieve your fitness goals with a coach that's always by your side.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04646.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04640.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04643.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04642.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04641.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04644.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "1.0.8",
-      "versionDate": "2026-12-14T08:15:47.112+00:00",
-      "versionDescription": "Version 1.0.8 includes all premium features unlocked, giving you full access to personalized workout plans and coaching tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04647.ipa",
-      "size": 95069432,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.8",
-          "date": "2026-12-14T08:15:47.112+00:00",
-          "localizedDescription": "Version 1.0.8 includes all premium features unlocked, giving you full access to personalized workout plans and coaching tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04647.ipa",
-          "size": 95069432,
           "minOSVersion": "10.0"
         }
       ]
