@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Parallax: 3D Photo Editor",
+      "bundleIdentifier": "com.zorin.parallax",
+      "developerName": "Zed Italia S.r.l.",
+      "subtitle": "Unlocked 3D photo editor with all premium features",
+      "localizedDescription": "Parallax transforms your ordinary photos into stunning 3D images with depth and motion. This enhanced build unlocks all premium features, giving you full access to every tool and effect without restrictions.\n\nWith Parallax, you can turn any photo from your library into a 3D masterpiece with a single tap. Adjust the direction of the 3D effect horizontally, vertically, or diagonally, blur the background for a realistic depth-of-field look, and fine-tune the motion amplitude to make your photos come alive. The built-in 3D camera offers multiple capture modes, and all premium editing options are fully unlocked in this version.\n\nWhether you're creating content for social media or simply exploring creative photo editing, Parallax provides an intuitive and powerful way to add depth and dynamism to your images. All features are available with no paywalls or limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14616.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14620.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14617.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14618.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14619.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14621.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "7.1.0",
+      "versionDate": "2026-12-15T17:46:49.139+00:00",
+      "versionDescription": "Version 7.1.0 includes all premium features unlocked, allowing full access to 3D photo creation tools and effects.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14622.ipa",
+      "size": 164385126,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "7.1.0",
+          "date": "2026-12-15T17:46:49.139+00:00",
+          "localizedDescription": "Version 7.1.0 includes all premium features unlocked, allowing full access to 3D photo creation tools and effects.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14622.ipa",
+          "size": 164385126,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Revoice: AI Voice Changer",
       "bundleIdentifier": "com.pocketninja.revoice",
       "developerName": "POKET APPS, OOO",
@@ -30466,38 +30498,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08910.ipa",
           "size": 48586186,
           "minOSVersion": "12.0"
-        }
-      ]
-    },
-    {
-      "name": "Gardenscapes - KamoHacks",
-      "bundleIdentifier": "com.playrix.gardenscapes-m3-ios",
-      "developerName": "Playrix",
-      "subtitle": "Match-3 garden puzzles with infinite moves, boosters & lives",
-      "localizedDescription": "Gardenscapes is a beloved match-3 puzzle game where you restore a beautiful garden by completing levels and following an engaging story with Austin the butler. This enhanced build adds powerful gameplay tweaks that let you enjoy the game without limits.\n\nWith the included mod features, you get infinite moves so you never run out of turns, infinite boosters to activate power-ups freely, and infinite lives to retry levels as many times as you want. These tweaks remove the usual restrictions, making it easier to progress through the game's thousands of levels and events.\n\nExplore new garden areas, participate in exciting events, and decorate your garden while enjoying unlimited resources. This version is perfect for players who want a relaxed, uninterrupted experience without waiting or spending on extra lives and boosters.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08904.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08907.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08906.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08905.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08902.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08903.jpg"
-      ],
-      "category": "Games",
-      "version": "10.1.0",
-      "versionDate": "2026-12-14T21:32:18.394+00:00",
-      "versionDescription": "This build includes infinite moves, boosters, and lives for unlimited gameplay.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08908.ipa",
-      "size": 203571091,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "10.1.0",
-          "date": "2026-12-14T21:32:18.394+00:00",
-          "localizedDescription": "This build includes infinite moves, boosters, and lives for unlimited gameplay.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08908.ipa",
-          "size": 203571091,
-          "minOSVersion": "10.0"
         }
       ]
     }
