@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Serializd Premium",
+      "bundleIdentifier": "org.name.serializdmobile",
+      "developerName": "Serializd",
+      "subtitle": "Track TV shows with premium features unlocked",
+      "localizedDescription": "Serializd is the ultimate TV tracking app that lets you log every series you've watched, are watching, or want to watch. This enhanced build unlocks premium features, giving you full access to personalized notifications for the latest series and new movies, so you never miss an episode or release date.\n\nWith premium activated, you can rate individual episodes, seasons, or entire series, write reviews, and join discussions with a vibrant community of TV fans. Discover your next binge with trending, highly rated, and anticipated shows, and follow friends to see what everyone is watching.\n\nStay on top of upcoming episodes and release dates with personalized alerts, and enjoy an ad-free experience with all premium capabilities unlocked.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09522.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09525.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09526.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09524.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09527.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09523.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.1009",
+      "versionDate": "2026-12-15T02:34:09.432+00:00",
+      "versionDescription": "Premium features activated. Get alerts for the latest series and new movies.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09528.ipa",
+      "size": 80623605,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "1.1009",
+          "date": "2026-12-15T02:34:09.432+00:00",
+          "localizedDescription": "Premium features activated. Get alerts for the latest series and new movies.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09528.ipa",
+          "size": 80623605,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Athkari Athkar & Dua",
       "bundleIdentifier": "com.mbh.athkari",
       "developerName": "MBH LTD",
@@ -30903,38 +30935,6 @@
           "localizedDescription": "Unlocked all premium features for free. Enjoy full access to duplicate photo cleaning, contact management, and private album tools.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03187.ipa",
           "size": 68761724,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "OBD2 Scanner ELM327: GaragePro",
-      "bundleIdentifier": "com.zymbia.GaragePro",
-      "developerName": "Zymbia Interactive Technologies Private Limited",
-      "subtitle": "Unlocked OBD2 scanner with all premium features enabled",
-      "localizedDescription": "GaragePro is the perfect OBD scanning app for automotive enthusiasts, repair shops, and DIYers. This enhanced build unlocks all premium features, giving you full access to comprehensive OBD coverage across 100+ vehicle makes without any subscription restrictions.\n\nRead and clear fault codes from all ECUs including engine, airbag, ABS, BCM, and more. Perform special functions such as injector coding, DPF regeneration, throttle reset, ABS brake bleeding, and steering angle reset. Monitor over 200 live data points in real time with intuitive graphs.\n\nIf the subscription does not activate immediately, simply close the app from the background and reopen it twice to enable the unlocked features.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03194.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03185.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03181.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03188.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03199.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03200.jpg"
-      ],
-      "category": "Utilities",
-      "version": "102",
-      "versionDate": "2026-12-14T08:02:16.338+00:00",
-      "versionDescription": "Unlocked all premium features. If subscription does not activate, close the app from background and reopen twice.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03205.ipa",
-      "size": 22885786,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "102",
-          "date": "2026-12-14T08:02:16.338+00:00",
-          "localizedDescription": "Unlocked all premium features. If subscription does not activate, close the app from background and reopen twice.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03205.ipa",
-          "size": 22885786,
           "minOSVersion": "15.0"
         }
       ]
