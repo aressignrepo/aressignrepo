@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Loop: Create Animated Images",
+      "bundleIdentifier": "com.hetalthummar.LoopMaker",
+      "developerName": "Hetal Thummar",
+      "subtitle": "Create GIFs from photos and videos with all features unlocked",
+      "localizedDescription": "Loop: Create Animated Images is a simple and powerful GIF maker that turns your photos, screenshots, and videos into animated images you can share anywhere. This enhanced build unlocks the app's premium features so you can use the full GIF creation toolkit without restrictions.\n\nConvert videos from your library into GIFs, record video directly to GIF, or combine multiple images into a single animation. Adjust playback speed, trim clips, apply filter effects, and add music to make your creations stand out. When you open the app, the premium purchase prompt appears and can be dismissed to continue using all unlocked features.\n\nShare your finished GIFs and videos directly to Facebook, Instagram, Twitter, WhatsApp, email, and other platforms. Whether you are making looping memories from your camera roll or turning a screen recording into a shareable animation, Loop keeps the process quick and straightforward.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14429.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14432.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14433.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14431.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14430.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1",
+      "versionDate": "2026-12-15T17:16:09.213+00:00",
+      "versionDescription": "Version 1.1 includes minor bug fixes and performance improvements, with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14434.ipa",
+      "size": 2344076,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-15T17:16:09.213+00:00",
+          "localizedDescription": "Version 1.1 includes minor bug fixes and performance improvements, with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14434.ipa",
+          "size": 2344076,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Dead Mile - KamoHacks",
       "bundleIdentifier": "com.virtualverse.deadmile",
       "developerName": "Virtual Verse Studio LLC",
@@ -30419,32 +30450,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08766.ipa",
           "size": 28759027,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Vaco TV",
-      "bundleIdentifier": "com.vacotv.app",
-      "developerName": "Vaco TV",
-      "subtitle": "Ad-free sports channels with encrypted streams unlocked",
-      "localizedDescription": "Vaco TV is a streaming app for watching live sports channels on your iPhone or iPad. This enhanced build removes all advertisements and unlocks access to encrypted sports channels that are normally restricted.\n\nTo access the unlocked encrypted sports channels, simply enter the code 22455 when prompted. The app runs without any ad interruptions, giving you a clean and uninterrupted viewing experience for live sports and events.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08759.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.6",
-      "versionDate": "2026-12-14T20:56:20.859+00:00",
-      "versionDescription": "Version 1.6 includes ad removal and unlocks encrypted sports channels. Enter code 22455 to activate access.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08760.ipa",
-      "size": 21349106,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.6",
-          "date": "2026-12-14T20:56:20.859+00:00",
-          "localizedDescription": "Version 1.6 includes ad removal and unlocks encrypted sports channels. Enter code 22455 to activate access.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08760.ipa",
-          "size": 21349106,
-          "minOSVersion": "15.0"
         }
       ]
     }
