@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "One Piece: Pirate Warriors 3 Deluxe Edition",
+      "bundleIdentifier": "org.nxnative.0100774009cf6000",
+      "developerName": "Bandai Namco Entertainment",
+      "subtitle": "Musou action with the Straw Hat crew, enhanced for iPhone",
+      "localizedDescription": "One Piece: Pirate Warriors 3 Deluxe Edition brings the hit musou action game to iPhone, letting you battle through iconic story arcs with Luffy and the Straw Hat Pirates. This enhanced build includes a custom injected tweak for smoother performance and compatibility on newer devices.\n\nPlay through the Dressrosa and other legendary arcs, unlock dozens of playable characters, and unleash over-the-top combo attacks against hordes of enemies. The Deluxe Edition includes additional missions, costumes, and content, all optimized for iPhone 17 and newer running iOS 26 or later.\n\nThis version is specifically adapted for modern iPhones, delivering responsive controls and stable gameplay for fans of the One Piece universe.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09276.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T02:02:53.428+00:00",
+      "versionDescription": "Initial release of the Deluxe Edition adapted for iPhone 17 and newer, requiring iOS 26 or later. Includes a custom tweak for improved compatibility and performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09277.ipa",
+      "size": 33122360,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T02:02:53.428+00:00",
+          "localizedDescription": "Initial release of the Deluxe Edition adapted for iPhone 17 and newer, requiring iOS 26 or later. Includes a custom tweak for improved compatibility and performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09277.ipa",
+          "size": 33122360,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "The Legend of Zelda: Ocarina of Time",
       "bundleIdentifier": "org.nxnative.0400486024DEC000",
       "developerName": "Nintendo",
@@ -30923,38 +30949,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02928.ipa",
           "size": 72199923,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Baby Games: Counting & Memory",
-      "bundleIdentifier": "com.foxieplay.baby.games.counting.memory",
-      "developerName": "Craox Technologies LLP.",
-      "subtitle": "Unlocked preschool learning adventure for toddlers",
-      "localizedDescription": "Welcome to Baby Games: Counting & Memory, an exciting preschool learning adventure designed especially for toddlers and young children. This enhanced build unlocks all premium features, giving your child full access to every educational activity without restrictions.\n\nExplore colorful counting games that practice numbers and basic math concepts, interactive flash cards introducing animals, fruits, vegetables, vehicles, and everyday objects, memory match challenges that improve concentration and observation, and simple word puzzles that build early literacy skills. All content is fully unlocked for endless learning fun.\n\nWith engaging animations, rewarding challenges, and a safe, ad-free environment, this app makes learning numbers, memory, and object recognition enjoyable every day.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02892.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02891.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02893.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02895.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02890.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02894.jpg"
-      ],
-      "category": "Education",
-      "version": "1.4",
-      "versionDate": "2026-12-14T08:00:27.924+00:00",
-      "versionDescription": "Unlocked all premium features for full access to counting, memory, flash cards, and word puzzle activities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02896.ipa",
-      "size": 77959078,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.4",
-          "date": "2026-12-14T08:00:27.924+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to counting, memory, flash cards, and word puzzle activities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02896.ipa",
-          "size": 77959078,
-          "minOSVersion": "15.0"
         }
       ]
     }
