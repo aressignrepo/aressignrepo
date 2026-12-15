@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Hadean Tactics",
+      "bundleIdentifier": "org.nxnative.0100ca1015dec000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch roguelike deckbuilder for iPhone 16 and iOS 26+",
+      "localizedDescription": "Hadean Tactics is a roguelike deckbuilding strategy game where you command a party of heroes through the underworld, combining tactical grid-based combat with card-based abilities. This build is a Nintendo Switch game port packaged for iPhone 16 and newer devices, requiring iOS 26 or later.\n\nBuild your deck, position your units, and adapt your strategy each run as you battle through procedurally generated encounters. The game includes the full tactical deckbuilding experience with hero progression, card synergies, and challenging boss fights.\n\nThis version is specifically optimized for iPhone 16 and above and requires iOS 26.0 or higher to run.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09266.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "2.1.24",
+      "versionDate": "2026-12-15T01:54:45.779+00:00",
+      "versionDescription": "Version 2.1.24 of Hadean Tactics for iPhone 16 and above, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09267.ipa",
+      "size": 1613098704,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2.1.24",
+          "date": "2026-12-15T01:54:45.779+00:00",
+          "localizedDescription": "Version 2.1.24 of Hadean Tactics for iPhone 16 and above, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09267.ipa",
+          "size": 1613098704,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Kebab Bar Tycoon",
       "bundleIdentifier": "org.nxnative.010026101dab4000",
       "developerName": "NXNative",
@@ -30951,38 +30977,6 @@
           "localizedDescription": "Unlocked all premium features for a complete shopping list experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02929.ipa",
           "size": 21703829,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Pillow: Sleep Tracker",
-      "bundleIdentifier": "com.neybox.Pillow",
-      "developerName": "Neybox Digital Ltd.",
-      "subtitle": "Unlocked premium sleep tracking, smart alarm & audio analysis",
-      "localizedDescription": "Pillow is a smart sleep tracker that analyzes your sleep cycles using your Apple Watch, iPhone, or iPad. This enhanced build unlocks premium features so you can access the full sleep analysis suite without restrictions.\n\nEnjoy unlocked premium capabilities including advanced sleep stage analysis, smart alarm that wakes you at the lightest sleep phase, snoring and sleep apnea detection, sleep talking recording, and detailed trends comparing your sleep quality with Apple Health metrics. All premium content and features are available immediately.\n\nTrack your sleep automatically, explore comprehensive sleep insights, and improve your rest with the complete set of tools Pillow offers, now fully unlocked in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02435.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02434.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02438.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02436.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02437.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02439.jpg"
-      ],
-      "category": "Utilities",
-      "version": "6.7.5",
-      "versionDate": "2026-12-14T08:00:14.709+00:00",
-      "versionDescription": "Premium features unlocked in this build. Includes small adjustments and maintenance in the Sleep Aid content along with performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02440.ipa",
-      "size": 593656684,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "6.7.5",
-          "date": "2026-12-14T08:00:14.709+00:00",
-          "localizedDescription": "Premium features unlocked in this build. Includes small adjustments and maintenance in the Sleep Aid content along with performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02440.ipa",
-          "size": 593656684,
           "minOSVersion": "17.0"
         }
       ]
