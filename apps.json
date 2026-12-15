@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Reveri Relief in Minutes",
+      "bundleIdentifier": "com.reveri.reverihealth",
+      "developerName": "Reveri Health, Inc.",
+      "subtitle": "Premium unlocked self-hypnosis for stress, pain & sleep",
+      "localizedDescription": "Reveri delivers guided, interactive self-hypnosis sessions developed with Stanford's Dr. David Spiegel, grounded in over 50 years of clinical research. This enhanced build unlocks all premium features, giving you full access to sessions that help reduce stress, relieve pain, and improve sleep without drugs or side effects.\n\nThe app adapts to your needs in real time, asking what you need and adjusting the experience accordingly. With premium activated, you can explore the complete library of clinically-based sessions, personalized recommendations, and advanced tools designed to help your mind calm your body. Most users feel meaningful relief in their first 10-minute session.\n\nNo ads, no limitations—just the full Reveri experience, ready to help you find relief in minutes.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09838.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09840.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09839.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09843.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09842.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09841.jpg"
+      ],
+      "category": "Utilities",
+      "version": "4.26.0",
+      "versionDate": "2026-12-15T03:39:06.859+00:00",
+      "versionDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep improvement.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09844.ipa",
+      "size": 99027028,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "4.26.0",
+          "date": "2026-12-15T03:39:06.859+00:00",
+          "localizedDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep improvement.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09844.ipa",
+          "size": 99027028,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "MusicBox Catalog and Organize",
       "bundleIdentifier": "br.com.marcosatanaka.musicbox",
       "developerName": "Loop Apps LTDA",
@@ -30818,38 +30850,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03578.ipa",
           "size": 41419577,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "SoundCloud Plus",
-      "bundleIdentifier": "com.soundcloud.TouchApp",
-      "developerName": "SoundCloud Global Limited & Co KG",
-      "subtitle": "Unlock SoundCloud Go+ and download tracks to Files",
-      "localizedDescription": "SoundCloud is the world's largest music discovery platform, giving you access to over 300 million tracks from 30 million artists across 193 countries. This enhanced build adds a built-in mod menu that unlocks SoundCloud Go+ subscription features, including ad-free listening and offline downloads.\n\nWith the NexaSC tweak integrated, you can activate the Plus subscription directly from the app. Once unlocked, you can download any song by tapping the white download icon during playback. Downloaded tracks are stored within the app and can be exported to the Files app for offline use anywhere.\n\nTo get started, long-press the Home button or tap the messages icon, open NexaSC settings, and enable Unlock Plus Subscription. Then restart the app and enjoy premium features without a paid subscription.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03542.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03543.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03538.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03540.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03541.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03539.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "9.0.0",
-      "versionDate": "2026-12-14T08:05:49.865+00:00",
-      "versionDescription": "This version includes the NexaSC tweak to unlock SoundCloud Go+ and enable song downloads. Follow the in-app instructions to activate the Plus subscription and export tracks to Files.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03550.ipa",
-      "size": 164248079,
-      "minOSVersion": "18.5",
-      "versions": [
-        {
-          "version": "9.0.0",
-          "date": "2026-12-14T08:05:49.865+00:00",
-          "localizedDescription": "This version includes the NexaSC tweak to unlock SoundCloud Go+ and enable song downloads. Follow the in-app instructions to activate the Plus subscription and export tracks to Files.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03550.ipa",
-          "size": 164248079,
-          "minOSVersion": "18.5"
         }
       ]
     }
