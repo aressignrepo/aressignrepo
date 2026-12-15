@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Pocket Scout FC",
+      "bundleIdentifier": "com.EylulGames.PocketScoutFC",
+      "developerName": "Mobge Ltd",
+      "subtitle": "Idle football sim with 1B cash, premium cash & scout tokens",
+      "localizedDescription": "Pocket Scout FC is a casual idle football team simulation game where you scout players, build your squad, and watch your club battle through quick, exciting matches. This enhanced build adds massive in-game currency boosts to accelerate your progress and unlock top-tier talent immediately.\n\nWith 1 billion cash, 1 billion premium cash, and 1 billion scout tokens injected into your save, you can upgrade your team power, recruit elite players, and access exclusive purchases without the usual grind. The tweak activates after you earn some of each currency first, then restart the app to see the boosted amounts.\n\nEnjoy faster progression, stronger lineups, and the freedom to experiment with tactics and player combinations as you turn a small football club into a legendary squad.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14845.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14847.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14849.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14850.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14848.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14846.jpg"
+      ],
+      "category": "Games",
+      "version": "0.3.2",
+      "versionDate": "2026-12-15T18:10:59.183+00:00",
+      "versionDescription": "Added 1 billion cash, premium cash, and scout tokens. Earn some of each currency first, then restart the app to activate the boost.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14851.ipa",
+      "size": 191469641,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.3.2",
+          "date": "2026-12-15T18:10:59.183+00:00",
+          "localizedDescription": "Added 1 billion cash, premium cash, and scout tokens. Earn some of each currency first, then restart the app to activate the boost.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14851.ipa",
+          "size": 191469641,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "The Eminence in Shadow RPG",
       "bundleIdentifier": "com.crunchyroll.eminenceinshadowrpg",
       "developerName": "Crunchyroll Games, LLC",
@@ -30570,38 +30602,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09043.ipa",
           "size": 56813157,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Ostora Live",
-      "bundleIdentifier": "com.ostora.livescore",
-      "developerName": "Vinka Zagorec",
-      "subtitle": "Ad-free sports streaming with encrypted channels",
-      "localizedDescription": "Ostora Live is your ultimate sports companion, offering live scores, match schedules, team tracking, and instant alerts. This enhanced version removes all advertisements and unlocks access to encrypted sports channels and sports news, giving you a seamless and uninterrupted viewing experience.\n\nEnjoy real-time updates on scores and match events, follow your favorite teams and leagues, and never miss a goal or highlight. The ad-free modification ensures you can focus on the action without distractions. Additionally, the built-in access to encrypted sports channels lets you watch premium sports content and stay informed with the latest sports news, all within one clean and user-friendly app.\n\nWith its sleek design and personalized features, Ostora Live provides everything you need to stay connected to the beautiful game. Whether you're checking live matches, chatting with other fans, or watching exclusive sports broadcasts, this tweaked build delivers a superior, clutter-free experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09035.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09037.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09036.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09039.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09040.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09038.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "1.0.7",
-      "versionDate": "2026-12-14T22:20:36.652+00:00",
-      "versionDescription": "Version 1.0.7 includes ad removal and unlocks encrypted sports channels and sports news for an enhanced viewing experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09041.ipa",
-      "size": 33456835,
-      "minOSVersion": "12.0",
-      "versions": [
-        {
-          "version": "1.0.7",
-          "date": "2026-12-14T22:20:36.652+00:00",
-          "localizedDescription": "Version 1.0.7 includes ad removal and unlocks encrypted sports channels and sports news for an enhanced viewing experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09041.ipa",
-          "size": 33456835,
-          "minOSVersion": "12.0"
         }
       ]
     }
