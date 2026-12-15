@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MusicHarbor - Track New Music",
+      "bundleIdentifier": "br.com.marcosatanaka.music-harbor",
+      "developerName": "Loop Apps LTDA",
+      "subtitle": "Premium unlocked: track new releases from all your favorite artists",
+      "localizedDescription": "MusicHarbor is an award-winning app for keeping track of new music releases, music videos, news, and concerts from all your favorite artists and record labels. This enhanced build unlocks all premium features, giving you full access to every release from the artists you follow, with notifications for new drops, filtering options, previews, and the ability to add albums directly to your music library.\n\nWith premium activated, you can effortlessly stay on top of your favorite artists. Filter releases by type, preview tracks before adding them, and get notified the moment new music drops. The app integrates seamlessly with your music library, letting you add albums instantly without leaving the app.\n\nCritically acclaimed by MacStories, 9to5Mac, iOS Today, and AppleInsider, MusicHarbor is the ultimate tool for music enthusiasts who never want to miss a release from the artists they love.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09925.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09921.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09926.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09920.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09922.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09928.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "5.4.2",
+      "versionDate": "2026-12-15T03:42:26.878+00:00",
+      "versionDescription": "Premium features activated. Enjoy full access to all releases, notifications, filtering, previews, and direct library integration.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09930.ipa",
+      "size": 39983481,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "5.4.2",
+          "date": "2026-12-15T03:42:26.878+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full access to all releases, notifications, filtering, previews, and direct library integration.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09930.ipa",
+          "size": 39983481,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Notability AI Notes & PDF",
       "bundleIdentifier": "com.gingerlabs.Notability",
       "developerName": "Ginger Labs",
@@ -30812,38 +30844,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03668.ipa",
           "size": 105877319,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Lyfta: Gym & Workout Tracker",
-      "bundleIdentifier": "com.lyftaios",
-      "developerName": "Lindberg Development AS",
-      "subtitle": "Unlocked premium features for ad-free workout tracking",
-      "localizedDescription": "Lyfta is a powerful gym and workout tracker used by millions to log sets, reps, weight, and progress. This enhanced build unlocks premium features so you can enjoy the full experience without restrictions.\n\nWith the premium features unlocked, you can create unlimited routines, access advanced tracking options, and use all customization tools without ads or paywalls. Log every set, organize supersets and drop sets, and let automatic rest timers keep you on track.\n\nTrack your progress with detailed history, add custom exercises, and follow ready-made programs or build your own routine. Whether you lift barbells, dumbbells, or use machines, Lyfta helps you make every workout count.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03597.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03592.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03593.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03595.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03594.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03596.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.174",
-      "versionDate": "2026-12-14T08:07:26.66+00:00",
-      "versionDescription": "Premium features unlocked in this version. Enjoy ad-free tracking and all advanced tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03599.ipa",
-      "size": 62279941,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.174",
-          "date": "2026-12-14T08:07:26.66+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Enjoy ad-free tracking and all advanced tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03599.ipa",
-          "size": 62279941,
-          "minOSVersion": "16.0"
         }
       ]
     }
