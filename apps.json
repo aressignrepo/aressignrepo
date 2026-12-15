@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Farlands Journey",
+      "bundleIdentifier": "org.nxnative.01005ec01ff54000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch adventure game for iPhone 16 and iOS 26+",
+      "localizedDescription": "Farlands Journey is a Nintendo Switch adventure game ported to iOS, offering a rich exploration experience on your iPhone. This build is specifically optimized for iPhone 16 and newer devices running iOS 26 or later, ensuring smooth performance and compatibility with the latest hardware.\n\nImmerse yourself in the world of Farlands Journey, where you can explore vast landscapes, solve puzzles, and uncover secrets. The game features intuitive touch controls and stunning visuals that take full advantage of the powerful iPhone 16 chip. No additional tweaks or modifications are included; this is the original game experience brought to iOS.\n\nPlease note that this game requires an iPhone 16 or later model and iOS 26 or higher to run properly. Enjoy the journey on the go with Farlands Journey.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09244.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T01:21:23.64+00:00",
+      "versionDescription": "Initial release of Farlands Journey for iOS, version 1.0.0. Compatible with iPhone 16 and above running iOS 26+.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09245.ipa",
+      "size": 215944087,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T01:21:23.64+00:00",
+          "localizedDescription": "Initial release of Farlands Journey for iOS, version 1.0.0. Compatible with iPhone 16 and above running iOS 26+.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09245.ipa",
+          "size": 215944087,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Aero The Acro-Bat 2",
       "bundleIdentifier": "org.nxnative.010012301fbb6000",
       "developerName": "Nintendo Switch Port",
@@ -31018,38 +31044,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02780.ipa",
           "size": 143083950,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "JavaScript & HTML Code Editor",
-      "bundleIdentifier": "com.markodevcic.js-code-pad",
-      "developerName": "Cloudbit d.o.o.",
-      "subtitle": "Offline JS/TS IDE with unlocked premium features",
-      "localizedDescription": "JavaScript & HTML Code Editor is a powerful mobile IDE for JavaScript and TypeScript that runs completely offline. This enhanced build unlocks premium features, giving you full access to the built-in compiler, console, DOM WebView, and TypeScript transpiler without restrictions.\n\nWith the premium features unlocked, you can run and debug JavaScript and TypeScript code anywhere, use the WebView mode to combine HTML, CSS, and JavaScript, and organize your code into modules with Node.js runtime support. React, Vue, and Svelte support is included, along with npm package installation for extended functionality.\n\nWhether you are a professional developer, student, or hobbyist, this unlocked version provides a complete offline coding environment with no server, no internet, and no limits.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02856.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02858.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02855.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02859.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02857.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02860.jpg"
-      ],
-      "category": "Developer Tools",
-      "version": "1.11.3",
-      "versionDate": "2026-12-14T07:59:40.51+00:00",
-      "versionDescription": "Premium features unlocked in this version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02861.ipa",
-      "size": 55704234,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.11.3",
-          "date": "2026-12-14T07:59:40.51+00:00",
-          "localizedDescription": "Premium features unlocked in this version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02861.ipa",
-          "size": 55704234,
-          "minOSVersion": "15.0"
         }
       ]
     }
