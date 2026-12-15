@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Pixelcut AI Photo & Video",
+      "bundleIdentifier": "com.circular.pixels",
+      "developerName": "Pixelcut Inc.",
+      "subtitle": "Premium unlocked AI photo & video editor with background removal",
+      "localizedDescription": "Pixelcut is a powerful AI photo and video editor trusted by millions of creators. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without any subscription. Create stunning visuals with AI-powered background removal, Magic Eraser, image upscaling, and AI image generation.\n\nWith premium features activated, you can edit and create images, modify them, and remove backgrounds using artificial intelligence. The app includes a batch editor for processing up to 100 photos at once, AI actors for product showcases, and video background removal. Simply tap Restore Purchases to activate all premium capabilities.\n\nEnjoy an ad-free experience with unlimited access to all pro tools, including AI video generation, image upscaling, and advanced editing options. Perfect for creators, marketers, and anyone looking to produce professional-quality content quickly and easily.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09344.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09347.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09348.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09343.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09345.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09346.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "0.47.3",
+      "versionDate": "2026-12-15T02:23:27.362+00:00",
+      "versionDescription": "Premium features activated. Edit and create images, modify them, and remove backgrounds using AI. Tap Restore Purchases to unlock all capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09349.ipa",
+      "size": 177177784,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.47.3",
+          "date": "2026-12-15T02:23:27.362+00:00",
+          "localizedDescription": "Premium features activated. Edit and create images, modify them, and remove backgrounds using AI. Tap Restore Purchases to unlock all capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09349.ipa",
+          "size": 177177784,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Voice Recorder AI Notes: Spiik",
       "bundleIdentifier": "io.fadel.Spiik",
       "developerName": "Fadel.io OU",
@@ -30906,38 +30938,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03084.ipa",
           "size": 11780305,
           "minOSVersion": "18.6"
-        }
-      ]
-    },
-    {
-      "name": "TurboScan: Document Scanner",
-      "bundleIdentifier": "com.novosoft.TurboScanFree",
-      "developerName": "Piksoft Inc.",
-      "subtitle": "Full-featured document scanner with all premium features unlocked",
-      "localizedDescription": "TurboScan turns your iPhone into a powerful scanner for documents, receipts, books, photos, whiteboards, and more. This enhanced build unlocks all premium features, giving you full access to advanced scanning capabilities without any limitations.\n\nWith all premium features unlocked, you can quickly and accurately scan multipage documents in high-quality PDFs or JPEGs, name and organize them, and send them anywhere. The app uses advanced algorithms to detect document edges, straighten them, eliminate shadows, and set perfect contrast for black on white text. Color and photo modes are also available.\n\nEnjoy the complete TurboScan experience with no restrictions, including the ability to shoot with volume buttons and compatibility with iPhone Duo.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03069.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03074.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03070.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03071.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03072.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03076.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.4.3",
-      "versionDate": "2026-12-14T08:00:55.735+00:00",
-      "versionDescription": "All premium features unlocked. Shoot with volume buttons, compatibility with iPhone Duo, and smaller fixes and improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03083.ipa",
-      "size": 4755376,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "3.4.3",
-          "date": "2026-12-14T08:00:55.735+00:00",
-          "localizedDescription": "All premium features unlocked. Shoot with volume buttons, compatibility with iPhone Duo, and smaller fixes and improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03083.ipa",
-          "size": 4755376,
-          "minOSVersion": "13.0"
         }
       ]
     }
