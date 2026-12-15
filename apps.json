@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Collection of Mana",
+      "bundleIdentifier": "org.nxnative.01002a600d7fc000",
+      "developerName": "Square Enix",
+      "subtitle": "Classic Mana trilogy for Nintendo Switch on iPhone",
+      "localizedDescription": "Collection of Mana brings three classic action RPGs from the Mana series together in one package: Final Fantasy Adventure, Secret of Mana, and Trials of Mana. This Nintendo Switch game build is designed for iPhone 16 and newer devices running iOS 26 or later.\n\nEnjoy the complete collection with all three games playable in a single app. The release preserves the original Switch version and is intended for modern iPhone hardware with the latest iOS firmware.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10142.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-15T03:57:44.192+00:00",
+      "versionDescription": "Initial release of Collection of Mana version 1.0.1 for iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10143.ipa",
+      "size": 350564590,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-15T03:57:44.192+00:00",
+          "localizedDescription": "Initial release of Collection of Mana version 1.0.1 for iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10143.ipa",
+          "size": 350564590,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "MusicHarbor - Track New Music",
       "bundleIdentifier": "br.com.marcosatanaka.music-harbor",
       "developerName": "Loop Apps LTDA",
@@ -30799,38 +30825,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03974.ipa",
           "size": 84756696,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "PushUp Time: App Blocker",
-      "bundleIdentifier": "com.pushuptime.PushUpTime",
-      "developerName": "KAMAN LABS LLC",
-      "subtitle": "Unlock apps with push-ups, squats, sit-ups & more",
-      "localizedDescription": "PushUp Time turns your most distracting apps into a workout trigger. Before a chosen app opens, you complete a quick set of push-ups, squats, lunges, jumping jacks, or sit-ups. The camera counts your reps hands-free, and once you hit your target, the app unlocks for the time you set. This enhanced build unlocks premium features, so you can log in with your Google account and access all capabilities without restrictions.\n\nSet your own rep cost and unlock duration, from 15 minutes to custom lengths. Mix exercises to work your whole body, track your daily and weekly progress, and build a fitness habit without planning a single workout. No wearables or extra equipment needed—just prop up your phone and move.\n\nAll premium features are unlocked in this version, giving you full access to exercise variety, progress tracking, and app blocking customization.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03915.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03914.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03917.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03916.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03919.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03918.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.5.1",
-      "versionDate": "2026-12-14T08:10:06.334+00:00",
-      "versionDescription": "Premium features unlocked. Log in with your Google account to access all capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03920.ipa",
-      "size": 79490852,
-      "minOSVersion": "17",
-      "versions": [
-        {
-          "version": "3.5.1",
-          "date": "2026-12-14T08:10:06.334+00:00",
-          "localizedDescription": "Premium features unlocked. Log in with your Google account to access all capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03920.ipa",
-          "size": 79490852,
-          "minOSVersion": "17"
         }
       ]
     }
