@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "CarTV - M3U IPTV Player & Cast",
+      "bundleIdentifier": "com.lyntra.player",
+      "developerName": "Lyntra",
+      "subtitle": "Premium M3U IPTV player with casting and full codec support",
+      "localizedDescription": "CarTV is a comprehensive IPTV player for M3U/M3U8 playlists and HLS/HTTP streams. This enhanced build activates premium features, giving you full access to advanced playback capabilities without restrictions.\n\nThe player supports HEVC, MKV, DTS, embedded and external subtitles, and hardware acceleration for smooth streaming. Enjoy casting to compatible devices and a complete media experience with all premium features unlocked.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11133.jpg",
+      "screenshotURLs": [],
+      "category": "Entertainment",
+      "version": "1.1.1",
+      "versionDate": "2026-12-15T04:47:27.964+00:00",
+      "versionDescription": "Premium features activated in version 1.1.1. Full codec and subtitle support with hardware acceleration.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11134.ipa",
+      "size": 25681562,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-15T04:47:27.964+00:00",
+          "localizedDescription": "Premium features activated in version 1.1.1. Full codec and subtitle support with hardware acceleration.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11134.ipa",
+          "size": 25681562,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Unzip - zip,rar,7z file opener",
       "bundleIdentifier": "com.cuilingshi.fileextract",
       "developerName": "Li Ma",
@@ -30758,38 +30784,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04919.ipa",
           "size": 182959658,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Telegram Messenger",
-      "bundleIdentifier": "ph.telegra.Telegraph",
-      "developerName": "Telegram FZ-LLC",
-      "subtitle": "Enhanced Telegram with Lead toolkit and extra features",
-      "localizedDescription": "Telegram Messenger is a fast, secure, and cloud-synced messaging app that lets you chat, share media, and stay connected across all your devices. This enhanced build includes the Lead toolkit, which adds a range of powerful customization and utility features not found in the standard version.\n\nTo unlock the full potential of this modded version, simply go to Settings and comment on the phrase \"Ask a Question\" to activate the hidden features. Once enabled, you can enjoy an expanded set of tools designed to improve your messaging experience, including additional privacy options, interface tweaks, and more.\n\nWith this build, you get all the core benefits of Telegram—unlimited file sharing, secret chats, and cross-device sync—plus the exclusive enhancements from the Lead toolkit, giving you greater control and flexibility in how you use the app.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04904.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04906.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04909.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04908.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04905.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04907.jpg"
-      ],
-      "category": "Social",
-      "version": "13.5",
-      "versionDate": "2026-12-14T08:27:40.112+00:00",
-      "versionDescription": "Updated to version 13.5 with the Lead toolkit included. Activate extra features by commenting \"Ask a Question\" in Settings.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04912.ipa",
-      "size": 129615058,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "13.5",
-          "date": "2026-12-14T08:27:40.112+00:00",
-          "localizedDescription": "Updated to version 13.5 with the Lead toolkit included. Activate extra features by commenting \"Ask a Question\" in Settings.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04912.ipa",
-          "size": 129615058,
-          "minOSVersion": "15.0"
         }
       ]
     }
