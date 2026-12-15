@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Video Editor: Make Music Video",
+      "bundleIdentifier": "net.twinbit.musicvideo",
+      "developerName": "TwinBit Ltd",
+      "subtitle": "Unlocked video editor with music, trimming & no watermark",
+      "localizedDescription": "Video Editor: Make Music Video is a simple and powerful tool for iPhone and iPad that makes adding music to your videos effortless. This enhanced build comes with all premium features unlocked, so you can enjoy the full editing experience without restrictions.\n\nWith this app, you can import videos directly from your camera or gallery and trim unwanted moments in just a few steps. Add music to your videos in three ways: choose from built-in tracks, pick songs from your iTunes Music library, or record your own audio. After adding music, you can trim the audio track, adjust volume, loop the audio, and apply fade-in and fade-out effects for a polished result. The app is completely watermark-free, and you can share your finished videos directly to social media platforms like Instagram and Facebook.\n\nAll features are unlocked in this version, giving you access to the complete editing toolkit with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14225.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14226.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14227.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14229.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14228.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.1.5",
+      "versionDate": "2026-12-15T16:34:06.572+00:00",
+      "versionDescription": "This version includes all features unlocked and fixes an issue that caused the app to crash while selecting videos.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14230.ipa",
+      "size": 117243721,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.1.5",
+          "date": "2026-12-15T16:34:06.572+00:00",
+          "localizedDescription": "This version includes all features unlocked and fixes an issue that caused the app to crash while selecting videos.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14230.ipa",
+          "size": 117243721,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Editor & Filters",
       "bundleIdentifier": "net.twinbit.colorsplash",
       "developerName": "TwinBit Ltd",
@@ -30382,37 +30413,6 @@
           "localizedDescription": "Added unit and castle damage/defence multipliers, god mode, unlimited currencies, unlock all units, cheat menu, and removed ads.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08551.ipa",
           "size": 505159703,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Krmzi - Turkish Drama Series",
-      "bundleIdentifier": "com.eshek.qrmzi",
-      "developerName": "Inmaculada Perez Ortega",
-      "subtitle": "Turkish drama streaming with all premium features unlocked",
-      "localizedDescription": "Krmzi is a streamlined entertainment app built for discovering and watching Turkish drama series, movies, and shows. This enhanced build comes with all premium features unlocked, giving you full access to the complete catalog without restrictions.\n\nEnjoy a modern dark interface designed for comfortable browsing, organized categories that make it easy to find new content, and the ability to save favorites for quick access later. The app is lightweight and fast, built for smooth daily use on iPhone.\n\nAll premium perks are open in this version, so you can explore every section, category, and feature freely. Remote settings support helps keep the experience improving over time.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08540.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08541.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08539.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08543.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08542.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "6",
-      "versionDate": "2026-12-14T19:40:15.412+00:00",
-      "versionDescription": "Version 6 includes bug fixes and unlocks all premium features for unrestricted access to the full Turkish drama catalog.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08544.ipa",
-      "size": 18378205,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "6",
-          "date": "2026-12-14T19:40:15.412+00:00",
-          "localizedDescription": "Version 6 includes bug fixes and unlocks all premium features for unrestricted access to the full Turkish drama catalog.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08544.ipa",
-          "size": 18378205,
           "minOSVersion": "10.0"
         }
       ]
