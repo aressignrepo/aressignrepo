@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "DataCamp Data Science & AI",
+      "bundleIdentifier": "com.datacamp",
+      "developerName": "Datacamp",
+      "subtitle": "Premium unlocked AI, Python, SQL & data science learning",
+      "localizedDescription": "DataCamp is an interactive learning platform for data science, AI, Python, SQL, R, and more. This enhanced build unlocks all premium features, giving you full access to the complete course library, hands-on projects, certifications, and AI-powered learning tools without a subscription.\n\nWith premium activated, you can dive into expert-led courses across data engineering, data analysis, machine learning, and AI engineering. Enjoy interactive coding exercises, real-world projects, and industry-recognized certifications. The AI-powered features provide personalized guidance and feedback to accelerate your learning.\n\nLearn at your own pace with a clean, ad-free experience. Whether you're a beginner or an experienced professional, this unlocked version removes paywalls so you can focus entirely on building in-demand data and AI skills.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11615.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11616.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11620.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11618.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11617.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11619.jpg"
+      ],
+      "category": "Education",
+      "version": "164.0.0",
+      "versionDate": "2026-12-15T05:17:21.509+00:00",
+      "versionDescription": "Premium features activated. Full access to all courses, projects, and AI tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11621.ipa",
+      "size": 35131174,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "164.0.0",
+          "date": "2026-12-15T05:17:21.509+00:00",
+          "localizedDescription": "Premium features activated. Full access to all courses, projects, and AI tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11621.ipa",
+          "size": 35131174,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Morpholio Trace - Sketch CAD",
       "bundleIdentifier": "com.morpholioapps.trace",
       "developerName": "Vectorworks, Inc.",
@@ -30777,38 +30809,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05427.ipa",
           "size": 30946138,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Nafas",
-      "bundleIdentifier": "com.getnafas.app",
-      "developerName": "RKEB OFFICE COMMERCIAL",
-      "subtitle": "AI chat with 99 Arabic characters, all premium unlocked",
-      "localizedDescription": "Nafas is an AI-powered conversation app that lets you chat in your own dialect with 99 authentic Arabic characters, each with a distinct voice, personality, and regional accent. This enhanced build unlocks all premium features so you can enjoy the full experience without restrictions.\n\nWith Nafas Premium unlocked, you get unlimited daily conversations and an ad-free interface, letting you talk freely with characters from Saudi, Emirati, Egyptian, Levantine, Gulf, Moroccan, and many more dialects. Powered by Google Gemini, the characters respond naturally and contextually, making every chat feel real. The app is designed Arabic-first with full RTL support and keeps your data encrypted locally for privacy.\n\nSign in easily with Apple, Google, or as a guest, and explore a wide range of characters for entertainment, daily chat, social situations, and more. Each character comes with unique artwork and a personality that shines through every message.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05416.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05440.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05439.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05450.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05423.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05448.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "2.0.4",
-      "versionDate": "2026-12-14T08:35:57.787+00:00",
-      "versionDescription": "Exclusive version with all premium features unlocked, including unlimited conversations and an ad-free experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05494.ipa",
-      "size": 25216879,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.0.4",
-          "date": "2026-12-14T08:35:57.787+00:00",
-          "localizedDescription": "Exclusive version with all premium features unlocked, including unlimited conversations and an ad-free experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05494.ipa",
-          "size": 25216879,
-          "minOSVersion": "15.0"
         }
       ]
     }
