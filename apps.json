@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Font Maker - Greeting Card",
+      "bundleIdentifier": "com.bigapps.letterpaper",
+      "developerName": "Goksel Pirnal",
+      "subtitle": "Create custom fonts and greeting cards with all premium features unlocked.",
+      "localizedDescription": "Font Maker turns your handwriting into a real font. Draw each letter with your finger, and the app builds a font that is truly yours. Use it to write cards and messages in your own hand, or export it as a TTF file for your computer. This enhanced version comes with all premium features unlocked, giving you full access to every tool and template without restrictions.\n\nWith the premium features unlocked, you can enjoy the complete font-making experience: draw letters, numbers, and symbols on a guided canvas with four pen thicknesses, undo and redo, and adjust each letter's position for perfect alignment. Your progress is saved automatically. Create personalized greeting cards for birthdays, thank-yous, and love notes using ready-made templates in various sizes for chats, stories, and posts. Customize colors, alignment, and spacing while your card stays in view, then share directly to WhatsApp, Instagram, iMessage, and more. Export your font as a TTF file to install and use in Word, Canva, GoodNotes, and other apps that support custom fonts.\n\nThis build unlocks all premium features, so you can explore every template, export option, and customization tool without any limitations. Whether you're designing a unique font for personal use or crafting heartfelt cards, Font Maker gives you everything you need to express yourself in your own handwriting.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13040.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13042.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13044.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13043.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13041.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13039.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.7.1",
+      "versionDate": "2026-12-15T10:49:27.535+00:00",
+      "versionDescription": "This version includes all premium features unlocked, allowing full access to font creation tools, card templates, and TTF export without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13045.ipa",
+      "size": 33460673,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "6.7.1",
+          "date": "2026-12-15T10:49:27.535+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, allowing full access to font creation tools, card templates, and TTF export without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13045.ipa",
+          "size": 33460673,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Blur Image Background - Editor",
       "bundleIdentifier": "com.outthinking.picblur",
       "developerName": "out thinking limited",
@@ -30747,38 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07020.ipa",
           "size": 71792361,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Kingdom Rush Battles: TD Game",
-      "bundleIdentifier": "com.ironhidegames.kingdomrush.mp",
-      "developerName": "Ironhide S.A.",
-      "subtitle": "PvP tower defense with dumb enemy & free tower mods",
-      "localizedDescription": "Kingdom Rush Battles is the PvP tower defense game from the makers of the award-winning Kingdom Rush series. Charge into real-time duels against players worldwide, build towers, summon reinforcements, and outsmart your opponent to claim victory. This enhanced build includes a set of gameplay modifiers that give you a serious edge in every match.\n\nThe mod menu lets you weaken your opponent by making their AI \"dumb,\" preventing them from purchasing towers. You can also eliminate all costs for building towers, upgrading towers, and upgrading tower skills, allowing you to deploy and max out your defenses instantly. For best results, combine the free build and upgrade options with the dumb enemy toggle to dominate the arena.\n\nEnjoy the full Kingdom Rush Battles experience with these powerful tweaks, perfect for testing strategies or simply having fun with unlimited resources.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06957.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06956.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06960.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06961.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06958.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06959.jpg"
-      ],
-      "category": "Games",
-      "version": "1.26.1",
-      "versionDate": "2026-12-14T09:12:23.412+00:00",
-      "versionDescription": "Updated to version 1.26.1 with mod menu features: dumb enemy, free tower building, free tower upgrades, and free skill upgrades.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06962.ipa",
-      "size": 156986248,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.26.1",
-          "date": "2026-12-14T09:12:23.412+00:00",
-          "localizedDescription": "Updated to version 1.26.1 with mod menu features: dumb enemy, free tower building, free tower upgrades, and free skill upgrades.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06962.ipa",
-          "size": 156986248,
-          "minOSVersion": "16.0"
         }
       ]
     }
