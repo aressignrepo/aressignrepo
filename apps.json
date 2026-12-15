@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AI Home Design",
+      "bundleIdentifier": "belfqih.saad.Interior-AI",
+      "developerName": "COOL SUMMER LIMITED",
+      "subtitle": "AI interior design with all premium features unlocked",
+      "localizedDescription": "AI Home Design lets you redesign any room, apartment, or kitchen in seconds using artificial intelligence. Simply upload a photo, choose a style, or describe your vision in your own words, and the app generates realistic interior design concepts and remodel ideas.\n\nThis enhanced build unlocks all premium features, giving you full access to every design style, AI generation tool, and advanced editing option without restrictions. Transform living rooms, bedrooms, kitchens, and outdoor spaces with personalized AI-powered suggestions, furniture replacement, and complete room makeovers.\n\nWhether you are planning a renovation, testing color schemes, or exploring new layouts, AI Home Design provides instant visual inspiration and professional-quality results right from your phone.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14967.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14963.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14968.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14966.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14965.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14964.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2",
+      "versionDate": "2026-12-15T18:26:18.291+00:00",
+      "versionDescription": "Version 2 includes all premium features unlocked for unrestricted AI interior design and room makeover tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14969.ipa",
+      "size": 54332457,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "2",
+          "date": "2026-12-15T18:26:18.291+00:00",
+          "localizedDescription": "Version 2 includes all premium features unlocked for unrestricted AI interior design and room makeover tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14969.ipa",
+          "size": 54332457,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "Nomad Sculpt",
       "bundleIdentifier": "com.stephaneginier.Nomad",
       "developerName": "Hexanomad",
@@ -30646,32 +30678,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09107.ipa",
           "size": 692111471,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Counter Delta 2: Eastern Crisis",
-      "bundleIdentifier": "org.nxnative.01003e601c35e000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch tactical shooter ported to iPhone 16 and newer",
-      "localizedDescription": "Counter Delta 2: Eastern Crisis is a tactical first-person shooter originally released for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build brings the full Eastern Crisis campaign and multiplayer action to iOS, with no injected tweaks or modifications.\n\nExperience intense counter-terrorist operations across varied environments, using realistic weapons and squad-based tactics. The port requires iOS 26 or later and is optimized for iPhone 16 and above, delivering smooth performance and responsive controls.\n\nThis is an unmodified port of the Nintendo Switch title, offering the complete game as intended by the original developers.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09099.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T23:39:53.371+00:00",
-      "versionDescription": "Initial release of Counter Delta 2: Eastern Crisis for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09100.ipa",
-      "size": 1415707548,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-14T23:39:53.371+00:00",
-          "localizedDescription": "Initial release of Counter Delta 2: Eastern Crisis for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09100.ipa",
-          "size": 1415707548,
-          "minOSVersion": "26.0"
         }
       ]
     }
