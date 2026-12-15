@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Adobe Photoshop: Photo Editor",
+      "bundleIdentifier": "com.adobe.photoshop.ios",
+      "developerName": "Adobe Inc.",
+      "subtitle": "Premium unlocked photo editor with AI tools",
+      "localizedDescription": "Adobe Photoshop on mobile brings professional-grade photo editing to your iPhone, with AI-powered tools for creating, retouching, and transforming images. This enhanced build unlocks the premium subscription experience, giving you access to the full suite of advanced editing features without restrictions.\n\nTo activate the premium features, sign in with any account (switch to the United States region if Adobe services are restricted in your area). Select the highest-tier plan, tap \"Purchase,\" then \"Cancel,\" and restart the app. Your premium subscription will then be active, unlocking all AI tools, advanced adjustments, and exclusive effects.\n\nWith premium unlocked, you can add new objects with AI, blur or remove backgrounds, replace backgrounds, remove unwanted objects, resize and crop quickly, retouch and refine images with targeted adjustments, and combine multiple images into high-quality collages. The AI Assistant lets you describe what you want and brings your ideas to life while still giving you full control to adjust every detail.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13544.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13546.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13548.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13547.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13545.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13549.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "7.8.2",
+      "versionDate": "2026-12-15T12:59:46.787+00:00",
+      "versionDescription": "Version 7.8.2 includes premium subscription unlock and access to all AI-powered editing tools. Sign in with any account, select the highest plan, tap Purchase then Cancel, and restart the app to activate premium features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13550.ipa",
+      "size": 334130518,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "7.8.2",
+          "date": "2026-12-15T12:59:46.787+00:00",
+          "localizedDescription": "Version 7.8.2 includes premium subscription unlock and access to all AI-powered editing tools. Sign in with any account, select the highest plan, tap Purchase then Cancel, and restart the app to activate premium features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13550.ipa",
+          "size": 334130518,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Square Fit: No Crop Photo Edit",
       "bundleIdentifier": "com.icodez.instazz",
       "developerName": "PICFY Technologies Private Limited",
@@ -30675,38 +30707,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07610.ipa",
           "size": 164127891,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Idle Weapon Shop",
-      "bundleIdentifier": "com.hg.idleweaponshoptycoon",
-      "developerName": "HOT GAMES CO., LIMITED",
-      "subtitle": "Idle tycoon with unlimited money, free shop & no ads",
-      "localizedDescription": "Idle Weapon Shop is an idle tycoon game where you build a weapon crafting empire, fulfill hunter orders, and expand your shop across forests, deserts, mines, and volcanoes. This enhanced build includes a powerful mod menu that unlocks premium progression features and removes restrictions.\n\nThe tweaked version gives you always-win level progression, the ability to upgrade your flag, store, and manager without limits, a money multiplier for faster earnings, a full in-app purchase bundle, a free shop, and no ads. These modifications let you accelerate your empire growth and enjoy the game without interruptions or paywalls.\n\nWhether you are researching new weapons or automating your idle business, this build provides the tools to progress quickly and customize your experience. All core gameplay remains intact, with the added benefits of unlocked upgrades and unlimited resources.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07479.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07478.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07483.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07482.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07481.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07480.jpg"
-      ],
-      "category": "Games",
-      "version": "2.1.6",
-      "versionDate": "2026-12-14T09:25:56.602+00:00",
-      "versionDescription": "Version 2.1.6 includes the mod menu with always-win levels, free upgrades, money multiplier, unlocked IAP bundle, ad removal, and free shop.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07484.ipa",
-      "size": 426313402,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "2.1.6",
-          "date": "2026-12-14T09:25:56.602+00:00",
-          "localizedDescription": "Version 2.1.6 includes the mod menu with always-win levels, free upgrades, money multiplier, unlocked IAP bundle, ad removal, and free shop.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07484.ipa",
-          "size": 426313402,
-          "minOSVersion": "15.6"
         }
       ]
     }
