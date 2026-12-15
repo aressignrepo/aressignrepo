@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Picsew - Screenshot Stitching",
+      "bundleIdentifier": "com.sugarmo.ScrollClip",
+      "developerName": "Yojio, Ltd.",
+      "subtitle": "Unlocked Pro: screenshot stitching, scrollshots & image resizing",
+      "localizedDescription": "Picsew is an App Store Editors' Choice screenshot stitching app that turns long chats, articles, receipts, webpages, and notes into clean scrollshots, and combines multiple photos into polished vertical or horizontal images. This enhanced build unlocks all premium features and adds the ability to modify image dimensions, giving you full control over your stitched creations.\n\nWith all Pro features unlocked, you can stitch unlimited screenshots, remove status bars and watermarks, export in high resolution, and use advanced editing tools without restrictions. The added dimension adjustment tool lets you resize images to exact pixel dimensions or aspect ratios, making it easy to prepare content for social media, presentations, or print.\n\nWhether you're saving a long conversation or assembling a photo collage, Picsew provides a focused workspace with automatic alignment, manual fine-tuning, and flexible export options. This version removes all paywalls so you can enjoy every feature immediately.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12548.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12549.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12550.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12547.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12551.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12552.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.20.2",
+      "versionDate": "2026-12-15T08:46:13.522+00:00",
+      "versionDescription": "Version 3.20.2 includes all premium features unlocked and adds the ability to adjust image dimensions. Fixed an issue that could prevent the screen recording extension from starting a recording.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12553.ipa",
+      "size": 47003921,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "3.20.2",
+          "date": "2026-12-15T08:46:13.522+00:00",
+          "localizedDescription": "Version 3.20.2 includes all premium features unlocked and adds the ability to adjust image dimensions. Fixed an issue that could prevent the screen recording extension from starting a recording.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12553.ipa",
+          "size": 47003921,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "LogoX - AI Logo Maker",
       "bundleIdentifier": "com.thmobile.logomaker",
       "developerName": "MAXLABS COMPANY LIMITED",
@@ -30785,38 +30817,6 @@
           "localizedDescription": "Version 4.0.1 includes the mod menu with healing, attack, attack speed, cooldown removal, and XP multipliers. Also includes the latest game updates and improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06173.ipa",
           "size": 888590056,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Dark Knight kiugi : Idle",
-      "bundleIdentifier": "com.retrocatcher.dk",
-      "developerName": "MINHYE Kim",
-      "subtitle": "Idle RPG with damage, defense, gold & EXP multipliers and no ads",
-      "localizedDescription": "Dark Knight kiugi : Idle is a dark fantasy idle action RPG where your black-armored berserker battles the endless legions of darkness even while you are away. This enhanced build adds powerful gameplay modifiers so you can progress faster and play without interruptions.\n\nIncluded in this version are a damage multiplier to boost your attack power, a defense multiplier to improve your survivability in battle, a currency multiplier for earning gold faster, and an experience multiplier to level up and grow stronger quickly. All advertisements have also been removed for a smooth, continuous idle experience.\n\nEnjoy the core idle auto-battle system, endless character growth, gear and skill upgrades, and challenging boss raids, now with accelerated progression and no ad breaks.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06306.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06311.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06308.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06307.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06310.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06309.jpg"
-      ],
-      "category": "Games",
-      "version": "0.0.159",
-      "versionDate": "2026-12-14T09:03:29.163+00:00",
-      "versionDescription": "Version 0.0.159 includes damage, defense, gold, and EXP multipliers plus ad removal for an enhanced idle RPG experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06312.ipa",
-      "size": 582889825,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.0.159",
-          "date": "2026-12-14T09:03:29.163+00:00",
-          "localizedDescription": "Version 0.0.159 includes damage, defense, gold, and EXP multipliers plus ad removal for an enhanced idle RPG experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06312.ipa",
-          "size": 582889825,
           "minOSVersion": "15.0"
         }
       ]
