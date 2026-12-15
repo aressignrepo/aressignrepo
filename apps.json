@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "ReelsApp: Reel & Video Editor",
+      "bundleIdentifier": "com.nextgen.reelsapp",
+      "developerName": "Rustam Achilov",
+      "subtitle": "Pro unlocked: ad-free editing, all templates & AI trends",
+      "localizedDescription": "ReelsApp is a fast, intuitive video editor designed to help you create trending short-form videos in under a minute. Simply choose your photos or videos, and the app automatically syncs them to the beat of trending audio with flawless transitions. This enhanced build unlocks all Pro features, giving you full access to the entire template library, an ad-free editing experience, and bonus tokens for premium AI effects.\n\nWith over 1,000 templates covering every vibe, you can match any idea instantly. The Pro unlock removes all advertisements and opens every collection, including exclusive templates that are normally locked. One-click AI trends let you generate viral AI dances and mind-blowing effects with zero prompting, and the neural network processes them in seconds. You can also save drafts, favorite your top templates, and create content on the go without interruptions.\n\nThis version includes all premium capabilities unlocked: no ads, access to all template collections, and bonus tokens for AI-powered features. Whether you are chasing the FYP or just having fun, ReelsApp Pro gives you the complete creative toolkit.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13320.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13323.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13321.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13319.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13318.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13322.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.2",
+      "versionDate": "2026-12-15T12:00:21.699+00:00",
+      "versionDescription": "Version 8.2 includes all Pro features unlocked, ad-free editing, full template access, and bonus AI tokens.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13324.ipa",
+      "size": 117052937,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "8.2",
+          "date": "2026-12-15T12:00:21.699+00:00",
+          "localizedDescription": "Version 8.2 includes all Pro features unlocked, ad-free editing, full template access, and bonus AI tokens.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13324.ipa",
+          "size": 117052937,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Invitation Maker & RSVP",
       "bundleIdentifier": "com.invitation.maker.poster.cards.template",
       "developerName": "CONTENT ARCADE (UK) LTD.",
@@ -30702,38 +30734,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07352.ipa",
           "size": 161287166,
           "minOSVersion": "15.2"
-        }
-      ]
-    },
-    {
-      "name": "Monster Legends - Battle Game",
-      "bundleIdentifier": "es.socialpoint.MonsterCity",
-      "developerName": "Socialpoint",
-      "subtitle": "Modded RPG with one-hit kills, always 3 stars & more",
-      "localizedDescription": "Monster Legends is a monster collection and strategy RPG where you breed, evolve, and battle with over 900 unique monsters. Build your island, grow your roster, and compete in real-time PvP battles. This enhanced build includes a powerful mod menu that gives you a major advantage in every fight.\n\nThe mod menu adds one-hit kills, the ability to skip the enemy's turn, and always earning 3 stars in battles. You also get zero skill cost, so you can use abilities freely, plus doubled attack and doubled defense for your monsters. These tweaks make progression faster and battles easier, whether you're clearing stages or taking on other players.\n\nEnjoy the core game with these unlocked advantages that let you dominate the competition and build your ultimate monster team without the usual grind.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07359.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07363.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07361.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07362.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07360.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07364.jpg"
-      ],
-      "category": "Games",
-      "version": "20.5.3",
-      "versionDate": "2026-12-14T09:19:55.343+00:00",
-      "versionDescription": "Updated to version 20.5.3 with the mod menu including one-hit kill, skip enemy turn, always 3 stars, no skill cost, double attack, and double defense.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07366.ipa",
-      "size": 143817938,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "20.5.3",
-          "date": "2026-12-14T09:19:55.343+00:00",
-          "localizedDescription": "Updated to version 20.5.3 with the mod menu including one-hit kill, skip enemy turn, always 3 stars, no skill cost, double attack, and double defense.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07366.ipa",
-          "size": 143817938,
-          "minOSVersion": "15.0"
         }
       ]
     }
