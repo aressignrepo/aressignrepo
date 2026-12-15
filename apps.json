@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Blur-Video",
+      "bundleIdentifier": "hhp.BlurVideo",
+      "developerName": "Alan Cushway",
+      "subtitle": "Blur faces, logos & objects in videos with Pro unlocked",
+      "localizedDescription": "Blur-Video is a video privacy editor that lets you blur or pixelate faces, logos, and unwanted objects in your videos. This enhanced build unlocks all Pro features, giving you full access to advanced object tracking, feathering, and an ad-free editing experience.\n\nWith Blur-Video you can define multiple blur areas using ellipse or rectangle shapes, adjust the intensity, and set the duration for each area. The auto-tracking feature follows moving subjects so your blurring is applied quickly and accurately. Feathering softens the edges of your blur for a more natural look. All Pro features are unlocked in this version, including unlimited access to object tracking, feathering, and no ads.\n\nPerfect for preparing videos for YouTube, TikTok, and other social media platforms, Blur-Video gives you precise control over what stays visible and what gets hidden.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12163.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12164.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12165.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12166.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.13.0",
+      "versionDate": "2026-12-15T07:16:43.982+00:00",
+      "versionDescription": "Version 2.13.0 includes all Pro features unlocked, including object tracking, feathering, and an ad-free experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12167.ipa",
+      "size": 19816315,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.13.0",
+          "date": "2026-12-15T07:16:43.982+00:00",
+          "localizedDescription": "Version 2.13.0 includes all Pro features unlocked, including object tracking, feathering, and an ad-free experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12167.ipa",
+          "size": 19816315,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Colorize - Color to Old Photos",
       "bundleIdentifier": "com.photomyne.colorise",
       "developerName": "Photomyne LTD",
@@ -30781,38 +30811,6 @@
           "localizedDescription": "This build includes damage, defense, XP, and gold multipliers, along with ad removal for uninterrupted play. Based on version 2.10.51.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05949.ipa",
           "size": 590928158,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "WarShip Go: Monster Wave",
-      "bundleIdentifier": "com.TeamSparta.battleshipgo",
-      "developerName": "Teamsparta Inc.",
-      "subtitle": "Modded naval defense with unlimited resources and max damage",
-      "localizedDescription": "WarShip Go: Monster Wave is a fast-paced naval defense game where you command a warship against relentless waves of monsters. This enhanced build includes a powerful mod menu that removes resource limits and gives you the upper hand in every battle.\n\nThe mod includes unlimited currency and resources, so you never need to worry about running out of supplies. Max damage ensures your attacks hit harder, while no-death mode keeps your warship afloat. You can also adjust enemy speed to control the pace of the fight. Use these features responsibly to avoid any account issues.\n\nDive into the action with real-time combat, strategic choices, and endless enemy waves. Whether you're holding the line or turning the tide, this modded version lets you experience the game with greater freedom and power.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06142.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06144.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06143.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06141.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06139.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06140.jpg"
-      ],
-      "category": "Games",
-      "version": "0.0.45",
-      "versionDate": "2026-12-14T08:57:27.96+00:00",
-      "versionDescription": "Initial modded release based on version 0.0.45, featuring unlimited resources, max damage, no death, and enemy speed control.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06145.ipa",
-      "size": 210021586,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.0.45",
-          "date": "2026-12-14T08:57:27.96+00:00",
-          "localizedDescription": "Initial modded release based on version 0.0.45, featuring unlimited resources, max damage, no death, and enemy speed control.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06145.ipa",
-          "size": 210021586,
           "minOSVersion": "15.0"
         }
       ]
