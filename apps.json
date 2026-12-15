@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Split Screen View",
+      "bundleIdentifier": "com.shestakova.splitscreen",
+      "developerName": "Yana Shestakova",
+      "subtitle": "Dual-browser with Pro unlocked: split screen, multi-tabs, ad-free",
+      "localizedDescription": "Split Screen View is a browser that lets you divide your screen into two independent panes so you can open two websites at the same time. This enhanced build comes with all Pro features unlocked, so you can use the full dual-browser experience without a subscription.\n\nWith the Pro features unlocked, you get access to multi-tab browsing, ad-free viewing, and the ability to run two sites side by side. Watch a video while chatting, take notes during an online lecture, compare products across markets, or read news while searching for related topics — all on one screen without switching tabs. The split-screen layout is ideal for multitasking on iPad and iPhone, and the unlocked Pro access removes the need for in-app purchases or auto-renewing subscriptions.\n\nThis version includes the complete Pro feature set: multi-tab support, ad disabling, and unlimited split-screen browsing. Enjoy a cleaner, faster, and more productive browsing experience with everything unlocked from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13941.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13944.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13942.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13943.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13945.jpg"
+      ],
+      "category": "Productivity",
+      "version": "2.3.1",
+      "versionDate": "2026-12-15T15:22:34.541+00:00",
+      "versionDescription": "Version 2.3.1 includes minor stability improvements and performance adjustments. All Pro features remain unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13946.ipa",
+      "size": 7610481,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "2.3.1",
+          "date": "2026-12-15T15:22:34.541+00:00",
+          "localizedDescription": "Version 2.3.1 includes minor stability improvements and performance adjustments. All Pro features remain unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13946.ipa",
+          "size": 7610481,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Profile Picture PFP Maker",
       "bundleIdentifier": "com.eilon.ProfileStudio",
       "developerName": "Eilon Krauthammer",
@@ -30397,38 +30428,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08233.ipa",
           "size": 61083629,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Language Learning: Pingo AI",
-      "bundleIdentifier": "com.picoai.languageapp",
-      "developerName": "Pingo AI, Inc.",
-      "subtitle": "Premium unlocked AI language learning with voice chat",
-      "localizedDescription": "Pingo AI is an AI-powered language learning app that lets you practice real conversations by speaking naturally. This enhanced build unlocks all Premium features, giving you full access to the complete learning experience without restrictions.\n\nWith Premium activated, you can engage in unlimited voice conversations with the AI tutor across 25+ languages, receive instant feedback on your pronunciation and grammar, and learn practical vocabulary you will actually use. The app is designed to simulate real-life scenarios, from ordering at a café to discussing your favorite shows, helping you build confidence and fluency faster.\n\nThis version includes the full Premium feature set, allowing you to explore every lesson, conversation mode, and language course available in the app. Whether you are a beginner or looking to refine your skills, Pingo AI provides a personalized and interactive way to master a new language.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08207.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08208.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08211.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08210.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08209.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08206.jpg"
-      ],
-      "category": "Education",
-      "version": "5.4.11",
-      "versionDate": "2026-12-14T17:08:58.686+00:00",
-      "versionDescription": "Version 5.4.11 includes Premium feature activation and general bug fixes for an improved conversation experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08218.ipa",
-      "size": 41429076,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "5.4.11",
-          "date": "2026-12-14T17:08:58.686+00:00",
-          "localizedDescription": "Version 5.4.11 includes Premium feature activation and general bug fixes for an improved conversation experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08218.ipa",
-          "size": 41429076,
-          "minOSVersion": "15.1"
         }
       ]
     }
