@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Morpholio Trace - Sketch CAD",
+      "bundleIdentifier": "com.morpholioapps.trace",
+      "developerName": "Vectorworks, Inc.",
+      "subtitle": "Unlocked Pro features for sketching and CAD design",
+      "localizedDescription": "Morpholio Trace is an award-winning design and architecture app that combines the beauty and speed of sketching with the intelligence of computer-aided design (CAD). Ideal for architects, interior designers, landscape architects, industrial designers, urban planners, lighting designers, and engineers, Trace lets you develop ideas in layers, communicate through drawing markup, and work fluidly through all phases of the design process. Draw on top of images, PDFs, maps, photos, drawing sets, DWGs, 3D models, and background templates to scale using exceptional designer tools, brushes, and pens.\n\nThis enhanced version unlocks all premium features, giving you full access to Trace's advanced capabilities without any subscription. Enjoy the complete set of designer tools, including vector drawing and editing, sketched shape recognition, 3D model clipping and rendering modes, DWG import and export for CAD/BIM compatibility, and expanded layer capacity with grouping and management. All features are available immediately upon installation—simply tap purchase and cancel to unlock everything.\n\nExperience the full power of Trace with no restrictions. Whether you're sketching concepts, marking up drawings, or creating detailed CAD drawings, this unlocked build provides the entire toolkit for your creative workflow. Requires iOS 14.0 or later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11608.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11612.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11613.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11609.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11610.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11611.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "7.2",
+      "versionDate": "2026-12-15T05:17:15.732+00:00",
+      "versionDescription": "Version 7.2 includes all premium features unlocked, with the redesigned vector and raster engine, sketched shape recognition, 3D model clipping, DWG import/export, and expanded layer management. Requires iOS 14.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11614.ipa",
+      "size": 421469056,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "7.2",
+          "date": "2026-12-15T05:17:15.732+00:00",
+          "localizedDescription": "Version 7.2 includes all premium features unlocked, with the redesigned vector and raster engine, sketched shape recognition, 3D model clipping, DWG import/export, and expanded layer management. Requires iOS 14.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11614.ipa",
+          "size": 421469056,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "TapeKit - Lab of Top Widgets & GIF",
+      "bundleIdentifier": "com.widget-kid",
+      "developerName": "Pavel Serdziukou",
+      "subtitle": "Premium unlocked widget maker with GIF, video, photo & clock widgets",
+      "localizedDescription": "TapeKit lets you customize your iPhone or iPad home screen with creative widgets like GIFs, videos, photos, and clocks. This enhanced build unlocks all premium features, so you can access the full widget library and customization options without any restrictions.\n\nWith premium activated, you can bring your favorite animations to life using GIPHY's massive library, add dynamic video clips, showcase your best photos, and choose from a variety of clock designs. Personalize calendars with themes like anime, gaming, or minimalistic styles, and enjoy longer GIF loops with pinch-to-zoom trimming.\n\nSimply tap Restore Purchases to activate the premium features and start transforming your device into a unique creative canvas.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11594.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11597.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11599.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11596.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11598.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11595.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.6.0",
+      "versionDate": "2026-12-15T05:16:51.791+00:00",
+      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all widget customization options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11600.ipa",
+      "size": 138744642,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "3.6.0",
+          "date": "2026-12-15T05:16:51.791+00:00",
+          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all widget customization options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11600.ipa",
+          "size": 138744642,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "MyVocab - Learn new words",
       "bundleIdentifier": "vladchechura.VocabularyEN",
       "developerName": "Positive Mindset sp. z o. o.",
@@ -30745,64 +30809,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05494.ipa",
           "size": 25216879,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "AI Essay Writer - PaperMate",
-      "bundleIdentifier": "com.MattSutton.PaperPal",
-      "developerName": "MasterMind Software LLC",
-      "subtitle": "AI writing assistant with all premium features unlocked",
-      "localizedDescription": "PaperMate is an AI-powered writing assistant and document editor that helps you turn ideas into polished essays, emails, reports, and creative projects. This enhanced build comes with all premium features unlocked, so you can use the full AI writing toolkit without restrictions.\n\nGenerate complete drafts from a simple description, choose from built-in templates, or start from your own idea. Write and edit directly in the document editor with rich formatting, links, and attachments, then select any text and ask AI to proofread, rewrite, summarize, or adjust the tone. All advanced AI tools and editing capabilities are available from the start in this unlocked version.\n\nWhether you are drafting an academic essay, a professional email, or a creative story, PaperMate gives you a fast, flexible writing environment with every premium feature enabled.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05402.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05397.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05393.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05392.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05399.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05391.jpg"
-      ],
-      "category": "Productivity",
-      "version": "2.8.1",
-      "versionDate": "2026-12-14T08:35:57.761+00:00",
-      "versionDescription": "Version 2.8.1 includes the full AI writing assistant with all premium features unlocked, plus the refreshed document editor and expanded AI tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05473.ipa",
-      "size": 19798232,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "2.8.1",
-          "date": "2026-12-14T08:35:57.761+00:00",
-          "localizedDescription": "Version 2.8.1 includes the full AI writing assistant with all premium features unlocked, plus the refreshed document editor and expanded AI tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05473.ipa",
-          "size": 19798232,
-          "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Anemll Forge",
-      "bundleIdentifier": "com.anemll.forge",
-      "developerName": "Anemll",
-      "subtitle": "Local AI that runs offline after first model download",
-      "localizedDescription": "Anemll Forge is a local AI app that brings on-device intelligence to your iPhone. Unlike cloud-based assistants, it processes everything locally, so your data stays private and the app works even without an internet connection once the model has been downloaded for the first time.\n\nThis build is designed for high-performance devices, including iPhone 18 Pro Max and iPhone Duo, to deliver fast and responsive AI interactions. There are no injected tweaks or modifications in this version; it is the original app as provided by the developer.\n\nEnjoy a seamless AI experience that respects your privacy and works wherever you are, with no need for a constant connection.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05432.jpg",
-      "screenshotURLs": [],
-      "category": "AI & Smart Tools",
-      "version": "0.1.0",
-      "versionDate": "2026-12-14T08:35:40.225+00:00",
-      "versionDescription": "Initial release of Anemll Forge version 0.1.0, featuring local AI processing and offline functionality after the first model download.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05482.ipa",
-      "size": 2604344,
-      "minOSVersion": "27.0",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "date": "2026-12-14T08:35:40.225+00:00",
-          "localizedDescription": "Initial release of Anemll Forge version 0.1.0, featuring local AI processing and offline functionality after the first model download.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05482.ipa",
-          "size": 2604344,
-          "minOSVersion": "27.0"
         }
       ]
     }
