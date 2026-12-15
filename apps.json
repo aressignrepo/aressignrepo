@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "QIMA Value - Trading Signals",
+      "bundleIdentifier": "com.qima.finance",
+      "developerName": "QIMA Techhub Limited",
+      "subtitle": "Premium trading signals for stocks, gold & indices",
+      "localizedDescription": "QIMA Value is a comprehensive investment tool covering US stocks, gold, and global indices. This enhanced build activates premium features, giving you full access to real-time tracking, buy and sell signals, and instant alerts so you can seize market opportunities as they happen.\n\nWith premium unlocked, you can follow professional advisor strategies and portfolio combinations, receive daily market insights, and use investment consultations to make more systematic decisions. The purchase page is bypassed, so all premium capabilities are available immediately without any additional steps.\n\nStay ahead of important market moves with instant notifications, monitor key indices like the S&P 500 and Nasdaq, and build a more professional trading approach with actionable signals and expert guidance.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09866.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09870.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09868.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09871.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09867.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09869.jpg"
+      ],
+      "category": "Finance",
+      "version": "1.7.42",
+      "versionDate": "2026-12-15T03:39:38.773+00:00",
+      "versionDescription": "Premium features activated in version 1.7.42. Purchase page bypassed for immediate access to all trading signals and insights.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09872.ipa",
+      "size": 57830983,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.7.42",
+          "date": "2026-12-15T03:39:38.773+00:00",
+          "localizedDescription": "Premium features activated in version 1.7.42. Purchase page bypassed for immediate access to all trading signals and insights.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09872.ipa",
+          "size": 57830983,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Minutes AI Meeting Note Taker",
       "bundleIdentifier": "ventures.slam.minutes",
       "developerName": "Minutes AI",
@@ -30819,37 +30851,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03626.ipa",
           "size": 48841692,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "mobiSCORE Today Match Table",
-      "bundleIdentifier": "com.winjii.mobiscores",
-      "developerName": "REMAH DIGITAL SOFTWARE LLC",
-      "subtitle": "Live football scores, stats, fixtures & news with unlocked features",
-      "localizedDescription": "mobiSCORE Today Match Table delivers live football scores, match statistics, fixtures, and football news in one smart app. This enhanced build unlocks premium features, allowing you to sign in with a Google account and access all the advanced capabilities without restrictions.\n\nFollow football intelligently with live results, detailed match events including goals, cards, substitutions, VAR, and penalties. Explore team form, league standings, match channels, and comprehensive news coverage for popular leagues, teams, and players.\n\nStay updated with daily match tables, live match status, and in-depth match details. The unlocked version ensures you get the full experience with no feature limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03581.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03582.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03580.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03583.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03579.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.5.4",
-      "versionDate": "2026-12-14T08:07:11.185+00:00",
-      "versionDescription": "Unlocked premium features and bug fixes for a smoother experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03585.ipa",
-      "size": 37420360,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "2.5.4",
-          "date": "2026-12-14T08:07:11.185+00:00",
-          "localizedDescription": "Unlocked premium features and bug fixes for a smoother experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03585.ipa",
-          "size": 37420360,
-          "minOSVersion": "15.6"
         }
       ]
     }
