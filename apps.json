@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PureStatus: ByeBye Blur Status",
+      "bundleIdentifier": "com.damtechdesigns.wa.story",
+      "developerName": "DamTech Designs",
+      "subtitle": "HD WhatsApp status with premium unlocked and ad-free",
+      "localizedDescription": "PureStatus helps you post crystal-clear HD videos and photos to your WhatsApp status by compressing them precisely for WhatsApp first, so your content stays sharp instead of blurry. This enhanced build unlocks all premium features, including high-quality video compression that maintains original quality and access to the built-in AI Studio for creating festival photoshoots and WhatsApp sticker packs.\n\nWith premium activated, you can compress videos without losing quality, use the AI Studio to place yourself in 175 festival scenes with 460 poses, generate custom WhatsApp stickers from text or photos, and enjoy a cleaner video editor with a playback bar and easy-to-reach tools. The app also includes reliable subscription restoration and performance improvements.\n\nThis version is tweaked to remove ads and unlock all paid capabilities, giving you the full PureStatus experience without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10918.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10922.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10920.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10923.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10921.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10919.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2026.09",
+      "versionDate": "2026-12-15T04:37:06.862+00:00",
+      "versionDescription": "Premium features activated. Includes high-quality video compression, AI Studio, sticker maker, and ad-free experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10925.ipa",
+      "size": 64477654,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2026.09",
+          "date": "2026-12-15T04:37:06.862+00:00",
+          "localizedDescription": "Premium features activated. Includes high-quality video compression, AI Studio, sticker maker, and ad-free experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10925.ipa",
+          "size": 64477654,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Logo Maker Pro",
       "bundleIdentifier": "com.protools.Watermark",
       "developerName": "Protools LLP",
@@ -30776,38 +30808,6 @@
           "localizedDescription": "Version 0.5.1 includes the core arcade gameplay with city rebuilding, combat, and upgrade systems.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04655.ipa",
           "size": 90288296,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Punch Kick Duck+",
-      "bundleIdentifier": "com.pipsqueakgames.punchkickduckplus",
-      "developerName": "Shaun Coleman",
-      "subtitle": "Fast-paced arcade fighting with ducks and timing",
-      "localizedDescription": "Punch Kick Duck+ is a fast-paced arcade fighting game where timing is everything. The cruel Baron Tigrisso has imprisoned you in his tower, and you must fight hordes of hench-critters as you battle your way up to confront your captor. With responsive controls and quick action, you'll send foes flying in this intense score-chaser. Remember the three golden rules: PUNCH beats KICK, KICK beats DUCK, DUCK beats PUNCH. And don't forget to RUN when you meet The BEAR.\n\nThis version offers the complete arcade experience with three selectable difficulty levels, a colorful cast of characters to unbox, and support for both landscape and portrait orientations. The game is designed for quick sessions and high-score chasing, with simple controls that are easy to learn but hard to master.\n\nWhether you're a newcomer or a seasoned duck fighter, Punch Kick Duck+ delivers addictive gameplay that will keep you coming back for more.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04669.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04673.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04672.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04671.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04670.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04674.jpg"
-      ],
-      "category": "Games",
-      "version": "1.14.1",
-      "versionDate": "2026-12-14T08:18:22.739+00:00",
-      "versionDescription": "Added support for iPhone Duo.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04675.ipa",
-      "size": 96477682,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.14.1",
-          "date": "2026-12-14T08:18:22.739+00:00",
-          "localizedDescription": "Added support for iPhone Duo.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04675.ipa",
-          "size": 96477682,
           "minOSVersion": "10.0"
         }
       ]
