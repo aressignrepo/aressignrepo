@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo Air - Picture Editor",
+      "bundleIdentifier": "co.airapps.photoeditor",
+      "developerName": "Air Apps Systems",
+      "subtitle": "AI-powered photo editor with all premium features unlocked",
+      "localizedDescription": "Photo Air is an intuitive photo editor that helps you transform ordinary pictures into polished, professional-looking images. This enhanced build comes with all premium features unlocked, giving you full access to the complete editing toolkit without restrictions.\n\nUnlock the full power of AI-assisted editing, including text-to-image generation and unique avatar creation. Enjoy precision tools for cropping, rotating, and resizing, along with fine adjustments for exposure and contrast. Color enhancement tools and a wide variety of filters let you achieve the exact look you want, while quality improvement features ensure your photos stay sharp and clear.\n\nWhether you are polishing social media posts or creating standout visuals, this unlocked version delivers every tool and filter with no paywalls or limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14996.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14999.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15000.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14997.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15001.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14998.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2025.9.5",
+      "versionDate": "2026-12-15T18:34:01.114+00:00",
+      "versionDescription": "This build includes all premium features unlocked, along with the latest interface refinements and bug fixes for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15002.ipa",
+      "size": 118245666,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2025.9.5",
+          "date": "2026-12-15T18:34:01.114+00:00",
+          "localizedDescription": "This build includes all premium features unlocked, along with the latest interface refinements and bug fixes for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15002.ipa",
+          "size": 118245666,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Iconic - App Icon Changer",
       "bundleIdentifier": "com.jackminehan.customicons",
       "developerName": "Jack Minehan",
@@ -30656,38 +30688,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09121.ipa",
           "size": 1348938449,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Granny - KamoHacks",
-      "bundleIdentifier": "com.dvloper.granny",
-      "developerName": "KamoHacks",
-      "subtitle": "Horror escape with ESP, freeze, and blind Granny mods",
-      "localizedDescription": "Granny is a tense horror escape game where you must sneak out of a locked house while avoiding a terrifying pursuer who hears every sound. This enhanced KamoHacks build adds powerful mod features that give you a major advantage, making it easier to explore, locate key items, and survive.\n\nThe mod includes ESP Granny, which lets you see Granny through walls at all times, and ESP Items to instantly locate all interactive objects needed to escape. You can also freeze Granny in place to temporarily immobilize threats, and blind Granny so she won't attack or detect you, allowing you to move freely without fear.\n\nWith these tweaks, you can focus on solving puzzles and finding your way out without the constant pressure of being caught. The original five-day survival challenge remains, but now you have the tools to outsmart Granny at every turn.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09122.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09127.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09125.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09124.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09123.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09126.jpg"
-      ],
-      "category": "Games",
-      "version": "1.8.6",
-      "versionDate": "2026-12-14T23:49:14.835+00:00",
-      "versionDescription": "Added ESP Granny, ESP Items, Freeze Granny, and Blind Granny mod features for enhanced gameplay.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09128.ipa",
-      "size": 435650074,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.8.6",
-          "date": "2026-12-14T23:49:14.835+00:00",
-          "localizedDescription": "Added ESP Granny, ESP Items, Freeze Granny, and Blind Granny mod features for enhanced gameplay.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09128.ipa",
-          "size": 435650074,
-          "minOSVersion": "10.0"
         }
       ]
     }
