@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "StudyCards",
+      "bundleIdentifier": "com.cameronshemilt.StudyCards",
+      "developerName": "Cameron Shemilt",
+      "subtitle": "Premium unlocked flashcard app with iCloud storage tools",
+      "localizedDescription": "StudyCards is a powerful flashcard app that helps you create and memorize information using spaced repetition. This enhanced build unlocks premium features, giving you full access to advanced tools for managing your study materials and storage.\n\nWith premium activated, you can archive individual flashcards to keep your deck organized, improve iCloud storage management, and compress imported images and sketch previews to save valuable space. These features make it easier to maintain a large flashcard collection across your devices.\n\nThe app also includes intuitive swipe controls, import and export options, detailed study statistics, and seamless syncing across iPhone, iPad, and Mac. Personalize your cards with Markdown formatting and images for a richer learning experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09990.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09992.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09993.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09995.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09991.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09994.jpg"
+      ],
+      "category": "Education",
+      "version": "3.3.4",
+      "versionDate": "2026-12-15T03:45:54.487+00:00",
+      "versionDescription": "Premium features activated, including individual flashcard archiving, improved iCloud storage management, and image compression to save space.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09996.ipa",
+      "size": 74267397,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.3.4",
+          "date": "2026-12-15T03:45:54.487+00:00",
+          "localizedDescription": "Premium features activated, including individual flashcard archiving, improved iCloud storage management, and image compression to save space.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09996.ipa",
+          "size": 74267397,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "IPTV Player M3U8 Xtream EPG",
       "bundleIdentifier": "if.player.com",
       "developerName": "Oleksandr Danchenko",
@@ -30800,38 +30832,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03648.ipa",
           "size": 186930584,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "MyFitnessPal: Calorie Counter",
-      "bundleIdentifier": "com.myfitnesspal.mfp",
-      "developerName": "MyFitnessPal, Inc.",
-      "subtitle": "Unlocked premium features for calorie tracking & workouts",
-      "localizedDescription": "MyFitnessPal is a comprehensive calorie counter and nutrition tracker that helps you eat better, train smarter, and reach your health goals. This enhanced build unlocks premium features, giving you full access to advanced tools without restrictions.\n\nWith premium features unlocked, you can enjoy personalized guidance, detailed macro tracking, intermittent fasting tools, and powerful workout logging. The app includes a built-in AI Coach for tailored advice based on your goals and history, plus GLP-1 journey support with dose logging and reminders.\n\nTrack calories, macros, food, and workouts all in one place. Join millions of users who rely on MyFitnessPal for science-backed nutrition and healthy food inspiration.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03670.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03675.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03674.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03672.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03671.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03673.jpg"
-      ],
-      "category": "Utilities",
-      "version": "26.49.0",
-      "versionDate": "2026-12-14T08:08:31.207+00:00",
-      "versionDescription": "Unlocked premium features for enhanced tracking and coaching.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03676.ipa",
-      "size": 202385622,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "26.49.0",
-          "date": "2026-12-14T08:08:31.207+00:00",
-          "localizedDescription": "Unlocked premium features for enhanced tracking and coaching.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03676.ipa",
-          "size": 202385622,
-          "minOSVersion": "18.0"
         }
       ]
     }
