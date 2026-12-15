@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Well Dweller",
+      "bundleIdentifier": "org.nxnative.0100217023f6c000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
+      "localizedDescription": "Well Dweller is a Nintendo Switch game brought to iPhone as a standalone IPA. This build is designed for iPhone 16 and newer models and requires iOS 26 or later to run.\n\nExperience the full game on supported devices with no additional tweaks or modifications included. The package preserves the original game content and is intended for users with compatible hardware and firmware.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09223.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.2",
+      "versionDate": "2026-12-15T00:54:02.029+00:00",
+      "versionDescription": "Initial release of Well Dweller version 1.0.2 for iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09224.ipa",
+      "size": 597812166,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-15T00:54:02.029+00:00",
+          "localizedDescription": "Initial release of Well Dweller version 1.0.2 for iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09224.ipa",
+          "size": 597812166,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Trigodpats",
       "bundleIdentifier": "org.nxnative.010047a025f54000",
       "developerName": "NXNative",
@@ -31078,38 +31104,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02488.ipa",
           "size": 373749321,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "GPS Tracks",
-      "bundleIdentifier": "com.dmorneault.gpstracks",
-      "developerName": "David Morneault",
-      "subtitle": "Track routes offline with all premium features unlocked",
-      "localizedDescription": "GPS Tracks is a powerful offline navigation and route tracking app for hiking, biking, walking, running, and other outdoor activities. This enhanced build unlocks all premium features, giving you full access to advanced mapping, waypoint management, and tracking tools without any restrictions.\n\nWith all features unlocked, you can explore without limits. Store favorite destinations, navigate to waypoints, and track your outdoor adventures even without an internet connection. The app includes 3D terrain map views, custom waypoint icons, track video export, and detailed statistics to help you analyze your routes.\n\nWhether you are a photographer needing location data, a hunter or fisherman storing specific spots, or an outdoor enthusiast tracking every mile, GPS Tracks provides the tools you need. Enjoy the complete experience with no limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02801.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02800.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02804.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02803.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02799.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02802.jpg"
-      ],
-      "category": "Utilities",
-      "version": "5.2.2",
-      "versionDate": "2026-12-14T07:59:21.209+00:00",
-      "versionDescription": "This version unlocks all premium features, providing full access to advanced tracking, mapping, and customization tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02805.ipa",
-      "size": 104048033,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "5.2.2",
-          "date": "2026-12-14T07:59:21.209+00:00",
-          "localizedDescription": "This version unlocks all premium features, providing full access to advanced tracking, mapping, and customization tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02805.ipa",
-          "size": 104048033,
-          "minOSVersion": "17.0"
         }
       ]
     }
