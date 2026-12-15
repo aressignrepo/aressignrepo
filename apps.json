@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "KK Photo",
+      "bundleIdentifier": "tech.miidii.AlbumManager",
+      "developerName": "MD Studio",
+      "subtitle": "Photo manager with all premium features unlocked",
+      "localizedDescription": "KK Photo is a powerful photo organization tool that helps you keep your library tidy. This enhanced build unlocks all premium features, giving you full access to every tool without any in-app purchases.\n\nWith KK Photo you can automatically scan and delete empty albums in one click, manage folders with create, rename, move, and delete options, and organize albums by creating, renaming, moving photos, merging multiple albums, or deleting them. You can also manage individual photos by favoriting, hiding, adding to albums, or moving them, and perform batch operations across folders, albums, and photos for maximum efficiency. The app provides an easy and intuitive way to browse and manage all your pictures.\n\nAll premium features are unlocked in this version, so you can enjoy the complete photo management experience without restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12834.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12836.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12837.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12835.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.4.1",
+      "versionDate": "2026-12-15T09:56:57.382+00:00",
+      "versionDescription": "Version 2.4.1 includes all premium features unlocked and improved layout and display across different screen sizes for a more comfortable experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12838.ipa",
+      "size": 14064876,
+      "minOSVersion": "15",
+      "versions": [
+        {
+          "version": "2.4.1",
+          "date": "2026-12-15T09:56:57.382+00:00",
+          "localizedDescription": "Version 2.4.1 includes all premium features unlocked and improved layout and display across different screen sizes for a more comfortable experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12838.ipa",
+          "size": 14064876,
+          "minOSVersion": "15"
+        }
+      ]
+    },
+    {
       "name": "Perfect365: Face Makeup Editor",
       "bundleIdentifier": "com.arcsoft.Perfect365",
       "developerName": "Perfect365, Inc.",
@@ -30756,38 +30786,6 @@
           "localizedDescription": "Enhanced with a mod menu that enables free purchases and removes ads. Updated to version 12.9.5 with improved performance.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06780.ipa",
           "size": 179708871,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Search It - Hidden Objects",
-      "bundleIdentifier": "com.leap.searchit",
-      "developerName": "LEAP BILISIM TEKNOLOJILERI VE YAZILIM TICARET ANONIM SIRKETI",
-      "subtitle": "Ad-free hidden object game with unlimited coins and frozen boosters",
-      "localizedDescription": "Search It - Hidden Objects is a relaxing hidden object game where you explore beautifully designed scenes and find cleverly hidden items at your own pace. This enhanced build removes automatic ads, gives you unlimited coins, and freezes your boosters so you can enjoy uninterrupted, stress-free searching.\n\nWith unlimited coins, you can freely use hints and power-ups without worrying about running out. Boosters stay frozen, meaning their effects remain active and you never lose them during play. The ad-free experience lets you focus entirely on the game without interruptions.\n\nExplore unique environments filled with hidden objects, sharpen your observation skills, and unwind with this calm yet engaging hidden object adventure. Suitable for all ages and perfect for playing anytime, anywhere.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06755.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06758.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06759.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06754.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06757.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06756.jpg"
-      ],
-      "category": "Games",
-      "version": "1.4.20",
-      "versionDate": "2026-12-14T09:09:31.25+00:00",
-      "versionDescription": "Enhanced version 1.4.20 includes ad removal, unlimited coins, and frozen boosters for a smoother hidden object experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06760.ipa",
-      "size": 209852668,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.4.20",
-          "date": "2026-12-14T09:09:31.25+00:00",
-          "localizedDescription": "Enhanced version 1.4.20 includes ad removal, unlimited coins, and frozen boosters for a smoother hidden object experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06760.ipa",
-          "size": 209852668,
           "minOSVersion": "15.0"
         }
       ]
