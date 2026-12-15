@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Video Remover: Storage Cleaner",
+      "bundleIdentifier": "jp.shunsuke-osawa.VideoRemover",
+      "developerName": "Osawa Shunsuke",
+      "subtitle": "Trim video clips and unlock Pro cleanup tools",
+      "localizedDescription": "Video Remover: Storage Cleaner helps you find and delete large, duplicate, and unnecessary videos to free up space on your iPhone. This enhanced build adds the ability to remove specific segments from a video and unlocks all Pro features without a purchase.\n\nWith the unlocked Pro tools, you can access long video detection, exact duplicate finding, and similar video grouping to make cleanup faster. The added video trimming feature lets you cut out unwanted parts of a clip directly, giving you more control over what stays in your library. All premium categories and cleanup options are available immediately.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11886.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11887.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11889.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11888.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.2",
+      "versionDate": "2026-12-15T06:01:20.417+00:00",
+      "versionDescription": "This version includes the ability to remove specific parts of a video and unlocks all Pro features without requiring a purchase.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11890.ipa",
+      "size": 8923451,
+      "minOSVersion": "15",
+      "versions": [
+        {
+          "version": "4.2",
+          "date": "2026-12-15T06:01:20.417+00:00",
+          "localizedDescription": "This version includes the ability to remove specific parts of a video and unlocks all Pro features without requiring a purchase.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11890.ipa",
+          "size": 8923451,
+          "minOSVersion": "15"
+        }
+      ]
+    },
+    {
       "name": "Zawa: AI Video & Social Post",
       "bundleIdentifier": "com.starii.xdesign",
       "developerName": "Starii Tech Pty Ltd",
@@ -30785,38 +30815,6 @@
           "localizedDescription": "Enhanced version with 8,988 hourglasses, 8,988 hearts, and VIP activated.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05807.ipa",
           "size": 176407238,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "MonsterTrail: Hack & Slash RPG",
-      "bundleIdentifier": "com.chobit.hackslash",
-      "developerName": "ChoBit Inc.",
-      "subtitle": "Hack & slash RPG with max currency and all packs unlocked",
-      "localizedDescription": "MonsterTrail: Hack & Slash RPG is a deep monster-collecting action RPG where every foe you defeat can join your party. Fuse skills to create powerful new abilities, hunt rare gear, and build the ultimate team in a smooth one-handed hack & slash adventure. This enhanced build adds two major quality-of-life unlocks so you can focus on collecting and battling.\n\nIn this version, your in-game currency is raised to the maximum, giving you the freedom to upgrade, fuse, and gear up without grinding for coins. All packs are also unlocked at once, opening up the full range of content and bonuses from the start. Combined with the core loop of recruiting monsters, fusing skills, and chasing rare loot, these tweaks let you dive straight into the action and experiment with party builds right away.\n\nWhether you are fusing skills for the first time or optimizing an endgame squad, this build removes the usual resource barriers and lets you enjoy the hack & slash RPG at your own pace.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05823.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05824.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05826.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05825.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05827.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05828.jpg"
-      ],
-      "category": "Games",
-      "version": "1.5",
-      "versionDate": "2026-12-14T08:52:04.481+00:00",
-      "versionDescription": "Version 1.5 includes max currency and all packs unlocked for immediate access to upgrades and content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05829.ipa",
-      "size": 149395195,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.5",
-          "date": "2026-12-14T08:52:04.481+00:00",
-          "localizedDescription": "Version 1.5 includes max currency and all packs unlocked for immediate access to upgrades and content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05829.ipa",
-          "size": 149395195,
           "minOSVersion": "15.0"
         }
       ]
