@@ -12,6 +12,35 @@
   },
   "apps": [
     {
+      "name": "Photo Text & Design Editor",
+      "bundleIdentifier": "com.rommanapps.photoshotgreen",
+      "developerName": "Romman Smart Applications LLC",
+      "subtitle": "Unlocked photo editor with text, filters, stickers & effects",
+      "localizedDescription": "Photo Text & Design Editor is a powerful Arabic photo editing app that lets you add text, stickers, filters, and creative effects to your photos, making your social media posts stand out. This enhanced build unlocks all premium features, giving you full access to every tool and asset without restrictions.\n\nWith the full version unlocked, you can enjoy a wide collection of beautiful backgrounds, stunning filters, and a comprehensive set of Arabic and English fonts. Add diverse stickers, crop and resize images, focus on specific areas, apply various effects, and customize borders with adjustable tilt and color. All features are available immediately, so you can explore endless creative possibilities and make your photos uniquely yours.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14538.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14539.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14537.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0",
+      "versionDate": "2026-12-15T17:29:51.183+00:00",
+      "versionDescription": "Initial release with all premium features unlocked, including fonts, stickers, filters, backgrounds, and advanced editing tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14540.ipa",
+      "size": 38759277,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T17:29:51.183+00:00",
+          "localizedDescription": "Initial release with all premium features unlocked, including fonts, stickers, filters, backgrounds, and advanced editing tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14540.ipa",
+          "size": 38759277,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Foodventure Inc: Idle Tycoon",
       "bundleIdentifier": "com.wbg.foodventure",
       "developerName": "SayGames LTD",
@@ -30455,32 +30484,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08844.ipa",
           "size": 41695533,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "MH IPTV Player",
-      "bundleIdentifier": "com.mh.iptvplayer",
-      "developerName": "MH",
-      "subtitle": "Ad-free IPTV player for movies and series",
-      "localizedDescription": "MH IPTV Player is a media streaming app for watching movies and TV series. This enhanced build removes all advertisements so you can browse and stream without interruptions.\n\nAccess the full library using the provided login code 1518. The app is designed for smooth playback on iOS 13.0 and later, with a clean interface for finding and watching your favorite content. No ads are shown anywhere in the app, giving you an uninterrupted viewing experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08837.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.0.21",
-      "versionDate": "2026-12-14T21:16:28.956+00:00",
-      "versionDescription": "Initial release of MH IPTV Player version 1.0.21 with ad-free viewing and access code 1518 for movies and series.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08838.ipa",
-      "size": 36624434,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "1.0.21",
-          "date": "2026-12-14T21:16:28.956+00:00",
-          "localizedDescription": "Initial release of MH IPTV Player version 1.0.21 with ad-free viewing and access code 1518 for movies and series.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08838.ipa",
-          "size": 36624434,
-          "minOSVersion": "13.0"
         }
       ]
     }
