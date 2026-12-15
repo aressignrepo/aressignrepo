@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Notability: AI Notes & Study",
+      "bundleIdentifier": "com.gingerlabs.Notability",
+      "developerName": "Ginger Labs",
+      "subtitle": "Unlocked premium note-taking with AI, audio, and annotation tools",
+      "localizedDescription": "Notability is the award-winning note-taking app loved by millions, combining handwriting, typing, audio recording, and document annotation in one powerful workspace. This enhanced build unlocks premium features so you can focus on learning and working without limitations.\n\nEnjoy full access to advanced tools including AI-powered note assistance, unlimited note editing, audio recording and playback synced to your notes, and complete PDF annotation capabilities. Organize your ideas with customizable folders and subjects, and mark up documents, textbooks, and lecture slides with digital ink, highlighters, and text tools.\n\nWith all premium features opened, you can capture meetings, record lectures, and keep every idea clear, searchable, and ready when you need it. No subscription required for the full experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01795.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01792.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01794.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01793.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01796.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01797.jpg"
+      ],
+      "category": "Productivity",
+      "version": "16.16.1",
+      "versionDate": "2026-12-15T02:18:38.909+00:00",
+      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09292.ipa",
+      "size": 286410354,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "16.16.1",
+          "date": "2026-12-15T02:18:38.909+00:00",
+          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09292.ipa",
+          "size": 286410354,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "SCRL Photo Collage Maker",
       "bundleIdentifier": "com.dopedevelopment.Panels",
       "developerName": "SCRL AB",
@@ -30901,37 +30933,6 @@
           "localizedDescription": "Unlocked all premium features and added unlimited coins. Restart the app if coins do not activate immediately.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02797.ipa",
           "size": 291826543,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Noop Mail - Temporal Mail",
-      "bundleIdentifier": "com.bsmedia.noopmail",
-      "developerName": "Quang Nguyen",
-      "subtitle": "Disposable email with premium features unlocked",
-      "localizedDescription": "Noop Mail lets you instantly create a disposable temporary email address and receive emails, including photos and attachments, without revealing your real inbox. This enhanced build unlocks premium features so you can use the app without limitations.\n\nEnjoy all the benefits of a temporary email service with no ads or restrictions. Generate anonymous addresses on the fly, keep your real email clean and secure, and avoid spam, phishing, and unwanted mailings. The unlocked version provides full access to advanced capabilities for a seamless experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03005.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03009.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03007.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03008.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03006.jpg"
-      ],
-      "category": "Productivity",
-      "version": "2.3.2",
-      "versionDate": "2026-12-14T08:00:38.37+00:00",
-      "versionDescription": "Premium features unlocked for full access. Improved stability and performance.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03010.ipa",
-      "size": 24062160,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.3.2",
-          "date": "2026-12-14T08:00:38.37+00:00",
-          "localizedDescription": "Premium features unlocked for full access. Improved stability and performance.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03010.ipa",
-          "size": 24062160,
           "minOSVersion": "15.0"
         }
       ]
