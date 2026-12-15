@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Status Bar - Screenshot Editor",
+      "bundleIdentifier": "com.statusbar.app",
+      "developerName": "Status Bar",
+      "subtitle": "Pro unlocked screenshot editor with status bar overlays",
+      "localizedDescription": "Status Bar is a screenshot editor built for iOS users who want to present their screenshots in the best possible light. This enhanced build includes unlocked Pro features, giving you full access to the app's premium editing tools without restrictions.\n\nWith the Pro features unlocked, you can add polished status bar overlays, customize the look of your screenshots, and export clean, professional-looking images ready for sharing. The build also includes stability fixes to keep the editor running smoothly. If the Pro features ever appear locked after relaunching, simply close and reopen the app to restore access.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15269.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.2.0",
+      "versionDate": "2026-12-15T19:48:28.337+00:00",
+      "versionDescription": "Version 1.2.0 includes unlocked Pro features along with crash and stability fixes for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15270.ipa",
+      "size": 6941290,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-15T19:48:28.337+00:00",
+          "localizedDescription": "Version 1.2.0 includes unlocked Pro features along with crash and stability fixes for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15270.ipa",
+          "size": 6941290,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Point Blurr Background Filter",
       "bundleIdentifier": "com.pointblur.app",
       "developerName": "Point Blurr",
@@ -30833,32 +30859,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08660.ipa",
           "size": 26130597,
           "minOSVersion": "12.0"
-        }
-      ]
-    },
-    {
-      "name": "Flicstools",
-      "bundleIdentifier": "com.noxaoli.video",
-      "developerName": "Noxaoli",
-      "subtitle": "Ad-free movies and series streaming in one app",
-      "localizedDescription": "Flicstools is a streamlined entertainment app for watching movies and TV series on your iPhone or iPad. This enhanced build removes advertisements so you can browse and stream without interruptions.\n\nEnjoy a clean, distraction-free viewing experience with ad-free playback across the app. The interface keeps movie and series discovery simple, letting you jump straight into what you want to watch.\n\nThis version is designed for iOS 12.4 and later and focuses on smooth, uninterrupted entertainment with no ad clutter.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1255/icon/APP-1255-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "3.0",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 3.0 delivers an ad-free experience for watching movies and series, with improved stability and compatibility with iOS 12.4 and later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08676.ipa",
-      "size": 27735122,
-      "minOSVersion": "12.4",
-      "versions": [
-        {
-          "version": "3.0",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 3.0 delivers an ad-free experience for watching movies and series, with improved stability and compatibility with iOS 12.4 and later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08676.ipa",
-          "size": 27735122,
-          "minOSVersion": "12.4"
         }
       ]
     }
