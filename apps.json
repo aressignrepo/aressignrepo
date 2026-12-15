@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Dragon Sinker: Descendants of Legend",
+      "bundleIdentifier": "org.nxnative.0100356009860000",
+      "developerName": "NXNative",
+      "subtitle": "Classic RPG adventure with retro party building",
+      "localizedDescription": "Dragon Sinker: Descendants of Legend is a classic role-playing game where you assemble a party of adventurers, explore a vast fantasy world, and battle through turn-based combat. This build is a Nintendo Switch game ported for iPhone 16 and newer devices, requiring iOS 26 or later.\n\nRecruit and customize a diverse team of heroes, each with unique classes and abilities. Delve into dungeons, uncover hidden treasures, and engage in strategic battles against formidable foes. The game features retro-inspired pixel art, an engaging storyline, and deep party management that lets you tailor your squad to your playstyle.\n\nThis version is optimized for modern iOS hardware and delivers the full adventure experience on your iPhone. No additional tweaks or modifications are included; it is the original game running natively on supported devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09671.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.3",
+      "versionDate": "2026-12-15T02:41:03.015+00:00",
+      "versionDescription": "Initial release of Dragon Sinker: Descendants of Legend for iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09673.ipa",
+      "size": 46786001,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-15T02:41:03.015+00:00",
+          "localizedDescription": "Initial release of Dragon Sinker: Descendants of Legend for iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09673.ipa",
+          "size": 46786001,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "PXPlay Remote Play",
       "bundleIdentifier": "com.grill.psplay",
       "developerName": "Florian Grill",
@@ -30893,38 +30919,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03269.ipa",
           "size": 126730357,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Jaemy: Korean Dictionary",
-      "bundleIdentifier": "com.jaemy.koreandictionary",
-      "developerName": "Linh Nguyen",
-      "subtitle": "Unlocked premium Korean dictionary & translator",
-      "localizedDescription": "Jaemy is a comprehensive Korean dictionary and translator that makes learning Korean easier than ever. This enhanced build unlocks all premium features, giving you full access to the complete dictionary, vocabulary learning tools, and pronunciation guides without any purchase required.\n\nEnjoy countless useful features including a vast Korean dictionary, effective vocabulary memorization methods, and detailed pronunciation learning. The unlocked version removes all purchase restrictions, so you can use every premium capability immediately after installation.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03334.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03342.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03335.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03340.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03337.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03341.jpg"
-      ],
-      "category": "Education",
-      "version": "2.2.12",
-      "versionDate": "2026-12-14T08:04:05.435+00:00",
-      "versionDescription": "Unlocked premium features. Purchase bypassed for full access.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03344.ipa",
-      "size": 48510500,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "2.2.12",
-          "date": "2026-12-14T08:04:05.435+00:00",
-          "localizedDescription": "Unlocked premium features. Purchase bypassed for full access.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03344.ipa",
-          "size": 48510500,
-          "minOSVersion": "15.5"
         }
       ]
     }
