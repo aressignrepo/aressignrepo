@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Tone Studio Photo & Video Editor",
+      "bundleIdentifier": "com.toneapp.tone",
+      "developerName": "Jack Morris",
+      "subtitle": "Pro unlocked: film filters, 130+ presets & feed planner",
+      "localizedDescription": "Tone Studio is an all-in-one photo and video editor built for creators who want a curated, film-inspired aesthetic. This enhanced build unlocks all premium features, giving you full access to the complete editing toolkit without restrictions.\n\nWith the Pro features unlocked, you can explore 6 custom film cameras and 14 unique film stock filters, plus over 130 professional presets covering film-inspired, vintage, minimal, moody, and black-and-white looks. The built-in Instagram Feed Planner lets you preview your grid, manage multiple accounts, and design your layout before posting, with seamless switching between the editing studio and planner. All premium tools are available immediately—simply tap purchase and cancel to activate the unlocked state.\n\nWhether you are posting to Instagram, building a brand, or refining your personal aesthetic, Tone Studio provides everything you need in one easy-to-use app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13480.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13485.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13482.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13483.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13481.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13484.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.94",
+      "versionDate": "2026-12-15T12:43:46.563+00:00",
+      "versionDescription": "Version 4.94 includes new festive templates, bug fixes, and UI improvements, with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13486.ipa",
+      "size": 421486919,
+      "minOSVersion": "17.5",
+      "versions": [
+        {
+          "version": "4.94",
+          "date": "2026-12-15T12:43:46.563+00:00",
+          "localizedDescription": "Version 4.94 includes new festive templates, bug fixes, and UI improvements, with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13486.ipa",
+          "size": 421486919,
+          "minOSVersion": "17.5"
+        }
+      ]
+    },
+    {
       "name": "PixelLab - Short Video Editor",
       "bundleIdentifier": "com.app.inShotVideoEditor",
       "developerName": "ZipoApps",
@@ -30681,38 +30713,6 @@
           "localizedDescription": "Updated to version 26.1202.001 with PVE tweaks: No Death and One-Hit Kill for campaign and story missions.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07190.ipa",
           "size": 1261245029,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Wingrush: Glide & Graze",
-      "bundleIdentifier": "com.alejandroonieva.wingrush",
-      "developerName": "Alejandro Onieva Rodriguez",
-      "subtitle": "Fly with unlimited coins, all pilots, no death & speed control",
-      "localizedDescription": "Wingrush: Glide & Graze is a fast-paced flying reflex game where you swipe to dodge walls, climb over obstacles, and dive under bars at full speed. This enhanced build adds a set of gameplay modifiers that make every run more accessible and customizable, so you can focus on chasing high scores and perfecting your grazes.\n\nThe modded version includes faster coin earning to unlock items quickly, all pilots available from the start, a no-death mode so you can fly without fear of crashing, and adjustable flight speed to tailor the difficulty to your preference. Whether you want a relaxed glide or an intense reflex test, these tweaks let you play your way.\n\nEnjoy the original thrill of grazing walls to fill your Flow bar and slow down time, now with the freedom to experiment and progress at your own pace.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07401.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07404.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07403.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07405.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07402.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07407.jpg"
-      ],
-      "category": "Games",
-      "version": "1.5",
-      "versionDate": "2026-12-14T09:24:25.742+00:00",
-      "versionDescription": "This version includes gameplay modifiers: faster coin earning, all characters unlocked, no death, and adjustable flight speed.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07408.ipa",
-      "size": 502353998,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.5",
-          "date": "2026-12-14T09:24:25.742+00:00",
-          "localizedDescription": "This version includes gameplay modifiers: faster coin earning, all characters unlocked, no death, and adjustable flight speed.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07408.ipa",
-          "size": 502353998,
           "minOSVersion": "15.0"
         }
       ]
