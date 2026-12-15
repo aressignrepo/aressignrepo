@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "CV Maker - AI Resume Builder",
+      "bundleIdentifier": "codebuster.CV.Maker.Builder",
+      "developerName": "Codematics Services",
+      "subtitle": "AI resume builder with 30+ templates, unlocked premium features",
+      "localizedDescription": "CV Maker - AI Resume Builder helps you create a professional CV or resume directly on your iPhone or iPad and export it as a PDF ready to send. This enhanced build unlocks the premium features, giving you full access to the complete template library and AI writing tools without restrictions.\n\nChoose from 30+ designs, including clean ATS-friendly templates that applicant tracking systems can read. Enter your details once and switch designs at any time while your content stays with you. Use the AI writer to generate three versions of your personal statement or job description from a few answers, then edit them to match your voice. Customize colors, fonts, text size, and spacing, add or remove a photo, and hide or reorder any section. Keep separate CVs for different jobs and share them by email, messages, Files, or any app. The app works in 35+ languages and is suitable for students, freshers, and experienced professionals alike.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12861.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12860.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12864.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12865.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12863.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12862.jpg"
+      ],
+      "category": "Productivity",
+      "version": "3.0",
+      "versionDate": "2026-12-15T10:02:47.597+00:00",
+      "versionDescription": "Version 3.0 includes a cleaner, simpler editor, fresh template designs with ATS-friendly layouts, the AI writing assistant, expanded customization options, and improved iPad support with landscape and Split View. Premium features are unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12866.ipa",
+      "size": 13771540,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-15T10:02:47.597+00:00",
+          "localizedDescription": "Version 3.0 includes a cleaner, simpler editor, fresh template designs with ATS-friendly layouts, the AI writing assistant, expanded customization options, and improved iPad support with landscape and Split View. Premium features are unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12866.ipa",
+          "size": 13771540,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Up! Picture Editor App",
       "bundleIdentifier": "photo.up.editor.maker.app",
       "developerName": "Video editor & maker app",
@@ -30754,38 +30786,6 @@
           "localizedDescription": "Updated to version 48.4.7 with the free store feature included, allowing free in-app purchases.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06823.ipa",
           "size": 195048069,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Tiki Solitaire TriPeaks",
-      "bundleIdentifier": "com.gsn.ios.tripeaks2",
-      "developerName": "Scopely, Inc.",
-      "subtitle": "Classic TriPeaks solitaire with unlimited coins mod",
-      "localizedDescription": "Tiki Solitaire TriPeaks is the classic TriPeaks solitaire card game with thousands of levels, daily events, and friendly competition. This enhanced build includes a coin mod that gives you unlimited coins, so you can earn and spend freely as you play.\n\nWith unlimited coins, you can unlock boosters, continue levels, and progress faster without worrying about running out. Enjoy the full TriPeaks experience with the freedom to play at your own pace.\n\nThe mod is simple: coins are unlimited, allowing you to win and use them as you like. Dive into the relaxing solitaire gameplay with a helpful boost.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06846.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06845.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06849.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06847.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06850.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06848.jpg"
-      ],
-      "category": "Games",
-      "version": "17.3.1",
-      "versionDate": "2026-12-14T09:09:53.054+00:00",
-      "versionDescription": "Updated to version 17.3.1 with unlimited coins mod included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06851.ipa",
-      "size": 151143010,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "17.3.1",
-          "date": "2026-12-14T09:09:53.054+00:00",
-          "localizedDescription": "Updated to version 17.3.1 with unlimited coins mod included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06851.ipa",
-          "size": 151143010,
           "minOSVersion": "15.0"
         }
       ]
