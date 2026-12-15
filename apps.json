@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Windy.com: Weather & Radar",
+      "bundleIdentifier": "com.windytv.ios",
+      "developerName": "Windyty, SE",
+      "subtitle": "Premium weather app with all Pro features unlocked",
+      "localizedDescription": "Windy.com is a powerful weather visualization app that provides highly accurate forecasts using the world's leading weather models. This enhanced build unlocks all Premium features, giving you full access to advanced weather maps, high-resolution models, and detailed forecast tools without any subscription.\n\nWith Premium activated, you can explore more than 50 weather layers including rain radar, satellite imagery, wind animation, temperature, precipitation, and lightning tracking. Enjoy the most detailed forecasts available, sourced from trusted providers like NOAA, ECMWF, and GFS, all presented in a stunning interactive map interface.\n\nWhether you're planning a trip, monitoring storms, or just checking daily conditions, this version delivers the complete Windy experience with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10912.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10913.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10916.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10917.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10915.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10914.jpg"
+      ],
+      "category": "Utilities",
+      "version": "51.030124.24510302",
+      "versionDate": "2026-12-15T04:37:20.606+00:00",
+      "versionDescription": "Premium features activated. Enjoy full access to all advanced weather tools and high-resolution models.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10924.ipa",
+      "size": 73548938,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "51.030124.24510302",
+          "date": "2026-12-15T04:37:20.606+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full access to all advanced weather tools and high-resolution models.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10924.ipa",
+          "size": 73548938,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Legend of Mana",
       "bundleIdentifier": "org.nxnative.01003570130E2000",
       "developerName": "Square Enix",
@@ -30770,38 +30802,6 @@
           "localizedDescription": "This update adds 10 new challenging levels in the Castle of Despair, an epic new boss fight against the evil maker of the Bleak Sword, two new diabolical enemies (the Hunched Knight and fiendish tentacle demons), and new music from Jim Guthrie.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04683.ipa",
           "size": 220687813,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Delicious - Miracle of Life",
-      "bundleIdentifier": "com.gamehouse.delicious15.arcade",
-      "developerName": "GameHouse",
-      "subtitle": "Emily's heartwarming time-management arcade game",
-      "localizedDescription": "Delicious - Miracle of Life is a time-management arcade game where you help Emily balance her busy restaurant career with the arrival of a new baby. This build delivers the complete arcade experience with all the fast-paced cooking and serving challenges fans of the series expect.\n\nGuide Emily through a heartfelt story as she prepares for motherhood while keeping her customers happy. Manage orders, upgrade your kitchen, and master each level's timing to earn high scores and unlock new chapters. The game includes a full campaign of levels, charming characters, and the signature Delicious gameplay that blends strategy with a warm family narrative.\n\nWhether you are a longtime fan of the Delicious series or new to time-management games, this version offers the full arcade adventure in a compact package.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04660.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04656.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04658.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04661.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04657.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04659.jpg"
-      ],
-      "category": "Games",
-      "version": "1.8.17",
-      "versionDate": "2026-12-14T08:18:24.674+00:00",
-      "versionDescription": "Version 1.8.17 includes the full arcade game with all story chapters and levels available.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04662.ipa",
-      "size": 114960975,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.8.17",
-          "date": "2026-12-14T08:18:24.674+00:00",
-          "localizedDescription": "Version 1.8.17 includes the full arcade game with all story chapters and levels available.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04662.ipa",
-          "size": 114960975,
           "minOSVersion": "10.0"
         }
       ]
