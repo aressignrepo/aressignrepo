@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Athkari Athkar & Dua",
+      "bundleIdentifier": "com.mbh.athkari",
+      "developerName": "MBH LTD",
+      "subtitle": "Premium unlocked athkar, Quran reading, tasbih & Qibla",
+      "localizedDescription": "Athkari is a comprehensive Islamic app for daily athkar, duas, Quran reading, tasbih counting, and Qibla direction. This enhanced build unlocks all premium features, giving you full access to the complete collection of morning, evening, and sleep athkar, voice counting, session mode, customizable digital tasbih designs, and the ability to add your own athkar and duas.\n\nWith premium activated, you can enjoy an ad-free experience and unrestricted use of the Quran reader, offline Qibla compass, and Ruqyah section. The app also includes a smart voice counter that automatically tracks your dhikr as you recite aloud, along with a tap counter for manual use. Personal athkar remain editable and are saved with your backups.\n\nThis version includes the latest improvements, such as one-tap access to Ruqyah from the More page and corrected takbir counts in bedtime athkar. All features are fully unlocked for a seamless spiritual experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09517.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09520.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09518.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09519.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09515.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09516.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "4.0.5",
+      "versionDate": "2026-12-15T02:33:41.577+00:00",
+      "versionDescription": "Premium features activated. Includes Ruqyah one-tap access, editable personal athkar with backup support, and corrected takbir count in bedtime athkar.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09521.ipa",
+      "size": 40013139,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.0.5",
+          "date": "2026-12-15T02:33:41.577+00:00",
+          "localizedDescription": "Premium features activated. Includes Ruqyah one-tap access, editable personal athkar with backup support, and corrected takbir count in bedtime athkar.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09521.ipa",
+          "size": 40013139,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Lyfta Gym & Workout Tracker",
       "bundleIdentifier": "com.lyftaios",
       "developerName": "Lindberg Development AS",
@@ -30904,38 +30936,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03205.ipa",
           "size": 22885786,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "ShredFrame - Calorie Tracker",
-      "bundleIdentifier": "com.mycompany.shredframe",
-      "developerName": "ACADAI GENERAL TRADING-L.L.C-S.P.C",
-      "subtitle": "AI calorie tracker with premium features unlocked",
-      "localizedDescription": "ShredFrame is an AI-powered calorie tracker that lets you scan your meals to instantly get calorie and macro breakdowns, helping you understand exactly what you're putting into your body. This enhanced build unlocks all premium features, so you can access the full suite of tools without a subscription.\n\nSimply tap Restore Purchases to activate the unlocked features. Enjoy AI body composition analysis from uploaded photos, visualize your fitness goals with Future Frame, track progress, log workouts, and receive personalized habit suggestions—all without any paywalls.\n\nTake control of your fitness journey with AI-powered calorie tracking, body composition analysis, and goal visualization, now fully unlocked for free.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03169.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03165.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03164.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03168.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03163.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03180.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.1.2",
-      "versionDate": "2026-12-14T08:02:16.258+00:00",
-      "versionDescription": "Premium features unlocked. Tap Restore Purchases to activate all features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03202.ipa",
-      "size": 44030544,
-      "minOSVersion": "15.0.0",
-      "versions": [
-        {
-          "version": "1.1.2",
-          "date": "2026-12-14T08:02:16.258+00:00",
-          "localizedDescription": "Premium features unlocked. Tap Restore Purchases to activate all features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03202.ipa",
-          "size": 44030544,
-          "minOSVersion": "15.0.0"
         }
       ]
     }
