@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "FPS Bullet Storm",
+      "bundleIdentifier": "org.nxnative.010035502462a000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch FPS port for iPhone 16 and iOS 26+",
+      "localizedDescription": "FPS Bullet Storm is a first-person shooter originally built for Nintendo Switch, now packaged as an IPA for iPhone. This build brings the fast-paced bullet-storm action to mobile, with the same core gameplay and controls adapted for touch.\n\nThis release is specifically intended for iPhone 16 and newer models and requires iOS 26.0 or later. No additional tweaks or modifications are injected; it is a direct port of the Nintendo Switch title for compatible devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09282.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T02:15:51.451+00:00",
+      "versionDescription": "Initial release of FPS Bullet Storm for iPhone 16 and newer, requiring iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09283.ipa",
+      "size": 1618884348,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T02:15:51.451+00:00",
+          "localizedDescription": "Initial release of FPS Bullet Storm for iPhone 16 and newer, requiring iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09283.ipa",
+          "size": 1618884348,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Football Mini Stars",
       "bundleIdentifier": "org.nxnative.010098f0214b6000",
       "developerName": "NX Native",
@@ -30907,38 +30933,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03017.ipa",
           "size": 16645480,
           "minOSVersion": "15"
-        }
-      ]
-    },
-    {
-      "name": "Serenity: Guided Meditation",
-      "bundleIdentifier": "uk.co.Serenity.guided.meditation",
-      "developerName": "Olson Meditation and Mindfulness Apps Ltd",
-      "subtitle": "Unlocked premium guided meditations for mindfulness, sleep & relaxation",
-      "localizedDescription": "Serenity: Guided Meditation offers easy-to-follow guided meditations for mindfulness, sleep, and relaxation. This enhanced build unlocks all premium features, giving you full access to the complete library without restrictions.\n\nExplore a wide range of guided sessions including foundations for mindfulness and self-awareness, sleep guides with peaceful music and sounds, stress relief techniques to calm the mind and body, and quick meditations for busy days. All premium content is available immediately, with no subscription or purchase required.\n\nWhether you are new to meditation or looking to deepen your practice, Serenity provides a calm, supportive experience to help you find peace and balance in daily life.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02954.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02952.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02953.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02955.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02956.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02959.jpg"
-      ],
-      "category": "Utilities",
-      "version": "6.10.0",
-      "versionDate": "2026-12-14T08:00:32.876+00:00",
-      "versionDescription": "Unlocked all premium features for full access to guided meditations, sleep guides, and relaxation content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02975.ipa",
-      "size": 115919904,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "6.10.0",
-          "date": "2026-12-14T08:00:32.876+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to guided meditations, sleep guides, and relaxation content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02975.ipa",
-          "size": 115919904,
-          "minOSVersion": "17.6"
         }
       ]
     }
