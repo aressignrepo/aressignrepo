@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "KineMaster - AI Video Editor",
+      "bundleIdentifier": "com.kinemaster.kios",
+      "developerName": "KineMaster Corporation",
+      "subtitle": "Unlocked premium video editor with AI tools and no watermark",
+      "localizedDescription": "KineMaster is a powerful mobile video editor that lets you create professional-looking videos with AI-powered tools, multi-layer editing, and a vast library of effects. This enhanced build unlocks all premium features, giving you full access to everything KineMaster offers without restrictions.\n\nAll premium features are unlocked, including the removal of watermarks, access to the full asset store with premium overlays, transitions, and effects, and advanced editing tools like chroma key, speed control, and audio ducking. Simply sign in with any account to activate the unlocked features. Enjoy ad-free editing and export your videos in high resolution without limitations.\n\nWith AI Auto Captions, AI Text-to-Speech, AI Magic Removal, AI Magic Mask, AI Noise Removal, and more, you can streamline your workflow and produce stunning content faster. Whether you're a beginner or a pro, this unlocked version gives you the complete KineMaster experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11992.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11995.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11994.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11991.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11993.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11996.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.3.1",
+      "versionDate": "2026-12-15T06:29:21.403+00:00",
+      "versionDescription": "Version 8.3.1 includes all premium features unlocked. Sign in with any account to activate the full unlocked experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11997.ipa",
+      "size": 151625232,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "8.3.1",
+          "date": "2026-12-15T06:29:21.403+00:00",
+          "localizedDescription": "Version 8.3.1 includes all premium features unlocked. Sign in with any account to activate the full unlocked experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11997.ipa",
+          "size": 151625232,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "B612 AI Photo & Video Editor",
       "bundleIdentifier": "com.linecorp.b612",
       "developerName": "SNOW Corporation",
@@ -30789,38 +30821,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05872.ipa",
           "size": 417695590,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Court Six: 3D Volleyball Game",
-      "bundleIdentifier": "com.ideas67.courtsix",
-      "developerName": "67 Game Ideas LLC",
-      "subtitle": "Unlimited gems, gold, and AI freeze in this 3D volleyball mod",
-      "localizedDescription": "Court Six: 3D Volleyball Game brings realistic 6v6 volleyball to your iPhone, with intuitive controls for passing, spiking, blocking, and serving. This enhanced version includes unlimited gems and gold, plus an AI freeze option to control the pace of play.\n\nWith unlimited gems, you can instantly unlock premium items and upgrades without grinding. Unlimited gold lets you accelerate your progress and build your ultimate team. The AI freeze feature allows you to pause opponent movement, giving you time to strategize and execute the perfect play.\n\nEnjoy the full volleyball experience with league matches, quick games, and ranked play, now with the added benefits of unlimited resources and AI control.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05924.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05926.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05922.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05923.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05925.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05927.jpg"
-      ],
-      "category": "Games",
-      "version": "1.2.7",
-      "versionDate": "2026-12-14T08:54:05.637+00:00",
-      "versionDescription": "Added unlimited gems and gold, plus AI freeze feature for enhanced gameplay control.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05934.ipa",
-      "size": 212024561,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.2.7",
-          "date": "2026-12-14T08:54:05.637+00:00",
-          "localizedDescription": "Added unlimited gems and gold, plus AI freeze feature for enhanced gameplay control.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05934.ipa",
-          "size": 212024561,
-          "minOSVersion": "17.0"
         }
       ]
     }
