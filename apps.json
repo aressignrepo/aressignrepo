@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Plotagon Studio",
+      "bundleIdentifier": "com.plotagon.studio",
+      "developerName": "Plotagon",
+      "subtitle": "Unlocked animation studio with all Pro features",
+      "localizedDescription": "Plotagon Studio is a complete animation video creation studio that lets you bring stories to life with customizable actors, locations, and lifelike voices. This enhanced build unlocks all premium features so you can access the full creative toolkit without restrictions.\n\nAll Pro features are unlocked, including premium voices, advanced character customization, and exclusive content libraries. If features do not activate immediately after installation, simply tap Restore Purchases, close the app completely, and reopen it to enable everything.\n\nCreate professional-looking animated videos for fan fiction, original narratives, social stories, training material, educational content, and advertising. Plots serve as intuitive storyboards that help you organize, preview, and develop your story with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13095.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13096.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13100.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13097.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13098.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13099.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.7.0",
+      "versionDate": "2026-12-15T11:01:24.679+00:00",
+      "versionDescription": "Version 1.7.0 includes all premium features unlocked. If features are not active, use Restore Purchases and restart the app.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13101.ipa",
+      "size": 90016978,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-15T11:01:24.679+00:00",
+          "localizedDescription": "Version 1.7.0 includes all premium features unlocked. If features are not active, use Restore Purchases and restart the app.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13101.ipa",
+          "size": 90016978,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "PDF Maker & Document Scanner",
       "bundleIdentifier": "com.pdf.creator.app",
       "developerName": "ZOHIAGADA LTD",
@@ -30748,38 +30780,6 @@
           "localizedDescription": "Initial release of the modded version with auto-win, unlimited coins, lives, boosters, moves, and freeze moves.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07081.ipa",
           "size": 69352062,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Guidus One",
-      "bundleIdentifier": "com.izzle.go",
-      "developerName": "izzle Inc.",
-      "subtitle": "Pixel roguelike with damage, defense & coin multipliers",
-      "localizedDescription": "Guidus One is a real-time, grid-based pixel roguelike action RPG where every tile matters. Explore ever-changing dungeons, master strategic combat, and lead a diverse roster of heroes to reclaim the Royal Palace. This enhanced build includes powerful modifiers that make your adventure more rewarding and less interrupted.\n\nEnjoy a damage multiplier to boost your attack power, a defense multiplier to increase your survivability, and a coin multiplier to earn resources faster. All ads have been removed for uninterrupted gameplay, so you can focus on building your hero and conquering the dungeon.\n\nWith these tweaks, you can experiment with builds more freely, progress faster, and dive straight into the action without distractions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07021.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07026.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07022.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07023.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07024.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07025.jpg"
-      ],
-      "category": "Games",
-      "version": "1.5.6",
-      "versionDate": "2026-12-14T09:14:01.396+00:00",
-      "versionDescription": "Updated to version 1.5.6 with damage, defense, and coin multipliers plus ad removal for uninterrupted play.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07033.ipa",
-      "size": 226208310,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.5.6",
-          "date": "2026-12-14T09:14:01.396+00:00",
-          "localizedDescription": "Updated to version 1.5.6 with damage, defense, and coin multipliers plus ad removal for uninterrupted play.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07033.ipa",
-          "size": 226208310,
           "minOSVersion": "15.0"
         }
       ]
