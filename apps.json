@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Silver Axe",
+      "bundleIdentifier": "org.nxnative.01006d601f594000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
+      "localizedDescription": "Silver Axe is a Nintendo Switch game brought to iPhone as a standalone IPA. This build is specifically adapted for iPhone 16 and newer models and requires iOS 26 or later to run.\n\nNo additional tweaks or modifications are included in this package. It delivers the original game experience with the compatibility adjustments needed for modern iPhone hardware.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09334.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "2.0.3",
+      "versionDate": "2026-12-15T02:25:24.2+00:00",
+      "versionDescription": "Version 2.0.3 provides compatibility for iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09335.ipa",
+      "size": 877118752,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-12-15T02:25:24.2+00:00",
+          "localizedDescription": "Version 2.0.3 provides compatibility for iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09335.ipa",
+          "size": 877118752,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Lyfta Gym & Workout Tracker",
       "bundleIdentifier": "com.lyftaios",
       "developerName": "Lindberg Development AS",
@@ -30906,38 +30932,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02938.ipa",
           "size": 249023192,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Calendar Photo Frames",
-      "bundleIdentifier": "com.quick7store.mycalenderframes",
-      "developerName": "Himanshu Yadav",
-      "subtitle": "Unlocked calendar photo frame editor with all premium features",
-      "localizedDescription": "Calendar Photo Frames lets you create personalized calendars by decorating your photos with beautiful frames. This enhanced build unlocks all premium features, giving you full access to every frame, effect, and customization option without any restrictions.\n\nWith the unlocked version, you can choose from a wide variety of static and animated frames, rotate, scale, zoom, and drag your photos to fit perfectly, and capture new images directly from the camera. All premium frame packs and advanced editing tools are available immediately.\n\nEnjoy a seamless experience with the latest UI improvements and full support for iPhone Duo devices, making it easy to design stunning calendar photos for any occasion.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02990.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02992.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02991.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02995.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02994.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02993.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.4",
-      "versionDate": "2026-12-14T08:01:14.361+00:00",
-      "versionDescription": "Unlocked all premium features. Added full support for iPhone Duo devices, improved UI, fixed bugs, and introduced new animated frames.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02997.ipa",
-      "size": 145995468,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "3.4",
-          "date": "2026-12-14T08:01:14.361+00:00",
-          "localizedDescription": "Unlocked all premium features. Added full support for iPhone Duo devices, improved UI, fixed bugs, and introduced new animated frames.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02997.ipa",
-          "size": 145995468,
-          "minOSVersion": "17.6"
         }
       ]
     }
