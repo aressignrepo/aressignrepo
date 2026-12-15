@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Trash Punk",
+      "bundleIdentifier": "org.nxnative.01008d801d9e6000",
+      "developerName": "NxNative",
+      "subtitle": "Nintendo Switch game ported to iPhone 16 and newer",
+      "localizedDescription": "Trash Punk is a Nintendo Switch game brought to iPhone, delivering the full action-packed experience on mobile. This build is a direct port of the Switch title, letting you play the complete game on your device.\n\nThis version is designed specifically for iPhone 16 and newer models and requires iOS 26 or later to run. No additional tweaks or modifications are included; it is a straight port of the original game for compatible devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09258.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.1.0",
+      "versionDate": "2026-12-15T01:41:33.875+00:00",
+      "versionDescription": "Initial release of Trash Punk version 1.1.0 for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09259.ipa",
+      "size": 180114451,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-15T01:41:33.875+00:00",
+          "localizedDescription": "Initial release of Trash Punk version 1.1.0 for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09259.ipa",
+          "size": 180114451,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Hot Rider Racing Simulator",
       "bundleIdentifier": "org.nxnative.010022801dea4000",
       "developerName": "NXNative",
@@ -30975,38 +31001,6 @@
           "localizedDescription": "Unlocked all premium features for full access to dictionary and translation tools.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02930.ipa",
           "size": 10028069,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Video 2 MP3 Converter - FAST",
-      "bundleIdentifier": "com.apphouse.videotoaudioInt",
-      "developerName": "Adeeb Haddad",
-      "subtitle": "Convert video to MP3 with all premium features unlocked",
-      "localizedDescription": "Video 2 MP3 Converter - FAST turns any video into high-quality MP3 audio and saves it directly on your device for offline listening anytime, anywhere. This enhanced build unlocks all premium features, giving you full access to every conversion tool without restrictions.\n\nEnjoy unlimited video-to-MP3 conversion, create custom ringtones from your favorite songs, import files from cloud services, and use the integrated music player with background playback. The app supports most video formats and makes sharing your MP3 files quick and easy.\n\nWith all premium features unlocked, you can convert, listen offline, and manage your audio library without interruptions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02922.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02924.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02923.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02925.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02926.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02927.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "5.9",
-      "versionDate": "2026-12-14T08:00:02.528+00:00",
-      "versionDescription": "Premium features unlocked for full access to all conversion tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02931.ipa",
-      "size": 28618545,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.9",
-          "date": "2026-12-14T08:00:02.528+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all conversion tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02931.ipa",
-          "size": 28618545,
           "minOSVersion": "15.0"
         }
       ]
