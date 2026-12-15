@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "1Blocker Ad Blocker",
+      "bundleIdentifier": "com.khanov.BlockerX",
+      "developerName": "1Blocker LLC",
+      "subtitle": "Premium ad blocker with all features unlocked",
+      "localizedDescription": "1Blocker is a powerful Safari content blocker that removes obtrusive ads, sneaky trackers, and annoying page elements so you can browse faster and safer. This enhanced build unlocks all premium features, giving you full access to advanced blocking rules and customization without any subscription.\n\nWith premium activated, you can block ads across websites, stop trackers from following you, and hide unwanted elements like cookie banners and social widgets. The app works natively with Safari, so blocking is fast and efficient without draining your battery.\n\nSimply enable the filters you want and let 1Blocker handle the rest. It automatically updates its blocking rules in the background, keeping your protection current with no extra effort.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09758.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09760.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09762.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09763.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09761.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09759.jpg"
+      ],
+      "category": "Utilities",
+      "version": "6.7.2",
+      "versionDate": "2026-12-15T03:36:45.076+00:00",
+      "versionDescription": "Premium features activated. Ad blocker and tracker protection fully unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09765.ipa",
+      "size": 62342668,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "6.7.2",
+          "date": "2026-12-15T03:36:45.076+00:00",
+          "localizedDescription": "Premium features activated. Ad blocker and tracker protection fully unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09765.ipa",
+          "size": 62342668,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Clearify AI Photo Restorer",
       "bundleIdentifier": "com.restoreoldphotos",
       "developerName": "Ege Alp",
@@ -30815,38 +30847,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03521.ipa",
           "size": 114273968,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "CollaNote: Notes & PDF Markup",
-      "bundleIdentifier": "net.quochuywdm.collanote496",
-      "developerName": "Zauberberg Lab Company Limited",
-      "subtitle": "Unlocked premium note-taking, PDF markup & planning tools",
-      "localizedDescription": "CollaNote is a powerful note-taking app packed with a wide range of tools for note-taking, PDF markup, digital planning, and flashcards. This enhanced build unlocks premium features so you can enjoy the full experience without restrictions.\n\nWrite with 25+ pens and brushes, use the handwriting stabilizer for smooth writing, and access the infinite Arc Menu for Apple Pencil Pro and Gen 2. Import and mark up PDFs, PPTs, DOCs, and images, scan physical documents, and export notes to PDF. Create flashcards with audio and images, use the translation tool supporting over 90 languages, and explore beautiful planners.\n\nAll premium tools and features are unlocked in this version, giving you complete access to the app's full potential for productivity and creativity.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03445.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03442.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03447.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03427.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03415.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03438.jpg"
-      ],
-      "category": "Productivity",
-      "version": "5.1.2",
-      "versionDate": "2026-12-14T08:05:12.477+00:00",
-      "versionDescription": "Unlocked premium features for full access to all note-taking and PDF markup tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03454.ipa",
-      "size": 150571258,
-      "minOSVersion": "18.6",
-      "versions": [
-        {
-          "version": "5.1.2",
-          "date": "2026-12-14T08:05:12.477+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all note-taking and PDF markup tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03454.ipa",
-          "size": 150571258,
-          "minOSVersion": "18.6"
         }
       ]
     }
