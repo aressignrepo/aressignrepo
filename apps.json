@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Captions AI Edits Your Video",
+      "bundleIdentifier": "boomer.Smart-Video",
+      "developerName": "Captions, LLC",
+      "subtitle": "AI video editor with premium features unlocked",
+      "localizedDescription": "Captions is an AI-powered video editor that makes professional-quality editing accessible to everyone. This enhanced build unlocks premium features, giving you full access to AI video editing tools without restrictions. Import videos or generate content from scratch using text-to-video, create AI actors or personal avatars, and let the AI editor handle cuts, B-roll, and sound design automatically.\n\nWith premium features activated, you can use the AI edit feature to automatically refine your videos, describe desired changes to the chat-based editor, and produce polished content effortlessly. The app applies editorial intelligence to cut scenes, overlay B-roll, and integrate sounds based on your video, saving you hours of manual editing.\n\nNote: Features that require points may not work; use the restore purchases option to enable premium capabilities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09500.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09505.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09501.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09503.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09502.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09504.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "13.46.0",
+      "versionDate": "2026-12-15T02:33:10.556+00:00",
+      "versionDescription": "Premium features activated. Use restore purchases if needed.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09506.ipa",
+      "size": 120710798,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "13.46.0",
+          "date": "2026-12-15T02:33:10.556+00:00",
+          "localizedDescription": "Premium features activated. Use restore purchases if needed.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09506.ipa",
+          "size": 120710798,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "SCRL Photo Collage Maker",
       "bundleIdentifier": "com.dopedevelopment.Panels",
       "developerName": "SCRL AB",
@@ -30904,38 +30936,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03206.ipa",
           "size": 14265693,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Phlow: Film & RAW Pro Camera",
-      "bundleIdentifier": "com.app.phlow",
-      "developerName": "Phlow, Inc.",
-      "subtitle": "Unlocked pro camera with RAW, film profiles & sets",
-      "localizedDescription": "Phlow is a professional camera and filter app that gives you powerful RAW shooting, real-time film emulations, and non-destructive editing that syncs directly with your Photos library. This enhanced build unlocks the premium features so you can use the full pro camera experience without restrictions.\n\nShoot stunning images in PhlowRAW with your favorite profiles and film emulations in real time. Create and shoot with your own Sets, and enjoy the full-frame viewfinder, faster RAW saves, and the new blur tool with angle control. Everything you capture saves straight to the Photos app, and RAW photos keep their original RAW file for maximum quality.\n\nWith PhlowSync, edits are saved non-destructively to the original photo in your library, so there are no duplicate files and you can change or undo any edit at any time. This unlocked version gives you access to all pro color profiles, presets, and advanced camera controls.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03085.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03086.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03087.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03090.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03089.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03088.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.0.2",
-      "versionDate": "2026-12-14T08:01:55.527+00:00",
-      "versionDescription": "Unlocked premium features. Includes 3:2 ratio, faster RAW saves, full-frame viewfinder, and new blur tool with angle control.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03103.ipa",
-      "size": 119526536,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "3.0.2",
-          "date": "2026-12-14T08:01:55.527+00:00",
-          "localizedDescription": "Unlocked premium features. Includes 3:2 ratio, faster RAW saves, full-frame viewfinder, and new blur tool with angle control.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03103.ipa",
-          "size": 119526536,
-          "minOSVersion": "18.0"
         }
       ]
     }
