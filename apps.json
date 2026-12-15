@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Instories: AI Photo & Video",
+      "bundleIdentifier": "ylee.studio.instories",
+      "developerName": "Ylee Studio LTD",
+      "subtitle": "AI photo & video editor with all premium features unlocked",
+      "localizedDescription": "Instories is an all-in-one AI-powered photo and video editor built for bloggers, influencers, small businesses, and social media creators. With thousands of ready-made templates and intuitive editing tools, anyone can produce professional-looking content for Instagram, TikTok, Facebook, Snapchat, and more without any design skills.\n\nThis enhanced build unlocks all premium features, giving you full access to the complete template library, advanced AI tools, and every editing capability without restrictions. Create stunning posts, stories, and Reels with customizable templates, AI-powered photo expansion and object removal, smooth slow-motion video, and a rich collection of music and effects. Swipe through AI results to compare them, and enjoy a streamlined workflow that makes content creation faster and easier than ever.\n\nWhether you are designing holiday graphics, business promotions, online education materials, or lifestyle content, Instories provides the inspiration, source materials, and editing power you need in one place.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11983.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11987.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11985.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11984.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11988.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11986.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.136.0",
+      "versionDate": "2026-12-15T06:26:31.911+00:00",
+      "versionDescription": "This version includes unlocked premium features, improved AI photo expansion and object removal, smoother slow-motion video, and new holiday templates and music options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11989.ipa",
+      "size": 200140287,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "5.136.0",
+          "date": "2026-12-15T06:26:31.911+00:00",
+          "localizedDescription": "This version includes unlocked premium features, improved AI photo expansion and object removal, smoother slow-motion video, and new holiday templates and music options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11989.ipa",
+          "size": 200140287,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "TouchRetouch",
       "bundleIdentifier": "com.advasoft.touchretouch",
       "developerName": "ADVA Soft GmbH",
@@ -30789,38 +30821,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05934.ipa",
           "size": 212024561,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Maximus 2",
-      "bundleIdentifier": "com.fourfats.maximus2",
-      "developerName": "Four Fats",
-      "subtitle": "Beat 'em up with free characters, skins & bonus stages",
-      "localizedDescription": "Maximus 2 is a fantasy beat-em-up that focuses on crunchy, satisfying combat, capturing the spirit of classic brawlers in one memorable experience. Fight solo or with up to 4 players in cooperative multiplayer. This enhanced build unlocks premium content from the start, including free characters, free skins, and bonus rewards for advanced stages, so you can dive straight into the action with your favorite heroes.\n\nEnjoy the full roster of heroes with their own roles and weapons—the tank, the wrestler, the magician, the outlaw, the healer, and the ninja—all available without additional cost. The mod also grants access to all skins for free, letting you customize your fighters and stand out in co-op battles. Additionally, advanced stages reward you with extra bonuses, giving you more loot and progression perks as you fight through the story.\n\nWith seamless transitions between areas, real-time multiplayer, and teamwork-focused gameplay, Maximus 2 delivers a polished arcade combat experience. This tweaked version removes barriers, giving you immediate access to characters, skins, and stage rewards so you can focus on mastering the fight.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05950.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05953.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05952.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05951.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05955.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05954.jpg"
-      ],
-      "category": "Games",
-      "version": "2612.13",
-      "versionDate": "2026-12-14T08:53:47.988+00:00",
-      "versionDescription": "This build includes unlocked free characters and skins, plus bonus rewards for advanced stages. Enjoy the full Maximus 2 experience with all premium content available from the start.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05956.ipa",
-      "size": 214946714,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2612.13",
-          "date": "2026-12-14T08:53:47.988+00:00",
-          "localizedDescription": "This build includes unlocked free characters and skins, plus bonus rewards for advanced stages. Enjoy the full Maximus 2 experience with all premium content available from the start.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05956.ipa",
-          "size": 214946714,
-          "minOSVersion": "15.0"
         }
       ]
     }
