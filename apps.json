@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Revive: Animate Photo & Face",
+      "bundleIdentifier": "com.metacortext.Revive",
+      "developerName": "RefaceAI Limited",
+      "subtitle": "Unlocked AI photo animation with all premium features",
+      "localizedDescription": "Revive is a photo animator that turns your still pictures into fun AI videos. Make them move, sing, and dance in just a few taps. This enhanced build unlocks all premium features, giving you full access to every animation, filter, and AI effect without any restrictions.\n\nWith all features unlocked, you can enjoy the complete AI video generator: turn your pictures into animated stories, make your photo dance to trendy beats, create funny lip sync videos with your favourite songs, and try AI effects that transform you into a mermaid, a warrior, or a historic painting. You can also add a 3D view to your photo or make it fly right out of the frame. Create animated greeting cards for any occasion, including birthdays, Christmas, anniversaries, and New Year celebrations. Give your photos a voice and make them talk or sing, or turn your dog or cat into a talking character. All premium content is available with no in-app purchases required.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12472.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12476.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12477.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12475.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12473.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12474.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.20.0",
+      "versionDate": "2026-12-15T08:28:16.54+00:00",
+      "versionDescription": "Version 4.20.0 includes all premium features unlocked and general improvements for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12478.ipa",
+      "size": 92034544,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "4.20.0",
+          "date": "2026-12-15T08:28:16.54+00:00",
+          "localizedDescription": "Version 4.20.0 includes all premium features unlocked and general improvements for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12478.ipa",
+          "size": 92034544,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "VideoLUT",
       "bundleIdentifier": "com.xcstudio.LUT-Master",
       "developerName": "Enrique Garcia",
@@ -30782,38 +30814,6 @@
           "localizedDescription": "Enhanced version with God Mode enabled, allowing you to pass through enemy fire without taking any damage. Includes the latest game content and improvements from version 101.15.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06374.ipa",
           "size": 234384174,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Frost Valley: Merge & Story",
-      "bundleIdentifier": "com.liteorange.frostvalley",
-      "developerName": "Tuyoo Games (HK) Limited",
-      "subtitle": "Cozy merge game with frozen coins and energy",
-      "localizedDescription": "Frost Valley: Merge & Story is a cozy merge puzzle game where you help a chilly valley recover after a long winter. Merge items, follow story steps, and restore frosty homes and scenes to bring warmth and color back to the valley. This enhanced build includes a built-in mod that freezes your in-game coins and energy, so you can play without worrying about running out of resources.\n\nWith frozen coins, your money stays intact inside the game, letting you spend freely on merges and upgrades. Frozen energy means you can keep playing without draining your energy bar, so you can enjoy longer sessions and progress through chapters at your own pace. The mod is applied automatically, with no extra setup required.\n\nEnjoy the relaxing merge gameplay, meet friends starting over, and watch each frozen corner come alive again. Whether you are restoring homes or joining cozy events, this version lets you focus on the story and creativity without resource limits.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06434.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06439.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06436.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06435.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06437.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06438.jpg"
-      ],
-      "category": "Games",
-      "version": "1.19.0",
-      "versionDate": "2026-12-14T09:02:25.522+00:00",
-      "versionDescription": "Version 1.19.0 includes the frozen coins and frozen energy mod, allowing you to play without spending resources. Enjoy the latest story content and improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06440.ipa",
-      "size": 182213501,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.19.0",
-          "date": "2026-12-14T09:02:25.522+00:00",
-          "localizedDescription": "Version 1.19.0 includes the frozen coins and frozen energy mod, allowing you to play without spending resources. Enjoy the latest story content and improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06440.ipa",
-          "size": 182213501,
           "minOSVersion": "15.0"
         }
       ]
