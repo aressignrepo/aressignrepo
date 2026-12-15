@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Summarify AI For YouTube",
+      "bundleIdentifier": "nz.digitaltools.Tube-GPT",
+      "developerName": "Digital Tools Ltd",
+      "subtitle": "AI YouTube summaries with premium features unlocked",
+      "localizedDescription": "Summarify is an AI-powered app that generates concise summaries of YouTube videos, saving you time and helping you grasp key insights effortlessly. This enhanced build unlocks all premium features, giving you full access to advanced summarization styles, AI chat, and export options without any restrictions.\n\nWith premium activated, you can summarize YouTube clips using AI, ask questions about video content, search for key moments, and export summaries to PDF or Markdown. The app supports over 15 different summary styles, from simple overviews to detailed data extraction, making it a powerful tool for students, researchers, and professionals.\n\nEnjoy an ad-free experience and all premium capabilities unlocked, including chapter summaries and transcript-based navigation. Whether you need quick takeaways or in-depth analysis, Summarify delivers accurate and coherent summaries powered by cutting-edge AI technology.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10784.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10788.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10789.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10787.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10786.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10785.jpg"
+      ],
+      "category": "Productivity",
+      "version": "3.15",
+      "versionDate": "2026-12-15T04:29:27.887+00:00",
+      "versionDescription": "Premium features activated. Summarize YouTube clips using AI with all advanced styles and export options unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10790.ipa",
+      "size": 28972035,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "3.15",
+          "date": "2026-12-15T04:29:27.887+00:00",
+          "localizedDescription": "Premium features activated. Summarize YouTube clips using AI with all advanced styles and export options unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10790.ipa",
+          "size": 28972035,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "Athkari Premium",
       "bundleIdentifier": "com.mbh.athkari",
       "developerName": "MBH LTD",
@@ -30786,37 +30818,6 @@
           "localizedDescription": "Enhanced version 1.3.1 with all features unlocked. Includes performance improvements and better deep linking.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04583.ipa",
           "size": 18933755,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Yoga Wave",
-      "bundleIdentifier": "com.flyingnayeem.yoga",
-      "developerName": "Mosaic S.r.l.",
-      "subtitle": "Premium yoga workouts unlocked, ad-free and fully personalized",
-      "localizedDescription": "Yoga Wave is a complete at-home yoga studio that builds short, expert-designed routines around your level and goals. This enhanced build unlocks the full premium experience, so every plan, class, and guided session is available from the moment you open the app, with no ads interrupting your flow.\n\nPractice with personalized programs for beginners through advanced yogis, follow along with clear pose guidance, and track your progress as your strength and flexibility improve. All premium features are enabled, giving you unrestricted access to the complete workout library and deeper yoga content without a subscription.\n\nWhether you have five minutes or a full hour, Yoga Wave adapts to your schedule and helps you build a consistent, mindful practice at home.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04573.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04577.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04572.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04563.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04551.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "11.16.1",
-      "versionDate": "2026-12-14T08:15:05.626+00:00",
-      "versionDescription": "Premium features are unlocked in this version, with stability fixes for a smoother workout experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04584.ipa",
-      "size": 27229861,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "11.16.1",
-          "date": "2026-12-14T08:15:05.626+00:00",
-          "localizedDescription": "Premium features are unlocked in this version, with stability fixes for a smoother workout experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04584.ipa",
-          "size": 27229861,
           "minOSVersion": "10.0"
         }
       ]
