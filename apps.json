@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "AI Home - AI Interior Design",
+      "bundleIdentifier": "bhs.interiorsketcherdecorating.com",
+      "developerName": "Interior Sketch",
+      "subtitle": "AI interior design with all premium features unlocked",
+      "localizedDescription": "AI Home is an AI-powered interior design app that helps you reimagine rooms, generate decorating concepts, and explore new looks for your home. This enhanced build unlocks the premium features so you can use the full design experience without restrictions.\n\nAll paid features are open, giving you access to the app's interior design tools and AI-generated room ideas. The build also includes stability fixes to help the app run smoothly on your device.\n\nWhether you are planning a renovation or simply looking for inspiration, AI Home makes it easy to visualize and create beautiful interior spaces.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13821.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.0",
+      "versionDate": "2026-12-15T14:41:23.455+00:00",
+      "versionDescription": "Initial release of the enhanced build with all premium features unlocked and stability fixes applied.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13822.ipa",
+      "size": 22627451,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T14:41:23.455+00:00",
+          "localizedDescription": "Initial release of the enhanced build with all premium features unlocked and stability fixes applied.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13822.ipa",
+          "size": 22627451,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Pic Stitch - Screenshot Stitch",
       "bundleIdentifier": "bhs.photostitchingtool.com",
       "developerName": "BHS Photo Stitching Tool",
@@ -30458,38 +30484,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08035.ipa",
           "size": 192588645,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Knight Survivor",
-      "bundleIdentifier": "com.zykj.princessknight",
-      "developerName": "MOBIBRAIN TECHNOLOGY PTE. LTD.",
-      "subtitle": "Roguelike RPG with max attack, unlimited gems & all weapons",
-      "localizedDescription": "Knight Survivor is a tactical roguelike survival RPG where you battle cunning dragons and powerful bosses to rescue the princess. This enhanced build comes with a full mod menu that unlocks the game's progression systems from the start, giving you maximum attack power, unlimited resources, and every weapon available.\n\nInside this version you get max attack and attack speed, unlimited gems, gold, and energy, plus unlimited attack toolkits, weapon experience, and all key types including premium, legendary, and wish keys. All weapons are unlocked so you can experiment with any loadout immediately. Whether you want to breeze through dragon fights or test endgame builds without grinding, this tweaked build removes the resource barriers and lets you focus on strategy and combat.\n\nEvery run still delivers the roguelike challenge and tactical depth of the original, but with the freedom to play at your own pace and power level.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07923.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07927.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07924.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07928.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07926.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07925.jpg"
-      ],
-      "category": "Games",
-      "version": "1.2.5",
-      "versionDate": "2026-12-14T09:33:59.535+00:00",
-      "versionDescription": "Version 1.2.5 includes the enhanced mod menu with max attack, unlimited resources, unlimited keys, and all weapons unlocked, along with general stability fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07930.ipa",
-      "size": 408133275,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.2.5",
-          "date": "2026-12-14T09:33:59.535+00:00",
-          "localizedDescription": "Version 1.2.5 includes the enhanced mod menu with max attack, unlimited resources, unlimited keys, and all weapons unlocked, along with general stability fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07930.ipa",
-          "size": 408133275,
-          "minOSVersion": "15.0"
         }
       ]
     }
