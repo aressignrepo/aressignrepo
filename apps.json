@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Idealize: AI Art Generator",
+      "bundleIdentifier": "com.plavlabs.idealize",
+      "developerName": "Plav Labs",
+      "subtitle": "AI art generator with all premium features unlocked",
+      "localizedDescription": "Idealize is an AI art generator that turns your text prompts into unique digital artwork. This enhanced build unlocks the premium features, so you can generate images with AI without restrictions.\n\nAll Pro features are open in this version, giving you full access to the AI image generation tools. Stability fixes have also been applied to keep the app running smoothly on your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13837.jpg",
+      "screenshotURLs": [],
+      "category": "AI & Smart Tools",
+      "version": "3.0",
+      "versionDate": "2026-12-15T14:50:25.939+00:00",
+      "versionDescription": "Version 3.0 unlocks all premium features and includes stability and crash fixes for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13838.ipa",
+      "size": 17960413,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-15T14:50:25.939+00:00",
+          "localizedDescription": "Version 3.0 unlocks all premium features and includes stability and crash fixes for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13838.ipa",
+          "size": 17960413,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Adobe Premiere Rush",
       "bundleIdentifier": "com.adobe.rush",
       "developerName": "Adobe",
@@ -30428,38 +30454,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07679.ipa",
           "size": 1087233876,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Police Station IDLE",
-      "bundleIdentifier": "com.SekGames.PoliceStationIDLE",
-      "developerName": "SEKGAMES",
-      "subtitle": "Run your police station with a built-in cheat menu and 20+ cheats",
-      "localizedDescription": "Police Station IDLE is a time-management simulation game where you build and run your own police station, manage officers, upgrade facilities, and work your way up from rookie cop to police chief. This enhanced build includes a built-in debug menu that unlocks over 20 cheats, giving you direct control over your progression and resources.\n\nThe cheat menu lets you activate more than 20 different cheats to customize your experience. Use it to speed up your rise through the ranks, boost your budget, or experiment with different strategies without the usual grind. Whether you want to fast-track your law enforcement empire or simply play around with the game's mechanics, the debug menu puts the power in your hands.\n\nAll the core gameplay remains intact: patrol the streets, make arrests, manage jail cells, recruit new officers, and expand your station. With the added cheat menu, you can enjoy the game your way and focus on building the ultimate police station.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08008.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08011.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08013.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08010.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08009.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08012.jpg"
-      ],
-      "category": "Games",
-      "version": "1.6.5",
-      "versionDate": "2026-12-14T09:34:28.633+00:00",
-      "versionDescription": "Initial release of the enhanced build with a built-in debug menu featuring over 20 cheats.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08014.ipa",
-      "size": 263666392,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.6.5",
-          "date": "2026-12-14T09:34:28.633+00:00",
-          "localizedDescription": "Initial release of the enhanced build with a built-in debug menu featuring over 20 cheats.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08014.ipa",
-          "size": 263666392,
-          "minOSVersion": "15.0"
         }
       ]
     }
