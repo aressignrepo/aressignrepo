@@ -12,6 +12,34 @@
   },
   "apps": [
     {
+      "name": "Graphite 3D - Spatial AI CAD",
+      "bundleIdentifier": "com.graphitedesignlabs.graphitear",
+      "developerName": "Graphite Design Labs Inc.",
+      "subtitle": "Unlocked AR CAD with generative 3D and Siri control",
+      "localizedDescription": "Graphite 3D is an augmented reality CAD app for iPhone, iPad, and Apple Vision Pro that lets you create, edit, and explore spatial 3D designs directly in your environment. This enhanced build unlocks all premium features, giving you full access to the complete design toolkit without any in-app purchases.\n\nWith the unlocked Pro features, you can use generative 3D to describe an object and have it generated directly in your scene, turn text labels into editable 3D geometry, and create or resize objects using Siri and Shortcuts. Design on a shared 3D canvas, walk around your work, view creations from any angle, mark up interiors, plan at true scale, and block out objects as large as buildings. Capture photos and videos and export your work to desktop CAD, modeling, animation, VFX, and game-development applications.\n\nThis version is ideal for architects, interior designers, contractors, real estate professionals, urban planners, location scouts, and VFX or game studios who need powerful spatial design tools on the go. All premium features are unlocked and ready to use immediately.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12621.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12622.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.7",
+      "versionDate": "2026-12-15T09:02:37.295+00:00",
+      "versionDescription": "Version 2.7 includes all premium features unlocked, along with bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12623.ipa",
+      "size": 7312096,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-15T09:02:37.295+00:00",
+          "localizedDescription": "Version 2.7 includes all premium features unlocked, along with bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12623.ipa",
+          "size": 7312096,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Adobe Lightroom for iPad",
       "bundleIdentifier": "com.adobe.lrmobile",
       "developerName": "Adobe Inc.",
@@ -30782,38 +30810,6 @@
           "localizedDescription": "Version 4.9.1 includes weaker enemies and unlimited coins for a more relaxed deck-building experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06524.ipa",
           "size": 255025068,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Dog Escape: Pet Dog Games",
-      "bundleIdentifier": "gg.sunday.dog.escape.puzzle",
-      "developerName": "Sunday.gg",
-      "subtitle": "Puppy rescue puzzle with free in-app purchases unlocked",
-      "localizedDescription": "Dog Escape: Pet Dog Games is a cozy puppy care and puzzle adventure where you rescue, adopt, and raise adorable dogs. This enhanced build includes a built-in mod menu that unlocks free in-app purchases, letting you enjoy premium items and progress without spending real money.\n\nRaise your pup from scruffy to happy by feeding, washing, petting, and playing with toys. Solve quick puzzle challenges to sneak past obstacles, collect coins, and rescue more dogs while expanding your puppy shelter. With the mod menu enabled, you can activate the free purchase hack at any time to unlock customizations, rewards, and other paid content instantly.\n\nTo use the mod, simply open the mod menu and toggle the hack on. All features are designed to make your pet care experience more relaxing and rewarding.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06574.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06579.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06575.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06577.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06576.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06578.jpg"
-      ],
-      "category": "Games",
-      "version": "1.66.0",
-      "versionDate": "2026-12-14T09:05:02.418+00:00",
-      "versionDescription": "Version 1.66.0 includes the free purchase mod menu and general bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06580.ipa",
-      "size": 166331292,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.66.0",
-          "date": "2026-12-14T09:05:02.418+00:00",
-          "localizedDescription": "Version 1.66.0 includes the free purchase mod menu and general bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06580.ipa",
-          "size": 166331292,
           "minOSVersion": "15.0"
         }
       ]
