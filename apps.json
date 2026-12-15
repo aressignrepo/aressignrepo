@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Wukong Sun: Black Legend",
+      "bundleIdentifier": "org.nxnative.01004ab0214ca000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch action game ported for iPhone 16 and newer",
+      "localizedDescription": "Wukong Sun: Black Legend is an action-packed adventure game featuring the legendary Monkey King. This build brings the Nintendo Switch experience to iPhone, letting you dive into fast-paced combat and exploration on the go.\n\nThis version is specifically optimized for iPhone 16 and newer models and requires iOS 26.0 or later to run. No additional tweaks or modifications are included; it is a direct port of the original game for compatible devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09204.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T00:42:23.499+00:00",
+      "versionDescription": "Initial release of Wukong Sun: Black Legend for iPhone 16 and newer, requiring iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09205.ipa",
+      "size": 125947481,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T00:42:23.499+00:00",
+          "localizedDescription": "Initial release of Wukong Sun: Black Legend for iPhone 16 and newer, requiring iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09205.ipa",
+          "size": 125947481,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Cozy Battle Royale 2026",
       "bundleIdentifier": "org.nxnative.01008820281b4000",
       "developerName": "NxNative",
@@ -31114,38 +31140,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02705.ipa",
           "size": 101433797,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Offline Music Player",
-      "bundleIdentifier": "com.offlinemusic",
-      "developerName": "Md Zakir Hossain",
-      "subtitle": "Ad-free offline music player with lifetime unlock",
-      "localizedDescription": "Offline Music Player is a powerful music player for the songs you already own. Import your MP3, FLAC, WAV, AAC and M4A files and play them anywhere, fully offline, straight from your device. This enhanced build removes all ads and unlocks lifetime premium features, so you can enjoy uninterrupted listening without any interruptions.\n\nWith this tweaked version, you get an ad-free experience and lifetime activation, meaning no more banners or pop-ups while browsing your library or playing music. All core features remain intact, including Wi-Fi transfer, cloud import, and support for multiple audio formats, now with the added benefit of a completely clean interface.\n\nEnjoy your music collection without distractions. The app starts instantly and keeps playing on a flight, in the subway, or wherever the day takes you, now with all premium benefits unlocked for life.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02791.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02795.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02796.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02793.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02792.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02794.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "4.0.3",
-      "versionDate": "2026-12-14T07:59:02.099+00:00",
-      "versionDescription": "This version removes all ads and unlocks lifetime premium features for an uninterrupted listening experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02798.ipa",
-      "size": 53943625,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "4.0.3",
-          "date": "2026-12-14T07:59:02.099+00:00",
-          "localizedDescription": "This version removes all ads and unlocks lifetime premium features for an uninterrupted listening experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02798.ipa",
-          "size": 53943625,
-          "minOSVersion": "18.0"
         }
       ]
     }
