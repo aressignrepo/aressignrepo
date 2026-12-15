@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Liquid Player Save Video",
+      "bundleIdentifier": "ru.alex-gra.LiquidPlayer",
+      "developerName": "Alexandr Graschenkov",
+      "subtitle": "Ad-free video player with downloads, subtitles & AI translation",
+      "localizedDescription": "Liquid Player is a versatile video player that supports all major formats, letting you save videos to your device and watch them anytime, anywhere. This enhanced build unlocks all premium features, so you can enjoy an ad-free experience with full access to streaming, downloading, audio track and subtitle selection, gesture controls, and more.\n\nWith premium activated, you can watch and download videos from the internet, including YouTube and TEDx, and load them for offline viewing. The app includes instant subtitle and text translation, an offline Arabic AI translator, Chromecast support, and Wi-Fi file transfer from your computer. All ads are removed for uninterrupted playback.\n\nAdditional premium capabilities include enhanced privacy options, subtitle scrubbing, and a built-in browser for searching videos. The app is ideal for language learners thanks to its on-tap translation and offline translator features.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09883.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09885.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09882.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09884.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09886.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.6.9",
+      "versionDate": "2026-12-15T03:39:57.526+00:00",
+      "versionDescription": "Premium features are now unlocked in this build, including ad-free playback, offline downloads, and the AI translator.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09887.ipa",
+      "size": 52657261,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.6.9",
+          "date": "2026-12-15T03:39:57.526+00:00",
+          "localizedDescription": "Premium features are now unlocked in this build, including ad-free playback, offline downloads, and the AI translator.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09887.ipa",
+          "size": 52657261,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "QIMA Value - Trading Signals",
       "bundleIdentifier": "com.qima.finance",
       "developerName": "QIMA Techhub Limited",
@@ -30819,38 +30850,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03669.ipa",
           "size": 66148451,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Steps Air: Step & Walk Tracker",
-      "bundleIdentifier": "co.airapps.steps",
-      "developerName": "Air Apps Systems",
-      "subtitle": "Unlocked premium step tracker with daily activity insights",
-      "localizedDescription": "Steps Air is your personal walking coach and step tracker that automatically counts your daily steps, calories burned, and walking distance. This enhanced build unlocks premium features so you can access all advanced tracking tools without restrictions.\n\nWith the premium features unlocked, you can enjoy personalized walking plans, detailed progress tracking, and all activity insights in one clean interface. The app works indoors and outdoors, helping you stay motivated and achieve your fitness goals.\n\nTrack your steps, estimate calories, monitor distance, and celebrate your achievements with a fully unlocked experience designed to support a healthier lifestyle.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03614.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03617.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03616.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03615.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03618.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03619.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "2026.11.6",
-      "versionDate": "2026-12-14T08:07:17.37+00:00",
-      "versionDescription": "Premium features unlocked in this build. Enjoy full access to all tracking tools and personalized plans.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03626.ipa",
-      "size": 48841692,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "2026.11.6",
-          "date": "2026-12-14T08:07:17.37+00:00",
-          "localizedDescription": "Premium features unlocked in this build. Enjoy full access to all tracking tools and personalized plans.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03626.ipa",
-          "size": 48841692,
-          "minOSVersion": "16.6"
         }
       ]
     }
