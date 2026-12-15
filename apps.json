@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Werewolf Hunter: Survive The Howl",
+      "bundleIdentifier": "org.nxnative.010079c02352a000",
+      "developerName": "NXNative",
+      "subtitle": "Survive the night as a werewolf hunter in this Switch port",
+      "localizedDescription": "Werewolf Hunter: Survive The Howl is a tense survival game where you play as a hunter facing a night of werewolf attacks. This build is a Nintendo Switch game ported to iOS, bringing the full console experience to your iPhone.\n\nThis version is designed for iPhone 16 and newer models and requires iOS 26.0 or later to run. It includes the complete game as originally released on Nintendo Switch, with no additional modifications or injected tweaks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09231.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T01:03:31.036+00:00",
+      "versionDescription": "Initial release of the Nintendo Switch port for iOS, version 1.0.0. Compatible with iPhone 16 and newer running iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09232.ipa",
+      "size": 934430344,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T01:03:31.036+00:00",
+          "localizedDescription": "Initial release of the Nintendo Switch port for iOS, version 1.0.0. Compatible with iPhone 16 and newer running iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09232.ipa",
+          "size": 934430344,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Fountains",
       "bundleIdentifier": "org.nxnative.010063302712a000",
       "developerName": "Nintendo",
@@ -31054,38 +31080,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02875.ipa",
           "size": 35366951,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Dualgram",
-      "bundleIdentifier": "com.just2us.dualgram",
-      "developerName": "Just2us Pte Ltd",
-      "subtitle": "Record front and back cameras simultaneously, unlocked",
-      "localizedDescription": "Dualgram lets you record multiple cameras on your iPhone at the same time, perfect for vlogs, reaction videos, interviews, and capturing both yourself and the scene without editing. This enhanced build unlocks premium features so you can use the front and back cameras simultaneously during recording with no limitations.\n\nThe unlocked version enables simultaneous front and back camera recording, giving you full access to all premium capabilities. Create multi-cam content for Instagram, TikTok, Snapchat, YouTube, and more with ease.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02862.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02867.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02866.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02863.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02865.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02864.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2.5.2",
-      "versionDate": "2026-12-14T07:59:32.507+00:00",
-      "versionDescription": "Unlocked premium features for simultaneous front and back camera recording.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02868.ipa",
-      "size": 10146679,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "2.5.2",
-          "date": "2026-12-14T07:59:32.507+00:00",
-          "localizedDescription": "Unlocked premium features for simultaneous front and back camera recording.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02868.ipa",
-          "size": 10146679,
-          "minOSVersion": "17.0"
         }
       ]
     }
