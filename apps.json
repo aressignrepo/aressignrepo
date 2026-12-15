@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Epic Empire: Tower Defence",
+      "bundleIdentifier": "org.nxnative.010064002330a000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch tower defense game for iPhone 16 and iOS 26+",
+      "localizedDescription": "Epic Empire: Tower Defence is a Nintendo Switch tower defense game brought to iPhone. This build is designed for iPhone 16 and newer devices and requires iOS 26 or later.\n\nBuild and upgrade your defenses, manage resources, and hold off waves of enemies in a full tower defense experience. The IPA is provided as a direct installable package with no additional tweaks or modifications injected.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09212.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T00:50:19.86+00:00",
+      "versionDescription": "Initial release of Epic Empire: Tower Defence version 1.0.0 for iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09213.ipa",
+      "size": 175012343,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T00:50:19.86+00:00",
+          "localizedDescription": "Initial release of Epic Empire: Tower Defence version 1.0.0 for iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09213.ipa",
+          "size": 175012343,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Aidan In Danger",
       "bundleIdentifier": "org.nxnative.0100c5102050c000",
       "developerName": "NXNative",
@@ -31090,38 +31116,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02753.ipa",
           "size": 96024049,
           "minOSVersion": "16"
-        }
-      ]
-    },
-    {
-      "name": "SHAREit: Transfer, Share Files",
-      "bundleIdentifier": "com.lenovo.anyshare",
-      "developerName": "SHAREit Technologies Co. Ltd",
-      "subtitle": "Premium unlocked file transfer with super-fast sharing",
-      "localizedDescription": "SHAREit is a super-fast, data-free and safe app to transfer big files, photos, videos, music, and more between devices. Trusted by billions of users worldwide, it offers secure file sharing without quality loss. This enhanced build unlocks premium features, giving you the full experience without restrictions.\n\nWith premium activated, you can enjoy all the advanced capabilities of SHAREit without any limitations. Transfer files between mobile, web, and PC at incredible speeds, manage your files with the built-in file manager, and clean your phone to free up storage space. The premium unlock ensures you get the best performance and all features available.\n\nShare apps, documents, and media effortlessly with speeds up to 200 times faster than Bluetooth. The intuitive interface makes it easy to share and receive files without any data consumption, making it the perfect tool for all your file transfer needs.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02807.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02806.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02808.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02809.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02810.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02811.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.19.48",
-      "versionDate": "2026-12-14T07:59:13.629+00:00",
-      "versionDescription": "Premium features unlocked for full access to all SHAREit capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02812.ipa",
-      "size": 82208802,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "3.19.48",
-          "date": "2026-12-14T07:59:13.629+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all SHAREit capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02812.ipa",
-          "size": 82208802,
-          "minOSVersion": "13.0"
         }
       ]
     }
