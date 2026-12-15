@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Vision Board 2027 Maker: Visus",
+      "bundleIdentifier": "co.happus.visusApp",
+      "developerName": "HAPPUS LLC",
+      "subtitle": "Premium unlocked: vision board templates and goal tracking",
+      "localizedDescription": "Visus is a vision board and goal tracker app that helps you turn your 2027 aspirations into a visual board and actionable steps. This enhanced build unlocks all premium features, giving you full access to the complete template library and advanced tools without any restrictions.\n\nWith the premium features unlocked, you can place your own photos into professionally designed templates to create a board that truly reflects your personal vision. The app includes ready-made templates for career, health, love, money, travel, and growth, each pre-filled with photos, affirmations, and first steps that you can customize. Beyond the board, Visus helps you break each goal into manageable tasks with deadlines, track your daily progress on the Focus tab, maintain streaks, and monitor the health of every goal with clear status indicators.\n\nThis version removes all paywalls, so you can enjoy the full Visus experience from the start. Create unlimited vision boards, access every template, and use all goal-tracking features to stay motivated and on track throughout the year.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12457.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12462.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12459.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12461.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12458.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12460.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "2.1.2",
+      "versionDate": "2026-12-15T08:24:04.094+00:00",
+      "versionDescription": "Version 2.1.2 includes all premium features unlocked, allowing you to use photo templates and access the full template library without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12463.ipa",
+      "size": 84930626,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.1.2",
+          "date": "2026-12-15T08:24:04.094+00:00",
+          "localizedDescription": "Version 2.1.2 includes all premium features unlocked, allowing you to use photo templates and access the full template library without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12463.ipa",
+          "size": 84930626,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Video Star Editor",
       "bundleIdentifier": "com.iappstudio.videoshop",
       "developerName": "Tarika Sultana",
@@ -30783,38 +30815,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06360.ipa",
           "size": 262126173,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Last Warning: Tower Defense",
-      "bundleIdentifier": "com.ozgames.towerdefense",
-      "developerName": "Safa Oz",
-      "subtitle": "Unlimited coins, lives, free towers, no ads",
-      "localizedDescription": "Last Warning: Tower Defense is a story-driven tower defense game where cute aliens race toward Earth and you must build defenses to stop them. This enhanced build includes a mod menu that gives you unlimited coins, unlimited lives, immunity from death, stronger tower damage, free tower construction and upgrades, and ad-free gameplay.\n\nWith these tweaks, you can enjoy the full campaign without grinding for resources. Build and upgrade any tower for free, survive every wave with unlimited lives and invincibility, and deal massive damage to enemies. The mod menu lets you toggle these features on or off, giving you complete control over your experience.\n\nExperience all 150 levels across 5 chapters, each with unique weapons and enemies, without interruptions from ads. Whether you want to relax and enjoy the story or challenge yourself with overpowered defenses, this version lets you play your way.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06411.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06410.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06415.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06412.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06414.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06413.jpg"
-      ],
-      "category": "Games",
-      "version": "1.1.25",
-      "versionDate": "2026-12-14T09:02:20.189+00:00",
-      "versionDescription": "Initial release of the modded version with unlimited coins, lives, immunity, stronger damage, free towers, and ad removal.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06417.ipa",
-      "size": 140832167,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.1.25",
-          "date": "2026-12-14T09:02:20.189+00:00",
-          "localizedDescription": "Initial release of the modded version with unlimited coins, lives, immunity, stronger damage, free towers, and ad removal.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06417.ipa",
-          "size": 140832167,
-          "minOSVersion": "16.0"
         }
       ]
     }
