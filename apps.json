@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Anylight - AI Photo Editor",
+      "bundleIdentifier": "com.anylight.app",
+      "developerName": "ZipoApps",
+      "subtitle": "AI photo editor with all premium features unlocked",
+      "localizedDescription": "Anylight is a powerful AI-driven photo editor that combines advanced retouching, makeup tools, and creative effects in one intuitive app. This enhanced build unlocks all premium features so you can access the full editing suite without restrictions. If premium access does not activate automatically, simply tap Restore Purchases to enable everything.\n\nWith all features unlocked, you can transform portraits with detailed face retouching including skin smoothing, face width and chin adjustments, lip, nose, and eye scaling, eye-bag removal, eye shine, eyebrow reshaping and darkening, teeth whitening, and face shadow and highlight tuning. Explore creative makeup options such as contour, lip color, eye color and contact lenses, foundation and skin tone adjustments, plus mood-changing effects. General-purpose tools like auto-enhance, background change and blur, and a wide range of filters are also fully available.\n\nWhether you are refining a selfie or editing a full portrait, Anylight gives you professional-level control with a simple, satisfying workflow. All premium tools are unlocked in this version, making it easy to experiment with every feature and achieve polished results.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13854.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13856.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13858.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13855.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13857.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13859.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.2.1",
+      "versionDate": "2026-12-15T15:03:26.512+00:00",
+      "versionDescription": "Version 2.2.1 includes all premium features unlocked. If premium access does not activate automatically, use Restore Purchases to enable it.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13860.ipa",
+      "size": 112197904,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-12-15T15:03:26.512+00:00",
+          "localizedDescription": "Version 2.2.1 includes all premium features unlocked. If premium access does not activate automatically, use Restore Purchases to enable it.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13860.ipa",
+          "size": 112197904,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Aesthetic Photo Filters - Nost",
       "bundleIdentifier": "app.nost",
       "developerName": "Akash Jain",
@@ -30399,37 +30431,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07805.ipa",
           "size": 941233175,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Carpet Bombing - Bomber Attack",
-      "bundleIdentifier": "com.StaffanEkvall.CarpetBombing",
-      "developerName": "Synthetic Mind AB",
-      "subtitle": "Bomber game with free in-app purchases unlocked",
-      "localizedDescription": "Carpet Bombing - Bomber Attack is an action-packed bomber game where you pilot an aircraft, engage enemy forces, and unleash destruction across randomly generated maps. This enhanced build includes a free in-app purchase mod that unlocks all premium content at no cost.\n\nTo activate the free purchases, simply enable the feature from the in-game mod menu. Once enabled, you can obtain all in-app purchases for free, giving you instant access to upgrades, power-ups, and any other paid items without spending real money. The game itself offers varied enemies like soldiers, tanks, helicopters, and airplanes, along with destructible terrain and intuitive touch controls. No internet connection is required, and there are no interrupting ads.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08101.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08102.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08098.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08099.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08096.jpg"
-      ],
-      "category": "Games",
-      "version": "270",
-      "versionDate": "2026-12-14T09:34:46.647+00:00",
-      "versionDescription": "Updated to version 270 with free in-app purchase functionality. Enable the mod from the in-game menu to access all paid content for free.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08103.ipa",
-      "size": 63857722,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "270",
-          "date": "2026-12-14T09:34:46.647+00:00",
-          "localizedDescription": "Updated to version 270 with free in-app purchase functionality. Enable the mod from the in-game menu to access all paid content for free.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08103.ipa",
-          "size": 63857722,
-          "minOSVersion": "15.0"
         }
       ]
     }
