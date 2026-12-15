@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AI Captions for Videos: VidCap",
+      "bundleIdentifier": "io.fadel.VidCap",
+      "developerName": "Fadel.io OU",
+      "subtitle": "AI video captions & translation with premium unlocked",
+      "localizedDescription": "VidCap adds accurate automatic subtitles to your videos in seconds, helping you boost engagement on Instagram, TikTok, and other social platforms. This enhanced build unlocks premium features, including AI-powered video translation, so you can reach a global audience without limitations.\n\nWith premium activated, you can translate videos using AI, generate ultra-accurate captions in over 100 languages, and enjoy unlimited video duration. Customize text fonts, styles, and animations, add your own logo or watermark, and preview your design before exporting.\n\nAdditional premium capabilities include AI Eye Contact, video teleprompter, background noise removal, custom video backgrounds, 4K export, and transcription export in Text, SRT, and VTT formats.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11014.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11019.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11016.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11017.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11015.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11018.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.237",
+      "versionDate": "2026-12-15T10:41:44.042+00:00",
+      "versionDescription": "Version 1.0.237 includes all premium features unlocked, along with general bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13010.ipa",
+      "size": 40879098,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "1.0.237",
+          "date": "2026-12-15T10:41:44.042+00:00",
+          "localizedDescription": "Version 1.0.237 includes all premium features unlocked, along with general bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13010.ipa",
+          "size": 40879098,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Design Lab: Logo Graphic Maker",
       "bundleIdentifier": "com.apperto.piclabhd",
       "developerName": "Onelight Apps CY Ltd",
@@ -9887,38 +9919,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11034.ipa",
           "size": 33310544,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "AI Captions for Videos: VidCap",
-      "bundleIdentifier": "io.fadel.VidCap",
-      "developerName": "Fadel.io OU",
-      "subtitle": "AI video captions & translation with premium unlocked",
-      "localizedDescription": "VidCap adds accurate automatic subtitles to your videos in seconds, helping you boost engagement on Instagram, TikTok, and other social platforms. This enhanced build unlocks premium features, including AI-powered video translation, so you can reach a global audience without limitations.\n\nWith premium activated, you can translate videos using AI, generate ultra-accurate captions in over 100 languages, and enjoy unlimited video duration. Customize text fonts, styles, and animations, add your own logo or watermark, and preview your design before exporting.\n\nAdditional premium capabilities include AI Eye Contact, video teleprompter, background noise removal, custom video backgrounds, 4K export, and transcription export in Text, SRT, and VTT formats.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11014.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11019.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11016.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11017.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11015.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11018.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.0.236",
-      "versionDate": "2026-12-15T04:41:38.371+00:00",
-      "versionDescription": "Premium features activated, including AI video translation. Bug fixes and improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11020.ipa",
-      "size": 38617563,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "1.0.236",
-          "date": "2026-12-15T04:41:38.371+00:00",
-          "localizedDescription": "Premium features activated, including AI video translation. Bug fixes and improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11020.ipa",
-          "size": 38617563,
-          "minOSVersion": "16.4"
         }
       ]
     },
