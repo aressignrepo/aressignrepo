@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "WhatsApp Watusi N",
+      "bundleIdentifier": "net.whatsapp.WhatsApp",
+      "developerName": "WhatsApp Inc.",
+      "subtitle": "Enhanced WhatsApp with Watusi tweaks and unlocked features",
+      "localizedDescription": "WhatsApp Watusi N is a modified version of WhatsApp that integrates the latest Watusi tweak, offering enhanced customization and privacy controls. This build includes the full Watusi feature set, unlocked and activated, allowing you to personalize your messaging experience beyond the standard app.\n\nWith Watusi, you can enjoy advanced options such as hiding your online status, disabling read receipts, customizing the interface, and much more. The tweak also provides tools to manage your privacy, appearance, and chat behavior, giving you greater control over how you use WhatsApp.\n\nThis version is pre-activated, so you can access all Watusi features without additional steps. Experience WhatsApp with expanded functionality and a tailored interface that puts you in charge.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04913.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04915.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04918.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04917.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04914.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04916.jpg"
+      ],
+      "category": "Social",
+      "version": "26.47.74",
+      "versionDate": "2026-12-15T05:03:42.933+00:00",
+      "versionDescription": "Updated to WhatsApp version 26.47.74 with the new Watusi tool integrated and fully activated.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11387.ipa",
+      "size": 189611358,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "26.47.74",
+          "date": "2026-12-15T05:03:42.933+00:00",
+          "localizedDescription": "Updated to WhatsApp version 26.47.74 with the new Watusi tool integrated and fully activated.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11387.ipa",
+          "size": 189611358,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "InShot - Video Editor",
       "bundleIdentifier": "com.camerasideas.InstaShot",
       "developerName": "SHANTANU PTE. LTD.",
@@ -30747,38 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05213.ipa",
           "size": 84296987,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "X (Twitter) DL",
-      "bundleIdentifier": "com.atebits.Tweetie2",
-      "developerName": "X Corp.",
-      "subtitle": "Ad-free X with video downloads, privacy & hidden tabs",
-      "localizedDescription": "X (formerly Twitter) is the social network where you follow breaking news, live events, and trending conversations as they happen. This enhanced build adds a full media downloader and a set of privacy and quality-of-life tweaks on top of the standard X experience, so you can save content and browse with fewer interruptions.\n\nDownload videos from public and private accounts in multiple quality options, and save voice tweets as video files. The app removes ads from your timeline, lets you confirm before following, liking, or unliking, and lets you view accounts that have blocked you. Preview audio can be controlled, videos no longer loop automatically after finishing, and the typing indicator in direct messages can be disabled. Links open directly in Safari, and the whole app can be locked behind Face ID or a passcode for extra privacy.\n\nSeveral hidden features are also enabled, including the Garage tab and voice messages in direct messages, giving you a more complete and customizable X experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05147.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05145.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05148.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05149.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05150.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05146.jpg"
-      ],
-      "category": "Social",
-      "version": "12.29",
-      "versionDate": "2026-12-14T08:31:25.63+00:00",
-      "versionDescription": "Version 12.29 includes the full media downloader, ad removal, privacy controls, app lock, and hidden feature unlocks such as the Garage tab and voice messages in DMs.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05151.ipa",
-      "size": 257693323,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "12.29",
-          "date": "2026-12-14T08:31:25.63+00:00",
-          "localizedDescription": "Version 12.29 includes the full media downloader, ad removal, privacy controls, app lock, and hidden feature unlocks such as the Garage tab and voice messages in DMs.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05151.ipa",
-          "size": 257693323,
-          "minOSVersion": "15.0"
         }
       ]
     }
