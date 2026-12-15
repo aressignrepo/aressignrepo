@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Aidan In Danger",
+      "bundleIdentifier": "org.nxnative.0100c5102050c000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game ported to iPhone 16 and newer",
+      "localizedDescription": "Aidan In Danger is a Nintendo Switch game brought to iPhone as a playable port. This build runs on iPhone 16 and newer models and requires iOS 26 or later.\n\nThis is a direct game port with no additional tweaks or modifications. It delivers the original Nintendo Switch gameplay experience on supported iPhone hardware.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09210.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T00:48:31.01+00:00",
+      "versionDescription": "Initial release of Aidan In Danger version 1.0.0 for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09211.ipa",
+      "size": 161693015,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T00:48:31.01+00:00",
+          "localizedDescription": "Initial release of Aidan In Danger version 1.0.0 for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09211.ipa",
+          "size": 161693015,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Defend The Rook",
       "bundleIdentifier": "org.nxnative.0100806017374000",
       "developerName": "NXNative",
@@ -31096,38 +31122,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02812.ipa",
           "size": 82208802,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "One4Wall: 4K & Live Wallpapers",
-      "bundleIdentifier": "one4studio.wallpaper.one4wall",
-      "developerName": "VUK ANDRIC PR STUDIO ZA GRAFICKI DIZAJN I IZRADU VEB SAJTOVA One4Studio CUPRIJA",
-      "subtitle": "Unlocked premium themes, widgets & AI wallpapers",
-      "localizedDescription": "One4Wall transforms your iPhone with stunning 4K wallpapers, live wallpapers, complete device themes, and customizable widgets. This enhanced build unlocks all premium features, so you can sign in with any account and immediately access the full library without restrictions.\n\nEnjoy the AI wallpaper generator to create unique designs from your imagination, apply cohesive theme packs with custom app icons and matching widgets, and browse a premium collection of 4K Ultra wallpapers, 8K desktop wallpapers, and HD live wallpapers with motion. All curated categories including Nature, Abstract, Minimal, Dark, Light, and Aesthetic are fully available.\n\nPersonalize your home screen with multiple widget sizes and styles, including clock widgets, photo widgets, and aesthetic widgets. Mix and match to create your perfect layout, with daily fresh content and no feature limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02737.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02735.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02738.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02734.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02736.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02739.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "5.1.25",
-      "versionDate": "2026-12-14T07:59:09.041+00:00",
-      "versionDescription": "Unlocked all premium features. Sign in with any account to access the full wallpaper, theme, and widget library.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02752.ipa",
-      "size": 113395366,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "5.1.25",
-          "date": "2026-12-14T07:59:09.041+00:00",
-          "localizedDescription": "Unlocked all premium features. Sign in with any account to access the full wallpaper, theme, and widget library.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02752.ipa",
-          "size": 113395366,
-          "minOSVersion": "17.0"
         }
       ]
     }
