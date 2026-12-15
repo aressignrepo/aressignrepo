@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Whacking Hell!",
+      "bundleIdentifier": "org.nxnative.010041301f1a8000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch action game ported to iPhone 16 and newer",
+      "localizedDescription": "Whacking Hell! is a fast-paced action game originally built for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build runs on iOS 26.0 and above, delivering the full game experience on supported hardware.\n\nThis is a direct port of the Nintendo Switch title with no additional tweaks or modifications injected. It is intended for users with compatible devices who want to play Whacking Hell! on their iPhone.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09278.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T02:07:01.484+00:00",
+      "versionDescription": "Initial release of Whacking Hell! version 1.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09279.ipa",
+      "size": 608503975,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T02:07:01.484+00:00",
+          "localizedDescription": "Initial release of Whacking Hell! version 1.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09279.ipa",
+          "size": 608503975,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "One Piece: Pirate Warriors 3 Deluxe Edition",
       "bundleIdentifier": "org.nxnative.0100774009cf6000",
       "developerName": "Bandai Namco Entertainment",
@@ -30917,38 +30943,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02996.ipa",
           "size": 18386939,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Analogue – Film Camera",
-      "bundleIdentifier": "Cristian-Teichner.Analogue",
-      "developerName": "Cristian Teichner",
-      "subtitle": "Unlocked cinematic Log camera with all pro features",
-      "localizedDescription": "Analogue is a camera app built around Log capture, giving you cinematic colour, soft roll-offs, and natural contrast straight from the camera. This enhanced build unlocks all premium features, so you can enjoy the full Analogue experience without restrictions.\n\nWith all features unlocked, you get access to three capture modes: Cine (Log) for softer, less processed photos, Pro (Bayer RAW) for sharper, more detailed images, and Opal, which combines both with native RAW capture and a live Apple Log preview on supported devices. The Opal Image Pipeline delivers accurate colour and smooth tonal gradations from live preview to final image.\n\nCapture photos and videos in LOG for cinematic dynamic range and subtle colour. No filters, tone mapping, or over-sharpening—just real-time filmic results as you shoot. Perfect for photographers who want cinematic photos, a softer look, and images that don’t need editing.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02908.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02913.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02914.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02910.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02912.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02911.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.7",
-      "versionDate": "2026-12-14T08:00:28.639+00:00",
-      "versionDescription": "This version unlocks all premium features, giving you full access to the Opal Image Pipeline, CineColor, and all capture modes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02928.ipa",
-      "size": 72199923,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "1.7",
-          "date": "2026-12-14T08:00:28.639+00:00",
-          "localizedDescription": "This version unlocks all premium features, giving you full access to the Opal Image Pipeline, CineColor, and all capture modes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02928.ipa",
-          "size": 72199923,
-          "minOSVersion": "18.0"
         }
       ]
     }
