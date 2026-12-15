@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "HTTPBot: API & HTTP Client",
+      "bundleIdentifier": "com.behindtechlines.HTTPBot",
+      "developerName": "Arvindh Sukumar",
+      "subtitle": "Premium unlocked API client with HTTP, WebSocket & MCP support",
+      "localizedDescription": "HTTPBot is a powerful API client and debugger that lets you send HTTP/HTTPS requests, connect to WebSockets, browse and invoke remote MCP servers, inspect JSON and HTML responses, and debug APIs directly from your phone. This enhanced build unlocks all premium features, giving you full access to the advanced request editor, Postman collection import and export, and professional API debugging tools without any restrictions.\n\nWith premium features activated, you can make requests and view responses from anywhere, debug API issues even while away from your terminal, and work with JSON, HTML, XML, and raw text responses effortlessly. The app supports all major HTTP methods including GET, POST, PUT, DELETE, PATCH, HEAD, and OPTIONS, and provides a GUI for easily editing HTTP, HTTPS, and WebSocket requests.\n\nAdditionally, you can connect to remote MCP (Model Context Protocol) servers to browse and invoke their tools, prompts, and resources, and collaborate with your team by importing and exporting Postman collections and syncing with the Postman API. This version is compatible with iOS 18 and above.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10565.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10566.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10570.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10568.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10569.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10567.jpg"
+      ],
+      "category": "Developer Tools",
+      "version": "2026.7.1",
+      "versionDate": "2026-12-15T04:17:00.005+00:00",
+      "versionDescription": "Premium features activated. Includes support for HTTP/HTTPS, WebSocket, MCP servers, and Postman collection import/export. Compatible with iOS 18 and above.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10577.ipa",
+      "size": 35373262,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "2026.7.1",
+          "date": "2026-12-15T04:17:00.005+00:00",
+          "localizedDescription": "Premium features activated. Includes support for HTTP/HTTPS, WebSocket, MCP servers, and Postman collection import/export. Compatible with iOS 18 and above.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10577.ipa",
+          "size": 35373262,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Bots - AI Chat & Assistant",
       "bundleIdentifier": "com.talgat.AIChat",
       "developerName": "Talgat Kussainov",
@@ -30800,38 +30832,6 @@
           "localizedDescription": "Version 2.0.7 includes all features unlocked, along with crash fixes and performance improvements for reliable sprint timing.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04362.ipa",
           "size": 34200454,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Workout Planner AirLady",
-      "bundleIdentifier": "com.airshape.fitness.weight.loss",
-      "developerName": "AirShape",
-      "subtitle": "Premium fitness planner with all features unlocked",
-      "localizedDescription": "Workout Planner AirLady is a complete fitness companion designed with input from a US health coach, offering home workouts, diet plans, and a healthy food section. This enhanced build unlocks all premium features, giving you full access to every workout program, meal planner, and training tool without any restrictions.\n\nInside, you'll find targeted routines for abs, butt, legs, and arms, along with smart programs that combine warm-up, fat-burning meal plans, and stretching. The app is tailored to the female body, helping you burn belly fat, slim your butt, and tone your legs effectively. All premium content is available immediately, so you can start your fitness journey with everything unlocked.\n\nEnjoy a seamless experience with crash fixes and stability improvements included in this version. Whether you're a beginner or advanced, Workout Planner AirLady provides the structure and variety you need to reach your goals.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04327.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04318.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04324.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04322.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04333.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04323.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "1.0.31",
-      "versionDate": "2026-12-14T08:13:20.038+00:00",
-      "versionDescription": "All premium features are unlocked in this version. Includes crash fixes and stability improvements for a smoother experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04358.ipa",
-      "size": 30006442,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.31",
-          "date": "2026-12-14T08:13:20.038+00:00",
-          "localizedDescription": "All premium features are unlocked in this version. Includes crash fixes and stability improvements for a smoother experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04358.ipa",
-          "size": 30006442,
           "minOSVersion": "10.0"
         }
       ]
