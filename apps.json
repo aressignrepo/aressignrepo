@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Adobe Fresco: Draw & Paint App",
+      "bundleIdentifier": "com.adobe.fresco.ios",
+      "developerName": "Adobe Inc.",
+      "subtitle": "Professional drawing and painting with unlocked premium features",
+      "localizedDescription": "Adobe Fresco is a professional drawing and painting app built for iPad and iPhone with Apple Pencil Pro compatibility, offering thousands of brushes and powerful creative tools. This enhanced build includes a premium subscription unlock, giving you access to the full suite of features without a paid plan.\n\nTo activate the premium subscription, sign in with any account (switch to the United States region if Adobe is restricted in your area), select the highest-tier plan, tap \"Purchase,\" then \"Cancel,\" and restart the app. Your premium subscription should now be active, unlocking all premium brushes, animation tools, and advanced features.\n\nEnjoy unlimited layers, frame-by-frame animation, motion paths, and the ability to export and share your artwork with multiple presets, including process time-lapses. The app also supports Content Credentials to mark your work as generative AI-free.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12029.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12033.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12034.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12030.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12031.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12032.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.2.1",
+      "versionDate": "2026-12-15T06:43:29.364+00:00",
+      "versionDescription": "This version includes the premium subscription unlock method. Sign in with any account, select the highest-tier plan, tap Purchase then Cancel, and restart the app to activate premium features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12035.ipa",
+      "size": 843332847,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "8.2.1",
+          "date": "2026-12-15T06:43:29.364+00:00",
+          "localizedDescription": "This version includes the premium subscription unlock method. Sign in with any account, select the highest-tier plan, tap Purchase then Cancel, and restart the app to activate premium features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12035.ipa",
+          "size": 843332847,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Node Video",
       "bundleIdentifier": "com.shallwaystudio.nodevideo",
       "developerName": "Shallway Studio",
@@ -30788,38 +30820,6 @@
           "localizedDescription": "Enhanced version with 9999 gems included. Updated to version 1.0.32 with hot pot gameplay and performance improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05880.ipa",
           "size": 529972719,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Gun Hamster: Survivor",
-      "bundleIdentifier": "gun.hamster.survivor",
-      "developerName": "Younghwan Shin",
-      "subtitle": "Modded survivor game with damage, defense, speed multipliers and more",
-      "localizedDescription": "Gun Hamster: Survivor is a fast-paced survival game where you control a hamster that automatically shoots at invading cats. Move with the joystick, dodge enemies, and pick upgrades to grow stronger each run. This enhanced build includes a powerful mod menu that gives you full control over the game's difficulty and progression.\n\nThe mod menu lets you multiply your damage, defense, fire rate, game speed, experience gain, and coin earnings. You can also unlock the season ticket to access premium seasonal content, unlock all achievements to claim their rewards instantly, and play completely ad-free. Whether you want to breeze through stages or fine-tune the challenge, these options put you in charge.\n\nEnjoy the core game with 24 unique hamsters, 60 weapons, and 120 stages across 6 regions, now with the freedom to customize your experience using the built-in multipliers and unlocks.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05986.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05988.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05985.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05987.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05990.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05989.jpg"
-      ],
-      "category": "Games",
-      "version": "0.1.19",
-      "versionDate": "2026-12-14T08:55:14.524+00:00",
-      "versionDescription": "Initial release of the modded version with damage, defense, fire rate, game speed, experience, and coin multipliers, plus season ticket and achievement unlocks, and no ads.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05991.ipa",
-      "size": 141917828,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.1.19",
-          "date": "2026-12-14T08:55:14.524+00:00",
-          "localizedDescription": "Initial release of the modded version with damage, defense, fire rate, game speed, experience, and coin multipliers, plus season ticket and achievement unlocks, and no ads.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05991.ipa",
-          "size": 141917828,
           "minOSVersion": "15.0"
         }
       ]
