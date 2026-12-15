@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Travel Town - Merge Adventure",
+      "bundleIdentifier": "io.randomco.travel",
+      "developerName": "Moon Active",
+      "subtitle": "Merge adventure with frozen energy for endless play",
+      "localizedDescription": "Travel Town is a merge adventure game where you combine objects to create better items, help villagers, and rebuild a seaside town. This enhanced build includes a freeze energy hack, allowing you to play without waiting for energy refills.\n\nThe freeze energy feature lets you continue merging and completing missions without interruptions, making it easier to progress through levels, unlock new items, and restore the town. Explore over 500 objects, meet 55 villagers, and enjoy the game at your own pace.\n\nWith this tweaked version, you can focus on the fun of merging and town building without the usual energy constraints.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14816.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14814.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14815.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14813.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14819.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14818.jpg"
+      ],
+      "category": "Games",
+      "version": "2.12.1841",
+      "versionDate": "2026-12-15T18:08:46.112+00:00",
+      "versionDescription": "This version includes the freeze energy hack for uninterrupted gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14822.ipa",
+      "size": 158451447,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.12.1841",
+          "date": "2026-12-15T18:08:46.112+00:00",
+          "localizedDescription": "This version includes the freeze energy hack for uninterrupted gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14822.ipa",
+          "size": 158451447,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Fieldrunners 2",
       "bundleIdentifier": "fieldrunners2.iphone",
       "developerName": "Subatomic Studios, LLC",
@@ -30551,32 +30583,6 @@
           "localizedDescription": "Version 2.0.0 delivers an ad-free streaming experience for movies and series, with a quick setup using Play followed by the Sound button in Settings.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09030.ipa",
           "size": 36759580,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "HiTV - Films & Series",
-      "bundleIdentifier": "com.funniesmedia.cqfn",
-      "developerName": "Funnies Media",
-      "subtitle": "Ad-free movies and series with subtitles",
-      "localizedDescription": "HiTV is a streaming app for watching movies and TV series with subtitles. This enhanced build removes advertisements so you can browse and watch without interruptions.\n\nEnjoy a cleaner viewing experience with ad-free playback and subtitle support for films and series. The app is designed for simple navigation and smooth streaming on iOS devices.\n\nThis version focuses on uninterrupted entertainment, letting you follow movies and shows with subtitles and no ad breaks.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09027.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T22:12:35.171+00:00",
-      "versionDescription": "Initial release of HiTV 1.0.0 featuring ad-free streaming for movies and series with subtitle support.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09028.ipa",
-      "size": 22399427,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-14T22:12:35.171+00:00",
-          "localizedDescription": "Initial release of HiTV 1.0.0 featuring ad-free streaming for movies and series with subtitle support.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09028.ipa",
-          "size": 22399427,
           "minOSVersion": "10.0"
         }
       ]
