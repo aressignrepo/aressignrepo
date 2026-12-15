@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MOLDIV Photo Editor & Collage",
+      "bundleIdentifier": "com.jellybus.Moldiv",
+      "developerName": "JellyBus Inc.",
+      "subtitle": "Premium unlocked: video templates, filters, fonts & stickers",
+      "localizedDescription": "MOLDIV is a creative photo and video editing studio that combines professional-grade photo tools with quick video template creation. This enhanced build unlocks all premium features, giving you full access to the complete library of filters, fonts, stickers, and video templates without any subscription. Simply tap purchase and cancel when prompted to activate all premium content.\n\nEnjoy over 220 filters across 14 themes, including analog film effects, light leaks, and textures. Edit with professional tools, add text using 300+ fonts, and decorate with 840+ stickers and 92 background patterns. The portrait retouching suite lets you smooth skin, slim faces, and enlarge eyes, while square crop presets make your photos ready for Instagram. For video, choose from more than 200 trendy templates across 36 categories like Vlog, Travel, and Fashion & Beauty, then customize with the quick editor.\n\nAll premium features are unlocked in this version, so you can explore every filter, template, font, and sticker pack freely. Whether you are making a polished photo collage or a stylish video story, MOLDIV gives you the tools to create and share standout content on social media.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12377.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12378.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12382.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12380.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12379.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12381.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "7.3.4",
+      "versionDate": "2026-12-15T08:06:24.047+00:00",
+      "versionDescription": "Version 7.3.4 includes all premium features unlocked, with access to the full filter, font, sticker, and video template libraries. Minor bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12383.ipa",
+      "size": 207627510,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.3.4",
+          "date": "2026-12-15T08:06:24.047+00:00",
+          "localizedDescription": "Version 7.3.4 includes all premium features unlocked, with access to the full filter, font, sticker, and video template libraries. Minor bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12383.ipa",
+          "size": 207627510,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Aamuse: Video Editor & Effects",
       "bundleIdentifier": "com.jellybus.Aamuse",
       "developerName": "JellyBus Inc.",
@@ -30785,32 +30817,6 @@
           "localizedDescription": "Version 1.3.2 includes a mod menu with abundant resources, currency freeze, Hunter License and Scroll unlocks, XP multiplier, faster leveling, and boosted hero combat stats.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06263.ipa",
           "size": 168609322,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "WB All-Star Mayhem",
-      "bundleIdentifier": "com.kabam.wb.allstar.mayhem",
-      "developerName": "Kabam",
-      "subtitle": "Mod menu with damage, defense, speed multipliers & more",
-      "localizedDescription": "WB All-Star Mayhem is an action-packed fighting game where you assemble a team of iconic Warner Bros. characters and battle in explosive arenas. This enhanced build includes a powerful mod menu that gives you an edge in every match.\n\nThe mod menu lets you activate a damage multiplier to boost your attack power, a defense multiplier to increase your hero's resilience, and an attack speed multiplier to strike faster in every encounter. You can also instantly defeat all enemies with a single tap and enjoy the game completely ad-free for uninterrupted play.\n\nWhether you're looking to dominate the competition or simply enjoy the chaos, these tweaks put you in control of the action.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06005.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "0.11.1",
-      "versionDate": "2026-12-14T09:00:42.121+00:00",
-      "versionDescription": "Initial release of WB All-Star Mayhem mod menu with damage, defense, and speed multipliers, instant enemy defeat, and ad-free gameplay.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06007.ipa",
-      "size": 816500144,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.11.1",
-          "date": "2026-12-14T09:00:42.121+00:00",
-          "localizedDescription": "Initial release of WB All-Star Mayhem mod menu with damage, defense, and speed multipliers, instant enemy defeat, and ad-free gameplay.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06007.ipa",
-          "size": 816500144,
           "minOSVersion": "15.0"
         }
       ]
