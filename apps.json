@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Pencil Sketch: Photo Drawing",
+      "bundleIdentifier": "com.jarustudios.Sketcher",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Turn photos into pencil, color & comic drawings with all Pro features unlocked",
+      "localizedDescription": "Pencil Sketcher transforms your photos into stylish drawings using on-device AI. This enhanced build unlocks all premium features, so you can access every drawing style and tool without restrictions.\n\nCreate pencil, colored, painting, and comic-style artwork from any photo with a single tap. Adjust brush thickness to fine-tune the look, and export drawings at the original image resolution, even from 4K photos. Everything runs offline on your device, keeping your photos private and your workflow fast.\n\nAll Pro features are unlocked in this version, giving you full access to the complete set of styles and customization options.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12781.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12782.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12783.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12784.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.236",
+      "versionDate": "2026-12-15T09:42:22.935+00:00",
+      "versionDescription": "Version 1.0.236 includes all Pro features unlocked and compatibility improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12785.ipa",
+      "size": 92597838,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.236",
+          "date": "2026-12-15T09:42:22.935+00:00",
+          "localizedDescription": "Version 1.0.236 includes all Pro features unlocked and compatibility improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12785.ipa",
+          "size": 92597838,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Text Capture: Image to Text",
       "bundleIdentifier": "com.jarustudios.textcapture",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30767,38 +30797,6 @@
           "localizedDescription": "Version 0.15.8 includes unlimited coins, free repairs, multiplied sale offers, free renovations, instant offers, perfect accuracy, and all Pro features unlocked.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06732.ipa",
           "size": 136924369,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Dynasty Legends 2",
-      "bundleIdentifier": "com.newtypegames.dl2hmt",
-      "developerName": "Taihe Interactive",
-      "subtitle": "Hack & Slash ARPG with damage and defense multipliers",
-      "localizedDescription": "Dynasty Legends 2 is a fast-paced Hack & Slash ARPG set in the chaotic Three Kingdoms era, where you cut down thousands of enemies and build your empire. This enhanced build includes a built-in mod menu that lets you activate a damage multiplier to boost your attack power and a defense multiplier to strengthen your defensive stats, giving you the upper hand in every battle.\n\nThe mod menu is designed for easy toggling, so you can adjust your combat power on the fly. Whether you are pushing through story stages, dominating real-time PvP modes, or surviving massive battlefield encounters, these multipliers help you experience the game with greater freedom and control.\n\nEnjoy the original stunning 3D visuals, large-scale battles, and real-time PvP modes with the added flexibility of adjustable damage and defense boosts.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06588.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06590.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06584.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06592.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06589.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06591.jpg"
-      ],
-      "category": "Games",
-      "version": "1.41.602",
-      "versionDate": "2026-12-14T09:08:16.321+00:00",
-      "versionDescription": "Version 1.41.602 includes the damage and defense multiplier mod menu, along with general bug fixes and optimizations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06594.ipa",
-      "size": 579290367,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.41.602",
-          "date": "2026-12-14T09:08:16.321+00:00",
-          "localizedDescription": "Version 1.41.602 includes the damage and defense multiplier mod menu, along with general bug fixes and optimizations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06594.ipa",
-          "size": 579290367,
           "minOSVersion": "15.0"
         }
       ]
