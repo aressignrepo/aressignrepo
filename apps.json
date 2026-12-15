@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Into the Dead 2",
+      "bundleIdentifier": "org.nxnative.01000f700dece000",
+      "developerName": "Prodigy Design Limited",
+      "subtitle": "Nintendo Switch port of the zombie survival shooter",
+      "localizedDescription": "Into the Dead 2 is a first-person zombie survival shooter where you run, fight, and sneak through a world overrun by the undead. This build is a Nintendo Switch game port packaged as an IPA for iPhone, bringing the full console experience to mobile.\n\nThis release is designed for iPhone 16 and newer models and requires iOS 26.0 or later. It includes the complete game as ported from the Nintendo Switch version, with no additional tweaks or modifications applied.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09708.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-15T03:23:18.957+00:00",
+      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices running iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09709.ipa",
+      "size": 1473501842,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-15T03:23:18.957+00:00",
+          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices running iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09709.ipa",
+          "size": 1473501842,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Hood Bound",
       "bundleIdentifier": "org.nxnative.0100a7402755a000",
       "developerName": "NXNative",
@@ -30835,38 +30861,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03450.ipa",
           "size": 100797419,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Zubdah",
-      "bundleIdentifier": "com.m7mdiyat.zubdah",
-      "developerName": "M7MDIYAT LLC",
-      "subtitle": "AI calorie & macro tracker with Pro features unlocked",
-      "localizedDescription": "Zubdah is an AI-powered calorie and macro tracking app. Simply take a photo of your food and the AI analyzes it to calculate calories, protein, carbs, and fat, logging everything into your daily intake within seconds. This enhanced build unlocks all Pro features and skips the payment page, giving you full access without restrictions.\n\nWith the Pro features unlocked, you can log food by voice, import up to 10 recipes a day at once, and access the Progress tab with an adherence summary that analyzes your eating habits. You also get unlimited manual logging and barcode scanning, plus the ability to import recipes from multiple photos and share any recipe.\n\nAdditional features include logging meals from over 4,500 restaurants in 9 countries, asking the AI assistant about food, weight, workouts, and nearby orders, and exploring hand-picked dishes with pictures, macros, and measures for losing or gaining weight.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03425.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03435.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03440.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03439.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03441.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03444.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.0.13",
-      "versionDate": "2026-12-14T08:04:40.446+00:00",
-      "versionDescription": "Pro features unlocked and payment page skipped. Includes voice logging, recipe import, progress adherence summary, and unlimited manual and barcode logging.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03452.ipa",
-      "size": 42756060,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "1.0.13",
-          "date": "2026-12-14T08:04:40.446+00:00",
-          "localizedDescription": "Pro features unlocked and payment page skipped. Includes voice logging, recipe import, progress adherence summary, and unlimited manual and barcode logging.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03452.ipa",
-          "size": 42756060,
-          "minOSVersion": "16.4"
         }
       ]
     }
