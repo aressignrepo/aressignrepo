@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Professional Headshot: AI Leap",
+      "bundleIdentifier": "com.andor.lightX",
+      "developerName": "Andor Communications Private Limited",
+      "subtitle": "AI photo editor with unlocked premium features",
+      "localizedDescription": "AI Leap is an AI-powered photo editing and generation app that lets you create professional headshots, generate AI images from text, and transform ordinary selfies with seamless background and outfit changes. This enhanced build comes with all premium features unlocked from the start, so you can explore the full creative toolkit without any purchase prompts.\n\nEnjoy unrestricted access to the AI Headshot Generator, AI Image Generator, and all advanced editing tools. Change backgrounds, swap outfits, apply AI styles, and produce studio-quality portraits directly from your phone. No subscriptions, no locked tools, and no in-app purchase interruptions.\n\nWhether you need a polished LinkedIn headshot, a fantasy-style AI portrait, or a quick creative edit, AI Leap delivers fast, high-quality results with an intuitive interface designed for both beginners and professionals.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12706.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12709.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12710.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12707.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12708.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12711.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.2.9",
+      "versionDate": "2026-12-15T09:24:29.996+00:00",
+      "versionDescription": "Version 4.2.9 includes premium features unlocked by default, along with general bug fixes and performance enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12712.ipa",
+      "size": 153049337,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "4.2.9",
+          "date": "2026-12-15T09:24:29.996+00:00",
+          "localizedDescription": "Version 4.2.9 includes premium features unlocked by default, along with general bug fixes and performance enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12712.ipa",
+          "size": 153049337,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Unreels: AI Reel Video Editor",
       "bundleIdentifier": "app.unreels",
       "developerName": "StoryPath Apps Ltd",
@@ -30777,38 +30809,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06698.ipa",
           "size": 112558817,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Godus",
-      "bundleIdentifier": "com.mobage.ww.a1913.godusios",
-      "developerName": "22Cans",
-      "subtitle": "Play God with frozen resources and unlimited diamonds",
-      "localizedDescription": "Godus is a captivating god game where you shape the world, nurture followers, and guide civilization from primitive ages to modern times. This enhanced build includes powerful modifications that let you enjoy the experience without resource constraints.\n\nWith frozen resources, your supplies remain stable and never deplete, allowing you to build and expand freely. Additionally, you have unlimited diamonds, giving you access to premium content and speeding up progress. These tweaks let you focus on the creative and strategic aspects of godhood without worrying about resource management.\n\nShape landscapes, cast miracles, and watch your followers thrive in a fully simulated world. Whether you're sculpting rivers or unleashing meteors, this version ensures your divine power is never limited by resources.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06643.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06644.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06646.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06648.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06647.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06645.jpg"
-      ],
-      "category": "Games",
-      "version": "1.29054",
-      "versionDate": "2026-12-14T09:06:31.497+00:00",
-      "versionDescription": "Enhanced with frozen resources and unlimited diamonds for a smoother, unrestricted god game experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06655.ipa",
-      "size": 186375898,
-      "minOSVersion": "13",
-      "versions": [
-        {
-          "version": "1.29054",
-          "date": "2026-12-14T09:06:31.497+00:00",
-          "localizedDescription": "Enhanced with frozen resources and unlimited diamonds for a smoother, unrestricted god game experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06655.ipa",
-          "size": 186375898,
-          "minOSVersion": "13"
         }
       ]
     }
