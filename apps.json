@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Muse Pro",
+      "bundleIdentifier": "com.styleof.magicreate",
+      "developerName": "StyleOf",
+      "subtitle": "Pro features unlocked for digital painting and design",
+      "localizedDescription": "Muse Pro is a powerful digital painting and illustration app designed for iPad and Apple Pencil, offering hundreds of handcrafted brushes, an advanced layering system, and a high-speed Metal graphics engine that draws at up to 120 fps. This enhanced build unlocks all Pro features, giving you full access to the complete creative toolkit without restrictions.\n\nWith all premium features unlocked, you can explore the full brush library, use advanced artistic tools, and enjoy the complete layering system for expressive sketches, vibrant paintings, and detailed illustrations. The app also includes continuous auto-save, a responsive smudge tool, and an intuitive interface that turns any setting into your personal art studio.\n\nThis version is ideal for artists and designers who want the full Muse Pro experience with every premium capability available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14245.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14246.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14250.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14248.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14249.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14247.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1.5",
+      "versionDate": "2026-12-15T16:38:51.297+00:00",
+      "versionDescription": "Version 1.1.5 includes all Pro features unlocked, providing full access to the complete brush collection, advanced tools, and layering system.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14251.ipa",
+      "size": 214561463,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "1.1.5",
+          "date": "2026-12-15T16:38:51.297+00:00",
+          "localizedDescription": "Version 1.1.5 includes all Pro features unlocked, providing full access to the complete brush collection, advanced tools, and layering system.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14251.ipa",
+          "size": 214561463,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Photo Collage Maker-Grid & Fit",
       "bundleIdentifier": "com.picfy.photocollage.maker",
       "developerName": "PICFY Technologies Private Limited",
@@ -30388,32 +30420,6 @@
           "localizedDescription": "Added RyukGram tool. Access it by long pressing on the three arrows at the top right corner of your profile.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08564.ipa",
           "size": 354695758,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "ReelMedio",
-      "bundleIdentifier": "com.farkhanda.reelmedio",
-      "developerName": "Farkhanda",
-      "subtitle": "Stream movies and series with a simple access code",
-      "localizedDescription": "ReelMedio is a streaming app for watching movies and TV series. This build provides access to the full catalog with a straightforward entry code, so you can start browsing and playing titles right away.\n\nEnter the code 0120 to unlock the library and explore movies and series across a range of genres. The interface is designed for quick navigation, letting you find something to watch without extra steps or sign-up friction.\n\nThis version focuses on reliable playback and simple access. Use the code 0120 when prompted to begin streaming.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08565.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.2.2",
-      "versionDate": "2026-12-14T19:44:10.919+00:00",
-      "versionDescription": "Version 1.2.2 includes general stability improvements and access via code 0120 for the movies and series library.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08566.ipa",
-      "size": 6435891,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.2.2",
-          "date": "2026-12-14T19:44:10.919+00:00",
-          "localizedDescription": "Version 1.2.2 includes general stability improvements and access via code 0120 for the movies and series library.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08566.ipa",
-          "size": 6435891,
           "minOSVersion": "10.0"
         }
       ]
