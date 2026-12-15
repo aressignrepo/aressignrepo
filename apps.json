@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "AI Text Art - AI Image Generator",
+      "bundleIdentifier": "com.poster.AITextArt",
+      "developerName": "AI Text Art",
+      "subtitle": "AI text-to-image art generator with premium features unlocked",
+      "localizedDescription": "AI Text Art is an AI-powered image generator that turns your written prompts into unique artwork. This enhanced build unlocks the premium features so you can create and explore AI-generated images without restrictions.\n\nSimply describe what you want to see and let the AI transform your words into visual art. All premium capabilities are unlocked in this version, giving you full access to the app's creative tools. Stability fixes are also included to keep the experience smooth and reliable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13790.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.0",
+      "versionDate": "2026-12-15T14:17:34.508+00:00",
+      "versionDescription": "Initial release of AI Text Art with all premium features unlocked and stability fixes applied.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13791.ipa",
+      "size": 30682552,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T14:17:34.508+00:00",
+          "localizedDescription": "Initial release of AI Text Art with all premium features unlocked and stability fixes applied.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13791.ipa",
+          "size": 30682552,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "mAst - Short Video Maker",
       "bundleIdentifier": "com.quvideo.mAst",
       "developerName": "QuVideo",
@@ -30554,38 +30580,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07909.ipa",
           "size": 170581785,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Wordscapes - Word Game",
-      "bundleIdentifier": "com.peoplefun.wordcross",
-      "developerName": "PeopleFun, Inc.",
-      "subtitle": "Unlimited coins and ad-free word puzzle fun",
-      "localizedDescription": "Wordscapes is a relaxing word puzzle game where you connect letters to find hidden words and complete beautiful crossword-style puzzles. This enhanced build removes all ads and gives you unlimited coins, so you can enjoy uninterrupted brain training and unlock helpful power-ups without limits.\n\nWith unlimited coins, you can freely purchase hints, extra letters, and other boosters to help you through tricky levels. No more waiting for coin rewards or watching ads to continue playing. The ad-free experience means you can focus entirely on the stunning landscape backgrounds and challenging word searches.\n\nChallenge yourself with thousands of puzzles, daily challenges, and events. Whether you are a casual player or a word game enthusiast, this version lets you play at your own pace with all the resources you need to progress quickly and enjoy the game to the fullest.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07889.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07891.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07890.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07892.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07888.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07893.jpg"
-      ],
-      "category": "Games",
-      "version": "3.14.70",
-      "versionDate": "2026-12-14T09:31:32.618+00:00",
-      "versionDescription": "This version includes unlimited coins and removes all advertisements, giving you a smoother and more enjoyable word puzzle experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07899.ipa",
-      "size": 209522663,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.14.70",
-          "date": "2026-12-14T09:31:32.618+00:00",
-          "localizedDescription": "This version includes unlimited coins and removes all advertisements, giving you a smoother and more enjoyable word puzzle experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07899.ipa",
-          "size": 209522663,
-          "minOSVersion": "15.0"
         }
       ]
     }
