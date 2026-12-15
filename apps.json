@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Background Eraser & Remover",
+      "bundleIdentifier": "com.MarinaSoft.BgCut",
+      "developerName": "MarinaSoft",
+      "subtitle": "Remove image backgrounds instantly with all Pro features unlocked",
+      "localizedDescription": "Background Eraser & Remover is a photo editing tool designed to cut out and erase backgrounds from your images with precision. This enhanced build unlocks all premium features, giving you full access to every background removal and editing capability without restrictions.\n\nWith the Pro features unlocked, you can remove backgrounds from photos in seconds, refine edges for clean cutouts, and export transparent PNGs ready for stickers, product shots, or creative projects. The app is optimized for stability and works on iOS 10.0 and later, making it a reliable companion for quick background cleanup on any compatible device.\n\nWhether you are preparing social media posts, marketing visuals, or personal edits, this version delivers the complete toolkit with no locked options or paywalls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13802.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "3.4",
+      "versionDate": "2026-12-15T14:26:19.196+00:00",
+      "versionDescription": "Version 3.4 includes all premium features unlocked, along with stability and crash fixes for a smoother background removal experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13803.ipa",
+      "size": 24247713,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.4",
+          "date": "2026-12-15T14:26:19.196+00:00",
+          "localizedDescription": "Version 3.4 includes all premium features unlocked, along with stability and crash fixes for a smoother background removal experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13803.ipa",
+          "size": 24247713,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AI Voice Generator by DubMagic",
       "bundleIdentifier": "com.bacchuslabs.dubmagic",
       "developerName": "DubMagic",
@@ -30517,38 +30543,6 @@
           "localizedDescription": "This version includes ad removal, a freeze drop feature, and enhanced visual clarity for a smoother Tetris experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07965.ipa",
           "size": 163581044,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Ugh, War Again: Idle Army",
-      "bundleIdentifier": "com.minilegion.game",
-      "developerName": "Soohyun Choi",
-      "subtitle": "Idle army strategy with damage, defense & speed multipliers",
-      "localizedDescription": "Ugh, War Again: Idle Army is a strategy growth game where you build squads of tiny soldiers, expand your Territory, and take on an endless Conquest. Battles play out automatically, so victory depends on the lineup and choices you make before the fight. This enhanced build adds a set of gameplay modifiers that let you tailor the experience to your liking.\n\nIncluded in this version are a damage multiplier to boost the power of your units, a defense multiplier to help them withstand more punishment, and a game speed multiplier to accelerate the action. All heroes are unlocked from the start, giving you full access to every class and synergy combination. Ads have also been removed for uninterrupted play.\n\nWith over 30 classes, each with unique abilities, you can experiment freely with unlocked heroes and find the best formation within your deploy cost. Your Territory keeps gathering resources while you rest, and upgrading your Headquarters advances your Era from Village onward. Whether you want a faster pace, stronger units, or a more relaxed experience, these options put you in control.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07914.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07912.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07915.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07910.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07911.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07913.jpg"
-      ],
-      "category": "Games",
-      "version": "1.3.1",
-      "versionDate": "2026-12-14T09:32:15.643+00:00",
-      "versionDescription": "Version 1.3.1 includes damage, defense, and game speed multipliers, all heroes unlocked, and ads removed for a smoother experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07916.ipa",
-      "size": 287161227,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.3.1",
-          "date": "2026-12-14T09:32:15.643+00:00",
-          "localizedDescription": "Version 1.3.1 includes damage, defense, and game speed multipliers, all heroes unlocked, and ads removed for a smoother experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07916.ipa",
-          "size": 287161227,
           "minOSVersion": "15.0"
         }
       ]
