@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Reel Templates Maker: ReelsBeat",
+      "bundleIdentifier": "com.reels.maker.reelsbeat.ReelsBeat",
+      "developerName": "Selin Simsek",
+      "subtitle": "Unlocked reel templates, weekly updates & beat sync",
+      "localizedDescription": "ReelsBeat is the ultimate video creation app for Instagram Reels and social media, offering hundreds of eye-catching templates to make your content stand out. This enhanced build unlocks all premium features, giving you full access to the entire template library and every editing tool without restrictions.\n\nWith ReelsBeat, you can explore 10+ categories covering travel, fashion, fitness, food, and more, with new templates added every week. Add popular songs to your videos for an immersive experience, and use the new transition effects to smoothly connect clips. The Beatmatch feature automatically syncs your videos to the beat, while the text tool lets you add captions in seconds. All premium templates and features are fully unlocked in this version, so you can create stunning reels without any limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13326.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13329.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13328.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13325.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13330.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13327.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.2.6",
+      "versionDate": "2026-12-15T12:01:57.777+00:00",
+      "versionDescription": "This version includes all premium features unlocked, along with new transition effects, Beatmatch automatic beat sync, a quick text tool, and performance improvements for a faster experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13331.ipa",
+      "size": 98534934,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.2.6",
+          "date": "2026-12-15T12:01:57.777+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, along with new transition effects, Beatmatch automatic beat sync, a quick text tool, and performance improvements for a faster experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13331.ipa",
+          "size": 98534934,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "ReelsApp: Reel & Video Editor",
       "bundleIdentifier": "com.nextgen.reelsapp",
       "developerName": "Rustam Achilov",
@@ -30703,37 +30735,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07325.ipa",
           "size": 201614334,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Idle Miner Tycoon",
-      "bundleIdentifier": "com.fluffyfairygames.idleminertycoon",
-      "developerName": "Kolibri Games GmbH",
-      "subtitle": "Idle mining sim with free in-game shop unlocked",
-      "localizedDescription": "Idle Miner Tycoon is a business simulation game where you build and manage a mining empire. Start as a miner, hire managers, and automate your operations to earn money even while offline. This enhanced build includes a free shop, giving you access to in-game purchases without spending real money.\n\nWith the free shop modification, you can acquire boosts, managers, and other premium items at no cost. This lets you accelerate your progress, unlock new mines faster, and expand your tycoon empire more efficiently. The core gameplay remains intact, but the economy is now fully open for you to enjoy.\n\nManage your mines, optimize your workflow, and become the ultimate mining tycoon with this tweaked version that removes purchase barriers.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07348.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07349.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07350.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07351.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07347.jpg"
-      ],
-      "category": "Games",
-      "version": "5.71.0",
-      "versionDate": "2026-12-14T09:19:58.088+00:00",
-      "versionDescription": "Version 5.71.0 includes a free shop modification, allowing you to obtain in-game items without payment. Also includes backend updates and a new island teaser on Idle Earth.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07352.ipa",
-      "size": 161287166,
-      "minOSVersion": "15.2",
-      "versions": [
-        {
-          "version": "5.71.0",
-          "date": "2026-12-14T09:19:58.088+00:00",
-          "localizedDescription": "Version 5.71.0 includes a free shop modification, allowing you to obtain in-game items without payment. Also includes backend updates and a new island teaser on Idle Earth.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07352.ipa",
-          "size": 161287166,
-          "minOSVersion": "15.2"
         }
       ]
     }
