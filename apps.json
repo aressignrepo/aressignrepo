@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Panorama Grid Maker: PanoGrid",
+      "bundleIdentifier": "com.ashutoshbilla.instagame",
+      "developerName": "Sarva Labs",
+      "subtitle": "Unlocked Pro: panorama grids, ShotCards & no-crop layouts",
+      "localizedDescription": "PanoGrid helps creators build standout Instagram posts, from swipeable panorama carousels and seamless profile grids to clean no-crop layouts and beautifully designed ShotCards. This enhanced build unlocks all premium features, so you can tap any purchase to activate Pro and use every tool without restrictions.\n\nTurn any wide photo into a swipeable Instagram carousel that reveals the full image as users scroll. Split photos into 2–10 sections, adjust image positioning with an intuitive slider, and save instantly or post directly to Instagram. ShotCard lets you turn photos into polished, share-ready cards that display camera, lens, and shooting details from your photo, with control over which details appear. Clean no-crop layouts and seamless profile grids help photographers, travelers, and creators keep their feeds consistent and aesthetic.\n\nAll Pro features are unlocked in this version, including unlimited panorama splits, ShotCard exports, and no-crop grid tools. The workflow stays fast and simple, so you can create polished, share-ready posts in seconds.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13689.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13692.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13691.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13690.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.5",
+      "versionDate": "2026-12-15T13:36:41.933+00:00",
+      "versionDescription": "Version 4.5 includes the ShotCard feature for share-ready photo cards with camera and lens details, plus all premium features unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13693.ipa",
+      "size": 26199605,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "4.5",
+          "date": "2026-12-15T13:36:41.933+00:00",
+          "localizedDescription": "Version 4.5 includes the ShotCard feature for share-ready photo cards with camera and lens details, plus all premium features unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13693.ipa",
+          "size": 26199605,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "3D Photo Editor",
       "bundleIdentifier": "co.videobakery.Image3DMaker",
       "developerName": "Video Bakery Ltd.",
@@ -30649,38 +30679,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07762.ipa",
           "size": 149757067,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Shark Universe: Survival World",
-      "bundleIdentifier": "io.supercent.sharkuniverse2",
-      "developerName": "Supercent, Inc.",
-      "subtitle": "Unlimited coins and god mode in this shark survival game",
-      "localizedDescription": "Shark Universe: Survival World puts you in control of a fierce shark on a nonstop feeding frenzy through a vibrant underwater world. This enhanced build includes a mod menu that makes survival easier: you never die and can add coins on demand, letting you grow stronger faster and rule the ocean without limits.\n\nDive into the deep blue and devour fish, whales, humans, and even ships as you climb the food chain. With the god mode enabled, you can explore and attack without fear of being defeated, while the coin adder lets you unlock upgrades and customize your shark freely. Play offline anytime and enjoy the thrill of being the ultimate sea predator.\n\nThe mod menu is simple to use and gives you full control over your experience. Whether you want to relax and explore or unleash chaos without consequences, this version delivers the complete shark survival adventure with added freedom.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07712.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07711.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07708.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07710.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07713.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07709.jpg"
-      ],
-      "category": "Games",
-      "version": "37.4.0",
-      "versionDate": "2026-12-14T09:28:47.722+00:00",
-      "versionDescription": "Initial release of the modded version with god mode and coin adder.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07714.ipa",
-      "size": 139984542,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "37.4.0",
-          "date": "2026-12-14T09:28:47.722+00:00",
-          "localizedDescription": "Initial release of the modded version with god mode and coin adder.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07714.ipa",
-          "size": 139984542,
-          "minOSVersion": "15.0"
         }
       ]
     }
