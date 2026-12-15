@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Petty Petrol Prices AU + UK",
+      "bundleIdentifier": "zachsim.one.Petty",
+      "developerName": "Harbour City Software Pty Ltd",
+      "subtitle": "Premium unlocked fuel price tracker for Australia & UK",
+      "localizedDescription": "Petty helps you find the cheapest fuel near you using real-time petrol and diesel prices from official government data across Australia and the United Kingdom. This enhanced build unlocks all Premium features, giving you full access to advanced tools without any subscription.\n\nWith Premium activated, you can use route planning to find the best place to fill up along your journey, view 90-day price trends for each fuel type, and access detailed station price history. The savings calculator shows exactly how much you can save between stations, and the dashboard provides quick access to your favourite stations.\n\nCompare prices instantly, filter by fuel type, and make smarter refuelling decisions every time you fill up.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11455.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11457.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11456.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11459.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11460.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11458.jpg"
+      ],
+      "category": "Utilities",
+      "version": "8.1.8",
+      "versionDate": "2026-12-15T05:09:32.578+00:00",
+      "versionDescription": "Premium features activated. Includes route planning, price trends, station history, and savings calculator.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11461.ipa",
+      "size": 20794770,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "8.1.8",
+          "date": "2026-12-15T05:09:32.578+00:00",
+          "localizedDescription": "Premium features activated. Includes route planning, price trends, station history, and savings calculator.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11461.ipa",
+          "size": 20794770,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Notability AI Notes & Planner",
       "bundleIdentifier": "com.gingerlabs.Notability",
       "developerName": "Ginger Labs",
@@ -30754,32 +30786,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05271.ipa",
           "size": 146143840,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "SaveTik: Tik Video Saver",
-      "bundleIdentifier": "com.threads.saver",
-      "developerName": "SaveTik",
-      "subtitle": "Download TikTok videos with all premium features unlocked",
-      "localizedDescription": "SaveTik is a simple utility that lets you save videos from TikTok directly to your device. This enhanced build comes with all premium features unlocked, so you can download without restrictions.\n\nWith SaveTik, you can quickly grab TikTok videos and keep them for offline viewing or sharing. The unlocked version removes any limitations, giving you full access to the app's saving capabilities. Enjoy a seamless experience with no ads and no paywalls.\n\nPlease note: This app is not affiliated with TikTok and is intended for personal use only. Respect the rights of content creators when downloading videos.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05348.jpg",
-      "screenshotURLs": [],
-      "category": "Utilities",
-      "version": "2.0",
-      "versionDate": "2026-12-14T08:32:44.311+00:00",
-      "versionDescription": "Version 2.0: Premium features unlocked for unrestricted video downloads.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05349.ipa",
-      "size": 13516173,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.0",
-          "date": "2026-12-14T08:32:44.311+00:00",
-          "localizedDescription": "Version 2.0: Premium features unlocked for unrestricted video downloads.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05349.ipa",
-          "size": 13516173,
-          "minOSVersion": "10.0"
         }
       ]
     }
