@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Chat Smith AI Chatbot & Agent",
+      "bundleIdentifier": "co.vulcanlabs.moodtracker",
+      "developerName": "Chat Smith OpCo",
+      "subtitle": "Premium AI chatbot unlocked with unlimited chats and tools",
+      "localizedDescription": "Chat Smith is a powerful AI chatbot and assistant for work, study, and everyday life, built on advanced models like GPT-6 Sol, GPT-5.6, Claude Sonnet 5, Gemini 3, and more. This enhanced build unlocks Premium features, giving you full access to unlimited AI conversations and advanced tools without restrictions.\n\nWith Premium activated, you can chat freely with the AI, use creative tools, deep research, AI humanizer, AI detector, and logo design features. Simply complete the purchase flow and cancel to activate, then restart the app from the background to enjoy all unlocked capabilities.\n\nWhether you need an AI writer, coding assistant, or research companion, Chat Smith brings productivity tools together in one app, now with all premium benefits available.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11105.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11107.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11110.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11106.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11109.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11108.jpg"
+      ],
+      "category": "Productivity",
+      "version": "9.260928.1",
+      "versionDate": "2026-12-15T04:47:05.02+00:00",
+      "versionDescription": "Premium features unlocked in this version. Complete the purchase and cancel flow, then restart the app to activate unlimited AI chats and tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11111.ipa",
+      "size": 273312425,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "9.260928.1",
+          "date": "2026-12-15T04:47:05.02+00:00",
+          "localizedDescription": "Premium features unlocked in this version. Complete the purchase and cancel flow, then restart the app to activate unlimited AI chats and tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11111.ipa",
+          "size": 273312425,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Secret Photo Vault Keepsafe",
       "bundleIdentifier": "com.keepsafe.KeepSafe",
       "developerName": "KeepSafe Software, Inc",
@@ -30763,38 +30795,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04979.ipa",
           "size": 85219680,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Turrit - AI Plus Messenger",
-      "bundleIdentifier": "com.seastar.turrit",
-      "developerName": "SEASTAR FUTURE HOLDING PTE. LTD.",
-      "subtitle": "Enhanced Telegram with Lead mod menu and extra features",
-      "localizedDescription": "Turrit is a messaging app built on Telegram technology, offering a familiar chat experience with exclusive upgrades. This enhanced build includes the Lead tweak, a powerful mod menu that unlocks a wide range of additional features and customization options not found in the standard version.\n\nTo activate the Lead features, simply open Settings and long-press or comment on the phrase \"About Turrit\" to reveal the hidden menu. From there you can access advanced tools, tweaks, and enhancements that give you more control over your messaging experience. The app also includes a TikTok-style video feed, premium-style limits, and improved chat management.\n\nWhether you want to customize your interface, unlock extra capabilities, or simply enjoy a more flexible messenger, this build delivers a Plus experience with the Lead mod fully integrated.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04920.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04921.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04922.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04923.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04924.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04925.jpg"
-      ],
-      "category": "Social",
-      "version": "1.6.2",
-      "versionDate": "2026-12-14T08:27:24.329+00:00",
-      "versionDescription": "Version 1.6.2 includes the Lead tweak with a variety of extra features. Activate by commenting on \"About Turrit\" in Settings. Bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04926.ipa",
-      "size": 114001562,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.6.2",
-          "date": "2026-12-14T08:27:24.329+00:00",
-          "localizedDescription": "Version 1.6.2 includes the Lead tweak with a variety of extra features. Activate by commenting on \"About Turrit\" in Settings. Bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04926.ipa",
-          "size": 114001562,
-          "minOSVersion": "15.0"
         }
       ]
     }
