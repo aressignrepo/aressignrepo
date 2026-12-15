@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sunrise Sunset Time SolarWatch",
+      "bundleIdentifier": "com.fifteenjugglers.solarwatch",
+      "developerName": "Fifteen Jugglers Software UG",
+      "subtitle": "Premium unlocked solar tracker with AR, maps & alerts",
+      "localizedDescription": "SolarWatch is the ultimate companion for outdoor enthusiasts and photographers, providing accurate sunrise, sunset, twilight times, and solar eclipse information. This enhanced build unlocks all premium features, giving you full access to interactive maps, augmented reality, and customizable alerts to help you choose the best time and location for viewing and photography.\n\nWith premium activated, you can plan your day with confidence using accurate sun-tracking for your location, AR mode and map overlays for perfect photo planning, and convenient widgets for your Home Screen, Lock Screen, and Watch. The new Map tab shows day, night, and twilight across the globe, while zooming in on any city reveals 3D shadows cast by buildings and mountains.\n\nNever miss a perfect moment again with customizable solar alarms and detailed eclipse information. Whether you're hiking, camping, or simply enjoying nature, SolarWatch helps you live in harmony with the sun's natural rhythm.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11092.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11091.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11094.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11095.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11093.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11096.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2026.27.8",
+      "versionDate": "2026-12-15T04:45:16.926+00:00",
+      "versionDescription": "Premium features activated. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11097.ipa",
+      "size": 75925188,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2026.27.8",
+          "date": "2026-12-15T04:45:16.926+00:00",
+          "localizedDescription": "Premium features activated. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11097.ipa",
+          "size": 75925188,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "INTVL",
       "bundleIdentifier": "com.intvl.app",
       "developerName": "INTVL PTY LTD",
@@ -30763,38 +30795,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04884.ipa",
           "size": 139547862,
           "minOSVersion": "16.3"
-        }
-      ]
-    },
-    {
-      "name": "Twitch: Live Streaming",
-      "bundleIdentifier": "tv.twitch",
-      "developerName": "Twitch Interactive, Inc.",
-      "subtitle": "Ad-free Twitch with clip, stream, and VOD downloads",
-      "localizedDescription": "Twitch is the live streaming platform where millions gather to watch games, music, esports, podcasts, and IRL content. This enhanced build removes ads and adds powerful download tools so you can save your favorite moments directly from the app.\n\nWith this tweaked version, you can long-press to download clips, streams, and videos. You can also set a custom download duration from the tool's settings, giving you control over how much content is saved. Additionally, you can save profile pictures with a simple tap. Enjoy an uninterrupted, ad-free viewing experience while building your personal offline collection.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04864.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04865.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04868.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04867.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04866.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04869.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "32.4",
-      "versionDate": "2026-12-14T08:26:27.924+00:00",
-      "versionDescription": "Enhanced with ad removal and download capabilities for clips, streams, videos, and profile pictures. Includes adjustable download duration settings.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04876.ipa",
-      "size": 213043342,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "32.4",
-          "date": "2026-12-14T08:26:27.924+00:00",
-          "localizedDescription": "Enhanced with ad removal and download capabilities for clips, streams, videos, and profile pictures. Includes adjustable download duration settings.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04876.ipa",
-          "size": 213043342,
-          "minOSVersion": "16.4"
         }
       ]
     }
