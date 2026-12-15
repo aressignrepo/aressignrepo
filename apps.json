@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Home Design 3D - Spruce",
+      "bundleIdentifier": "com.lepstepg.sprucelandscape",
+      "developerName": "Spruce",
+      "subtitle": "Design and decorate your home in 3D with all features unlocked",
+      "localizedDescription": "Home Design 3D - Spruce lets you create, design, and decorate your home in full 3D. This enhanced build unlocks all premium features, giving you access to the complete design toolkit without restrictions.\n\nWith all features unlocked, you can freely plan rooms, place furniture, customize materials and colors, and visualize your home from any angle. The purchase-then-cancel unlock method has been applied so that premium options are available from the start.\n\nWhether you are remodeling a single room or designing an entire house, Home Design 3D - Spruce provides the tools to bring your ideas to life in realistic 3D.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15155.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "20.0.1",
+      "versionDate": "2026-12-15T19:15:53.336+00:00",
+      "versionDescription": "Version 20.0.1 includes all premium features unlocked for unrestricted home design and decoration.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15156.ipa",
+      "size": 141116372,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "20.0.1",
+          "date": "2026-12-15T19:15:53.336+00:00",
+          "localizedDescription": "Version 20.0.1 includes all premium features unlocked for unrestricted home design and decoration.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15156.ipa",
+          "size": 141116372,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "PodBuddy - Podcast Videos",
       "bundleIdentifier": "io.fadel.socialwave",
       "developerName": "Fadel.io OU",
@@ -30745,32 +30771,6 @@
           "localizedDescription": "Initial release of Well Dweller version 1.0.2 for iPhone 16 and newer devices running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09224.ipa",
           "size": 597812166,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Trigodpats",
-      "bundleIdentifier": "org.nxnative.010047a025f54000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game emulator for iPhone 16 and newer",
-      "localizedDescription": "Trigodpats is a Nintendo Switch game emulator designed for iPhone 16 and newer devices. This build lets you run Switch titles directly on your iPhone with a streamlined interface and optimized performance for modern hardware.\n\nThis version requires iOS 26.0 or later and is specifically tuned for iPhone 16 series and above. It includes the core emulation features needed to load and play Nintendo Switch games, with no additional tweaks or modifications injected into the IPA.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09214.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T00:52:04.276+00:00",
-      "versionDescription": "Initial release of Trigodpats 1.0.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09221.ipa",
-      "size": 202098418,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T00:52:04.276+00:00",
-          "localizedDescription": "Initial release of Trigodpats 1.0.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09221.ipa",
-          "size": 202098418,
           "minOSVersion": "26.0"
         }
       ]
