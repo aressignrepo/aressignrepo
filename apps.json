@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "CopyKat - Bring Pictures Alive",
+      "bundleIdentifier": "com.sumansid.copykatapp",
+      "developerName": "Suman Sid",
+      "subtitle": "AI lip-sync video app with all premium features unlocked",
+      "localizedDescription": "CopyKat brings your photos and videos to life by using AI to sync any voice or audio track with a face in your video. This enhanced build unlocks all premium features so you can create talking photos, lip-synced clips, and animated portraits without restrictions.\n\nAll Pro features are open, giving you full access to the AI voice-to-video merging tools, unlimited exports, and every premium effect included in the app. Simply pick a picture or video, add your audio, and let CopyKat animate the face to match the sound.\n\nThis version also includes stability fixes for a smoother experience on older iOS devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13794.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.0.3",
+      "versionDate": "2026-12-15T14:20:25.795+00:00",
+      "versionDescription": "Version 1.0.3 includes all premium features unlocked, AI audio-to-video merging, and crash fixes for improved stability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13795.ipa",
+      "size": 15553345,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-15T14:20:25.795+00:00",
+          "localizedDescription": "Version 1.0.3 includes all premium features unlocked, AI audio-to-video merging, and crash fixes for improved stability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13795.ipa",
+          "size": 15553345,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Genius AI: Art, Chat by GPT-4o",
       "bundleIdentifier": "com.swayapps.allai",
       "developerName": "Sway Apps",
@@ -30542,38 +30568,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07929.ipa",
           "size": 203237234,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Candle Knight",
-      "bundleIdentifier": "com.TrueSoft.CandleKnight",
-      "developerName": "Youngdal Kim",
-      "subtitle": "Action RPG with damage, defense multipliers & immortality",
-      "localizedDescription": "Candle Knight is a thrilling action RPG where you become the last flame of hope in a darkened world. Battle corrupted monsters, swap weapons on the fly, and purify the land with intuitive controls. This enhanced build includes powerful gameplay modifiers that let you tailor the challenge to your liking.\n\nUnlock the full potential of your knight with three game-changing cheats: a damage multiplier to double your attack power, a defense multiplier to reduce incoming damage, and an immortality mode that makes you invincible. Whether you want to breeze through stages or experiment with different combat styles, these tweaks give you complete control over your adventure.\n\nExplore 16 unique candles, each with their own weapons and skills, and embark on endless purification journeys. With these enhancements, you can focus on the story and strategy without the frustration of defeat.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07854.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07855.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07858.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07856.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07859.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07857.jpg"
-      ],
-      "category": "Games",
-      "version": "1.1.5",
-      "versionDate": "2026-12-14T09:32:02.708+00:00",
-      "versionDescription": "Initial release of Candle Knight v1.1.5 with damage, defense, and immortality modifiers.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07860.ipa",
-      "size": 344434746,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.1.5",
-          "date": "2026-12-14T09:32:02.708+00:00",
-          "localizedDescription": "Initial release of Candle Knight v1.1.5 with damage, defense, and immortality modifiers.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07860.ipa",
-          "size": 344434746,
-          "minOSVersion": "15.0"
         }
       ]
     }
