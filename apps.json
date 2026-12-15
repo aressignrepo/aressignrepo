@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Dooodle AI: Realtime Painting",
+      "bundleIdentifier": "co.owlapps.dooodle-ai",
+      "developerName": "Owl Apps LLC",
+      "subtitle": "AI-powered drawing app with all premium features unlocked",
+      "localizedDescription": "Dooodle AI is a creative drawing and sketching app that uses artificial intelligence to transform simple doodles into impressive works of art. This enhanced build unlocks all premium features, giving you full access to the complete artistic experience without restrictions.\n\nWith Dooodle AI, you can explore pencil photo sketches, canvas drawing, and spontaneous doodling while the app intuitively adapts to your artistic vision. The advanced AI drawing technology elevates your sketches to gallery-quality results in real time. All premium tools and features are fully unlocked in this version, allowing you to enjoy every creative option from the start.\n\nWhether you are a budding artist or a casual doodler, Dooodle AI provides a fun and accessible way to create digital art. This build includes stability fixes to ensure a smooth drawing experience on your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13910.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13911.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13913.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13912.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.3",
+      "versionDate": "2026-12-15T15:14:59.797+00:00",
+      "versionDescription": "Version 1.0.3 includes all premium features unlocked, along with stability improvements and crash fixes for a smoother drawing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13914.ipa",
+      "size": 6205751,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-15T15:14:59.797+00:00",
+          "localizedDescription": "Version 1.0.3 includes all premium features unlocked, along with stability improvements and crash fixes for a smoother drawing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13914.ipa",
+          "size": 6205751,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Eraser - Remove Object",
       "bundleIdentifier": "com.videotools.removelogo",
       "developerName": "Yunyun Tang",
@@ -30399,38 +30429,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08191.ipa",
           "size": 16548690,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Summary - AI Note Taker",
-      "bundleIdentifier": "io.labhouse.audioapp",
-      "developerName": "Labhouse Mobile",
-      "subtitle": "AI recording, transcription & summaries with premium unlocked",
-      "localizedDescription": "Summary AI is a productivity app that automatically records, transcribes, and summarizes conversations, meetings, interviews, lectures, and podcasts. This enhanced build unlocks the premium features so you can record and summarize audio using AI without restrictions.\n\nPremium features are activated, giving you full access to AI-powered audio recording and summarization. Simply tap to record, and the app generates accurate transcripts with speaker labels and easy-to-read summaries. You can also ask questions about your recordings and get instant answers. If prompted, use the restore purchases option to activate your unlocked features.\n\nWhether you are capturing meeting notes, action items, interviews, or classroom lectures, Summary AI helps you stay present while it handles the note-taking. This version includes the premium unlock and is ready to use on iOS 15.1 and later.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08180.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08181.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08183.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08184.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08185.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08182.jpg"
-      ],
-      "category": "Productivity",
-      "version": "2.24.1",
-      "versionDate": "2026-12-14T16:26:24.506+00:00",
-      "versionDescription": "Version 2.24.1 includes premium feature activation for AI audio recording and summarization, along with general performance improvements and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08186.ipa",
-      "size": 99911684,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "2.24.1",
-          "date": "2026-12-14T16:26:24.506+00:00",
-          "localizedDescription": "Version 2.24.1 includes premium feature activation for AI audio recording and summarization, along with general performance improvements and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08186.ipa",
-          "size": 99911684,
-          "minOSVersion": "15.1"
         }
       ]
     }
