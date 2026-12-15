@@ -12,6 +12,35 @@
   },
   "apps": [
     {
+      "name": "Videoblast - Titles & Intros",
+      "bundleIdentifier": "com.reappsllc.Titles",
+      "developerName": "REAPPS",
+      "subtitle": "Create pro intros and titles with free coins",
+      "localizedDescription": "Videoblast is a powerful mobile design app that lets you create professional intros, openers, outros, and title animations directly on your iPhone or iPad. No expensive computer or editing skills required. This enhanced build includes free coin purchases, giving you unlimited access to premium templates and effects.\n\nWith Videoblast, you can easily produce epic reveals for your logo or name, perfect for YouTube channels, Instagram, Snapchat, and other social media content. The app provides a wide range of fully customizable templates that you can personalize with your own text, images, and colors. The free coins unlock all premium content, allowing you to experiment and create stunning videos without any restrictions.\n\nWhether you're a content creator or just want to make your videos stand out, Videoblast offers a seamless way to generate high-quality intros and titles. The intuitive interface makes it simple to browse templates, apply effects, and export your finished video. This tweaked version removes the need to purchase coins, so you can enjoy all the app's features at no cost.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14187.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14189.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14188.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.4",
+      "versionDate": "2026-12-15T16:24:10.058+00:00",
+      "versionDescription": "This version includes free coin purchases, allowing you to unlock all premium templates and features without any cost. General improvements and bug fixes are also included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14190.ipa",
+      "size": 11308124,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "2.4",
+          "date": "2026-12-15T16:24:10.058+00:00",
+          "localizedDescription": "This version includes free coin purchases, allowing you to unlock all premium templates and features without any cost. General improvements and bug fixes are also included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14190.ipa",
+          "size": 11308124,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "Passport ID Photo Maker Studio",
       "bundleIdentifier": "com.goldeneagle.passportsize",
       "developerName": "Mobisoft Labs",
@@ -30378,38 +30407,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08503.ipa",
           "size": 1135297416,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "MovieTok: Shorts for Movies",
-      "bundleIdentifier": "com.firatmelih.movietok",
-      "developerName": "Melih FIRAT",
-      "subtitle": "Ad-free movie discovery with all premium features unlocked",
-      "localizedDescription": "MovieTok is a movie discovery app that lets you swipe through a feed of films, watch instant trailers, and save your favorites. This enhanced build unlocks all premium features and removes advertisements, giving you an uninterrupted experience.\n\nWith all features unlocked, you can enjoy an ad-free interface, access advanced filtering by genre, year, rating, and streaming platform, and use IMDB integration to check ratings and details. Save movies to custom lists, track your watch history, and share your favorite lists with friends. The app also keeps you updated with the latest movie and series news.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08511.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08516.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08515.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08513.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08514.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08512.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "27.0.1",
-      "versionDate": "2026-12-14T19:34:12.925+00:00",
-      "versionDescription": "This version includes all premium features unlocked and removes advertisements for an enhanced movie discovery experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08517.ipa",
-      "size": 21133406,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "27.0.1",
-          "date": "2026-12-14T19:34:12.925+00:00",
-          "localizedDescription": "This version includes all premium features unlocked and removes advertisements for an enhanced movie discovery experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08517.ipa",
-          "size": 21133406,
-          "minOSVersion": "16.4"
         }
       ]
     }
