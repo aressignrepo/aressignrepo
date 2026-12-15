@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lyfta Gym & Workout Tracker",
+      "bundleIdentifier": "com.lyftaios",
+      "developerName": "Lindberg Development AS",
+      "subtitle": "Premium unlocked gym tracker with unlimited routines",
+      "localizedDescription": "Lyfta is a powerful gym and workout tracker used by millions to log sets, track progress, and build unlimited routines. This enhanced build activates premium features, giving you full access to advanced exercise learning and sports training tools without any subscription or in-app purchases.\n\nWith premium unlocked, you can explore detailed exercise instructions, follow structured training programs, and customize your workout plans to match your goals. The app includes automatic rest timers, superset organization, custom exercise creation, and complete workout history tracking.\n\nAll premium content is available immediately after installation. Simply use the purchase-cancel activation method if prompted, and enjoy the full Lyfta experience with no ads and no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08311.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08314.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08315.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08312.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08313.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08316.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.175",
+      "versionDate": "2026-12-15T02:20:49.979+00:00",
+      "versionDescription": "Premium features activated. Includes stability improvements and in-app purchase bypass for full access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09317.ipa",
+      "size": 61436724,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.175",
+          "date": "2026-12-15T02:20:49.979+00:00",
+          "localizedDescription": "Premium features activated. Includes stability improvements and in-app purchase bypass for full access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09317.ipa",
+          "size": 61436724,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Elevate - Brain Training Games",
       "bundleIdentifier": "com.elevateapp.elevate",
       "developerName": "The Mind Company",
@@ -6868,38 +6900,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08324.ipa",
           "size": 186361350,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Lyfta Gym & Workout Tracker",
-      "bundleIdentifier": "com.lyftaios",
-      "developerName": "Lindberg Development AS",
-      "subtitle": "Premium unlocked gym tracker with unlimited routines",
-      "localizedDescription": "Lyfta is a powerful gym and workout tracker used by millions to log sets, track progress, and build unlimited routines. This enhanced build activates premium features, giving you full access to advanced exercise learning and sports training tools without any subscription or in-app purchases.\n\nWith premium unlocked, you can explore detailed exercise instructions, follow structured training programs, and customize your workout plans to match your goals. The app includes automatic rest timers, superset organization, custom exercise creation, and complete workout history tracking.\n\nAll premium content is available immediately after installation. Simply use the purchase-cancel activation method if prompted, and enjoy the full Lyfta experience with no ads and no limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08311.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08314.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08315.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08312.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08313.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08316.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.169",
-      "versionDate": "2026-12-14T17:36:40.64+00:00",
-      "versionDescription": "Premium features activated. Learn exercises and sports training without subscription.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08317.ipa",
-      "size": 58276733,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.169",
-          "date": "2026-12-14T17:36:40.64+00:00",
-          "localizedDescription": "Premium features activated. Learn exercises and sports training without subscription.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08317.ipa",
-          "size": 58276733,
-          "minOSVersion": "16.0"
         }
       ]
     },
