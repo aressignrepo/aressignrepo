@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Audio Editor - Music Mixer",
+      "bundleIdentifier": "com.hemin.mp3editor",
+      "developerName": "HappyTimes Tech Co., Ltd.",
+      "subtitle": "Unlocked audio editing, mixing, and effects for music and ringtones",
+      "localizedDescription": "Audio Editor - Music Mixer is an easy-to-use audio editing tool for cutting, mixing, and enhancing music files. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without any in-app purchases.\n\nWith the premium features unlocked, you can enjoy professional music clips, seamless merging, and creative mixing of multiple tracks. Apply a variety of audio effects including normalizer, equalizer, and tempo adjustments to perfect your sound. The app also supports powerful import and export methods, including Wi-Fi transfer and direct import from other apps, the album video, and your music library. The denoise function helps clean up recordings for clearer results.\n\nWhether you're a professional musician or a casual user, this unlocked version provides everything you need to create ringtones and edit music effortlessly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11816.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11820.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11818.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11817.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11819.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11821.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "5.90",
+      "versionDate": "2026-12-15T05:44:00.394+00:00",
+      "versionDescription": "Version 5.90 includes performance improvements, bug fixes, and iPhone Duo support. All premium features are unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11822.ipa",
+      "size": 108996689,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "5.90",
+          "date": "2026-12-15T05:44:00.394+00:00",
+          "localizedDescription": "Version 5.90 includes performance improvements, bug fixes, and iPhone Duo support. All premium features are unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11822.ipa",
+          "size": 108996689,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Jianying - Video Editor & Beat Sync",
       "bundleIdentifier": "com.mediaeditor.video",
       "developerName": "Shanghai Jian Ji Software Technology Co., Ltd",
@@ -30775,38 +30807,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05755.ipa",
           "size": 98698877,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "PolyFootball",
-      "bundleIdentifier": "com.Miceli.Poly",
-      "developerName": "Kyle Miceli",
-      "subtitle": "Arcade football with no injuries, no fumbles & unlimited tickets",
-      "localizedDescription": "PolyFootball is a fast-paced arcade football game where you build a career, call plays, and chase a championship. This enhanced build adds a set of gameplay tweaks that make every match smoother and more rewarding.\n\nIn this version, injuries are completely disabled, so no player gets hurt in real or simulated games. The ball never slips loose on contact, eliminating fumbles during plays. You also get an unlimited supply of premium tickets, giving you full access to premium rewards without spending anything.\n\nEnjoy the core arcade action with drag-to-throw passing, swipe controls, career mode, and online ranked play, now with these quality-of-life modifications baked in.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05695.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05696.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05697.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05698.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05700.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05699.jpg"
-      ],
-      "category": "Games",
-      "version": "4.9.1",
-      "versionDate": "2026-12-14T08:50:04.496+00:00",
-      "versionDescription": "Updated to version 4.9.1 with no injuries, no fumbles, and unlimited premium tickets included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05701.ipa",
-      "size": 212665051,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.9.1",
-          "date": "2026-12-14T08:50:04.496+00:00",
-          "localizedDescription": "Updated to version 4.9.1 with no injuries, no fumbles, and unlimited premium tickets included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05701.ipa",
-          "size": 212665051,
-          "minOSVersion": "15.0"
         }
       ]
     }
