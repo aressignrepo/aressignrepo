@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Notability AI Notes & Planner",
+      "bundleIdentifier": "com.gingerlabs.Notability",
+      "developerName": "Ginger Labs",
+      "subtitle": "Premium unlocked note-taking with AI, handwriting & audio",
+      "localizedDescription": "Notability is a powerful note-taking and study app that combines handwriting, typed text, audio recording, and document annotation in one organized workspace. This enhanced build activates premium features, giving you full access to advanced tools without a subscription.\n\nWith premium unlocked, you can use the complete set of AI-powered study tools, unlimited note editing, and all premium templates and planners. Simply tap Restore Purchases after launching to enable the full feature set.\n\nEnjoy seamless organization with customizable folders, mark up PDFs and slides, record lectures synced to your notes, and search your handwritten content. Ideal for students, professionals, and anyone who wants a robust digital notebook.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11435.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11436.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11437.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11433.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11438.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11434.jpg"
+      ],
+      "category": "Productivity",
+      "version": "16.12.2",
+      "versionDate": "2026-12-15T05:09:27.114+00:00",
+      "versionDescription": "Premium features are unlocked in this build. Tap Restore Purchases to activate all premium tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11439.ipa",
+      "size": 233162546,
+      "minOSVersion": "17.5",
+      "versions": [
+        {
+          "version": "16.12.2",
+          "date": "2026-12-15T05:09:27.114+00:00",
+          "localizedDescription": "Premium features are unlocked in this build. Tap Restore Purchases to activate all premium tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11439.ipa",
+          "size": 233162546,
+          "minOSVersion": "17.5"
+        }
+      ]
+    },
+    {
       "name": "Glass Wallpapers OS 27 - 4K",
       "bundleIdentifier": "com.contactposter.wallpaper.app",
       "developerName": "Nishan Singh",
@@ -30747,37 +30779,6 @@
           "localizedDescription": "Version 2.0: Premium features unlocked for unrestricted video downloads.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05349.ipa",
           "size": 13516173,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "TeleWatch",
-      "bundleIdentifier": "com.tgtools.tracker",
-      "developerName": "TGTOOLS LTD",
-      "subtitle": "Track Telegram usage and monitor online activity",
-      "localizedDescription": "TeleWatch is a utility app designed to help you manage your time on Telegram and keep an eye on your children's online activity. This enhanced build comes with all premium features unlocked, giving you full access to the app's monitoring and tracking capabilities without any restrictions.\n\nWith TeleWatch, you can receive instant notifications when your children come online or go offline, and get alerts for changes to their bio or username. The app provides detailed reports and uninterrupted tracking so you can stay informed about Telegram usage. Whether you're looking to control your own screen time or ensure your kids are using the app responsibly, TeleWatch offers the tools you need. All features are available immediately upon installation, with no paywalls or subscriptions required.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05344.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05342.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05343.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05341.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05345.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.3",
-      "versionDate": "2026-12-14T08:32:37.033+00:00",
-      "versionDescription": "Version 1.3 includes all features unlocked, with improvements to tracking accuracy and notification reliability.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05347.ipa",
-      "size": 11642454,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.3",
-          "date": "2026-12-14T08:32:37.033+00:00",
-          "localizedDescription": "Version 1.3 includes all features unlocked, with improvements to tracking accuracy and notification reliability.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05347.ipa",
-          "size": 11642454,
           "minOSVersion": "10.0"
         }
       ]
