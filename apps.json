@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Foodie - Filter & Film Camera",
+      "bundleIdentifier": "com.linecorp.Foodie",
+      "developerName": "SNOW Corporation",
+      "subtitle": "Premium filters and film camera effects unlocked",
+      "localizedDescription": "Foodie is a photo and video camera app designed for capturing food, lifestyle moments, and everyday scenes with professional-quality filters. This enhanced build unlocks the premium features, giving you full access to the complete filter collection and advanced editing tools without restrictions.\n\nWith the premium features unlocked, you can apply all professional live filters to both photos and videos, use the smart guide for perfect top-down food shots, and edit scenes with detailed adjustments for a film camera look. The app also includes a timer for selfies and batch editing for multiple photos at once, all available without any paywalls.\n\nThis version focuses on delivering the full creative experience: shoot vivid videos with tasteful live filters, transform bland scenes into rich compositions, and enjoy the entire suite of filters and editing options that are normally locked behind a subscription.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12294.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12293.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12297.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12296.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12295.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12298.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.5.11",
+      "versionDate": "2026-12-15T07:46:56.642+00:00",
+      "versionDescription": "This build unlocks all premium features, including the full filter collection and advanced editing tools, with no restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12299.ipa",
+      "size": 130687242,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "8.5.11",
+          "date": "2026-12-15T07:46:56.642+00:00",
+          "localizedDescription": "This build unlocks all premium features, including the full filter collection and advanced editing tools, with no restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12299.ipa",
+          "size": 130687242,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Presets & Filters - Koloro",
       "bundleIdentifier": "org.skydomain.foodcamera",
       "developerName": "Yaling Zha",
@@ -30780,38 +30812,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06215.ipa",
           "size": 242453628,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Magic Sort!",
-      "bundleIdentifier": "com.grandgames.magicsort",
-      "developerName": "Grand Games A.Ş.",
-      "subtitle": "Color sort puzzle with free in-app purchases and no ads",
-      "localizedDescription": "Magic Sort! is a relaxing color-sorting puzzle game where you pour water between bottles to match colors and solve each level. This enhanced build removes ads and unlocks the in-app purchase system, giving you access to premium content without spending real money.\n\nUse the built-in mod menu to activate the hack feature and enjoy unlimited virtual purchases. The game includes hundreds of spellbinding levels, helpful tools like Undo and Shuffle, and smooth one-tap controls. With ads gone and purchases unlocked, you can focus entirely on the puzzle and progress faster through the magical world of Magic Sort!.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06182.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06181.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06183.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06184.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06185.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06186.jpg"
-      ],
-      "category": "Games",
-      "version": "0.0.3695",
-      "versionDate": "2026-12-14T08:59:04.691+00:00",
-      "versionDescription": "Updated to version 0.0.3695 with free in-app purchases and ad-free gameplay. Activate the hack from the mod menu to enjoy unlocked features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06193.ipa",
-      "size": 216693694,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "0.0.3695",
-          "date": "2026-12-14T08:59:04.691+00:00",
-          "localizedDescription": "Updated to version 0.0.3695 with free in-app purchases and ad-free gameplay. Activate the hack from the mod menu to enjoy unlocked features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06193.ipa",
-          "size": 216693694,
-          "minOSVersion": "13.0"
         }
       ]
     }
