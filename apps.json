@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Zumba World - The Marble Monster Adventure",
+      "bundleIdentifier": "org.nxnative.0100bfc02401e000",
+      "developerName": "NXNATIVE",
+      "subtitle": "Nintendo Switch marble adventure game for iPhone 16 and newer",
+      "localizedDescription": "Zumba World - The Marble Monster Adventure is a marble-rolling adventure game originally released for Nintendo Switch, now packaged as an IPA for iPhone. Guide a marble through colorful, obstacle-filled worlds, avoid hazards, and collect items as you progress through the monster-themed stages.\n\nThis build is intended for iPhone 16 and newer devices and requires iOS 26.0 or later. It contains no additional tweaks or modifications beyond the base game.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09268.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T01:56:38.385+00:00",
+      "versionDescription": "Initial release of Zumba World - The Marble Monster Adventure for iPhone 16 and newer devices running iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09269.ipa",
+      "size": 595904620,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T01:56:38.385+00:00",
+          "localizedDescription": "Initial release of Zumba World - The Marble Monster Adventure for iPhone 16 and newer devices running iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09269.ipa",
+          "size": 595904620,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Hadean Tactics",
       "bundleIdentifier": "org.nxnative.0100ca1015dec000",
       "developerName": "NXNative",
@@ -30946,38 +30972,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02921.ipa",
           "size": 83643444,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Shared Groceries Shopping List",
-      "bundleIdentifier": "com.jojoapps.Shared-Family-Shopping-List",
-      "developerName": "JOJO APPS",
-      "subtitle": "Free shared shopping list with unlocked premium features",
-      "localizedDescription": "Shared Groceries Shopping List is a free app that lets you manage your grocery and ingredient lists at home and share them with an unlimited number of people. This enhanced build unlocks all premium features, giving you full access to every function without restrictions.\n\nEnjoy instant sharing so updates appear immediately on everyone's device, filter items by store to stay organized while shopping, and organize groceries by week for better planning. Optional quantities and backup support are also included, ensuring your lists are safe when switching devices.\n\nWith all features unlocked, you can collaborate seamlessly with family or friends, making grocery shopping simpler and more efficient for everyone.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02903.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02905.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02906.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02907.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02909.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02904.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "1.6.3",
-      "versionDate": "2026-12-14T08:00:15.438+00:00",
-      "versionDescription": "Unlocked all premium features for a complete shopping list experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02929.ipa",
-      "size": 21703829,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.6.3",
-          "date": "2026-12-14T08:00:15.438+00:00",
-          "localizedDescription": "Unlocked all premium features for a complete shopping list experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02929.ipa",
-          "size": 21703829,
-          "minOSVersion": "17.0"
         }
       ]
     }
