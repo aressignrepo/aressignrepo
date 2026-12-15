@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "No Crop Photo Video Resize",
+      "bundleIdentifier": "com.cushwayapps.SquareLife",
+      "developerName": "Alan Cushway",
+      "subtitle": "Resize photos & videos for social media without cropping",
+      "localizedDescription": "No Crop Photo Video Resize lets you post full-size photos and videos to Instagram and other social platforms without cropping. Move, rotate, scale, and flip your media with ease, then add music, filters, stickers, and text to make it stand out.\n\nThis enhanced build unlocks all premium features, so you can use every tool without restrictions. Remove backgrounds to turn subjects into stickers, design custom gradients, add curved text, and apply borders, frames, blurred backgrounds, shapes, rounded edges, shadows, patterns, and solid colors. Choose from a variety of sizes for Instagram, Facebook, and other social media posts and stories.\n\nSave your creations to the camera roll or share directly to Instagram, email, Twitter, WhatsApp, Facebook, and other apps. Export in high resolution with print-quality output.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13396.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13395.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13399.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13400.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13398.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13397.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.1.0",
+      "versionDate": "2026-12-15T12:19:57.763+00:00",
+      "versionDescription": "Version 2.1.0 includes all premium features unlocked, along with the latest editor improvements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13401.ipa",
+      "size": 45021301,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-15T12:19:57.763+00:00",
+          "localizedDescription": "Version 2.1.0 includes all premium features unlocked, along with the latest editor improvements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13401.ipa",
+          "size": 45021301,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "FreePDF - PDF Editor & Reader",
       "bundleIdentifier": "com.kairoos.freepdf",
       "developerName": "Kairoos Solutions SL",
@@ -30695,38 +30727,6 @@
           "localizedDescription": "Version 2.1.20 includes unlocked in-app purchases and removes all advertisements. Activate the mod from the tweak menu to enable the enhancements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07470.ipa",
           "size": 94184326,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Survivor Kingdoms",
-      "bundleIdentifier": "com.gamee.kingdoms.survivor.io",
-      "developerName": "Gamee",
-      "subtitle": "Roguelike survival with free IAP, unlimited revives & mods",
-      "localizedDescription": "Survivor Kingdoms is a fast-paced roguelike survival game where you battle endless waves of enemies, unlock legendary heroes, and master strategic upgrades. This enhanced build adds a full mod menu that transforms the experience with free in-app purchases, unlimited auto-revive, and powerful combat tweaks.\n\nDive into the mod menu to activate free IAP for any purchase, adjust your health and damage output, and control skill cooldowns with slow or fast skill discs. You can also enlarge skill size, boost aim speed, increase movement speed, and enable maximum power disc. The unlimited auto-revive ensures you never die, letting you push through every arena with ease. Additionally, avatar and frame customization options are included for personalizing your profile.\n\nWhether you're hunting bosses or collecting treasures, this tweaked version gives you the tools to survive against all odds and defend your kingdom with unmatched power.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07383.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07384.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07382.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07385.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07386.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07381.jpg"
-      ],
-      "category": "Games",
-      "version": "3.58",
-      "versionDate": "2026-12-14T09:22:26.337+00:00",
-      "versionDescription": "Version 3.58 includes the full mod menu with free IAP, unlimited auto-revive, health/damage adjustments, skill disc controls, and avatar/frame options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07387.ipa",
-      "size": 290179525,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.58",
-          "date": "2026-12-14T09:22:26.337+00:00",
-          "localizedDescription": "Version 3.58 includes the full mod menu with free IAP, unlimited auto-revive, health/damage adjustments, skill disc controls, and avatar/frame options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07387.ipa",
-          "size": 290179525,
           "minOSVersion": "15.0"
         }
       ]
