@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Passport Photo-ID Photo Cutout",
+      "bundleIdentifier": "com.zhourunjuan.IDPhoto",
+      "developerName": "Zane Inc.",
+      "subtitle": "Pro ID photo maker with unlocked premium features",
+      "localizedDescription": "Passport Photo-ID Photo Cutout is a professional automatic ID camera that creates polished passport, visa, and ID photos in seconds. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nAutomatically cut out portraits, beautify faces, and replace backgrounds with one tap. Choose from a wide range of official photo sizes including ID card, visa, 1-inch, 2-inch, passport, student ID, and more. A large collection of men's and women's dress styles lets you dress up your photo for any occasion. Save ultra-high-definition ID photo negatives and customize backgrounds with red, blue, white, and other colors.\n\nAll premium features are unlocked in this version, so you can enjoy the complete ID photo studio experience with no paywalls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13502.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13504.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13507.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13506.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13503.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13505.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "7.3",
+      "versionDate": "2026-12-15T12:48:42.269+00:00",
+      "versionDescription": "Version 7.3 includes all premium features unlocked and fixes a UI button clicking issue for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13508.ipa",
+      "size": 12666669,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.3",
+          "date": "2026-12-15T12:48:42.269+00:00",
+          "localizedDescription": "Version 7.3 includes all premium features unlocked and fixes a UI button clicking issue for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13508.ipa",
+          "size": 12666669,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Fontmaker - Font Keyboard App",
       "bundleIdentifier": "com.mangolabs.fontmaker",
       "developerName": "Sociaaal LLC",
@@ -30674,38 +30706,6 @@
           "localizedDescription": "Initial release of the modded version with freeze, unlimited resources, auto-win, and movement freeze options.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07547.ipa",
           "size": 200897822,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Brotato",
-      "bundleIdentifier": "com.brotato.shooting.survivors.action.games.bullethell.ios",
-      "developerName": "Erabit Studios",
-      "subtitle": "Survive alien hordes with free in-game shop",
-      "localizedDescription": "Brotato is a top-down arena shooter roguelite where you play as a lone potato surviving waves of alien enemies. This enhanced build includes a free in-game shop, allowing you to purchase items and upgrades without spending real money—simply tap buy and cancel to complete the transaction at no cost.\n\nDive into chaotic battles with up to six weapons at once, from SMGs to flamethrowers, and combine dozens of traits and hundreds of items to create unique builds. Choose from a variety of characters with distinct playstyles, each offering a different challenge. Every run is different, and every decision matters as you fight to survive until rescue arrives.\n\nWith the free shop, you can experiment freely with different loadouts and strategies, unlocking the full potential of this intense roguelite experience. Survive the alien hordes and master the chaos.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07571.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07573.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07569.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07574.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07572.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07570.jpg"
-      ],
-      "category": "Games",
-      "version": "1.3.430",
-      "versionDate": "2026-12-14T09:25:36.387+00:00",
-      "versionDescription": "Initial release of Brotato with free shop feature enabled.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07575.ipa",
-      "size": 163571540,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.3.430",
-          "date": "2026-12-14T09:25:36.387+00:00",
-          "localizedDescription": "Initial release of Brotato with free shop feature enabled.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07575.ipa",
-          "size": 163571540,
           "minOSVersion": "15.0"
         }
       ]
