@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "djay - DJ App & AI Mixer",
+      "bundleIdentifier": "com.algoriddim.djay-iphone-free",
+      "developerName": "Algoriddim GmbH",
+      "subtitle": "Premium unlocked DJ app with AI mixing and controller support",
+      "localizedDescription": "djay transforms your iOS device into a full-featured DJ system, letting you mix your favorite songs and playlists with powerful tools and AI assistance. This enhanced build unlocks all premium features, so you can access the complete djay experience without any subscription or in-app purchases.\n\nAll premium capabilities are activated, including support for new DJ controllers like the Hercules DJControl Impulse 200 MK3 and the ability to read track artwork from WAV files. The app also includes various fixes and performance improvements for a smoother, more stable mixing experience.\n\nSimply tap Restore Purchases after launching to activate the premium features and start mixing with the full power of djay.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11402.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11406.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11407.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11404.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11403.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11405.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "5.6.8",
+      "versionDate": "2026-12-15T05:06:08.05+00:00",
+      "versionDescription": "Premium features activated. Added support for Hercules DJControl Impulse 200 MK3 and WAV artwork reading. Includes various fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11408.ipa",
+      "size": 194143530,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.6.8",
+          "date": "2026-12-15T05:06:08.05+00:00",
+          "localizedDescription": "Premium features activated. Added support for Hercules DJControl Impulse 200 MK3 and WAV artwork reading. Includes various fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11408.ipa",
+          "size": 194143530,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Twitch: Live Streaming",
       "bundleIdentifier": "tv.twitch",
       "developerName": "Twitch Interactive, Inc.",
@@ -30747,38 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05202.ipa",
           "size": 220182027,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "JodelPlus",
-      "bundleIdentifier": "com.go-tellm.tellm",
-      "developerName": "The Jodel Venture GmbH",
-      "subtitle": "Enhanced Jodel with media saving, location spoofing & more",
-      "localizedDescription": "JodelPlus is a modified version of the Jodel hyperlocal community app, packed with extra features that enhance your experience. This tweaked build includes a range of improvements such as saving images, uploading from your album, changing your location, and copy-paste functionality. It also adds confirmation prompts for votes and replies, screenshot protection, and support for UUID unban codes. JodelPlus is automatically activated, and karma points are boosted automatically.\n\nWith JodelPlus, you can enjoy all the core Jodel features—connecting with people nearby, sharing thoughts, and discovering local happenings—plus these powerful enhancements. The mod gives you more control over your interactions and privacy, making it easier to save content, manage your location, and protect your screen from captures. Whether you're a casual user or a power user, JodelPlus offers a smoother and more feature-rich experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05225.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05223.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05221.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05224.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05222.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05226.jpg"
-      ],
-      "category": "Social",
-      "version": "7.168",
-      "versionDate": "2026-12-14T08:32:00.094+00:00",
-      "versionDescription": "Updated to version 7.168 with all JodelPlus features included and automatically activated.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05233.ipa",
-      "size": 83105061,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "7.168",
-          "date": "2026-12-14T08:32:00.094+00:00",
-          "localizedDescription": "Updated to version 7.168 with all JodelPlus features included and automatically activated.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05233.ipa",
-          "size": 83105061,
-          "minOSVersion": "15.0"
         }
       ]
     }
