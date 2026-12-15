@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Videomash: Video & Reel Editor",
+      "bundleIdentifier": "com.bbp.editor",
+      "developerName": "BBP APPS LTD",
+      "subtitle": "Unlocked video editor with trendy music and templates",
+      "localizedDescription": "Videomash is a video editing app that helps you create catchy videos with trendy music. This enhanced build unlocks the app's premium features, giving you full access to its creative tools without restrictions.\n\nWith the unlocked features, you can use ready-made templates to instantly bring your photos and videos to life, explore a wide range of transitions, and take advantage of the advanced Timeline mode for precise, artistic control. Add music from major social networks to keep your audience engaged, and enjoy an intuitive interface suitable for all skill levels.\n\nThis version includes all premium features unlocked, allowing you to create stunning reels and videos effortlessly with no paywalls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14717.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14719.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14722.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14718.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14720.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14721.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.14",
+      "versionDate": "2026-12-15T18:01:38.64+00:00",
+      "versionDescription": "This build includes all premium features unlocked. It also brings 20 new transitions and improved stability for smoother performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14723.ipa",
+      "size": 141242063,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.14",
+          "date": "2026-12-15T18:01:38.64+00:00",
+          "localizedDescription": "This build includes all premium features unlocked. It also brings 20 new transitions and improved stability for smoother performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14723.ipa",
+          "size": 141242063,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Dragon City: Battle Adventure!",
       "bundleIdentifier": "es.socialpoint.dragoncity",
       "developerName": "Socialpoint",
@@ -30504,32 +30536,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08978.ipa",
           "size": 1480135121,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Drama Live",
-      "bundleIdentifier": "com.yacine.tv",
-      "developerName": "Yacine",
-      "subtitle": "Stream live sports channels and follow match results",
-      "localizedDescription": "Drama Live is an entertainment app for streaming live sports channels and following match results in real time. This build provides direct access to sports broadcasts and live score updates in a simple, easy-to-use interface.\n\nUse Drama Live to watch live sports channels and stay up to date with match results as they happen. The app is designed for quick navigation to live events and scores, making it easy to follow your favorite teams and competitions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08981.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "2.3.0",
-      "versionDate": "2026-12-14T21:50:44.4+00:00",
-      "versionDescription": "Version 2.3.0 includes live sports channel streaming and real-time match result tracking.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08982.ipa",
-      "size": 36983540,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-12-14T21:50:44.4+00:00",
-          "localizedDescription": "Version 2.3.0 includes live sports channel streaming and real-time match result tracking.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08982.ipa",
-          "size": 36983540,
-          "minOSVersion": "15.1"
         }
       ]
     }
