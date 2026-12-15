@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "3D Model Viewer - AR & Print",
+      "bundleIdentifier": "com.jarustudios.ModelViewer",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "View, AR preview, and simulate 3D printing with all features unlocked",
+      "localizedDescription": "3D Model Viewer lets you import, inspect, and interact with 3D models directly on your iPhone or iPad. This enhanced build unlocks all premium features, so you can explore every tool without restrictions. Place models in the real world with AR, simulate 3D printing layer by layer, and preview your designs from any angle.\n\nAll Pro features are unlocked, including advanced AR placement with adjustable scale and rotation, full 3D printing simulation to catch potential issues before printing, and support for a wide range of formats such as STL, OBJ, ABC, PLY, USDZ, USD, USDA, and DAE. You can also import OBJ files with textures via ZIP archives. Rotate, zoom, and paint your models in real time with no limitations.\n\nWhether you are a designer, hobbyist, or 3D printing enthusiast, this unlocked version gives you complete access to every viewing, AR, and simulation capability.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12142.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12144.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12145.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12143.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.0.123",
+      "versionDate": "2026-12-15T07:10:44.237+00:00",
+      "versionDescription": "Version 2.0.123 includes all premium features unlocked, along with performance improvements and enhanced compatibility.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12146.ipa",
+      "size": 6650898,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "2.0.123",
+          "date": "2026-12-15T07:10:44.237+00:00",
+          "localizedDescription": "Version 2.0.123 includes all premium features unlocked, along with performance improvements and enhanced compatibility.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12146.ipa",
+          "size": 6650898,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Screen Recorder Voice & Video",
       "bundleIdentifier": "com.jarustudios.ScreenRecorder",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30789,38 +30819,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06004.ipa",
           "size": 311844681,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Idle Magic Circle",
-      "bundleIdentifier": "com.shimmergames.minirpg.ios",
-      "developerName": "Shimmer Games Co., Ltd.",
-      "subtitle": "Idle RPG with freeze timer and instant win mod",
-      "localizedDescription": "Idle Magic Circle is an idle RPG where you harness the power of magical formations to explore dungeons, customize your build, and grow stronger even while offline. This enhanced build includes two powerful modifications that change how you play: a freeze timer that pauses the game on demand, and a KillAllEnemy feature that instantly wins any battle by defeating all enemies.\n\nThe freeze timer lets you temporarily halt the game's progression, giving you time to plan your next move or simply take a break without missing a beat. The KillAllEnemy mod ensures victory in every encounter, making it easy to clear dungeons, defeat bosses, and progress rapidly. All original gameplay features remain intact, including formation charging, talent activation, weapon and skill combinations, and the deep customization that lets you create unique builds.\n\nWhether you want to relax with automatic adventures or speed through challenging content, these tweaks provide a new level of control and convenience. Explore endless dungeons, collect powerful gear, and enjoy the core idle experience with added flexibility.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06040.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06041.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06037.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06039.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06036.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06038.jpg"
-      ],
-      "category": "Games",
-      "version": "1.200.39",
-      "versionDate": "2026-12-14T08:56:45.602+00:00",
-      "versionDescription": "Added freeze timer and KillAllEnemy mod features for enhanced gameplay control.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06042.ipa",
-      "size": 272746870,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "1.200.39",
-          "date": "2026-12-14T08:56:45.602+00:00",
-          "localizedDescription": "Added freeze timer and KillAllEnemy mod features for enhanced gameplay control.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06042.ipa",
-          "size": 272746870,
-          "minOSVersion": "13.0"
         }
       ]
     }
