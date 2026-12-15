@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Smart Receipts Expenses & Tax",
+      "bundleIdentifier": "co.smartreceipts.ios",
+      "developerName": "REACTIVE APPS CORP.",
+      "subtitle": "Premium unlocked receipt scanner, expense & mileage tracker",
+      "localizedDescription": "Smart Receipts turns your phone into a powerful receipt scanner, expense tracker, and mileage tracker all in one app. This enhanced build unlocks all premium features, giving you full access to advanced reporting, unlimited receipt scanning, and professional expense management without any subscription fees.\n\nWith premium features activated, you can capture every expense with AI-powered OCR, organize receipts into customizable folders, and generate professional PDF, CSV, and ZIP reports for tax filings, reimbursements, and bookkeeping. The app also includes a built-in mileage tracker to maximize your IRS deductions.\n\nEnjoy an ad-free experience with all pro tools unlocked, making it easier than ever to manage personal finances or run a small business efficiently.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10316.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10318.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10315.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10317.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10320.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10319.jpg"
+      ],
+      "category": "Finance",
+      "version": "5.22.1",
+      "versionDate": "2026-12-15T04:03:25.157+00:00",
+      "versionDescription": "Premium features activated in version 5.22.1. Enjoy full access to all pro tools without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10323.ipa",
+      "size": 44820886,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "5.22.1",
+          "date": "2026-12-15T04:03:25.157+00:00",
+          "localizedDescription": "Premium features activated in version 5.22.1. Enjoy full access to all pro tools without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10323.ipa",
+          "size": 44820886,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Athkari Premium",
       "bundleIdentifier": "com.mbh.athkari",
       "developerName": "MBH LTD",
@@ -30795,32 +30827,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04087.ipa",
           "size": 34534576,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Home Workout: Fitness & Abs",
-      "bundleIdentifier": "homeworkout.fitness.loseweight.gym.planner.noequipment",
-      "developerName": "Home Workout",
-      "subtitle": "Unlocked home workouts for fat loss, muscle & abs",
-      "localizedDescription": "Home Workout: Fitness & Abs is a no-equipment training app designed for men and women who want to burn fat, build muscle, and develop visible abs from home. This enhanced build unlocks all premium features so you can access the complete workout library without restrictions.\n\nThe app provides guided routines targeting different muscle groups, with adjustable intensity levels suitable for beginners and advanced users. You can follow daily workout plans, track your progress, and stay motivated with reminders and achievements.\n\nAll premium content is unlocked, giving you full access to every exercise, plan, and feature without any paywalls or ads.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04118.jpg",
-      "screenshotURLs": [],
-      "category": "Utilities",
-      "version": "1.0.4",
-      "versionDate": "2026-12-14T08:11:13.182+00:00",
-      "versionDescription": "Unlocked all premium features for full access to workouts and plans.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04119.ipa",
-      "size": 38750332,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.4",
-          "date": "2026-12-14T08:11:13.182+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to workouts and plans.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04119.ipa",
-          "size": 38750332,
-          "minOSVersion": "10.0"
         }
       ]
     }
