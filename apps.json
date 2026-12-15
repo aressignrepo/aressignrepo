@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Fixel Photo Editor",
+      "bundleIdentifier": "com.appjud.fixel",
+      "developerName": "AppJud",
+      "subtitle": "Pro photo editor with unlocked premium tools",
+      "localizedDescription": "Fixel Photo Editor is designed to be simple and effective, offering essential tools for natural photo editing. This enhanced build unlocks all premium features, giving you full access to every editing tool without restrictions.\n\nWith the unlocked Pro features, you can edit tone, sharpness, clarity, and color using dedicated panels. The Tone panel lets you adjust brightness, shadows, and highlights in one place. The Coloraturas panel provides three ways to adjust color: cast, vibrance, and saturation. For softer photos, use the clarity and sharpening tools to add detail and crispness, with zoom support for precise adjustments. The built-in Photo Manager lets you preview, share, and delete albums more easily.\n\nThis version includes all premium features unlocked, so you can enjoy the complete Fixel experience with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13730.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13734.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13735.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13732.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13731.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13733.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.1.0",
+      "versionDate": "2026-12-15T13:48:57.207+00:00",
+      "versionDescription": "Version 4.1.0 includes bug fixes, UI and performance improvements, a new Whites slider, greater range for saturation and vibrance, improved navigation, and long-press quick look. All premium features are unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13736.ipa",
+      "size": 28975374,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.1.0",
+          "date": "2026-12-15T13:48:57.207+00:00",
+          "localizedDescription": "Version 4.1.0 includes bug fixes, UI and performance improvements, a new Whites slider, greater range for saturation and vibrance, improved navigation, and long-press quick look. All premium features are unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13736.ipa",
+          "size": 28975374,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Eraser - Remove Objects",
       "bundleIdentifier": "LB-Software.PhotoEraser",
       "developerName": "AI Photo Editor Lab SRL",
@@ -30632,38 +30664,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07798.ipa",
           "size": 211117741,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Trophy Hunter: Sniper Game",
-      "bundleIdentifier": "trophy.hunter.hunting.games.sniper.shooting",
-      "developerName": "Ten Square Games S.A.",
-      "subtitle": "Sniper hunting duels with always-on animal ESP",
-      "localizedDescription": "Trophy Hunter is a competitive hunting and sniper game where you face off in 1v1 PvP duels, join Hunting Clubs, chat with friends, and climb the ranks across a variety of hunting locations. This enhanced build adds an always-on animal weakness ESP overlay, giving you extra sensory awareness so you can spot target weak points at all times.\n\nThe tweak works automatically during hunts, highlighting animal weak spots through walls and obstacles so you can line up cleaner shots and react faster in every duel. All the core Trophy Hunter gameplay remains intact, including PvP sniper battles, club competitions, and progression through increasingly challenging locations with faster animals and longer distances.\n\nWhether you are practicing precision shots or competing for bragging rights, this build keeps the ESP active at all times so you always have the visual edge during your hunts.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07717.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07716.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07718.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07715.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07719.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07720.jpg"
-      ],
-      "category": "Games",
-      "version": "3.37.0",
-      "versionDate": "2026-12-14T09:29:11.168+00:00",
-      "versionDescription": "Version 3.37.0 includes the always-on animal weakness ESP feature, letting you see target weak points at all times during hunts.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07721.ipa",
-      "size": 238842270,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "3.37.0",
-          "date": "2026-12-14T09:29:11.168+00:00",
-          "localizedDescription": "Version 3.37.0 includes the always-on animal weakness ESP feature, letting you see target weak points at all times during hunts.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07721.ipa",
-          "size": 238842270,
-          "minOSVersion": "15.6"
         }
       ]
     }
