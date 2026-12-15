@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Watermark Maker: Text On Photo",
+      "bundleIdentifier": "com.watermark.www",
+      "developerName": "Watermark",
+      "subtitle": "Add text watermarks to photos with all premium features unlocked",
+      "localizedDescription": "Watermark Maker: Text On Photo lets you quickly add custom text watermarks, captions, and labels to your photos. This enhanced build unlocks all premium features, giving you full access to the complete set of watermarking tools without restrictions.\n\nWith the premium features unlocked, you can freely customize text styles, fonts, colors, opacity, and positioning to create professional-looking watermarks for your images. Whether you are protecting your photography, branding social media content, or adding captions, this build provides the full unlocked experience.\n\nAll advanced options and editing capabilities are available immediately, with no paywalls or feature limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15092.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "3.13",
+      "versionDate": "2026-12-15T19:00:01.426+00:00",
+      "versionDescription": "Version 3.13 with all premium features unlocked for unrestricted watermark creation.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15093.ipa",
+      "size": 46207883,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "3.13",
+          "date": "2026-12-15T19:00:01.426+00:00",
+          "localizedDescription": "Version 3.13 with all premium features unlocked for unrestricted watermark creation.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15093.ipa",
+          "size": 46207883,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Collage Photo Frame Maker",
       "bundleIdentifier": "com.appcreativitylab.collagemaker",
       "developerName": "Mohamed Oufqir",
@@ -30693,32 +30719,6 @@
           "localizedDescription": "Initial release of AM2R 1.5.2 for iPhone, optimized for iPhone 16 and newer devices running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09196.ipa",
           "size": 123820985,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Heroes of Loot 2",
-      "bundleIdentifier": "org.nxnative.01007870141de000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch dungeon crawler ported for iPhone 16 and iOS 26+",
-      "localizedDescription": "Heroes of Loot 2 is a fast-paced action dungeon crawler where you battle through procedurally generated dungeons, defeat monsters, and collect loot. This build is a Nintendo Switch game port packaged as an IPA for iOS devices.\n\nThis version is designed to run on iPhone 16 and newer models and requires iOS 26.0 or later. It delivers the full Heroes of Loot 2 experience with twin-stick style combat, endless dungeon crawling, and chaotic loot-filled action.\n\nNote: This is a ported Nintendo Switch game and is not an App Store release. Compatibility is limited to iPhone 16 and above running iOS 26 or higher.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09193.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T00:29:27.201+00:00",
-      "versionDescription": "Initial release of Heroes of Loot 2 version 1.0.0 for iOS. This Nintendo Switch port is compatible with iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09194.ipa",
-      "size": 65149003,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T00:29:27.201+00:00",
-          "localizedDescription": "Initial release of Heroes of Loot 2 version 1.0.0 for iOS. This Nintendo Switch port is compatible with iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09194.ipa",
-          "size": 65149003,
           "minOSVersion": "26.0"
         }
       ]
