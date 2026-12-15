@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VivaCut - AI Video Editor",
+      "bundleIdentifier": "com.vivacut.videoeditor",
+      "developerName": "Hangzhou Quwei Technology Co., Ltd",
+      "subtitle": "Pro video editor with all premium features unlocked",
+      "localizedDescription": "VivaCut is a professional video editing app that lets you create full-screen videos with cinematic transitions, visual effects, and multi-layer editing. This enhanced build unlocks all premium features, giving you full access to the complete editing toolkit without any restrictions.\n\nWith all features unlocked, you can enjoy advanced transitions, visual effects like VHS, RGB, Glitch, and Fisheye, music marker tools, audio extraction, and multi-layer timeline editing with frame-by-frame precision. The app also includes AI-powered tools and a vast library of templates and effects to elevate your video projects.\n\nWhether you're making artistic films or sharing memories with friends, VivaCut provides a powerful and intuitive editing experience with every premium feature available.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13975.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13978.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13980.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13977.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13979.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13976.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.6.0",
+      "versionDate": "2026-12-15T15:30:54.25+00:00",
+      "versionDescription": "Version 4.6.0 includes all premium features unlocked and improved performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13981.ipa",
+      "size": 222755607,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.6.0",
+          "date": "2026-12-15T15:30:54.25+00:00",
+          "localizedDescription": "Version 4.6.0 includes all premium features unlocked and improved performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13981.ipa",
+          "size": 222755607,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Artist.ai - AI Art Generator",
       "bundleIdentifier": "com.livintis.aiartapp",
       "developerName": "Livintis W.L.L.",
@@ -30396,38 +30428,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08268.ipa",
           "size": 105515654,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Summary - AI Note Taker",
-      "bundleIdentifier": "io.labhouse.audioapp",
-      "developerName": "Labhouse Mobile",
-      "subtitle": "Premium unlocked: record, transcribe & summarize with AI",
-      "localizedDescription": "Summary AI is a productivity app that records meetings, interviews, lectures, and podcasts, then automatically transcribes and summarizes them with AI. This enhanced build unlocks the premium features so you can record and summarize audio using AI without restrictions.\n\nAll premium capabilities are activated in this version, including AI-powered audio recording and summarization. After installing, simply tap Restore Purchases to activate the unlocked premium features. The app supports accurate transcripts with speaker labels, easy-to-read summaries, and instant answers to questions about your recordings.\n\nWhether you are capturing action items from a business meeting or generating notes from a classroom lecture, Summary AI helps you stay present while the app handles the note-taking. This tweaked build includes the premium unlock and is ready to use on iOS 15.1 and later.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08255.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08259.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08256.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08260.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08257.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08258.jpg"
-      ],
-      "category": "Productivity",
-      "version": "2.24.0",
-      "versionDate": "2026-12-14T17:14:29.835+00:00",
-      "versionDescription": "Version 2.24.0 includes premium feature activation for AI-powered audio recording and summarization. Tap Restore Purchases after installation to unlock premium access.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08261.ipa",
-      "size": 99912130,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "2.24.0",
-          "date": "2026-12-14T17:14:29.835+00:00",
-          "localizedDescription": "Version 2.24.0 includes premium feature activation for AI-powered audio recording and summarization. Tap Restore Purchases after installation to unlock premium access.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08261.ipa",
-          "size": 99912130,
-          "minOSVersion": "15.1"
         }
       ]
     }
