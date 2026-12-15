@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Watermark Maker: Add Copyright",
+      "bundleIdentifier": "com.jarustudios.WatermarkCreator",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Add watermarks to photos & videos with all premium features unlocked",
+      "localizedDescription": "Watermark Maker is a simple and efficient tool for adding watermarks to your photos and videos, helping you protect content ownership and reinforce your brand on social media. This enhanced build comes with all premium features unlocked, so you can access the full set of watermarking tools without restrictions. If the premium status does not activate automatically, simply tap Restore Purchases to enable it.\n\nWith Watermark Maker you can quickly place a watermark on any photo or video, adjust its position, transparency, and custom colors, and even create your own watermark from more than 20 ready-made templates. Everything works offline, so your photos and videos stay private and are never uploaded to the internet. All premium features are unlocked in this version, giving you full access to the app's watermarking capabilities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13187.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13188.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13190.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13189.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.311",
+      "versionDate": "2026-12-15T11:25:20.842+00:00",
+      "versionDescription": "Version 1.0.311 includes all premium features unlocked. If the unlock does not apply automatically, use Restore Purchases to activate it.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13191.ipa",
+      "size": 11694023,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.311",
+          "date": "2026-12-15T11:25:20.842+00:00",
+          "localizedDescription": "Version 1.0.311 includes all premium features unlocked. If the unlock does not apply automatically, use Restore Purchases to activate it.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13191.ipa",
+          "size": 11694023,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Retouch Photos: Remove Objects",
       "bundleIdentifier": "com.jarustudios.retouchphotos",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30728,38 +30758,6 @@
           "localizedDescription": "Version 6.8.3 includes unlimited mana modification and general bug fixes.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07161.ipa",
           "size": 239358970,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Sling Kong",
-      "bundleIdentifier": "com.protostar.sling",
-      "developerName": "Protostar",
-      "subtitle": "Unlimited coins and all characters unlocked in this modded version",
-      "localizedDescription": "Sling Kong is a fun and addictive arcade game where you sling, bounce, and swing your Kong character upward, avoiding traps and obstacles. This enhanced version comes with unlimited coins and all characters, skins, and hats unlocked, giving you instant access to the full roster of over 100 crazy characters.\n\nWith unlimited coins, you can freely purchase upgrades and customize your Kong without any grinding. All characters, skins, and hats are unlocked from the start, so you can dive right into the action with your favorite look. Note: You must unlock the basic items first, otherwise the game will not unlock them for you.\n\nChallenge your friends, climb the leaderboards, and enjoy the game with no limitations. Whether you're a new player or a veteran, this modded version lets you experience everything Sling Kong has to offer right away.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07199.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07200.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07204.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07203.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07202.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07201.jpg"
-      ],
-      "category": "Games",
-      "version": "5.0.3",
-      "versionDate": "2026-12-14T09:16:45.902+00:00",
-      "versionDescription": "Version 5.0.3 includes unlimited coins and all characters, skins, and hats unlocked. Remember to unlock basic items first for the mod to work properly.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07206.ipa",
-      "size": 142739886,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.0.3",
-          "date": "2026-12-14T09:16:45.902+00:00",
-          "localizedDescription": "Version 5.0.3 includes unlimited coins and all characters, skins, and hats unlocked. Remember to unlock basic items first for the mod to work properly.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07206.ipa",
-          "size": 142739886,
           "minOSVersion": "15.0"
         }
       ]
