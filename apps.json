@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Voloco Vocal Recording Studio",
+      "bundleIdentifier": "com.resonantcavity.Voloco",
+      "developerName": "Resonant Cavity, Inc",
+      "subtitle": "Premium unlocked vocal studio with pro recording & editing",
+      "localizedDescription": "Voloco turns your phone into a professional vocal studio, letting you record, tune, and polish your voice with real-time effects and auto vocal tune. This enhanced build unlocks all premium features, giving you full access to advanced recording and audio editing tools without any restrictions.\n\nWith premium activated, you can record and edit audio with studio-quality results. Enjoy powerful voice effects, auto vocal tune, and the ability to create polished tracks directly from your device. The app is optimized for iOS 18 and above, with a special version available for iOS 16 users.\n\nWhether you're a singer, rapper, content creator, or just love making music, this unlocked version provides everything you need to sound professional. No expensive equipment or complicated software required.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09564.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09566.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09567.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09569.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09568.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09565.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "10.0.0",
+      "versionDate": "2026-12-15T02:36:29.991+00:00",
+      "versionDescription": "Premium features activated. Record and edit audio with full access. Compatible with iOS 18 and above, with a special version for iOS 16.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09570.ipa",
+      "size": 118366412,
+      "minOSVersion": "18.6",
+      "versions": [
+        {
+          "version": "10.0.0",
+          "date": "2026-12-15T02:36:29.991+00:00",
+          "localizedDescription": "Premium features activated. Record and edit audio with full access. Compatible with iOS 18 and above, with a special version for iOS 16.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09570.ipa",
+          "size": 118366412,
+          "minOSVersion": "18.6"
+        }
+      ]
+    },
+    {
       "name": "Athkar - Azkar",
       "bundleIdentifier": "com.fares.net.athkar",
       "developerName": "Fares.net",
@@ -30905,38 +30937,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03251.ipa",
           "size": 34667668,
           "minOSVersion": "16"
-        }
-      ]
-    },
-    {
-      "name": "AdGuard Home Remote",
-      "bundleIdentifier": "adguardhome.remote.app",
-      "developerName": "RocketScience IT",
-      "subtitle": "Manage AdGuard Home remotely with all premium features unlocked",
-      "localizedDescription": "Monitor and manage your AdGuard Home from your iPhone, iPad, Mac, Apple Watch, and Apple TV. This enhanced build unlocks all premium features, giving you full remote control over protection, filtering, and network activity without any restrictions.\n\nWith the premium features unlocked, you can access the complete dashboard, detailed query logs, and advanced controls. Simply tap Restore Purchases to activate all features instantly. Enjoy seamless management of Protection, Rule Filtering, Safe Browsing, Parental Filtering, and Safe Search from anywhere.\n\nStay on top of your DNS activity with searchable and filterable query logs, detailed charts, and real-time insights. Use Home Screen widgets, Lock Screen widgets, Live Activities, and Siri Shortcuts for quick access and control.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03289.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03291.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03285.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03283.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03290.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03288.jpg"
-      ],
-      "category": "Utilities",
-      "version": "9.7",
-      "versionDate": "2026-12-14T08:02:46.886+00:00",
-      "versionDescription": "Unlocked all premium features. Tap Restore Purchases to activate. Includes upstream DNS server display in Query Log and improved support for AdGuard Home v1.0.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03295.ipa",
-      "size": 37845253,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "9.7",
-          "date": "2026-12-14T08:02:46.886+00:00",
-          "localizedDescription": "Unlocked all premium features. Tap Restore Purchases to activate. Includes upstream DNS server display in Query Log and improved support for AdGuard Home v1.0.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03295.ipa",
-          "size": 37845253,
-          "minOSVersion": "17.0"
         }
       ]
     }
