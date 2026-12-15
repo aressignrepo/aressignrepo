@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Iconic - App Icon Changer",
+      "bundleIdentifier": "com.jackminehan.customicons",
+      "developerName": "Jack Minehan",
+      "subtitle": "Customize app icons with themes, unlocked Pro features",
+      "localizedDescription": "Iconic is the ultimate app icon customization tool for your home screen. This enhanced build unlocks all premium features, giving you full access to the complete library of icon themes, designs, and styles without any restrictions. Change any app icon on your device to match your personal style, whether you prefer vibrant gradients, minimalist designs, or elegant themes.\n\nWith all Pro features unlocked, you can explore hundreds of beautifully crafted icons, mix and match themes across your favorite apps, and arrange them perfectly on your home screen. Iconic remembers your favorite apps and lets you apply any theme in just a few taps. Express your personality, match your phone's theme, or simply choose icons that resonate with your mood. The possibilities are limitless with every customization option available.\n\nThis version includes all premium content and features unlocked, allowing you to fully personalize your iPhone or iPad home screen with no limitations. Enjoy complete access to the entire icon library and all customization tools.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14994.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14991.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14993.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14992.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.2.2",
+      "versionDate": "2026-12-15T18:32:34.328+00:00",
+      "versionDescription": "This version includes all premium features unlocked, giving you complete access to the entire icon library and customization tools. Fixed a visual bug to improve spacing on the app list when a small number of apps are added.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14995.ipa",
+      "size": 149736270,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-12-15T18:32:34.328+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, giving you complete access to the entire icon library and customization tools. Fixed a visual bug to improve spacing on the app list when a small number of apps are added.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14995.ipa",
+          "size": 149736270,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Photo To Artwork",
       "bundleIdentifier": "com.photoeditor.PhotoArtWork",
       "developerName": "Vineeta Yadav",
@@ -30657,38 +30687,6 @@
           "localizedDescription": "Added ESP Granny, ESP Items, Freeze Granny, and Blind Granny mod features for enhanced gameplay.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09128.ipa",
           "size": 435650074,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Football League 2027",
-      "bundleIdentifier": "com.football.soccer.league",
-      "developerName": "Mobile Soccer",
-      "subtitle": "Unlimited coins mod for Football League 2027",
-      "localizedDescription": "Football League 2027 brings a fresh mobile soccer experience with officially licensed Manchester City FC, a stunning new UI, new music and commentary, an all-new stadium, and upgraded gameplay with new techniques and celebrations. Play online or offline, build your dream team, or make your own name in Player Career.\n\nThis enhanced build includes a coin mod that makes your coins increase instead of decrease, so you can unlock players, items, and upgrades without running out of currency. Enjoy the game with unlimited spending power.\n\nTake the field with new gameplay techniques, refreshed multi-language commentary, and an updated player database. Express yourself with new celebrations and animations in an all-new stadium atmosphere.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09111.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09115.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09114.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09113.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09116.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09112.jpg"
-      ],
-      "category": "Games",
-      "version": "0.2.25",
-      "versionDate": "2026-12-14T23:45:30.931+00:00",
-      "versionDescription": "Coin mod included: coins increase instead of decrease. Updated player database and new stadiums added.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09117.ipa",
-      "size": 507786597,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "0.2.25",
-          "date": "2026-12-14T23:45:30.931+00:00",
-          "localizedDescription": "Coin mod included: coins increase instead of decrease. Updated player database and new stadiums added.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09117.ipa",
-          "size": 507786597,
           "minOSVersion": "10.0"
         }
       ]
