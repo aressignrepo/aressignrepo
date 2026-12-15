@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VivaVideo - Video Cut & Editor",
+      "bundleIdentifier": "com.quvideo.XiaoYing",
+      "developerName": "Hangzhou Xiaoying Innovation Technology Co., Ltd.",
+      "subtitle": "Video editor with all premium features unlocked",
+      "localizedDescription": "VivaVideo is an all-in-one video editor and Reels maker for creating polished videos on iPhone and iPad. This enhanced build unlocks the app's premium features, giving you full access to advanced editing tools without restrictions.\n\nWith the premium features unlocked, you can trim and merge clips, add music, apply filters and transitions, create photo slideshows, and customize videos with text, stickers, and keyframe animations. The build also includes AI-powered tools such as AI Enhancer for HD restoration, AI Auto Cutout for background removal, AI Color Match, and AI Color Grading, so you can produce professional-looking content for TikTok, Instagram Reels, and YouTube Shorts.\n\nAll premium editing options are available out of the box, making it easy to export high-quality videos and explore the full creative toolkit.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12746.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12749.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12745.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12747.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12748.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12744.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "9.39.0",
+      "versionDate": "2026-12-15T09:33:25.45+00:00",
+      "versionDescription": "Version 9.39.0 includes all premium features unlocked for unrestricted access to advanced video editing tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12750.ipa",
+      "size": 159985413,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "9.39.0",
+          "date": "2026-12-15T09:33:25.45+00:00",
+          "localizedDescription": "Version 9.39.0 includes all premium features unlocked for unrestricted access to advanced video editing tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12750.ipa",
+          "size": 159985413,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Split Pic Collage Maker Layout",
       "bundleIdentifier": "com.aaronray.splitcamera",
       "developerName": "Mosaic S.r.l.",
@@ -30773,38 +30805,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06572.ipa",
           "size": 519065409,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Hero's Underground Shift",
-      "bundleIdentifier": "net.gameduo.lb",
-      "developerName": "Game Duo Co.,Ltd.",
-      "subtitle": "Pixel RPG with damage multiplier mod",
-      "localizedDescription": "Hero's Underground Shift is a pixel-art action RPG where you guide a hero through endless underground dungeon shifts, battling monster hordes, digging in the mine, and growing stronger. This enhanced build includes a damage multiplier tweak that boosts your attack power against enemies, making every run more powerful and rewarding.\n\nDive into flashy skill explosions, unlock a roster of unique heroes, and face epic bosses, mine resources, and defend against waves of enemies. With the damage multiplier, you can progress faster and dominate the dungeon like never before.\n\nMerge cute pet dolls to create stronger companions and build your ultimate lineup. Whether you're clocking in for a quick session or a long shift, this modded version gives you the edge to become the strongest hero underground.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06649.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06654.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06651.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06650.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06652.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06653.jpg"
-      ],
-      "category": "Games",
-      "version": "1.7.0",
-      "versionDate": "2026-12-14T09:07:03.983+00:00",
-      "versionDescription": "Version 1.7.0 includes the damage multiplier tweak, boosting your attack power against enemies for more powerful runs.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06662.ipa",
-      "size": 214392278,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.7.0",
-          "date": "2026-12-14T09:07:03.983+00:00",
-          "localizedDescription": "Version 1.7.0 includes the damage multiplier tweak, boosting your attack power against enemies for more powerful runs.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06662.ipa",
-          "size": 214392278,
-          "minOSVersion": "16.0"
         }
       ]
     }
