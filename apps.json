@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "CutStory Reels & Story Maker",
+      "bundleIdentifier": "com.highglossy.cutStory",
+      "developerName": "Highglossy FZE",
+      "subtitle": "Premium unlocked video editor for Reels, Stories & TikTok",
+      "localizedDescription": "CutStory is a powerful video editor, splitter and automatic subtitle maker designed for vertical video. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without restrictions. Cut long videos into perfect segments for Reels, Stories, YouTube Shorts, TikTok, Telegram, WhatsApp, LinkedIn and other social platforms.\n\nWith premium activated, you can use the multitrack timeline, AI caption generator, background removal, commentary recording, and in-editor shooting. Create captions from speech automatically, edit them word by word or line by line, and customize text and timing. Split videos using 21 ready presets or set your own duration, and use Quick Cut to split directly from the Photos app via the Share menu.\n\nAll pro features are unlocked, including Remove BG to cut a person out of a PiP or clip in one tap, Commentary to record yourself over video with automatic music ducking, and Shoot to record clips and PiP without leaving the editor. Enjoy a complete, ad-free editing experience for all your social media content.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10956.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10958.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10957.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10960.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10961.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10959.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.7.1",
+      "versionDate": "2026-12-15T04:39:03.816+00:00",
+      "versionDescription": "Premium features activated. Full access to Remove BG, Commentary, in-editor shooting, and all pro editing tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10962.ipa",
+      "size": 219578424,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.7.1",
+          "date": "2026-12-15T04:39:03.816+00:00",
+          "localizedDescription": "Premium features activated. Full access to Remove BG, Commentary, in-editor shooting, and all pro editing tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10962.ipa",
+          "size": 219578424,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "IPTV Player M3U8 Xtream EPG",
       "bundleIdentifier": "if.player.com",
       "developerName": "Oleksandr Danchenko",
@@ -30770,38 +30802,6 @@
           "localizedDescription": "Version 3.3.0 includes bug fixes and improvements for a smoother arcade racing experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04788.ipa",
           "size": 136433942,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "FF IV: THE AFTER YEARS+",
-      "bundleIdentifier": "com.square-enix.FF4AYArcade",
-      "developerName": "SQUARE ENIX",
-      "subtitle": "Full 3D remake of the epic FF IV sequel",
-      "localizedDescription": "FINAL FANTASY IV: THE AFTER YEARS+ brings the complete 3D remake of the beloved sequel to your device. Set years after the events of FINAL FANTASY IV, this epic tale follows Ceodore, son of Cecil and Rosa, alongside returning classic heroes and new characters. This build delivers the full game experience with no additional modifications, preserving the original adventure as intended by the developers.\n\nDive into ten playable tales that unfold across the world. Begin with Ceodore's Tale, then unlock the stories of six additional characters playable in any order, before concluding with Kain's Tale, The Lunarian's Tale, and The Crystals. Experience the iconic Active Time Battle system with non-stop action, and adapt your strategy as the moon's phases influence combat and abilities.\n\nEnjoy the enhanced 3D visuals, refined controls, and the complete narrative of this classic RPG. Whether you're a longtime fan or new to the series, this edition offers the full journey in one package.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04705.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04706.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04708.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04709.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04710.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04707.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.8",
-      "versionDate": "2026-12-14T08:21:02.183+00:00",
-      "versionDescription": "Now supports analog stick for improved control.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04711.ipa",
-      "size": 487900440,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.8",
-          "date": "2026-12-14T08:21:02.183+00:00",
-          "localizedDescription": "Now supports analog stick for improved control.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04711.ipa",
-          "size": 487900440,
           "minOSVersion": "10.0"
         }
       ]
