@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Enhance it - AI Photo Editor",
+      "bundleIdentifier": "com.reaimagine.enhanceit",
+      "developerName": "ZipoApps",
+      "subtitle": "AI photo enhancer with all premium features unlocked",
+      "localizedDescription": "Enhance it is a powerful AI-driven photo editor designed to fix, restore, and dramatically improve your pictures. This enhanced build comes with all premium features unlocked, giving you full access to the complete suite of AI-powered tools without any restrictions.\n\nUse Auto-Enhance to restore low-quality images by removing noise, improving lighting and colors, and sharpening details—especially for portraits. Motion Deblur rescues blurry shots from special moments, while additional AI tools let you upscale resolution, colorize black-and-white photos, remove unwanted objects, and enhance faces. Every advanced tool is available immediately, with no paywalls or subscription required.\n\nWhether you're cleaning up old family photos or making new snapshots look professional, Enhance it delivers fast, automatic results with minimal effort. The unlocked premium features ensure you can use every AI enhancement freely and save your edited photos in full quality.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14086.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14087.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14089.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14091.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14090.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14088.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.3.8",
+      "versionDate": "2026-12-15T16:00:38.147+00:00",
+      "versionDescription": "Version 1.3.8 includes all premium features unlocked, with user experience improvements and enhanced AI photo processing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14092.ipa",
+      "size": 93938021,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.3.8",
+          "date": "2026-12-15T16:00:38.147+00:00",
+          "localizedDescription": "Version 1.3.8 includes all premium features unlocked, with user experience improvements and enhanced AI photo processing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14092.ipa",
+          "size": 93938021,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Swipe Cleanup: Storage Manager",
       "bundleIdentifier": "com.face.video.facev",
       "developerName": "Swipe Cleanup",
@@ -30368,32 +30400,6 @@
           "localizedDescription": "Version 1.32 includes unlocked premium features and support for activating IPTV subscriptions. Minor bug fixes and stability improvements are also included.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08423.ipa",
           "size": 46849347,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Stremio",
-      "bundleIdentifier": "com.stremio.pal",
-      "developerName": "Stremio",
-      "subtitle": "Stream movies and series with add-ons and TorBox support",
-      "localizedDescription": "Stremio is a media center app that lets you watch movies and TV series by aggregating streams from add-ons. This restored iOS build brings back the official Stremio experience after its removal from the App Store, with all core streaming features intact and compatibility with Android-equivalent functionality.\n\nThe app supports all essential streaming functions, including add-on management, catalog browsing, and playback. For improved performance, it works efficiently with debrid services such as TorBox to enhance streaming speed and reliability. Enjoy a free, full-featured media hub on your iPhone or iPad.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08415.webp",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "2.1.3",
-      "versionDate": "2026-12-14T19:14:23.519+00:00",
-      "versionDescription": "Version 2.1.3 restores the official Stremio iOS app with all core streaming features and TorBox compatibility for improved playback speed.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08416.ipa",
-      "size": 88297123,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.1.3",
-          "date": "2026-12-14T19:14:23.519+00:00",
-          "localizedDescription": "Version 2.1.3 restores the official Stremio iOS app with all core streaming features and TorBox compatibility for improved playback speed.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08416.ipa",
-          "size": 88297123,
           "minOSVersion": "15.0"
         }
       ]
