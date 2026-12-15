@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Visual Creator AI",
+      "bundleIdentifier": "com.imagecreator.Image-Creator-AI",
+      "developerName": "Visual Creator AI",
+      "subtitle": "AI image and video generator with all premium features unlocked",
+      "localizedDescription": "Visual Creator AI is an AI-powered creative studio for generating images and videos from text prompts. This enhanced build unlocks all premium features, so you can explore the full creative toolkit without any purchase or subscription prompts.\n\nAll in-app purchases are unlocked and purchase prompts are removed, giving you unrestricted access to AI image generation, AI video creation, and the app's full set of creative tools. Generate artwork, visuals, and short videos directly from your ideas with no feature limits.\n\nWhether you are creating concept art, social media visuals, or experimenting with AI video, Visual Creator AI provides a streamlined, ad-free creative experience with every premium capability available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13798.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "55000",
+      "versionDate": "2026-12-15T14:23:24.789+00:00",
+      "versionDescription": "Initial enhanced release of Visual Creator AI with all premium features unlocked and purchase prompts removed.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13799.ipa",
+      "size": 9939317,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "55000",
+          "date": "2026-12-15T14:23:24.789+00:00",
+          "localizedDescription": "Initial enhanced release of Visual Creator AI with all premium features unlocked and purchase prompts removed.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13799.ipa",
+          "size": 9939317,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Hug AI - AI Videos",
       "bundleIdentifier": "com.sumansid.Kling-Ai",
       "developerName": "Suman Sid",
@@ -30529,38 +30555,6 @@
           "localizedDescription": "This version includes all in-app purchases unlocked at no cost, along with the Christmas floor, Fashion floor, character creation, and various fixes from the 2.3 update.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07972.ipa",
           "size": 175362094,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Xeno Swarm: Alien Survivors",
-      "bundleIdentifier": "com.tryagaingamestudio.spacelanders",
-      "developerName": "TryAgain Game Studio",
-      "subtitle": "Ad-free alien roguelike shooter with hero stat viewer",
-      "localizedDescription": "Xeno Swarm: Alien Survivors is a hardcore top-down sci-fi roguelike shooter where you command the resistance against an endless alien swarm. This enhanced build removes all advertisements, so you can claim free rewards without interruptions and focus entirely on survival.\n\nA built-in hero status viewer lets you inspect your health points and attack power at any time, giving you a clear edge when drafting skills and planning your next move. Combine hundreds of tactical skills, devastating weapons, and futuristic tech to create game-breaking builds while facing massive alien bosses in intense bullet-hell combat.\n\nExperience a fully voice-acted sci-fi narrative, deep meta-progression, and wave after wave of alien annihilation — now with a cleaner, ad-free flow and real-time hero stat checks.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07867.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07870.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07868.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07869.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07872.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07871.jpg"
-      ],
-      "category": "Games",
-      "version": "4.3.11",
-      "versionDate": "2026-12-14T09:32:10.349+00:00",
-      "versionDescription": "This version includes an ad-free experience with free rewards and a hero status viewer for checking health and attack points. Based on version 4.3.11 with improved multiplayer stability and early-level tuning.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07880.ipa",
-      "size": 382588152,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.3.11",
-          "date": "2026-12-14T09:32:10.349+00:00",
-          "localizedDescription": "This version includes an ad-free experience with free rewards and a hero status viewer for checking health and attack points. Based on version 4.3.11 with improved multiplayer stability and early-level tuning.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07880.ipa",
-          "size": 382588152,
           "minOSVersion": "15.0"
         }
       ]
