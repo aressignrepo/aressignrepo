@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Summer Film: Vintage Camera",
+      "bundleIdentifier": "com.brentgilmore.Bonbon",
+      "developerName": "B Gilmore, LLC",
+      "subtitle": "Vintage film photo editor with Polaroid borders and grain",
+      "localizedDescription": "Summer Film brings the timeless charm of classic New England summers to your photos. This enhanced build unlocks all premium features, giving you full access to the complete vintage film toolkit without any restrictions. Transform modern snapshots into nostalgic film-style images with authentic grain textures, Polaroid borders, and a rich collection of summer-centric presets.\n\nWith all features unlocked, you can fine-tune every detail of your edits. Adjust grain intensity, exposure, and contrast to match your creative vision, crop your photos with precision, and explore the full range of vintage effects and film emulations. Whether you're going for a sun-drenched Polaroid look or a moody analog aesthetic, Summer Film provides the refined controls and authentic textures you need to craft beautiful, film-inspired photography.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14299.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14300.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14298.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14301.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14302.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.8.0",
+      "versionDate": "2026-12-15T16:53:20.034+00:00",
+      "versionDescription": "This version includes new film effects, the ability to adjust contrast, and photo cropping tools, with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14303.ipa",
+      "size": 28084142,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-15T16:53:20.034+00:00",
+          "localizedDescription": "This version includes new film effects, the ability to adjust contrast, and photo cropping tools, with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14303.ipa",
+          "size": 28084142,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AR Projector Tracing & Drawing",
       "bundleIdentifier": "com.madhav.ar.drawing.sketch",
       "developerName": "Aesthetic Apps & Widgets srl",
@@ -30399,38 +30430,6 @@
           "localizedDescription": "Infinite currencies and premium unlocked. Includes latest traffic update with density option and improved vehicle behavior.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08612.ipa",
           "size": 1261087697,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Dicevaders",
-      "bundleIdentifier": "com.playstack.dicevaders",
-      "developerName": "Playstack Ltd",
-      "subtitle": "Premium content unlocked in this enhanced build",
-      "localizedDescription": "Dicevaders is a dice-based roguelike deckbuilder where you command an alien invasion, strategically placing units on a grid and manipulating dice to conquer Earth. This enhanced build unlocks all premium content, giving you full access to the complete game without any additional purchases.\n\nWith the premium content unlocked, you can enjoy every feature the game has to offer from the start. Dive into the full invasion experience, experiment with all units, artifacts, and upgrades, and master the tactical depth of Dicevaders without restrictions.\n\nThis version is perfect for players who want the complete game immediately, with no paywalls or locked content standing in the way of your conquest.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08598.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08599.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08601.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08600.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08597.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08602.jpg"
-      ],
-      "category": "Games",
-      "version": "1.1.2",
-      "versionDate": "2026-12-14T19:59:52.785+00:00",
-      "versionDescription": "Premium content unlocked in this enhanced build.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08603.ipa",
-      "size": 459928448,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.1.2",
-          "date": "2026-12-14T19:59:52.785+00:00",
-          "localizedDescription": "Premium content unlocked in this enhanced build.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08603.ipa",
-          "size": 459928448,
           "minOSVersion": "10.0"
         }
       ]
