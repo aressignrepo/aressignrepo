@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Podcast App 3BodSy",
+      "bundleIdentifier": "com.evolve.podcast",
+      "developerName": "Evolve Global, Inc.",
+      "subtitle": "Podcast player with premium features unlocked",
+      "localizedDescription": "Podcast App is a fast, intuitive podcast player that helps you discover and listen to your favorite shows. This enhanced build unlocks premium features so you can enjoy the full podcast listening experience without restrictions.\n\nPremium features are activated, giving you access to all the app's capabilities. If the features do not appear immediately after installation, simply restart the app from the background to refresh the activation.\n\nEnjoy seamless podcast listening with a clean interface and reliable playback, now with premium unlocked.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08220.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08221.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08225.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08224.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08222.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08223.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "7.27.0",
+      "versionDate": "2026-12-15T02:16:35.106+00:00",
+      "versionDescription": "Premium features activated. Restart the app from the background if features do not activate immediately.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09290.ipa",
+      "size": 50958114,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "7.27.0",
+          "date": "2026-12-15T02:16:35.106+00:00",
+          "localizedDescription": "Premium features activated. Restart the app from the background if features do not activate immediately.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09290.ipa",
+          "size": 50958114,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "World Clock Time Zone Widget",
       "bundleIdentifier": "com.lasmit.World-Time",
       "developerName": "Lasmit TLB Ltd",
@@ -7124,38 +7156,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08233.ipa",
           "size": 61083629,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Podcast App 3BodSy",
-      "bundleIdentifier": "com.evolve.podcast",
-      "developerName": "Evolve Global, Inc.",
-      "subtitle": "Podcast player with premium features unlocked",
-      "localizedDescription": "Podcast App is a fast, intuitive podcast player that helps you discover and listen to your favorite shows. This enhanced build unlocks premium features so you can enjoy the full podcast listening experience without restrictions.\n\nPremium features are activated, giving you access to all the app's capabilities. If the features do not appear immediately after installation, simply restart the app from the background to refresh the activation.\n\nEnjoy seamless podcast listening with a clean interface and reliable playback, now with premium unlocked.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08220.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08221.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08225.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08224.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08222.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08223.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "7.26.0",
-      "versionDate": "2026-12-14T17:09:07.702+00:00",
-      "versionDescription": "Version 7.26.0 includes premium feature activation. Restart the app from the background if features do not appear immediately.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08226.ipa",
-      "size": 50951240,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "7.26.0",
-          "date": "2026-12-14T17:09:07.702+00:00",
-          "localizedDescription": "Version 7.26.0 includes premium feature activation. Restart the app from the background if features do not appear immediately.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08226.ipa",
-          "size": 50951240,
-          "minOSVersion": "16.4"
         }
       ]
     },
