@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Renovate AI - Home Remodel App",
+      "bundleIdentifier": "app.renovateai",
+      "developerName": "Trial and Error, Inc",
+      "subtitle": "Premium unlocked AI home design, remodel & 3D furniture",
+      "localizedDescription": "Renovate AI is your go-to solution for home design, architectural planning, and renovation. This enhanced build unlocks all premium features, giving you full access to powerful AI tools for creating stunning interiors, exteriors, and landscapes without any restrictions.\n\nWith premium activated, you can explore endless interior and room design possibilities, experiment with different colors, furniture layouts, and materials, and use the 3D home furniture design tools to visualize your space like never before. Simply tap Restore Purchases to activate all premium features instantly.\n\nWhether you're planning a full home remodel or just redesigning a single room, this unlocked version empowers you to transform your home into the space you've always envisioned.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10963.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10964.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10967.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10965.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10966.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10968.jpg"
+      ],
+      "category": "AI & Smart Tools",
+      "version": "5.4.0",
+      "versionDate": "2026-12-15T04:38:33.505+00:00",
+      "versionDescription": "Premium features activated. Includes 3D home furniture design tools and all AI remodeling capabilities unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10969.ipa",
+      "size": 63758972,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "5.4.0",
+          "date": "2026-12-15T04:38:33.505+00:00",
+          "localizedDescription": "Premium features activated. Includes 3D home furniture design tools and all AI remodeling capabilities unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10969.ipa",
+          "size": 63758972,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Athkari Premium",
       "bundleIdentifier": "com.mbh.athkari",
       "developerName": "MBH LTD",
@@ -30770,38 +30802,6 @@
           "localizedDescription": "This version includes bug fixes and adds support for Games app challenges in the iOS 26 Beta Games app.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04774.ipa",
           "size": 40609722,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Turmoil+",
-      "bundleIdentifier": "com.gamious.turmoilplus",
-      "developerName": "Gamious B.V.",
-      "subtitle": "Oil rush tycoon sim with multiplayer and campaign",
-      "localizedDescription": "Turmoil+ is a charming, tongue-in-cheek simulation game inspired by the 19th-century oil rush in North America. Lease land at town auctions, search for oil, build rigs and pipe networks, and sell at the best times to maximize profits. As you earn, the town grows with you, and you can buy upgrades to handle rock, gas, and ice while competing to become mayor.\n\nThis build includes the full campaign where you build your rags-to-riches oil baron career and beat rivals, plus dozens of upgrades and tools to improve your mining operations. The multiplayer mode lets you compete against human opponents on a new, smaller map, adding fresh strategic depth to the classic formula.\n\nWhether you're optimizing your pipe layouts or outbidding competitors at auction, Turmoil+ delivers a complete tycoon experience with a humorous twist.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04720.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04721.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04722.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04719.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04724.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04723.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.8",
-      "versionDate": "2026-12-14T08:19:53.514+00:00",
-      "versionDescription": "This version includes the complete Turmoil+ experience with campaign and multiplayer modes, along with all upgrades and tools for your oil mining operations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04725.ipa",
-      "size": 202801993,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.8",
-          "date": "2026-12-14T08:19:53.514+00:00",
-          "localizedDescription": "This version includes the complete Turmoil+ experience with campaign and multiplayer modes, along with all upgrades and tools for your oil mining operations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04725.ipa",
-          "size": 202801993,
           "minOSVersion": "10.0"
         }
       ]
