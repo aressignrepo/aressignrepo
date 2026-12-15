@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Evertag: Music Tag Editor",
+      "bundleIdentifier": "com.leshko.tagseditor",
+      "developerName": "EVERAPPZ SL",
+      "subtitle": "Unlocked music tag editor with batch editing and artwork tools",
+      "localizedDescription": "Evertag is a powerful audio tag editor and metadata manager for iPhone and iPad, built for music lovers, DJs, podcasters, and audiophiles. This enhanced build unlocks the premium features, giving you full access to advanced tag editing, batch processing, and artwork management without restrictions.\n\nTake complete control of your music library by editing ID3 tags, fixing missing metadata, updating album artwork, and organizing your collection in just a few taps. The app supports 30+ popular audio formats including MP3, OGG, FLAC, OPUS, M4A, WMA, WAV, AIFF, APE, MOD, XM, S3M, and IT. You can modify over 120 audio tags such as Title, Artist, Album, Genre, Year, BPM, Track Number, Language, Mood, Publisher, Copyright, ISRC, and Advisory Rating.\n\nWith the unlocked premium features, you can batch edit tags across multiple files at once, saving hours of work and keeping your entire collection perfectly organized. The enhanced artwork pager lets you quickly browse and update cover art with previous and next buttons, while improved artwork search helps you find the right images faster. Additional unlocked capabilities include expanded cloud storage support and higher limits for tag and artwork operations, making Evertag a complete metadata solution for your entire music library.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12328.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12333.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12329.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12332.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12330.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12331.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "4.4",
+      "versionDate": "2026-12-15T07:54:22.29+00:00",
+      "versionDescription": "This version includes unlocked premium features, an improved tag editor with customizable tag visibility and ordering, an enhanced artwork pager, improved artwork search, and expanded free-tier limits for cloud storage and tag operations.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12334.ipa",
+      "size": 60897178,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "4.4",
+          "date": "2026-12-15T07:54:22.29+00:00",
+          "localizedDescription": "This version includes unlocked premium features, an improved tag editor with customizable tag visibility and ordering, an enhanced artwork pager, improved artwork search, and expanded free-tier limits for cloud storage and tag operations.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12334.ipa",
+          "size": 60897178,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "Logo Maker: AI Design Creator",
       "bundleIdentifier": "com.contentarcade.LogoMaker",
       "developerName": "CONTENT ARCADE (UK) LTD.",
@@ -30780,38 +30812,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06222.ipa",
           "size": 204056931,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Who's Playing? Party & Trivia",
-      "bundleIdentifier": "com.teamjalsah.app",
-      "developerName": "Ali Aldarmaki",
-      "subtitle": "Party trivia with premium subscription unlocked",
-      "localizedDescription": "Who's Playing? turns your majlis into game night. Start right away with one phone passed around the room: Trivia Showdown, Spot the Faker and Act It Out play on the phone alone, so nobody needs their own device, an account, or a login. To play on the big screen, open the web app on your TV or computer and scan the code with your phone — the TV becomes the screen and the phone the remote. You can connect the TV from Settings at any moment, and the game carries on there with the same players and scores.\n\nThis enhanced build includes the premium subscription already activated, so you can enjoy the full experience without any in-app purchase. Dive into four games in one app, including Trivia Showdown with two teams and a board of questions spanning 66 categories that start from local culture — the UAE and its seven emirates, religion, heritage, proverbs, and food — and reach out to history, science, geography, and more. The Eid Al Etihad edition adds new trivia categories for all seven emirates with questions, photos, and maps from each one.\n\nAll features are unlocked and ready to play. No ads, no subscriptions, and no hidden costs — just pass the phone around and let the games begin.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06248.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06244.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06245.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06249.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06246.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06247.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.5",
-      "versionDate": "2026-12-14T08:59:30.256+00:00",
-      "versionDescription": "Version 1.0.5 — the Eid Al Etihad edition. Includes new trivia categories for all seven emirates with questions, photos, and maps, plus the premium subscription fully unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06250.ipa",
-      "size": 19405876,
-      "minOSVersion": "15.4",
-      "versions": [
-        {
-          "version": "1.0.5",
-          "date": "2026-12-14T08:59:30.256+00:00",
-          "localizedDescription": "Version 1.0.5 — the Eid Al Etihad edition. Includes new trivia categories for all seven emirates with questions, photos, and maps, plus the premium subscription fully unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06250.ipa",
-          "size": 19405876,
-          "minOSVersion": "15.4"
         }
       ]
     }
