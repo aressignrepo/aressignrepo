@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "IPTV Player M3U8 Xtream EPG",
+      "bundleIdentifier": "if.player.com",
+      "developerName": "Oleksandr Danchenko",
+      "subtitle": "Premium IPTV player with M3U, Xtream & EPG unlocked",
+      "localizedDescription": "Vixo is a powerful IPTV player for iPhone and iPad that supports M3U, M3U8, and Xtream Codes playlists. This enhanced build unlocks all premium features, giving you full access to live TV, movies, series, EPG, catch-up archives, subtitles, Chromecast, and AirPlay without any restrictions.\n\nWith premium activated, you can add multiple playlists and EPG sources, use parental controls, browse Xtream movies and series, and enjoy background playback, viewing history, favorites, and search across channels. The player also includes a playback timer, preview mode, and flexible settings for a complete IPTV experience.\n\nThis version is tweaked to remove limitations and provide a seamless streaming experience on iOS 15.6 and later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10850.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10853.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10852.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10848.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10849.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10851.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.38.0",
+      "versionDate": "2026-12-15T04:33:57.848+00:00",
+      "versionDescription": "Premium features activated. Includes IPTV subscription player with full M3U, Xtream, and EPG support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10854.ipa",
+      "size": 61233871,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "2.38.0",
+          "date": "2026-12-15T04:33:57.848+00:00",
+          "localizedDescription": "Premium features activated. Includes IPTV subscription player with full M3U, Xtream, and EPG support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10854.ipa",
+          "size": 61233871,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Photoroom AI Photo Editor",
       "bundleIdentifier": "com.dr1ven.eraser",
       "developerName": "Photoroom",
@@ -30786,38 +30818,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04497.ipa",
           "size": 223882546,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "7 Minute Workout: Easy Fitness",
-      "bundleIdentifier": "com.abishkking.7minworkout",
-      "developerName": "Simple Health",
-      "subtitle": "Full-featured 7-minute fitness app with all premium unlocked",
-      "localizedDescription": "7 Minute Workout is a science-based fitness app that helps you lose weight, build strength, and stay fit with short, effective high-intensity circuit training sessions that require no equipment. This enhanced build comes with all premium features unlocked, giving you full access to the complete workout experience without any restrictions.\n\nInside, you'll find the full library of 7-minute workouts targeting abs, arms, legs, and full-body muscles, complete with vivid 3D animations and audio-visual guidance from a virtual personal trainer. All premium content, advanced workout plans, and customization options are available from the start, so you can train at home or anywhere, anytime, with everything unlocked.\n\nWhether you're a beginner or advanced, this version removes paywalls and limits, letting you enjoy the app's proven training method with maximum results and minimal investment.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04567.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04542.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04564.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04543.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04546.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04547.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "2.0.10",
-      "versionDate": "2026-12-14T08:15:18.076+00:00",
-      "versionDescription": "Version 2.0.10 includes all premium features unlocked, along with general bug fixes and stability improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04585.ipa",
-      "size": 79026364,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.0.10",
-          "date": "2026-12-14T08:15:18.076+00:00",
-          "localizedDescription": "Version 2.0.10 includes all premium features unlocked, along with general bug fixes and stability improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04585.ipa",
-          "size": 79026364,
-          "minOSVersion": "10.0"
         }
       ]
     }
