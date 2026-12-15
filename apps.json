@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Threads",
+      "bundleIdentifier": "com.burbn.barcelona",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Ad-free Threads with built-in media downloader",
+      "localizedDescription": "Threads is a social app for sharing thoughts, joining conversations, and discovering what people are talking about right now. This enhanced build removes ads and adds a built-in media downloader so you can save photos and videos directly from posts.\n\nWith ads blocked, your feed stays clean and focused on conversations. The media downloader lets you save any photo or video from a post: just tap the three dots in the top right corner of a post, then choose Download Photo or Download Video. Everything else works like the original app, including threads, replies, polls, and community features.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04878.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04879.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04882.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04881.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04880.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04883.jpg"
+      ],
+      "category": "Social",
+      "version": "459.0.0",
+      "versionDate": "2026-12-15T05:09:36.389+00:00",
+      "versionDescription": "Version 459.0.0 includes ad blocking and a built-in media downloader for saving photos and videos from posts, along with sideload compatibility fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11454.ipa",
+      "size": 145216822,
+      "minOSVersion": "16.3",
+      "versions": [
+        {
+          "version": "459.0.0",
+          "date": "2026-12-15T05:09:36.389+00:00",
+          "localizedDescription": "Version 459.0.0 includes ad blocking and a built-in media downloader for saving photos and videos from posts, along with sideload compatibility fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11454.ipa",
+          "size": 145216822,
+          "minOSVersion": "16.3"
+        }
+      ]
+    },
+    {
       "name": "Petty Petrol Prices AU + UK",
       "bundleIdentifier": "zachsim.one.Petty",
       "developerName": "Harbour City Software Pty Ltd",
@@ -30754,38 +30786,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05292.ipa",
           "size": 151357562,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "YouTube DL",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "Google",
-      "subtitle": "Ad-free YouTube with downloads, PiP & background play",
-      "localizedDescription": "YouTube DL is an enhanced build of the official YouTube app that adds a full media downloader and removes ads across the entire experience. Built on version 21.16.2, this tweaked release lets you save videos, audio, stories, post images, and thumbnails directly from the app, with everything stored in a dedicated DLTube tab inside YouTube.\n\nBeyond downloading, this build strips out all ad types, enables picture-in-picture and background playback, and lets you copy text from descriptions, titles, posts, and comments. Recommended videos are hidden for a cleaner feed, links open directly in Safari, videos automatically replay when finished, and on-screen lyrics can be shown. The create-video button is hidden for a more focused viewing experience.\n\nAll downloaded media is organized in the DLTube tab and can be saved to your Photos app, making it easy to keep and share content offline.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05265.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05267.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05266.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05268.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05269.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05270.jpg"
-      ],
-      "category": "Tweaked & Plus",
-      "version": "21.16.2",
-      "versionDate": "2026-12-14T08:32:46.053+00:00",
-      "versionDescription": "Initial release of YouTube DL based on YouTube 21.16.2, featuring a built-in downloader with DLTube tab, full ad removal, background playback, picture-in-picture, text copying, and feed cleanup options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05271.ipa",
-      "size": 146143840,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "21.16.2",
-          "date": "2026-12-14T08:32:46.053+00:00",
-          "localizedDescription": "Initial release of YouTube DL based on YouTube 21.16.2, featuring a built-in downloader with DLTube tab, full ad removal, background playback, picture-in-picture, text copying, and feed cleanup options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05271.ipa",
-          "size": 146143840,
-          "minOSVersion": "16.0"
         }
       ]
     }
