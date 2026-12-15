@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Faceover: AI Photo Face Swap",
+      "bundleIdentifier": "com.revelary.faceoverlite",
+      "developerName": "Revelary",
+      "subtitle": "AI face swap for photos with all premium features unlocked",
+      "localizedDescription": "Faceover is an AI-powered photo editing app that lets you swap faces in pictures with realistic, seamless results. This enhanced build unlocks all premium features, giving you full access to every face-swap tool and effect without restrictions.\n\nUse Faceover to replace faces in your photos, experiment with different looks, and create fun edits for social media, memes, or personal projects. The unlocked version removes feature limits so you can enjoy the complete face-swapping experience right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13752.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "4.6.5",
+      "versionDate": "2026-12-15T13:55:31.632+00:00",
+      "versionDescription": "Version 4.6.5 includes the full unlocked feature set for AI photo face swapping.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13753.ipa",
+      "size": 188125056,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.6.5",
+          "date": "2026-12-15T13:55:31.632+00:00",
+          "localizedDescription": "Version 4.6.5 includes the full unlocked feature set for AI photo face swapping.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13753.ipa",
+          "size": 188125056,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "VivaShot: Animate Photos AI",
       "bundleIdentifier": "dev.mebelok.vivashot",
       "developerName": "Denys Shevchenko",
@@ -30624,38 +30650,6 @@
           "localizedDescription": "Version 7.4.0 includes the unlimited gems mod and general bug fixes for a smoother idle experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07818.ipa",
           "size": 126500621,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "DC Worlds Collide Strategy RPG",
-      "bundleIdentifier": "com.wb.dc.dcwc",
-      "developerName": "Warner Bros.",
-      "subtitle": "DC RPG with damage, defense & skill mods unlocked",
-      "localizedDescription": "DC Worlds Collide is a fast-paced 3D strategy RPG where Superman, Batman, Wonder Woman, and a squad of DC Superheroes and Super-Villains unite to stop the Crime Syndicate from conquering Earth. This enhanced build includes a built-in mod menu that gives you a serious edge in every battle.\n\nThe mod menu lets you activate a damage multiplier to boost your hero's attack power, a defense multiplier to increase your team's resistance to incoming damage, and instant skill use with no cooldown or resource cost. You also get permanent turn priority, giving your team consecutive moves in combat. These options can be toggled on or off, so you can tailor the challenge to your liking while recruiting and upgrading iconic characters like Red Hood, Nightwing, The Flash, Raven, and Constantine.\n\nCollect and train DC legends, trigger cinematic ultimates, earn idle rewards even while offline, and call in Elite Reinforcements like the Batmobile for a game-changing advantage. With the included mods, you can push through tough stages and experiment with team compositions more freely.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07185.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07191.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07187.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07188.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07189.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07186.jpg"
-      ],
-      "category": "Games",
-      "version": "1.1.19",
-      "versionDate": "2026-12-14T09:29:54.445+00:00",
-      "versionDescription": "Version 1.1.19 includes the mod menu with damage and defense multipliers, no skill cooldown, no skill cost, and permanent turn priority. Minor under-the-hood improvements and stability fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07192.ipa",
-      "size": 1998338050,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.1.19",
-          "date": "2026-12-14T09:29:54.445+00:00",
-          "localizedDescription": "Version 1.1.19 includes the mod menu with damage and defense multipliers, no skill cooldown, no skill cost, and permanent turn priority. Minor under-the-hood improvements and stability fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07192.ipa",
-          "size": 1998338050,
           "minOSVersion": "15.0"
         }
       ]
