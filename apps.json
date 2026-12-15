@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Compressor: Photos & Pictures",
+      "bundleIdentifier": "com.jarustudios.ImageCompressor",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Compress photos with unlocked premium features",
+      "localizedDescription": "Compressor: Photos & Pictures helps you reduce image file sizes while maintaining quality, making it easy to meet upload limits or free up storage. This enhanced build includes all premium features unlocked, giving you full access to advanced compression options without any restrictions.\n\nWith the premium features unlocked, you can customize compression parameters, batch process multiple images at once, and enjoy an ad-free experience. The app works entirely offline, ensuring your data stays private and secure on your device. You can also choose to keep or delete original files after compression, giving you complete control over your photo library.\n\nSimply tap 'Restore Purchases' if the premium features do not activate automatically upon first launch. Enjoy a streamlined, powerful tool for all your image compression needs.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13174.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13173.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13175.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13176.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.320",
+      "versionDate": "2026-12-15T11:20:42.23+00:00",
+      "versionDescription": "Premium features unlocked. Tap 'Restore Purchases' if they do not activate automatically. Includes UI improvements and enhanced asset quality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13177.ipa",
+      "size": 37085528,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.320",
+          "date": "2026-12-15T11:20:42.23+00:00",
+          "localizedDescription": "Premium features unlocked. Tap 'Restore Purchases' if they do not activate automatically. Includes UI improvements and enhanced asset quality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13177.ipa",
+          "size": 37085528,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Video Rotate - Fix Rotation",
       "bundleIdentifier": "com.jarustudios.VideoRotate",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30735,38 +30765,6 @@
           "localizedDescription": "Version 5.10.2 includes various performance improvements and bug fixes, plus the free store modification for unlimited purchases.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07135.ipa",
           "size": 253525464,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Last Animals: Zombie Survival",
-      "bundleIdentifier": "com.wishclay.lastanimals",
-      "developerName": "WishClay",
-      "subtitle": "Survival action with unlimited coins and zombie wipe",
-      "localizedDescription": "Last Animals: Zombie Survival is a survival action game where a crew of animals ventures into a zombie-infested city. Fight through the streets, bring back supplies and stranded friends, and build up your shelter. This enhanced build includes powerful mods that let you add all currencies instantly and kill all zombies on screen with a single tap.\n\nWith the added currencies, you can boost your in-game wealth immediately and unlock upgrades, gear, and base improvements without grinding. The kill-all-zombies feature clears the entire screen of threats at once, giving you a huge advantage during expeditions. Rescue animals like Goat, Chopchop, and others to join future runs, and use your resources to build a farm, armory, and infirmary.\n\nExplore dangerous alleys, decide whether to push for one more crate, and manage your bag wisely. The mods make survival easier and more fun, whether you want to stock up quickly or eliminate zombie hordes effortlessly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07110.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07111.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07112.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07115.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07114.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07113.jpg"
-      ],
-      "category": "Games",
-      "version": "1.1.8",
-      "versionDate": "2026-12-14T09:16:05.273+00:00",
-      "versionDescription": "Enhanced with mods to add all currencies and kill all zombies instantly. Includes the latest game improvements and fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07116.ipa",
-      "size": 451111058,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.1.8",
-          "date": "2026-12-14T09:16:05.273+00:00",
-          "localizedDescription": "Enhanced with mods to add all currencies and kill all zombies instantly. Includes the latest game improvements and fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07116.ipa",
-          "size": 451111058,
           "minOSVersion": "15.0"
         }
       ]
