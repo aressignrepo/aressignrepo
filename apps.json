@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AI Anime Drawing - Wallpaper",
+      "bundleIdentifier": "com.tolunaykan.StabAi",
+      "developerName": "Tolunay Kandirmaz",
+      "subtitle": "AI anime art, tattoos & wallpapers with all features unlocked",
+      "localizedDescription": "AI Anime Drawing - Wallpaper is an AI-powered art generator that turns your ideas into anime characters, custom tattoo designs, and dreamy studio-inspired scenes in seconds. This enhanced build comes with all premium features unlocked, so you can generate unlimited artwork and explore every creative tool without restrictions.\n\nUse the AI Anime Generator to bring characters to life, the AI Tattoo Generator to design custom tattoos instantly, and the Ghibli Anime Maker to craft magical, hand-drawn-style scenes. A library of ready-to-use prompts lets you start quickly or customize your own for more original results, and any creation can be set as a wallpaper or lock screen. With the full feature set unlocked, every style, template, and generation option is available from the start.\n\nThis version also includes improved anime drawing quality and detail, enhanced tattoo maker styles and suggestions, and performance improvements for a smoother character creator experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15102.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15104.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15106.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15105.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15101.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15103.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.9",
+      "versionDate": "2026-12-15T19:03:31.474+00:00",
+      "versionDescription": "This build includes all premium features unlocked, new Ghibli Anime Maker templates, improved anime drawing quality, enhanced tattoo maker styles, and performance fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15107.ipa",
+      "size": 27462046,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.0.9",
+          "date": "2026-12-15T19:03:31.474+00:00",
+          "localizedDescription": "This build includes all premium features unlocked, new Ghibli Anime Maker templates, improved anime drawing quality, enhanced tattoo maker styles, and performance fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15107.ipa",
+          "size": 27462046,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "ImagineArt: AI Video Generator",
       "bundleIdentifier": "com.vyro.Imagine",
       "developerName": "vyro.ai pvt ltd",
@@ -30699,32 +30731,6 @@
           "localizedDescription": "Initial release of Kynseed for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09201.ipa",
           "size": 626558840,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Zero the Kamikaze Squirrel",
-      "bundleIdentifier": "org.nxnative.010076201fbb8000",
-      "developerName": "Nintendo Switch Port",
-      "subtitle": "Classic action platformer ported for iPhone 16 and newer",
-      "localizedDescription": "Zero the Kamikaze Squirrel brings the classic action platformer to iPhone, letting you guide Zero through fast-paced stages filled with enemies, obstacles, and aerial combat. This build is a Nintendo Switch game port packaged as an IPA for direct installation.\n\nThis release is designed for iPhone 16 and newer devices and requires iOS 26.0 or later. It includes the full game version 1.0.3 with no additional tweaks or modifications injected.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09198.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.3",
-      "versionDate": "2026-12-15T00:36:00.943+00:00",
-      "versionDescription": "Initial release of Zero the Kamikaze Squirrel version 1.0.3 for iPhone 16 and newer devices running iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09199.ipa",
-      "size": 46189111,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.3",
-          "date": "2026-12-15T00:36:00.943+00:00",
-          "localizedDescription": "Initial release of Zero the Kamikaze Squirrel version 1.0.3 for iPhone 16 and newer devices running iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09199.ipa",
-          "size": 46189111,
           "minOSVersion": "26.0"
         }
       ]
