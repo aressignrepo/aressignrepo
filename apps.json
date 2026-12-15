@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "STQR - Sticker Maker Studio",
+      "bundleIdentifier": "com.stickergram.app",
+      "developerName": "STQR",
+      "subtitle": "Create custom stickers with all premium features unlocked",
+      "localizedDescription": "STQR - Sticker Maker Studio is a creative design app for turning your photos and artwork into custom stickers. This enhanced build unlocks all premium features, giving you full access to the complete sticker-making toolkit without restrictions.\n\nWith the premium features unlocked, you can design and export stickers freely, use advanced editing tools, and enjoy the full range of customization options the studio offers. Whether you are making stickers for messaging apps or personal projects, every feature is available from the start.\n\nThis version is ideal for creators who want an unrestricted sticker design experience with all paid perks enabled.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15040.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "5.27",
+      "versionDate": "2026-12-15T18:46:23.183+00:00",
+      "versionDescription": "Version 5.27 includes all premium features unlocked for unrestricted sticker creation and editing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15041.ipa",
+      "size": 47478681,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "5.27",
+          "date": "2026-12-15T18:46:23.183+00:00",
+          "localizedDescription": "Version 5.27 includes all premium features unlocked for unrestricted sticker creation and editing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15041.ipa",
+          "size": 47478681,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AI Body Editor - Face, Abs",
       "bundleIdentifier": "com.ai.bodyeditor",
       "developerName": "AI Body Editor",
@@ -30653,38 +30679,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09169.ipa",
           "size": 1308593887,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Soul Stealer: Devouring Blade",
-      "bundleIdentifier": "net.gameduo.jt",
-      "developerName": "Game Duo Co.,Ltd.",
-      "subtitle": "Enhanced action RPG with damage multiplier, one-hit kill, and god mode.",
-      "localizedDescription": "Soul Stealer: Devouring Blade is an action RPG where you wield a demon sword that grows stronger by devouring souls. This enhanced build adds powerful tweaks to amplify your combat experience. With the damage multiplier, your blade cuts deeper with every strike. One-hit kill lets you fell any enemy in a single blow, and god mode makes you invincible, taking no damage from foes. Slay hordes effortlessly and watch your power skyrocket.\n\nThe tweaks are seamlessly integrated, so you can focus on the fast-paced auto-slash combat and flying sword mechanics. Collect and evolve gear, unlock new blade forms, and dominate every boss. Whether you're farming souls or pushing through tough stages, these enhancements give you the edge to conquer the demon realm without frustration.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09174.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09172.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09171.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09170.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09175.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09173.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.5",
-      "versionDate": "2026-12-15T00:07:23.798+00:00",
-      "versionDescription": "Enhanced build with damage multiplier, one-hit kill, and god mode tweaks. Includes latest game content: new gear, achievements, blade forms, and improved subjugation.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09176.ipa",
-      "size": 212040410,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.5",
-          "date": "2026-12-15T00:07:23.798+00:00",
-          "localizedDescription": "Enhanced build with damage multiplier, one-hit kill, and god mode tweaks. Includes latest game content: new gear, achievements, blade forms, and improved subjugation.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09176.ipa",
-          "size": 212040410,
-          "minOSVersion": "10.0"
         }
       ]
     }
