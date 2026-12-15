@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Athkari Premium",
+      "bundleIdentifier": "com.mbh.athkari",
+      "developerName": "MBH LTD",
+      "subtitle": "Ad-free Athkari with premium features unlocked",
+      "localizedDescription": "Athkari helps you remember Allah throughout the day with morning and evening athkar, sleep duas, a digital tasbih counter, Quran reading, personal duas, and an offline Qibla compass. This enhanced build unlocks all premium features so you can focus on your worship without interruptions.\n\nAll premium capabilities are activated in this version, giving you full access to reading athkar and the Holy Quran along with many additional features. Enjoy a complete ad-free experience with every tool available from the start.\n\nSet reminders for your daily athkar, count your dhikr by tapping or using voice recognition, customize your tasbih designs, and keep your own duas organized. The Qibla compass works offline, and you can read the Quran anytime.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10949.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10952.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10951.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10954.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10953.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10950.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "3.8.41",
+      "versionDate": "2026-12-15T04:38:06.126+00:00",
+      "versionDescription": "Premium features activated. Full access to athkar, Quran reading, and all additional features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10955.ipa",
+      "size": 33315807,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.8.41",
+          "date": "2026-12-15T04:38:06.126+00:00",
+          "localizedDescription": "Premium features activated. Full access to athkar, Quran reading, and all additional features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10955.ipa",
+          "size": 33315807,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "MusicHarbor - Track New Music",
       "bundleIdentifier": "br.com.marcosatanaka.music-harbor",
       "developerName": "Loop Apps LTDA",
@@ -30770,38 +30802,6 @@
           "localizedDescription": "This version includes the complete Turmoil+ experience with campaign and multiplayer modes, along with all upgrades and tools for your oil mining operations.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04725.ipa",
           "size": 202801993,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "FINAL FANTASY+",
-      "bundleIdentifier": "com.square-enix.FFPRArcade",
-      "developerName": "SQUARE ENIX",
-      "subtitle": "Classic RPG remastered with retro pixel graphics",
-      "localizedDescription": "FINAL FANTASY+ brings the original FINAL FANTASY adventure to your device with beautifully remastered 2D pixel graphics and enhanced audio. This version preserves the timeless story and classic gameplay that started the legendary series, now with improved ease of play and modern conveniences.\n\nEmbark on an epic journey as the Warriors of Light to restore power to the four Crystals and save the world from darkness. Switch between character classes to customize your party, explore a vast world filled with secrets, and pilot the airship and other vessels across the land. The game features the iconic turn-based battle system, memorable monsters, and the beloved job system that lets you tailor your team's abilities.\n\nThis build includes the full game with all the charm of the original, updated for modern devices. Enjoy the definitive version of a classic RPG that defined a genre.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04693.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04694.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04691.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04692.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04695.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04696.jpg"
-      ],
-      "category": "Games",
-      "version": "1.2.2",
-      "versionDate": "2026-12-14T08:19:26.728+00:00",
-      "versionDescription": "Minor bugs have been fixed for a smoother adventure.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04697.ipa",
-      "size": 331711889,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.2.2",
-          "date": "2026-12-14T08:19:26.728+00:00",
-          "localizedDescription": "Minor bugs have been fixed for a smoother adventure.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04697.ipa",
-          "size": 331711889,
           "minOSVersion": "10.0"
         }
       ]
