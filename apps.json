@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "GifLab - GIF Maker & Editor",
+      "bundleIdentifier": "com.museworks.giflab",
+      "developerName": "Maple Media Apps, LLC",
+      "subtitle": "Create GIFs from photos and videos with all premium features unlocked",
+      "localizedDescription": "GifLab is the easiest way to create GIFs on your iOS device. This enhanced build unlocks all premium features, letting you convert photos into animated GIFs and turn your own videos into GIFs with repeat loop, looperang, and reverse loop options. You can also share GIFs to Instagram by easily converting them to video.\n\nWith all premium features unlocked, you can adjust GIF quality between S, M, L, and HD, change GIF speed from 0.5x to 2x, and add custom text with font styles. The watermark and ads are removed for a clean, uninterrupted GIF-making experience. Share your creations via message, email, or your favorite social network.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15224.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15227.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15225.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15226.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15228.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.4.2",
+      "versionDate": "2026-12-15T19:36:33.917+00:00",
+      "versionDescription": "Version 1.4.2 includes overall optimizations and improvements, with all premium features unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15229.ipa",
+      "size": 55618503,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-15T19:36:33.917+00:00",
+          "localizedDescription": "Version 1.4.2 includes overall optimizations and improvements, with all premium features unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15229.ipa",
+          "size": 55618503,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Neon Skies Photo Editor",
       "bundleIdentifier": "com.brainfevermedia.neonskies",
       "developerName": "James Grote",
@@ -30797,32 +30828,6 @@
           "localizedDescription": "Initial release of Forrader Hero for iPhone 16 and newer, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09251.ipa",
           "size": 281830991,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Deathly Dangerous",
-      "bundleIdentifier": "org.nxnative.01009ec01d930000",
-      "developerName": "NxNative",
-      "subtitle": "Nintendo Switch game port for iPhone 16 and iOS 26+",
-      "localizedDescription": "Deathly Dangerous is a Nintendo Switch game ported to run on iPhone 16 and newer devices. This build brings the full game experience to iOS, requiring iOS 26 or later to run.\n\nThis is a direct port of the Nintendo Switch title, optimized for iPhone 16 and above. No additional tweaks or modifications are included; it delivers the original game as intended for compatible iOS hardware.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09248.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T01:25:21.562+00:00",
-      "versionDescription": "Initial release of Deathly Dangerous for iOS, ported from Nintendo Switch. Compatible with iPhone 16 and above running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09249.ipa",
-      "size": 155689524,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T01:25:21.562+00:00",
-          "localizedDescription": "Initial release of Deathly Dangerous for iOS, ported from Nintendo Switch. Compatible with iPhone 16 and above running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09249.ipa",
-          "size": 155689524,
           "minOSVersion": "26.0"
         }
       ]
