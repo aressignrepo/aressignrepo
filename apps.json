@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "StepsApp Pedometer",
+      "bundleIdentifier": "com.gunthermarktl.stepapp",
+      "developerName": "StepsApp GmbH",
+      "subtitle": "Unlocked Pro step counter with goals, streaks & challenges",
+      "localizedDescription": "StepsApp turns your iPhone into a sleek and efficient step counter without any extra hardware. Just put your phone in your pocket and start walking. Set your goals, count your steps, and burn calories.\n\nThis enhanced build unlocks all premium features, giving you full access to advanced analytics, workout tracking with heart rate zones, challenges with friends and coworkers, leaderboards, groups, and more.\n\nJoin the world's largest walking community and stay motivated with streaks, awards, and beautiful charts. Track your activity automatically, sync with Apple Health, and enjoy Apple Watch support, widgets, dark mode, and customizable icons.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03884.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03886.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03889.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03885.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03888.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03887.jpg"
+      ],
+      "category": "Utilities",
+      "version": "8.16.0",
+      "versionDate": "2026-12-15T02:44:13.55+00:00",
+      "versionDescription": "Premium features activated. Count steps and calories with full access to all pro tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09687.ipa",
+      "size": 245769648,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "8.16.0",
+          "date": "2026-12-15T02:44:13.55+00:00",
+          "localizedDescription": "Premium features activated. Count steps and calories with full access to all pro tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09687.ipa",
+          "size": 245769648,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AI Cleaner: Clean Up Storage",
       "bundleIdentifier": "ai.cleaner.app",
       "developerName": "GRIMLAX TRADE, S.L.",
@@ -28475,38 +28507,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03774.ipa",
           "size": 216133523,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "StepsApp Pedometer",
-      "bundleIdentifier": "com.gunthermarktl.stepapp",
-      "developerName": "StepsApp GmbH",
-      "subtitle": "Unlocked Pro step counter with goals, streaks & challenges",
-      "localizedDescription": "StepsApp turns your iPhone into a sleek and efficient step counter without any extra hardware. Just put your phone in your pocket and start walking. Set your goals, count your steps, and burn calories.\n\nThis enhanced build unlocks all premium features, giving you full access to advanced analytics, workout tracking with heart rate zones, challenges with friends and coworkers, leaderboards, groups, and more.\n\nJoin the world's largest walking community and stay motivated with streaks, awards, and beautiful charts. Track your activity automatically, sync with Apple Health, and enjoy Apple Watch support, widgets, dark mode, and customizable icons.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03884.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03886.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03889.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03885.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03888.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03887.jpg"
-      ],
-      "category": "Utilities",
-      "version": "8.15.9",
-      "versionDate": "2026-12-14T08:09:37.294+00:00",
-      "versionDescription": "Unlocked Pro features and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03893.ipa",
-      "size": 179867746,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "8.15.9",
-          "date": "2026-12-14T08:09:37.294+00:00",
-          "localizedDescription": "Unlocked Pro features and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03893.ipa",
-          "size": 179867746,
-          "minOSVersion": "10.0"
         }
       ]
     },
