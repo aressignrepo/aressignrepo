@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lyfta Gym Workout Tracker Log",
+      "bundleIdentifier": "com.lyftaios",
+      "developerName": "Lindberg Development AS",
+      "subtitle": "Premium unlocked gym tracker with unlimited routines",
+      "localizedDescription": "Lyfta is a powerful gym and workout tracker used by millions to log sets, track progress, and follow structured training programs. This enhanced build unlocks all premium features, giving you full access to exercise learning tools and advanced sports training content without any subscription or purchase.\n\nWith premium activated, you can explore detailed exercise instructions and training guidance to improve your form and results. The app still includes core tracking tools like set logging, rest timers, custom exercises, and unlimited routine creation, all ad-free.\n\nSimply install and start training. If prompted, use the purchase-cancel activation method to confirm premium status and enjoy every unlocked feature.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11244.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11248.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11243.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11246.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11245.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11247.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.162",
+      "versionDate": "2026-12-15T04:52:00.072+00:00",
+      "versionDescription": "Premium features activated in this version. Includes exercise learning and sports training content with no ads.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11249.ipa",
+      "size": 53412812,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.162",
+          "date": "2026-12-15T04:52:00.072+00:00",
+          "localizedDescription": "Premium features activated in this version. Includes exercise learning and sports training content with no ads.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11249.ipa",
+          "size": 53412812,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Reveri Relief in Minutes",
       "bundleIdentifier": "com.reveri.reverihealth",
       "developerName": "Reveri Health, Inc.",
@@ -30750,38 +30782,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05116.ipa",
           "size": 6338557,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "WhatsApp BusinessSy",
-      "bundleIdentifier": "net.whatsapp.WhatsAppSMB",
-      "developerName": "WhatsApp Inc.",
-      "subtitle": "Enhanced WhatsApp Business with anti-delete, call blocker & more",
-      "localizedDescription": "WhatsApp BusinessSy is a modified version of WhatsApp Business that includes powerful privacy and anti-deletion features. This enhanced build lets you keep deleted messages, get alerts when someone deletes a message, and block incoming calls without notifications.\n\nWith WhatsApp BusinessSy, you can set a passcode to lock the app, remove the passcode when needed, and retain messages even after the sender deletes them. The app also notifies you when a message is deleted by the other party, so you never miss what was said. Additionally, you can block calls within WhatsApp so you won't receive any call notifications from contacts.\n\nEnjoy the familiar WhatsApp Business experience with these extra tools for better control over your chats and privacy.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05045.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05044.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05046.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05047.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05048.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05049.jpg"
-      ],
-      "category": "Social",
-      "version": "26.43.77",
-      "versionDate": "2026-12-14T08:29:40.819+00:00",
-      "versionDescription": "Initial release of WhatsApp BusinessSy based on version 26.43.77, featuring anti-delete, call blocking, and passcode lock.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05057.ipa",
-      "size": 178923673,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "26.43.77",
-          "date": "2026-12-14T08:29:40.819+00:00",
-          "localizedDescription": "Initial release of WhatsApp BusinessSy based on version 26.43.77, featuring anti-delete, call blocking, and passcode lock.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05057.ipa",
-          "size": 178923673,
-          "minOSVersion": "15.1"
         }
       ]
     }
