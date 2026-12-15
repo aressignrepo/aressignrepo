@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Infinite Skies Photo Editor",
+      "bundleIdentifier": "com.brainfevermedia.infiniteskies",
+      "developerName": "James Grote",
+      "subtitle": "Unlocked Pro sky replacement with AI detection & timelapse",
+      "localizedDescription": "Infinite Skies Photo Editor lets you instantly replace the sky in any photo with realistic, dramatic skies using advanced AI detection and a timelapse engine. This enhanced build unlocks all Pro features, giving you full access to the complete sky library, timelapse effects, and premium tools without any subscription.\n\nWith BrainFeverAI Sky Detection, skies are automatically and precisely masked around complex subjects like hair and trees. The Timelapse Engine offers almost unlimited sky variations, including new Vortex and Star Trails effects, perfect for creating stunning NFT artwork or social media content. All Pro features are unlocked, so you can explore every sky, effect, and editing option freely.\n\nWhether you're enhancing a landscape, adding drama to a portrait, or experimenting with creative composites, Infinite Skies delivers professional results with just a tap. Enjoy unlimited access to all premium skies and tools in this fully unlocked version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15056.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15058.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15057.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15061.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15060.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15059.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.2",
+      "versionDate": "2026-12-15T18:52:22.21+00:00",
+      "versionDescription": "Unlocked all Pro features and added new Vortex and Star Trails skies.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15062.ipa",
+      "size": 457504963,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.2",
+          "date": "2026-12-15T18:52:22.21+00:00",
+          "localizedDescription": "Unlocked all Pro features and added new Vortex and Star Trails skies.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15062.ipa",
+          "size": 457504963,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Vlog Star Maker - Movie Maker",
       "bundleIdentifier": "com.appflight.magicvideo",
       "developerName": "APP FLIGHT LLP",
@@ -30664,32 +30696,6 @@
           "localizedDescription": "Initial release of Becastled version 1.4 for iPhone 16 and newer, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09182.ipa",
           "size": 537205964,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Animal Crossing",
-      "bundleIdentifier": "org.nxnative.01006F8002326000",
-      "developerName": "Nintendo",
-      "subtitle": "Nintendo Switch game port for iPhone with in-app data download",
-      "localizedDescription": "Animal Crossing brings the beloved life-simulation game to iPhone, letting you build a town, befriend animal villagers, and customize your world. This build is a Nintendo Switch game port packaged as an IPA for iOS 26 and newer, with an injected compatibility layer to help it run on supported devices.\n\nOn first launch, the game displays a prompt to download the required game files. Tap Download and wait for the process to finish, then close the game completely and reopen it to start playing. The build is intended for iPhone 16 and newer models running iOS 26 or later.\n\nOnce the data files are installed, you can enjoy the full Animal Crossing experience on your iPhone, including town life, fishing, bug catching, decorating, and interacting with villagers.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09179.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T00:11:03.421+00:00",
-      "versionDescription": "Initial version 1.0 release. On first launch, download the required game files, then close and reopen the app to begin playing. Requires iOS 26 or later and iPhone 16 or newer.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09180.ipa",
-      "size": 66323068,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T00:11:03.421+00:00",
-          "localizedDescription": "Initial version 1.0 release. On first launch, download the required game files, then close and reopen the app to begin playing. Requires iOS 26 or later and iPhone 16 or newer.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09180.ipa",
-          "size": 66323068,
           "minOSVersion": "26.0"
         }
       ]
