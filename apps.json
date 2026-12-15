@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Add Music To Video and Picture",
+      "bundleIdentifier": "com.inturnex.addmusictovideo",
+      "developerName": "AlgoTwist Ltd",
+      "subtitle": "Add music to videos and photos with all features unlocked",
+      "localizedDescription": "Add Music To Video and Picture is a simple, beautiful app that lets you preserve your memories and create great videos by adding music and audio to your recorded videos or photos. This enhanced build comes with all premium features unlocked, so you can access every tool without restrictions.\n\nChoose your video or photo, add music or audio from your library or Files, preview the result, and share it right away. The unlocked build removes feature limits so you can enjoy the full editing experience immediately.\n\nWhether you are making a slideshow from photos or enhancing a recorded clip, Add Music To Video and Picture makes it fast and easy to combine visuals with the perfect soundtrack.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14264.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14265.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14266.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14263.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.2",
+      "versionDate": "2026-12-15T16:44:05.939+00:00",
+      "versionDescription": "Version 1.2 includes the full unlocked feature set, allowing you to add music and audio to videos and photos without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14267.ipa",
+      "size": 1786136,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-15T16:44:05.939+00:00",
+          "localizedDescription": "Version 1.2 includes the full unlocked feature set, allowing you to add music and audio to videos and photos without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14267.ipa",
+          "size": 1786136,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Blur Photo Background Changer",
       "bundleIdentifier": "com.algotwist.blurbackground",
       "developerName": "AlgoTwist Ltd",
@@ -30382,38 +30412,6 @@
           "localizedDescription": "Version 3.0.0 includes all premium features unlocked and improved playback stability. Use a VPN if episodes are unavailable in your region.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08584.ipa",
           "size": 15949339,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Minecraft: Play with Friends!",
-      "bundleIdentifier": "com.mojang.minecraftpe",
-      "developerName": "Mojang",
-      "subtitle": "Build, craft, and survive in an open world with friends.",
-      "localizedDescription": "Dive into an open world of building, crafting and survival. Gather resources, survive the night, and build whatever you can imagine one block at a time. Explore and craft your way through a completely open world where you can play with friends, build a city, start a farm, mine deep into the ground, face mysterious enemies, or just experiment to the limits of your imagination!\n\nThe possibilities are endless. Embark on an epic adventure and play with friends, building from the ground up. Build and expand in Creative mode, where you can craft from unlimited resources. Survive the night, face intense battles, craft tools, and fend off danger in Survival mode. With seamless cross-platform and multiplayer gameplay on Minecraft: Bedrock Edition, you can adventure solo or with friends, and discover an infinite, randomly generated world filled with unique biomes, mobs, and resources.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08574.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08576.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08577.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08578.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08575.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08579.jpg"
-      ],
-      "category": "Games",
-      "version": "1.26.70",
-      "versionDate": "2026-12-14T19:49:33.573+00:00",
-      "versionDescription": "Various bug fixes!",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08580.ipa",
-      "size": 732290634,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.26.70",
-          "date": "2026-12-14T19:49:33.573+00:00",
-          "localizedDescription": "Various bug fixes!",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08580.ipa",
-          "size": 732290634,
           "minOSVersion": "10.0"
         }
       ]
