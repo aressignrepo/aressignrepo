@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Secret Photo Vault Keepsafe",
+      "bundleIdentifier": "com.keepsafe.KeepSafe",
+      "developerName": "KeepSafe Software, Inc",
+      "subtitle": "Premium unlocked photo vault with PIN, fingerprint & encryption",
+      "localizedDescription": "Secret Photo Vault Keepsafe is a trusted photo locker and album vault that protects your personal photos and videos with PIN protection, fingerprint touch ID, and military-grade encryption. This enhanced build unlocks premium features so you can secure your private memories and important documents without limitations.\n\nWith premium features activated, you can organize your photos and videos into private albums with an easy-to-use interface, protect sensitive documents like IDs and credit cards, and free up storage space on your phone. The app provides a smooth, beautiful design for viewing and managing your private media.\n\nEnjoy the full privacy and security experience with all premium capabilities unlocked in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11264.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11267.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11269.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11265.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11266.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11268.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "13.32.0",
+      "versionDate": "2026-12-15T04:53:19.265+00:00",
+      "versionDescription": "Premium features activated in version 13.32.0.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11270.ipa",
+      "size": 98019579,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "13.32.0",
+          "date": "2026-12-15T04:53:19.265+00:00",
+          "localizedDescription": "Premium features activated in version 13.32.0.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11270.ipa",
+          "size": 98019579,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Renovate AI - Home Remodel App",
       "bundleIdentifier": "app.renovateai",
       "developerName": "Trial and Error, Inc",
@@ -30750,38 +30782,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05058.ipa",
           "size": 249433163,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Beegram",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "Instagram, Inc.",
-      "subtitle": "Instagram with Ghost Mode, 4K downloads & no ads",
-      "localizedDescription": "Beegram is an enhanced Instagram experience that adds powerful privacy and media tools on top of the familiar social app. This build includes a Ghost Mode that lets you read messages and chats without triggering the Seen indicator, and view Stories anonymously without the owner knowing.\n\nDownload photos, videos, and Reels in high quality up to 4K directly to your device, and browse your Feed and Stories completely ad-free with all sponsored posts removed. You can also read messages that were deleted after being sent, reveal hidden tags and mentions in posts and Stories, and use AI-powered auto-replies that keep working even when your screen is locked. Additional privacy controls let you hide your online status and fine-tune how you appear to others.\n\nAll the core Instagram features you know are still here — Reels, Stories, Notes, group chats, and personalized discovery — now with extra control over your privacy and media.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04954.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04959.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04958.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04957.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04955.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04956.jpg"
-      ],
-      "category": "Social",
-      "version": "457.0.0",
-      "versionDate": "2026-12-14T08:29:53.145+00:00",
-      "versionDescription": "Initial release of Beegram based on Instagram 457.0.0, featuring Ghost Mode, 4K media downloads, ad-free browsing, deleted message recovery, hidden tag reveal, AI auto-replies, and additional privacy controls.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04978.ipa",
-      "size": 431141931,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "457.0.0",
-          "date": "2026-12-14T08:29:53.145+00:00",
-          "localizedDescription": "Initial release of Beegram based on Instagram 457.0.0, featuring Ghost Mode, 4K media downloads, ad-free browsing, deleted message recovery, hidden tag reveal, AI auto-replies, and additional privacy controls.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04978.ipa",
-          "size": 431141931,
-          "minOSVersion": "16.0"
         }
       ]
     }
