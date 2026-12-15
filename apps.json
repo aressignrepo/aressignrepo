@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Floor Plan Creator Room Wizard",
+      "bundleIdentifier": "com.heliogram.FloorPlanScanner",
+      "developerName": "Heliogram Labs",
+      "subtitle": "Scan rooms into accurate floor plans with all features unlocked",
+      "localizedDescription": "Room Wizard turns your iPhone or iPad into a fast floor plan creator. Using the camera and LiDAR, it scans a room in seconds and automatically detects walls, windows, doors, and furniture with precise measurements, so you can generate an accurate floor plan without manual measuring or placement.\n\nThis build has all premium features unlocked. After installing, tap Restore Purchases, close the app completely, and reopen it to activate the full feature set. You can then customize plans by rotating the view, hiding objects, and repositioning measurements, as well as apply a range of pre-set themes with new options added regularly.\n\nThe latest version also includes Multi-Room Scan for combining individually scanned rooms into one complete floor plan, plus 3D export and visualization. Scanning accuracy has been improved by up to 50%, particularly for long walls and buildings with many rooms, and rooms can be added or removed as needed.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14949.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14953.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14951.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14950.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14954.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14952.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.4.0",
+      "versionDate": "2026-12-15T18:23:04.724+00:00",
+      "versionDescription": "Version 1.4.0 adds Multi-Room Scan, 3D export and visualization, and up to 50% more accurate scanning for long walls and multi-room buildings. All premium features are unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14955.ipa",
+      "size": 8005888,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-15T18:23:04.724+00:00",
+          "localizedDescription": "Version 1.4.0 adds Multi-Room Scan, 3D export and visualization, and up to 50% more accurate scanning for long walls and multi-room buildings. All premium features are unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14955.ipa",
+          "size": 8005888,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "X Art: AI Photo Generator",
       "bundleIdentifier": "ai.boby.backgroundai",
       "developerName": "Boby AI",
@@ -30638,32 +30670,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09098.ipa",
           "size": 664269534,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Oaken",
-      "bundleIdentifier": "org.nxnative.0100b20016186000",
-      "developerName": "Nintendo Switch Port",
-      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
-      "localizedDescription": "Oaken is a turn-based tactical roguelike game where you guide a spirit through a mystical world, battling corrupted forces in grid-based combat. This build is a Nintendo Switch game port designed to run on iPhone 16 and newer devices, requiring iOS 26 or later.\n\nExperience the full game with its atmospheric soundtrack, strategic deck-building mechanics, and challenging encounters. The port brings the complete Nintendo Switch experience to supported iPhones, with no additional modifications or tweaks included.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09092.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.1",
-      "versionDate": "2026-12-14T23:35:17.498+00:00",
-      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09093.ipa",
-      "size": 875049056,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "date": "2026-12-14T23:35:17.498+00:00",
-          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09093.ipa",
-          "size": 875049056,
-          "minOSVersion": "26.0"
         }
       ]
     }
