@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MusicBox Catalog and Organize",
+      "bundleIdentifier": "br.com.marcosatanaka.musicbox",
+      "developerName": "Loop Apps LTDA",
+      "subtitle": "Premium unlocked music catalog with notes, tags & metadata",
+      "localizedDescription": "MusicBox is a personal music library that lets you save and organize albums, songs, playlists, and podcasts for later listening. This enhanced build unlocks all premium features, so you can use notes, tags, rich metadata, and advanced organization tools without any restrictions.\n\nWith the premium features activated, you can catalog music from any service, write personal notes, assign custom tags and star ratings, and rediscover your collection exactly the way you want. The app supports saving albums, songs, playlists, and podcasts with full metadata, making it easy to build a read-later library for music.\n\nEnjoy a clean, ad-free experience with all pro capabilities unlocked, including advanced sorting, auto-tagging rules, and unified search across your library.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09853.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09855.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09854.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09857.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09852.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09856.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "1.8.7",
+      "versionDate": "2026-12-15T03:39:03.897+00:00",
+      "versionDescription": "Premium features activated. Save and organize albums, songs, playlists, and podcasts with notes, tags, and rich metadata.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09858.ipa",
+      "size": 31896575,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.8.7",
+          "date": "2026-12-15T03:39:03.897+00:00",
+          "localizedDescription": "Premium features activated. Save and organize albums, songs, playlists, and podcasts with notes, tags, and rich metadata.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09858.ipa",
+          "size": 31896575,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "HAnime TV: Kawaii Anime Shows",
       "bundleIdentifier": "com.kunio.animeshon",
       "developerName": "Kunio Nomura",
@@ -30818,32 +30850,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03550.ipa",
           "size": 164248079,
           "minOSVersion": "18.5"
-        }
-      ]
-    },
-    {
-      "name": "Andarium",
-      "bundleIdentifier": "com.imxieyi.andarium",
-      "developerName": "Andarium Team",
-      "subtitle": "Run Android on your iPhone with this powerful emulator",
-      "localizedDescription": "Andarium lets you run the Android operating system directly on your iPhone, all from within a single app. This enhanced build brings the full Android experience to your iOS device, allowing you to explore Android apps, games, and system features without needing a separate device.\n\nThis version includes the complete Android runtime environment, optimized for iOS. You can install and use Android applications, customize your Android home screen, and access Android settings just like on a real Android phone. The app is designed to be lightweight and efficient, providing smooth performance for everyday tasks.\n\nPlease note that Andarium is no longer available on the App Store, making this IPA the only way to experience Android emulation on your iPhone. It is compatible with iOS 26.0 and later.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02783.jpg",
-      "screenshotURLs": [],
-      "category": "Utilities",
-      "version": "1.2",
-      "versionDate": "2026-12-14T08:05:47.232+00:00",
-      "versionDescription": "This version includes the complete Android runtime environment, optimized for iOS. It is no longer available on the App Store, so this IPA provides the only way to run Android on your iPhone.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02784.ipa",
-      "size": 1269242800,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.2",
-          "date": "2026-12-14T08:05:47.232+00:00",
-          "localizedDescription": "This version includes the complete Android runtime environment, optimized for iOS. It is no longer available on the App Store, so this IPA provides the only way to run Android on your iPhone.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02784.ipa",
-          "size": 1269242800,
-          "minOSVersion": "26.0"
         }
       ]
     }
