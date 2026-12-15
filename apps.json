@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Boomerang - Video Maker",
+      "bundleIdentifier": "co.videobakery.BoomerangMaker",
+      "developerName": "Video Bakery Ltd.",
+      "subtitle": "Create looping boomerang videos with premium features unlocked",
+      "localizedDescription": "Boomerang - Video Maker turns any video or Live Photo into a smooth, looping boomerang clip that is ready to share. This enhanced build unlocks the premium features, so you can explore the full editing toolkit without restrictions.\n\nCreate boomerangs from your favorite moments, trim the perfect section, apply powerful filters, add animated overlays and GIFs, and place text or captions on your clips. You can also add trendy music, control playback speed, use focus effects, adjust video settings, shoot directly with the live camera, and save your finished boomerangs in up to 4K resolution.\n\nWith the premium features unlocked, you get access to the complete set of creative tools and export options for making polished, playful looping videos.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12419.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12420.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12422.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12424.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12421.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12423.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.2.12",
+      "versionDate": "2026-12-15T08:14:39.111+00:00",
+      "versionDescription": "This build includes the premium features unlocked in version 1.2.12, along with the latest performance and saving fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12425.ipa",
+      "size": 32814498,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.2.12",
+          "date": "2026-12-15T08:14:39.111+00:00",
+          "localizedDescription": "This build includes the premium features unlocked in version 1.2.12, along with the latest performance and saving fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12425.ipa",
+          "size": 32814498,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Collage Maker Ad-Free",
       "bundleIdentifier": "com.appgrow.cute.collage.maker",
       "developerName": "PlusMinusOne, Inc.",
@@ -30786,38 +30818,6 @@
           "localizedDescription": "Version 0.67 includes unlimited coins, lives, boosters, and speed boosts, plus instant win and free in-app purchases for an unrestricted puzzle experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06332.ipa",
           "size": 200178063,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Bedtime vs. Nightmares",
-      "bundleIdentifier": "llc.greenfieldlabs.bedtimevsnightmares",
-      "developerName": "Greenfield Labs LLC",
-      "subtitle": "Cozy lane-defense with unlimited Glow and god mode",
-      "localizedDescription": "Bedtime vs. Nightmares is a cozy lane-defense game where the toys on a bedroom floor stand between a sleeping kid and the nightmares creeping out of the closet. This enhanced build adds a set of gameplay modifiers that make every night far more forgiving: your Glow balance can be boosted instantly, your defenses never fall, and your toys hit with maximum force.\n\nUse the added Glow boost to fund upgrades and new toys without grinding, survive every monster wave with permanent invincibility, and clear lanes in a single hit thanks to maximum damage. All the original content remains intact, including the full toy roster, monster variety, upgrades, and nightly challenges, so you can enjoy the cozy strategy at your own pace.\n\nWhether you want to experiment freely with team compositions or simply breeze through tougher nights, these tweaks let you focus on the fun of building the perfect toy defense.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06321.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06316.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06324.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06317.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06323.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06322.jpg"
-      ],
-      "category": "Games",
-      "version": "1.11.0",
-      "versionDate": "2026-12-14T09:01:13.86+00:00",
-      "versionDescription": "Version 1.11.0 includes the enhanced build with added Glow, permanent invincibility, and maximum damage modifiers for a more relaxed defense experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06333.ipa",
-      "size": 109148674,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.11.0",
-          "date": "2026-12-14T09:01:13.86+00:00",
-          "localizedDescription": "Version 1.11.0 includes the enhanced build with added Glow, permanent invincibility, and maximum damage modifiers for a more relaxed defense experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06333.ipa",
-          "size": 109148674,
           "minOSVersion": "15.0"
         }
       ]
