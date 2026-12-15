@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "proRadar",
+      "bundleIdentifier": "com.proradar.app1",
+      "developerName": "proRadar",
+      "subtitle": "Premium radar & speed camera alerts unlocked",
+      "localizedDescription": "proRadar is a navigation companion that detects fixed and mobile speed cameras, average speed cameras, and provides real-time alerts while driving. This enhanced build unlocks all premium features, giving you full access to voice notifications, live speed limit warnings, and accurate GPS-based camera detection without any subscription or in-app purchases.\n\nWith premium activated, you can rely on precise alerts for fixed and mobile speed cameras, average speed zones, and live speed limit warnings. The app uses accurate GPS positioning to keep you informed on the road, helping you drive safely and avoid fines. Voice notifications ensure you stay focused on driving while receiving timely alerts.\n\nAll premium capabilities are fully unlocked in this version, including real-time camera detection, voice alerts, and speed limit warnings, making it a complete solution for safer driving.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09766.jpg",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "1.4.1",
+      "versionDate": "2026-12-15T03:36:57.866+00:00",
+      "versionDescription": "Premium features activated. Includes detection of fixed and mobile speed cameras, average speed cameras, real-time alerts, voice notifications, and live speed limit warnings.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09767.ipa",
+      "size": 43443705,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-15T03:36:57.866+00:00",
+          "localizedDescription": "Premium features activated. Includes detection of fixed and mobile speed cameras, average speed cameras, real-time alerts, voice notifications, and live speed limit warnings.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09767.ipa",
+          "size": 43443705,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "1Blocker Ad Blocker",
       "bundleIdentifier": "com.khanov.BlockerX",
       "developerName": "1Blocker LLC",
@@ -30815,38 +30841,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03545.ipa",
           "size": 8291654,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Voice Dream - Natural Reader",
-      "bundleIdentifier": "com.voicedream.Voice-Dream-Reader",
-      "developerName": "Voice Dream LLC",
-      "subtitle": "Unlocked premium text-to-speech reader with all features",
-      "localizedDescription": "Voice Dream - Natural Reader is an award-winning text-to-speech app that lets you listen to PDFs, textbooks, web pages, emails, and books using advanced AI voices. This enhanced build unlocks all premium features, giving you full access to the app's powerful reading tools without any restrictions.\n\nWith the premium features unlocked, you can enjoy unlimited document imports, access to all high-quality voices, advanced reading customization, and seamless integration with cloud services. The app supports a wide range of file formats and offers features like synchronized highlighting, speed control, and background playback, making it perfect for students, professionals, and anyone who prefers listening over reading.\n\nThis version is fully unlocked, so you can use every feature Voice Dream has to offer, including premium voices, advanced navigation, and all reading enhancements, without any in-app purchases or limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03505.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03502.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03490.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03498.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03489.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03512.jpg"
-      ],
-      "category": "Education",
-      "version": "5.6.0",
-      "versionDate": "2026-12-14T08:05:12.698+00:00",
-      "versionDescription": "This build unlocks all premium features of Voice Dream - Natural Reader, providing full access to advanced text-to-speech capabilities without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03521.ipa",
-      "size": 114273968,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "5.6.0",
-          "date": "2026-12-14T08:05:12.698+00:00",
-          "localizedDescription": "This build unlocks all premium features of Voice Dream - Natural Reader, providing full access to advanced text-to-speech capabilities without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03521.ipa",
-          "size": 114273968,
-          "minOSVersion": "15.1"
         }
       ]
     }
