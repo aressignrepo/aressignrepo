@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Say - Hands free budget app",
+      "bundleIdentifier": "com.moments.expenses",
+      "developerName": "Roberto Joseph",
+      "subtitle": "Premium unlocked: auto expense tracking via SMS, smart budgets",
+      "localizedDescription": "Say is a hands-free budget app that automatically tracks your expenses through bank SMS messages, eliminating manual entry. This enhanced build unlocks all premium features, giving you full access to smart budgeting, subscription tracking, and alerts without any restrictions.\n\nWith premium activated, you can effortlessly monitor your spending with clear reports and insights that help you understand where your money goes. The app analyzes your transactions and provides smart budgeting tools, subscription detection, and timely alerts to keep your finances under control.\n\nEnjoy a seamless experience with automatic expense tracking, detailed statistics, and intelligent insights—all designed to help you manage your money easily and make informed financial decisions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11058.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11061.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11060.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11057.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11059.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11056.jpg"
+      ],
+      "category": "Finance",
+      "version": "1.0.65",
+      "versionDate": "2026-12-15T04:43:22.13+00:00",
+      "versionDescription": "Premium features activated. Automatically tracks expenses through bank SMS with smart budgeting, subscription tracking, and alerts.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11062.ipa",
+      "size": 31454071,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "1.0.65",
+          "date": "2026-12-15T04:43:22.13+00:00",
+          "localizedDescription": "Premium features activated. Automatically tracks expenses through bank SMS with smart budgeting, subscription tracking, and alerts.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11062.ipa",
+          "size": 31454071,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "MusicBox Catalog and Organize",
       "bundleIdentifier": "br.com.marcosatanaka.musicbox",
       "developerName": "Loop Apps LTDA",
@@ -30770,38 +30802,6 @@
           "localizedDescription": "Version 2.4.1 includes minor bug fixes and performance improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04816.ipa",
           "size": 1416399440,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Cypher 007",
-      "bundleIdentifier": "com.tiltingpoint.cypher",
-      "developerName": "Tilting Point LLC",
-      "subtitle": "Top-down James Bond spy adventure with iconic 007 moments",
-      "localizedDescription": "Cypher 007 is a top-down action adventure game inspired by 60 years of spycraft. Step into the shoes of James Bond as you revisit some of his most iconic moments and take on the criminal mastermind Blofeld, who has hatched a plan to sabotage his archenemy using brainwashing techniques known as The Mind Trap. This build delivers the full arcade experience with smooth performance and no additional modifications.\n\nPlay through a story-driven campaign filled with familiar characters, gadgets, dramatic escapes, and the unmistakable aesthetic of the James Bond universe. The game combines stealth, combat, and puzzle-solving across beautifully designed levels that pay tribute to classic spy films.\n\nWhether you are a longtime Bond fan or a newcomer to the series, Cypher 007 offers an engaging single-player adventure that captures the spirit of espionage. Enjoy the complete game as intended, with all core content available from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04765.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04766.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04764.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04762.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04761.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04763.jpg"
-      ],
-      "category": "Games",
-      "version": "1.3.2",
-      "versionDate": "2026-12-14T08:24:54.048+00:00",
-      "versionDescription": "Version 1.3.2 includes behind-the-scenes improvements and minor bug fixes for a smoother gameplay experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04767.ipa",
-      "size": 1184113260,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.3.2",
-          "date": "2026-12-14T08:24:54.048+00:00",
-          "localizedDescription": "Version 1.3.2 includes behind-the-scenes improvements and minor bug fixes for a smoother gameplay experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04767.ipa",
-          "size": 1184113260,
           "minOSVersion": "10.0"
         }
       ]
