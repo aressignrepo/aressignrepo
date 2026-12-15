@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Chat Smith AI Chatbot & Agent",
+      "bundleIdentifier": "co.vulcanlabs.moodtracker",
+      "developerName": "Chat Smith OpCo",
+      "subtitle": "Premium unlocked AI chatbot with unlimited chats and tools",
+      "localizedDescription": "Chat Smith is a personal AI chatbot and assistant for work, study, and everyday life, built on advanced AI models including GPT-6 Sol, GPT-5.6, GPT-5, GPT-4, GPT-4o, Claude Sonnet 5, Claude Haiku 4.5, Gemini 3, DeepSeek V4, and Grok-4.5. This enhanced build activates premium features, giving you unlimited AI chats and access to creative tools, deep research, and more without subscription fees.\n\nWith premium unlocked, you can chat freely with the AI, use the AI Humanizer to make AI-generated text sound natural, detect AI-generated content with the AI Detector, and create logos with the AI Logo Design tool. All premium capabilities are available immediately after purchase simulation and app restart.\n\nEnjoy an ad-free experience and full access to all productivity tools, including AI writing, coding assistance, and deep research, making Chat Smith your all-in-one AI companion.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10419.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10421.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10424.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10423.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10422.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10420.jpg"
+      ],
+      "category": "Productivity",
+      "version": "9.261026.1",
+      "versionDate": "2026-12-15T04:10:13.54+00:00",
+      "versionDescription": "Premium features unlocked. To activate, simulate purchase and cancel, then close the app from background and reopen.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10425.ipa",
+      "size": 601122924,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "9.261026.1",
+          "date": "2026-12-15T04:10:13.54+00:00",
+          "localizedDescription": "Premium features unlocked. To activate, simulate purchase and cancel, then close the app from background and reopen.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10425.ipa",
+          "size": 601122924,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Reveri Relief in Minutes",
       "bundleIdentifier": "com.reveri.reverihealth",
       "developerName": "Reveri Health, Inc.",
@@ -30778,37 +30810,6 @@
           "localizedDescription": "Premium features unlocked. Tap Restore Purchases to enjoy the full experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04219.ipa",
           "size": 61524817,
-          "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "30 Day Splits Training",
-      "bundleIdentifier": "com.verblike.splits",
-      "developerName": "ZipoApps",
-      "subtitle": "Unlocked premium features for splits training",
-      "localizedDescription": "Achieve full splits with guided stretching routines and personalized training plans. This enhanced build unlocks premium features, giving you full access to all exercises and programs without restrictions.\n\nSimply tap Restore Purchases to activate the unlocked features. Enjoy the complete 30-day split training program, daily stretching routines, and progress tracking to improve flexibility at your own pace.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04206.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04207.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04205.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04204.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04208.jpg"
-      ],
-      "category": "Utilities",
-      "version": "10.2",
-      "versionDate": "2026-12-14T08:12:18.188+00:00",
-      "versionDescription": "Unlocked premium features. Tap Restore Purchases to access all content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04218.ipa",
-      "size": 60785659,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "10.2",
-          "date": "2026-12-14T08:12:18.188+00:00",
-          "localizedDescription": "Unlocked premium features. Tap Restore Purchases to access all content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04218.ipa",
-          "size": 60785659,
           "minOSVersion": "13.0"
         }
       ]
