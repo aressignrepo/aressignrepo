@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Point Blurr Background Filter",
+      "bundleIdentifier": "com.pointblur.app",
+      "developerName": "Point Blurr",
+      "subtitle": "Blur any part of a photo with unlocked Pro features",
+      "localizedDescription": "Point Blurr is a photo editing app that lets you selectively blur specific areas of an image with precision. This enhanced build unlocks the Pro features so you can use the full set of blurring tools without restrictions.\n\nUse Point Blurr to highlight a subject by blurring the background, hide sensitive details, or create artistic depth-of-field effects. The unlocked Pro version gives you access to all premium blur styles and editing options. If the app does not respond after launch, simply close it from the background and reopen it to restore the unlocked features.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15267.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.1.7",
+      "versionDate": "2026-12-15T19:47:08.66+00:00",
+      "versionDescription": "Version 1.1.7 includes Pro features unlocked and stability improvements for reliable photo blurring.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15268.ipa",
+      "size": 24788814,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.7",
+          "date": "2026-12-15T19:47:08.66+00:00",
+          "localizedDescription": "Version 1.1.7 includes Pro features unlocked and stability improvements for reliable photo blurring.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15268.ipa",
+          "size": 24788814,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Story Templates, Story Collage",
       "bundleIdentifier": "com.1story.storymaker",
       "developerName": "shital gabani",
@@ -30833,32 +30859,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08676.ipa",
           "size": 27735122,
           "minOSVersion": "12.4"
-        }
-      ]
-    },
-    {
-      "name": "DPixelTV",
-      "bundleIdentifier": "com.dpixel.DPixelTV",
-      "developerName": "DPixel",
-      "subtitle": "Stream movies, series, and unlocked encrypted channels",
-      "localizedDescription": "DPixelTV is a media streaming app for watching movies, series, and live TV channels on your iPhone or iPad. This enhanced build unlocks access to encrypted channels that are normally restricted, so you can browse and stream a wider selection of content directly from the app.\n\nAlongside the unlocked encrypted channels, DPixelTV offers a straightforward interface for discovering and playing movies and series. The app is compatible with iOS 10.0 and later, making it suitable for a broad range of devices. No additional tweaks or modifications are required beyond this build to access the unlocked channel support.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1256/icon/APP-1256-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "2.1",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 2.1 includes unlocked access to encrypted channels for streaming movies, series, and live TV.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08685.ipa",
-      "size": 4265861,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.1",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 2.1 includes unlocked access to encrypted channels for streaming movies, series, and live TV.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08685.ipa",
-          "size": 4265861,
-          "minOSVersion": "10.0"
         }
       ]
     }
