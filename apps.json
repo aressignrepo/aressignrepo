@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "BoomReplay Loop Video Maker",
+      "bundleIdentifier": "com.jarustudios.BoomerangMaker",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Create stunning video loops with all premium features unlocked",
+      "localizedDescription": "BoomReplay Loop Video Maker lets you transform any video into a seamless, eye-catching loop that makes your profile shine. This enhanced build comes with all premium features unlocked, so you can enjoy the full creative toolkit without any restrictions or watermarks.\n\nWith the premium features unlocked, you can customize loop speed, duration, and start point with just a few taps, and export your loops in multiple formats including video clips, GIF images, and Live Photos. The app works completely offline, keeping your files private and never uploading them to any external service. Whether you're creating content for social media or just having fun with your videos, BoomReplay gives you everything you need to make perfect loops.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12802.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12804.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12803.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12805.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.259",
+      "versionDate": "2026-12-15T09:49:15.621+00:00",
+      "versionDescription": "This version includes all premium features unlocked, allowing full access to loop customization and watermark-free exports.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12806.ipa",
+      "size": 18815760,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.259",
+          "date": "2026-12-15T09:49:15.621+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, allowing full access to loop customization and watermark-free exports.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12806.ipa",
+          "size": 18815760,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Video to Live Wallpaper",
       "bundleIdentifier": "com.jarustudios.VideoToLive",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30759,38 +30789,6 @@
           "localizedDescription": "Version 1.2.6 includes hunting assistance, improved hunt probability, restored stamina, and activated XP with increased XP gain.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06718.ipa",
           "size": 311876690,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Eternal Hero: Action RPG",
-      "bundleIdentifier": "games.rivvy.eternalherorpg",
-      "developerName": "Rivvy Games Oy",
-      "subtitle": "Modded action RPG with damage, defense & coin multipliers",
-      "localizedDescription": "Eternal Hero is an online action RPG where you explore a seamless open world, loot epic gear, and battle through co-op dungeons with players worldwide. This enhanced build includes a built-in mod menu that gives you powerful advantages right from the start.\n\nTake control of the battlefield with a damage multiplier and a defense multiplier, making every fight easier to dominate. You can also toggle unlimited coins for both spending and earning, so you can upgrade your hero, unlock gear, and progress faster than ever. Whether you are running solo or teaming up in co-op dungeons, these tweaks let you play at your own pace and enjoy the game your way.\n\nAll the core features of Eternal Hero are intact, including multiple classes, real-time co-op multiplayer, clan battles, and global leaderboards. This modded version simply adds extra flexibility and power for players who want a more relaxed or experimental experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06570.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06569.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06566.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06567.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06568.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06565.jpg"
-      ],
-      "category": "Games",
-      "version": "5.1.1",
-      "versionDate": "2026-12-14T09:08:53.733+00:00",
-      "versionDescription": "Version 5.1.1 includes the mod menu with damage multiplier, defense multiplier, and unlimited coins. Enjoy enhanced gameplay with these tweaks.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06573.ipa",
-      "size": 689647937,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.1.1",
-          "date": "2026-12-14T09:08:53.733+00:00",
-          "localizedDescription": "Version 5.1.1 includes the mod menu with damage multiplier, defense multiplier, and unlimited coins. Enjoy enhanced gameplay with these tweaks.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06573.ipa",
-          "size": 689647937,
           "minOSVersion": "15.0"
         }
       ]
