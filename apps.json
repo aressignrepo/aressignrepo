@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Mute Video - Edit Clip Sound",
+      "bundleIdentifier": "com.jarustudios.MuteVideo",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Mute or adjust video audio instantly, offline, with all features unlocked.",
+      "localizedDescription": "Mute Video makes it easy to remove or adjust the audio in any video clip. This enhanced build unlocks all premium features, giving you full access to the real-time volume slider, instant muting, and offline processing without any restrictions.\n\nSimply load a video, slide to mute or fine-tune the volume, and preview the result instantly. Everything is processed on your device, so your files never leave your phone. When you're done, export and share the edited video or audio with a single tap. All pro features are open, so you can enjoy the complete toolset with no paywalls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13265.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13266.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13263.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13264.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1.325",
+      "versionDate": "2026-12-15T11:46:16.703+00:00",
+      "versionDescription": "Unlocked all premium features for full access to muting and volume editing tools. Minor interface improvements and asset quality enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13267.ipa",
+      "size": 9391117,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.1.325",
+          "date": "2026-12-15T11:46:16.703+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to muting and volume editing tools. Minor interface improvements and asset quality enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13267.ipa",
+          "size": 9391117,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Offline Image Converter",
       "bundleIdentifier": "com.jarustudios.ImgConverter",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30710,38 +30740,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07275.ipa",
           "size": 187768947,
           "minOSVersion": "15.2"
-        }
-      ]
-    },
-    {
-      "name": "Bubble Shooter: Pop & Blast",
-      "bundleIdentifier": "com.ilyondynamics.bubbleShooterClassic",
-      "developerName": "Ilyon Dynamics Ltd.",
-      "subtitle": "Classic bubble popping puzzle with free in-app purchases",
-      "localizedDescription": "Bubble Shooter: Pop & Blast is the classic and addictive bubble-popping puzzle game. Aim, shoot, and match three or more bubbles of the same color to clear the board, solve colorful puzzles, and beat each level's target to earn coins. This enhanced build includes a free store, allowing you to tap Buy and then Cancel to complete in-app purchases at no cost.\n\nEnjoy hundreds of fun and challenging levels with smooth controls and vibrant graphics. The free store unlock lets you access coin packs and other purchasable items without spending real money, making it easier to progress and enjoy the game your way. Play online or offline anytime and train your brain with this timeless bubble shooter.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07288.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07284.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07289.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07285.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07287.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07286.jpg"
-      ],
-      "category": "Games",
-      "version": "123.7.1",
-      "versionDate": "2026-12-14T09:18:39.981+00:00",
-      "versionDescription": "Version 123.7.1 includes a free store feature that lets you obtain in-app purchases at no cost by tapping Buy and then Cancel. General improvements and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07290.ipa",
-      "size": 170991830,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "123.7.1",
-          "date": "2026-12-14T09:18:39.981+00:00",
-          "localizedDescription": "Version 123.7.1 includes a free store feature that lets you obtain in-app purchases at no cost by tapping Buy and then Cancel. General improvements and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07290.ipa",
-          "size": 170991830,
-          "minOSVersion": "15.5"
         }
       ]
     }
