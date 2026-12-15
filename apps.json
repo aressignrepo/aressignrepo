@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VideoLUT",
+      "bundleIdentifier": "com.xcstudio.LUT-Master",
+      "developerName": "Enrique Garcia",
+      "subtitle": "Premium unlocked color grading with 6000+ LUTs & custom filters",
+      "localizedDescription": "VideoLUT is a professional color grading app for videos and photos, offering thousands of ready-made LUTs and powerful tools to create your own custom filters. This enhanced build unlocks all premium features, so you can access the complete library and advanced editing capabilities without restrictions.\n\nWith premium activated, you can import and export LUT files in over 20 formats, including .cube, .3dl, .look, and Lightroom presets, and use them directly while recording or editing. The app is fully compatible with professional editing suites like DaVinci Resolve and LumaFusion, making it easy to integrate your custom looks into any workflow.\n\nEnjoy 217 film emulations inspired by Kodak Portra, Fuji Velvia, Ilford HP5, and more, plus the ability to create, save, and share your own LUTs. Simply tap Restore Purchases to activate all premium features instantly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10571.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10573.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10575.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10572.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10576.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10574.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.62",
+      "versionDate": "2026-12-15T04:17:27.712+00:00",
+      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10578.ipa",
+      "size": 104816260,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "4.62",
+          "date": "2026-12-15T04:17:27.712+00:00",
+          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10578.ipa",
+          "size": 104816260,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "HTTPBot: API & HTTP Client",
       "bundleIdentifier": "com.behindtechlines.HTTPBot",
       "developerName": "Arvindh Sukumar",
@@ -30802,36 +30834,6 @@
           "localizedDescription": "This version includes all features unlocked, allowing full access to the recipe collection without any purchase. Enjoy an ad-free experience and the latest recipe additions.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04360.ipa",
           "size": 40141540,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Perfect Stopwatch",
-      "bundleIdentifier": "com.localpickupgames.PerfectStopWatch.PerfectStopWatchForSprints",
-      "developerName": "Appcano LLC",
-      "subtitle": "Precise sprint timing with video analysis, all features unlocked",
-      "localizedDescription": "Perfect Stopwatch is a sprint timing app that uses video analysis to deliver laser-like accuracy for athletes, coaches, scouts, and fans. This enhanced build comes with all premium features unlocked, so you can access the full timing toolkit without any restrictions.\n\nInside, you get the complete set of tools for precise sprint timing: drag the video marker to pinpoint exact moments, get verifiable proof of times, and enjoy a reliable alternative to handheld stopwatches and expensive laser systems. The app is ideal for various sprinting events and helps eliminate the inconsistency of self-reported times.\n\nThis version also includes stability fixes to ensure smooth performance during timing sessions. Whether you're training, coaching, or scouting, Perfect Stopwatch gives you accurate, verifiable sprint times right on your device.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04345.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04328.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04339.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04337.jpg"
-      ],
-      "category": "Games",
-      "version": "2.0.7",
-      "versionDate": "2026-12-14T08:13:20.094+00:00",
-      "versionDescription": "Version 2.0.7 includes all features unlocked, along with crash fixes and performance improvements for reliable sprint timing.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04362.ipa",
-      "size": 34200454,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.0.7",
-          "date": "2026-12-14T08:13:20.094+00:00",
-          "localizedDescription": "Version 2.0.7 includes all features unlocked, along with crash fixes and performance improvements for reliable sprint timing.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04362.ipa",
-          "size": 34200454,
           "minOSVersion": "10.0"
         }
       ]
