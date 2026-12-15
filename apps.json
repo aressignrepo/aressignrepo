@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "CrlKit: Carousel & Story Maker",
+      "bundleIdentifier": "com.leapixel.carouselapp",
+      "developerName": "Leapixel",
+      "subtitle": "Create pro carousels, collages & photo dumps with all features unlocked",
+      "localizedDescription": "CrlKit is a simple, powerful carousel and story maker for Instagram. Pick a template, drop in your photos, and watch your post flow from slide to slide. No design skills or complicated tools needed — just posts that look like you spent hours on them. This enhanced build unlocks all premium features so you can create unlimited carousels, collages, and photo dumps without restrictions.\n\nDesign seamless multi-slide posts that connect visually, with one image flowing across every frame. Preview the full swipe effect before you post — perfect for trip recaps, lookbooks, tutorials, and storytelling. Combine multiple photos into clean, balanced collages, from simple grids to layered compositions where you control the layout. Turn your camera roll into a casual-but-curated photo dump in a few taps. Keep your feed effortlessly consistent with professional-looking templates and layouts.\n\nAll premium features are unlocked in this version, giving you full access to every template, layout, and export option. Create unlimited carousels, collages, and photo dumps with no watermarks or feature limits. The app also includes a new Recap video maker that turns your photos into an infinite-zoom video, plus similar template suggestions to help you find more of the looks you love.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12203.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12205.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12204.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12208.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12206.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12207.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.2",
+      "versionDate": "2026-12-15T07:26:09.314+00:00",
+      "versionDescription": "This version includes all premium features unlocked, plus the new Recap video maker for infinite-zoom videos, similar template suggestions, and general bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12209.ipa",
+      "size": 52665706,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-15T07:26:09.314+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, plus the new Recap video maker for infinite-zoom videos, similar template suggestions, and general bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12209.ipa",
+          "size": 52665706,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Licowa - Photo Booth, Wallpaper",
       "bundleIdentifier": "com.unbing.collage.new",
       "developerName": "Shining Ai Inc.",
@@ -30780,37 +30812,6 @@
           "localizedDescription": "Initial release of the enhanced build with ad removal, free rewards, and a mod menu featuring skill cooldown, damage, never-die, and auto-kill with freeze.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06090.ipa",
           "size": 233926558,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Legend TD: Tower Defense",
-      "bundleIdentifier": "com.epic.towerdefense.td.legend",
-      "developerName": "Tu Do Anh",
-      "subtitle": "Unlimited gold, gems, energy & heroes in this modded TD",
-      "localizedDescription": "Legend TD: Tower Defense is a sci-fi tower defense game where you command futuristic towers to defend the galaxy from endless waves of monsters and alien invaders. This enhanced build comes with a powerful mod menu that unlocks unlimited resources and premium content from the start, so you can focus on strategy instead of grinding.\n\nThe mod includes unlimited gold, energy, stars, and battle items, along with unlimited heroes, weapons, and skill points. You also get an active premium ticket with unlimited premium and free ticket claims, plus the ability to sell towers for battle cash. No ads interrupt your gameplay, and free rewards are available. Build the ultimate defense grid and dominate every wave with all the resources you need.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06102.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06101.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06099.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06100.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06098.jpg"
-      ],
-      "category": "Games",
-      "version": "2.6.5",
-      "versionDate": "2026-12-14T08:58:03.754+00:00",
-      "versionDescription": "Version 2.6.5 includes the full mod menu with unlimited resources, heroes, weapons, and tickets, plus ad-free gameplay and free rewards.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06115.ipa",
-      "size": 189063337,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.6.5",
-          "date": "2026-12-14T08:58:03.754+00:00",
-          "localizedDescription": "Version 2.6.5 includes the full mod menu with unlimited resources, heroes, weapons, and tickets, plus ad-free gameplay and free rewards.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06115.ipa",
-          "size": 189063337,
           "minOSVersion": "15.0"
         }
       ]
