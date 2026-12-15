@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "R4VE - Aesthetic Photo Editor",
+      "bundleIdentifier": "SputnikLabs.PhotoApp",
+      "developerName": "Maxim Kartuzov",
+      "subtitle": "Aesthetic photo editor with all Pro features unlocked",
+      "localizedDescription": "R4VE is a progressive photo and stop motion editor built for creative expression. Design covers, memes, logos, stylish selfies, and stop motion videos with a huge collection of stickers, filters, and text labels. This enhanced build unlocks all premium features, giving you full access to the complete creative toolkit without restrictions.\n\nWith all Pro features unlocked, you can use every sticker, filter, and text style, craft custom stickers and text styles, and access advanced tools like the perspective tool, filter tool, eraser, and background remover. The Movie Maker lets you produce videos and stop motion projects, while drawing tools allow you to create and save your own stickers. Effects now work on videos, including glowing outlines, motion trails, frozen copies, and tracking boxes that follow faces and hands. You can also restore the original tool panel from Settings if you prefer the classic layout.\n\nWhether you are making a mixtape cover, a meme, or a full stop motion movie, R4VE provides the tools and creative freedom to bring your ideas to life.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12435.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12434.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12436.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12438.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12437.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12433.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.0.2",
+      "versionDate": "2026-12-15T08:17:55.732+00:00",
+      "versionDescription": "This version includes all premium features unlocked, along with video effects support, new video-specific effects, and the option to restore the original tool panel.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12439.ipa",
+      "size": 97179677,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "6.0.2",
+          "date": "2026-12-15T08:17:55.732+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, along with video effects support, new video-specific effects, and the option to restore the original tool panel.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12439.ipa",
+          "size": 97179677,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Adobe Premiere: Video Editor",
       "bundleIdentifier": "com.adobe.premiere.ios",
       "developerName": "Adobe Inc.",
@@ -30787,38 +30819,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06291.ipa",
           "size": 186417648,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "StageStar",
-      "bundleIdentifier": "com.StageStar.app",
-      "developerName": "Edmond Szabo",
-      "subtitle": "Music career simulator with premium unlocked",
-      "localizedDescription": "StageStar is a music artist simulator where you build your dream music career and rise to global superstardom. Create your own artist, release singles and albums, grow your fanbase, climb the charts, and go on world tours as you turn your name into a music empire.\n\nThis enhanced build includes premium unlocked, giving you full access to the game's premium features and content without restrictions. Enjoy the complete StageStar experience with all paid perks available from the start.\n\nWhether you want to be a pop star, rapper, singer, or industry icon, your career is yours to control with everything unlocked.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06380.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06377.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06378.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06381.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06379.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06376.jpg"
-      ],
-      "category": "Games",
-      "version": "2.8.0",
-      "versionDate": "2026-12-14T09:01:20.128+00:00",
-      "versionDescription": "Version 2.8.0 includes premium unlocked, giving you full access to all premium features and content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06394.ipa",
-      "size": 124448318,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "2.8.0",
-          "date": "2026-12-14T09:01:20.128+00:00",
-          "localizedDescription": "Version 2.8.0 includes premium unlocked, giving you full access to all premium features and content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06394.ipa",
-          "size": 124448318,
-          "minOSVersion": "17.0"
         }
       ]
     }
