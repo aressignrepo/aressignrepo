@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Unblur: Photo Quality Enhancer",
+      "bundleIdentifier": "com.photo.unblur.enhancer",
+      "developerName": "Samia Manzoor",
+      "subtitle": "AI photo enhancer with all premium features unlocked",
+      "localizedDescription": "Unblur: Photo Quality Enhancer uses advanced AI to transform old, blurry, or low-resolution photos into stunning high-definition images with just a single tap. This enhanced build comes with all premium features unlocked, giving you full access to the complete photo restoration toolkit without any in-app purchases.\n\nEnjoy unlimited use of AI-powered enhancement, noise reduction, defogging, vignette removal, background blur, and clarity filters. The app also lets you enlarge photos without losing quality, bringing new life to grainy, pixelated, or damaged memories. All premium tools are available immediately, so you can enhance, repair, and upscale your photos freely.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14889.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14890.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14891.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14894.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14892.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14893.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.8",
+      "versionDate": "2026-12-15T18:13:35.625+00:00",
+      "versionDescription": "Version 1.0.8 includes minor bug fixes and performance improvements, with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14895.ipa",
+      "size": 146259157,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-12-15T18:13:35.625+00:00",
+          "localizedDescription": "Version 1.0.8 includes minor bug fixes and performance improvements, with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14895.ipa",
+          "size": 146259157,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Fieldrunners 2 for iPad",
       "bundleIdentifier": "fieldrunners2.ipad",
       "developerName": "Subatomic Studios, LLC",
@@ -30583,32 +30615,6 @@
           "localizedDescription": "Initial release of Pillars of Dust for iPhone 16 and newer, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09069.ipa",
           "size": 203417543,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Pirates on Target",
-      "bundleIdentifier": "org.nxnative.01006d401adbe000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch pirate game ported for iPhone 16 and iOS 26+",
-      "localizedDescription": "Pirates on Target is a Nintendo Switch game ported to run on iPhone 16 and newer devices. This build brings the full pirate-themed action experience to iOS, requiring iOS 26 or later for compatibility.\n\nThis is a direct port of the Nintendo Switch title, offering the complete game without additional modifications. It is designed specifically for iPhone 16 and above, ensuring smooth performance on the latest hardware. Dive into swashbuckling adventure and test your skills on the go.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09066.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T23:01:34.326+00:00",
-      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and iOS 26+.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09067.ipa",
-      "size": 374446475,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-14T23:01:34.326+00:00",
-          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and iOS 26+.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09067.ipa",
-          "size": 374446475,
           "minOSVersion": "26.0"
         }
       ]
