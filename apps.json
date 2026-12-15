@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Football Mini Stars",
+      "bundleIdentifier": "org.nxnative.010098f0214b6000",
+      "developerName": "NX Native",
+      "subtitle": "Nintendo Switch football game ported for iPhone 16 and newer",
+      "localizedDescription": "Football Mini Stars is a fast-paced arcade football game originally built for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build brings the compact, action-packed football experience to iOS, with support for iOS 26 and above.\n\nThe game focuses on quick matches, simple controls, and accessible arcade gameplay. This release is specifically intended for modern iPhone hardware and requires iOS 26 or later to run. No additional tweaks or modifications are included in this IPA.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09280.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T02:10:08.97+00:00",
+      "versionDescription": "Initial iOS release of Football Mini Stars version 1.0.0, supporting iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09281.ipa",
+      "size": 140626590,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T02:10:08.97+00:00",
+          "localizedDescription": "Initial iOS release of Football Mini Stars version 1.0.0, supporting iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09281.ipa",
+          "size": 140626590,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Whacking Hell!",
       "bundleIdentifier": "org.nxnative.010041301f1a8000",
       "developerName": "NXNative",
@@ -30913,36 +30939,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02975.ipa",
           "size": 115919904,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Dynamic Lyrics",
-      "bundleIdentifier": "com.bing.lyrics",
-      "developerName": "Yunbing Tan",
-      "subtitle": "Real-time lyrics on Lock Screen, Dynamic Island & widgets",
-      "localizedDescription": "Dynamic Lyrics displays real-time song lyrics and translations on your Lock Screen, Dynamic Island, home screen widgets, StandBy mode, and floating windows. This enhanced build unlocks all premium features so you can enjoy the complete lyrics experience without restrictions.\n\nWith support for Apple Music and Spotify, you can see synced lyrics as your music plays. The built-in Shazam mode identifies music playing in any app, webpage, or your surroundings, then shows the lyrics instantly. Translate lyrics into any supported language to break down language barriers.\n\nCustomize your experience with floating lyrics anywhere on screen, lock screen lyrics, and Dynamic Island lyrics. All premium capabilities are unlocked in this version, giving you full access to every feature.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02988.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02987.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02986.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02989.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "2.0.9",
-      "versionDate": "2026-12-14T08:00:30.024+00:00",
-      "versionDescription": "Unlocked all premium features. Bug fixes and experience improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02996.ipa",
-      "size": 18386939,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "2.0.9",
-          "date": "2026-12-14T08:00:30.024+00:00",
-          "localizedDescription": "Unlocked all premium features. Bug fixes and experience improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02996.ipa",
-          "size": 18386939,
-          "minOSVersion": "17.0"
         }
       ]
     }
