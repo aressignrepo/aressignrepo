@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Boogie: Create AI Dance Videos",
+      "bundleIdentifier": "app.clony.boogie",
+      "developerName": "Clony",
+      "subtitle": "Create AI dance videos with all premium features unlocked",
+      "localizedDescription": "Boogie is an AI-powered video creation app that lets you turn photos into fun, realistic dance videos. Simply pick a photo, choose a dance style, and let the AI generate a lively animated clip ready to share with friends.\n\nThis enhanced build comes with all premium features unlocked, so you can explore every dance style, template, and AI effect without restrictions. The IPA also includes stability fixes to help the app run smoothly on your device.\n\nWhether you want to make a quick dance video for social media or experiment with creative AI animations, Boogie gives you a fast and entertaining way to bring your photos to life.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13784.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "23",
+      "versionDate": "2026-12-15T14:12:51.98+00:00",
+      "versionDescription": "Version 23 includes all premium features unlocked along with crash and stability fixes for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13785.ipa",
+      "size": 6858267,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "23",
+          "date": "2026-12-15T14:12:51.98+00:00",
+          "localizedDescription": "Version 23 includes all premium features unlocked along with crash and stability fixes for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13785.ipa",
+          "size": 6858267,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Blur Photo: Portrait Mode Blur",
       "bundleIdentifier": "com.shadiosta.radtextvideo",
       "developerName": "Shadi Osta",
@@ -30572,38 +30598,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07879.ipa",
           "size": 284618356,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Her Comeback: Merge & Story",
-      "bundleIdentifier": "com.judian.hercomeback.ios",
-      "developerName": "Judian Technology International",
-      "subtitle": "Merge, cook, and restore the diner with unlimited coins",
-      "localizedDescription": "Her Comeback: Merge & Story is a relaxing merge puzzle game where you follow Molly's journey to rebuild her life and her coastal restaurant in Coral Bay. Merge ingredients to create delicious dishes, complete cooking orders, and uncover the memories hidden in every recipe. This enhanced build comes with unlimited coins, so you can freely upgrade, decorate, and progress without worrying about resources.\n\nDive into classic merge gameplay that is easy to learn but full of depth. Combine basic ingredients into higher-grade materials, unlock a wide variety of dishes, and serve customers to piece together Molly's fragmented past. With unlimited coins, you can speed up renovations, purchase decorations, and unlock new content at your own pace.\n\nCustomize your dream coastal restaurant with a variety of decoration styles, upgrade your kitchen, and watch Molly's story unfold. Every merge and every dish served brings you closer to the truth and to Molly's comeback.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07873.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07876.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07878.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07874.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07875.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07877.jpg"
-      ],
-      "category": "Games",
-      "version": "1.1.112081601",
-      "versionDate": "2026-12-14T09:31:19.243+00:00",
-      "versionDescription": "Enhanced with unlimited coins. Merge ingredients, restore the diner, recover memories, and uncover the truth in this latest version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07881.ipa",
-      "size": 203900291,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "1.1.112081601",
-          "date": "2026-12-14T09:31:19.243+00:00",
-          "localizedDescription": "Enhanced with unlimited coins. Merge ingredients, restore the diner, recover memories, and uncover the truth in this latest version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07881.ipa",
-          "size": 203900291,
-          "minOSVersion": "13.0"
         }
       ]
     }
