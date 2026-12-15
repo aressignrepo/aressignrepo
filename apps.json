@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Paku - Air Quality & AQI Map",
+      "bundleIdentifier": "com.kylebashour.aqi-wtf",
+      "developerName": "Pitou Technologies, LLC",
+      "subtitle": "Live AQI map with premium features unlocked",
+      "localizedDescription": "Paku shows you live air quality readings from thousands of PurpleAir and AirGradient sensors, so you know exactly what you're breathing. This enhanced build unlocks all premium features, giving you full access to real-time AQI, temperature, humidity, and instant alerts when air quality worsens.\n\nWith premium activated, you can monitor air quality through interactive widgets on your Home Screen, Lock Screen, Apple Watch, and Live Activities. The app includes a fast, beautiful map of every public sensor, Smart Select to find the most reliable sensor near you, and customizable alerts that keep you informed without opening the app.\n\nEnjoy an ad-free experience with all advanced features unlocked, including detailed sensor trends, data source selection, and the ability to track your own outdoor or indoor sensor. Perfect for planning outdoor activities, managing allergies, or simply staying aware of the air around you.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10463.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10465.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10462.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10466.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10464.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10461.jpg"
+      ],
+      "category": "Utilities",
+      "version": "7.5.0",
+      "versionDate": "2026-12-15T04:10:47.959+00:00",
+      "versionDescription": "Premium features activated. Restart the app from the background to apply changes. Compatible with iOS 17 and above.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10467.ipa",
+      "size": 74531012,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "7.5.0",
+          "date": "2026-12-15T04:10:47.959+00:00",
+          "localizedDescription": "Premium features activated. Restart the app from the background to apply changes. Compatible with iOS 17 and above.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10467.ipa",
+          "size": 74531012,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Chat Smith AI Chatbot & Agent",
       "bundleIdentifier": "co.vulcanlabs.moodtracker",
       "developerName": "Chat Smith OpCo",
@@ -30780,37 +30812,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04132.ipa",
           "size": 114241913,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Six Pack Abs: Home Workout",
-      "bundleIdentifier": "com.verblike.abs",
-      "developerName": "ZipoApps",
-      "subtitle": "Unlocked premium abs workouts for a sculpted core",
-      "localizedDescription": "Six Pack Abs: Home Workout is a fitness app designed to help you sculpt a strong core and achieve visible abs in 30 days. This enhanced build unlocks all premium features, giving you full access to personalized workout plans, daily routines, and advanced abs training without any restrictions. Simply tap Restore Purchases to activate the unlocked content.\n\nWith the premium features unlocked, you can enjoy tailored workout programs that adapt to your fitness level, target belly fat, and strengthen your core. The app includes daily challenges, step-by-step exercise guidance, and progress tracking to keep you motivated on your journey to a six pack.\n\nWhether you are a beginner or a fitness enthusiast, this unlocked version provides everything you need to transform your midsection from the comfort of your home.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04214.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04212.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04213.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04216.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04215.jpg"
-      ],
-      "category": "Utilities",
-      "version": "10.2",
-      "versionDate": "2026-12-14T08:12:18.287+00:00",
-      "versionDescription": "Premium features unlocked. Tap Restore Purchases to enjoy the full experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04219.ipa",
-      "size": 61524817,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "10.2",
-          "date": "2026-12-14T08:12:18.287+00:00",
-          "localizedDescription": "Premium features unlocked. Tap Restore Purchases to enjoy the full experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04219.ipa",
-          "size": 61524817,
-          "minOSVersion": "13.0"
         }
       ]
     }
