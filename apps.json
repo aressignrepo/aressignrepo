@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Verba AI Captions Reels Maker",
+      "bundleIdentifier": "ai.verba.ios",
+      "developerName": "Verba Creative Inc.",
+      "subtitle": "AI video editor with premium features unlocked",
+      "localizedDescription": "Verba is an AI-powered video editor and caption generator for short-form video creators who want to record, edit, and publish polished videos faster. This enhanced build unlocks premium features, giving you full access to AI translations for videos in over 30 languages, advanced video editing and quality improvement tools, and a wide range of video effects.\n\nWith premium activated, you can generate AI translations for your videos in more than 30 languages, edit videos and improve their quality, add effects to videos, and enjoy many more awesome features. Whether you're adding dynamic AI captions, cleaning up background noise, or styling subtitles to match your brand, Verba handles it all in one place.\n\nRated 4.9 by creators who say Verba captures audio accurately even in noisy environments, where other apps fall short. Publish in 1080p or 4K, make subtitles yours with 50+ caption presets, custom fonts, colors, animations, and gradient styles, and achieve studio-quality audio with Audio Enhancement that removes background noise.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11100.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11101.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11103.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11098.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11099.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11102.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.68.0",
+      "versionDate": "2026-12-15T04:48:43.767+00:00",
+      "versionDescription": "Premium features activated. Generate AI translations for videos in over 30 languages, edit videos and improve their quality, add effects to videos, and many more awesome features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11104.ipa",
+      "size": 414151810,
+      "minOSVersion": "16.1",
+      "versions": [
+        {
+          "version": "3.68.0",
+          "date": "2026-12-15T04:48:43.767+00:00",
+          "localizedDescription": "Premium features activated. Generate AI translations for videos in over 30 languages, edit videos and improve their quality, add effects to videos, and many more awesome features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11104.ipa",
+          "size": 414151810,
+          "minOSVersion": "16.1"
+        }
+      ]
+    },
+    {
       "name": "Forza Football - Live Scores",
       "bundleIdentifier": "com.footballaddicts.livescoreaddicts",
       "developerName": "Forza Football AB",
@@ -30751,38 +30783,6 @@
           "localizedDescription": "Updated to version 21.49.5 with new features including mute button, screen lock button, stable volume preference, removal of tracking IDs from share links, direct Shorts downloads from previews, and embedded thumbnails in downloaded videos. Also includes playback fixes and HDR support via settings.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04980.ipa",
           "size": 173634302,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "YouTube YTKACE",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "Google",
-      "subtitle": "Ad-free YouTube with downloads, PiP & background play",
-      "localizedDescription": "YouTube is the world's largest video platform, and this enhanced YTKACE build takes it further with a full suite of tweaks. Enjoy completely ad-free viewing, download videos, audio, and Shorts in multiple qualities, and keep playback going in the background or in Picture-in-Picture.\n\nThe YTKACE tool tab stores all your downloads right inside YouTube, with the option to save them to your Photos app. You can also copy text from descriptions, titles, posts, and comments, open links directly in Safari, auto-replay videos when they end, and download images from posts. Recommended videos are removed for a cleaner feed, and Shorts auto-advance so you can keep scrolling effortlessly.\n\nAdditional injected tweaks include volume boost and a low-contrast mode for more comfortable viewing. Everything is designed to make your YouTube experience faster, cleaner, and more flexible.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04951.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04947.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04948.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04949.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04950.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04952.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "21.49.5",
-      "versionDate": "2026-12-14T08:28:14.419+00:00",
-      "versionDescription": "Updated to YouTube version 21.49.5 with the full YTKACE tweak suite, including ad blocking, downloads, background play, PiP, and more.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04977.ipa",
-      "size": 156876785,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "21.49.5",
-          "date": "2026-12-14T08:28:14.419+00:00",
-          "localizedDescription": "Updated to YouTube version 21.49.5 with the full YTKACE tweak suite, including ad blocking, downloads, background play, PiP, and more.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04977.ipa",
-          "size": 156876785,
           "minOSVersion": "17.0"
         }
       ]
