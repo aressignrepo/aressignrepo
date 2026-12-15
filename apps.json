@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "HunterX",
+      "bundleIdentifier": "org.nxnative.010069d018ac2000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch action game for iPhone 16 and newer",
+      "localizedDescription": "HunterX is a fast-paced 2.5D action game originally released for Nintendo Switch, now packaged as an IPA for iPhone. This build brings the full game to iOS devices, letting you explore a dark fantasy world, battle monsters, and upgrade your hunter's skills.\n\nThis release is specifically intended for iPhone 16 and newer models and requires iOS 26.0 or later. No additional tweaks or modifications are included; it is a direct port of the original game.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09702.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T03:11:15.111+00:00",
+      "versionDescription": "Initial release of HunterX for iOS, compatible with iPhone 16 and newer devices running iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09703.ipa",
+      "size": 1268800269,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T03:11:15.111+00:00",
+          "localizedDescription": "Initial release of HunterX for iOS, compatible with iPhone 16 and newer devices running iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09703.ipa",
+          "size": 1268800269,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Need for Speed: Hot Pursuit Remastered",
       "bundleIdentifier": "org.nxnative.010029B0118E8000",
       "developerName": "Electronic Arts",
@@ -30851,38 +30877,6 @@
           "localizedDescription": "Premium features unlocked for full access. UI improvements and bug fixes included.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03448.ipa",
           "size": 14229531,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Weather",
-      "bundleIdentifier": "com.impalastudios.theweatherfree",
-      "developerName": "Impala Studios",
-      "subtitle": "Unlocked premium weather features and ad-free experience",
-      "localizedDescription": "Weather is your go-to app for accurate local forecasts, live precipitation radar, and storm tracking. This enhanced build unlocks premium features, giving you full access to advanced tools without restrictions.\n\nEnjoy an ad-free experience along with unlocked premium capabilities such as hurricane radar, extended rain radar, and premium customer support. Check hourly and 10-day forecasts, track wind direction and speed, monitor humidity, pressure, visibility, UV index, and sunrise/sunset times.\n\nStay ahead of severe weather with the storm tracker for hurricanes, cyclones, tornadoes, and typhoons. Save unlimited locations and use Split View and Dark Mode for a seamless experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03270.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03274.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03268.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03271.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03273.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03272.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.0.19",
-      "versionDate": "2026-12-14T08:04:15.799+00:00",
-      "versionDescription": "Unlocked premium features and removed ads for an enhanced weather experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03281.ipa",
-      "size": 227851835,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.0.19",
-          "date": "2026-12-14T08:04:15.799+00:00",
-          "localizedDescription": "Unlocked premium features and removed ads for an enhanced weather experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03281.ipa",
-          "size": 227851835,
           "minOSVersion": "15.0"
         }
       ]
