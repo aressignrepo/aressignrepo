@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Z-Cut Movie Maker",
+      "bundleIdentifier": "com.plotagon.sugarcake",
+      "developerName": "Plotagon",
+      "subtitle": "All-in-one video editor with premium features unlocked",
+      "localizedDescription": "Z-Cut Movie Maker is a complete video editing studio for creating polished movies on your iPhone or iPad. This enhanced build unlocks the premium feature set so you can access the full editing toolkit without restrictions.\n\nIf the premium features do not activate immediately after installation, simply tap Restore Purchases, close the app completely, and reopen it to enable everything. Once unlocked, you can use the full suite of editing tools to trim, combine, style, and export your videos.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13763.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "0.16.3",
+      "versionDate": "2026-12-15T14:00:58.206+00:00",
+      "versionDescription": "Version 0.16.3 includes the full premium feature unlock. If features are not active right away, use Restore Purchases, then restart the app.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13764.ipa",
+      "size": 75537706,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.16.3",
+          "date": "2026-12-15T14:00:58.206+00:00",
+          "localizedDescription": "Version 0.16.3 includes the full premium feature unlock. If features are not active right away, use Restore Purchases, then restart the app.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13764.ipa",
+          "size": 75537706,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AI Photo Enhancer Magus",
       "bundleIdentifier": "com.photo.magus",
       "developerName": "Magus",
@@ -30612,38 +30638,6 @@
           "localizedDescription": "Version 2.7.5 includes a mod menu that provides unlimited gems, cash, energy, and water for unrestricted city building.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07707.ipa",
           "size": 408548304,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "BanG Dream! Our Notes",
-      "bundleIdentifier": "com.bilibili.sirius",
-      "developerName": "BILIBILI HK LIMITED",
-      "subtitle": "Rhythm game with perfect hit, score multiplier & no death",
-      "localizedDescription": "BanG Dream! Our Notes is a rhythm game adventure from the BanG Dream! Project, featuring songs from five bands and a rich story. This enhanced build includes a mod menu that lets you customize your gameplay experience with options like perfect hits, score multipliers, and no death.\n\nThe mod menu offers precise control over your performance: set every note to register as Perfect, Great, Good, or Bad, multiply your score for higher rankings, and enable no death to play without failing. These tweaks are designed to help you enjoy the game your way, whether you want to practice, experiment, or simply dominate the leaderboards.\n\nEnjoy the original GEKISO LIVE rhythm system, Assist Mode for relaxed play, and a wide variety of songs from original tracks to hit covers, all with the added flexibility of this modded version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07831.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07830.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07826.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07828.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07832.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07829.jpg"
-      ],
-      "category": "Games",
-      "version": "1.3.1",
-      "versionDate": "2026-12-14T09:30:36.194+00:00",
-      "versionDescription": "Version 1.3.1 includes the mod menu with perfect hit, score multiplier, and no death options. Also includes the latest game content and improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07833.ipa",
-      "size": 239036580,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.3.1",
-          "date": "2026-12-14T09:30:36.194+00:00",
-          "localizedDescription": "Version 1.3.1 includes the mod menu with perfect hit, score multiplier, and no death options. Also includes the latest game content and improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07833.ipa",
-          "size": 239036580,
           "minOSVersion": "15.0"
         }
       ]
