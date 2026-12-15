@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "IPTV Player M3U8 Xtream EPG",
+      "bundleIdentifier": "if.player.com",
+      "developerName": "Oleksandr Danchenko",
+      "subtitle": "Premium IPTV player with M3U, Xtream & EPG unlocked",
+      "localizedDescription": "Vixo is a powerful IPTV player for iPhone and iPad that supports M3U, M3U8, Xtream Codes, and EPG. This enhanced build unlocks all premium features, giving you full access to live TV, movies, series, catch-up archives, subtitles, Chromecast, and AirPlay without any restrictions.\n\nWith premium activated, you can add multiple playlists and EPG sources, use parental controls, browse content with preview mode, and enjoy background playback. The app also includes a playback timer, viewing history, favorites, and search across channels and playlists.\n\nThis version is tweaked to remove limitations and provide a seamless IPTV experience on your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10616.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10621.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10620.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10617.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10618.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10619.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.38.0",
+      "versionDate": "2026-12-15T04:19:58.897+00:00",
+      "versionDescription": "Premium features activated in this build. Enjoy full IPTV playback with all restrictions removed.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10622.ipa",
+      "size": 61233871,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "2.38.0",
+          "date": "2026-12-15T04:19:58.897+00:00",
+          "localizedDescription": "Premium features activated in this build. Enjoy full IPTV playback with all restrictions removed.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10622.ipa",
+          "size": 61233871,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Noori - Arabic Kids Books & Stories",
       "bundleIdentifier": "co.noory.books",
       "developerName": "Noory",
@@ -30797,38 +30829,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04311.ipa",
           "size": 165351763,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Gym Workout My Fitness Planner",
-      "bundleIdentifier": "com.solutioncat.bodybuilding",
-      "developerName": "Asaduzzaman Khan",
-      "subtitle": "Full-body gym plans with all premium workouts unlocked",
-      "localizedDescription": "Gym Workout My Fitness Planner is a complete training companion that helps you build muscle and get fit with structured full-body workout plans. This enhanced build removes the usual paywalls and limits, giving you immediate access to every premium workout and feature without a subscription.\n\nThe app includes a massive one-million-point boost that unlocks all content from the start, so you can explore every exercise category, workout animation, step-by-step slideshow, and HD video without restrictions. Muscle groups are clearly highlighted on each demonstration, making it easy to target your back, chest, shoulders, biceps, triceps, forearms, hips, calves, and abs with confidence.\n\nEnjoy a clean, easy-to-navigate interface and a full library of guided routines designed to match your body parts and fitness goals. Whether you are a beginner or an experienced lifter, this version gives you the complete experience with no locked sections.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04364.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04389.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04368.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04373.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04402.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04370.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "1.3",
-      "versionDate": "2026-12-14T08:13:26.986+00:00",
-      "versionDescription": "Version 1.3 includes a one-million-point boost that unlocks all premium workouts and features. Exercise visuals have been improved and several issues resolved.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04409.ipa",
-      "size": 11203821,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.3",
-          "date": "2026-12-14T08:13:26.986+00:00",
-          "localizedDescription": "Version 1.3 includes a one-million-point boost that unlocks all premium workouts and features. Exercise visuals have been improved and several issues resolved.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04409.ipa",
-          "size": 11203821,
-          "minOSVersion": "10.0"
         }
       ]
     }
