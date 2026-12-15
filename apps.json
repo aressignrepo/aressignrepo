@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Remove Objects & Photo Eraser",
+      "bundleIdentifier": "remove.objects.erase.photo.remv",
+      "developerName": "PRODEKS",
+      "subtitle": "Pro unlocked: erase objects, people, and blemishes with AI",
+      "localizedDescription": "Remove Objects is a powerful yet easy-to-use photo editing app that lets you erase unwanted objects, people, watermarks, or blemishes from your photos effortlessly. This enhanced build unlocks all Pro features, giving you full access to the complete set of editing tools without any restrictions.\n\nWith the Pro features unlocked, you can remove distractions with a simple tap, use the smart eraser to precisely eliminate elements without affecting the background, and retouch skin by removing acne, scars, and wrinkles. The AI-powered editing ensures smooth and seamless removals for professional-quality results. The intuitive interface makes editing quick and hassle-free, and the gallery now keeps your full editing history so you can browse before and after with ease.\n\nThis version also includes stability fixes to ensure a smooth experience on devices with limited RAM. Remove the unwanted, keep the awesome!",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15187.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15190.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15192.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15191.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15188.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15189.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.2",
+      "versionDate": "2026-12-15T19:26:38.899+00:00",
+      "versionDescription": "Unlocked all Pro features and added stability fixes for smoother performance on devices with limited RAM.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15193.ipa",
+      "size": 199518827,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-15T19:26:38.899+00:00",
+          "localizedDescription": "Unlocked all Pro features and added stability fixes for smoother performance on devices with limited RAM.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15193.ipa",
+          "size": 199518827,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AI Video & Image Generator!",
       "bundleIdentifier": "com.mastersofts.imagespinner",
       "developerName": "Zulqarnain Mustafa",
@@ -30767,32 +30799,6 @@
           "localizedDescription": "Initial release of Racing Champions for iOS, compatible with iPhone 16 and above running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09239.ipa",
           "size": 727011855,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Arcade Tanks World II: Tank Battle Simulator",
-      "bundleIdentifier": "org.nxnative.0100de501ae5c000",
-      "developerName": "NxNative",
-      "subtitle": "Nintendo Switch tank battle game ported for iPhone 16 and newer",
-      "localizedDescription": "Arcade Tanks World II: Tank Battle Simulator brings fast-paced arcade tank combat to your iPhone. This build is a Nintendo Switch game port that runs on iPhone 16 and newer models and requires iOS 26 or later.\n\nJump into explosive tank battles with responsive controls and classic arcade action. The game is packaged as a standalone IPA with no additional tweaks or modifications injected, delivering the original tank battle simulator experience on supported devices.\n\nPlease note that this port is specifically intended for iPhone 16 and above running iOS 26 or higher, and may not function correctly on older hardware or earlier iOS versions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09236.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T01:10:58.237+00:00",
-      "versionDescription": "Initial release of the Nintendo Switch port for Arcade Tanks World II: Tank Battle Simulator, version 1.0.0. Compatible with iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09237.ipa",
-      "size": 289142034,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T01:10:58.237+00:00",
-          "localizedDescription": "Initial release of the Nintendo Switch port for Arcade Tanks World II: Tank Battle Simulator, version 1.0.0. Compatible with iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09237.ipa",
-          "size": 289142034,
           "minOSVersion": "26.0"
         }
       ]
