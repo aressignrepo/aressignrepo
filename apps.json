@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VEED Lite Quick Video Edits",
+      "bundleIdentifier": "io.veed.appstore",
+      "developerName": "VEED Ltd",
+      "subtitle": "AI video editor with premium features unlocked",
+      "localizedDescription": "VEED Lite is a fast, AI-powered video editing app that turns raw clips into polished short-form content in minutes. This enhanced build unlocks premium features, giving you full access to advanced editing tools without restrictions. Edit video clips, add text overlays, and generate subtitles effortlessly for Instagram, TikTok, YouTube Shorts, and more.\n\nWith premium features activated, you can create professional-looking videos with automatic captions, AI talking-head videos, and quick edits—all on your phone. The app supports clips up to 10 minutes and includes tools for adding text and subtitles to your videos, making it perfect for creators and businesses.\n\nEnjoy an ad-free experience and all premium capabilities unlocked, so you can focus on creating engaging content without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09976.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09979.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09980.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09978.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09977.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09981.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.15.2",
+      "versionDate": "2026-12-15T03:45:24.823+00:00",
+      "versionDescription": "Premium features activated. Edit video clips, add texts, and add subtitles to clips.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09982.ipa",
+      "size": 169227524,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "8.15.2",
+          "date": "2026-12-15T03:45:24.823+00:00",
+          "localizedDescription": "Premium features activated. Edit video clips, add texts, and add subtitles to clips.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09982.ipa",
+          "size": 169227524,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Repost+ for Instagram",
       "bundleIdentifier": "com.livintis.repostplusapp",
       "developerName": "Livintis W.L.L.",
@@ -30800,38 +30832,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03788.ipa",
           "size": 75248830,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "STNDRD Workout & Fitness Plans",
-      "bundleIdentifier": "uni.cbum",
-      "developerName": "Set The Standard LLC",
-      "subtitle": "Unlocked premium fitness plans and coaching features",
-      "localizedDescription": "STNDRD is a strength training app built around real programs and real coaching from 6x Mr. Olympia Chris Bumstead. This enhanced build unlocks premium features so you can access the full workout and fitness plans without restrictions.\n\nWith the premium features opened, you get complete access to structured training programs, coaching content, and progress tracking designed to help you get bigger, leaner, and stronger. No limited trial or locked content stands in your way.\n\nSet your standard with real plans, real coaches, and real progress week after week.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03746.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03748.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03749.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03747.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03750.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03751.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.1.68",
-      "versionDate": "2026-12-14T08:08:29.38+00:00",
-      "versionDescription": "Premium features unlocked for full access to workout and fitness plans.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03765.ipa",
-      "size": 95757156,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "4.1.68",
-          "date": "2026-12-14T08:08:29.38+00:00",
-          "localizedDescription": "Premium features unlocked for full access to workout and fitness plans.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03765.ipa",
-          "size": 95757156,
-          "minOSVersion": "15.6"
         }
       ]
     }
