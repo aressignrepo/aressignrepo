@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Trigodpats",
+      "bundleIdentifier": "org.nxnative.010047a025f54000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game emulator for iPhone 16 and newer",
+      "localizedDescription": "Trigodpats is a Nintendo Switch game emulator designed for iPhone 16 and newer devices. This build lets you run Switch titles directly on your iPhone with a streamlined interface and optimized performance for modern hardware.\n\nThis version requires iOS 26.0 or later and is specifically tuned for iPhone 16 series and above. It includes the core emulation features needed to load and play Nintendo Switch games, with no additional tweaks or modifications injected into the IPA.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09214.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T00:52:04.276+00:00",
+      "versionDescription": "Initial release of Trigodpats 1.0.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09221.ipa",
+      "size": 202098418,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T00:52:04.276+00:00",
+          "localizedDescription": "Initial release of Trigodpats 1.0.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09221.ipa",
+          "size": 202098418,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Epic Empire: Tower Defence",
       "bundleIdentifier": "org.nxnative.010064002330a000",
       "developerName": "NXNative",
@@ -31084,38 +31110,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02805.ipa",
           "size": 104048033,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "EllaSalaty - Prayer Times & Qibla",
-      "bundleIdentifier": "ELLASAlatyAppFree",
-      "developerName": "Ismail Alhmoud",
-      "subtitle": "Unlocked premium prayer times, Qibla, Quran & adhkar",
-      "localizedDescription": "EllaSalaty brings your daily prayer times, calendar, Quran, and daily adhkar together in one place. This enhanced build unlocks all premium features, so you can access the full monthly prayer table, advanced Qibla tools, and complete customization without any subscription.\n\nSimply tap purchase and then cancel to activate all premium features. Enjoy the full monthly prayer calendar, detailed Qibla map with nearby streets, and all available calculation methods. The app supports local mosque timetables, Shafi and Hanafi Asr settings, and manual prayer time adjustments.\n\nStay on track with prayer reminders, the Next Prayer widget, and a clean interface available in multiple languages. All premium content is fully unlocked in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02743.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02741.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02745.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02740.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02744.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02742.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "13.5.1",
-      "versionDate": "2026-12-14T07:59:14.141+00:00",
-      "versionDescription": "All premium features are unlocked in this version. Simply tap purchase and then cancel to activate.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02753.ipa",
-      "size": 96024049,
-      "minOSVersion": "16",
-      "versions": [
-        {
-          "version": "13.5.1",
-          "date": "2026-12-14T07:59:14.141+00:00",
-          "localizedDescription": "All premium features are unlocked in this version. Simply tap purchase and then cancel to activate.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02753.ipa",
-          "size": 96024049,
-          "minOSVersion": "16"
         }
       ]
     }
