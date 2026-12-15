@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Not Alone: Island Story",
+      "bundleIdentifier": "com.modlestudio.notalone",
+      "developerName": "Modle Studios Inc.",
+      "subtitle": "Unlimited currencies for island expansion and decoration",
+      "localizedDescription": "Not Alone: Island Story is a charming island-building adventure where you team up with talking animal friends to expand and decorate your own island. This enhanced build unlocks unlimited currencies, letting you spend freely on island expansion and decoration without waiting or grinding.\n\nWith unlimited currencies, you can connect island pieces, clear rough land, raise buildings, and customize your island exactly the way you want. Deliver goods, explore the Island of Adventure, and enjoy the night festival without resource limits holding you back.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14642.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14639.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14641.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14640.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14638.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14637.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-15T17:50:21.709+00:00",
+      "versionDescription": "Unlimited currencies enabled for unrestricted island expansion and decoration.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14643.ipa",
+      "size": 297195036,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-15T17:50:21.709+00:00",
+          "localizedDescription": "Unlimited currencies enabled for unrestricted island expansion and decoration.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14643.ipa",
+          "size": 297195036,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Overlays - Blender FX",
       "bundleIdentifier": "photo.overlays.blender",
       "developerName": "Shital Gorasiya",
@@ -30484,32 +30516,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08917.ipa",
           "size": 912090277,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Luxo Pro",
-      "bundleIdentifier": "com.lamaplayerpro.app.Lama-Player",
-      "developerName": "Lama Player",
-      "subtitle": "Ad-free movies, series & encrypted channels",
-      "localizedDescription": "Luxo Pro is a media streaming app for watching movies, series, and encrypted TV channels. This enhanced build removes advertisements and unlocks access to encrypted channels, giving you a cleaner and more uninterrupted viewing experience.\n\nTo access the unlocked content, simply enter the code 1122 when prompted. The app is designed for iOS 16.6 and later, and provides a straightforward way to browse and stream your favorite entertainment without intrusive ads.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08919.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.4.0",
-      "versionDate": "2026-12-14T21:36:24.964+00:00",
-      "versionDescription": "Initial release of Luxo Pro 1.4.0 with ad removal and unlocked encrypted channel access. Enter code 1122 to enable premium features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08920.ipa",
-      "size": 15503383,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "1.4.0",
-          "date": "2026-12-14T21:36:24.964+00:00",
-          "localizedDescription": "Initial release of Luxo Pro 1.4.0 with ad removal and unlocked encrypted channel access. Enter code 1122 to enable premium features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08920.ipa",
-          "size": 15503383,
-          "minOSVersion": "16.6"
         }
       ]
     }
