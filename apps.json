@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "VideoToLive",
+      "bundleIdentifier": "polymath.VideoToLive",
+      "developerName": "Polymath Company Limited",
+      "subtitle": "Convert videos and photos to Live Photos with all features unlocked",
+      "localizedDescription": "VideoToLive is a professional tool for converting your videos and photos into Live Photos. This enhanced build unlocks all premium features, giving you full access to every conversion and editing tool without any subscription.\n\nWith all features unlocked, you can convert videos to Live Photos, turn still photos into Live Photos, set a custom key time and key photo, trim your videos, and rotate or flip clips. The app is designed for creating stunning live wallpapers from your favorite videos, and this version removes all paywalls so you can use every capability freely.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12582.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12585.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12583.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12586.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12584.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.32",
+      "versionDate": "2026-12-15T08:54:02.135+00:00",
+      "versionDescription": "Version 1.32 includes all features unlocked and available without a subscription, along with general bug fixes and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12587.ipa",
+      "size": 74554738,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.32",
+          "date": "2026-12-15T08:54:02.135+00:00",
+          "localizedDescription": "Version 1.32 includes all features unlocked and available without a subscription, along with general bug fixes and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12587.ipa",
+          "size": 74554738,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photoshop Express Photo Editor",
       "bundleIdentifier": "com.adobe.PSMobile",
       "developerName": "Adobe Inc.",
@@ -30785,38 +30816,6 @@
           "localizedDescription": "Enhanced version 1.4.64 with unlimited energy, invincible hero, max attack, zero enemy damage, guaranteed final wave, and automatic AKF reward collection.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06461.ipa",
           "size": 425529524,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Dungeon Store",
-      "bundleIdentifier": "com.EnterBase.DungeonStore",
-      "developerName": "Shun Nishida",
-      "subtitle": "Crane-game RPG with damage multiplier, debug menu & no ads",
-      "localizedDescription": "Dungeon Store is a casual RPG that mixes crane-game mechanics with dungeon crawling and shop management. Use a magic claw to grab attack orbs, weapons, and items while battling monsters, then bring your loot back to restock your shop. This enhanced build adds a damage multiplier that boosts your attacks, a debug menu that unlocks a full set of developer tools, and removes all in-game advertisements for uninterrupted play.\n\nThe damage multiplier makes every crane grab hit harder, letting you clear tougher monsters and push deeper into the dungeon. The debug menu opens up developer tools so you can inspect and adjust the game as you like. With ads removed, your runs stay smooth and focused on strategy, stocking, and profit.\n\nDecide each turn whether to attack or grab goods, and watch your ambitious moves shape both your adventure and your shop's earnings.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06504.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06506.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06505.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06508.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06507.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06509.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.3",
-      "versionDate": "2026-12-14T09:04:35.126+00:00",
-      "versionDescription": "Version 1.0.3 includes a damage multiplier, an unlocked debug menu, and ad removal for a smoother experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06510.ipa",
-      "size": 176943340,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.3",
-          "date": "2026-12-14T09:04:35.126+00:00",
-          "localizedDescription": "Version 1.0.3 includes a damage multiplier, an unlocked debug menu, and ad removal for a smoother experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06510.ipa",
-          "size": 176943340,
           "minOSVersion": "15.0"
         }
       ]
