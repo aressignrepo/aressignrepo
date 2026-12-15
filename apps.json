@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "TouchRetouch",
+      "bundleIdentifier": "com.advasoft.touchretouch",
+      "developerName": "ADVA Soft GmbH",
+      "subtitle": "Remove unwanted objects from photos with all features unlocked",
+      "localizedDescription": "TouchRetouch is a powerful photo editing app designed to remove unwanted objects, people, and blemishes from your photos with natural-looking results. This enhanced build unlocks all premium features, giving you full access to the complete retouching toolkit without any restrictions.\n\nWith all features unlocked, you can remove objects and people, retouch faces naturally, change backgrounds, and use advanced tools like AI edge-aware object removal, Meshes, and the Erase AI feature. The app also includes Editing by text, adding or removing people from photos, and the Relight tool to adjust lighting styles and intensity for a true-to-life look. Enjoy an ad-free experience and every pro capability from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11976.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11979.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11978.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11977.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11980.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11981.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.10.1",
+      "versionDate": "2026-12-15T06:24:48.542+00:00",
+      "versionDescription": "Version 5.10.1 includes all premium features unlocked, with the Relight tool and advanced object removal capabilities fully accessible.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11982.ipa",
+      "size": 235928818,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "5.10.1",
+          "date": "2026-12-15T06:24:48.542+00:00",
+          "localizedDescription": "Version 5.10.1 includes all premium features unlocked, with the Relight tool and advanced object removal capabilities fully accessible.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11982.ipa",
+          "size": 235928818,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Pixquare - Pixel Art Studio",
       "bundleIdentifier": "com.sseo.Pixquare",
       "developerName": "Son Nguyen",
@@ -30788,38 +30820,6 @@
           "localizedDescription": "This build includes unlocked free characters and skins, plus bonus rewards for advanced stages. Enjoy the full Maximus 2 experience with all premium content available from the start.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05956.ipa",
           "size": 214946714,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "LuLu's: Night Market Cooking",
-      "bundleIdentifier": "com.machettelabs.lulus",
-      "developerName": "Anthony Machette",
-      "subtitle": "Unlimited coins, max XP, all levels & store items unlocked",
-      "localizedDescription": "LuLu's: Night Market Cooking is a cozy cooking game where you run a night market stall, take orders, and prepare dishes by hand at five interactive stations. This enhanced build comes with a mod menu that gives you unlimited coins, maximum XP, and full access to all store items and levels from the start.\n\nWith unlimited coins, you can freely spend on kitchen upgrades, decorations, and outfits for LuLu without worrying about tips. Max XP lets you reach the highest level instantly, while all recipes, station upgrades, and progression stages are unlocked right away. You also get all cosmetic items and premium packs for free, so you can customize your stall and character without any cost.\n\nEnjoy the full cooking experience with no restrictions and everything unlocked from the beginning.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05910.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05909.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05913.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05911.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05914.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05912.jpg"
-      ],
-      "category": "Games",
-      "version": "2.2.1",
-      "versionDate": "2026-12-14T08:53:46.069+00:00",
-      "versionDescription": "This version includes a mod menu with unlimited coins, max XP, all store items and levels unlocked, and free premium packs.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05920.ipa",
-      "size": 171050344,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.2.1",
-          "date": "2026-12-14T08:53:46.069+00:00",
-          "localizedDescription": "This version includes a mod menu with unlimited coins, max XP, all store items and levels unlocked, and free premium packs.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05920.ipa",
-          "size": 171050344,
           "minOSVersion": "15.0"
         }
       ]
