@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Vlog Star Maker - Movie Maker",
+      "bundleIdentifier": "com.appflight.magicvideo",
+      "developerName": "APP FLIGHT LLP",
+      "subtitle": "Create videos from photos with music, all premium features unlocked",
+      "localizedDescription": "Vlog Star Maker is a powerful video creation app that lets you turn your photos into stunning videos with music. This enhanced build unlocks all premium features, giving you full access to every effect, template, and editing tool without any restrictions.\n\nWith all features unlocked, you can freely add music to your photo collections, create complete videos with transitions, filters, and HD visual effects. Choose from a wide range of professionally designed templates and motion graphics to make your videos stand out. The app includes a vast library of VFX effects such as explosions, fire, sparks, dust, smoke, and even action-packed elements like tanks, helicopters, and zombies. Simply select an effect, follow the instructions, and shoot your video with impressive HD action effects.\n\nThis version removes all paywalls, so you can enjoy the full creative suite immediately. Whether you're making a vlog, a slideshow, or a cinematic clip, Vlog Star Maker provides everything you need to produce high-quality videos with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15049.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15051.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15053.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15050.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15052.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15054.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.9.43",
+      "versionDate": "2026-12-15T18:50:29.53+00:00",
+      "versionDescription": "This update includes all premium features unlocked, allowing you to add music to your photos and create complete videos without any restrictions. Performance improvements ensure a faster and smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15055.ipa",
+      "size": 261342722,
+      "minOSVersion": "11.0",
+      "versions": [
+        {
+          "version": "1.9.43",
+          "date": "2026-12-15T18:50:29.53+00:00",
+          "localizedDescription": "This update includes all premium features unlocked, allowing you to add music to your photos and create complete videos without any restrictions. Performance improvements ensure a faster and smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15055.ipa",
+          "size": 261342722,
+          "minOSVersion": "11.0"
+        }
+      ]
+    },
+    {
       "name": "AI Art Generator - Video-Art-X",
       "bundleIdentifier": "com.evrim.artmaker",
       "developerName": "LIMBIC APPS YAZILIM LIMITED SIRKETI",
@@ -30658,32 +30690,6 @@
           "localizedDescription": "Initial version 1.0 release. On first launch, download the required game files, then close and reopen the app to begin playing. Requires iOS 26 or later and iPhone 16 or newer.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09180.ipa",
           "size": 66323068,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "A Little Horror Story",
-      "bundleIdentifier": "org.nxnative.0100e8b02808c000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch horror game ported to iPhone 16 and newer",
-      "localizedDescription": "A Little Horror Story is a suspenseful horror adventure originally released for Nintendo Switch, now ported to run on iPhone 16 and newer devices. Step into a chilling world filled with eerie environments, tense exploration, and unsettling encounters that keep you on edge from start to finish.\n\nThis build is a direct port of the Nintendo Switch version, requiring iOS 26.0 or later and an iPhone 16 or newer model for optimal performance. Experience the complete game with its atmospheric visuals, immersive sound design, and gripping horror gameplay, all optimized for touch controls on modern iPhones.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09177.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T00:09:53.178+00:00",
-      "versionDescription": "Initial release of A Little Horror Story version 1.0.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09178.ipa",
-      "size": 167186806,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T00:09:53.178+00:00",
-          "localizedDescription": "Initial release of A Little Horror Story version 1.0.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09178.ipa",
-          "size": 167186806,
           "minOSVersion": "26.0"
         }
       ]
