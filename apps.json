@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Panorama Video - Music Saver",
+      "bundleIdentifier": "com.rommanventures.panorama.video",
+      "developerName": "Romman Ventures FZCO",
+      "subtitle": "Ad-free video & music saver with unlocked premium features",
+      "localizedDescription": "Panorama Video is a powerful media library app that lets you save, edit, and play songs and videos offline. This enhanced build unlocks all premium features, giving you an ad-free experience and full access to every tool without a subscription.\n\nWith this tweaked version, you can download videos from social media platforms, save music and clips from your device or cloud storage, and organize everything into folders and playlists. Enjoy background playback even with the screen locked, trim and merge clips effortlessly, and use the built-in file manager to rename, move, or delete files. The unique Games Translator feature lets you point your camera at a TV screen to get real-time Arabic translations for games.\n\nThe premium unlock removes all advertisements and opens every feature, including the dark mode and intuitive Arabic interface. Whether you're building an offline music library or editing short videos, Panorama Video delivers a complete, unrestricted media experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11851.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11852.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11855.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11854.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11853.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.6",
+      "versionDate": "2026-12-15T05:52:58.464+00:00",
+      "versionDescription": "This version includes the full premium unlock, removing ads and enabling all features such as social media downloads, background playback, and the Games Translator. Performance improvements and bug fixes are also included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11856.ipa",
+      "size": 162720244,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.6",
+          "date": "2026-12-15T05:52:58.464+00:00",
+          "localizedDescription": "This version includes the full premium unlock, removing ads and enabling all features such as social media downloads, background playback, and the Games Translator. Performance improvements and bug fixes are also included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11856.ipa",
+          "size": 162720244,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "iColorama S",
       "bundleIdentifier": "com.talonsodev.fx.iColorama-S",
       "developerName": "Enrique Garcia",
@@ -30774,38 +30805,6 @@
           "localizedDescription": "This version includes damage, defense, and reward multipliers for faster progression. Based on the latest game update with new events and craftable skins.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05794.ipa",
           "size": 161316071,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "I'M Dead",
-      "bundleIdentifier": "com.naddic.iamdead",
-      "developerName": "NADDIC GAMES Co Ltd.",
-      "subtitle": "Enhanced idle RPG with damage, defense, and currency multipliers",
-      "localizedDescription": "I'M Dead is a unique idle RPG where you manage a village in the afterlife, recruit heroes, and send them on hunting adventures. This enhanced build includes a powerful mod menu that gives you complete control over your progression with damage, defense, currency, experience, and movement speed multipliers, plus an option to disable enemy aiming.\n\nThe mod menu lets you adjust each multiplier to your preferred level, making it easy to speed up resource gathering, strengthen your heroes, and breeze through challenging content. Whether you want to build your village faster or dominate in combat, these tweaks provide the flexibility to play your way.\n\nEnjoy the core game with added convenience and customization, all without altering the original charm of the afterlife management experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05724.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05725.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05723.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05728.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05727.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05726.jpg"
-      ],
-      "category": "Games",
-      "version": "0.1.245",
-      "versionDate": "2026-12-14T08:50:41.032+00:00",
-      "versionDescription": "Initial release of the enhanced build with a mod menu featuring damage, defense, currency, experience, and movement speed multipliers, plus an option to disable enemy aiming.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05729.ipa",
-      "size": 203272074,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.1.245",
-          "date": "2026-12-14T08:50:41.032+00:00",
-          "localizedDescription": "Initial release of the enhanced build with a mod menu featuring damage, defense, currency, experience, and movement speed multipliers, plus an option to disable enemy aiming.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05729.ipa",
-          "size": 203272074,
           "minOSVersion": "15.0"
         }
       ]
