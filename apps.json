@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "GlowUp - Photo Editor",
+      "bundleIdentifier": "com.snowcorp.glowup",
+      "developerName": "SNOW Corporation",
+      "subtitle": "AI photo editor with all Pro features unlocked",
+      "localizedDescription": "GlowUp is an AI-powered photo editor designed to enhance your selfies and portraits with effortless, natural-looking results. This enhanced build unlocks all premium features, giving you full access to the complete suite of retouching and makeup tools without any subscription.\n\nWith all Pro features unlocked, you can airbrush skin, smooth wrinkles, whiten teeth, and highlight your best features using AI-powered retouch tools. Explore dozens of exclusive makeup looks, from natural to bold, and customize colors to perfectly fit your face. Instantly transform your hair color and style, remove unwanted objects or backgrounds seamlessly, and boost photo quality with AI resolution enhancement. The latest update also includes AI Glow Chat for instant touch-up recommendations, Tone Match to balance skin tone between face and body, and a new double chin removal tool for a sculpted jawline.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13530.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13531.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13532.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13535.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13534.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13533.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.3.0",
+      "versionDate": "2026-12-15T12:56:52.177+00:00",
+      "versionDescription": "Version 4.3.0 includes all premium features unlocked, plus AI Glow Chat, Tone Match, and a new double chin removal tool for a sculpted jawline.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13536.ipa",
+      "size": 188333751,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "4.3.0",
+          "date": "2026-12-15T12:56:52.177+00:00",
+          "localizedDescription": "Version 4.3.0 includes all premium features unlocked, plus AI Glow Chat, Tone Match, and a new double chin removal tool for a sculpted jawline.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13536.ipa",
+          "size": 188333751,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Photomator – Photo Editor",
       "bundleIdentifier": "com.pixelmatorteam.pixelmator.touch.x.photo",
       "developerName": "Apple",
@@ -30674,38 +30706,6 @@
           "localizedDescription": "This version includes unlimited coins, crystals, energy, tools, and boosters, plus ad-blocking and timer freeze for a smoother detective adventure.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07456.ipa",
           "size": 615278257,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Sand Loop: Color Sort Puzzle",
-      "bundleIdentifier": "com.pc.sand.loop",
-      "developerName": "Voodoo",
-      "subtitle": "Relaxing sand sort puzzle with unlimited spending",
-      "localizedDescription": "Sand Loop is a calming color-sorting puzzle where you guide buckets along a conveyor to collect every grain of a finished sand artwork. Pour each color into its matching bucket and watch realistic sand physics do the rest. This enhanced build includes a spending boost, letting you enjoy the game without worrying about resource limits.\n\nWork through beautifully designed pictures one color at a time, placing buckets strategically to clear the board. With the included tweak, you can spend freely to unlock and progress more smoothly, making it easy to unwind or take on a quick level on the go. The satisfying sand physics and gentle pacing make it a perfect stress-relief game.\n\nWhether you are a casual player or a puzzle enthusiast, Sand Loop offers a sweet spot between brain teaser and relaxation. Enjoy the enhanced experience with increased spending freedom and dive into hundreds of levels of colorful sand sorting.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07555.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07556.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07554.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07558.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07557.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07559.jpg"
-      ],
-      "category": "Games",
-      "version": "1.20.0",
-      "versionDate": "2026-12-14T09:25:48.554+00:00",
-      "versionDescription": "Version 1.20.0 includes the spending boost tweak for unlimited in-game currency, along with general performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07561.ipa",
-      "size": 210461798,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.20.0",
-          "date": "2026-12-14T09:25:48.554+00:00",
-          "localizedDescription": "Version 1.20.0 includes the spending boost tweak for unlimited in-game currency, along with general performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07561.ipa",
-          "size": 210461798,
           "minOSVersion": "15.0"
         }
       ]
