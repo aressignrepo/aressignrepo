@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Diamond Finder for Minecraft +",
+      "bundleIdentifier": "com.mcdiamondfinder.app",
+      "developerName": "Digital App Group GmbH",
+      "subtitle": "Premium unlocked Minecraft ore, biome & structure finder",
+      "localizedDescription": "Diamond Finder for Minecraft helps you easily locate rare resources like diamonds, emeralds, gold, iron, lapis, redstone, and coal in your world. This enhanced build includes premium features activated, giving you full access to all tools for finding valuable ores, biomes, and structures without restrictions.\n\nPerfect for both beginners and experienced players, the app speeds up resource gathering and exploration. Simply enter your world seed and coordinates to see exact locations of diamond ore veins and other important resources. It supports Bedrock and Java editions, all devices, and the latest Minecraft updates.\n\nThis version unlocks all premium capabilities, so you can plan your mining strategy efficiently and explore important biomes and structures with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10486.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10483.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10487.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10485.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10484.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10482.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "9.2.7",
+      "versionDate": "2026-12-15T04:11:47.018+00:00",
+      "versionDescription": "Premium features activated in this build. Bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10488.ipa",
+      "size": 55547775,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "9.2.7",
+          "date": "2026-12-15T04:11:47.018+00:00",
+          "localizedDescription": "Premium features activated in this build. Bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10488.ipa",
+          "size": 55547775,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "TapeKit - Lab of Top Widgets & GIF",
       "bundleIdentifier": "com.widget-kid",
       "developerName": "Pavel Serdziukou",
@@ -30786,38 +30818,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04231.ipa",
           "size": 62219250,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "5 Minute Home Workout",
-      "bundleIdentifier": "uk.co.olsonapps.HomeWorkouts",
-      "developerName": "Olson Applications Limited",
-      "subtitle": "Quick 5-minute home workouts with premium features unlocked",
-      "localizedDescription": "5 Minute Home Workout provides quick, effective home workout routines with timed rest and exercise periods so each session takes no more than five minutes. This enhanced build unlocks premium features, allowing you to access all content without additional purchases. Simply start a workout and enjoy the full experience immediately.\n\nThe app includes detailed instructions and clear 3D animations for every exercise, making it suitable for beginners and experienced users alike. With 12 sessions and 42 different exercises across six training groups—Abs, Fat Loss, Chest and Arms, and more—you can target specific areas or combine sessions for a longer program. Every exercise includes a target based on your previous progress to keep you motivated.\n\nThis version removes purchase restrictions, so all premium routines and features are available right away. No ads or interruptions, just focused, efficient workouts that fit into your busy schedule.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04260.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04263.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04261.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04262.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04265.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04264.jpg"
-      ],
-      "category": "Utilities",
-      "version": "5.6.0",
-      "versionDate": "2026-12-14T08:12:29.507+00:00",
-      "versionDescription": "Premium features unlocked for full access without purchase. Includes all workout sessions and exercises.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04266.ipa",
-      "size": 54270797,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "5.6.0",
-          "date": "2026-12-14T08:12:29.507+00:00",
-          "localizedDescription": "Premium features unlocked for full access without purchase. Includes all workout sessions and exercises.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04266.ipa",
-          "size": 54270797,
-          "minOSVersion": "10.0"
         }
       ]
     }
