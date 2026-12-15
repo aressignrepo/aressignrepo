@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Swipe Cleanup: Storage Manager",
+      "bundleIdentifier": "com.face.video.facev",
+      "developerName": "Swipe Cleanup",
+      "subtitle": "Clean storage and turn photos into cartoon art",
+      "localizedDescription": "Swipe Cleanup: Storage Manager helps you free up space by reviewing and removing photos and videos with a simple swipe. This enhanced build also includes an exclusive cartoon photo effect that transforms your pictures into cartoon-style artwork.\n\nPremium features are unlocked in this version, so you can access the full cleanup tools and the cartoon photo conversion without restrictions. The purchase-then-cancel unlock method has been applied, giving you the complete feature set from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14084.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.5.0",
+      "versionDate": "2026-12-15T15:59:25.29+00:00",
+      "versionDescription": "Version 2.5.0 includes the exclusive cartoon photo conversion feature and unlocks all premium features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14085.ipa",
+      "size": 144096002,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.5.0",
+          "date": "2026-12-15T15:59:25.29+00:00",
+          "localizedDescription": "Version 2.5.0 includes the exclusive cartoon photo conversion feature and unlocks all premium features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14085.ipa",
+          "size": 144096002,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AI Spot: Scan and Ask Anything",
       "bundleIdentifier": "com.pocketapps.aisnap",
       "developerName": "POKET APPS, OOO",
@@ -30369,38 +30395,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08416.ipa",
           "size": 88297123,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Muvy: Movie & TV Show Tracker",
-      "bundleIdentifier": "com.hasanaydins.muvy",
-      "developerName": "Hasan Aydin",
-      "subtitle": "Ad-free movie & TV tracker with all Pro features unlocked",
-      "localizedDescription": "Muvy is a TV show tracker and movie diary that lets you check off every episode, log every film, and always know what to watch next. This enhanced build unlocks all premium features, giving you full access to everything Muvy offers without restrictions.\n\nWith all features unlocked, you can import your watch history from TV Time, Trakt, Letterboxd, IMDb, and other popular trackers. Enjoy IMDb and TMDB scores on every title, explore keywords and curated collections, access the parents guide, pin up to 9 favorites per shelf, combine any two filters as often as you like, and create 9-poster share cards. You can also hide titles already in your library while browsing, track rewatches, keep your watching streak alive, and see upcoming episodes and releases in your calendar. Continue Watching and Upcoming widgets are available on your Home Screen.\n\nMuvy does not stream video; your streaming apps handle playback. Use it on iPhone, iPad, Android, and the web with one account.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08409.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08410.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08408.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08412.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08411.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08413.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "1.4.1",
-      "versionDate": "2026-12-14T19:12:42.854+00:00",
-      "versionDescription": "Version 1.4.1 includes all premium features unlocked, ad-free usage, and the latest improvements to tracking, discovery, and widgets.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08414.ipa",
-      "size": 47428058,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.4.1",
-          "date": "2026-12-14T19:12:42.854+00:00",
-          "localizedDescription": "Version 1.4.1 includes all premium features unlocked, ad-free usage, and the latest improvements to tracking, discovery, and widgets.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08414.ipa",
-          "size": 47428058,
-          "minOSVersion": "10.0"
         }
       ]
     }
