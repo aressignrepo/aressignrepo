@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Slideshow Maker: Photo Videos",
+      "bundleIdentifier": "com.jarustudios.SlideShowMaker",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Create photo slideshows with music, 4K export & unlocked Pro features",
+      "localizedDescription": "Slideshow Maker turns your favorite photos into polished slideshow videos in just a few taps. Choose as many photos as you like, set how long each one stays on screen, add background music, and pick a layout to create videos ready for social media.\n\nThis enhanced build unlocks the app's premium features, so you can use the full set of slideshow tools without restrictions. Export your finished videos in multiple resolutions, including 4K, and share them with friends and family. Everything is processed offline on your device, keeping your photos private.\n\nWith an easy three-step workflow, you can select photos, adjust timing, and add a soundtrack to produce beautiful slideshows in minutes. The unlocked Pro features give you access to the complete experience from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13207.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13208.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13211.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13210.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13209.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.219",
+      "versionDate": "2026-12-15T11:31:32.786+00:00",
+      "versionDescription": "This version includes unlocked premium features and general improvements to the user interface and asset quality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13212.ipa",
+      "size": 53652281,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.219",
+          "date": "2026-12-15T11:31:32.786+00:00",
+          "localizedDescription": "This version includes unlocked premium features and general improvements to the user interface and asset quality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13212.ipa",
+          "size": 53652281,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Video Looper - Replay Videos",
       "bundleIdentifier": "com.jarustudios.VideoLooper",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30721,37 +30752,6 @@
           "localizedDescription": "Version 0.4.3 includes a debug menu and a +10 cheat, along with general gameplay improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07213.ipa",
           "size": 191030013,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Snipers Duel",
-      "bundleIdentifier": "com.AndreiGushchin.NoCoverClashSnipersDuel",
-      "developerName": "Voodoo",
-      "subtitle": "Unlimited coins, resources & no auto ads in tactical duels",
-      "localizedDescription": "Snipers Duel is a tactical turn-based shooter where you outsmart your opponent by choosing the right weapon and blasting through cover. This enhanced build removes automatic ads for manual control and gives you unlimited coins and resources, so you can freely upgrade your arsenal and expand your loadout without grinding.\n\nJump into 1v1 PvP duels, switch between rifles, shotguns, and rocket launchers mid-match, and destroy destructible cover to expose your enemy. With unlimited coins, spend freely on stat upgrades and new weapons, and use unlimited resources to accelerate your progression. Automatic ads are disabled, letting you control when and how you view them.\n\nClimb the arena ranks, complete daily tasks, and dominate the battlefield with a fully upgraded arsenal from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07133.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07128.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07132.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07131.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07134.jpg"
-      ],
-      "category": "Games",
-      "version": "1.11.1",
-      "versionDate": "2026-12-14T09:17:01.638+00:00",
-      "versionDescription": "Enhanced version 1.11.1 with automatic ads disabled, unlimited coins, and unlimited resources for faster progression.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07136.ipa",
-      "size": 314890775,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.11.1",
-          "date": "2026-12-14T09:17:01.638+00:00",
-          "localizedDescription": "Enhanced version 1.11.1 with automatic ads disabled, unlimited coins, and unlimited resources for faster progression.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07136.ipa",
-          "size": 314890775,
           "minOSVersion": "15.0"
         }
       ]
