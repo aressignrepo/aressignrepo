@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Presets - Photo Editor Filters",
+      "bundleIdentifier": "com.sontsao.lrfilters",
+      "developerName": "Cogvance Inc",
+      "subtitle": "Unlocked premium Lightroom presets and filters for stunning photos",
+      "localizedDescription": "Presets - Photo Editor Filters brings you a curated collection of over 250 trending aesthetic presets and filters designed for Lightroom. This enhanced build unlocks all premium features, giving you full access to every preset and filter without any restrictions. Transform your photos, selfies, and portraits with one tap and create a cohesive, stylish feed.\n\nWith all features unlocked, you can explore the entire library of aesthetic presets, customize each filter to match your personal style, and export your edits seamlessly. Whether you're aiming for a vintage look, a clean minimal vibe, or vibrant social media content, this app provides the tools to elevate every shot. Regular updates ensure you always have access to the latest trending filters.\n\nEnjoy an ad-free experience and unlimited access to all premium presets. Simply import your photo, choose a preset, fine-tune the intensity, and share your creations on your favorite social networks. Perfect for influencers, photographers, and anyone who loves beautiful, aesthetic imagery.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14941.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14938.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14940.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14939.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14942.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14943.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.4.0",
+      "versionDate": "2026-12-15T18:21:19.233+00:00",
+      "versionDescription": "This version includes all premium features unlocked, providing full access to the complete library of 250+ presets and filters. Performance and stability improvements have been made for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14944.ipa",
+      "size": 364735634,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-15T18:21:19.233+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, providing full access to the complete library of 250+ presets and filters. Performance and stability improvements have been made for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14944.ipa",
+          "size": 364735634,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "WrapPin Tunnel",
       "bundleIdentifier": "com.suversal.wrappin.selfsigned",
       "developerName": "KamoHacks",
@@ -30631,32 +30663,6 @@
           "localizedDescription": "Initial release of Bat Boy for iPhone, ported from Nintendo Switch. Requires iOS 26 and iPhone 16 or newer.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09091.ipa",
           "size": 109427404,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Creepy Tale: Ingrid Penance",
-      "bundleIdentifier": "org.nxnative.010023201b184000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch horror adventure ported for iPhone 16 and newer",
-      "localizedDescription": "Creepy Tale: Ingrid Penance is a dark, hand-drawn horror adventure game. This build is a Nintendo Switch port that runs on iPhone 16 and newer devices and requires iOS 26 or later.\n\nExplore a grim fairy-tale world, solve environmental puzzles, and survive unsettling encounters in a story-driven experience. The port preserves the original Switch gameplay and atmosphere for supported iPhones.\n\nCompatibility is limited to iPhone 16 and newer models running iOS 26 or higher. No additional tweaks or modifications are included in this build.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09088.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T23:26:08.639+00:00",
-      "versionDescription": "Initial 1.0.0 port of Creepy Tale: Ingrid Penance for iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09089.ipa",
-      "size": 434580082,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-14T23:26:08.639+00:00",
-          "localizedDescription": "Initial 1.0.0 port of Creepy Tale: Ingrid Penance for iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09089.ipa",
-          "size": 434580082,
           "minOSVersion": "26.0"
         }
       ]
