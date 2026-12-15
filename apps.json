@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "INTVL",
+      "bundleIdentifier": "com.intvl.app",
+      "developerName": "INTVL PTY LTD",
+      "subtitle": "Premium unlocked fitness game for walking, running & cycling",
+      "localizedDescription": "INTVL turns every walk, run, or bike ride into an interactive game played on the real world map. Complete loops to capture real territories, defend your ground, and compete with players around you. This enhanced build unlocks all premium features so you can enjoy the full experience without restrictions.\n\nWith premium activated, you get access to advanced territory tools, leaderboard features, and customization options that are normally locked behind a subscription. Track your routes, claim new areas, and rise through the ranks as you move. The app works seamlessly with iOS 18 and above, delivering a smooth and immersive fitness gaming experience.\n\nWhether you're chasing the global leaderboard or dominating your local suburb, INTVL makes every workout a strategic adventure. Explore new routes, defend your turf, and turn your daily exercise into a game you'll want to keep playing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11257.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11258.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11260.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11261.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11262.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11259.jpg"
+      ],
+      "category": "Utilities",
+      "version": "4.0.9",
+      "versionDate": "2026-12-15T04:52:25.669+00:00",
+      "versionDescription": "Premium features activated. Enjoy the full INTVL experience with all locked content unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11263.ipa",
+      "size": 80950610,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "4.0.9",
+          "date": "2026-12-15T04:52:25.669+00:00",
+          "localizedDescription": "Premium features activated. Enjoy the full INTVL experience with all locked content unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11263.ipa",
+          "size": 80950610,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Lyfta Gym Workout Tracker Log",
       "bundleIdentifier": "com.lyftaios",
       "developerName": "Lindberg Development AS",
@@ -30750,38 +30782,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04940.ipa",
           "size": 406327739,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "SC Memories Importer",
-      "bundleIdentifier": "co.mimv.Memories-Downloader",
-      "developerName": "i4islam",
-      "subtitle": "Import Snapchat Memories to Photos with dates and locations",
-      "localizedDescription": "SC Memories Importer solves a common problem for Snapchat users: while Snapchat lets you export your Memories as a JSON file, there is no built-in way on iPhone to import those exported photos and videos directly into your Photos library. This app bridges that gap by letting you select your official memories_history.json file from your Snapchat data export and automatically downloading every memory to your device.\n\nThe app preserves original dates and location metadata for each memory, so your photos and videos stay organized exactly as they were captured. All imported content is saved into a dedicated album called SC_Memories in your Photos library, making it easy to browse and manage your Snapchat archive separately from your other media. The process is safe and private, running entirely on your device.\n\nThis version adds support for Snapchat's new export format, allowing photos and videos to be imported straight from the ZIP file without needing to download them separately. It also supports multiple ZIP files, so when Snapchat splits a large library into several archives, you can select them all at once. The import is faster and lighter, streaming memories directly to your Photos library so you can import unlimited photos and videos.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05110.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05114.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05111.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05112.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05115.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05113.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.0",
-      "versionDate": "2026-12-14T08:29:46.568+00:00",
-      "versionDescription": "This version adds support for Snapchat's new export format, allowing photos and videos to be imported directly from ZIP files without separate downloads. It also introduces multi-ZIP support for large libraries and delivers faster, lighter imports by streaming memories straight to your Photos library.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05116.ipa",
-      "size": 6338557,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "4.0",
-          "date": "2026-12-14T08:29:46.568+00:00",
-          "localizedDescription": "This version adds support for Snapchat's new export format, allowing photos and videos to be imported directly from ZIP files without separate downloads. It also introduces multi-ZIP support for large libraries and delivers faster, lighter imports by streaming memories straight to your Photos library.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05116.ipa",
-          "size": 6338557,
-          "minOSVersion": "10.0"
         }
       ]
     }
