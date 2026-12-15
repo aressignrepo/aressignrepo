@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Athkari Premium",
+      "bundleIdentifier": "com.mbh.athkari",
+      "developerName": "MBH LTD",
+      "subtitle": "Ad-free Athkar, Quran & Dua with all premium features unlocked",
+      "localizedDescription": "Athkari helps you remember Allah throughout the day with morning and evening athkar, sleep duas, a digital tasbih counter, Quran reading, and a Qibla compass that works offline. This enhanced build unlocks all premium features so you can focus fully on your worship without interruptions.\n\nAll premium capabilities are activated in this version. Enjoy unrestricted access to the complete athkar library, voice counting, session mode, customizable tasbih designs, personal athkar and dua creation, and the Ruqyah section. The app is ad-free and ready to use immediately after installation.\n\nStay consistent with your daily remembrance using reminders, track your dhikr with the tap or voice counter, and keep your own duas organized. Everything is included with no subscriptions or hidden limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09728.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09726.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09720.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09730.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09733.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09732.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "4.0.3",
+      "versionDate": "2026-12-15T03:35:22.814+00:00",
+      "versionDescription": "Premium features activated. Enjoy full access to athkar, Quran reading, voice counting, and Ruqyah without ads.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09734.ipa",
+      "size": 39328689,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.0.3",
+          "date": "2026-12-15T03:35:22.814+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full access to athkar, Quran reading, voice counting, and Ruqyah without ads.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09734.ipa",
+          "size": 39328689,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Paraphrasing Tool Rewriter",
       "bundleIdentifier": "com.tr.paraphrasingtool.rewritertool.textrewriter",
       "developerName": "Talha Rehman",
@@ -30814,36 +30846,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03524.ipa",
           "size": 19203365,
           "minOSVersion": "27.0"
-        }
-      ]
-    },
-    {
-      "name": "Audio Converter: MP3, WAV, OGG",
-      "bundleIdentifier": "com.jarustudios.AudioConverter",
-      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
-      "subtitle": "Convert audio formats with premium features unlocked",
-      "localizedDescription": "Audio Converter turns your iPhone or iPad into a powerful audio conversion tool, supporting popular formats like MP3, MP4, OGG, WAV, AIFF, CAF, and more. This enhanced build unlocks premium features, so you can access all conversion capabilities without restrictions.\n\nWith the premium features unlocked, you can convert audio files between a wide range of formats, extract audio from video files, and enjoy fast, efficient conversions without compromising quality. The intuitive interface makes it easy for beginners and professionals alike to manage their audio files.\n\nWhether you need to compress large files, extract audio from video, or switch between formats, this unlocked version provides the full experience. Simply start a purchase and cancel to activate premium features, giving you complete access to all tools.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03470.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03461.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03459.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03485.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.0.166",
-      "versionDate": "2026-12-14T08:04:57.163+00:00",
-      "versionDescription": "Premium features unlocked for full access to all audio conversion tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03519.ipa",
-      "size": 13858155,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "1.0.166",
-          "date": "2026-12-14T08:04:57.163+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all audio conversion tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03519.ipa",
-          "size": 13858155,
-          "minOSVersion": "15.6"
         }
       ]
     }
