@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Passport & ID Photo: PerfectID",
+      "bundleIdentifier": "com.perfectid.passport.photo",
+      "developerName": "Craox Technologies LLP.",
+      "subtitle": "Create, edit, resize & print ID photos with all features unlocked",
+      "localizedDescription": "PerfectID is a complete ID and document photo maker for iPhone. This enhanced build unlocks all premium features, so you can create professional-looking passport, visa, ID, and custom-size photos without restrictions. Choose a photo format, adjust your image, improve the background, and prepare your photos for printing or sharing directly from your device.\n\nWith all features unlocked, you get access to every available photo size and format, AI-powered background removal and photo adjustments, printable photo sheets, and the ability to edit, resize, and print your photos right from your iPhone. Whether you need a passport photo, visa photo, or document photo, PerfectID gives you the tools to produce clean, compliant results.\n\nNote that photo size requirements can vary by country, organization, and document type. Always check the requirements of the relevant authority before submitting a photo.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11906.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11908.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11910.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11905.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11907.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11909.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.4.0",
+      "versionDate": "2026-12-15T06:06:04.748+00:00",
+      "versionDescription": "Version 1.4.0 with all features unlocked, including full access to ID and document photo creation, AI photo tools, resizing, and printing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11911.ipa",
+      "size": 61642049,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-15T06:06:04.748+00:00",
+          "localizedDescription": "Version 1.4.0 with all features unlocked, including full access to ID and document photo creation, AI photo tools, resizing, and printing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11911.ipa",
+          "size": 61642049,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "EZ Video Editor",
       "bundleIdentifier": "com.platinumcityllc.addmusictovideo",
       "developerName": "PLATINUM CITY LLC",
@@ -30783,38 +30815,6 @@
           "localizedDescription": "Version 1.11.2 includes the one-hit kill enhancement, allowing every shot to eliminate enemies instantly for faster, more powerful gameplay.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05852.ipa",
           "size": 189613905,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Pizza Ready!",
-      "bundleIdentifier": "io.supercent.pizzaidle",
-      "developerName": "Supercent, Inc.",
-      "subtitle": "Build your pizza empire with free in-app purchases",
-      "localizedDescription": "Pizza Ready! is a fast-paced restaurant management game where you cook, serve, and grow a pizza business from a single shop into a bustling empire. This enhanced build includes a free store, letting you claim in-app purchases at no cost by tapping Buy and then Cancel on the purchase confirmation.\n\nTake customer orders, prepare fresh pizzas with tasty toppings, and serve them before the line gets too long. Upgrade your kitchen stations, unlock new recipes, and manage every detail of your restaurant to keep customers happy and profits rolling in. The free store makes it easy to accelerate your progress and build the ultimate pizza empire without spending real money.\n\nWhether you enjoy idle, simulator, or tycoon gameplay, Pizza Ready! offers a satisfying loop of cooking, serving, and expanding. With the included free purchase feature, you can unlock premium upgrades and boosts instantly, turning your small kitchen into a thriving business faster than ever.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05856.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05857.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05854.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05855.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05853.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05858.jpg"
-      ],
-      "category": "Games",
-      "version": "62.1.0",
-      "versionDate": "2026-12-14T08:52:20.862+00:00",
-      "versionDescription": "Version 62.1.0 includes the free store feature, allowing you to obtain in-app purchases at no cost by tapping Buy and then Cancel. Minor bug fixes and stability improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05859.ipa",
-      "size": 153489851,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "62.1.0",
-          "date": "2026-12-14T08:52:20.862+00:00",
-          "localizedDescription": "Version 62.1.0 includes the free store feature, allowing you to obtain in-app purchases at no cost by tapping Buy and then Cancel. Minor bug fixes and stability improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05859.ipa",
-          "size": 153489851,
           "minOSVersion": "15.0"
         }
       ]
