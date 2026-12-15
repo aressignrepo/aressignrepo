@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Teleprompter for Video",
+      "bundleIdentifier": "com.scripted.video",
+      "developerName": "Norton Five Ltd",
+      "subtitle": "Pro features unlocked for video teleprompting",
+      "localizedDescription": "Teleprompter for Video helps you record professional-looking videos by displaying your script next to the camera lens, so you can maintain eye contact while reading. This enhanced build unlocks all premium features, giving you full access to advanced editing tools for both audio and video.\n\nWith the Pro features unlocked, you can add your logo, resize videos for social media, replace backgrounds using a green screen, add text overlays, and automatically generate captions. The app also supports voice scrolling with external microphones, making it easier to read naturally while recording. Whether you're creating vlogs, business communications, self-tape auditions, or video resumes, this version provides the complete toolkit without restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13372.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13368.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13371.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13373.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13369.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13370.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "11.4.4",
+      "versionDate": "2026-12-15T12:14:36.778+00:00",
+      "versionDescription": "This version unlocks all premium features and includes improved voice scrolling support for external microphones.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13374.ipa",
+      "size": 117071604,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "11.4.4",
+          "date": "2026-12-15T12:14:36.778+00:00",
+          "localizedDescription": "This version unlocks all premium features and includes improved voice scrolling support for external microphones.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13374.ipa",
+          "size": 117071604,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Blur Photo Effect Background",
       "bundleIdentifier": "com.hhp.blurPic",
       "developerName": "Alan Cushway",
@@ -30697,38 +30729,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07394.ipa",
           "size": 178027461,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Drone Command: War from above",
-      "bundleIdentifier": "com.dronecommand.mobile.shooter",
-      "developerName": "Arizona",
-      "subtitle": "Unlimited gems, coins, energy & ammo in drone combat",
-      "localizedDescription": "Drone Command: War from above puts you in control of a combat drone defending allied troops against relentless waves of enemy armor. This enhanced build removes resource limits so you can focus on tactics: gems, coins, and energy are unlimited, and ammunition is locked at maximum, meaning no reload waits or resource shortages during battle.\n\nSpend gems freely on upgrades and unlockable items, build any loadout without worrying about coin costs, and keep playing continuously thanks to infinite energy. Ammo stays fixed so every strike is available exactly when you need it. The core game remains intact—switch between authentic military weapons, time precision strikes, and use power-up cards to turn the tide—but the grind is gone.\n\nWhether you are holding the line against tanks or calling in artillery to break a formation, this version lets you experiment with every tool in the arsenal without restriction.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07378.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07377.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07376.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07374.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07379.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07375.jpg"
-      ],
-      "category": "Games",
-      "version": "0.5.1",
-      "versionDate": "2026-12-14T09:22:03.903+00:00",
-      "versionDescription": "Version 0.5.1 includes unlimited gems, coins, energy, and locked ammunition for unrestricted tactical gameplay.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07380.ipa",
-      "size": 208131086,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.5.1",
-          "date": "2026-12-14T09:22:03.903+00:00",
-          "localizedDescription": "Version 0.5.1 includes unlimited gems, coins, energy, and locked ammunition for unrestricted tactical gameplay.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07380.ipa",
-          "size": 208131086,
-          "minOSVersion": "15.0"
         }
       ]
     }
