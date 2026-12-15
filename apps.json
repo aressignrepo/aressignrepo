@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photomator – Photo Editor",
+      "bundleIdentifier": "com.pixelmatorteam.pixelmator.touch.x.photo",
+      "developerName": "Apple",
+      "subtitle": "Pro photo editor with all premium features unlocked",
+      "localizedDescription": "Photomator is a powerful photo editing app designed for mobile devices, offering an extensive collection of color adjustments, AI-powered selections, support for over 750 RAW formats, and a magical Repair tool for removing unwanted objects. This enhanced build unlocks all premium features, giving you full access to every pro editing tool without any restrictions.\n\nEnjoy nondestructive color adjustments, precise AI-driven subject, sky, and background selections, gradient masks, and brush selections. Effortlessly remove unwanted objects, crop, straighten, rotate, and adjust perspective with the easy-to-use Crop tool. All advanced features are fully unlocked, so you can edit like a pro anytime, anywhere.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13523.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13525.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13524.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13527.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13526.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13528.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.4.15",
+      "versionDate": "2026-12-15T12:55:43.651+00:00",
+      "versionDescription": "This version includes all premium features unlocked and contains bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13529.ipa",
+      "size": 714058667,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.4.15",
+          "date": "2026-12-15T12:55:43.651+00:00",
+          "localizedDescription": "This version includes all premium features unlocked and contains bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13529.ipa",
+          "size": 714058667,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Reel Templates and Maker",
       "bundleIdentifier": "com.turroo.BestReelsTemplates",
       "developerName": "Grand Apps Avenue Company Limited",
@@ -30674,38 +30706,6 @@
           "localizedDescription": "Version 1.20.0 includes the spending boost tweak for unlimited in-game currency, along with general performance improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07561.ipa",
           "size": 210461798,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Tidy Room!",
-      "bundleIdentifier": "com.CircleGames.TidyRoom",
-      "developerName": "Circle Games",
-      "subtitle": "Tidy Room! with unlimited coins, lives & no ads",
-      "localizedDescription": "Tidy Room! is a relaxing hidden-object puzzle game where you clear cluttered rooms by finding the items each basket asks for. This enhanced build removes the grind and lets you focus on the satisfying part: sorting, tapping, and watching the mess disappear.\n\nThe mod includes free progression so you can keep playing without spending resources, a coin amount selector to set your balance, unlimited lives so you never run out of attempts, and a completely ad-free experience. You also collect rewards without watching any video ads, making every session smooth and uninterrupted.\n\nExplore illustrated rooms, dig through piles to uncover hidden objects, and plan your taps so the tray never overflows. With the tweaks applied, you can play at your own pace and enjoy the tidy-up flow without limits.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07519.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07524.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07523.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07522.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07521.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07520.jpg"
-      ],
-      "category": "Games",
-      "version": "247",
-      "versionDate": "2026-12-14T09:25:44.097+00:00",
-      "versionDescription": "This version includes free progression, a coin amount selector, unlimited lives, and an ad-free experience with no-video rewards.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07526.ipa",
-      "size": 326230632,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "247",
-          "date": "2026-12-14T09:25:44.097+00:00",
-          "localizedDescription": "This version includes free progression, a coin amount selector, unlimited lives, and an ad-free experience with no-video rewards.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07526.ipa",
-          "size": 326230632,
           "minOSVersion": "15.0"
         }
       ]
