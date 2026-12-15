@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Offline Image Converter",
+      "bundleIdentifier": "com.jarustudios.ImgConverter",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Convert images offline with all premium features unlocked",
+      "localizedDescription": "Offline Image Converter lets you quickly convert photos and image files between popular formats entirely on your device. This enhanced build unlocks all premium features, giving you full access to every conversion option without restrictions.\n\nConvert images to JPG, PNG, BMP, GIF, PDF, TIFF, and JP2 with no internet connection required. You can also paste an image URL from the web and the app will download and convert it to your desired format. All processing happens locally on your iPhone or iPad, so your files are never uploaded or shared with any third-party service.\n\nWith all premium features unlocked, you can enjoy the complete conversion toolkit with no paywalls or limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13258.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13261.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13259.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13260.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.2.212",
+      "versionDate": "2026-12-15T11:44:38.569+00:00",
+      "versionDescription": "Version 1.2.212 includes all premium features unlocked, along with interface improvements and enhanced asset quality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13262.ipa",
+      "size": 12283662,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.2.212",
+          "date": "2026-12-15T11:44:38.569+00:00",
+          "localizedDescription": "Version 1.2.212 includes all premium features unlocked, along with interface improvements and enhanced asset quality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13262.ipa",
+          "size": 12283662,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Colorize Photos - Scan Restore",
       "bundleIdentifier": "com.jarustudios.ColorizeImages",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30712,38 +30742,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07290.ipa",
           "size": 170991830,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Plato: Fun Multiplayer Games",
-      "bundleIdentifier": "com.platoapp.Plato",
-      "developerName": "Plato Team Inc",
-      "subtitle": "Play 50+ multiplayer games with chat, no ads",
-      "localizedDescription": "Plato is a social gaming platform that combines over 50 multiplayer games with real-time chat, so you can play and connect with friends and new people. This build is a clean, unmodified version of the app, intended for testing and replication purposes only. It does not include any tweaks, mods, or unlocked features beyond what the official app provides.\n\nEnjoy popular games like Ocho (Crazy Eights), Pool, Bowling, and many more, all without ads or pay-to-win mechanics. Chat with friends, personalize your profile and group chat themes, and jump into quick matches anytime. The app prioritizes privacy and does not collect unnecessary data.\n\nThis release matches the official 7.11.0 version and is suitable for those who need a stock IPA for testing or archival. No additional modifications have been applied.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07249.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07253.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07248.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07250.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07252.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07251.jpg"
-      ],
-      "category": "Games",
-      "version": "7.11.0",
-      "versionDate": "2026-12-14T09:18:36.702+00:00",
-      "versionDescription": "This is a clean, unmodified build of Plato version 7.11.0, provided for testing and replication purposes only. It includes no additional tweaks or modifications.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07255.ipa",
-      "size": 273591416,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "7.11.0",
-          "date": "2026-12-14T09:18:36.702+00:00",
-          "localizedDescription": "This is a clean, unmodified build of Plato version 7.11.0, provided for testing and replication purposes only. It includes no additional tweaks or modifications.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07255.ipa",
-          "size": 273591416,
-          "minOSVersion": "15.6"
         }
       ]
     }
