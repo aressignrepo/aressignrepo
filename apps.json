@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "OviCut Video Editor",
+      "bundleIdentifier": "com.qumeng.vmix.pro",
+      "developerName": "Vivalive(Hong Kong) Limited",
+      "subtitle": "Pro video editor with all premium features unlocked",
+      "localizedDescription": "OviCut Video Editor is an all-in-one video editing app that lets you create stunning 4K videos with ease. This enhanced version comes with all premium features unlocked, giving you full access to the complete editing toolkit without any restrictions.\n\nWith OviCut, you can edit frame by frame on unlimited tracks, drag and drop media directly from your multitasking window, and enjoy real-time previews of your edits. The app supports external keyboards and mice with shortcut keys for faster workflow, and it's optimized for both iPhone and iPad, including Apple M1 chip support. All premium features are unlocked in this build, so you can export in 4K, access advanced effects, and use every pro tool right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13962.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13964.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13963.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13966.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13961.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13965.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.8.0",
+      "versionDate": "2026-12-15T15:27:22.99+00:00",
+      "versionDescription": "Version 1.8.0 includes all premium features unlocked and general bug fixes for improved stability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13967.ipa",
+      "size": 44689205,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2026-12-15T15:27:22.99+00:00",
+          "localizedDescription": "Version 1.8.0 includes all premium features unlocked and general bug fixes for improved stability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13967.ipa",
+          "size": 44689205,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "ID Photo - Passport Photo App",
       "bundleIdentifier": "com.maximaapps.passportphoto",
       "developerName": "Maxima Apps",
@@ -30396,38 +30428,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08254.ipa",
           "size": 109242453,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Code Runner AI Compiler & IDE",
-      "bundleIdentifier": "com.markodevcic.code-runner",
-      "developerName": "Cloudbit d.o.o.",
-      "subtitle": "AI-powered code editor and compiler with premium unlocked",
-      "localizedDescription": "Code Runner is a versatile coding editor and compiler for iOS that supports over 30 programming languages. This enhanced build unlocks all premium features, giving you full access to the AI-powered coding assistant for writing, editing, and refactoring code directly on your device.\n\nWith the premium features activated, you can leverage the built-in AI to generate code, fix bugs, and improve your scripts. The app also includes full syntax highlighting, code completion, and editor actions like undo, redo, comment lines, and indent selection. You can connect to GitHub to checkout, edit, run, and commit files from your repositories, making it a complete mobile development environment.\n\nThis version includes all premium capabilities without any restrictions, allowing you to compile and execute code in languages such as C, C++, Python, JavaScript, Swift, Java, and many more. Whether you are learning a new language or working on a project, Code Runner provides a powerful and convenient coding experience on your iPhone or iPad.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08242.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08246.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08244.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08241.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08245.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08243.jpg"
-      ],
-      "category": "Developer Tools",
-      "version": "1.6.0",
-      "versionDate": "2026-12-14T17:10:43.731+00:00",
-      "versionDescription": "Version 1.6.0 includes all premium features activated, providing full access to the AI-powered coding assistant and all advanced editor capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08247.ipa",
-      "size": 36365710,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.6.0",
-          "date": "2026-12-14T17:10:43.731+00:00",
-          "localizedDescription": "Version 1.6.0 includes all premium features activated, providing full access to the AI-powered coding assistant and all advanced editor capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08247.ipa",
-          "size": 36365710,
-          "minOSVersion": "15.0"
         }
       ]
     }
