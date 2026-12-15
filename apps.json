@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "bundleIdentifier": "org.nxnative.0400486024DEC000",
+      "developerName": "Nintendo",
+      "subtitle": "Classic Zelda adventure, enhanced for iPhone 17 and iOS 26+",
+      "localizedDescription": "The Legend of Zelda: Ocarina of Time brings the landmark action-adventure classic to iPhone, letting you explore Hyrule, solve dungeons, and wield the Master Sword in a faithful portable experience. This enhanced build includes a dedicated compatibility tweak so the game runs properly on iPhone 17 and newer devices.\n\nThis release is specifically prepared for iOS 26 and above, with the injected Ocarina of Time tweak handling device compatibility and runtime behavior. No gameplay content has been removed; the focus is on making the classic adventure playable on the latest hardware.\n\nRequires an iPhone 17 or newer running iOS 26 or later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09274.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T02:01:31.235+00:00",
+      "versionDescription": "Initial release of The Legend of Zelda: Ocarina of Time for iPhone 17 and newer, requiring iOS 26 or later, with an injected compatibility tweak.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09275.ipa",
+      "size": 75336097,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T02:01:31.235+00:00",
+          "localizedDescription": "Initial release of The Legend of Zelda: Ocarina of Time for iPhone 17 and newer, requiring iOS 26 or later, with an injected compatibility tweak.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09275.ipa",
+          "size": 75336097,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Fury Unleashed",
       "bundleIdentifier": "org.nxnative.0100ece00c0c4000",
       "developerName": "Nintendo Switch Port",
@@ -30928,37 +30954,6 @@
           "localizedDescription": "Unlocked all premium features for full access to counting, memory, flash cards, and word puzzle activities.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02896.ipa",
           "size": 77959078,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "CVC Phonics: Learn to Read",
-      "bundleIdentifier": "com.foxieplay.baby.game.phonics",
-      "developerName": "Craox Technologies LLP.",
-      "subtitle": "Unlocked phonics game for toddlers and preschoolers",
-      "localizedDescription": "Make learning to read exciting with CVC Phonics: Learn to Read, a fun educational game designed for toddlers, preschoolers, and kindergarten kids. This enhanced build unlocks all premium features so children can enjoy the complete learning experience without restrictions.\n\nChildren learn the alphabet, phonics, CVC words, word families, and simple reading through colorful interactive activities, engaging animations, and rewarding gameplay. All content is fully accessible, including letter sounds, word building, matching games, and reading practice.\n\nWhether your child is just starting to recognize letters or beginning to read simple words, this unlocked version makes early literacy easy and enjoyable with no limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02939.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02941.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02943.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02940.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02942.jpg"
-      ],
-      "category": "Education",
-      "version": "1.4",
-      "versionDate": "2026-12-14T08:00:27.087+00:00",
-      "versionDescription": "Unlocked all premium features for a complete learning experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02944.ipa",
-      "size": 70441205,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.4",
-          "date": "2026-12-14T08:00:27.087+00:00",
-          "localizedDescription": "Unlocked all premium features for a complete learning experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02944.ipa",
-          "size": 70441205,
           "minOSVersion": "15.0"
         }
       ]
