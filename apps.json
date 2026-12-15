@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Elevate - Brain Training Games",
+      "bundleIdentifier": "com.elevateapp.elevate",
+      "developerName": "The Mind Company",
+      "subtitle": "Unlocked premium brain training with all features",
+      "localizedDescription": "Elevate is a brain training program designed to improve your mind’s focus, memory, speaking abilities, processing speed, math skills, and more. This enhanced build unlocks all premium features, giving you full access to the complete library of brain training games and personalized training programs without any restrictions.\n\nWith all features unlocked, you can enjoy every cognitive training game, track your progress across all skill areas, and receive personalized daily workouts tailored to your performance. The app adjusts over time to maximize results, helping you boost productivity, earning power, and self-confidence.\n\nTrain with over 40 brain training games covering focus, memory, processing, math, and more. All premium content is available immediately, so you can start improving your mental sharpness right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-01870.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01871.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01869.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01867.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01872.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-01868.jpg"
+      ],
+      "category": "Education",
+      "version": "5.270.0",
+      "versionDate": "2026-12-15T02:19:57.821+00:00",
+      "versionDescription": "Premium features activated. All brain training and memory games are unlocked in this version.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09300.ipa",
+      "size": 481045586,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "5.270.0",
+          "date": "2026-12-15T02:19:57.821+00:00",
+          "localizedDescription": "Premium features activated. All brain training and memory games are unlocked in this version.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09300.ipa",
+          "size": 481045586,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Fitia: Calorie Counter & Diet",
       "bundleIdentifier": "com.ulisesolave.Fitia",
       "developerName": "Nutrition Technologies",
@@ -30905,35 +30937,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03024.ipa",
           "size": 29718169,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "StitchPics-Stitch Screenshots",
-      "bundleIdentifier": "com.xcvzaq.imagejoin",
-      "developerName": "Lei Ma",
-      "subtitle": "Unlocked premium stitching tools for long screenshots",
-      "localizedDescription": "StitchPics makes it easy to create long screenshots, photo collages, and super long pictures from multiple images. This enhanced build unlocks all premium features, so you can access the full stitching and editing toolkit without any subscription or purchase prompts.\n\nThe unlocked version includes intelligent scrolling screenshot stitching for chat records, movie lines, and screenshots with device frames, with no limit on the number of pictures. It preserves original image clarity, supports horizontal and template puzzle layouts, and offers super long picture editing with annotations, mosaics, and edge tearing effects.\n\nSimply tap the purchase option and cancel to activate the unlocked features. Enjoy the complete StitchPics experience with all premium capabilities available immediately.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03033.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03034.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03032.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.1.123",
-      "versionDate": "2026-12-14T08:00:43.044+00:00",
-      "versionDescription": "Unlocked all premium features. Added collage template, fixed bugs, and improved compatibility with iPhone Duo.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03035.ipa",
-      "size": 12609703,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "2.1.123",
-          "date": "2026-12-14T08:00:43.044+00:00",
-          "localizedDescription": "Unlocked all premium features. Added collage template, fixed bugs, and improved compatibility with iPhone Duo.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03035.ipa",
-          "size": 12609703,
-          "minOSVersion": "15.6"
         }
       ]
     }
