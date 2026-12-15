@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Presets & Filters - Koloro",
+      "bundleIdentifier": "org.skydomain.foodcamera",
+      "developerName": "Yaling Zha",
+      "subtitle": "Pro filters, overlays & editing tools unlocked",
+      "localizedDescription": "Koloro is a photo and video editing app featuring over 800 professional filters and presets, advanced DNG support, and a wide range of overlay effects. This enhanced build unlocks the premium features through a purchase-then-cancel method, giving you full access to the app's paid content without restrictions.\n\nWith the premium features unlocked, you can explore preset packages covering retro, movie, vintage, ins style, old school camera, Japanese, fresh, foodie, holiday, light leak, blur, black and white, gourmet, Autumn, Wedding, Portrait, Cyberpunk, and more. The app also includes blockbusting overlay effects such as smoke, dust, kirakira, grain, rainbow, plastic, light leak, film, sun blinds, candy, bubble, vintage camera, glitter, shadow, and snowflake. Additionally, you get access to 20+ adjustment tools to enhance your photos and videos, along with custom preset creation and DNG editing capabilities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12286.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12288.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12290.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12287.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12291.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12289.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.5.0",
+      "versionDate": "2026-12-15T07:45:22.756+00:00",
+      "versionDescription": "Version 4.5.0 includes premium features unlocked and general bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12292.ipa",
+      "size": 94138122,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.5.0",
+          "date": "2026-12-15T07:45:22.756+00:00",
+          "localizedDescription": "Version 4.5.0 includes premium features unlocked and general bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12292.ipa",
+          "size": 94138122,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Blend - Collage Maker",
       "bundleIdentifier": "cre.BlendCollageMaker.Blend",
       "developerName": "Pankaj Yadav",
@@ -30780,38 +30812,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06193.ipa",
           "size": 216693694,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Category Sort",
-      "bundleIdentifier": "com.onederfullgames.categorysort",
-      "developerName": "Lion Studios Plus",
-      "subtitle": "Ad-free emoji sorting puzzle with unlimited coins and free boosters",
-      "localizedDescription": "Category Sort is a relaxing emoji puzzle game where you match memojis by category to clear each level. This enhanced build removes all ads and unlocks premium perks so you can focus on solving puzzles without interruptions.\n\nEnjoy unlimited coins to spend freely, freeze your coin balance so it never drops, and get plenty of boosters at no cost. Moves are also frozen, so your move count stays the same and you can take your time with every arrangement. The core gameplay remains simple to learn yet increasingly challenging, with colorful visuals and smooth interactions.\n\nWhether you are a casual player or a puzzle enthusiast, this version delivers a seamless, ad-free experience with all the resources you need to progress.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06103.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06104.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06106.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06107.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06108.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06105.jpg"
-      ],
-      "category": "Games",
-      "version": "1.8",
-      "versionDate": "2026-12-14T08:59:03.444+00:00",
-      "versionDescription": "Enhanced version 1.8 includes ad removal, unlimited coins, frozen coin balance, free boosters, and frozen moves for a smoother puzzle experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06116.ipa",
-      "size": 408292622,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.8",
-          "date": "2026-12-14T08:59:03.444+00:00",
-          "localizedDescription": "Enhanced version 1.8 includes ad removal, unlimited coins, frozen coin balance, free boosters, and frozen moves for a smoother puzzle experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06116.ipa",
-          "size": 408292622,
-          "minOSVersion": "15.0"
         }
       ]
     }
