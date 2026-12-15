@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "DRAGON BALL: Sparking! ZERO",
+      "bundleIdentifier": "org.nxnative.010035F022078000",
+      "developerName": "Bandai Namco Entertainment",
+      "subtitle": "Nintendo Switch game port for iPhone 16 and newer",
+      "localizedDescription": "DRAGON BALL: Sparking! ZERO brings the explosive arena fighting action of the Dragon Ball universe to your iPhone. This build is a Nintendo Switch game port designed for iPhone 16 and newer devices running iOS 26 or later.\n\nOn first launch, the game will prompt you to download the required game files. Tap Download and wait for the process to complete. Once finished, close the game completely and reopen it to start playing. The included tweak handles the initial file setup so the game can run properly on supported devices.\n\nNote: This port requires an iPhone 16 or newer model and iOS 26 or higher. Make sure you have enough free storage space for the game data before starting the download.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09691.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T02:52:36.536+00:00",
+      "versionDescription": "Initial release of the Nintendo Switch port for DRAGON BALL: Sparking! ZERO. Includes the first-launch file download flow and setup tweak for iPhone 16 and newer on iOS 26+.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09692.ipa",
+      "size": 773248422,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T02:52:36.536+00:00",
+          "localizedDescription": "Initial release of the Nintendo Switch port for DRAGON BALL: Sparking! ZERO. Includes the first-launch file download flow and setup tweak for iPhone 16 and newer on iOS 26+.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09692.ipa",
+          "size": 773248422,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "AirStrike Command: Tactical Assault Operation",
       "bundleIdentifier": "org.nxnative.0100fc301fb3e000",
       "developerName": "NxNative",
@@ -30882,38 +30908,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03317.ipa",
           "size": 254210993,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Car Auto Play: Connect & Sync",
-      "bundleIdentifier": "com.app.connect.car.play",
-      "developerName": "5SKay Software",
-      "subtitle": "Unlocked premium car dashboard & sync features",
-      "localizedDescription": "Car Auto Play: Connect & Sync transforms your iPhone into a smart wireless dashboard for your car, bringing maps, music, and navigation into one elegant, distraction-free interface. This enhanced build unlocks premium features so you can enjoy the full experience without restrictions.\n\nWith all premium capabilities opened, you get seamless car synchronization and advanced tools that redefine convenience on the road. Access the smart wireless dashboard, personalize your CarPlay and custom car widgets, and use large, tap-friendly icons designed for safe driving.\n\nTrusted by drivers worldwide, this version delivers a smarter, safer, and more connected driving experience, whether your car has a built-in display or not.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03393.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03394.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03396.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03404.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03397.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03395.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.3.5",
-      "versionDate": "2026-12-14T08:04:10.548+00:00",
-      "versionDescription": "Premium features unlocked in this build. Includes custom car widgets for CarPlay and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03406.ipa",
-      "size": 126659130,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.3.5",
-          "date": "2026-12-14T08:04:10.548+00:00",
-          "localizedDescription": "Premium features unlocked in this build. Includes custom car widgets for CarPlay and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03406.ipa",
-          "size": 126659130,
-          "minOSVersion": "15.0"
         }
       ]
     }
