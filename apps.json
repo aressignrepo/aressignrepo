@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Passport ID Photo Maker Studio",
+      "bundleIdentifier": "com.goldeneagle.passportsize",
+      "developerName": "Mobisoft Labs",
+      "subtitle": "Create compliant passport & ID photos with unlocked Pro features",
+      "localizedDescription": "Passport ID Photo Maker Studio helps you create professional passport, visa, and ID photos directly from your iPhone or iPad. Simply take a photo or choose one from your library, and the app automatically crops and resizes it to meet official requirements for over 150 countries. This enhanced build unlocks all premium features, giving you full access to advanced editing tools, background removal, and country-specific photo templates without any restrictions.\n\nWith the Pro features unlocked, you can remove and replace backgrounds with a variety of colors, fine-tune brightness, contrast, and sharpness, and ensure your photo meets the exact size and composition standards for passports, visas, driver's licenses, and more. The app supports a wide range of document types and countries, making it a complete solution for all your ID photo needs. Enjoy a streamlined workflow with automatic compliance checks and high-quality output ready for printing or digital submission.\n\nThis version includes all the latest improvements, such as enhanced background removal accuracy, additional background color options, and a smoother editing interface. Performance optimizations ensure faster photo processing, and bug fixes provide a stable and reliable experience. Whether you need a photo for official documents or a professional profile, Passport ID Photo Maker Studio delivers studio-quality results with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14185.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14182.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14181.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14180.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14183.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14184.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.9",
+      "versionDate": "2026-12-15T16:22:39.544+00:00",
+      "versionDescription": "This update improves background removal accuracy, adds more background color options, and enhances the user interface for a smoother editing experience. Performance improvements and bug fixes ensure faster processing and overall stability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14186.ipa",
+      "size": 42135989,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "5.9",
+          "date": "2026-12-15T16:22:39.544+00:00",
+          "localizedDescription": "This update improves background removal accuracy, adds more background color options, and enhances the user interface for a smoother editing experience. Performance improvements and bug fixes ensure faster processing and overall stability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14186.ipa",
+          "size": 42135989,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Fluffy Processing",
       "bundleIdentifier": "com.application.fluffyapp",
       "developerName": "GIGABUBBLE INC.",
@@ -30378,38 +30410,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08517.ipa",
           "size": 21133406,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "IPTV Smarters Player Lite",
-      "bundleIdentifier": "com.smartwidgetlabs.iptvplayer",
-      "developerName": "Smart Widget Labs Company Limited",
-      "subtitle": "Unlocked IPTV player for Live TV, movies, and series",
-      "localizedDescription": "IPTV Smarters Player Lite is a smart media player that lets you stream Live TV, sports, movies, series, and IPTV playlists all in one place. This enhanced build unlocks the premium features so you can access the full player experience without restrictions.\n\nPremium features are unlocked through a purchase-and-cancel method, giving you access to the complete IPTV Smarters Player Lite functionality. The app supports Xtreme IPTV and M3U8 files, plays multiple video formats, and includes a personalized library to organize your favorite channels, playlists, and videos. The intuitive interface makes it easy to navigate and enjoy high-quality entertainment on your device.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08506.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08507.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08505.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08504.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08508.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08509.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "5.9",
-      "versionDate": "2026-12-14T19:32:35.211+00:00",
-      "versionDescription": "Version 5.9 includes premium feature unlocking and general stability improvements for smoother IPTV streaming.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08510.ipa",
-      "size": 94490305,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.9",
-          "date": "2026-12-14T19:32:35.211+00:00",
-          "localizedDescription": "Version 5.9 includes premium feature unlocking and general stability improvements for smoother IPTV streaming.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08510.ipa",
-          "size": 94490305,
-          "minOSVersion": "15.0"
         }
       ]
     }
