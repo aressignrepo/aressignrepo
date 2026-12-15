@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "PostArt - Video Poster Maker",
+      "bundleIdentifier": "com.sk.postart",
+      "developerName": "PostArt",
+      "subtitle": "Create video posters and edit photos with all premium features unlocked.",
+      "localizedDescription": "PostArt is a creative design tool for making video posters and editing photos. This enhanced build unlocks all premium features, giving you full access to every design tool and template without any in-app purchases.\n\nAll paid features are unlocked, so you can freely use advanced editing options, filters, effects, and poster templates. The purchase-then-cancel method has been applied to remove all restrictions, allowing you to explore the full potential of the app.\n\nWhether you're creating promotional posters, social media content, or personal photo edits, PostArt provides a streamlined experience with all premium capabilities available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14252.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.8",
+      "versionDate": "2026-12-15T16:39:35.22+00:00",
+      "versionDescription": "Version 1.8 includes all premium features unlocked, allowing full access to design tools and templates without any purchase.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14253.ipa",
+      "size": 26110187,
+      "minOSVersion": "12.0",
+      "versions": [
+        {
+          "version": "1.8",
+          "date": "2026-12-15T16:39:35.22+00:00",
+          "localizedDescription": "Version 1.8 includes all premium features unlocked, allowing full access to design tools and templates without any purchase.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14253.ipa",
+          "size": 26110187,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
       "name": "Muse Pro",
       "bundleIdentifier": "com.styleof.magicreate",
       "developerName": "StyleOf",
@@ -30388,38 +30414,6 @@
           "localizedDescription": "Version 1.0.2 refreshes the design, updates the app name, and adds new features including encrypted channel following and expanded professional settings.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08573.ipa",
           "size": 24292411,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Instagram RyukGram",
-      "bundleIdentifier": "com.burbn.instagram",
-      "developerName": "KamoHacks",
-      "subtitle": "Instagram with RyukGram tool for enhanced features",
-      "localizedDescription": "Instagram is a popular social media app for sharing photos, videos, and stories. This enhanced build includes the RyukGram tool, which adds extra functionality and customization options to the standard Instagram experience. To access RyukGram, go to your Profile section and long press on the three arrows at the top right corner of the screen.\n\nRyukGram provides a range of tweaks and enhancements not available in the official app. It includes features such as ad blocking, download options for photos and videos, and the ability to view stories anonymously. The tool also offers additional privacy settings and UI customization to tailor the app to your preferences.\n\nThis version is based on Instagram 458.0.0 and includes the RyukGram dylib along with other injected tweaks like Flex and FLEXing for advanced modifications. Enjoy a more powerful and personalized Instagram experience with this tweaked build.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08558.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08559.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08561.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08562.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08563.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08560.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "458.0.0",
-      "versionDate": "2026-12-14T19:44:13.775+00:00",
-      "versionDescription": "Added RyukGram tool. Access it by long pressing on the three arrows at the top right corner of your profile.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08564.ipa",
-      "size": 354695758,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "458.0.0",
-          "date": "2026-12-14T19:44:13.775+00:00",
-          "localizedDescription": "Added RyukGram tool. Access it by long pressing on the three arrows at the top right corner of your profile.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08564.ipa",
-          "size": 354695758,
           "minOSVersion": "10.0"
         }
       ]
