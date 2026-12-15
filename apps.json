@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Athkari Premium",
+      "bundleIdentifier": "com.mbh.athkari",
+      "developerName": "MBH LTD",
+      "subtitle": "Premium unlocked: Athkar, Quran, duas, tasbih & Qibla",
+      "localizedDescription": "Athkari is your companion for daily remembrance of Allah, offering morning and evening athkar, sleep duas, a digital tasbih counter, Quran reading, personal duas, and an offline Qibla compass. This enhanced build unlocks all premium features, giving you full access to every athkar collection, voice counting, session mode, and customization options without any restrictions.\n\nWith premium activated, you can enjoy the complete library of athkar and duas, use the voice counting feature to keep track of your dhikr hands-free, and personalize your tasbih with multiple designs and custom categories. The app also includes Ruqyah access, editable personal athkar, and backup support, ensuring your spiritual routine is seamless and fully featured.\n\nWhether you want to start your day with morning athkar, wind down with evening remembrances, or read the Quran on the go, this unlocked version provides a smooth, ad-free experience with all advanced tools available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09932.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09936.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09933.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09935.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09937.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09934.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "4.0.2",
+      "versionDate": "2026-12-15T03:43:03.32+00:00",
+      "versionDescription": "Premium features are now fully activated in this build, providing unrestricted access to all athkar, Quran reading, voice counting, and customization options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09939.ipa",
+      "size": 37968611,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.0.2",
+          "date": "2026-12-15T03:43:03.32+00:00",
+          "localizedDescription": "Premium features are now fully activated in this build, providing unrestricted access to all athkar, Quran reading, voice counting, and customization options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09939.ipa",
+          "size": 37968611,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Remove Objects AI Retouch",
       "bundleIdentifier": "com.picretouch.photoeditor",
       "developerName": "3BodSy",
@@ -30806,38 +30838,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03711.ipa",
           "size": 52269560,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Fitbod: Workout & Gym Planner",
-      "bundleIdentifier": "com.fitbod",
-      "developerName": "Fitbod Inc.",
-      "subtitle": "Unlocked premium AI workout planner for strength & fitness",
-      "localizedDescription": "Fitbod is a personalized AI-powered workout planner that builds custom strength training routines based on your goals, equipment, and fitness level. This enhanced build unlocks premium features so you can access the full training experience without restrictions.\n\nWith the premium features unlocked, you can enjoy unlimited personalized workout plans, advanced exercise tracking, recovery insights, and AI-generated recommendations tailored to your objectives. Whether you train at the gym or at home with no equipment, Fitbod adapts every session to help you build muscle, gain strength, and lose weight effectively.\n\nThis version is compatible with iOS 17 and later, delivering a seamless fitness experience with all premium capabilities enabled.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03620.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03624.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03625.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03621.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03623.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03622.jpg"
-      ],
-      "category": "Utilities",
-      "version": "8.42.0",
-      "versionDate": "2026-12-14T08:07:38.336+00:00",
-      "versionDescription": "Premium features unlocked. Compatible with iOS 17 and later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03627.ipa",
-      "size": 92704061,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "8.42.0",
-          "date": "2026-12-14T08:07:38.336+00:00",
-          "localizedDescription": "Premium features unlocked. Compatible with iOS 17 and later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03627.ipa",
-          "size": 92704061,
-          "minOSVersion": "18.0"
         }
       ]
     }
