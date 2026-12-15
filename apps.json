@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Hoi Poi email",
+      "bundleIdentifier": "net.hayaya.DisposableEmail",
+      "developerName": "Hayato Shimizu",
+      "subtitle": "Disposable email with all premium features unlocked",
+      "localizedDescription": "Hoi Poi email provides instant, registration-free disposable email addresses for temporary use. This enhanced build unlocks all premium features, allowing you to access the full functionality without any in-app purchases. Simply tap the purchase button and cancel the prompt to activate the unlocked features.\n\nWith Hoi Poi email, you can quickly generate a temporary email address, receive and send messages, and reply anonymously. The short lifespan of each address helps keep your primary inbox free from spam and fraudulent emails. It's ideal for service registrations, anonymous communication, or any situation where you need a throwaway email address.\n\nThis version includes all premium capabilities unlocked, giving you unrestricted access to the app's core features without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13558.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13562.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13559.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13561.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13560.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.1.4",
+      "versionDate": "2026-12-15T13:01:57.142+00:00",
+      "versionDescription": "Version 1.1.4 includes all premium features unlocked. Tap purchase and cancel to activate the unlocked features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13563.ipa",
+      "size": 5230653,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.4",
+          "date": "2026-12-15T13:01:57.142+00:00",
+          "localizedDescription": "Version 1.1.4 includes all premium features unlocked. Tap purchase and cancel to activate the unlocked features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13563.ipa",
+          "size": 5230653,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Screenshot Editor - TextMask",
       "bundleIdentifier": "com.indiegoodies.TextMask",
       "developerName": "Khuong Pham",
@@ -30674,38 +30705,6 @@
           "localizedDescription": "Version 12.7.0 includes the mod menu with unlimited energy, all blueprints unlocked, item duplication, unlimited consumables and durability, plus God Mode and one-hit kill options. Use with caution due to ban risk.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07429.ipa",
           "size": 746990940,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Counter Zone: FPS Gun Shooter",
-      "bundleIdentifier": "com.gemjam.counter.zone.fps.gun.shooter",
-      "developerName": "Sealcat LLC",
-      "subtitle": "Ad-free FPS with unlocked in-app purchases",
-      "localizedDescription": "Counter Zone: FPS Gun Shooter delivers adrenaline-fueled mobile FPS action with modern weapons, 3D gun skins, and four special ops modes including 1v1 duels, 5v5 arena, Sniper Mode, and Zombie Mode. This enhanced build removes all advertisements and unlocks in-app purchases, giving you immediate access to premium content without spending extra.\n\nJump into tactical combat with a full arsenal of assault rifles, shotguns, sniper rifles, and handguns. Customize your firearms with a variety of skins and camouflages, level up your character, and dominate the battlefield. All purchases are activated, so you can enjoy the complete experience right from the start. Simply enable the mod features from the tweak menu to activate the enhancements.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07592.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07591.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07590.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07593.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07588.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07589.jpg"
-      ],
-      "category": "Games",
-      "version": "2.2.12",
-      "versionDate": "2026-12-14T09:26:01.945+00:00",
-      "versionDescription": "Version 2.2.12 includes in-app purchases unlocked and all ads removed. Enable the mod features from the tweak menu.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07596.ipa",
-      "size": 132079563,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.2.12",
-          "date": "2026-12-14T09:26:01.945+00:00",
-          "localizedDescription": "Version 2.2.12 includes in-app purchases unlocked and all ads removed. Enable the mod features from the tweak menu.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07596.ipa",
-          "size": 132079563,
           "minOSVersion": "15.0"
         }
       ]
