@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "LOL Booth",
+      "bundleIdentifier": "com.electricfrenchfries.lolfree",
+      "developerName": "Appcano LLC",
+      "subtitle": "Unlocked face mutations and effects for hilarious photos",
+      "localizedDescription": "LOL Booth instantly transforms your face into a hilarious work of art. Take funny pictures of yourself and add amazing effects to create outrageous photos. This enhanced build comes with all features unlocked, giving you full access to every face mutation and special effect without restrictions.\n\nWith all features unlocked, you can explore the complete collection of 36 hilarious mutations and 34 amazing effects. Take a new photo or import existing ones from your library, then save your creations to the gallery. Share your funniest results with friends on social media or via email. Try it with pets, friends, or even celebrities for endless laughs.\n\nThis version removes all paywalls and limitations, so you can enjoy every effect and mutation immediately. Whether you're turning your head sideways, sticking out your tongue, or using different lighting, LOL Booth guarantees to make you and your friends laugh.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15240.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15239.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15242.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15243.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15244.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15241.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.0",
+      "versionDate": "2026-12-15T19:41:33.465+00:00",
+      "versionDescription": "Version 3.0 includes all features unlocked, along with bug fixes, small improvements, and performance enhancements for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15245.ipa",
+      "size": 135346426,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-15T19:41:33.465+00:00",
+          "localizedDescription": "Version 3.0 includes all features unlocked, along with bug fixes, small improvements, and performance enhancements for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15245.ipa",
+          "size": 135346426,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Baby Photo Editor: Story Maker",
       "bundleIdentifier": "com.BabyPhotoEditorPicsMaker",
       "developerName": "Jaypalsinh Jadeja",
@@ -30809,32 +30841,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08716.ipa",
           "size": 25919785,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "GT Racing Pro",
-      "bundleIdentifier": "org.nxnative.01005e7028566000",
-      "developerName": "Nintendo Switch Port",
-      "subtitle": "Nintendo Switch racing game for iPhone 16 and iOS 26+",
-      "localizedDescription": "GT Racing Pro brings high-speed racing action to your iPhone, featuring realistic driving physics, detailed tracks, and a variety of cars to master. This build is a Nintendo Switch game port designed specifically for iPhone 16 and newer models.\n\nPlease note that this version requires iOS 26 or later and is optimized for iPhone 16 and above. It does not include any additional tweaks or modifications beyond the original game experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09254.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T01:37:42.625+00:00",
-      "versionDescription": "Initial release of GT Racing Pro for iPhone 16 and above, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09255.ipa",
-      "size": 2046423220,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T01:37:42.625+00:00",
-          "localizedDescription": "Initial release of GT Racing Pro for iPhone 16 and above, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09255.ipa",
-          "size": 2046423220,
-          "minOSVersion": "26.0"
         }
       ]
     }
