@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Hair AI: Hairstyle Filter, Cut",
+      "bundleIdentifier": "ai.hair.style.color.changer.app",
+      "developerName": "Spark Dynamic",
+      "subtitle": "AI hairstyle try-on with all premium features unlocked",
+      "localizedDescription": "Hair AI is an AI-powered hairstyle and hair color try-on app that lets you experiment with new looks directly from your photos. This enhanced build unlocks all premium features, giving you full access to every hairstyle, color, and editing tool without restrictions.\n\nUse the app to preview haircuts, beard styles, long hair, short hair, and bald looks on your own face before making a change. Explore a wide range of hair colors and shades, apply curtain bangs and other filters, and find styles that suit your face shape. All premium options are unlocked in this version, so you can try every hairstyle and color freely.\n\nWhether you want to test a new haircut, experiment with facial hair, or simply have fun with different looks, Hair AI provides a fast and realistic way to see the result before committing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13564.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13565.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13567.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13566.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13568.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13569.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.1.0",
+      "versionDate": "2026-12-15T13:04:01.972+00:00",
+      "versionDescription": "Version 2.1.0 includes all premium features unlocked, along with general bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13570.ipa",
+      "size": 80697824,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-15T13:04:01.972+00:00",
+          "localizedDescription": "Version 2.1.0 includes all premium features unlocked, along with general bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13570.ipa",
+          "size": 80697824,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Hoi Poi email",
       "bundleIdentifier": "net.hayaya.DisposableEmail",
       "developerName": "Hayato Shimizu",
@@ -30673,38 +30705,6 @@
           "localizedDescription": "Version 5.8 includes the free store tweak: tap Buy then Cancel to get in-app purchases for free. Also brings friends system (beta), improved drifting, visual glitch fixes, and better motorcycle controller support.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07205.ipa",
           "size": 1543432009,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Westland Survival - Cowboy RPG",
-      "bundleIdentifier": "com.heliogames.a1",
-      "developerName": "Helio Games",
-      "subtitle": "Modded cowboy RPG with unlimited energy, items & god mode",
-      "localizedDescription": "Westland Survival is an online Western RPG where you build a ranch, craft gear, tame horses, and survive bandit raids in the Wild West. This enhanced build includes a built-in mod menu that unlocks unlimited resources and combat advantages so you can explore, loot, and build without the usual grind.\n\nThe mod includes unlimited energy with instant refill, all blueprints unlocked, item duplication when splitting stacks, unlimited consumables, and unlimited item durability. A God Mode option makes you invincible, and a one-hit kill / high damage option lets you clear enemies quickly. Note that God Mode and one-hit kill are tied to enemies and are best used carefully for looting. Use of these mods carries a significant ban risk, so it is recommended to try them on a temporary account first.\n\nAll core gameplay remains intact: hunt animals, craft resources, build a stable for your horse, take quests from the sheriff, collect bounties, explore ancient caves, defeat dark spirits, fortify your shelter, and defend your base from bandits. The mod menu simply removes resource limits and combat difficulty so you can focus on building and exploring.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07423.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07428.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07426.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07424.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07425.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07427.jpg"
-      ],
-      "category": "Games",
-      "version": "12.7.0",
-      "versionDate": "2026-12-14T09:26:11.429+00:00",
-      "versionDescription": "Version 12.7.0 includes the mod menu with unlimited energy, all blueprints unlocked, item duplication, unlimited consumables and durability, plus God Mode and one-hit kill options. Use with caution due to ban risk.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07429.ipa",
-      "size": 746990940,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "12.7.0",
-          "date": "2026-12-14T09:26:11.429+00:00",
-          "localizedDescription": "Version 12.7.0 includes the mod menu with unlimited energy, all blueprints unlocked, item duplication, unlimited consumables and durability, plus God Mode and one-hit kill options. Use with caution due to ban risk.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07429.ipa",
-          "size": 746990940,
           "minOSVersion": "15.0"
         }
       ]
