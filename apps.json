@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Hood Bound",
+      "bundleIdentifier": "org.nxnative.0100a7402755a000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game ported to iPhone 16 and newer",
+      "localizedDescription": "Hood Bound is a Nintendo Switch game brought to iPhone, delivering the full original experience on mobile. This build is specifically ported for iPhone 16 and newer models.\n\nRequires iOS 26 or later to run. No additional tweaks or modifications are included; it is a direct port of the game for compatible devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09706.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T03:16:46.487+00:00",
+      "versionDescription": "Initial release of Hood Bound for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09707.ipa",
+      "size": 178625786,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T03:16:46.487+00:00",
+          "localizedDescription": "Initial release of Hood Bound for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09707.ipa",
+          "size": 178625786,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Have a Nice Death",
       "bundleIdentifier": "org.nxnative.0100125019a14000",
       "developerName": "Magic Design Studios",
@@ -30841,38 +30867,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03452.ipa",
           "size": 42756060,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Python Coding Editor & IDE App",
-      "bundleIdentifier": "com.markodevcic.python-code-pad",
-      "developerName": "Cloudbit d.o.o.",
-      "subtitle": "Unlocked Python IDE with AI, debugger & code tools",
-      "localizedDescription": "Python Coding Editor & IDE App lets you write, run, and debug Python code directly on your iPhone or iPad. This enhanced build unlocks all premium features, giving you full access to the AI-powered assistant, built-in debugger, and advanced code editing tools without any restrictions.\n\nWith the unlocked version, you can use AI assistance to fix errors, refactor code, check for bugs, write comments and docstrings, or explain your code. The built-in debugger lets you step through code line by line to find issues quickly. You also get full syntax highlighting, error checking, code completion, find and replace, and indent guides for a smoother coding experience.\n\nRun Python 3 scripts and programs with a single tap, import modules from the Standard Library, and see output in a console window. Whether you're learning Python or working on real projects, this unlocked IDE gives you all the tools you need on the go.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03432.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03446.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03431.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03443.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03412.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03430.jpg"
-      ],
-      "category": "Developer Tools",
-      "version": "1.14.1",
-      "versionDate": "2026-12-14T08:04:40.439+00:00",
-      "versionDescription": "Unlocked all premium features. Includes bug fixes for project migration and debugger, performance improvements, and added find and replace with indent guides.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03453.ipa",
-      "size": 95650496,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.14.1",
-          "date": "2026-12-14T08:04:40.439+00:00",
-          "localizedDescription": "Unlocked all premium features. Includes bug fixes for project migration and debugger, performance improvements, and added find and replace with indent guides.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03453.ipa",
-          "size": 95650496,
-          "minOSVersion": "15.0"
         }
       ]
     }
