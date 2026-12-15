@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Bass Booster - Sound Equalizer",
+      "bundleIdentifier": "com.jarustudios.BassBooster",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Unlocked Pro equalizer with bass boost and presets",
+      "localizedDescription": "Bass Booster is a powerful audio equalizer app for iOS that adds depth and power to your music and video files. This enhanced build unlocks all premium features, giving you full access to the complete equalizer toolkit without any in-app purchases.\n\nWith the Pro features unlocked, you can amplify bass for a more immersive sound, choose from a wide range of equalization presets including Pop, Jazz, Electronic, Dance, and Rock, and customize the audio to your personal preferences. The app supports equalization of both audio and video files, making it ideal for video creators who want to enhance sound quality and export their creations in high quality.\n\nAll premium effects, presets, and export options are available immediately upon installation. Enjoy a user-friendly interface and professional-grade audio enhancement with no restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12765.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12768.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12766.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12767.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "1.0.215",
+      "versionDate": "2026-12-15T09:37:24.338+00:00",
+      "versionDescription": "Version 1.0.215 includes unlocked Pro features and compatibility with iPhone Duo.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12769.ipa",
+      "size": 14392702,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.215",
+          "date": "2026-12-15T09:37:24.338+00:00",
+          "localizedDescription": "Version 1.0.215 includes unlocked Pro features and compatibility with iPhone Duo.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12769.ipa",
+          "size": 14392702,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "EPIK - AI Photo & Video Editor",
       "bundleIdentifier": "com.snowcorp.epik",
       "developerName": "SNOW Corporation",
@@ -30773,38 +30803,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06691.ipa",
           "size": 139586908,
           "minOSVersion": "15.2"
-        }
-      ]
-    },
-    {
-      "name": "Galaxy Attack: Space Shooter",
-      "bundleIdentifier": "com.game.space.shooter2",
-      "developerName": "CTC Technology Limited",
-      "subtitle": "One-hit kill, god mode & instant kill mod",
-      "localizedDescription": "Galaxy Attack: Space Shooter is a classic arcade shoot 'em up where you pilot a starship to defend the galaxy from alien invaders. This enhanced build includes a mod menu that gives you a decisive advantage: one-hit kill, never die, and instant kill.\n\nWith these tweaks, every enemy and boss goes down in a single shot, your ship is invincible, and you can activate instant kill to clear the screen. Dominate the leaderboards, unlock ships faster, and experience the full campaign without the grind.\n\nThe mod menu is integrated into the game and can be toggled on or off at any time, letting you switch between normal and enhanced gameplay.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06664.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06669.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06666.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06668.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06667.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06665.jpg"
-      ],
-      "category": "Games",
-      "version": "2.042",
-      "versionDate": "2026-12-14T09:07:49.61+00:00",
-      "versionDescription": "Version 2.042 includes the mod menu with one-hit kill, never die, and instant kill features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06670.ipa",
-      "size": 285380116,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.042",
-          "date": "2026-12-14T09:07:49.61+00:00",
-          "localizedDescription": "Version 2.042 includes the mod menu with one-hit kill, never die, and instant kill features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06670.ipa",
-          "size": 285380116,
-          "minOSVersion": "15.0"
         }
       ]
     }
