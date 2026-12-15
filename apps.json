@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Square Fit Photo Video Editor",
+      "bundleIdentifier": "com.cushwayapps.SquareAspect",
+      "developerName": "Alan Cushway",
+      "subtitle": "Unlocked Pro photo & video editor for social media",
+      "localizedDescription": "Square Fit Photo Video Editor lets you post full-size photos and videos to Instagram and other social platforms without cropping. Move, rotate, scale, and flip your media with ease, then apply professional filters, stickers, text, borders, frames, blurred backgrounds, shapes, rounded edges, shadows, patterns, and solid colors.\n\nThis enhanced build unlocks the premium features. When prompted to purchase, simply tap Buy and then Cancel to activate the Pro features at no cost. Enjoy all filters, backgrounds, and editing tools without restrictions.\n\nWith various canvas sizes for Facebook, Instagram posts and stories, you can export high-resolution, print-quality images and share directly to your favorite apps.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12064.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12065.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12067.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12069.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12066.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12068.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.2.0",
+      "versionDate": "2026-12-15T06:51:17.67+00:00",
+      "versionDescription": "Version 2.2.0 includes a new Layers panel to reorder, lock, or delete items, plus tapping an item no longer jumps it to the front, along with other fixes and polish. Premium features are unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12070.ipa",
+      "size": 26819943,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-15T06:51:17.67+00:00",
+          "localizedDescription": "Version 2.2.0 includes a new Layers panel to reorder, lock, or delete items, plus tapping an item no longer jumps it to the front, along with other fixes and polish. Premium features are unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12070.ipa",
+          "size": 26819943,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Tenada Graphic Design Editor",
       "bundleIdentifier": "com.tenada.ios",
       "developerName": "TENADA Corp.",
@@ -30788,38 +30820,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06035.ipa",
           "size": 151817256,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "The Warrior Returns: AFK RPG",
-      "bundleIdentifier": "com.studiolico.warriorreturns",
-      "developerName": "STUDIO LICO Corp.",
-      "subtitle": "Idle RPG with damage, defense, reward & currency multipliers",
-      "localizedDescription": "The Warrior Returns: AFK RPG brings the hit WEBTOON series to life as an idle RPG, letting you summon warriors, unleash explosive skills, and battle through a shattered world. This enhanced build includes a powerful mod menu that multiplies your combat and progression, so you can grow stronger faster and play without interruptions.\n\nInside, you will find a damage multiplier to boost your attack power, a defense multiplier to increase your damage reduction, a reward multiplier to earn more from every battle, and a currency multiplier to enhance all coin gains. Additionally, currency increases when you spend it, letting you earn back coins as you upgrade, and all ads are removed for uninterrupted play.\n\nWhether you are a fan of the webtoon or a newcomer to idle RPGs, this tweaked version offers a smoother, more rewarding experience with greater control over your progression.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05892.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05893.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05888.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05890.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05889.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05891.jpg"
-      ],
-      "category": "Games",
-      "version": "1.1100.1",
-      "versionDate": "2026-12-14T08:55:41.882+00:00",
-      "versionDescription": "Enhanced with a mod menu featuring damage, defense, reward, and currency multipliers, spend-to-earn currency, and ad removal. Based on version 1.1100.1.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05894.ipa",
-      "size": 696206476,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.1100.1",
-          "date": "2026-12-14T08:55:41.882+00:00",
-          "localizedDescription": "Enhanced with a mod menu featuring damage, defense, reward, and currency multipliers, spend-to-earn currency, and ad removal. Based on version 1.1100.1.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05894.ipa",
-          "size": 696206476,
-          "minOSVersion": "17.0"
         }
       ]
     }
