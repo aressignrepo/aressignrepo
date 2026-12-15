@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Logo Maker & Design Creator",
+      "bundleIdentifier": "io.seeable.logogen",
+      "developerName": "Liliia Ermakova",
+      "subtitle": "Create professional logos with all premium features unlocked",
+      "localizedDescription": "LogoGen is a powerful logo design app that helps you build a complete brand identity in minutes. Simply enter your business name and slogan, and the app generates hundreds of unique, designer-level logo options using professional design rules for fonts, colors, ligatures, and layouts.\n\nThis enhanced version unlocks all premium features. When you tap on a purchase option, simply cancel the prompt to access the full set of design tools, templates, and export options without paying. You can also visualize your brand on real-world mockups like business cards, signage, tags, and shopping bags before saving. No design skills are required—if you can type, you can create a polished logo ready for commercial use.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14053.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14056.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14052.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14057.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14054.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14055.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.7.2",
+      "versionDate": "2026-12-15T15:48:27.31+00:00",
+      "versionDescription": "This version includes all premium features unlocked. Simply tap on a purchase option and cancel the prompt to access the full design toolkit. Also includes bug fixes and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14058.ipa",
+      "size": 37413322,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.7.2",
+          "date": "2026-12-15T15:48:27.31+00:00",
+          "localizedDescription": "This version includes all premium features unlocked. Simply tap on a purchase option and cancel the prompt to access the full design toolkit. Also includes bug fixes and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14058.ipa",
+          "size": 37413322,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Monotone - BnW Film Emulation",
       "bundleIdentifier": "com.xcstudio.monotone.pro",
       "developerName": "talonsodev",
@@ -30388,38 +30420,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08373.ipa",
           "size": 63096333,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Forja",
-      "bundleIdentifier": "ma.snrt.forja.ios.app",
-      "developerName": "SOCIETE NATIONALE DE RADIODIFFUSION ET DE TELEVISION",
-      "subtitle": "Ad-free Moroccan movies, series, and theater streaming",
-      "localizedDescription": "Forja is the official video-on-demand platform from SNRT, dedicated to Moroccan productions including series, films, theater plays, and documentaries. This enhanced build removes advertisements so you can watch your favorite Moroccan content without interruptions.\n\nEnjoy a cleaner, uninterrupted viewing experience across the entire catalog. All ad breaks have been stripped from playback, letting you binge series and explore the full library of Moroccan entertainment seamlessly on your iPhone or iPad.\n\nThe app offers an immersive and authentic experience for fans of Moroccan video content, accessible anytime from any connected device. Dive into a unique cultural catalog with no ads getting in the way.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08361.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08363.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08362.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08364.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08365.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08360.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "1.44",
-      "versionDate": "2026-12-14T18:58:11.593+00:00",
-      "versionDescription": "Version 1.44 delivers an ad-free viewing experience for all Moroccan series and movies, along with general playback stability improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08366.ipa",
-      "size": 30033787,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "1.44",
-          "date": "2026-12-14T18:58:11.593+00:00",
-          "localizedDescription": "Version 1.44 delivers an ad-free viewing experience for all Moroccan series and movies, along with general playback stability improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08366.ipa",
-          "size": 30033787,
-          "minOSVersion": "15.1"
         }
       ]
     }
