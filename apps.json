@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Copy Replace Photo Face Swap",
+      "bundleIdentifier": "com.revosoft.supermodelfacelift",
+      "developerName": "Revosoft Technologies PTY LTD",
+      "subtitle": "Face swap editor with all premium features unlocked",
+      "localizedDescription": "Copy Replace Photo Face Swap lets you copy a face from one photo and place it onto another with simple manual controls. This enhanced build unlocks all premium features, giving you full access to the complete face-swapping toolkit without any in-app purchases.\n\nWith the premium features unlocked, you can copy entire faces or individual features like eyes or nose, layer multiple faces for creative composites, and use a variety of blending masks for natural results. Save faces to reuse across different photos, fix blinking eyes using a better shot, try new hairstyles, create face-in-hole photos, or face-bomb group shots. The app includes sample photos so you can start experimenting right away, and you can share your creations with friends.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12891.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12893.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12889.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12892.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12894.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12890.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.4",
+      "versionDate": "2026-12-15T10:10:51.565+00:00",
+      "versionDescription": "Version 2.4 includes improvements to the content filter to reduce false positives, along with other minor bug fixes. All premium features are unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12895.ipa",
+      "size": 121866736,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "2.4",
+          "date": "2026-12-15T10:10:51.565+00:00",
+          "localizedDescription": "Version 2.4 includes improvements to the content filter to reduce false positives, along with other minor bug fixes. All premium features are unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12895.ipa",
+          "size": 121866736,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "PureStatus: ByeBye Blur Status",
       "bundleIdentifier": "com.damtechdesigns.wa.story",
       "developerName": "DamTech Designs",
@@ -30754,38 +30786,6 @@
           "localizedDescription": "Updated to version 1.20.5 with minor improvements and the free store feature enabled.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06746.ipa",
           "size": 319220145,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Merge Village : Story & Puzzle",
-      "bundleIdentifier": "com.superbox.ios.merge",
-      "developerName": "SUPERBOX. Inc",
-      "subtitle": "Merge & match with unlimited gems, coins, and energy",
-      "localizedDescription": "Merge Village : Story & Puzzle is a relaxing merge game where you combine identical items to restore and decorate a charming town. This enhanced build includes unlimited gems, unlimited coins, and unlimited energy, so you can merge, build, and decorate without waiting or running out of resources.\n\nMatch two identical items to create higher-tier objects, complete requests from residents, and uncover the secrets of Sunshine Valley. With unlimited resources, you can freely upgrade buildings, unlock decorations, and progress through story quests at your own pace. The mod removes resource limits, letting you focus on the puzzle and restoration fun.\n\nEnjoy the easy-to-play yet addictive merge mechanics, town quests, and events with no restrictions on gems, coins, or energy.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06811.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06812.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06815.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06814.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06813.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06810.jpg"
-      ],
-      "category": "Games",
-      "version": "1.5.4",
-      "versionDate": "2026-12-14T09:10:12.732+00:00",
-      "versionDescription": "Enhanced version 1.5.4 with unlimited gems, coins, and energy. Includes bug fixes and game optimization.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06816.ipa",
-      "size": 255224083,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.5.4",
-          "date": "2026-12-14T09:10:12.732+00:00",
-          "localizedDescription": "Enhanced version 1.5.4 with unlimited gems, coins, and energy. Includes bug fixes and game optimization.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06816.ipa",
-          "size": 255224083,
           "minOSVersion": "15.0"
         }
       ]
