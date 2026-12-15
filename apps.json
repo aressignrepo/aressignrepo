@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "1998 Cam - Vintage Camera",
+      "bundleIdentifier": "com.h3d2.1998cam",
+      "developerName": "AAAI Studio LLC",
+      "subtitle": "Premium vintage camera with pro editing unlocked",
+      "localizedDescription": "1998 Cam - Vintage Camera brings the nostalgic look and feel of 90s film photography to your iPhone. This enhanced build unlocks all premium features, giving you full access to professional photography tools and advanced photo editing capabilities without any restrictions.\n\nWith premium activated, you can shoot with authentic vintage filters and effects, then fine-tune your images using the complete editing suite. Adjust colors, apply film grain, and perfect your retro shots with professional-grade controls that are normally locked behind a subscription.\n\nRelive the magic of analog photography with real-time previews, cinematic effects, and a wide range of vintage filters. Whether you're capturing everyday moments or creating artistic compositions, this unlocked version provides everything you need to produce stunning retro-inspired photos.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11278.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11282.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11281.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11279.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11280.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11283.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.4.5",
+      "versionDate": "2026-12-15T04:53:53.663+00:00",
+      "versionDescription": "Premium features activated. Enjoy professional photography and full photo editing tools unlocked in this version.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11284.ipa",
+      "size": 131038711,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.4.5",
+          "date": "2026-12-15T04:53:53.663+00:00",
+          "localizedDescription": "Premium features activated. Enjoy professional photography and full photo editing tools unlocked in this version.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11284.ipa",
+          "size": 131038711,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photoroom AI Photo Editor",
       "bundleIdentifier": "com.dr1ven.eraser",
       "developerName": "Photoroom",
@@ -30750,38 +30782,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04823.ipa",
           "size": 1966141314,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Swiftgram: Telegram Mod",
-      "bundleIdentifier": "app.swiftgram.ios",
-      "developerName": "Akentech Ltd",
-      "subtitle": "Modded Telegram with privacy tools, unlimited accounts & more",
-      "localizedDescription": "Swiftgram is a modified Telegram client that puts privacy and unlimited features first. This build includes all the latest Telegram updates plus a range of enhancements not found in the official app, such as support for unlimited accounts, ad-free experience, and advanced privacy controls. A hidden developer menu is also available: long-press the \"Ask a Question\" button in the Settings tab to access additional tweak options.\n\nKey modifications include the ability to add as many accounts as you want for free, restore active sessions without SMS codes, and filter out spam and promotional messages. You also get a formatting panel for quick text styling, free voice-to-text transcription, real-time chat translation, and controls to hide stories or disable swipe-to-record. The Apple Watch companion lets you send and receive text and voice messages right from your wrist.\n\nThis version is fully open source and focuses on giving you more control over your Telegram experience with no limits and no ads.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05117.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05119.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05118.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05121.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05120.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05122.jpg"
-      ],
-      "category": "Social",
-      "version": "12.9.4",
-      "versionDate": "2026-12-14T08:30:04.155+00:00",
-      "versionDescription": "Updated to version 12.9.4 with the latest Telegram features and improvements. Includes all mod features such as unlimited accounts, privacy enhancements, and the hidden developer menu.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05123.ipa",
-      "size": 83266812,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "12.9.4",
-          "date": "2026-12-14T08:30:04.155+00:00",
-          "localizedDescription": "Updated to version 12.9.4 with the latest Telegram features and improvements. Includes all mod features such as unlimited accounts, privacy enhancements, and the hidden developer menu.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05123.ipa",
-          "size": 83266812,
-          "minOSVersion": "15.0"
         }
       ]
     }
