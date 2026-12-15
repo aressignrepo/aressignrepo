@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Special Forces Strike: Tactical SWAT Shooter",
+      "bundleIdentifier": "org.nxnative.010008801d7ee000",
+      "developerName": "NxNative",
+      "subtitle": "Tactical SWAT shooter ported for iPhone 16 and newer",
+      "localizedDescription": "Special Forces Strike: Tactical SWAT Shooter is a tactical first-person shooter that puts you in command of an elite SWAT unit. This build is a Nintendo Switch game port adapted for iPhone 16 and newer devices, requiring iOS 26.0 or later.\n\nEngage in precision tactical combat, breach and clear hostile locations, and complete high-stakes missions as a special forces operator. The port delivers the full console experience on supported iPhones, with no additional tweaks or modifications injected.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09246.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T01:24:23.264+00:00",
+      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09247.ipa",
+      "size": 766985328,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T01:24:23.264+00:00",
+          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09247.ipa",
+          "size": 766985328,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Farlands Journey",
       "bundleIdentifier": "org.nxnative.01005ec01ff54000",
       "developerName": "NXNative",
@@ -31012,38 +31038,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02782.ipa",
           "size": 147308503,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Smart Printer App & Scan",
-      "bundleIdentifier": "com.astraler.hprinter",
-      "developerName": "Kain Suite Pte. Ltd.",
-      "subtitle": "Print & scan without drivers, premium features unlocked",
-      "localizedDescription": "Smart Printer App & Scan lets you print photos and documents directly from your iPhone or iPad without installing printer drivers, supporting thousands of printer models. This enhanced build unlocks premium features so you can access all printing, scanning, and office tools without restrictions.\n\nWith the premium features opened, you can print multiple photos on one sheet, create posters, print emails and webpages, and use printables like greeting cards, coloring pages, and worksheets. The app also includes document scanning with editing and sharing, plus office tools such as photo-to-PDF conversion, PDF page deletion, compression, and file transfer from PC.\n\nThis version includes the latest Liquid Glass design, support for more printer brands, printer details like ink levels and maintenance, scan from printer, Live Activities and widgets, photo collage printing, and improved multi-page PDF editing.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02763.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02761.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02765.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02766.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02764.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02762.jpg"
-      ],
-      "category": "Productivity",
-      "version": "4.2.3",
-      "versionDate": "2026-12-14T07:59:40.625+00:00",
-      "versionDescription": "Premium features unlocked. Includes Liquid Glass design, more printer brand support, printer details, scan from printer, Live Activities, widgets, photo collage print, and improved PDF tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02780.ipa",
-      "size": 143083950,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "4.2.3",
-          "date": "2026-12-14T07:59:40.625+00:00",
-          "localizedDescription": "Premium features unlocked. Includes Liquid Glass design, more printer brand support, printer details, scan from printer, Live Activities, widgets, photo collage print, and improved PDF tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02780.ipa",
-          "size": 143083950,
-          "minOSVersion": "17.0"
         }
       ]
     }
