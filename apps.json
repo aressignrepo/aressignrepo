@@ -12,6 +12,64 @@
   },
   "apps": [
     {
+      "name": "Polish - AI Photo Editor",
+      "bundleIdentifier": "com.photoeditor.polish",
+      "developerName": "Polish",
+      "subtitle": "Premium AI photo editor with all pro features unlocked",
+      "localizedDescription": "Polish is a powerful AI-powered photo editor that lets you enhance and edit your photos with professional-grade tools. This enhanced build unlocks all premium features, giving you full access to advanced editing capabilities without any subscription or in-app purchases.\n\nWith the premium features activated, you can raise photo quality using AI, apply professional edits, and explore a wide range of creative tools. All features are automatically enabled, so you can skip the purchase page and start editing immediately.\n\nEnjoy a seamless editing experience with no ads or limitations, perfect for both casual users and professionals looking to elevate their photos.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11336.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.10.0",
+      "versionDate": "2026-12-15T04:58:42.514+00:00",
+      "versionDescription": "Premium features activated. All features are automatically enabled, bypassing the purchase page.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11337.ipa",
+      "size": 148780581,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.10.0",
+          "date": "2026-12-15T04:58:42.514+00:00",
+          "localizedDescription": "Premium features activated. All features are automatically enabled, bypassing the purchase page.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11337.ipa",
+          "size": 148780581,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Chat Smith AI Chatbot & Agent",
+      "bundleIdentifier": "co.vulcanlabs.moodtracker",
+      "developerName": "Chat Smith OpCo",
+      "subtitle": "Premium unlocked AI chatbot with unlimited chats and tools",
+      "localizedDescription": "Chat Smith is a powerful AI chatbot and assistant for work, study, and everyday life, built on advanced models like GPT-6 Sol, GPT-5.6, GPT-5, GPT-4, Claude Sonnet 5, Gemini 3, DeepSeek V4, and Grok-4.5. This enhanced build activates premium features, giving you unlimited AI chats and access to creative tools, deep research, and more without restrictions.\n\nWith premium unlocked, you can chat freely with the AI, use the AI Humanizer to make text sound natural, detect AI-generated content, and design logos with the AI logo generator. The app brings all your productivity tools together in one place, helping you write, create, research, and plan more efficiently.\n\nSimply complete the in-app purchase flow and restart the app to enjoy the full premium experience. No ads or limitations—just smarter conversations and better answers.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11329.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11331.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11330.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11334.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11333.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11332.jpg"
+      ],
+      "category": "Productivity",
+      "version": "8.260921.1",
+      "versionDate": "2026-12-15T04:58:42.084+00:00",
+      "versionDescription": "Premium features activated in this build. Complete the purchase flow and restart the app to unlock unlimited AI chats and all creative tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11335.ipa",
+      "size": 271688770,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.260921.1",
+          "date": "2026-12-15T04:58:42.084+00:00",
+          "localizedDescription": "Premium features activated in this build. Complete the purchase flow and restart the app to unlock unlimited AI chats and all creative tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11335.ipa",
+          "size": 271688770,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "InShot - Video Editor",
       "bundleIdentifier": "com.camerasideas.InstaShot.1",
       "developerName": "SHANTANU PTE. LTD.",
@@ -30721,67 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05171.ipa",
           "size": 104663273,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "YouTune Music",
-      "bundleIdentifier": "com.lastdevelop.youtunemusic",
-      "developerName": "Last, Inc.",
-      "subtitle": "Ad-free music streaming with 100M+ songs and offline playback",
-      "localizedDescription": "YouTune Music is a full-featured music player that gives you unlimited access to over 100 million songs along with all the essential listening tools. This enhanced build removes all advertisements, so you can enjoy uninterrupted playback from the moment you press play.\n\nInside, you get a complete suite of listening features: a built-in equalizer, background continuous playback, Picture in Picture, offline playback, sleep timer, section (AB) repeat, shuffle and repeat modes, unlimited favorites and playlists, lock screen controls, external display and keyboard support, AirPlay, CarPlay, Shazam song recognition, and music news. The app is also designed for super energy saving and maximum battery life.\n\nWhether you are streaming online or listening offline, this ad-free version keeps the focus on the music with no interruptions and no sponsored content.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05203.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05205.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05204.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "0.8.41",
-      "versionDate": "2026-12-14T08:30:51.31+00:00",
-      "versionDescription": "This version delivers the full YouTune Music experience with all advertisements removed, plus the latest playback and compatibility improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05206.ipa",
-      "size": 10675133,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "0.8.41",
-          "date": "2026-12-14T08:30:51.31+00:00",
-          "localizedDescription": "This version delivers the full YouTune Music experience with all advertisements removed, plus the latest playback and compatibility improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05206.ipa",
-          "size": 10675133,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "YouTube Sy",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "Google",
-      "subtitle": "Ad-free YouTube with downloads, background play & more",
-      "localizedDescription": "YouTube Sy is an enhanced build of the official YouTube app that removes ads and adds powerful download and playback tools. Based on the source notes, this version fully skips the sign-in prompt, whether you use a regular or duplicate account, so you can start watching immediately.\n\nInside, you can download videos in multiple resolutions and qualities, extract and save audio from any video, and save thumbnails for later. Shorts can also be downloaded in various high-quality formats. Ads are completely removed from the app, and videos continue playing in the background so you can listen while using other apps.\n\nAll standard YouTube features remain, including browsing recommendations, subscribing to channels, and exploring trending content, now with a cleaner, ad-free experience and extra download and playback flexibility.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05153.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05155.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05156.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05157.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05152.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05154.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "21.24.3",
-      "versionDate": "2026-12-14T08:30:49.661+00:00",
-      "versionDescription": "Initial release of YouTube Sy based on version 21.24.3, featuring ad removal, video and Shorts downloads, audio extraction, thumbnail saving, background play, and sign-in skip.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05158.ipa",
-      "size": 123190089,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "21.24.3",
-          "date": "2026-12-14T08:30:49.661+00:00",
-          "localizedDescription": "Initial release of YouTube Sy based on version 21.24.3, featuring ad removal, video and Shorts downloads, audio extraction, thumbnail saving, background play, and sign-in skip.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05158.ipa",
-          "size": 123190089,
-          "minOSVersion": "16.0"
         }
       ]
     }
