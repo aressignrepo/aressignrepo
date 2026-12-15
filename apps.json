@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AR Trace Projector & Sketch",
+      "bundleIdentifier": "com.oristudios.skethapp",
+      "developerName": "ZipoApps",
+      "subtitle": "Project any image and trace it on paper, walls, or canvas",
+      "localizedDescription": "AR Trace Projector & Sketch turns your iPhone into a tracing projector, letting you project any photo onto paper, a wall, a board, or a canvas and follow the outline to sketch it step by step. This enhanced build unlocks all premium features, so you can use the full tracing toolkit without restrictions.\n\nWith the unlocked Pro features, you can project images onto almost any surface, use the grid layout to trace proportions and patterns accurately, and create clean outlines for portraits, designs, tattoos, crafts, and street-style artwork. Just pick an image, grab a pencil, pen, brush, or spray can, and start tracing. The app is ideal for beginners and experienced artists alike who want to learn sketching faster and produce impressive artwork with zero experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13594.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13596.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13595.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13598.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13599.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13597.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.9.5",
+      "versionDate": "2026-12-15T13:11:24.337+00:00",
+      "versionDescription": "Version 1.9.5 includes user experience improvements and unlocks all premium features for unrestricted tracing and sketching.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13600.ipa",
+      "size": 46783901,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.9.5",
+          "date": "2026-12-15T13:11:24.337+00:00",
+          "localizedDescription": "Version 1.9.5 includes user experience improvements and unlocks all premium features for unrestricted tracing and sketching.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13600.ipa",
+          "size": 46783901,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Pixel Lab: Logo & Flyer Maker",
       "bundleIdentifier": "com.business.pixellablogomaker",
       "developerName": "Hardik Changela",
@@ -30667,38 +30699,6 @@
           "localizedDescription": "Version 2.7.0 includes the free store modification, allowing you to obtain in-app purchases for free by tapping buy and then canceling the prompt.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07651.ipa",
           "size": 146572983,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Dead Ahead: Enforcers",
-      "bundleIdentifier": "com.mobirate.dacom",
-      "developerName": "ABE Entertainment Limited",
-      "subtitle": "Tactical survival with damage, defense & coin multipliers",
-      "localizedDescription": "Dead Ahead: Enforcers is a tactical 3D turn-based survival game set in a brutal, infected wasteland. Command a squad of eccentric survivors, use environmental cover, and execute precise skill combos on ever-shifting battlefields. This enhanced build includes gameplay modifiers that make your squad significantly more powerful.\n\nDamage multiplier boosts your team's attack power, letting you take down infected and enemy forces faster. Defense multiplier strengthens your units' resilience so they can withstand tougher encounters. Coin multiplier accelerates resource collection, helping you upgrade and expand your squad more quickly. All ads have been removed for uninterrupted play.\n\nWhether you're a veteran of the Dead Ahead universe or a newcomer, these tweaks let you focus on strategy and story without the usual grind or interruptions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07494.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07493.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07492.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07495.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07497.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07496.jpg"
-      ],
-      "category": "Games",
-      "version": "0.41.0",
-      "versionDate": "2026-12-14T09:27:03.1+00:00",
-      "versionDescription": "Version 0.41.0 includes damage, defense, and coin multipliers plus ad removal for an enhanced tactical experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07498.ipa",
-      "size": 525661440,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.41.0",
-          "date": "2026-12-14T09:27:03.1+00:00",
-          "localizedDescription": "Version 0.41.0 includes damage, defense, and coin multipliers plus ad removal for an enhanced tactical experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07498.ipa",
-          "size": 525661440,
           "minOSVersion": "15.0"
         }
       ]
