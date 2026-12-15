@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Endless AI Video Loops",
+      "bundleIdentifier": "com.gsurma.endless",
+      "developerName": "Gsurma",
+      "subtitle": "Create seamless looping videos with premium features unlocked",
+      "localizedDescription": "Endless AI Video Loops is a creative video tool designed to turn your clips into smooth, endlessly repeating loops. This enhanced build unlocks the app's premium features so you can access the full looping toolkit without restrictions.\n\nThe tweaked version includes all Pro features unlocked, allowing you to create and export seamless video loops with no purchase required. Stability fixes are also included to help the app run reliably on your device.",
+      "iconURL": "",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.3",
+      "versionDate": "2026-12-15T14:35:17.656+00:00",
+      "versionDescription": "Version 1.3 includes all premium features unlocked and stability improvements for a smoother looping experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13814.ipa",
+      "size": 29045996,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.3",
+          "date": "2026-12-15T14:35:17.656+00:00",
+          "localizedDescription": "Version 1.3 includes all premium features unlocked and stability improvements for a smoother looping experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13814.ipa",
+          "size": 29045996,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AI Dreamer - AI Art Creator",
       "bundleIdentifier": "gs.dreamer",
       "developerName": "AI Dreamer",
@@ -30481,38 +30507,6 @@
           "localizedDescription": "Updated to version 2.13 with unlimited coins, no ads, and the fourth nest unlocked.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08056.ipa",
           "size": 128173591,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Crash Cat: Zombie Survivor",
-      "bundleIdentifier": "com.cookapps.catsurvivor",
-      "developerName": "PurpleCow Games Inc.",
-      "subtitle": "Zombie survival with god mode, damage & coin multipliers",
-      "localizedDescription": "Crash Cat: Zombie Survivor is a physics-based roguelite where you drive a heavily armed truck through endless zombie hordes. This enhanced build includes a built-in mod menu that makes every run more forgiving and rewarding.\n\nWith the included tweaks you can enable never-die mode to survive every encounter without fear of failure, activate a damage multiplier to double your ramming impact and firepower, and boost your coin earnings to unlock upgrades faster. A coin freeze option lets you lock your current balance to prevent accidental spending. All mods are toggled through the in-game menu, so you can customize your experience on the fly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07989.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07991.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08002.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07997.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07992.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07994.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.39",
-      "versionDate": "2026-12-14T09:33:44.332+00:00",
-      "versionDescription": "Version 1.0.39 includes the mod menu with never-die, damage multiplier, coin multiplier, and coin freeze options. Also adds Stage 8 and Bounty Auto Mode.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08006.ipa",
-      "size": 184478099,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.39",
-          "date": "2026-12-14T09:33:44.332+00:00",
-          "localizedDescription": "Version 1.0.39 includes the mod menu with never-die, damage multiplier, coin multiplier, and coin freeze options. Also adds Stage 8 and Bounty Auto Mode.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08006.ipa",
-          "size": 184478099,
           "minOSVersion": "15.0"
         }
       ]
