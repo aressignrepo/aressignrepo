@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AI Captions for Videos: VidCap",
+      "bundleIdentifier": "io.fadel.VidCap",
+      "developerName": "Fadel.io OU",
+      "subtitle": "AI video captions & translation with premium unlocked",
+      "localizedDescription": "VidCap adds accurate automatic subtitles to your videos in seconds, helping you boost engagement on Instagram, TikTok, and other social platforms. This enhanced build unlocks premium features, including AI-powered video translation, so you can reach a global audience without limitations.\n\nWith premium activated, you can translate videos using AI, generate ultra-accurate captions in over 100 languages, and enjoy unlimited video duration. Customize text fonts, styles, and animations, add your own logo or watermark, and preview your design before exporting.\n\nAdditional premium capabilities include AI Eye Contact, video teleprompter, background noise removal, custom video backgrounds, 4K export, and transcription export in Text, SRT, and VTT formats.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11014.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11019.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11016.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11017.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11015.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11018.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.236",
+      "versionDate": "2026-12-15T04:41:38.371+00:00",
+      "versionDescription": "Premium features activated, including AI video translation. Bug fixes and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11020.ipa",
+      "size": 38617563,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "1.0.236",
+          "date": "2026-12-15T04:41:38.371+00:00",
+          "localizedDescription": "Premium features activated, including AI video translation. Bug fixes and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11020.ipa",
+          "size": 38617563,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Moon Phase Calendar Plus",
       "bundleIdentifier": "nz.co.petesmith.moonphasefree",
       "developerName": "Fascinating Projects",
@@ -30770,38 +30802,6 @@
           "localizedDescription": "Bug fixes and refinements for a smoother racing experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04781.ipa",
           "size": 518165462,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Charrua Soccer",
-      "bundleIdentifier": "com.batovi.soccer19",
-      "developerName": "BATOVI Games Studio",
-      "subtitle": "Arcade soccer with tournaments, career mode & party fun",
-      "localizedDescription": "Charrua Soccer is a fast-paced arcade soccer game that captures the fun and adrenaline of the sport. This version delivers the complete arcade experience with all the exciting modes and features intact, ready for you to enjoy on your device.\n\nJump into friendly matches, penalty shootouts, or compete in major tournaments like the Charrua Tournament, European and American Cups, and the Global Cup. Build your own team from scratch in Career Mode and lead them to glory. Challenge friends in two-player mode or host party tournaments for hilarious multiplayer fun. With themed events, retro cups, and both male and female leagues, there's always a new challenge waiting.\n\nWhether you're playing solo or with friends, Charrua Soccer offers intuitive controls, vibrant visuals, and endless replayability. Experience the pure joy of arcade soccer today.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04755.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04756.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04757.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04758.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04754.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04759.jpg"
-      ],
-      "category": "Games",
-      "version": "8.76",
-      "versionDate": "2026-12-14T08:22:41.508+00:00",
-      "versionDescription": "This update brings the full arcade soccer experience with all game modes and tournaments available. Enjoy the complete Charrua Soccer package with no modifications.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04760.ipa",
-      "size": 608089587,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "8.76",
-          "date": "2026-12-14T08:22:41.508+00:00",
-          "localizedDescription": "This update brings the full arcade soccer experience with all game modes and tournaments available. Enjoy the complete Charrua Soccer package with no modifications.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04760.ipa",
-          "size": 608089587,
           "minOSVersion": "10.0"
         }
       ]
