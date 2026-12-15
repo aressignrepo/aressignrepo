@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Moomin: Midsummer Madness",
+      "bundleIdentifier": "org.nxnative.010009e0263ca000",
+      "developerName": "Nintendo",
+      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
+      "localizedDescription": "Moomin: Midsummer Madness brings the charming Nintendo Switch adventure to iPhone. This build is a port of the original Switch game, allowing you to enjoy the whimsical world of the Moomins on your phone.\n\nThis version is specifically designed to run on iPhone 16 and newer models, and it requires iOS 26 or later. No additional tweaks or modifications are included; it is a direct port of the game for compatible devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09698.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-15T03:04:35.847+00:00",
+      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09699.ipa",
+      "size": 1314165107,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-15T03:04:35.847+00:00",
+          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09699.ipa",
+          "size": 1314165107,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "NieR: Automata - The End of YoRHa Edition",
       "bundleIdentifier": "org.nxnative.0100B8E016F76000",
       "developerName": "NxNative",
@@ -30864,38 +30890,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03157.ipa",
           "size": 400872595,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Text to Speech: Read Out Loud",
-      "bundleIdentifier": "com.mindateq.texttospeech",
-      "developerName": "AppLiks Sp. z O.O.",
-      "subtitle": "Unlock all premium features for text-to-speech conversion",
-      "localizedDescription": "Text to Speech: Read Out Loud converts any text into natural-sounding speech in multiple languages. This enhanced build unlocks all premium features, so you can enjoy the full experience without restrictions.\n\nSimply tap Buy and then Cancel to activate the unlocked features. You can type or paste text, scan pages, add photos, or import websites, emails, notes, e-books, PDFs, and documents. The app recognizes the text and reads it aloud at your preferred speed, with automatic scrolling and a choice of voices and languages.\n\nBuild your personal audio library, convert images to audio, and listen to any content hands-free. All premium capabilities are available in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03275.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03277.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03276.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03278.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03280.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03279.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.2.1",
-      "versionDate": "2026-12-14T08:04:10.696+00:00",
-      "versionDescription": "Premium features unlocked. Tap Buy and then Cancel to activate.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03282.ipa",
-      "size": 236187205,
-      "minOSVersion": "18.6",
-      "versions": [
-        {
-          "version": "1.2.1",
-          "date": "2026-12-14T08:04:10.696+00:00",
-          "localizedDescription": "Premium features unlocked. Tap Buy and then Cancel to activate.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03282.ipa",
-          "size": 236187205,
-          "minOSVersion": "18.6"
         }
       ]
     }
