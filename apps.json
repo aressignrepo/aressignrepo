@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "InCollage",
+      "bundleIdentifier": "PhotoEditor.PhotoCollage.inCollage",
+      "developerName": "InCollage",
+      "subtitle": "Premium photo collage maker with unlocked editing tools",
+      "localizedDescription": "InCollage is a powerful photo editing and collage creation app that lets you combine multiple images into stunning layouts, design posters, and enhance your photos with a wide range of creative tools. This enhanced build unlocks all premium features, giving you full access to advanced editing options, exclusive filters, and professional templates without any restrictions.\n\nWith premium activated, you can enjoy ad-free editing, unlimited access to premium collage layouts, advanced photo effects, text overlays, stickers, and high-resolution export. Create beautiful posters, social media graphics, and personalized collages with ease. The app also includes tools for cropping, rotating, adjusting brightness and contrast, and applying artistic filters to make your photos stand out.\n\nWhether you're a casual user or a design enthusiast, this unlocked version provides everything you need to turn your photos into works of art. No subscriptions or in-app purchases required—just install and start creating.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11327.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.2.71",
+      "versionDate": "2026-12-15T04:56:56.761+00:00",
+      "versionDescription": "Premium features activated. Enjoy full access to all editing tools, collage layouts, and poster creation features without ads or restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11328.ipa",
+      "size": 95438635,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.2.71",
+          "date": "2026-12-15T04:56:56.761+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full access to all editing tools, collage layouts, and poster creation features without ads or restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11328.ipa",
+          "size": 95438635,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Athkari Premium",
       "bundleIdentifier": "com.mbh.athkari",
       "developerName": "MBH LTD",
@@ -30750,38 +30776,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05188.ipa",
           "size": 33522803,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "NGL: ask me anything",
-      "bundleIdentifier": "fun.ask",
-      "developerName": "NGL Labs, LLC",
-      "subtitle": "Anonymous Q&A app with Pro features unlocked",
-      "localizedDescription": "NGL lets you share a link and receive anonymous answers and messages from friends directly to your story. This enhanced build unlocks the premium Pro features so you can enjoy the full experience without a subscription.\n\nWith Pro features unlocked, you get exclusive access to Pro games, hints about who sent each message, and early access to new features. Simply share your NGL link, let friends respond, and view all responses in the app. If the unlocked features do not appear immediately, close the app completely and reopen it to refresh your access.\n\nAll standard NGL functionality remains intact, including anonymous messaging and story integration, now with the added benefits of the Pro tier.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05124.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05125.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05127.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05128.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05129.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05126.jpg"
-      ],
-      "category": "Social",
-      "version": "6.2.114",
-      "versionDate": "2026-12-14T08:30:36.156+00:00",
-      "versionDescription": "Updated to version 6.2.114 with Pro features unlocked. If features do not appear, restart the app to activate them.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05142.ipa",
-      "size": 111941635,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "6.2.114",
-          "date": "2026-12-14T08:30:36.156+00:00",
-          "localizedDescription": "Updated to version 6.2.114 with Pro features unlocked. If features do not appear, restart the app to activate them.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05142.ipa",
-          "size": 111941635,
-          "minOSVersion": "15.0"
         }
       ]
     }
