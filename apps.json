@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "AM2R",
+      "bundleIdentifier": "org.nxnative.05450b00ba020000",
+      "developerName": "Nintendo Switch Games",
+      "subtitle": "Metroid fan game ported to iPhone with enhanced controls",
+      "localizedDescription": "AM2R (Another Metroid 2 Remake) is a fan-made remake of the classic Metroid II: Return of Samus, now ported to iPhone. This build brings the full adventure to mobile with optimized touch controls and support for newer devices.\n\nThis version is specifically built for iPhone 16 and newer models, requiring iOS 26 or later. It includes the complete game with all areas, bosses, and upgrades intact, along with touch-friendly controls and support for external gamepads. The port maintains the original's high-quality pixel art, soundtrack, and smooth gameplay.\n\nExperience Samus's mission to eradicate the Metroids on SR388 in this faithful remake, now playable on your iPhone with enhanced performance and compatibility.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09195.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.5.2",
+      "versionDate": "2026-12-15T00:31:13.443+00:00",
+      "versionDescription": "Initial release of AM2R 1.5.2 for iPhone, optimized for iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09196.ipa",
+      "size": 123820985,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.5.2",
+          "date": "2026-12-15T00:31:13.443+00:00",
+          "localizedDescription": "Initial release of AM2R 1.5.2 for iPhone, optimized for iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09196.ipa",
+          "size": 123820985,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Heroes of Loot 2",
       "bundleIdentifier": "org.nxnative.01007870141de000",
       "developerName": "NXNative",
@@ -31138,38 +31164,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02481.ipa",
           "size": 348918315,
           "minOSVersion": "13.6"
-        }
-      ]
-    },
-    {
-      "name": "English Mastery: TOEIC & IELTS",
-      "bundleIdentifier": "com.TOEICFullTest",
-      "developerName": "Doan Dat",
-      "subtitle": "Unlocked premium features for TOEIC & IELTS prep",
-      "localizedDescription": "English Mastery is a complete TOEIC and IELTS preparation course on your phone, with full mock tests, skill lessons, and a dashboard that shows where you stand. This enhanced build unlocks all premium features so you can access every test, lesson, and tool without restrictions.\n\nAll TOEIC Listening & Reading full tests, mini tests, and practice by Part 1–7 are available, along with Speaking & Writing tasks with timers, recording, sample answers, and rubric-based self-scoring. IELTS Academic and General Training modules are fully unlocked, including Listening, Reading, Writing, Speaking, and mock exams with estimated band scores.\n\nVocabulary tools, flashcards, dictionary, word sets, mistakes list, and all other premium content are included. No ads or paywalls interrupt your study.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02678.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02682.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02679.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02683.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02681.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02680.jpg"
-      ],
-      "category": "Education",
-      "version": "5.1.4",
-      "versionDate": "2026-12-14T07:58:26.032+00:00",
-      "versionDescription": "Unlocked all premium features for complete TOEIC and IELTS preparation.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02684.ipa",
-      "size": 50811480,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "5.1.4",
-          "date": "2026-12-14T07:58:26.032+00:00",
-          "localizedDescription": "Unlocked all premium features for complete TOEIC and IELTS preparation.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02684.ipa",
-          "size": 50811480,
-          "minOSVersion": "15.5"
         }
       ]
     }
