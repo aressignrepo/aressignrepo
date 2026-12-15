@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Panorama Designer Pro",
+      "bundleIdentifier": "com.rommanapps.panorama",
+      "developerName": "Romman Smart Applications LLC",
+      "subtitle": "Unlocked photo editor with pro effects, blending & text tools",
+      "localizedDescription": "Panorama Designer Pro is a comprehensive Arabic photo editing studio that goes far beyond basic filters. This enhanced build unlocks all premium features, giving you full access to professional visual effects, advanced image processing, and creative tools to craft cinematic, Hollywood-style visuals and optical illusions that impress your friends.\n\nWith the full feature set unlocked, you can blend up to 9 photos into a single composition, apply stunning color and beauty effects, add professional text overlays, and experiment with creative visual tricks. The intuitive interface makes it easy to edit your photos and share them directly to social media platforms like Facebook, Twitter, Instagram, WhatsApp, or via email. Join a community of professional artists and create stunning graphics with Panorama Designer Pro.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14156.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14158.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14155.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14157.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14159.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.30",
+      "versionDate": "2026-12-15T16:15:27.446+00:00",
+      "versionDescription": "Version 1.30 includes general improvements and performance enhancements, with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14160.ipa",
+      "size": 53963819,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.30",
+          "date": "2026-12-15T16:15:27.446+00:00",
+          "localizedDescription": "Version 1.30 includes general improvements and performance enhancements, with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14160.ipa",
+          "size": 53963819,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Disflow - Motion Image Editor",
       "bundleIdentifier": "io.nixes.Disflow",
       "developerName": "Nixes",
@@ -30375,38 +30406,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08487.ipa",
           "size": 250488002,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Dubai+",
-      "bundleIdentifier": "com.endavomedia.dmiondemand",
-      "developerName": "Dubai Media Incorporated (DMI)",
-      "subtitle": "Ad-free streaming of movies, series, and dubbed shows",
-      "localizedDescription": "Dubai+ is a leading Middle Eastern entertainment platform offering a vast library of original Arabic productions, exclusive movies and series, and live sports broadcasts. This enhanced version removes all advertisements, providing uninterrupted viewing of series, films, and dubbed content.\n\nEnjoy a seamless streaming experience with no ad interruptions. Watch your favorite dramas, action, comedy, and romance titles from a library of over 30,000 hours, including content before it airs on TV. The ad-free modification ensures that every episode and movie plays smoothly without commercial breaks.\n\nThis build includes the core Dubai+ experience with all ads removed, allowing you to focus on the entertainment. Dive into exclusive original productions and live events without any distractions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08475.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08478.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08474.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08477.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08476.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08479.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "10.9.1",
-      "versionDate": "2026-12-14T19:26:23.143+00:00",
-      "versionDescription": "This version includes the removal of all advertisements for an uninterrupted viewing experience. Performance enhancements and bug fixes from the latest update are also included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08480.ipa",
-      "size": 67396176,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "10.9.1",
-          "date": "2026-12-14T19:26:23.143+00:00",
-          "localizedDescription": "This version includes the removal of all advertisements for an uninterrupted viewing experience. Performance enhancements and bug fixes from the latest update are also included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08480.ipa",
-          "size": 67396176,
-          "minOSVersion": "13.0"
         }
       ]
     }
