@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Heroes of Loot 2",
+      "bundleIdentifier": "org.nxnative.01007870141de000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch dungeon crawler ported for iPhone 16 and iOS 26+",
+      "localizedDescription": "Heroes of Loot 2 is a fast-paced action dungeon crawler where you battle through procedurally generated dungeons, defeat monsters, and collect loot. This build is a Nintendo Switch game port packaged as an IPA for iOS devices.\n\nThis version is designed to run on iPhone 16 and newer models and requires iOS 26.0 or later. It delivers the full Heroes of Loot 2 experience with twin-stick style combat, endless dungeon crawling, and chaotic loot-filled action.\n\nNote: This is a ported Nintendo Switch game and is not an App Store release. Compatibility is limited to iPhone 16 and above running iOS 26 or higher.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09193.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T00:29:27.201+00:00",
+      "versionDescription": "Initial release of Heroes of Loot 2 version 1.0.0 for iOS. This Nintendo Switch port is compatible with iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09194.ipa",
+      "size": 65149003,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T00:29:27.201+00:00",
+          "localizedDescription": "Initial release of Heroes of Loot 2 version 1.0.0 for iOS. This Nintendo Switch port is compatible with iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09194.ipa",
+          "size": 65149003,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Sonic 1 SMS Remake",
       "bundleIdentifier": "org.nxnative.0500595c59ca0000",
       "developerName": "Sonic SMS Remake Team",
@@ -31144,38 +31170,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02684.ipa",
           "size": 50811480,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Spotify: Music and Podcasts",
-      "bundleIdentifier": "com.spotify.client",
-      "developerName": "Spotify",
-      "subtitle": "Ad-free Spotify with unlimited skips and very high audio",
-      "localizedDescription": "Spotify gives you instant access to millions of songs, albums, podcasts, and audiobooks. This enhanced build removes ads, unlocks unlimited track skips, and enables very high audio quality so you can enjoy your music without interruptions.\n\nWith the tweaks included in this version, you can skip tracks freely, listen without ad breaks, and stream at the highest available audio quality. The app keeps the familiar Spotify experience while adding these premium-style capabilities.\n\nExplore curated playlists, discover new artists, and build your own library with the freedom of an ad-free listening session.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02616.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02618.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02617.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02619.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02620.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02615.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "9.2.2",
-      "versionDate": "2026-12-14T07:58:18.976+00:00",
-      "versionDescription": "This version includes unlimited skips, ad removal, and very high audio quality enabled.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02621.ipa",
-      "size": 134513784,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "9.2.2",
-          "date": "2026-12-14T07:58:18.976+00:00",
-          "localizedDescription": "This version includes unlimited skips, ad removal, and very high audio quality enabled.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02621.ipa",
-          "size": 134513784,
-          "minOSVersion": "15.0"
         }
       ]
     }
