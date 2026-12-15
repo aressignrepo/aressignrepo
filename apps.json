@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Daily Picture - Selfie a day",
+      "bundleIdentifier": "com.jarustudios.DailyPicture",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Unlocked premium: design, edit & export selfie videos",
+      "localizedDescription": "Daily Picture helps you document your journey by taking matching selfies over time and turning them into a slideshow video. This enhanced build unlocks all premium features, giving you full access to advanced photo design and editing tools so you can customize every picture before exporting.\n\nWith the premium features unlocked, you can design and edit your images with filters, adjustments, and creative effects, then export your journey as a high-quality video. Set custom reminders to never miss a day, and enjoy a completely offline experience that respects your privacy. All pro capabilities are available without any in-app purchases.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13179.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13178.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13181.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13180.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.341",
+      "versionDate": "2026-12-15T11:22:14.303+00:00",
+      "versionDescription": "Premium features unlocked. Improvements to the user interface and asset quality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13182.ipa",
+      "size": 8229345,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.341",
+          "date": "2026-12-15T11:22:14.303+00:00",
+          "localizedDescription": "Premium features unlocked. Improvements to the user interface and asset quality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13182.ipa",
+          "size": 8229345,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Compressor: Photos & Pictures",
       "bundleIdentifier": "com.jarustudios.ImageCompressor",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30733,38 +30763,6 @@
           "localizedDescription": "Version 1.0.18 includes damage, defense, attack speed, and movement speed multipliers, plus an ad-free experience. The base game adds calmer onboarding guides and lets returning players collect rewards first without interruptions.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07109.ipa",
           "size": 499488877,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Zoo Life: Animal Park Game",
-      "bundleIdentifier": "com.sparklingsociety.zoolifeanimalparkgame",
-      "developerName": "Sparkling Society Games B.V.",
-      "subtitle": "Build your dream zoo with free in-app purchases",
-      "localizedDescription": "Zoo Life: Animal Park Game is a zoo simulation where you build and manage your own animal park, breed cute baby animals, and attract visitors from around the world. This enhanced version includes a free store, allowing you to make in-app purchases without spending real money—simply complete the purchase and cancel to get the items for free.\n\nEnjoy all the core features of the game, including offline play, hundreds of animals to collect, and detailed park customization. With the free store modification, you can unlock premium content, speed up progress, and expand your zoo more easily. Build the best zoo ever and become the ultimate park manager.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07130.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07125.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07124.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07126.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07127.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07129.jpg"
-      ],
-      "category": "Games",
-      "version": "5.10.2",
-      "versionDate": "2026-12-14T09:16:17.145+00:00",
-      "versionDescription": "Version 5.10.2 includes various performance improvements and bug fixes, plus the free store modification for unlimited purchases.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07135.ipa",
-      "size": 253525464,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.10.2",
-          "date": "2026-12-14T09:16:17.145+00:00",
-          "localizedDescription": "Version 5.10.2 includes various performance improvements and bug fixes, plus the free store modification for unlimited purchases.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07135.ipa",
-          "size": 253525464,
           "minOSVersion": "15.0"
         }
       ]
