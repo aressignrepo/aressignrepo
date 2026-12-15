@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Preview it - Planner, Schedule",
+      "bundleIdentifier": "com.sontsao.planner",
+      "developerName": "Cogvance Inc",
+      "subtitle": "Unlocked premium Instagram grid planner with templates",
+      "localizedDescription": "Preview it is an Instagram feed planner that helps you design and schedule a beautiful profile before you post. This enhanced build unlocks all premium features, giving you full access to the complete template library and every customization option without restrictions.\n\nUse aesthetic, ready-made templates to visualize your grid, rearrange up to nine photos at once, and fine-tune your layout with unique photo editing tools. Schedule posts in advance and receive push notifications when it is time to publish, all without creating an account so your data stays private. The clean, modern interface makes it quick to plan content and preview exactly how your profile will look.\n\nThis version includes all premium templates and features unlocked, so you can explore every design option and build a standout Instagram presence from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14931.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14932.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14935.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14936.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14934.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14933.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.10",
+      "versionDate": "2026-12-15T18:18:35.132+00:00",
+      "versionDescription": "Version 1.0.10 includes bug fixes and unlocks all premium features and templates for unrestricted use.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14937.ipa",
+      "size": 47162038,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.10",
+          "date": "2026-12-15T18:18:35.132+00:00",
+          "localizedDescription": "Version 1.0.10 includes bug fixes and unlocks all premium features and templates for unrestricted use.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14937.ipa",
+          "size": 47162038,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "KapiCam - Filters for Pictures",
       "bundleIdentifier": "net.pixeltouch.filters",
       "developerName": "Sohel Ibna Saad",
@@ -30625,32 +30657,6 @@
           "localizedDescription": "Version 2.43 of High Sea Saga DX, packaged as a Nintendo Switch port for iPhone 16 and newer devices running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09087.ipa",
           "size": 60604460,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Death or Treat",
-      "bundleIdentifier": "org.nxnative.01002aa01b44e000",
-      "developerName": "Nintendo Switch Port",
-      "subtitle": "Nintendo Switch action roguelite port for iPhone 16 and iOS 26+",
-      "localizedDescription": "Death or Treat is a fast-paced 2D action roguelite where you play as a ghostly hero fighting through procedurally generated worlds to save Halloween. This build is a Nintendo Switch game port packaged as an IPA for iPhone 16 and newer devices running iOS 26 or later.\n\nExplore hand-drawn environments, battle hordes of enemies with melee and ranged attacks, collect upgrades, and face challenging bosses. The port preserves the original Switch gameplay and content without additional modifications.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09084.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T23:22:50.226+00:00",
-      "versionDescription": "Initial 1.0.0 release of the Nintendo Switch port. Works on iPhone 16 and newer devices with iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09085.ipa",
-      "size": 781651996,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-14T23:22:50.226+00:00",
-          "localizedDescription": "Initial 1.0.0 release of the Nintendo Switch port. Works on iPhone 16 and newer devices with iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09085.ipa",
-          "size": 781651996,
           "minOSVersion": "26.0"
         }
       ]
