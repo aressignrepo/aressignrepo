@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "SOLATERIA",
+      "bundleIdentifier": "org.nxnative.01000d7024c08000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game port for iPhone 16 and iOS 26+",
+      "localizedDescription": "SOLATERIA is a Nintendo Switch game brought to iPhone as a standalone IPA. This build lets you play the full game directly on supported devices without needing a Switch console.\n\nThis port is designed for iPhone 16 and newer models and requires iOS 26 or later. It includes the complete game experience in a single installable package, with no additional tweaks or modifications applied.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09710.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.5",
+      "versionDate": "2026-12-15T03:28:25.938+00:00",
+      "versionDescription": "Initial release of SOLATERIA version 1.0.5 for iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09711.ipa",
+      "size": 1557892837,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-15T03:28:25.938+00:00",
+          "localizedDescription": "Initial release of SOLATERIA version 1.0.5 for iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09711.ipa",
+          "size": 1557892837,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Into the Dead 2",
       "bundleIdentifier": "org.nxnative.01000f700dece000",
       "developerName": "Prodigy Design Limited",
@@ -30829,38 +30855,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03449.ipa",
           "size": 88262834,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Phone Tracker - GPS Location",
-      "bundleIdentifier": "com.lt.location.tracker.app",
-      "developerName": "ZED LATINOAMERICA",
-      "subtitle": "Real-time GPS tracking with premium features unlocked",
-      "localizedDescription": "Phone Tracker is a GPS tracking app and family locator that helps you share live locations with family and friends who have installed the app and accepted your invitation to join a private circle. This enhanced build unlocks premium features, giving you full access to advanced tracking capabilities without restrictions.\n\nWith premium features unlocked, you can enjoy real-time GPS tracking, location history, smart alerts, and emergency safety features. Stay informed when your kids arrive at school, check on loved ones, or locate a misplaced phone with seamless and reliable location sharing.\n\nThis version provides an ad-free experience and removes limitations, ensuring smooth and uninterrupted tracking for your entire circle.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03416.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03420.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03429.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03418.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03422.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03423.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "3.1.0",
-      "versionDate": "2026-12-14T08:04:45.9+00:00",
-      "versionDescription": "Premium features unlocked for full access to real-time tracking and safety tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03450.ipa",
-      "size": 100797419,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "3.1.0",
-          "date": "2026-12-14T08:04:45.9+00:00",
-          "localizedDescription": "Premium features unlocked for full access to real-time tracking and safety tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03450.ipa",
-          "size": 100797419,
-          "minOSVersion": "16.0"
         }
       ]
     }
