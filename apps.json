@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "1Blocker Ad Blocker",
+      "bundleIdentifier": "com.khanov.BlockerX",
+      "developerName": "1Blocker LLC",
+      "subtitle": "Premium ad blocker with all features unlocked",
+      "localizedDescription": "1Blocker lets you block obtrusive ads, sneaky trackers, and annoying elements on websites. This enhanced build unlocks all Premium features, giving you the complete ad-blocking experience without any limitations.\n\nWith Premium activated, you get access to the full set of blocking rules and customization options. The app remains lightweight and native, extending Safari naturally without draining your battery. Blocking is super fast because Safari handles it directly using the filters provided by 1Blocker.\n\nEnjoy a cleaner, faster, and more private browsing experience with all premium capabilities enabled in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11000.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11001.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11004.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11005.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11002.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11003.jpg"
+      ],
+      "category": "Utilities",
+      "version": "6.7",
+      "versionDate": "2026-12-15T04:40:56.524+00:00",
+      "versionDescription": "Premium features are now activated in this build, unlocking the full ad-blocking experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11006.ipa",
+      "size": 61524443,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "6.7",
+          "date": "2026-12-15T04:40:56.524+00:00",
+          "localizedDescription": "Premium features are now activated in this build, unlocking the full ad-blocking experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11006.ipa",
+          "size": 61524443,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "CutStory Reels & Story Maker",
       "bundleIdentifier": "com.highglossy.cutStory",
       "developerName": "Highglossy FZE",
@@ -30770,38 +30802,6 @@
           "localizedDescription": "Version 10.6.0 includes new puzzle stages and weekend multiplayer events. Update to unlock fresh content and continue building your zoo.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04753.ipa",
           "size": 464597200,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Unpacking+",
-      "bundleIdentifier": "com.humblebundle.unpackingplus",
-      "developerName": "Humble Bundle",
-      "subtitle": "Zen puzzle game about unpacking and arranging a home",
-      "localizedDescription": "Unpacking+ is the award-winning zen puzzle game about the familiar experience of pulling possessions out of boxes and fitting them into a new home. Part block-fitting puzzle and part home decoration, you create a satisfying living space while learning clues about the life you're unpacking. This build is the complete Apple Arcade edition, ready to play without any additional unlocks.\n\nOver the course of eight house moves, you experience a sense of intimacy with a character you never see and a story you're never told. There are no timers, meters, or scores, so you can play at your own pace. Explore domestic environments with all their nooks and crannies as you stack plates, hang towels, and arrange bookshelves, discovering a character's story through the items they keep.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04796.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04797.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04798.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04800.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04799.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04801.jpg"
-      ],
-      "category": "Games",
-      "version": "1.2",
-      "versionDate": "2026-12-14T08:22:08.984+00:00",
-      "versionDescription": "Version 1.2 includes the full Unpacking+ experience with all house moves and items available.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04802.ipa",
-      "size": 340245216,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.2",
-          "date": "2026-12-14T08:22:08.984+00:00",
-          "localizedDescription": "Version 1.2 includes the full Unpacking+ experience with all house moves and items available.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04802.ipa",
-          "size": 340245216,
           "minOSVersion": "10.0"
         }
       ]
