@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Photo Splitter: Picture Grids",
+      "bundleIdentifier": "com.jarustudios.PhotoSplitter",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Split photos into grids and place them in frames, with Pro unlocked",
+      "localizedDescription": "Photo Splitter helps you turn a single picture into a coordinated grid of image fragments that fill your Instagram profile mural or any multi-post layout. This enhanced build includes the full set of premium features unlocked, so you can use every grid layout and export option without restrictions.\n\nThe tweaked version adds the ability to place images inside frames, giving your split photos a polished, framed look before you share them. Choose from the available grid layouts, split your picture, and save the fragments to your camera roll or share them directly to Instagram and other apps in the correct order. All Pro features are unlocked in this build, including the frame placement tool and the complete layout selection.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13163.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13165.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13164.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13166.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1.362",
+      "versionDate": "2026-12-15T11:17:44.321+00:00",
+      "versionDescription": "Version 1.1.362 includes the unlocked Pro features and the ability to place images inside frames, along with general interface improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13167.ipa",
+      "size": 15015261,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.1.362",
+          "date": "2026-12-15T11:17:44.321+00:00",
+          "localizedDescription": "Version 1.1.362 includes the unlocked Pro features and the ability to place images inside frames, along with general interface improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13167.ipa",
+          "size": 15015261,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Background Eraser - PNG Maker",
       "bundleIdentifier": "com.jarustudios.BackgroundEraser",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30739,38 +30769,6 @@
           "localizedDescription": "Version 1.3.2 includes the mod menu with damage multiplier, defense multiplier, and never-die mode for enhanced gameplay.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06781.ipa",
           "size": 1125600619,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "TheoTown: City Simulator",
-      "bundleIdentifier": "io.blueflower.theotown.aios",
-      "developerName": "blueflower GmbH",
-      "subtitle": "Unlimited money, instant build, all buildings unlocked",
-      "localizedDescription": "TheoTown is a detailed city-building simulation in charming pixel art. Start with a small settlement and grow it into a thriving metropolis, one decision at a time. This enhanced build removes the usual limits, giving you unlimited money, doubled income, instant construction, and free water and power so you can build and expand without financial constraints.\n\nAll buildings and premium features are unlocked from the start, letting you place any structure immediately. Buildings never become abandoned, so your city stays stable and occupied. You can also control the speed of time to fast-forward or slow down the pace of your city's growth.\n\nZone residential, commercial, and industrial districts, design transportation networks with roads, highways, railways, buses, and airports, and respond to fires, crime, disease, and natural disasters. Construct famous landmarks and shape impressive skylines as your population grows.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07155.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07158.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07160.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07157.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07156.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07159.jpg"
-      ],
-      "category": "Games",
-      "version": "1.13.07",
-      "versionDate": "2026-12-14T09:15:40.69+00:00",
-      "versionDescription": "Enhanced version 1.13.07 with unlimited money, doubled income, instant build, free utilities, no building abandonment, time speed control, all buildings unlocked, and premium features enabled.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07164.ipa",
-      "size": 123822024,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.13.07",
-          "date": "2026-12-14T09:15:40.69+00:00",
-          "localizedDescription": "Enhanced version 1.13.07 with unlimited money, doubled income, instant build, free utilities, no building abandonment, time speed control, all buildings unlocked, and premium features enabled.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07164.ipa",
-          "size": 123822024,
           "minOSVersion": "15.0"
         }
       ]
