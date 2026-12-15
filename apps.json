@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sofascore: Live Sports Scores",
+      "bundleIdentifier": "com.SofaScore.iOS",
+      "developerName": "Sofascore",
+      "subtitle": "Live scores with unlocked premium features",
+      "localizedDescription": "Sofascore is a comprehensive live sports scores app covering soccer, basketball, tennis, and more. This enhanced build unlocks premium features, giving you full access to advanced statistics, detailed match insights, and an ad-free experience without any subscription.\n\nWith the premium features unlocked, you can dive deeper into every match with in-depth player ratings, heatmaps, attack momentum, and detailed statistics. Enjoy a cleaner interface free from ads, and get faster access to all the data you need to follow your favorite teams and leagues.\n\nStay on top of live scores, fixtures, and results from top competitions worldwide, including the Premier League, Champions League, NBA, NFL, and more. This version ensures you get the complete Sofascore experience with all premium capabilities enabled.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04037.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04042.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04040.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04044.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04043.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04041.jpg"
+      ],
+      "category": "Utilities",
+      "version": "26.10.26",
+      "versionDate": "2026-12-15T04:02:12.586+00:00",
+      "versionDescription": "Premium features activated in version 26.10.26. Enjoy unrestricted access to advanced stats and an ad-free experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10281.ipa",
+      "size": 93609028,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "26.10.26",
+          "date": "2026-12-15T04:02:12.586+00:00",
+          "localizedDescription": "Premium features activated in version 26.10.26. Enjoy unrestricted access to advanced stats and an ad-free experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10281.ipa",
+          "size": 93609028,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "InShot - Video Editor",
       "bundleIdentifier": "com.camerasideas.InstaShot",
       "developerName": "SHANTANU PTE. LTD.",
@@ -1860,38 +1892,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09874.ipa",
           "size": 171593351,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Sofascore: Live Sports Scores",
-      "bundleIdentifier": "com.SofaScore.iOS",
-      "developerName": "Sofascore",
-      "subtitle": "Live scores with unlocked premium features",
-      "localizedDescription": "Sofascore is a comprehensive live sports scores app covering soccer, basketball, tennis, and more. This enhanced build unlocks premium features, giving you full access to advanced statistics, detailed match insights, and an ad-free experience without any subscription.\n\nWith the premium features unlocked, you can dive deeper into every match with in-depth player ratings, heatmaps, attack momentum, and detailed statistics. Enjoy a cleaner interface free from ads, and get faster access to all the data you need to follow your favorite teams and leagues.\n\nStay on top of live scores, fixtures, and results from top competitions worldwide, including the Premier League, Champions League, NBA, NFL, and more. This version ensures you get the complete Sofascore experience with all premium capabilities enabled.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04037.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04042.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04040.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04044.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04043.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04041.jpg"
-      ],
-      "category": "Utilities",
-      "version": "26.11.09",
-      "versionDate": "2026-12-15T03:40:56.144+00:00",
-      "versionDescription": "Premium features are now activated in this build, giving you unrestricted access to live scores, advanced stats, and alerts. Updated to version 26.11.09 with full compatibility for iOS 18 and above.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09895.ipa",
-      "size": 98913881,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "26.11.09",
-          "date": "2026-12-15T03:40:56.144+00:00",
-          "localizedDescription": "Premium features are now activated in this build, giving you unrestricted access to live scores, advanced stats, and alerts. Updated to version 26.11.09 with full compatibility for iOS 18 and above.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09895.ipa",
-          "size": 98913881,
-          "minOSVersion": "18.0"
         }
       ]
     },
