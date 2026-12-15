@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Blur Photo",
+      "bundleIdentifier": "com.blurphoto.editor",
+      "developerName": "Artur Darbinyan",
+      "subtitle": "Blur backgrounds, faces & details with 25+ effects",
+      "localizedDescription": "Blur Photo makes it easy to blur backgrounds, faces, or any unwanted details you don't want others to see. This enhanced build unlocks all premium features, giving you full access to over 25 blur effects, including exclusive options, and 100+ premium filters without any subscription.\n\nWith intuitive controls, you can adjust brush size, zoom in for pixel-perfect edits, and fine-tune effect intensity. Instantly blur backgrounds with AI, censor faces, and apply effects like Gaussian Blur, Motion Blur, Zoom Blur, Pixelate, Chroma, Neon, and more. Transform your photos with a single tap using the premium filter collection.\n\nAll Pro features are unlocked in this version, so you can enjoy every blur effect and filter completely free.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15019.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15022.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15020.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15021.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.3",
+      "versionDate": "2026-12-15T18:39:59.468+00:00",
+      "versionDescription": "Version 2.3 includes all premium features unlocked, with performance and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15023.ipa",
+      "size": 43378496,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.3",
+          "date": "2026-12-15T18:39:59.468+00:00",
+          "localizedDescription": "Version 2.3 includes all premium features unlocked, with performance and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15023.ipa",
+          "size": 43378496,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Liit - Photo & Video Editor",
       "bundleIdentifier": "liit.photovideo.editor",
       "developerName": "DAZZ PTE. LTD.",
@@ -30655,38 +30685,6 @@
           "localizedDescription": "Premium features unlocked for full access to all programs and coaching tools.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09156.ipa",
           "size": 95789072,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Fieldrunners 2",
-      "bundleIdentifier": "fieldrunners2.iphone",
-      "developerName": "Subatomic Studios, LLC",
-      "subtitle": "Tower defense with God Mode, One Hit Kill, Infinite Money & Coins",
-      "localizedDescription": "Fieldrunners 2 is the acclaimed tower defense game where you build winding paths of devastating weapons to stop the fieldrunner invasion across grassy fields, deserts, cities, and a volcano lair. This enhanced build adds powerful hack features that let you dominate every level with ease.\n\nGod Mode makes your defenses invincible, while One Hit Kill lets any tower destroy enemies instantly. Infinite Money and Infinite Coins remove all resource limits, so you can build and upgrade without restriction. A Game Speed option lets you control the pace of battle, perfect for speeding through waves or slowing down intense moments.\n\nWith over 20 levels, puzzle and sudden death modes, and a full arsenal of weapons, this tweaked version gives you the freedom to experiment with strategies and enjoy the game without grinding.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09146.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09148.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09147.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09144.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09143.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09145.jpg"
-      ],
-      "category": "Games",
-      "version": "1.9.180456",
-      "versionDate": "2026-12-14T23:54:17.193+00:00",
-      "versionDescription": "Enhanced build with God Mode, One Hit Kill, Infinite Money, Infinite Coins, and Game Speed control.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09149.ipa",
-      "size": 143964167,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.9.180456",
-          "date": "2026-12-14T23:54:17.193+00:00",
-          "localizedDescription": "Enhanced build with God Mode, One Hit Kill, Infinite Money, Infinite Coins, and Game Speed control.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09149.ipa",
-          "size": 143964167,
           "minOSVersion": "10.0"
         }
       ]
