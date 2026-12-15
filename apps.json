@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Athkar - Azkar",
+      "bundleIdentifier": "com.fares.net.athkar",
+      "developerName": "Fares.net",
+      "subtitle": "Premium unlocked Islamic prayers, Quran & features",
+      "localizedDescription": "Athkar is a comprehensive Islamic app for daily prayers, Quran reading, and spiritual reminders. This enhanced build unlocks all premium features, giving you full access to the complete collection of Athkar, the Holy Quran, and many additional benefits without any subscription.\n\nWith premium activated, you can enjoy the entire library of morning and evening Athkar, Roquia, travel prayers, and the 99 Names of Allah. The app also includes accurate prayer times, Adhan notifications, Qibla direction, a digital counter, Hajj and Umrah guides, and iCloud sync across your devices.\n\nThis version removes all limitations, so you can use every feature freely, including custom Athkar creation, Apple Watch support, and dark mode, making it the perfect companion for your daily worship.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09572.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09576.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09574.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09575.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09571.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09573.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "10.2.2",
+      "versionDate": "2026-12-15T02:37:28.65+00:00",
+      "versionDescription": "Premium features activated. Enjoy full access to all Athkar, Quran, and exclusive tools without subscription.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09577.ipa",
+      "size": 170553532,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "10.2.2",
+          "date": "2026-12-15T02:37:28.65+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full access to all Athkar, Quran, and exclusive tools without subscription.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09577.ipa",
+          "size": 170553532,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "SCRL Photo Collage Maker",
       "bundleIdentifier": "com.dopedevelopment.Panels",
       "developerName": "SCRL AB",
@@ -30899,38 +30931,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03250.ipa",
           "size": 92276923,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "FluentPal - Get fluent faster",
-      "bundleIdentifier": "org.reactjs.native.example.FluentAI",
-      "developerName": "nam tran",
-      "subtitle": "Unlock all premium features and learn languages faster",
-      "localizedDescription": "FluentPal helps you get fluent faster with AI-powered conversation practice, instant feedback, and personalized lessons across 10 languages. This enhanced build unlocks all premium features so you can access the complete learning experience without restrictions.\n\nPractice with over 600 AI characters that feel like real native speakers, master 225+ real-life scenarios across 12 topics, and track your progress with detailed analytics. All premium capabilities are now open, giving you full access to intelligent conversation practice, context-aware AI, and personalized learning paths.\n\nWhether you're preparing for exams, improving business communication, or learning essential travel phrases, FluentPal provides the tools to speak with confidence. Enjoy the complete feature set with no limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03260.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03258.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03257.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03256.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03259.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03255.jpg"
-      ],
-      "category": "Education",
-      "version": "3.2.0",
-      "versionDate": "2026-12-14T08:03:03.474+00:00",
-      "versionDescription": "Unlocked all premium features for a complete language learning experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03261.ipa",
-      "size": 86318088,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "3.2.0",
-          "date": "2026-12-14T08:03:03.474+00:00",
-          "localizedDescription": "Unlocked all premium features for a complete language learning experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03261.ipa",
-          "size": 86318088,
-          "minOSVersion": "16.4"
         }
       ]
     }
