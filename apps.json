@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Add Text on Photo Fonts for IG",
+      "bundleIdentifier": "com.bitdance.igsticker",
+      "developerName": "Shuhuan Guan",
+      "subtitle": "Unlocked fonts & text tools for Instagram Stories",
+      "localizedDescription": "Add Text on Photo Fonts for IG is a photo and video editing companion designed to make your Instagram Stories and posts stand out with stylish typography and design elements. This enhanced build unlocks the premium features, giving you full access to the complete font library and exclusive design materials without any restrictions.\n\nWith the unlocked version, you can browse and use dozens of exquisite fonts—from handwriting and serif to bold, vintage, and calligraphy styles—along with thousands of design materials to elevate your social media content. The app integrates seamlessly with Instagram's story editor: simply open the Instagram STORY editor, launch the app, select your favorite font style, copy it, and paste it directly into the Instagram text tool. If the unlocked features do not appear immediately after installation, simply close the app from the background and reopen it to activate them.\n\nThis tweaked version removes all paywalls and limitations, providing an ad-free experience and access to every premium font and design asset. Whether you are creating quick snaps or detailed story layouts, the app offers a streamlined workflow that lets you design directly within Instagram without switching between complex editing tools.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15174.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15175.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15176.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15177.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15179.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15178.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.6.0",
+      "versionDate": "2026-12-15T19:23:24.848+00:00",
+      "versionDescription": "This version includes unlocked premium features and all font styles. If the unlocked features do not activate immediately, close the app from the background and reopen it. Also includes optimizations for text display, multi-line text sliding and zooming, Instagram font symbols, and a symbol calendar function.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15180.ipa",
+      "size": 100935807,
+      "minOSVersion": "11",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-15T19:23:24.848+00:00",
+          "localizedDescription": "This version includes unlocked premium features and all font styles. If the unlocked features do not activate immediately, close the app from the background and reopen it. Also includes optimizations for text display, multi-line text sliding and zooming, Instagram font symbols, and a symbol calendar function.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15180.ipa",
+          "size": 100935807,
+          "minOSVersion": "11"
+        }
+      ]
+    },
+    {
       "name": "Cinelight Photo & Video Editor",
       "bundleIdentifier": "com.museworks.FilmApp",
       "developerName": "MuseWorks, Inc.",
@@ -30756,32 +30788,6 @@
           "localizedDescription": "Initial release of Croc's World 5 for iPhone 16 and newer devices, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09235.ipa",
           "size": 368187334,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Werewolf Hunter: Survive The Howl",
-      "bundleIdentifier": "org.nxnative.010079c02352a000",
-      "developerName": "NXNative",
-      "subtitle": "Survive the night as a werewolf hunter in this Switch port",
-      "localizedDescription": "Werewolf Hunter: Survive The Howl is a tense survival game where you play as a hunter facing a night of werewolf attacks. This build is a Nintendo Switch game ported to iOS, bringing the full console experience to your iPhone.\n\nThis version is designed for iPhone 16 and newer models and requires iOS 26.0 or later to run. It includes the complete game as originally released on Nintendo Switch, with no additional modifications or injected tweaks.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09231.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T01:03:31.036+00:00",
-      "versionDescription": "Initial release of the Nintendo Switch port for iOS, version 1.0.0. Compatible with iPhone 16 and newer running iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09232.ipa",
-      "size": 934430344,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T01:03:31.036+00:00",
-          "localizedDescription": "Initial release of the Nintendo Switch port for iOS, version 1.0.0. Compatible with iPhone 16 and newer running iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09232.ipa",
-          "size": 934430344,
           "minOSVersion": "26.0"
         }
       ]
