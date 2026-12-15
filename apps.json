@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Radarbot Speed Camera GPS",
+      "bundleIdentifier": "com.iteration-mobile.radarbot-free-ww",
+      "developerName": "Iteration Mobile S.L",
+      "subtitle": "Premium unlocked radar & speed camera alerts",
+      "localizedDescription": "Radarbot is the essential driving companion that provides real-time alerts and offline detection for speed cameras, helping you avoid fines and drive more safely. This enhanced build unlocks all premium features, giving you full access to comprehensive camera and radar location detection without any subscription or in-app purchases.\n\nWith premium activated, you can detect fixed speed cameras, speed trap hotspots, tunnel cameras, average speed cameras, red light cameras, and school zone cameras. The app also alerts you to dangerous driving areas, seat belt and cell phone use cameras, potholes, and speed bumps. Simply tap Restore Purchases after installation to activate all premium features.\n\nEnjoy a safer, more peaceful driving experience with clear warnings before reaching any monitored zone, specific speed limit notifications for cars, motorcycles, trucks, and commercial vehicles, and reliable offline detection that works in any country.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11397.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11395.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11398.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11396.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11400.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11399.jpg"
+      ],
+      "category": "Utilities",
+      "version": "9.46",
+      "versionDate": "2026-12-15T05:05:11.604+00:00",
+      "versionDescription": "Premium features activated. Tap Restore Purchases after installation to unlock all radar and camera detection capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11401.ipa",
+      "size": 139210579,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "9.46",
+          "date": "2026-12-15T05:05:11.604+00:00",
+          "localizedDescription": "Premium features activated. Tap Restore Purchases after installation to unlock all radar and camera detection capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11401.ipa",
+          "size": 139210579,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "WhatsApp Watusi N",
       "bundleIdentifier": "net.whatsapp.WhatsApp",
       "developerName": "WhatsApp Inc.",
@@ -30747,38 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05095.ipa",
           "size": 491121749,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Jodel LRD",
-      "bundleIdentifier": "com.go-tellm.tellm",
-      "developerName": "The Jodel Venture GmbH",
-      "subtitle": "Enhanced Jodel with UUID unban, photo tools & app lock",
-      "localizedDescription": "Jodel is a hyperlocal community app that connects you with people around you to share news, ask questions, and discover what's happening nearby. This enhanced LRD build adds a powerful set of tweaks that give you more control and flexibility over your Jodel experience.\n\nWith this version, you can use UUID unban codes to regain access, upload photos directly from your camera roll, and save images from the timeline to your photo library. The tweak also removes image blur in the timeline, adds copy and paste functionality, and lets you lock the app with a passcode for extra privacy. You can even change your location and reset your Jodel account when needed.\n\nAll these features are integrated seamlessly, giving you a more customizable and private way to enjoy the Jodel community.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05207.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05208.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05211.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05212.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05210.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05209.jpg"
-      ],
-      "category": "Social",
-      "version": "7.167",
-      "versionDate": "2026-12-14T08:31:50.055+00:00",
-      "versionDescription": "Enhanced with UUID unban support, photo upload and save, blur removal, copy-paste, app lock, location change, and account reset features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05213.ipa",
-      "size": 84296987,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "7.167",
-          "date": "2026-12-14T08:31:50.055+00:00",
-          "localizedDescription": "Enhanced with UUID unban support, photo upload and save, blur removal, copy-paste, app lock, location change, and account reset features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05213.ipa",
-          "size": 84296987,
-          "minOSVersion": "16.0"
         }
       ]
     }
