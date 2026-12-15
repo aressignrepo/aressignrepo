@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "SmoothCapture",
+      "bundleIdentifier": "com.smoothcapture.ios",
+      "developerName": "Vu Nguyen",
+      "subtitle": "Turn screen recordings into polished demo videos with 3D iPhone frames",
+      "localizedDescription": "SmoothCapture transforms plain screen recordings into professional demo videos that people actually want to watch. Your recording is already in your camera roll, and SmoothCapture adds the polish: a beautiful background, a realistic 3D iPhone around your screen, smooth zoom on the important parts, and music to carry it. Import, tap a few times, export — that's the whole job. This build comes with all premium features unlocked.\n\nShow your app inside a lifelike 3D iPhone that you can spin and tilt to any angle, with metal that catches the light and glass that reflects like the real thing. Prefer the classic look? Flat frames are included too. Choose from dozens of hand-picked backgrounds, from soft gradients to nature and abstract art, and adjust padding, corners, and borders until the framing looks right. Drop a zoom on the timeline and it glides smoothly with no editing skills needed.\n\nAll premium features are unlocked in this version, giving you full access to the 3D device frames, background library, zoom and motion tools, and export options without restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13615.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13619.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13620.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13616.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13617.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13618.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T13:16:06.132+00:00",
+      "versionDescription": "Initial release of SmoothCapture 1.0.0 with all premium features unlocked, including 3D iPhone frames, background library, zoom and motion tools, and music support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13621.ipa",
+      "size": 71632908,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T13:16:06.132+00:00",
+          "localizedDescription": "Initial release of SmoothCapture 1.0.0 with all premium features unlocked, including 3D iPhone frames, background library, zoom and motion tools, and music support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13621.ipa",
+          "size": 71632908,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Reelsy Reel Maker IG Templates",
       "bundleIdentifier": "com.wotoapp.reelsy",
       "developerName": "Zed Italia S.r.l.",
@@ -30667,38 +30699,6 @@
           "localizedDescription": "Updated to version 2.106.19 with free store purchases enabled. Includes improved chat settings and multiplayer robustness.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07644.ipa",
           "size": 156614381,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Last Asylum: Plague",
-      "bundleIdentifier": "com.phs.global.ios",
-      "developerName": "WISENESS GAME ONLINE INTERNATIONAL LTD",
-      "subtitle": "Enhanced survival with super speed, instant heal & more",
-      "localizedDescription": "Last Asylum: Plague is a survival strategy game where you play as a plague doctor managing a sanctuary amid a devastating pandemic. This enhanced build includes a powerful mod menu that gives you super walking speed, extremely fast healing, and increased healing and coin collection range, allowing you to quickly gather resources and heal multiple rooms at once. Additionally, you can instantly kill rats in events that require it, making those challenges effortless.\n\nThe mod menu is designed to give you a significant advantage without breaking the core experience. Use super speed to traverse the map quickly, rapid healing to keep your patients alive, and expanded range to efficiently collect coins and treat multiple areas simultaneously. The instant rat kill feature is perfect for event modes, helping you clear objectives in seconds.\n\nWhether you're rebuilding your sanctuary or defending against the rat swarm, these enhancements let you focus on strategy and progression. Enjoy a smoother, faster, and more rewarding survival experience with these carefully selected tweaks.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07529.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07527.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07530.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07531.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07532.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07528.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.80",
-      "versionDate": "2026-12-14T09:27:08.374+00:00",
-      "versionDescription": "Initial release of the enhanced build with super speed, rapid healing, expanded collection range, and instant rat kill in events.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07533.ipa",
-      "size": 525245686,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.80",
-          "date": "2026-12-14T09:27:08.374+00:00",
-          "localizedDescription": "Initial release of the enhanced build with super speed, rapid healing, expanded collection range, and instant rat kill in events.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07533.ipa",
-          "size": 525245686,
           "minOSVersion": "15.0"
         }
       ]
