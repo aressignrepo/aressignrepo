@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Licowa - Photo Booth, Wallpaper",
+      "bundleIdentifier": "com.unbing.collage.new",
+      "developerName": "Shining Ai Inc.",
+      "subtitle": "Unlocked photo booth strips, 4K live wallpapers & AI tools",
+      "localizedDescription": "LiCoWa makes it easy to create viral photo booth strips and 4K live wallpapers in seconds. This enhanced build unlocks the app's premium features, giving you full access to advanced AI tools, a library of over 1,000 designer templates, and all creative effects without restrictions.\n\nWith the unlocked version, you can snap classic four-photo booth collages with a single tap, apply thousands of stickers, filters, frames, and backgrounds, and design stunning live wallpapers with professional effects. The patch removes feature gates so you can explore every template and tool freely, turning your creative vision into reality with just a few taps.\n\nThis version also includes the latest photo booth improvements, such as virtual backgrounds, wide-angle zoom for group selfies, and optimized iPad support, along with general stability fixes.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12196.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12198.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12201.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12197.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12200.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12199.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.30.0",
+      "versionDate": "2026-12-15T07:24:54.259+00:00",
+      "versionDescription": "Unlocked all premium features and templates. Added virtual backgrounds, wide-angle zoom, iPad optimization, and general stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12202.ipa",
+      "size": 145079078,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.30.0",
+          "date": "2026-12-15T07:24:54.259+00:00",
+          "localizedDescription": "Unlocked all premium features and templates. Added virtual backgrounds, wide-angle zoom, iPad optimization, and general stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12202.ipa",
+          "size": 145079078,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Varlens - DSLR in Phone",
       "bundleIdentifier": "com.auramarker.varlens",
       "developerName": "Aura Marker Studio Co., Ltd.",
@@ -30780,38 +30812,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06115.ipa",
           "size": 189063337,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Charades & Headbands Game",
-      "bundleIdentifier": "net.artgamestudio.charadesapp",
-      "developerName": "artGS",
-      "subtitle": "Premium unlocked: all decks, no ads, unlimited play",
-      "localizedDescription": "Charades & Headbands Game is the ultimate party game for friends and family. Place your phone on your forehead and let your teammates act, sing, or mime clues while you guess the word. Tilt up for correct and down to pass. This enhanced version unlocks the full premium experience, giving you access to every deck and feature without restrictions.\n\nWith the premium subscription activated, you can enjoy all 100+ decks covering movies, TV series, cartoons, songs, characters, and more. Create your own custom decks, remove ads, and play unlimited rounds. The clean interface and intuitive controls make it perfect for any gathering. No need to worry about in-app purchases or limitations—just download and start playing.\n\nWhether it's a family game night or a party with friends, Charades & Headbands Game delivers endless entertainment. The premium unlock ensures you get the complete experience with no interruptions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06057.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06059.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06058.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06060.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06061.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06062.jpg"
-      ],
-      "category": "Games",
-      "version": "7.3.1",
-      "versionDate": "2026-12-14T08:58:00.885+00:00",
-      "versionDescription": "Premium subscription activated. Enjoy all decks and features without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06063.ipa",
-      "size": 205801267,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "7.3.1",
-          "date": "2026-12-14T08:58:00.885+00:00",
-          "localizedDescription": "Premium subscription activated. Enjoy all decks and features without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06063.ipa",
-          "size": 205801267,
-          "minOSVersion": "15.6"
         }
       ]
     }
