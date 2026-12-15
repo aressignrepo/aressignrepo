@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Posters4U - AI Poster Maker",
+      "bundleIdentifier": "com.thmobile.postermaker.postercreator",
+      "developerName": "MAXLABS COMPANY LIMITED",
+      "subtitle": "AI poster maker with all premium features unlocked",
+      "localizedDescription": "Posters4U is an AI-powered design tool that lets you create professional posters, flyers, banners, invitations, and social media graphics in minutes, even with no design experience. This enhanced build unlocks all premium features, giving you full access to the complete template library, AI-powered styles, and advanced editing tools without any in-app purchases.\n\nWith all Pro features unlocked, you can explore the entire collection of ready-to-use templates across business, marketing, events, sales, and more. Customize every element freely, apply AI-driven design styles, and export your finished graphics for both digital sharing and high-quality printing. The purchase-then-cancel unlock method ensures every premium capability is available from the start.\n\nWhether you're a small business owner, marketer, or content creator, this version removes all paywalls so you can design stunning visuals effortlessly and without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12335.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12336.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12337.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12338.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12339.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12340.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.8.1",
+      "versionDate": "2026-12-15T07:56:00.796+00:00",
+      "versionDescription": "Version 1.8.1 includes multilingual template support and all premium features unlocked for unrestricted design access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12341.ipa",
+      "size": 91419433,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2026-12-15T07:56:00.796+00:00",
+          "localizedDescription": "Version 1.8.1 includes multilingual template support and all premium features unlocked for unrestricted design access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12341.ipa",
+          "size": 91419433,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Evertag: Music Tag Editor",
       "bundleIdentifier": "com.leshko.tagseditor",
       "developerName": "EVERAPPZ SL",
@@ -30779,38 +30811,6 @@
           "localizedDescription": "Version 2.8.0 includes the mod menu with auto-win, unlimited gems and coins, and 99 moves. Improved merge gameplay and bug fixes from the base game.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06243.ipa",
           "size": 192944118,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Just a Rock",
-      "bundleIdentifier": "io.heseri.rock",
-      "developerName": "Heseri Games Inc",
-      "subtitle": "Ad-free rock-smashing with free upgrades, gems & mod menu",
-      "localizedDescription": "Just a Rock is a satisfying downhill slingshot game where you grow your rock with every run, smashing everything in your path and upgrading your way to the finish line. This enhanced build removes all ads between rounds and unlocks every upgrade and gem-priced item for free, so you can focus on pure destruction and strategy.\n\nA built-in mod menu gives you full control over your run: adjust the coin multiplier from 1x to 100x (default 5x), boost slingshot launch power from 1x to 10x (default 2x), and add any amount of coins or gems instantly with numeric input fields. Unlimited tickets mean you never run out of rounds, and the rock can destroy any object in its way. The meteor burn effect now lasts around 25 seconds for extended chaos.\n\nWhether you want to play legitimately with free upgrades or experiment with the mod menu, this version delivers a fast, ad-free experience with everything unlocked from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06217.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06216.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06220.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06221.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06219.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06218.jpg"
-      ],
-      "category": "Games",
-      "version": "1.4.1",
-      "versionDate": "2026-12-14T08:59:35.838+00:00",
-      "versionDescription": "Version 1.4.1 includes the full mod suite: ad removal, free upgrades and gems, unlimited tickets, destructible objects, extended meteor burn, and a mod menu for coin multiplier, launch power, and adding coins or gems.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06222.ipa",
-      "size": 204056931,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.4.1",
-          "date": "2026-12-14T08:59:35.838+00:00",
-          "localizedDescription": "Version 1.4.1 includes the full mod suite: ad removal, free upgrades and gems, unlimited tickets, destructible objects, extended meteor burn, and a mod menu for coin multiplier, launch power, and adding coins or gems.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06222.ipa",
-          "size": 204056931,
           "minOSVersion": "15.0"
         }
       ]
