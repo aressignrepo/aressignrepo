@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Reverse Video - Play Backwards",
+      "bundleIdentifier": "com.jarustudios.ReverseVideo",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Reverse videos with audio, unlocked premium features",
+      "localizedDescription": "Reverse Video - Play Backwards lets you easily reverse any video, including its audio, for creative playback. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nWith the premium features unlocked, you can reverse videos at any speed, preview the result in real time, and export with a single tap. Share your reversed creations directly to social networks or save them to your camera roll. The app is simple to use: just select a video, adjust the speed, and export.\n\nThis version includes all paid features unlocked, so you can enjoy the full functionality of Reverse Video without any limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13156.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13155.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13154.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13153.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.354",
+      "versionDate": "2026-12-15T11:14:43.271+00:00",
+      "versionDescription": "Premium features unlocked. Improvements to the user interface and asset quality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13157.ipa",
+      "size": 10576890,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.354",
+          "date": "2026-12-15T11:14:43.271+00:00",
+          "localizedDescription": "Premium features unlocked. Improvements to the user interface and asset quality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13157.ipa",
+          "size": 10576890,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Transitions: Video Effects",
       "bundleIdentifier": "com.jarustudios.Transitions",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30743,38 +30773,6 @@
           "localizedDescription": "Enhanced with free in-app purchases and ad-free experience. Activate the hack feature from the mod menu to enjoy all premium content.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07162.ipa",
           "size": 57600484,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Star Returns: Merge & Story",
-      "bundleIdentifier": "com.cedargames.merge2focus",
-      "developerName": "Cedar Games Studio",
-      "subtitle": "Merge & renovate with unlimited coins and frozen balance",
-      "localizedDescription": "Star Returns: Merge & Story is a merge puzzle game where you help Hollywood star Aurora rebuild her life after a devastating crash. Merge treats, serve customers, and renovate her mother's bakery while uncovering clues about her lost daughter. This enhanced build includes unlimited coins, a coin freeze option, and a coin editor so you can progress without spending limits.\n\nWith unlimited coins, you can spend freely on decorations, outfits, and story choices without worrying about running out. The coin freeze feature lets you lock your balance at a specific amount, and the coin editor allows you to change coin quantities as needed. These modifications remove the usual resource constraints, letting you focus on the story, romance, and renovation.\n\nEnjoy the full merge gameplay, customize the bakery and home, dress Aurora for big moments, and uncover the truth at your own pace with these tweaks.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07054.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07055.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07056.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07057.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07058.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07059.jpg"
-      ],
-      "category": "Games",
-      "version": "1.1.3",
-      "versionDate": "2026-12-14T09:15:12.262+00:00",
-      "versionDescription": "Version 1.1.3 includes unlimited coins, coin freeze, and coin editor modifications for unrestricted gameplay.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07060.ipa",
-      "size": 322096187,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.1.3",
-          "date": "2026-12-14T09:15:12.262+00:00",
-          "localizedDescription": "Version 1.1.3 includes unlimited coins, coin freeze, and coin editor modifications for unrestricted gameplay.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07060.ipa",
-          "size": 322096187,
           "minOSVersion": "15.0"
         }
       ]
