@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VIMAGE 3D Live Photo Animation",
+      "bundleIdentifier": "com.vimage.ios",
+      "developerName": "ZipoApps",
+      "subtitle": "Premium unlocked: animate photos with 3D effects and filters",
+      "localizedDescription": "VIMAGE is a cinemagraph creator that brings your still photos to life with 3D animation, moving effects, presets, filters, and overlays. This enhanced build unlocks the full Premium experience, so you can sign in with any account and immediately access the complete animation toolkit without restrictions.\n\nCreate living pictures, wallpapers, and animated slideshows, then export them as videos or GIFs. Apply 3D depth effects, blur, brightness, and contrast adjustments, and layer creative overlays to turn everyday snapshots into eye-catching visual stories. Premium features are enabled out of the box, giving you access to the full collection of effects and presets for personal projects, social posts, and visual marketing content.\n\nWhether you are a photographer or a casual storyteller, VIMAGE makes it easy to animate images and share engaging moving photos with friends and followers.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13861.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13865.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13866.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13862.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13864.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13863.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.42.5",
+      "versionDate": "2026-12-15T15:05:26.516+00:00",
+      "versionDescription": "Version 4.42.5 includes Premium unlocked with any account sign-in, along with user experience improvements for creating live photos.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13867.ipa",
+      "size": 310379200,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "4.42.5",
+          "date": "2026-12-15T15:05:26.516+00:00",
+          "localizedDescription": "Version 4.42.5 includes Premium unlocked with any account sign-in, along with user experience improvements for creating live photos.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13867.ipa",
+          "size": 310379200,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Anylight - AI Photo Editor",
       "bundleIdentifier": "com.anylight.app",
       "developerName": "ZipoApps",
@@ -30399,38 +30431,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08139.ipa",
           "size": 169212910,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Punch Club 2: Fast Forward",
-      "bundleIdentifier": "com.tinybuildgames.punchclub2",
-      "developerName": "tinyBuild LLC",
-      "subtitle": "Full game + Iron Fist DLC with damage & defence mods",
-      "localizedDescription": "Punch Club 2: Fast Forward is a story-driven fighting RPG where you train, fight, and uncover the mystery of your father's disappearance in a gritty neon world. This enhanced build unlocks the complete game along with the Iron Fist DLC, so you can experience the full campaign and bonus content without any in-app purchases.\n\nA built-in mod menu gives you direct control over your fighter's progression. Boost your damage and defence multipliers, make your fighter nearly impossible to defeat, add money to your balance, keep hunger and energy maxed out, and unlock all combat upgrades for free. Every option can be toggled to suit your playstyle, whether you want a relaxed story run or an overpowered brawler.\n\nFrom street fights to corporate conspiracies, the full adventure is available from the start. Train your stats, manage your daily routine, and rise through the ranks with the freedom to customize the challenge at any time.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07802.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07804.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07803.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07799.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07800.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07801.jpg"
-      ],
-      "category": "Games",
-      "version": "1.110",
-      "versionDate": "2026-12-14T09:34:55.82+00:00",
-      "versionDescription": "Version 1.110 includes the full game and Iron Fist DLC with a mod menu featuring damage and defence multipliers, Never Die, Add Money, Max Hunger, Never Tired, and free fight upgrades.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07805.ipa",
-      "size": 941233175,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.110",
-          "date": "2026-12-14T09:34:55.82+00:00",
-          "localizedDescription": "Version 1.110 includes the full game and Iron Fist DLC with a mod menu featuring damage and defence multipliers, Never Die, Add Money, Max Hunger, Never Tired, and free fight upgrades.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07805.ipa",
-          "size": 941233175,
-          "minOSVersion": "17.0"
         }
       ]
     }
