@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sworkit Fitness & Wellness App",
+      "bundleIdentifier": "AHorseCalledScarlet.Sworkit",
+      "developerName": "Nexercise",
+      "subtitle": "Premium unlocked fitness app with workouts, meditation & nutrition",
+      "localizedDescription": "Sworkit gives you personalized workouts, meditation, and nutrition guidance for every fitness level. This enhanced build unlocks all premium features, giving you full access to unlimited workouts, plans, mindfulness content, and nutrition guidance without a subscription.\n\nWith premium activated, you can explore the complete exercise library, follow guided programs designed by physical therapists, and use Sworkit Move for everyday aches and pains. Every program is available anytime, with no appointments to schedule.\n\nEnjoy an ad-free experience and all the tools you need to stay active, recover, and build healthy habits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10078.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10079.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10084.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10081.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10080.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10082.jpg"
+      ],
+      "category": "Utilities",
+      "version": "12.2.0",
+      "versionDate": "2026-12-15T03:52:30.32+00:00",
+      "versionDescription": "Premium features activated. Includes all workouts, plans, mindfulness, and nutrition guidance unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10090.ipa",
+      "size": 74643304,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "12.2.0",
+          "date": "2026-12-15T03:52:30.32+00:00",
+          "localizedDescription": "Premium features activated. Includes all workouts, plans, mindfulness, and nutrition guidance unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10090.ipa",
+          "size": 74643304,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "Livroll - Editor For Snapchat",
       "bundleIdentifier": "com.m3tz.sfseditor",
       "developerName": "TAFROLOGYA LTD",
@@ -30800,38 +30832,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03695.ipa",
           "size": 258918615,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Workout for Women: Fit at Home",
-      "bundleIdentifier": "com.abishkking.womenworkout",
-      "developerName": "Leap Health",
-      "subtitle": "Unlocked premium features for female fitness workouts",
-      "localizedDescription": "Workout for Women: Fit at Home is a home workout app designed specifically for women, offering quick and effective exercises to tone the body, burn fat, and improve overall fitness. This enhanced build unlocks premium features, giving you full access to all workout programs and advanced fitness tools without restrictions.\n\nWith the premium features unlocked, you can enjoy the complete library of workouts targeting different body parts, including belly fat burning, glute toning, leg slimming, and waistline trimming. The app provides animation and video guidance, acting like a personal trainer, and supports workout with music to boost motivation. No equipment is needed, making it easy to exercise anywhere, anytime.\n\nThis version ensures you get the most out of your fitness journey with all premium content available from the start, helping you achieve your dream body shape efficiently.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03698.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03702.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03701.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03700.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03703.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03699.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.1.45",
-      "versionDate": "2026-12-14T08:09:04.741+00:00",
-      "versionDescription": "Premium features unlocked for full access to all workouts and fitness tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03704.ipa",
-      "size": 291356594,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.1.45",
-          "date": "2026-12-14T08:09:04.741+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all workouts and fitness tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03704.ipa",
-          "size": 291356594,
-          "minOSVersion": "15.0"
         }
       ]
     }
