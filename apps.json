@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Audio Extractor Video to MP3",
+      "bundleIdentifier": "extractor.video.mp3",
+      "developerName": "Shital Gorasiya",
+      "subtitle": "Extract, trim, and replace audio from videos with all premium features unlocked.",
+      "localizedDescription": "Audio Extractor Video to MP3 turns your videos into high-quality audio files in seconds. This enhanced build includes all premium features unlocked, so you can extract sound from videos, trim audio clips, and replace audio tracks in videos without any restrictions.\n\nWith the full feature set unlocked, you can convert any video into MP3, AAC, or WAV format, extract full audio or just a selected time range, and precisely trim clips by setting start and end times. You can also remove the original audio track from a video and replace it with your own audio, making it easy to create custom ringtones, grab songs from videos, or swap background music. All premium tools are available immediately with no purchase required.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14658.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14660.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14662.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14663.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14659.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14661.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0",
+      "versionDate": "2026-12-15T17:54:00.676+00:00",
+      "versionDescription": "Initial release with all premium features unlocked, including video-to-audio extraction, audio trimming, and audio track replacement.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14664.ipa",
+      "size": 33425628,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T17:54:00.676+00:00",
+          "localizedDescription": "Initial release with all premium features unlocked, including video-to-audio extraction, audio trimming, and audio track replacement.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14664.ipa",
+          "size": 33425628,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Compress Video - Size Reducer",
       "bundleIdentifier": "video.compress.convert",
       "developerName": "Shital Gorasiya",
@@ -30495,32 +30527,6 @@
           "localizedDescription": "This version includes infinite revive, score multiplier, auto win, and unlocked premium features.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08937.ipa",
           "size": 101175547,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Buz Pro",
-      "bundleIdentifier": "com.player.buzpro",
-      "developerName": "Buz Pro",
-      "subtitle": "Ad-free sports channels and live streaming",
-      "localizedDescription": "Buz Pro is a live streaming app for watching sports channels and other content. This enhanced build removes advertisements for a cleaner, uninterrupted viewing experience.\n\nTo access the app, enter the code 22455 when prompted on launch. Once inside, you can browse and watch sports channels without ad interruptions. The app is compatible with iOS 10.0 and later.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08929.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.0.13",
-      "versionDate": "2026-12-14T21:40:37.726+00:00",
-      "versionDescription": "Initial release of Buz Pro 1.0.13 with ad-free sports channel streaming. Enter code 22455 to access the app.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08930.ipa",
-      "size": 20146859,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.13",
-          "date": "2026-12-14T21:40:37.726+00:00",
-          "localizedDescription": "Initial release of Buz Pro 1.0.13 with ad-free sports channel streaming. Enter code 22455 to access the app.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08930.ipa",
-          "size": 20146859,
           "minOSVersion": "10.0"
         }
       ]
