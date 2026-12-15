@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Video to Pic: Frame Grabber",
+      "bundleIdentifier": "com.Rifat.VideoToPic",
+      "developerName": "Rifat Monzur",
+      "subtitle": "Extract Full HD frames from videos with unlocked Pro features",
+      "localizedDescription": "Video to Pic: Frame Grabber lets you extract high-quality still images from your videos and Live Photos. This enhanced build comes with all premium features unlocked, giving you full access to the app's advanced tools without any subscription.\n\nImport videos directly from your Photo Library or Files, then scrub frame by frame to find the perfect moment. Save frames at the original video resolution in PNG, JPEG, or HEIF format. You can crop frames as needed, add custom metadata such as creation date, location, EXIF and TIFF data, and share your extracted photos anywhere. All Pro features are unlocked, so you can enjoy the complete frame-grabbing experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12910.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12912.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12911.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12913.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.1",
+      "versionDate": "2026-12-15T10:14:41.018+00:00",
+      "versionDescription": "Version 5.1 includes all premium features unlocked, along with improvements for video import and frame extraction.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12914.ipa",
+      "size": 19875551,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "5.1",
+          "date": "2026-12-15T10:14:41.018+00:00",
+          "localizedDescription": "Version 5.1 includes all premium features unlocked, along with improvements for video import and frame extraction.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12914.ipa",
+          "size": 19875551,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Camera360-Selfie Editor",
       "bundleIdentifier": "com.vstudio.camera360",
       "developerName": "PinGuo Technology (HK) Co., Limited",
@@ -30755,38 +30785,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06934.ipa",
           "size": 62380514,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Race Master 3D: Car Racing",
-      "bundleIdentifier": "com.easygames.race",
-      "developerName": "BERESNEV s.r.o.",
-      "subtitle": "Ad-free racing with unlimited coins, boosts & nitro",
-      "localizedDescription": "Race Master 3D is a fast-paced car racing game where you dodge obstacles, drift through insane tracks, and battle boss racers. This enhanced build removes all ads and unlocks unlimited resources so you can focus on the race.\n\nEnjoy unlimited coins to upgrade and tune your cars, infinite boosts to power through tough sections, and unlimited nitro for explosive speed whenever you need it. No more waiting through ads or grinding for currency — jump straight into the action with everything unlocked.\n\nThe game features over 110 obstacle-filled levels, 8 unique boss battles, and a variety of cars to collect and customize. With the tweaks applied, you can experience the full thrill of the race without interruptions or resource limits.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06852.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06857.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06856.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06853.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06855.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06854.jpg"
-      ],
-      "category": "Games",
-      "version": "3.21.0",
-      "versionDate": "2026-12-14T09:10:49.129+00:00",
-      "versionDescription": "Enhanced version 3.21.0 with ad removal and unlimited coins, boosts, and nitro.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06858.ipa",
-      "size": 175956836,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "3.21.0",
-          "date": "2026-12-14T09:10:49.129+00:00",
-          "localizedDescription": "Enhanced version 3.21.0 with ad removal and unlimited coins, boosts, and nitro.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06858.ipa",
-          "size": 175956836,
-          "minOSVersion": "15.6"
         }
       ]
     }
