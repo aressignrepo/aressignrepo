@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Song AI - Music Generator",
+      "bundleIdentifier": "com.eleven.music",
+      "developerName": "Eleven Music",
+      "subtitle": "AI music creation with all premium features unlocked",
+      "localizedDescription": "Song AI is an AI-powered music creation app that lets you generate original songs and musical ideas directly from your device. This enhanced build unlocks the premium features so you can explore the full creative toolkit without restrictions.\n\nAll paid features are unlocked in this version, giving you access to the complete AI music generation experience. The build also includes stability fixes to help the app run smoothly on your device.\n\nWhether you are sketching a melody, experimenting with new styles, or producing full tracks, Song AI provides a streamlined way to turn your ideas into music with the power of artificial intelligence.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13815.jpg",
+      "screenshotURLs": [],
+      "category": "Music & Audio",
+      "version": "1.1",
+      "versionDate": "2026-12-15T14:37:01.328+00:00",
+      "versionDescription": "Version 1.1 includes all premium features unlocked and stability improvements for a smoother music creation experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13816.ipa",
+      "size": 21848969,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-15T14:37:01.328+00:00",
+          "localizedDescription": "Version 1.1 includes all premium features unlocked and stability improvements for a smoother music creation experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13816.ipa",
+          "size": 21848969,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Endless AI Video Loops",
       "bundleIdentifier": "com.gsurma.endless",
       "developerName": "Gsurma",
@@ -30475,38 +30501,6 @@
           "localizedDescription": "Initial release of the enhanced build with one-hit kills, immortality, no damage, guaranteed wins, and unlimited gold.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08005.ipa",
           "size": 211034573,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Clusterduck",
-      "bundleIdentifier": "com.pikpok.wtd.iosstore",
-      "developerName": "PikPok",
-      "subtitle": "Unlimited coins, no ads, and the fourth nest unlocked",
-      "localizedDescription": "Clusterduck is a quirky idle game where you hatch and mutate bizarre ducks, collecting hundreds of head, wing, and body variations. This enhanced build removes the grind and lets you focus on discovering every strange combination.\n\nIn this version, coins increase instead of decrease, so you never run out of currency. All advertisements have been removed for uninterrupted play, and the fourth nest has already been purchased and unlocked. Hatch, mutate, and sacrifice ducks to the hole without worrying about resources or ads.\n\nWhether you're aiming for legendary mutations or just want to see how weird the ducks can get, this modded version gives you the freedom to play at your own pace.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08050.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08051.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08054.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08052.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08055.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08053.jpg"
-      ],
-      "category": "Games",
-      "version": "2.13",
-      "versionDate": "2026-12-14T09:33:47.803+00:00",
-      "versionDescription": "Updated to version 2.13 with unlimited coins, no ads, and the fourth nest unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08056.ipa",
-      "size": 128173591,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.13",
-          "date": "2026-12-14T09:33:47.803+00:00",
-          "localizedDescription": "Updated to version 2.13 with unlimited coins, no ads, and the fourth nest unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08056.ipa",
-          "size": 128173591,
           "minOSVersion": "15.0"
         }
       ]
