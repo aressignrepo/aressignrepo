@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "DB Legends JP - KamoHacks",
+      "bundleIdentifier": "jp.co.bandainamcoent.BNEI0333",
+      "developerName": "KamoHacks",
+      "subtitle": "Dragon Ball Legends with one hit kill, no Ki cost & more",
+      "localizedDescription": "Dragon Ball Legends is an action-packed anime fighting game featuring iconic characters from the Dragon Ball universe. This enhanced build includes KamoHacks modifications that unlock powerful gameplay advantages, letting you dominate battles with ease.\n\nActivate up to three hack features at the same time to customize your experience. Enjoy one hit kill to defeat enemies instantly, no Ki cost for unlimited special moves, no character swap cooldown for rapid team changes, and no vanish cooldown to dodge attacks without waiting. Additionally, auto complete all challenges grants you currency and Chrono Crystals automatically, accelerating your progress.\n\nPlease note that only three features can be active simultaneously, allowing you to tailor the mods to your playstyle. This version is based on the Japanese release of Dragon Ball Legends and requires iOS 10.0 or later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14880.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "6.32.0",
+      "versionDate": "2026-12-15T18:12:52.227+00:00",
+      "versionDescription": "Updated to version 6.32.0 with KamoHacks mod features including one hit kill, no Ki cost, no cooldowns, and auto challenge completion.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14881.ipa",
+      "size": 171671332,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6.32.0",
+          "date": "2026-12-15T18:12:52.227+00:00",
+          "localizedDescription": "Updated to version 6.32.0 with KamoHacks mod features including one hit kill, no Ki cost, no cooldowns, and auto challenge completion.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14881.ipa",
+          "size": 171671332,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "DRAGON BALL LEGENDS - KamoHacks",
       "bundleIdentifier": "jp.co.bandainamcoent.BNEI0334",
       "developerName": "Bandai Namco Entertainment Inc.",
@@ -30583,37 +30609,6 @@
           "localizedDescription": "This version includes ad-free viewing for movies, series, and live TV, along with general performance improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09064.ipa",
           "size": 33705984,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "APTV",
-      "bundleIdentifier": "com.kimen.aptvpro",
-      "developerName": "Suzhou Xiying Guangnian Technology Co., Ltd",
-      "subtitle": "IPTV player with unlocked premium features",
-      "localizedDescription": "APTV is a high-quality IPTV player that lets you watch live TV channels and movies through IPTV subscriptions. This enhanced build unlocks all premium features, giving you full access to the app's advanced capabilities without any restrictions.\n\nWith APTV, you can play M3U playlists, view EPG electronic program guides, and manage channels with categories, favorites, and history. It supports multiple streaming protocols including HLS, HTTP, and RTMP, with hardware decoding for H.264/H.265, 4K/HDR/HLG, picture-in-picture, and AirPlay/DLNA casting. All premium features are unlocked in this version, so you can enjoy the complete IPTV experience.\n\nThis build also includes stability fixes to ensure smooth playback and a reliable user experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09052.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09056.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09055.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09054.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09053.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "9.3.11",
-      "versionDate": "2026-12-14T22:28:49.259+00:00",
-      "versionDescription": "Unlocked all premium features and included crash fixes for a more stable IPTV viewing experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09057.ipa",
-      "size": 41559469,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "9.3.11",
-          "date": "2026-12-14T22:28:49.259+00:00",
-          "localizedDescription": "Unlocked all premium features and included crash fixes for a more stable IPTV viewing experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09057.ipa",
-          "size": 41559469,
           "minOSVersion": "10.0"
         }
       ]
