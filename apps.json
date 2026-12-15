@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Peachy - AI Face & Body Editor",
+      "bundleIdentifier": "com.camerasideas.Peachy",
+      "developerName": "Cameras Ideas",
+      "subtitle": "AI-powered face & body editor with premium features unlocked",
+      "localizedDescription": "Peachy is an AI-powered photo editor that lets you enhance faces and bodies with natural, realistic results. This enhanced build unlocks all premium features, giving you full access to advanced AI editing tools without any restrictions.\n\nWith premium features activated, you can use AI-driven facial enhancement, body reshaping, and professional retouching tools to perfect your photos. The app supports intuitive controls and high-quality output, making it easy to achieve stunning edits.\n\nEnjoy an ad-free experience and all premium capabilities unlocked, so you can focus on creating beautiful images with the power of AI.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11541.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.16.0",
+      "versionDate": "2026-12-15T05:13:25.677+00:00",
+      "versionDescription": "Premium features are now activated in this build, providing full access to AI-powered face and body editing tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11542.ipa",
+      "size": 189505338,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.16.0",
+          "date": "2026-12-15T05:13:25.677+00:00",
+          "localizedDescription": "Premium features are now activated in this build, providing full access to AI-powered face and body editing tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11542.ipa",
+          "size": 189505338,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Minutes AI Meeting Note Taker",
       "bundleIdentifier": "ventures.slam.minutes",
       "developerName": "Minutes AI",
@@ -30776,38 +30802,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05362.ipa",
           "size": 171630382,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "X",
-      "bundleIdentifier": "com.atebits.Tweetie2",
-      "developerName": "X Corp.",
-      "subtitle": "Ad-free X with video downloads, voice notes & more",
-      "localizedDescription": "X (formerly Twitter) is the social media app where you follow breaking news, live events, and trending conversations as they happen. This enhanced build adds a set of practical upgrades on top of the official experience, including ad removal and a built-in video downloader.\n\nWith this tweaked version you can save videos directly to your Camera Roll, browse without ads, and unlock several posting features that are normally limited. Voice notes can be attached to tweets, direct messages, and replies, and you can enable Tip Jar support for monetary contributions. A handy undo option also lets you retract a tweet right after sending it.\n\nEverything else works just like the standard X app, so you can keep posting, replying, and exploring trends while enjoying the extra conveniences.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05335.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05336.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05339.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05337.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05340.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05338.jpg"
-      ],
-      "category": "Social",
-      "version": "11.43.1",
-      "versionDate": "2026-12-14T08:33:34.178+00:00",
-      "versionDescription": "Updated to X version 11.43.1 with ad removal, video downloads, voice notes in tweets and replies, Tip Jar support, and tweet undo.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05346.ipa",
-      "size": 165944471,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "11.43.1",
-          "date": "2026-12-14T08:33:34.178+00:00",
-          "localizedDescription": "Updated to X version 11.43.1 with ad removal, video downloads, voice notes in tweets and replies, Tip Jar support, and tweet undo.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05346.ipa",
-          "size": 165944471,
-          "minOSVersion": "15.0"
         }
       ]
     }
