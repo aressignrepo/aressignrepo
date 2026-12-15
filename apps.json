@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Spectra - Music Visualizer",
+      "bundleIdentifier": "com.specter.Sine-Graph",
+      "developerName": "Spectre Software Inc.",
+      "subtitle": "Paid app unlocked: realtime music visualizer with 4K export",
+      "localizedDescription": "Spectra is a lightweight music and audio visualizer that lets you select and visualize audio in real time right on your iPhone or iPad. This build is the full paid version unlocked, so you can enjoy every feature without any in-app purchase. Simply pick a track and watch it come to life with smooth, 60fps visualizations.\n\nCustomize nearly every aspect of the visualizer, including background images, center logos, and visual styles. Export your creations directly from the app with the Create Video button, now including a 4K export option for crisp, high-resolution results. You can also import audio files from apps like iMessage or Mail using the share sheet, making it easy to visualize any audio you have on hand.\n\nThis version includes the latest 1.5.8 update with 4K export, along with fixes for iOS 18 video background exports, frame rate lag, and background audio playback issues.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15282.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15278.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15281.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15279.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15280.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.5.8",
+      "versionDate": "2026-12-15T19:51:44.235+00:00",
+      "versionDescription": "Version 1.5.8 adds a 4K export option. This build also includes fixes for iOS 18 video background exports, frame rate lag in 60 FPS videos, and background audio playback issues.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15283.ipa",
+      "size": 24986839,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "1.5.8",
+          "date": "2026-12-15T19:51:44.235+00:00",
+          "localizedDescription": "Version 1.5.8 adds a 4K export option. This build also includes fixes for iOS 18 video background exports, frame rate lag in 60 FPS videos, and background audio playback issues.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15283.ipa",
+          "size": 24986839,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Marketing Video Maker Ad Maker",
       "bundleIdentifier": "com.digitalmarketing.slideshowmaker",
       "developerName": "shital gabani",
@@ -30838,32 +30869,6 @@
           "localizedDescription": "Version 2.0.14 includes unlocked premium features for IPTV movie and series streaming, along with stability and crash fixes.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08651.ipa",
           "size": 34471079,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Xtreme IPTV",
-      "bundleIdentifier": "mca.iptvplayer",
-      "developerName": "Xtreme IPTV",
-      "subtitle": "IPTV player for movies and series with unlocked premium features",
-      "localizedDescription": "Xtreme IPTV is a media player designed for streaming movies and series through IPTV subscriptions. This enhanced build unlocks the premium features, giving you full access to the app's capabilities without restrictions.\n\nWith the premium features unlocked, you can enjoy your IPTV content with no limitations. The app supports playback of movies and series from your IPTV provider, and this version includes stability fixes to ensure a smooth viewing experience. Whether you're using a single subscription or managing multiple playlists, Xtreme IPTV provides a straightforward way to access your entertainment.\n\nThis build includes crash fixes and an unlocked feature set, making it ready for immediate use on your device.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1250/icon/APP-1250-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "4.6.2",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 4.6.2 includes premium features unlocked and stability improvements with crash fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08653.ipa",
-      "size": 49214476,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "4.6.2",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 4.6.2 includes premium features unlocked and stability improvements with crash fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08653.ipa",
-          "size": 49214476,
           "minOSVersion": "10.0"
         }
       ]
