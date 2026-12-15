@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Notability AI Notes & PDF",
+      "bundleIdentifier": "com.gingerlabs.Notability",
+      "developerName": "Ginger Labs",
+      "subtitle": "Premium unlocked note-taking with AI, PDF markup & audio",
+      "localizedDescription": "Notability is a powerful note-taking app for work and school, letting you write, type, sketch, annotate PDFs, record audio, and keep everything organized in one place. This enhanced build unlocks premium features so you can use the full app without subscription limits.\n\nPremium features are activated in this version. Simply tap Restore Purchases after installing to enable the unlocked capabilities. Enjoy advanced tools like AI-powered notes, unlimited edits, and full PDF annotation without restrictions.\n\nTake handwritten notes, mark up documents, record lectures, and stay organized with customizable folders. Whether you are a student or a professional, this unlocked version gives you the complete Notability experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09896.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09898.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09897.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09899.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09900.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09901.jpg"
+      ],
+      "category": "Productivity",
+      "version": "16.14",
+      "versionDate": "2026-12-15T03:42:02.179+00:00",
+      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09902.ipa",
+      "size": 271716421,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "16.14",
+          "date": "2026-12-15T03:42:02.179+00:00",
+          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09902.ipa",
+          "size": 271716421,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Teen Workout & Meal Plan",
       "bundleIdentifier": "com.leapfitness.HeightIncrease",
       "developerName": "Leap Health",
@@ -30812,38 +30844,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03599.ipa",
           "size": 62279941,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Climb – Advanced Learning",
-      "bundleIdentifier": "com.climb.app",
-      "developerName": "Climb Apps, Inc",
-      "subtitle": "Unlocked premium features for advanced vocabulary learning",
-      "localizedDescription": "Climb is a language-learning application that boosts your vocabulary by helping you to discover and memorize new words. This enhanced build unlocks premium features, giving you full access to advanced learning tools without restrictions.\n\nWith all premium features unlocked, you can test your vocabulary, learn advanced words with personalized exercises, and enjoy the Word of the Day tailored to your level. The built-in Oxford dictionary, GIF animations, and spaced repetition techniques are fully available to reinforce your learning.\n\nThis version removes limitations, allowing you to create unlimited word lists, access all language games, and use translation features seamlessly. Perfect for learners who want the complete Climb experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03604.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03600.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03602.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03603.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03605.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03601.jpg"
-      ],
-      "category": "Education",
-      "version": "3.7.1",
-      "versionDate": "2026-12-14T08:07:24.562+00:00",
-      "versionDescription": "Unlocked premium features for full access to advanced learning tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03606.ipa",
-      "size": 91635319,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.7.1",
-          "date": "2026-12-14T08:07:24.562+00:00",
-          "localizedDescription": "Unlocked premium features for full access to advanced learning tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03606.ipa",
-          "size": 91635319,
-          "minOSVersion": "15.0"
         }
       ]
     }
