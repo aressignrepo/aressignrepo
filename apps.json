@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "WrapPin Tunnel",
+      "bundleIdentifier": "com.suversal.wrappin.selfsigned",
+      "developerName": "KamoHacks",
+      "subtitle": "Change your device location to anywhere you want",
+      "localizedDescription": "WrapPin Tunnel lets you change your device location to anywhere you want. This enhanced build works on iOS 18 and newer, giving you full control over your virtual location without needing a computer.\n\nPlease note that changing your location can also affect your device's date and time. To prevent automatic date and time changes, go to Settings, then General, then Date & Time, and turn off Set Time Zone Automatically before using the app.\n\nThis version is self-signed and ready to use. It includes all the core location spoofing features with no additional tweaks injected.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14945.jpg",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "1.0.22",
+      "versionDate": "2026-12-15T18:20:34.607+00:00",
+      "versionDescription": "Initial release of WrapPin Tunnel with location spoofing support for iOS 18 and newer.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14946.ipa",
+      "size": 9271399,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "1.0.22",
+          "date": "2026-12-15T18:20:34.607+00:00",
+          "localizedDescription": "Initial release of WrapPin Tunnel with location spoofing support for iOS 18 and newer.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14946.ipa",
+          "size": 9271399,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Preview it - Planner, Schedule",
       "bundleIdentifier": "com.sontsao.planner",
       "developerName": "Cogvance Inc",
@@ -30631,32 +30657,6 @@
           "localizedDescription": "Initial 1.0.0 port of Creepy Tale: Ingrid Penance for iPhone 16 and newer devices running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09089.ipa",
           "size": 434580082,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "High Sea Saga DX",
-      "bundleIdentifier": "org.nxnative.010077801a942000",
-      "developerName": "Kairosoft",
-      "subtitle": "Nintendo Switch adventure RPG ported for iPhone 16 and newer",
-      "localizedDescription": "High Sea Saga DX is a pirate-themed adventure RPG where you recruit a crew, explore uncharted islands, and battle rival pirates across the high seas. This build is a Nintendo Switch game ported to run on iPhone 16 and newer devices, requiring iOS 26 or later.\n\nSet sail on a grand voyage filled with treasure hunting, ship upgrades, and strategic crew management. Build your base, train your sailors, and take on challenging quests as you rise to become the most legendary pirate captain. The DX edition includes enhanced content and refinements over the original release.\n\nThis IPA is specifically packaged for modern iPhones and delivers the full Nintendo Switch experience on mobile, with no additional tweaks or modifications injected.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09086.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "2.43",
-      "versionDate": "2026-12-14T23:23:15.388+00:00",
-      "versionDescription": "Version 2.43 of High Sea Saga DX, packaged as a Nintendo Switch port for iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09087.ipa",
-      "size": 60604460,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "2.43",
-          "date": "2026-12-14T23:23:15.388+00:00",
-          "localizedDescription": "Version 2.43 of High Sea Saga DX, packaged as a Nintendo Switch port for iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09087.ipa",
-          "size": 60604460,
           "minOSVersion": "26.0"
         }
       ]
