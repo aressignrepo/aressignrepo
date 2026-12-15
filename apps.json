@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Say - Hands free budget app",
+      "bundleIdentifier": "com.moments.expenses",
+      "developerName": "Roberto Joseph",
+      "subtitle": "Premium unlocked: auto expense tracking via SMS, smart budgets & insights",
+      "localizedDescription": "Say is a hands-free budget app that automatically tracks your expenses through bank SMS messages, eliminating manual entry. This enhanced build unlocks all premium features, giving you full access to smart budgeting, subscription tracking, and alerts.\n\nWith premium activated, you can effortlessly monitor your spending, receive clear reports and insights, and understand where your money goes. The app analyzes your transactions to help you manage your finances easily and stay in control of your budget.\n\nEnjoy automatic expense tracking, subscription detection, and intelligent alerts without any limitations, making it simple to track and control your spending.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10674.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10673.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10675.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10676.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10677.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10678.jpg"
+      ],
+      "category": "Finance",
+      "version": "1.0.67",
+      "versionDate": "2026-12-15T04:23:04.087+00:00",
+      "versionDescription": "Premium features activated. Automatically tracks expenses through bank SMS with smart budgeting, subscription tracking, and alerts.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10680.ipa",
+      "size": 32493918,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "1.0.67",
+          "date": "2026-12-15T04:23:04.087+00:00",
+          "localizedDescription": "Premium features activated. Automatically tracks expenses through bank SMS with smart budgeting, subscription tracking, and alerts.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10680.ipa",
+          "size": 32493918,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Sofascore: Live Sports Scores",
       "bundleIdentifier": "com.SofaScore.iOS",
       "developerName": "Sofascore",
@@ -30796,32 +30828,6 @@
           "localizedDescription": "This version includes all features unlocked and minor bug fixes for improved stability.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04491.ipa",
           "size": 19982587,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Calorie AI - Food Cal Counter",
-      "bundleIdentifier": "ai.notmagic.magic-diet",
-      "developerName": "Not Magic",
-      "subtitle": "AI calorie counter with workout plans, all features unlocked",
-      "localizedDescription": "Calorie AI is a fitness companion that uses artificial intelligence to calculate your daily calorie intake and build personalized workout schedules. This enhanced build comes with all premium features unlocked, so you can access the full AI-powered experience without restrictions.\n\nInside, you get smart food calorie tracking, AI-generated meal insights, and custom exercise tables tailored to your goals. The unlocked version removes paywalls and limits, letting you use every tool the app offers from the start. Whether you are cutting, bulking, or maintaining, Calorie AI helps you stay on track with accurate counts and structured training plans.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04430.jpg",
-      "screenshotURLs": [],
-      "category": "Lifestyle",
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T08:14:12.312+00:00",
-      "versionDescription": "Initial release of the unlocked build with all features accessible. Includes stability fixes for a smoother experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04493.ipa",
-      "size": 36876812,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-14T08:14:12.312+00:00",
-          "localizedDescription": "Initial release of the unlocked build with all features accessible. Includes stability fixes for a smoother experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04493.ipa",
-          "size": 36876812,
           "minOSVersion": "10.0"
         }
       ]
