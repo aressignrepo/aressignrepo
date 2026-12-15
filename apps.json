@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo Blend - Collage Maker",
+      "bundleIdentifier": "cre.BlendCollageMaker.Blend",
+      "developerName": "Pankaj Yadav",
+      "subtitle": "Blend photos into frames with all premium features unlocked",
+      "localizedDescription": "Photo Blend - Collage Maker is a creative photo editing app that lets you blend two images together to produce stunning double exposure effects and artistic collages. This enhanced build unlocks all premium features, giving you full access to every blending mode, frame, and editing tool without any subscription or in-app purchase.\n\nWith the premium features unlocked, you can merge photos into a wide variety of stylish frames, experiment with multiple blend modes, and create seamless double exposure compositions. The app offers a streamlined workflow for combining images, adjusting opacity, and applying creative effects, making it easy to produce professional-looking results right from your iPhone.\n\nWhether you want to create artistic double exposures, blend portraits with textures, or design unique collages, Photo Blend - Collage Maker provides the tools you need with all advanced options available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12279.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12284.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12282.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12280.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12281.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12283.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "7.5",
+      "versionDate": "2026-12-15T07:43:36.92+00:00",
+      "versionDescription": "Version 7.5 includes all premium features unlocked, allowing you to blend photos into frames and access every editing tool without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12285.ipa",
+      "size": 48367557,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.5",
+          "date": "2026-12-15T07:43:36.92+00:00",
+          "localizedDescription": "Version 7.5 includes all premium features unlocked, allowing you to blend photos into frames and access every editing tool without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12285.ipa",
+          "size": 48367557,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Drawing: Sketch Pad & Paint",
       "bundleIdentifier": "com.kairoos.sketch",
       "developerName": "Kairoos Solutions SL",
@@ -30779,38 +30811,6 @@
           "localizedDescription": "Enhanced version 1.8 includes ad removal, unlimited coins, frozen coin balance, free boosters, and frozen moves for a smoother puzzle experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06116.ipa",
           "size": 408292622,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Crazy Gunner: Pixel Survivor",
-      "bundleIdentifier": "com.leguas.gunstorm",
-      "developerName": "LEGUAS INTREPIDAS UNIPESSOAL LDA",
-      "subtitle": "Pixel roguelike shooter with max stats and free gold",
-      "localizedDescription": "Crazy Gunner: Pixel Survivor is a fast-paced pixel roguelike shooter where you face over 1,000 monsters on screen. This enhanced build includes a mod menu that unlocks powerful advantages, letting you dominate every run with maximum health, maximum damage, increased movement speed, and free golden chest purchases.\n\nThe mod menu gives you full control over your hero and weapons. Activate max health to survive even the toughest swarms, enable max damage to obliterate enemies instantly, and boost your movement speed to dodge attacks effortlessly. You can also claim the 2500 golden chest for free, giving you a huge head start on upgrades and rewards.\n\nBeyond the mods, enjoy the core game with real-time co-op trials, dual-branch skill evolutions, and a wide arsenal of guns. Team up with players worldwide, combine builds, and take down bosses together. Whether you play solo or co-op, this tweaked version lets you experience the action with unmatched power.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06230.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06234.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06229.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06231.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06232.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06233.jpg"
-      ],
-      "category": "Games",
-      "version": "1.5.2",
-      "versionDate": "2026-12-14T08:58:57.372+00:00",
-      "versionDescription": "Enhanced version 1.5.2 includes a mod menu with max health, max damage, speed boost, and free golden chest. Enjoy the latest multiplayer trials and chat system with added advantages.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06242.ipa",
-      "size": 90882531,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.5.2",
-          "date": "2026-12-14T08:58:57.372+00:00",
-          "localizedDescription": "Enhanced version 1.5.2 includes a mod menu with max health, max damage, speed boost, and free golden chest. Enjoy the latest multiplayer trials and chat system with added advantages.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06242.ipa",
-          "size": 90882531,
           "minOSVersion": "15.0"
         }
       ]
