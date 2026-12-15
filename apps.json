@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "inMelo AI Video & Reel Maker",
+      "bundleIdentifier": "com.appbyte.InMelo",
+      "developerName": "AppByte",
+      "subtitle": "Premium unlocked video editor for Reels & Stories",
+      "localizedDescription": "inMelo is a video editing app designed for creating Reels and Stories for social media platforms like Instagram and TikTok. This enhanced build activates premium features, giving you access to advanced editing tools without restrictions.\n\nWith the premium features unlocked, you can create professional-quality videos with ease. The app includes a variety of editing tools, effects, and templates tailored for short-form content. Note that features requiring points may not work in this version.\n\nEnjoy an ad-free experience and full access to premium capabilities, making it easier to produce engaging content for your social media audience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09873.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.2.0",
+      "versionDate": "2026-12-15T03:41:11.294+00:00",
+      "versionDescription": "Premium features activated in version 2.2.0. Note: Features requiring points may not work.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09874.ipa",
+      "size": 171593351,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-15T03:41:11.294+00:00",
+          "localizedDescription": "Premium features activated in version 2.2.0. Note: Features requiring points may not work.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09874.ipa",
+          "size": 171593351,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Sofascore: Live Sports Scores",
       "bundleIdentifier": "com.SofaScore.iOS",
       "developerName": "Sofascore",
@@ -30818,38 +30844,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03584.ipa",
           "size": 50266868,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "MySwimPro: #1 Swim Workout App",
-      "bundleIdentifier": "com.myswimpro.apps.MySwimPro",
-      "developerName": "MySwimPro, Inc.",
-      "subtitle": "Unlocked premium swim training plans and tracking",
-      "localizedDescription": "MySwimPro is a personalized swim training app that builds workouts around your speed, goals, and schedule, guiding you set by set on iPhone or Apple Watch. This enhanced build unlocks premium features, giving you full access to all training plans, coach chat, and advanced tracking without restrictions. Simply log in with your Google account to activate the unlocked features.\n\nWith premium unlocked, you can access training plans for speed, endurance, weight loss, triathlon, and open water. Enjoy a fresh Workout of the Day every day, smart intervals that adapt as you improve, dryland workouts, technique drills, and videos for all four strokes. Track every pool and open water swim with detailed metrics including distance, pace, strokes, splits, SWOLF, and heart rate.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03629.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03628.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03633.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03630.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03631.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03632.jpg"
-      ],
-      "category": "Utilities",
-      "version": "9.11.2",
-      "versionDate": "2026-12-14T08:07:23.397+00:00",
-      "versionDescription": "Premium features unlocked. Log in with your Google account to access all training plans and tracking.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03634.ipa",
-      "size": 66019859,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "9.11.2",
-          "date": "2026-12-14T08:07:23.397+00:00",
-          "localizedDescription": "Premium features unlocked. Log in with your Google account to access all training plans and tracking.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03634.ipa",
-          "size": 66019859,
-          "minOSVersion": "17.0"
         }
       ]
     }
