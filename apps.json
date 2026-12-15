@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Text Capture: Image to Text",
+      "bundleIdentifier": "com.jarustudios.textcapture",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "OCR scanner with premium features unlocked",
+      "localizedDescription": "Text Capture turns your camera into a fast, accurate text scanner. Point your iPhone at any printed or handwritten text, see it recognized in real time, and capture it instantly. This enhanced build comes with all premium features unlocked, so you can use the full toolkit without restrictions.\n\nOnce text is captured, you can edit it, copy it to the clipboard, share it with other apps, have it read aloud, or translate it into dozens of languages. The app works entirely offline, keeping your scans private because your data never leaves your device. Premium features are unlocked in this version, giving you access to the complete experience from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12778.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12776.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12777.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12779.jpg"
+      ],
+      "category": "Productivity",
+      "version": "2.5.284",
+      "versionDate": "2026-12-15T09:40:32.111+00:00",
+      "versionDescription": "Version 2.5.284 includes all premium features unlocked and improved compatibility.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12780.ipa",
+      "size": 38628029,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "2.5.284",
+          "date": "2026-12-15T09:40:32.111+00:00",
+          "localizedDescription": "Version 2.5.284 includes all premium features unlocked and improved compatibility.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12780.ipa",
+          "size": 38628029,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "Tiksave - Save Video Info",
       "bundleIdentifier": "com.ksunana.favtik",
       "developerName": "European Apps Solutions",
@@ -30769,38 +30799,6 @@
           "localizedDescription": "Version 1.41.602 includes the damage and defense multiplier mod menu, along with general bug fixes and optimizations.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06594.ipa",
           "size": 579290367,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Tribal Rush: War Battle",
-      "bundleIdentifier": "e.g.com.voodoo.tribalClash.ios",
-      "developerName": "Voodoo",
-      "subtitle": "Free in-app purchases and premium unlocked",
-      "localizedDescription": "Tribal Rush: War Battle is a real-time strategy game where you lead your army to victory. Recruit powerful heroes, train elite troops, and develop battle tactics to defeat enemies through strategic planning and skillful deployment. This enhanced build includes free in-app purchases, allowing you to unlock premium content without any cost.\n\nEnjoy all the core features of the game with the added benefit of unlocked premium purchases. Build your army, conquer opponents, and become the ultimate commander with access to all heroes, troops, and upgrades without spending money.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06614.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06609.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06611.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06610.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06613.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06612.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.33",
-      "versionDate": "2026-12-14T09:07:57.508+00:00",
-      "versionDescription": "Version 1.0.33 includes free in-app purchases, allowing you to unlock premium content without any cost.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06625.ipa",
-      "size": 400221842,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.33",
-          "date": "2026-12-14T09:07:57.508+00:00",
-          "localizedDescription": "Version 1.0.33 includes free in-app purchases, allowing you to unlock premium content without any cost.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06625.ipa",
-          "size": 400221842,
           "minOSVersion": "15.0"
         }
       ]
