@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Revoice: AI Voice Changer",
+      "bundleIdentifier": "com.pocketninja.revoice",
+      "developerName": "POKET APPS, OOO",
+      "subtitle": "AI voice changer with all premium features unlocked",
+      "localizedDescription": "Revoice is an AI-powered voice changer that transforms your voice in real time for chats, voice messages, and recordings. This enhanced build unlocks all premium features, so you can record, edit, and apply every voice effect without restrictions.\n\nAll Pro features are available from the start, including the full library of AI voice effects and advanced audio editing tools. Record your voice, fine-tune it, and share the transformed audio with friends in your favorite messaging apps. The premium unlock is permanently enabled, giving you complete access to every effect and editing option.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14609.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14612.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14613.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14610.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14611.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14614.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.1.2",
+      "versionDate": "2026-12-15T17:44:51.912+00:00",
+      "versionDescription": "Version 2.1.2 includes bug fixes and performance improvements, with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14615.ipa",
+      "size": 43125539,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.1.2",
+          "date": "2026-12-15T17:44:51.912+00:00",
+          "localizedDescription": "Version 2.1.2 includes bug fixes and performance improvements, with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14615.ipa",
+          "size": 43125539,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Artstudio Pro: Draw, Paint",
       "bundleIdentifier": "com.luckyclan.artstudio2.ios",
       "developerName": "Lucky Clan",
@@ -30465,38 +30497,6 @@
           "localizedDescription": "This build includes infinite moves, boosters, and lives for unlimited gameplay.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08908.ipa",
           "size": 203571091,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Cafescapes: Match & Story",
-      "bundleIdentifier": "com.playrix.cafescapes",
-      "developerName": "Playrix",
-      "subtitle": "Match-3 cafe makeover with unlimited coins, lives, stars & boosters",
-      "localizedDescription": "Cafescapes: Match & Story is a cozy match-3 puzzle game where you renovate an old cafe and follow Katherine's touching story. This enhanced build unlocks powerful gameplay advantages so you can decorate and progress without limits.\n\nWith this tweaked version, your moves are frozen so they never run out, and you get unlimited coins, lives, stars, and boosters. Even when the displayed values decrease, you can keep spending them freely. You can also freeze lives and stars to prevent them from depleting, and earn unlimited stars and boosters as you play.\n\nEnjoy thousands of levels, exciting events, and unique decor choices without worrying about running out of resources. The doors are open, and a cup of hot cocoa is waiting for you!",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08896.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08899.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08897.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08898.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08900.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08895.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T21:31:29.536+00:00",
-      "versionDescription": "Initial release of the enhanced Cafescapes build with unlimited resources and frozen moves, lives, and stars.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08901.ipa",
-      "size": 217135985,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-14T21:31:29.536+00:00",
-          "localizedDescription": "Initial release of the enhanced Cafescapes build with unlimited resources and frozen moves, lives, and stars.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08901.ipa",
-          "size": 217135985,
           "minOSVersion": "10.0"
         }
       ]
