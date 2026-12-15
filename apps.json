@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VivaShot: Animate Photos AI",
+      "bundleIdentifier": "dev.mebelok.vivashot",
+      "developerName": "Denys Shevchenko",
+      "subtitle": "AI photo animation and enhancement with all features unlocked",
+      "localizedDescription": "VivaShot brings your still photos to life with AI-powered animation and enhancement. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions. Turn cherished portraits, faded family photos, or blurry images into vivid moving memories in seconds.\n\nAll features are unlocked, including AI photo animation with 20+ motion presets, one-tap AI image quality enhancement for old or blurry photos, and the ability to convert photos into video or Live Photo format. You can also set your animated Live Photos as iPhone Lock Screen wallpapers for a dynamic, eye-catching effect. This version is designed for improved image quality with AI support, making every animation smoother and more polished.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13745.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13749.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13748.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13746.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13750.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13747.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1.6",
+      "versionDate": "2026-12-15T13:53:24.477+00:00",
+      "versionDescription": "This build includes all features unlocked and improved AI-powered image quality for smoother photo animations.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13751.ipa",
+      "size": 77088765,
+      "minOSVersion": "15.5.0",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-15T13:53:24.477+00:00",
+          "localizedDescription": "This build includes all features unlocked and improved AI-powered image quality for smoother photo animations.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13751.ipa",
+          "size": 77088765,
+          "minOSVersion": "15.5.0"
+        }
+      ]
+    },
+    {
       "name": "Old Photo Restoration - Repair",
       "bundleIdentifier": "com.ozgur.ColorizerPaid",
       "developerName": "Ozgur",
@@ -30624,38 +30656,6 @@
           "localizedDescription": "Version 1.1.19 includes the mod menu with damage and defense multipliers, no skill cooldown, no skill cost, and permanent turn priority. Minor under-the-hood improvements and stability fixes.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07192.ipa",
           "size": 1998338050,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Last Glory - Merge TD",
-      "bundleIdentifier": "com.fun2ever.royaldefense.td",
-      "developerName": "FUN2EVER GAMES PTE. LTD",
-      "subtitle": "Merge tower defense with max damage boost",
-      "localizedDescription": "Last Glory - Merge TD blends merge mechanics, tower defense, and roguelike strategy into one addictive experience. Summon heroes, fuse them into legendary fighters, and unleash devastating attacks against endless waves of monsters. This enhanced build includes a damage modifier that maximizes the total damage output of your heroes, giving you a decisive edge in every battle.\n\nWith the Damage Max tweak active, your heroes hit harder than ever, making it easier to clear waves, defeat elites, and push through tougher stages. The core game still offers deep strategic upgrade planning with ten powerful upgrade paths, random hero summoning, and fusion excitement. Whether you are a seasoned strategist or a newcomer, this version lets you experience the chaos and thrill of merge tower defense with amplified power.\n\nEnjoy the full game with the added damage boost, and conquer the battlefield with unstoppable force.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07775.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07772.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07774.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07771.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07773.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07776.jpg"
-      ],
-      "category": "Games",
-      "version": "0.11.0",
-      "versionDate": "2026-12-14T09:29:36.667+00:00",
-      "versionDescription": "Version 0.11.0 includes the Damage Max modifier that increases overall hero damage, along with the core merge tower defense gameplay.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07777.ipa",
-      "size": 342642965,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.11.0",
-          "date": "2026-12-14T09:29:36.667+00:00",
-          "localizedDescription": "Version 0.11.0 includes the Damage Max modifier that increases overall hero damage, along with the core merge tower defense gameplay.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07777.ipa",
-          "size": 342642965,
           "minOSVersion": "15.0"
         }
       ]
