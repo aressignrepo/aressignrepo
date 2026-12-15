@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Legend of Mana",
+      "bundleIdentifier": "org.nxnative.01003570130E2000",
+      "developerName": "Square Enix",
+      "subtitle": "Classic action RPG with enhanced iOS compatibility",
+      "localizedDescription": "Legend of Mana is a beloved action role-playing game where you explore a vibrant fantasy world, complete quests, and shape the land itself. This enhanced build includes a custom compatibility tweak that allows the game to run on iOS 26 and later, including iPhone 16 and newer devices.\n\nOn first launch, the game will prompt you to download required game files. Simply tap Download and wait for the process to complete, then close and reopen the game to start playing. The included tweak ensures smooth operation on supported devices without additional configuration.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10926.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T04:37:12.031+00:00",
+      "versionDescription": "Initial release of Legend of Mana with a custom tweak for iOS 26+ compatibility, including support for iPhone 16 and newer devices. First launch requires downloading game files.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10927.ipa",
+      "size": 54419347,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T04:37:12.031+00:00",
+          "localizedDescription": "Initial release of Legend of Mana with a custom tweak for iOS 26+ compatibility, including support for iPhone 16 and newer devices. First launch requires downloading game files.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10927.ipa",
+          "size": 54419347,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "PureStatus: ByeBye Blur Status",
       "bundleIdentifier": "com.damtechdesigns.wa.story",
       "developerName": "DamTech Designs",
@@ -30776,38 +30802,6 @@
           "localizedDescription": "Version 1.8.17 includes the full arcade game with all story chapters and levels available.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04662.ipa",
           "size": 114960975,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "PPKP+",
-      "bundleIdentifier": "com.toshi.ppkp",
-      "developerName": "SHIMADA TOSHIHIRO",
-      "subtitle": "Arcade monster-smashing hero game with city rebuilding",
-      "localizedDescription": "PPKP+ is an arcade action game where the Monster Corps suddenly attacks and breaks the city. Step in as the hero who fights off monsters while rebuilding the city. This build delivers the complete arcade experience with all core gameplay intact.\n\nSmash old cars in the Scrapyard to gather building materials, then use them to revive the city. Refuel at the Restaurant to restore strength and boost combo powers while earning experience to level up. Visit the Dojo to learn ancient martial arts from scrolls, upgrade your skills, and uncover hidden rooms with forbidden techniques. The Laboratory offers powerful upgrades, from special goggles that reveal monster weaknesses to power-ups that make you the ultimate monster hunter.\n\nWith its fast-paced combat and city-building loop, PPKP+ keeps the action going as you take down monsters and restore the city one battle at a time.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04651.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04652.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04650.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04654.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04649.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04653.jpg"
-      ],
-      "category": "Games",
-      "version": "0.5.1",
-      "versionDate": "2026-12-14T08:18:22.993+00:00",
-      "versionDescription": "Version 0.5.1 includes the core arcade gameplay with city rebuilding, combat, and upgrade systems.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04655.ipa",
-      "size": 90288296,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "0.5.1",
-          "date": "2026-12-14T08:18:22.993+00:00",
-          "localizedDescription": "Version 0.5.1 includes the core arcade gameplay with city rebuilding, combat, and upgrade systems.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04655.ipa",
-          "size": 90288296,
           "minOSVersion": "10.0"
         }
       ]
