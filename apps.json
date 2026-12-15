@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Subway Surfers",
+      "bundleIdentifier": "com.kiloo.subwaysurfers",
+      "developerName": "Sybo Games ApS",
+      "subtitle": "Subway Surfers with free store, unlocked outfits & mods",
+      "localizedDescription": "Subway Surfers is the classic endless runner where you dash, dodge trains, and help Jake, Tricky & Fresh escape the grumpy Guard and his dog. This enhanced build adds powerful mods that change the way you play, including a free store, unlocked character outfits, custom jump height, and a no clip mode for exploring beyond the normal track.\n\nThe free store lets you grab items without spending real money, while all character outfits are unlocked from the start so you can customize your crew instantly. Custom jump height gives you control over how high you leap, and no clip lets you pass through obstacles until you decide to end the run by swiping left twice. These tweaks are injected directly into the game for a smoother, more flexible experience.\n\nEnjoy the colorful HD graphics, hoverboard surfing, jetpack action, and lightning-fast swipe acrobatics with these exclusive enhancements that take the chase to a whole new level.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14420.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14424.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14421.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14422.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14423.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14425.jpg"
+      ],
+      "category": "Games",
+      "version": "3.72.20",
+      "versionDate": "2026-12-15T17:15:19.442+00:00",
+      "versionDescription": "This build includes the Subway Surfers mod with free store, unlocked outfits, custom jump height, and no clip mode.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14426.ipa",
+      "size": 261088698,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.72.20",
+          "date": "2026-12-15T17:15:19.442+00:00",
+          "localizedDescription": "This build includes the Subway Surfers mod with free store, unlocked outfits, custom jump height, and no clip mode.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14426.ipa",
+          "size": 261088698,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Auto BG Erase: Edit, Remove BG",
       "bundleIdentifier": "com.quantum4u.bgRemover",
       "developerName": "Quantum4U",
@@ -30413,32 +30445,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08758.ipa",
           "size": 392491480,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Stremio Lite",
-      "bundleIdentifier": "com.stremio.one",
-      "developerName": "Stremio",
-      "subtitle": "Stream movies and series with a lightweight media hub",
-      "localizedDescription": "Stremio Lite is a lightweight build of Stremio for iOS, designed for watching movies and TV series through a clean, streamlined media hub. This build includes an injected plugin loader that enables add-on and plugin support inside the app.\n\nUse Stremio Lite to browse and organize your movie and series library, discover titles, and play content through supported add-ons. The plugin injection layer allows extended functionality and add-on integration beyond the standard experience, while keeping the interface fast and minimal.\n\nThis is a slimmed-down edition focused on core streaming and catalog browsing, making it a practical choice for users who want a simple way to watch films and shows on iPhone or iPad.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08750.webp",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T20:54:27.908+00:00",
-      "versionDescription": "Initial release of Stremio Lite version 1.0.0, featuring a lightweight streaming experience with injected plugin support for movies and series.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08751.ipa",
-      "size": 40401892,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-14T20:54:27.908+00:00",
-          "localizedDescription": "Initial release of Stremio Lite version 1.0.0, featuring a lightweight streaming experience with injected plugin support for movies and series.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08751.ipa",
-          "size": 40401892,
-          "minOSVersion": "13.0"
         }
       ]
     }
