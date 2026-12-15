@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "LogoX - AI Logo Maker",
+      "bundleIdentifier": "com.thmobile.logomaker",
+      "developerName": "MAXLABS COMPANY LIMITED",
+      "subtitle": "AI logo design with all premium features unlocked",
+      "localizedDescription": "LogoX is an AI-powered logo maker that turns your brand idea into a professional logo in seconds. This enhanced build unlocks all premium features, giving you full access to the complete logo design toolkit without any in-app purchases.\n\nWith the AI Logo Generator, simply describe your brand and logo concept, add a reference image, and choose a preferred style to generate multiple logo concepts with different layouts, typography, icons, and colors. All premium templates, styles, and customization options are available, so you can refine and export your design freely. Whether you're a startup, small business, or creator, LogoX makes professional logo design accessible with no design experience required.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12540.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12545.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12543.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12542.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12541.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12544.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.7.2",
+      "versionDate": "2026-12-15T08:44:52.058+00:00",
+      "versionDescription": "Version 2.7.2 includes all premium features unlocked and minor bug fixes from the previous version.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12546.ipa",
+      "size": 96952951,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.7.2",
+          "date": "2026-12-15T08:44:52.058+00:00",
+          "localizedDescription": "Version 2.7.2 includes all premium features unlocked and minor bug fixes from the previous version.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12546.ipa",
+          "size": 96952951,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "AR Drawing – Tracing Projector",
       "bundleIdentifier": "com.mindateq.ardrawing",
       "developerName": "AppLiks Sp. z O.O.",
@@ -30785,38 +30817,6 @@
           "localizedDescription": "Version 0.0.159 includes damage, defense, gold, and EXP multipliers plus ad removal for an enhanced idle RPG experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06312.ipa",
           "size": 582889825,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Dead Ahead: Roadside",
-      "bundleIdentifier": "com.mobirate.deadaheadgo",
-      "developerName": "ABE Entertainment Limited",
-      "subtitle": "Zombie survival with damage, defense, gold & XP multipliers",
-      "localizedDescription": "Dead Ahead: Roadside is a survival game set in a zombie-infested world where every decision matters. This enhanced build includes a powerful mod menu that gives you an edge with damage and defense multipliers, immortality, and boosted gold and XP gains.\n\nWith the mod menu, you can activate damage multiplier to strengthen your weapon, defense multiplier to fortify your defenses, no death to become invincible, gold multiplier to earn coins faster, and XP multiplier to level up quickly. These tweaks let you progress faster and survive longer in the apocalyptic wasteland.\n\nEnjoy the core game with added advantages that make each run more rewarding. Whether you're fighting hordes or making tough choices, these enhancements help you push further than ever before.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06471.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06469.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06473.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06474.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06472.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06470.jpg"
-      ],
-      "category": "Games",
-      "version": "0.8.3193",
-      "versionDate": "2026-12-14T09:03:18.148+00:00",
-      "versionDescription": "Initial release of the modded version with damage, defense, no death, gold, and XP multipliers.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06475.ipa",
-      "size": 160498160,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.8.3193",
-          "date": "2026-12-14T09:03:18.148+00:00",
-          "localizedDescription": "Initial release of the modded version with damage, defense, no death, gold, and XP multipliers.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06475.ipa",
-          "size": 160498160,
           "minOSVersion": "15.0"
         }
       ]
