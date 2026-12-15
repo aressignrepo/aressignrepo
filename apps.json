@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Infinite Reflect Photo Editor",
+      "bundleIdentifier": "com.brainfevermedia.infinitereflect",
+      "developerName": "James Grote",
+      "subtitle": "Unlocked photo editor with shimmering water reflections",
+      "localizedDescription": "Infinite Reflect Photo Editor lets you add the magic of shimmering water reflections to your photos and create stunning artistic images. This enhanced build comes with all premium features unlocked, giving you full access to the complete collection of reflection tools and overlays without any restrictions.\n\nExplore over 200 reflection types and overlays, along with atmospheric effects like fog and rain, to achieve incredible realism in your edits. The app is designed to be easy to use, making advanced reflection and surface effects accessible to everyone. Enjoy a universal experience across all your Apple devices, with all pro features available from the start.\n\nThis version includes stability improvements and crash fixes to ensure a smooth editing experience. Whether you're creating artistic compositions or enhancing your photos with natural-looking water reflections, Infinite Reflect provides the tools you need with everything unlocked.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15210.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15211.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15212.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15215.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15214.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15213.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1",
+      "versionDate": "2026-12-15T19:34:11.278+00:00",
+      "versionDescription": "This build includes all premium features unlocked, along with crash fixes and stability improvements for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15216.ipa",
+      "size": 423139712,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-15T19:34:11.278+00:00",
+          "localizedDescription": "This build includes all premium features unlocked, along with crash fixes and stability improvements for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15216.ipa",
+          "size": 423139712,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Urban Jungle Photo Editor",
       "bundleIdentifier": "com.brainfevermedia.urbanjungle",
       "developerName": "James Grote",
@@ -30785,32 +30817,6 @@
           "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09247.ipa",
           "size": 766985328,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Farlands Journey",
-      "bundleIdentifier": "org.nxnative.01005ec01ff54000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch adventure game for iPhone 16 and iOS 26+",
-      "localizedDescription": "Farlands Journey is a Nintendo Switch adventure game ported to iOS, offering a rich exploration experience on your iPhone. This build is specifically optimized for iPhone 16 and newer devices running iOS 26 or later, ensuring smooth performance and compatibility with the latest hardware.\n\nImmerse yourself in the world of Farlands Journey, where you can explore vast landscapes, solve puzzles, and uncover secrets. The game features intuitive touch controls and stunning visuals that take full advantage of the powerful iPhone 16 chip. No additional tweaks or modifications are included; this is the original game experience brought to iOS.\n\nPlease note that this game requires an iPhone 16 or later model and iOS 26 or higher to run properly. Enjoy the journey on the go with Farlands Journey.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09244.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T01:21:23.64+00:00",
-      "versionDescription": "Initial release of Farlands Journey for iOS, version 1.0.0. Compatible with iPhone 16 and above running iOS 26+.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09245.ipa",
-      "size": 215944087,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T01:21:23.64+00:00",
-          "localizedDescription": "Initial release of Farlands Journey for iOS, version 1.0.0. Compatible with iPhone 16 and above running iOS 26+.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09245.ipa",
-          "size": 215944087,
           "minOSVersion": "26.0"
         }
       ]
