@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PixaMotion 3D Photo Video Loop",
+      "bundleIdentifier": "com.imagixai.pixamotion",
+      "developerName": "Imagix AI",
+      "subtitle": "Animate photos into 3D live wallpapers and motion loops",
+      "localizedDescription": "PixaMotion turns still photos into lively 3D motion pictures, animated wallpapers, and short looping videos. This enhanced build unlocks the premium features, so you can explore the full set of animation tools without restrictions.\n\nCreate moving backgrounds, live photo effects, and natural motion loops from your own images. Apply animated effects, refresh your pictures with filters, and export eye-catching visuals ready to share. The unlocked build gives you access to the app's paid capabilities right away, with no in-app purchase required.\n\nWhether you want to bring portraits to life, design dynamic wallpapers, or produce short motion clips for social media, PixaMotion provides a simple way to add depth and movement to any photo.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15004.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15003.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15005.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15006.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15008.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15007.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.2.1",
+      "versionDate": "2026-12-15T18:35:21.004+00:00",
+      "versionDescription": "Version 1.2.1 includes premium features unlocked, along with general performance and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15009.ipa",
+      "size": 64984695,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-15T18:35:21.004+00:00",
+          "localizedDescription": "Version 1.2.1 includes premium features unlocked, along with general performance and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15009.ipa",
+          "size": 64984695,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Photo Air - Picture Editor",
       "bundleIdentifier": "co.airapps.photoeditor",
       "developerName": "Air Apps Systems",
@@ -30662,32 +30694,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09135.ipa",
           "size": 221716582,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Final Fantasy VI",
-      "bundleIdentifier": "org.nxnative.0100aa001415e000",
-      "developerName": "Square Enix",
-      "subtitle": "Classic RPG on iPhone 16 and newer with iOS 26+",
-      "localizedDescription": "Final Fantasy VI brings the legendary role-playing adventure to iPhone, featuring the complete story, iconic characters, and classic turn-based combat. This build is a Nintendo Switch game port that runs on iPhone 16 and newer models and requires iOS 26 or later.\n\nExperience the full game with all core content intact, including the expansive world, character customization through Magicite, and the memorable soundtrack. No additional tweaks or modifications are included; this is the standard game experience optimized for the specified devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09120.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T23:50:42.13+00:00",
-      "versionDescription": "Initial release of Final Fantasy VI for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09121.ipa",
-      "size": 1348938449,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-14T23:50:42.13+00:00",
-          "localizedDescription": "Initial release of Final Fantasy VI for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09121.ipa",
-          "size": 1348938449,
-          "minOSVersion": "26.0"
         }
       ]
     }
