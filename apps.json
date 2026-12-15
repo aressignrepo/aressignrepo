@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Reel Maker",
+      "bundleIdentifier": "co.videobakery.ReelsEditor",
+      "developerName": "Video Bakery Ltd.",
+      "subtitle": "Premium unlocked AI reel editor for Instagram & TikTok",
+      "localizedDescription": "Reel Maker is a powerful video editing app designed for creating Reels and Stories for social media platforms like Instagram and TikTok. This enhanced build unlocks all premium features, giving you full access to AI video tools, beat sync, and advanced editing capabilities without any restrictions.\n\nWith premium activated, you can use AI text-to-video, photo-to-video, talking avatar, audio-to-video, and AI effects to create stunning content. The AI beat sync automatically cuts your clips to the music, and the AI library saves all your creations for easy reuse. Enjoy a seamless editing experience with no watermarks or limitations.\n\nCreate high-quality reels and stories that stand out, gain more likes and followers, and express your ideas with professional-grade tools. Whether you're a content creator or just having fun, this unlocked version gives you everything you need to make a splash on social media.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10405.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10407.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10410.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10408.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10406.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10409.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.5.2",
+      "versionDate": "2026-12-15T04:07:30.052+00:00",
+      "versionDescription": "Premium features activated. Enjoy full access to all AI tools and editing capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10411.ipa",
+      "size": 56809111,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.5.2",
+          "date": "2026-12-15T04:07:30.052+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full access to all AI tools and editing capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10411.ipa",
+          "size": 56809111,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Peek Weather: Rain Alerts",
       "bundleIdentifier": "com.indiegoodies.Weather2",
       "developerName": "Khuong Pham",
@@ -30783,38 +30815,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04021.ipa",
           "size": 262507857,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Alkora - Watch Today's Matches",
-      "bundleIdentifier": "alkora.app",
-      "developerName": "Alkora",
-      "subtitle": "Live football scores & streams with premium features unlocked",
-      "localizedDescription": "Alkora is your go-to companion for following Arab and international football. Watch today's matches live in high quality with real-time scores, match schedules, and tournament timings updated moment by moment. This enhanced build unlocks premium features so you can access match results and exclusive content without restrictions.\n\nEnjoy live coverage of major world leagues including the English Premier League, Spanish La Liga, Italian Serie A, French Ligue 1, German Bundesliga, and the UEFA Champions League. Comprehensive coverage of Arab leagues such as the Saudi Pro League, Egyptian Premier League, Moroccan Botola, Algerian Ligue 1, Tunisian Ligue Professionnelle 1, and Qatar Stars League is also included.\n\nMajor tournaments like the FIFA World Cup, Africa Cup of Nations, Copa America, and AFC Asian Cup are covered. The app provides easy match viewing from anywhere, broadcasting channel and commentator information, detailed pre- and post-match statistics, match summaries and goals immediately after the final whistle, latest football news with photos and videos, and chat rooms for football fans worldwide. This tweaked version ensures premium features are unlocked for a seamless experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04232.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04233.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04234.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04235.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04237.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04236.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "1.1.8",
-      "versionDate": "2026-12-14T08:12:00.527+00:00",
-      "versionDescription": "Premium features unlocked for match results and exclusive content. Bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04238.ipa",
-      "size": 18647171,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "1.1.8",
-          "date": "2026-12-14T08:12:00.527+00:00",
-          "localizedDescription": "Premium features unlocked for match results and exclusive content. Bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04238.ipa",
-          "size": 18647171,
-          "minOSVersion": "13.0"
         }
       ]
     }
