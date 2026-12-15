@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Minutes AI Meeting Note Taker",
+      "bundleIdentifier": "ventures.slam.minutes",
+      "developerName": "Minutes AI",
+      "subtitle": "AI meeting notes with premium features unlocked",
+      "localizedDescription": "Minutes AI Meeting Note Taker records your meetings, lectures, and interviews, then provides word-for-word transcripts with speaker labels, organized notes, summaries, and key points. This enhanced build unlocks premium AI note-writing features, allowing you to generate notes using artificial intelligence without any restrictions.\n\nWith premium features activated, you can write notes with AI, transcribe in over 50 languages, import audio files, and get formatted notes with automatic punctuation and capitalization. The app includes speaker labels, custom vocabulary support, and the ability to transcribe in one language while taking notes in another.\n\nThis version includes all premium capabilities, ensuring you have full access to AI-powered note-taking, transcription, and summarization tools for productive meetings and lectures.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09859.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09860.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09863.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09861.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09864.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09862.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.12.10",
+      "versionDate": "2026-12-15T03:39:31.729+00:00",
+      "versionDescription": "Premium features activated. Write notes with AI and enjoy full transcription and summarization capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09865.ipa",
+      "size": 29773605,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.12.10",
+          "date": "2026-12-15T03:39:31.729+00:00",
+          "localizedDescription": "Premium features activated. Write notes with AI and enjoy full transcription and summarization capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09865.ipa",
+          "size": 29773605,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "TapeKit - Lab of Top Widgets & GIF",
       "bundleIdentifier": "com.widget-kid",
       "developerName": "Pavel Serdziukou",
@@ -30818,38 +30850,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03585.ipa",
           "size": 37420360,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "FUT.GG - FC 27 Evos & Prices",
-      "bundleIdentifier": "com.futgg.futgg",
-      "developerName": "FutGG",
-      "subtitle": "Unlocked premium features for FC 27 player prices and Evos",
-      "localizedDescription": "FUT.GG is the essential companion for FC Ultimate Team, offering the fastest way to browse the FUT database with cleaner, faster, and uninterrupted access. This enhanced build unlocks premium features, giving you full access to player price tracking, Evolutions, and all advanced tools without restrictions.\n\nWith unlocked premium features, you can instantly view Transfer Market prices and trends, explore every possible Evo combination to find your next club legend, and stay updated with the latest content including new players, promos, Evos, SBCs, and Objectives. The app also includes a squad builder, AI-powered SBC solutions, and a watchlist to track players efficiently.\n\nEnjoy an ad-free experience and all premium capabilities unlocked, making it easier than ever to manage your Ultimate Team and stay ahead of the market.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03653.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03651.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03650.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03652.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03654.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03649.jpg"
-      ],
-      "category": "Utilities",
-      "version": "6.2.9",
-      "versionDate": "2026-12-14T08:07:10.92+00:00",
-      "versionDescription": "Unlocked premium features for full access to player prices and Evolutions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03655.ipa",
-      "size": 32429623,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "6.2.9",
-          "date": "2026-12-14T08:07:10.92+00:00",
-          "localizedDescription": "Unlocked premium features for full access to player prices and Evolutions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03655.ipa",
-          "size": 32429623,
-          "minOSVersion": "15.1"
         }
       ]
     }
