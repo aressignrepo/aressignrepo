@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Paraphrasing Tool Rewriter",
+      "bundleIdentifier": "com.tr.paraphrasingtool.rewritertool.textrewriter",
+      "developerName": "Talha Rehman",
+      "subtitle": "AI paraphrasing with premium features unlocked",
+      "localizedDescription": "Paraphrasing Tool Rewriter is an AI-powered writing assistant that helps you rephrase sentences, paragraphs, and entire articles with natural, context-aware results. This enhanced build unlocks all premium features, giving you unlimited access to every paraphrasing mode and word limit without restrictions.\n\nWith premium activated, you can rephrase speech and text using multiple tones and styles, including standard, fluency, and formal modes. The app understands context and meaning, delivering polished rewrites that go beyond simple synonym replacement. Whether you need to improve clarity, adjust tone, or rewrite content for different audiences, this version provides the full suite of tools at no cost.\n\nEnjoy unlimited AI paraphrasing with no word limits, making it ideal for students, professionals, and writers who need fast, accurate text rewriting on the go.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11204.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11205.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11206.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11209.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11207.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11208.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.7.5",
+      "versionDate": "2026-12-15T04:50:17.638+00:00",
+      "versionDescription": "Premium features activated. Unlimited paraphrasing modes and word limits unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11210.ipa",
+      "size": 10875605,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.7.5",
+          "date": "2026-12-15T04:50:17.638+00:00",
+          "localizedDescription": "Premium features activated. Unlimited paraphrasing modes and word limits unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11210.ipa",
+          "size": 10875605,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "1Blocker Ad Blocker",
       "bundleIdentifier": "com.khanov.BlockerX",
       "developerName": "1Blocker LLC",
@@ -30755,32 +30787,6 @@
           "localizedDescription": "Version 1.1 adds message translation with live in-chat support, an edit history log for messages, and fixes to the restricted media saving system. Compatibility updated for the latest Telegram release.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05079.ipa",
           "size": 81250497,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Teledark",
-      "bundleIdentifier": "app.teledark",
-      "developerName": "Teledark",
-      "subtitle": "Enhanced Telegram with call recording, ghost mode & more",
-      "localizedDescription": "Teledark is a modified version of Telegram that adds powerful privacy and convenience features. This enhanced build lets you record calls, keep deleted messages, and use ghost mode to view stories and messages without being seen. You can also upload voice notes from your studio or files, download all types of stories, and view temporary media without limits.\n\nAdditional tweaks include downloading self-destructing media, copying restricted content, downloading locked or restricted media, converting restricted content, and bypassing account limits. You can post media from Telegram as stories without saving to your gallery first, and easily reveal IDs for channels, groups, and individuals. All these features are integrated seamlessly into the familiar Telegram interface.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05075.jpg",
-      "screenshotURLs": [],
-      "category": "Social",
-      "version": "13.0",
-      "versionDate": "2026-12-14T08:29:29.405+00:00",
-      "versionDescription": "Initial release of Teledark 13.0 with call recording, ghost mode, and enhanced media handling.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05081.ipa",
-      "size": 87995375,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "13.0",
-          "date": "2026-12-14T08:29:29.405+00:00",
-          "localizedDescription": "Initial release of Teledark 13.0 with call recording, ghost mode, and enhanced media handling.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05081.ipa",
-          "size": 87995375,
           "minOSVersion": "15.0"
         }
       ]
