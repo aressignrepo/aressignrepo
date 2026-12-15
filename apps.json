@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Pixelcut AI Photo & Video",
+      "bundleIdentifier": "com.circular.pixels",
+      "developerName": "Pixelcut Inc.",
+      "subtitle": "Premium unlocked AI photo & video editor with background remover",
+      "localizedDescription": "Pixelcut is a powerful AI photo and video editor trusted by millions of creators. This enhanced build unlocks all premium features, giving you full access to advanced AI tools without any subscription or limitations.\n\nWith premium activated, you can remove backgrounds from photos and videos instantly, use the Magic Eraser to delete unwanted objects, upscale low-res images to sharp HD, generate images and videos from text prompts, and batch edit up to 100 photos at once. Simply tap Restore Purchases to activate all premium capabilities.\n\nEnjoy unlimited access to AI Actors, background replacement, and professional editing tools designed to make your content stand out in seconds.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09379.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09381.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09383.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09384.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09382.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09380.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "0.47.3",
+      "versionDate": "2026-12-15T06:18:53.528+00:00",
+      "versionDescription": "Version 0.47.3 includes the full premium feature unlock. Restore Purchases to activate all Pro tools immediately.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11955.ipa",
+      "size": 178636152,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.47.3",
+          "date": "2026-12-15T06:18:53.528+00:00",
+          "localizedDescription": "Version 0.47.3 includes the full premium feature unlock. Restore Purchases to activate all Pro tools immediately.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11955.ipa",
+          "size": 178636152,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Motion Track: Video Stabilizer",
       "bundleIdentifier": "motion.track.DynamicCropVideoEditor",
       "developerName": "Morning Avocado LLC",
@@ -12547,38 +12579,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09392.ipa",
           "size": 221285269,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Pixelcut AI Photo & Video",
-      "bundleIdentifier": "com.circular.pixels",
-      "developerName": "Pixelcut Inc.",
-      "subtitle": "Premium unlocked AI photo & video editor with background remover",
-      "localizedDescription": "Pixelcut is a powerful AI photo and video editor trusted by millions of creators. This enhanced build unlocks all premium features, giving you full access to advanced AI tools without any subscription or limitations.\n\nWith premium activated, you can remove backgrounds from photos and videos instantly, use the Magic Eraser to delete unwanted objects, upscale low-res images to sharp HD, generate images and videos from text prompts, and batch edit up to 100 photos at once. Simply tap Restore Purchases to activate all premium capabilities.\n\nEnjoy unlimited access to AI Actors, background replacement, and professional editing tools designed to make your content stand out in seconds.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09379.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09381.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09383.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09384.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09382.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09380.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "0.47.2",
-      "versionDate": "2026-12-15T02:27:43.56+00:00",
-      "versionDescription": "Premium features activated in version 0.47.2. Tap Restore Purchases to unlock all AI editing tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09385.ipa",
-      "size": 178538279,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.47.2",
-          "date": "2026-12-15T02:27:43.56+00:00",
-          "localizedDescription": "Premium features activated in version 0.47.2. Tap Restore Purchases to unlock all AI editing tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09385.ipa",
-          "size": 178538279,
-          "minOSVersion": "15.0"
         }
       ]
     },
