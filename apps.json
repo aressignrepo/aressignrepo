@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "OverPeak",
+      "bundleIdentifier": "com.rusergames.overpeak",
+      "developerName": "R Rahul",
+      "subtitle": "Ad-free open-world action with unlimited energy & all unlocks",
+      "localizedDescription": "OverPeak is a chaotic open-world action game set in Prism City, where you play as Jason Fieldway, a resurrected experiment with extraordinary powers on a mission of revenge. This enhanced build removes all ads for uninterrupted gameplay and unlocks a full suite of gameplay modifications, including infinite energy, no ability cooldowns, and instant health and energy refills.\n\nThe tweaked version also adds one-hit kill, instant prop destruction, free access to the entire store, a credits multiplier, and all suits and lasers unlocked from the start. You can max out all skills immediately, keep your charge punch and flight boost always ready, and maintain force hover freely, giving you complete control over the destruction.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14735.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14732.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14730.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14731.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14734.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14733.jpg"
+      ],
+      "category": "Games",
+      "version": "0.73",
+      "versionDate": "2026-12-15T18:03:57.531+00:00",
+      "versionDescription": "Enhanced build with ad removal, infinite energy, no cooldowns, one-hit kill, free store, all unlocks, and maxed skills.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14736.ipa",
+      "size": 290177930,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.73",
+          "date": "2026-12-15T18:03:57.531+00:00",
+          "localizedDescription": "Enhanced build with ad removal, infinite energy, no cooldowns, one-hit kill, free store, all unlocks, and maxed skills.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14736.ipa",
+          "size": 290177930,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Live Stream Saver - GREC",
       "bundleIdentifier": "com.igliverec.app",
       "developerName": "Martynas Ramonas",
@@ -30517,32 +30549,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08995.ipa",
           "size": 10034455,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "DB Legends Japan",
-      "bundleIdentifier": "jp.co.bandainamcoent.BNEI0333",
-      "developerName": "KamoHacks",
-      "subtitle": "Dragon Ball Legends with one-hit kill, no Ki cost & more",
-      "localizedDescription": "Dragon Ball Legends Japan is an action RPG fighting game featuring iconic Dragon Ball characters in real-time battles. This enhanced build includes KamoHacks modifications that unlock powerful gameplay advantages, including one-hit kill, no Ki cost, no character swap cooldown, no vanish cooldown, and auto-complete for all challenges with currency and Chrono Crystals hacks. You can activate up to three features at the same time for a customized experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08992.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "6.33.0",
-      "versionDate": "2026-12-14T21:53:47.678+00:00",
-      "versionDescription": "Updated to version 6.33.0 with KamoHacks modifications including one-hit kill, no Ki cost, no cooldowns, and auto-complete challenges.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08993.ipa",
-      "size": 172201472,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "6.33.0",
-          "date": "2026-12-14T21:53:47.678+00:00",
-          "localizedDescription": "Updated to version 6.33.0 with KamoHacks modifications including one-hit kill, no Ki cost, no cooldowns, and auto-complete challenges.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08993.ipa",
-          "size": 172201472,
-          "minOSVersion": "10.0"
         }
       ]
     }
