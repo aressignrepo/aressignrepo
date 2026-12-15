@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AI Video & Image Generator",
+      "bundleIdentifier": "com.ai.text.tovideo.generator.app",
+      "developerName": "Umer Usman",
+      "subtitle": "Unlocked AI video and image creation from text prompts",
+      "localizedDescription": "AI Video & Image Generator turns your written prompts into engaging videos and images with ease. This enhanced build unlocks all premium features, giving you full access to every creative tool without restrictions.\n\nWith the unlocked version, you can convert any text into dynamic video content or generate high-quality images directly from your ideas. The intuitive interface makes it simple to navigate and create professional-looking results. Download your finished videos in .mp4 format straight to your device, ready to share or use in your projects.\n\nWhether you're a content creator, educator, or storyteller, this app provides a seamless way to bring your concepts to life. All features are fully accessible, so you can explore and create without limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15136.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15137.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15139.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15141.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15138.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15140.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.2",
+      "versionDate": "2026-12-15T19:11:11.708+00:00",
+      "versionDescription": "Version 2.2 includes bug fixes and performance improvements, with all premium features unlocked for unrestricted access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15142.ipa",
+      "size": 71426783,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-15T19:11:11.708+00:00",
+          "localizedDescription": "Version 2.2 includes bug fixes and performance improvements, with all premium features unlocked for unrestricted access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15142.ipa",
+          "size": 71426783,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Infltr - Infinite Filters",
       "bundleIdentifier": "com.Yooshr.Infltr",
       "developerName": "Yooshr Ltd",
@@ -30729,32 +30761,6 @@
           "localizedDescription": "Initial release of Aidan In Danger version 1.0.0 for iPhone 16 and newer, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09211.ipa",
           "size": 161693015,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Defend The Rook",
-      "bundleIdentifier": "org.nxnative.0100806017374000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch roguelike tower defense for iPhone 16+",
-      "localizedDescription": "Defend The Rook is a tactical roguelike tower defense game where you command a lone hero and build defenses to survive waves of enemies. This build brings the Nintendo Switch version to iPhone, requiring iOS 26 or later and an iPhone 16 or newer model.\n\nPrepare for turn-based combat with roguelike progression, where each run offers new challenges and strategic choices. Place towers, upgrade your hero, and adapt your tactics to repel increasingly dangerous foes.\n\nThis release is specifically optimized for the latest iPhone hardware and iOS version, delivering the full Nintendo Switch experience on mobile.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09208.webp",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.13",
-      "versionDate": "2026-12-15T00:47:50.434+00:00",
-      "versionDescription": "Initial release of Defend The Rook version 1.13 for iPhone 16 and above, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09209.ipa",
-      "size": 462152941,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.13",
-          "date": "2026-12-15T00:47:50.434+00:00",
-          "localizedDescription": "Initial release of Defend The Rook version 1.13 for iPhone 16 and above, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09209.ipa",
-          "size": 462152941,
           "minOSVersion": "26.0"
         }
       ]
