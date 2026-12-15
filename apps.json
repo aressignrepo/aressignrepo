@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "TapeKit - Lab of Top Widgets & GIF",
+      "bundleIdentifier": "com.widget-kid",
+      "developerName": "Pavel Serdziukou",
+      "subtitle": "Premium unlocked widget maker with GIF, video, photo & clock widgets",
+      "localizedDescription": "TapeKit lets you customize your iPhone or iPad home screen with creative widgets, including GIFs, videos, photos, clocks, and calendars. This enhanced build unlocks all premium features, so you can access every widget style and customization option without restrictions.\n\nWith premium activated, you can bring your favorite animations to life using GIPHY's massive library, add dynamic video clips, showcase your best photos, and choose from a wide range of clock and calendar designs. Personalize your screen with themes like anime, gaming, or minimalistic styles.\n\nTo activate premium features, simply tap Restore Purchases inside the app. Enjoy the full TapeKit experience with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10454.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10456.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10455.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10458.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10459.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10457.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.8.2",
+      "versionDate": "2026-12-15T04:11:03.121+00:00",
+      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all widget options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10460.ipa",
+      "size": 129234107,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.8.2",
+          "date": "2026-12-15T04:11:03.121+00:00",
+          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all widget options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10460.ipa",
+          "size": 129234107,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Paku - Air Quality & AQI Map",
       "bundleIdentifier": "com.kylebashour.aqi-wtf",
       "developerName": "Pitou Technologies, LLC",
@@ -30786,32 +30818,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04266.ipa",
           "size": 54270797,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "CARDIO Heart Health Fitness",
-      "bundleIdentifier": "com.oneothergame.7min-leg",
-      "developerName": "OneOtherGame",
-      "subtitle": "Premium unlocked heart health and fitness workouts",
-      "localizedDescription": "CARDIO Heart Health Fitness is a dedicated workout and fitness companion focused on heart health and cardiovascular training. This enhanced build unlocks the premium experience, giving you full access to all advanced workout plans, heart health tracking features, and personalized fitness content without any subscription or in-app purchases. If premium does not activate automatically, simply close the app completely from the background and reopen it to apply the unlock.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04131.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.3.1",
-      "versionDate": "2026-12-14T08:12:29.33+00:00",
-      "versionDescription": "Premium features are unlocked in this version. If premium does not activate automatically, close the app from the background and reopen it.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04132.ipa",
-      "size": 114241913,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.3.1",
-          "date": "2026-12-14T08:12:29.33+00:00",
-          "localizedDescription": "Premium features are unlocked in this version. If premium does not activate automatically, close the app from the background and reopen it.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04132.ipa",
-          "size": 114241913,
-          "minOSVersion": "17.0"
         }
       ]
     }
