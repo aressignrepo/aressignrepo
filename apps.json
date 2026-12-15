@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "A Little Horror Story",
+      "bundleIdentifier": "org.nxnative.0100e8b02808c000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch horror game ported to iPhone 16 and newer",
+      "localizedDescription": "A Little Horror Story is a suspenseful horror adventure originally released for Nintendo Switch, now ported to run on iPhone 16 and newer devices. Step into a chilling world filled with eerie environments, tense exploration, and unsettling encounters that keep you on edge from start to finish.\n\nThis build is a direct port of the Nintendo Switch version, requiring iOS 26.0 or later and an iPhone 16 or newer model for optimal performance. Experience the complete game with its atmospheric visuals, immersive sound design, and gripping horror gameplay, all optimized for touch controls on modern iPhones.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09177.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T00:09:53.178+00:00",
+      "versionDescription": "Initial release of A Little Horror Story version 1.0.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09178.ipa",
+      "size": 167186806,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T00:09:53.178+00:00",
+          "localizedDescription": "Initial release of A Little Horror Story version 1.0.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09178.ipa",
+          "size": 167186806,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Hell Blood: Inferno Retro Shooter",
       "bundleIdentifier": "org.nxnative.01005a9025330000",
       "developerName": "NXNative",
@@ -31186,38 +31212,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02433.ipa",
           "size": 338014528,
           "minOSVersion": "18.6"
-        }
-      ]
-    },
-    {
-      "name": "GST Calculator - GST Search",
-      "bundleIdentifier": "com.sanket.gst",
-      "developerName": "Liger Infotech",
-      "subtitle": "Unlocked GST & VAT calculator with GSTIN search",
-      "localizedDescription": "GST Calculator - GST Search is a productivity tool for calculating GST and VAT taxes, performing arithmetic operations, and searching GSTIN details of Indian taxpayers. This enhanced build unlocks all premium features, giving you full access to every calculator function and search capability without restrictions.\n\nThe app includes a comprehensive GST and VAT calculator with support for insert-exclude tax, discount rates, percentage rates, mark up price, grand total, and Eway bill calculations. The GST Search tool lets you verify business details, check taxpayer status, and view legal name, address, and state jurisdiction. A professional dark theme and smooth interface make daily calculations effortless.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02664.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02665.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02669.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02666.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02667.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02668.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.6",
-      "versionDate": "2026-12-14T07:57:56.63+00:00",
-      "versionDescription": "Unlocked all premium features. Includes faster GST and VAT calculations, smarter GSTIN search, smoother animations, and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02676.ipa",
-      "size": 13729817,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.6",
-          "date": "2026-12-14T07:57:56.63+00:00",
-          "localizedDescription": "Unlocked all premium features. Includes faster GST and VAT calculations, smarter GSTIN search, smoother animations, and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02676.ipa",
-          "size": 13729817,
-          "minOSVersion": "15.0"
         }
       ]
     }
