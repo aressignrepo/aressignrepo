@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Menu Maker, Menu Card Maker",
+      "bundleIdentifier": "com.menu.maker",
+      "developerName": "shital gabani",
+      "subtitle": "Design restaurant menus with 4000+ templates, all premium unlocked",
+      "localizedDescription": "Menu Maker, Menu Card Maker lets you create professional restaurant menus, flyers, posters, QR menus, and promotional graphics in minutes. Choose from over 4000 fully customizable templates designed for restaurants, cafés, bakeries, food trucks, and catering businesses. No graphic design skills are needed—just pick a template, customize it, and publish.\n\nThis enhanced build unlocks all premium features and removes purchase restrictions, giving you full access to the complete template library and advanced editing tools. You can freely customize every design element, export high-quality graphics, and create unlimited menu cards without any in-app purchase prompts.\n\nWhether you are launching a new restaurant, updating seasonal specials, or promoting your latest offers, Menu Maker provides everything you need to create stunning, brand-ready designs. Enjoy an ad-free experience with all pro features available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12983.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12987.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12986.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12985.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12984.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12988.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.77",
+      "versionDate": "2026-12-15T10:36:02.8+00:00",
+      "versionDescription": "Version 1.77 includes all premium features unlocked and removes purchase restrictions. Enjoy access to the full template library and advanced editing tools with no in-app purchases.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12989.ipa",
+      "size": 108274677,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.77",
+          "date": "2026-12-15T10:36:02.8+00:00",
+          "localizedDescription": "Version 1.77 includes all premium features unlocked and removes purchase restrictions. Enjoy access to the full template library and advanced editing tools with no in-app purchases.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12989.ipa",
+          "size": 108274677,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Carbon - B&W Filters & Effects",
       "bundleIdentifier": "rr.carbon",
       "developerName": "Livintis W.L.L.",
@@ -30747,32 +30779,6 @@
           "localizedDescription": "Updated to version 18.3.0 with gameplay tweaks for single-player mode: removed skill and Special Move cooldowns, added one-hit kill, and disabled poison effects.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06982.ipa",
           "size": 146373168,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Colopl Rune Story",
-      "bundleIdentifier": "jp.colopl.wcat",
-      "developerName": "COLOPL, Inc.",
-      "subtitle": "Modded RPG with loot, damage, and XP multipliers",
-      "localizedDescription": "Colopl Rune Story is an action RPG where you explore dungeons, battle monsters, and collect loot. This enhanced build includes a mod menu that unlocks powerful cheats to customize your gameplay experience.\n\nThe mod menu offers a loot multiplier adjustable up to x100, a damage multiplier, god mode so you never die, custom damage settings, unlimited XP, and a movement speed multiplier. Simply log in with any account from iosgods.com, activate the cheats from the menu, and enjoy a tailored adventure. If your device is jailbroken, be sure to hide the jailbreak from the game to avoid detection.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06991.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "5.64.0",
-      "versionDate": "2026-12-14T09:11:59.492+00:00",
-      "versionDescription": "Version 5.64.0 includes the mod menu with loot multiplier, damage multiplier, god mode, custom damage, unlimited XP, and speed multiplier.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06992.ipa",
-      "size": 94316236,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.64.0",
-          "date": "2026-12-14T09:11:59.492+00:00",
-          "localizedDescription": "Version 5.64.0 includes the mod menu with loot multiplier, damage multiplier, god mode, custom damage, unlimited XP, and speed multiplier.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06992.ipa",
-          "size": 94316236,
           "minOSVersion": "15.0"
         }
       ]
