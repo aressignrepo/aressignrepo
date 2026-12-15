@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Imagepro AI - AI Art Generator",
+      "bundleIdentifier": "com.ai.video.creator.ios.app",
+      "developerName": "Najma Kousar",
+      "subtitle": "AI art, avatars, headshots, logos & video with all features unlocked",
+      "localizedDescription": "Imagepro AI is an all-in-one AI creative studio that turns your ideas into images, videos, avatars, headshots, cartoons, and logos. This enhanced build comes with all premium features unlocked, so you can explore every AI tool without restrictions or paywalls.\n\nGenerate stunning AI art from simple text prompts, transform ordinary photos into charming cartoons, and craft realistic AI avatars and professional headshots tailored to your style. The built-in AI Logo Maker helps you design unique, eye-catching logos in seconds, while text-to-video generation brings your concepts to life with advanced AI algorithms.\n\nWith all features unlocked, you get unlimited access to the full suite of AI generators, higher-quality outputs, and a completely ad-free creative experience. Whether you are a designer, content creator, or just exploring AI art, Imagepro AI gives you the complete toolkit in one app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14355.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14360.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14358.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14356.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14357.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14359.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.5",
+      "versionDate": "2026-12-15T17:04:12.444+00:00",
+      "versionDescription": "Version 1.5 includes minor bug fixes and stability improvements, with all premium features unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14361.ipa",
+      "size": 20458001,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.5",
+          "date": "2026-12-15T17:04:12.444+00:00",
+          "localizedDescription": "Version 1.5 includes minor bug fixes and stability improvements, with all premium features unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14361.ipa",
+          "size": 20458001,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "AI Headshot Generator",
       "bundleIdentifier": "com.ai.headshot.generator.ios.app",
       "developerName": "Najma Kousar",
@@ -30394,38 +30426,6 @@
           "localizedDescription": "Added NeoFreeBird tool. Tap and hold the X icon at the top bar to access the menu.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08692.ipa",
           "size": 312353139,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Travel Town - Merge Adventure",
-      "bundleIdentifier": "io.randomco.travel",
-      "developerName": "Moon Active",
-      "subtitle": "Merge adventure game with frozen energy for endless play",
-      "localizedDescription": "Travel Town is a merge adventure game where you combine objects to create better items while exploring a charming seaside town. This enhanced build includes a freeze energy hack, allowing you to play without waiting for energy refills. Discover over 500 objects, help villagers, and rebuild the town after a storm.\n\nThe freeze energy feature lets you merge and complete missions continuously, removing the usual energy constraints. Enjoy the full game experience with unlimited energy, making it easier to progress through levels, unlock new items, and restore the town to its former beauty.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08677.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08680.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08682.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08681.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08679.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08678.jpg"
-      ],
-      "category": "Games",
-      "version": "2.12.1860",
-      "versionDate": "2026-12-14T20:26:23.059+00:00",
-      "versionDescription": "This version includes the freeze energy hack for unlimited play. Enjoy continuous merging and town building without energy restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08683.ipa",
-      "size": 159728232,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.12.1860",
-          "date": "2026-12-14T20:26:23.059+00:00",
-          "localizedDescription": "This version includes the freeze energy hack for unlimited play. Enjoy continuous merging and town building without energy restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08683.ipa",
-          "size": 159728232,
           "minOSVersion": "10.0"
         }
       ]
