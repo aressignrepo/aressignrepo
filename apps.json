@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "1Blocker Ad Blocker",
+      "bundleIdentifier": "com.khanov.BlockerX",
+      "developerName": "1Blocker LLC",
+      "subtitle": "Premium ad blocker with all features unlocked",
+      "localizedDescription": "1Blocker is a powerful Safari content blocker that removes obtrusive ads, sneaky trackers, and annoying page elements so you can browse faster and safer. This enhanced build unlocks all premium features, giving you full access to advanced ad blocking without any subscription or in-app purchases.\n\nWith premium activated, you can use the complete set of blocking rules and customization options. The app works natively with Safari, providing fast and efficient filtering that doesn't drain your battery. It automatically receives cloud updates to keep your filters current, so you stay protected without any extra effort.\n\nEnjoy a cleaner, distraction-free web experience with all the benefits of 1Blocker's premium tier included in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10221.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10220.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10217.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10216.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10218.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10219.jpg"
+      ],
+      "category": "Utilities",
+      "version": "6.7.1",
+      "versionDate": "2026-12-15T03:59:50.506+00:00",
+      "versionDescription": "Premium features activated. Ad blocker fully unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10222.ipa",
+      "size": 62199972,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "6.7.1",
+          "date": "2026-12-15T03:59:50.506+00:00",
+          "localizedDescription": "Premium features activated. Ad blocker fully unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10222.ipa",
+          "size": 62199972,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "One4Wall Wallpapers & Themes",
       "bundleIdentifier": "one4studio.wallpaper.one4wall",
       "developerName": "One4Studio",
@@ -30792,38 +30824,6 @@
           "localizedDescription": "This version removes all advertisements for a cleaner experience and includes the latest database updates.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03936.ipa",
           "size": 88474322,
-          "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Soccer Lineup Maker: MyLineups",
-      "bundleIdentifier": "com.nicomoyano.lineupbuilder",
-      "developerName": "Nicolas Moyano",
-      "subtitle": "Create and share soccer lineups with all premium features unlocked",
-      "localizedDescription": "MyLineups is the ultimate soccer lineup creator for fans who want to turn tactical ideas into shareable visuals. This enhanced build unlocks all premium features, so you can design, customize, and share formations without any restrictions.\n\nBuild lineups using 400+ real team templates, 12,000+ real players, 1,300+ official kits, and real player photos. Export high-quality images and videos, save them to your device, or share directly to social media. All premium capabilities are fully unlocked in this version.\n\nEnjoy the complete lineup creation experience with no limitations, including access to the latest rosters, legends, and customization options.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03894.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03899.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03897.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03898.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03896.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03895.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.4.1",
-      "versionDate": "2026-12-14T08:10:18.206+00:00",
-      "versionDescription": "All premium features unlocked. Includes updated team rosters, 2026/27 club kits, and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03905.ipa",
-      "size": 173767777,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "3.4.1",
-          "date": "2026-12-14T08:10:18.206+00:00",
-          "localizedDescription": "All premium features unlocked. Includes updated team rosters, 2026/27 club kits, and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03905.ipa",
-          "size": 173767777,
           "minOSVersion": "15.1"
         }
       ]
