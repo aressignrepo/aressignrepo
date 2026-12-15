@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Vocal Remover Music - AI Vocy",
+      "bundleIdentifier": "tshah.aivocalremovervocy.com",
+      "developerName": "Tejas Shah",
+      "subtitle": "AI vocal removal and music separation with all premium features unlocked",
+      "localizedDescription": "Vocal Remover Music - AI Vocy uses AI to separate vocals from music tracks, letting you isolate vocals or create karaoke-style instrumentals in seconds. This enhanced build unlocks all premium features, so you can process tracks and export results without restrictions.\n\nUpload an audio file and the app generates two separate outputs: one with the isolated instrumental and one with the vocals. The fast processing engine handles vocal removal and music separation while preserving the quality of both layers. You can save your creations to the app's folder or share them directly to social media, making it easy to prepare karaoke tracks, remixes, or content for videos and performances.\n\nAll premium features are unlocked in this version, giving you full access to the vocal removal and separation tools without paywalls or limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15247.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15249.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15248.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15250.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15246.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15251.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "3.0",
+      "versionDate": "2026-12-15T19:42:33.723+00:00",
+      "versionDescription": "Version 3.0 includes all premium features unlocked, along with general bug fixes and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15252.ipa",
+      "size": 43115258,
+      "minOSVersion": "12.0",
+      "versions": [
+        {
+          "version": "3.0",
+          "date": "2026-12-15T19:42:33.723+00:00",
+          "localizedDescription": "Version 3.0 includes all premium features unlocked, along with general bug fixes and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15252.ipa",
+          "size": 43115258,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
       "name": "LOL Booth",
       "bundleIdentifier": "com.electricfrenchfries.lolfree",
       "developerName": "Appcano LLC",
@@ -30814,32 +30846,6 @@
           "localizedDescription": "Version 1.1.0 delivers an ad-free experience for watching movies and series without interruptions.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08714.ipa",
           "size": 15948653,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "HD Flix",
-      "bundleIdentifier": "com.box.hd.flix.drama.hub",
-      "developerName": "HD Flix",
-      "subtitle": "Ad-free movies and series streaming hub",
-      "localizedDescription": "HD Flix is a streaming app for watching movies and TV series. This enhanced build removes all advertisements, giving you uninterrupted playback from start to finish.\n\nEnjoy a cleaner, faster browsing experience with no pop-ups, banners, or video ads interrupting your shows. The ad-free modification is applied directly to the app, so you can focus on discovering and watching your favorite content without distractions.\n\nWhether you are catching up on the latest series or browsing for a movie night, HD Flix delivers a smooth, ad-free viewing experience.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1265/icon/APP-1265-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "3.0",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 3.0 includes a fully ad-free experience with all advertisements removed for uninterrupted movie and series streaming.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08716.ipa",
-      "size": 25919785,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "3.0",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 3.0 includes a fully ad-free experience with all advertisements removed for uninterrupted movie and series streaming.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08716.ipa",
-          "size": 25919785,
           "minOSVersion": "10.0"
         }
       ]
