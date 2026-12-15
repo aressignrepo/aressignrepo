@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Live Wallpapers Trends & Maker",
+      "bundleIdentifier": "com.ruchancigirgil.wallpaper",
+      "developerName": "Ruchan Cigirgil",
+      "subtitle": "Create and download live wallpapers with premium unlocked",
+      "localizedDescription": "Live Wallpapers Trends & Maker lets you design and download dynamic live wallpapers for your iPhone. This enhanced build unlocks the premium features, giving you full access to the wallpaper maker, trend library, and download tools without restrictions.\n\nCreate custom live wallpapers from your own photos and videos, browse trending designs, and save them directly to your device. All premium options are unlocked, and stability fixes are included for a smoother experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15166.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.9.1",
+      "versionDate": "2026-12-15T19:20:09.622+00:00",
+      "versionDescription": "Version 2.9.1 includes premium feature unlocks and stability improvements for a smoother wallpaper creation and download experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15167.ipa",
+      "size": 73356545,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.9.1",
+          "date": "2026-12-15T19:20:09.622+00:00",
+          "localizedDescription": "Version 2.9.1 includes premium feature unlocks and stability improvements for a smoother wallpaper creation and download experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15167.ipa",
+          "size": 73356545,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AI Avatar & Photo Enhancer",
       "bundleIdentifier": "com.personal.aiavatar",
       "developerName": "Zulqarnain Mustafa",
@@ -30751,32 +30777,6 @@
           "localizedDescription": "Initial release of Fountains version 2.1.1 for iPhone 16 and newer, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09230.ipa",
           "size": 273323530,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Lord Ambermaze",
-      "bundleIdentifier": "org.nxnative.0100e89026b82000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch dungeon-crawler port for iPhone 16 and iOS 26+",
-      "localizedDescription": "Lord Ambermaze is a dungeon-crawling adventure game ported from Nintendo Switch to iPhone. Explore labyrinthine levels, solve environmental puzzles, and battle enemies in a dark fantasy world.\n\nThis build is a direct port of the Nintendo Switch version, designed to run on iPhone 16 and newer models. It requires iOS 26.0 or later to install and play. No additional tweaks or modifications are included; the experience matches the original Switch release.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09227.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T00:58:51.367+00:00",
-      "versionDescription": "Initial release of Lord Ambermaze version 1.0.0 for iPhone 16 and newer, requiring iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09228.ipa",
-      "size": 268688607,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T00:58:51.367+00:00",
-          "localizedDescription": "Initial release of Lord Ambermaze version 1.0.0 for iPhone 16 and newer, requiring iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09228.ipa",
-          "size": 268688607,
           "minOSVersion": "26.0"
         }
       ]
