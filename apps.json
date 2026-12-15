@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Timestamp Camera - Photo Proof",
+      "bundleIdentifier": "timestamp.on.photo",
+      "developerName": "Shital Gorasiya",
+      "subtitle": "Add date, time, GPS, signature & logo stamps to photos",
+      "localizedDescription": "Timestamp Camera - Photo Proof lets you easily enhance and protect your saved gallery photos by adding customizable date and time stamps, signature text, GPS location tags, and logo watermarks in just a few taps. This enhanced build unlocks all premium features, giving you full access to every stamping tool without restrictions.\n\nWith the unlocked version, you can apply up to four stamp types at once, choose from 50+ customizable styles for dates, times, and signatures, and adjust fonts, colors, transparency, and positioning. You can use the photo's original timestamp, your device's current date, or set a custom date and time. Batch processing is also available, allowing you to stamp one photo or many at once. Whether you're preserving memories, branding images, or adding a personal touch, this app makes photo stamping effortless and professional.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14646.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14649.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14644.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14645.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14648.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14647.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0",
+      "versionDate": "2026-12-15T17:51:00.555+00:00",
+      "versionDescription": "Initial release of the enhanced build with all premium features unlocked, including customizable date/time stamps, GPS tags, signature text, logo watermarks, and batch processing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14650.ipa",
+      "size": 55186747,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T17:51:00.555+00:00",
+          "localizedDescription": "Initial release of the enhanced build with all premium features unlocked, including customizable date/time stamps, GPS tags, signature text, logo watermarks, and batch processing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14650.ipa",
+          "size": 55186747,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "World War Heroes: WW2 FPS PVP",
       "bundleIdentifier": "com.gamedevltd.wwh",
       "developerName": "Azur Interactive Games Limited",
@@ -30490,32 +30522,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08927.ipa",
           "size": 431119100,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Yacine Player TV M3U IPTV",
-      "bundleIdentifier": "com.yacine.YacineEgybestIPTV",
-      "developerName": "Yacine",
-      "subtitle": "Ad-free IPTV player for M3U playlists and live sports",
-      "localizedDescription": "Yacine Player TV M3U IPTV is a media player designed for M3U playlists and IPTV streams, letting you watch live channels and sports content on your iPhone or iPad. This enhanced build removes advertisements, so you can browse and stream without interruptions.\n\nThe app supports M3U playlist playback and is optimized for watching sports channels. The ad-free modification is included in this version, providing a cleaner viewing experience from the start.",
-      "iconURL": "",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.1.5",
-      "versionDate": "2026-12-14T21:38:27.423+00:00",
-      "versionDescription": "Version 1.1.5 includes the ad-free modification for uninterrupted IPTV and sports channel viewing.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08928.ipa",
-      "size": 27640652,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.1.5",
-          "date": "2026-12-14T21:38:27.423+00:00",
-          "localizedDescription": "Version 1.1.5 includes the ad-free modification for uninterrupted IPTV and sports channel viewing.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08928.ipa",
-          "size": 27640652,
-          "minOSVersion": "15.0"
         }
       ]
     }
