@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dancebit Home Dance Workouts",
+      "bundleIdentifier": "dance.fitness.app",
+      "developerName": "Gismart Limited",
+      "subtitle": "Premium unlocked dance workouts for weight loss & fitness",
+      "localizedDescription": "Dancebit brings fun and easy dance workouts to your home, helping you stay fit, lose weight, and boost your energy. This enhanced build unlocks all premium features, giving you full access to targeted workout programs for different body areas and a variety of dance styles to strengthen muscles, improve fitness, and build confidence.\n\nWith premium activated, you can enjoy every specialized program developed with pro dancers and experts. Whether you want to tone specific areas, follow a 28-day weight loss challenge, or simply dance your way to better health, all content is available without restrictions. No subscriptions or hidden paywalls stand between you and your fitness goals.\n\nMove to the groove with personalized routines that fit any skill level, from beginner to pro. Stay motivated with daily goals and enjoy a seamless, ad-free experience as you slim down and tone up through the joy of dance.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10311.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10310.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10321.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10313.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10312.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10314.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.90",
+      "versionDate": "2026-12-15T04:03:59.652+00:00",
+      "versionDescription": "Premium features activated. Includes targeted workouts for different body areas and a variety of dance styles to strengthen muscles, improve fitness, and boost energy and confidence.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10322.ipa",
+      "size": 202968957,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.90",
+          "date": "2026-12-15T04:03:59.652+00:00",
+          "localizedDescription": "Premium features activated. Includes targeted workouts for different body areas and a variety of dance styles to strengthen muscles, improve fitness, and boost energy and confidence.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10322.ipa",
+          "size": 202968957,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Photoroom AI Photo & Video",
       "bundleIdentifier": "com.dr1ven.eraser",
       "developerName": "Photoroom",
@@ -30795,38 +30827,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04114.ipa",
           "size": 49768360,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Easy Fast Tracker: FastMinder",
-      "bundleIdentifier": "com.funnmedia.fastminder",
-      "developerName": "Funn Media, LLC",
-      "subtitle": "Unlocked intermittent fasting tracker for weight loss",
-      "localizedDescription": "Easy Fast Tracker: FastMinder is a simple, no-clutter intermittent fasting app that helps you start a fast, track your progress, and build a healthy fasting habit. This enhanced build unlocks all premium features, giving you full access to every tool without restrictions.\n\nWith the premium features unlocked, you can use the fasting timer with plans like 16:8, 18:6, 20:4, or OMAD, or create your own custom fasting schedule. Start and stop your fast with one tap, and monitor your progress with clear charts for fasting hours, weight, water intake, and daily steps.\n\nEnjoy an ad-free experience and all advanced tracking capabilities to support your weight loss journey and maintain your fasting streaks over time.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03996.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03998.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04000.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04001.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03999.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03997.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.1.1",
-      "versionDate": "2026-12-14T08:11:16.764+00:00",
-      "versionDescription": "Premium features unlocked for full access to all fasting tools and tracking capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04002.ipa",
-      "size": 197300679,
-      "minOSVersion": "16.1",
-      "versions": [
-        {
-          "version": "2.1.1",
-          "date": "2026-12-14T08:11:16.764+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all fasting tools and tracking capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04002.ipa",
-          "size": 197300679,
-          "minOSVersion": "16.1"
         }
       ]
     }
