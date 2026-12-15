@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Forza Football - Live Scores",
+      "bundleIdentifier": "com.footballaddicts.livescoreaddicts",
+      "developerName": "Forza Football AB",
+      "subtitle": "Premium live football scores with ad-free coverage",
+      "localizedDescription": "Forza Football delivers lightning-fast live scores, lineups, and match events for over 1450 leagues and cups worldwide. This enhanced build activates premium features, giving you unrestricted access to live coverage of football match results without interruptions.\n\nEnjoy real-time goal alerts, detailed match statistics, and comprehensive coverage of both men's and women's football. The premium activation unlocks the full experience, ensuring you stay ahead with the fastest notifications and in-depth match data.\n\nFollow your favorite teams and leagues with customizable alerts for goals, lineups, and final scores. With premium features enabled, you get a seamless, ad-free experience for all your football tracking needs.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11135.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11138.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11137.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11136.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11139.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11140.jpg"
+      ],
+      "category": "Utilities",
+      "version": "7.1.3",
+      "versionDate": "2026-12-15T04:48:36.936+00:00",
+      "versionDescription": "Premium features activated for live football coverage.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11141.ipa",
+      "size": 150224706,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "7.1.3",
+          "date": "2026-12-15T04:48:36.936+00:00",
+          "localizedDescription": "Premium features activated for live football coverage.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11141.ipa",
+          "size": 150224706,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "PureStatus: ByeBye Blur Status",
       "bundleIdentifier": "com.damtechdesigns.wa.story",
       "developerName": "DamTech Designs",
@@ -30752,38 +30784,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04977.ipa",
           "size": 156876785,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "WhatsApp Business Watusi 3",
-      "bundleIdentifier": "net.whatsapp.WhatsAppSMB",
-      "developerName": "WhatsApp Inc.",
-      "subtitle": "WhatsApp Business with Watusi 3 privacy and customization tweaks",
-      "localizedDescription": "WhatsApp Business is the official messaging app for businesses, offering free calls, messaging, and tools like automated replies, labels, and a professional profile. This enhanced build includes the Watusi 3 tweak, adding a wide range of privacy and customization options on top of the standard business features.\n\nWith Watusi 3, you can hide your online status, typing indicator, last seen, and voice note recording status. You can also disable read receipts, set a passcode for the app or individual chats, and keep deleted messages and statuses. Additional options include splitting long videos, hiding chats, and more, all accessible from the tweak settings. The app also supports backup through the Files app and notifications when running in the background.\n\nThis version is designed for users who want more control over their privacy and messaging experience while retaining all the business tools WhatsApp Business provides.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04898.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04902.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04900.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04899.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04901.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04903.jpg"
-      ],
-      "category": "Social",
-      "version": "26.46.72",
-      "versionDate": "2026-12-14T08:28:12.362+00:00",
-      "versionDescription": "Updated to version 26.46.72 with Watusi 3 tweak included, offering enhanced privacy controls and customization options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04911.ipa",
-      "size": 200264621,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "26.46.72",
-          "date": "2026-12-14T08:28:12.362+00:00",
-          "localizedDescription": "Updated to version 26.46.72 with Watusi 3 tweak included, offering enhanced privacy controls and customization options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04911.ipa",
-          "size": 200264621,
-          "minOSVersion": "15.1"
         }
       ]
     }
