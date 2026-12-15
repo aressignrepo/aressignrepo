@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Galea Photo Editor All in One",
+      "bundleIdentifier": "photoeditor.filters.changebackground.galea",
+      "developerName": "YAWAI LLC",
+      "subtitle": "All-in-one AI photo editor with unlocked premium features",
+      "localizedDescription": "Galea Photo Editor is an AI-powered photography app that transforms your photos into stunning images with just a few taps. This enhanced build comes with all premium features already unlocked, so you can enjoy the full editing experience without any purchase prompts or restrictions.\n\nExplore over 800 artistic styles and filters, including pencil drawings, fire effects, and creative art filters. Change backgrounds effortlessly with the background changer, create impressive photo montages using ready-made templates, and add stickers and text to personalize your images. The intuitive interface makes professional-quality results accessible to everyone, no photography skills required.\n\nWith all features unlocked from the start, you get immediate access to every tool and effect in the app. Simply choose a photo from your gallery or take a new one, apply your favorite style, and save your masterpiece in seconds.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14101.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14104.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14102.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14105.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14103.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14100.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.4.4",
+      "versionDate": "2026-12-15T16:03:41.917+00:00",
+      "versionDescription": "Version 2.4.4 includes all premium features unlocked, allowing full access to every editing tool and effect without any in-app purchases.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14106.ipa",
+      "size": 82908451,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "2.4.4",
+          "date": "2026-12-15T16:03:41.917+00:00",
+          "localizedDescription": "Version 2.4.4 includes all premium features unlocked, allowing full access to every editing tool and effect without any in-app purchases.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14106.ipa",
+          "size": 82908451,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "FABE AI: Airbrush Photo Maker",
       "bundleIdentifier": "com.vicman.visagelab",
       "developerName": "Linerock Investments LTD",
@@ -30369,38 +30401,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08437.ipa",
           "size": 51195268,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "What2WatchAI: Movie Tracker",
-      "bundleIdentifier": "com.what2watchai.movieapp",
-      "developerName": "Block Browser",
-      "subtitle": "AI movie picks, swipe taste, watchlist & diary — Pro unlocked",
-      "localizedDescription": "What2WatchAI helps you decide what to watch by matching movies and TV shows to your personal taste with smart AI recommendations. This enhanced build unlocks the app's premium features, so you can use the full recommendation experience without restrictions.\n\nDescribe the mood you're in and the AI chat returns movie cards you can open and save. Swipe right on titles you'd watch and left on ones you'd skip to teach the app your taste, then tap Tonight for a single pick drawn from trending titles and your preferences. Keep a watchlist, mark what you've watched, rate titles, and write short reviews in your viewing diary, with stats showing what you watch most. You can also import your viewing history and share your watchlist with a friend.\n\nThis version includes unlocked premium features, letting you access the complete AI recommendation, watchlist, diary, and personalization tools.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08427.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08428.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08426.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08424.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08425.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08429.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "2.8",
-      "versionDate": "2026-12-14T19:18:14.17+00:00",
-      "versionDescription": "Version 2.8 with premium features unlocked, including AI recommendations, swipe-based taste matching, watchlist, diary, and stats.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08430.ipa",
-      "size": 28216511,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "2.8",
-          "date": "2026-12-14T19:18:14.17+00:00",
-          "localizedDescription": "Version 2.8 with premium features unlocked, including AI recommendations, swipe-based taste matching, watchlist, diary, and stats.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08430.ipa",
-          "size": 28216511,
-          "minOSVersion": "18.0"
         }
       ]
     }
