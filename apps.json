@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AutoCAD",
+      "bundleIdentifier": "com.autodesk.autocadws",
+      "developerName": "Autodesk Inc.",
+      "subtitle": "Unlocked premium CAD drafting and editing on mobile",
+      "localizedDescription": "AutoCAD is the official mobile app for viewing, creating, and editing DWG files anytime, anywhere. This enhanced build unlocks all premium features, giving you full access to the complete set of drafting and design tools without a subscription.\n\nWith all features unlocked, you can use familiar AutoCAD commands in a simplified mobile interface. Create and modify drawings with precision using essential tools for drawing, editing, and annotating. Access your work from anywhere and collaborate with ease. Enjoy the full power of AutoCAD Web on your mobile device, including advanced editing capabilities, without any restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13662.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13663.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13664.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13666.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13665.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13661.jpg"
+      ],
+      "category": "Productivity",
+      "version": "6.24.0",
+      "versionDate": "2026-12-15T13:28:10.333+00:00",
+      "versionDescription": "Version 6.24.0 includes all premium features unlocked, providing full access to AutoCAD's drafting and editing capabilities on mobile.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13667.ipa",
+      "size": 198479410,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "6.24.0",
+          "date": "2026-12-15T13:28:10.333+00:00",
+          "localizedDescription": "Version 6.24.0 includes all premium features unlocked, providing full access to AutoCAD's drafting and editing capabilities on mobile.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13667.ipa",
+          "size": 198479410,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "AI Art Generator - UniDream AI",
       "bundleIdentifier": "com.thirteenleafclover.art.generator",
       "developerName": "Miao Li",
@@ -30657,38 +30689,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07665.ipa",
           "size": 208566580,
           "minOSVersion": "15"
-        }
-      ]
-    },
-    {
-      "name": "Land Builder",
-      "bundleIdentifier": "com.game.perfectlands",
-      "developerName": "SayGames LTD",
-      "subtitle": "Build your world with unlimited resources and no ads",
-      "localizedDescription": "Land Builder is a relaxing puzzle and city-building game where you place hexagonal tiles to expand your world piece by piece. This enhanced version comes with a massive resource boost and an ad-free experience, letting you focus purely on creativity and construction.\n\nStart with 9 million coins, 9 million gems, and 9 million skip tickets already in your account. Use these resources to unlock buildings, speed up progress, and customize your world without grinding. The game also includes a simple method to remove ads: make any in-app purchase and then cancel it to enjoy uninterrupted play.\n\nWhether you're designing coastlines, placing monuments, or growing a bustling metropolis, Land Builder offers hours of soothing entertainment with no limits on what you can create.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07687.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07691.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07692.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07688.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07689.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07690.jpg"
-      ],
-      "category": "Games",
-      "version": "1.27.20",
-      "versionDate": "2026-12-14T09:27:33.984+00:00",
-      "versionDescription": "Updated to version 1.27.20 with unlimited resources and ad removal.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07693.ipa",
-      "size": 182392686,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.27.20",
-          "date": "2026-12-14T09:27:33.984+00:00",
-          "localizedDescription": "Updated to version 1.27.20 with unlimited resources and ad removal.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07693.ipa",
-          "size": 182392686,
-          "minOSVersion": "15.0"
         }
       ]
     }
