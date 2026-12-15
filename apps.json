@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Voice Recorder AI Notes: Spiik",
+      "bundleIdentifier": "io.fadel.Spiik",
+      "developerName": "Fadel.io OU",
+      "subtitle": "AI voice recorder with premium features unlocked",
+      "localizedDescription": "Spiik is a smart voice recorder with AI support for converting speech to text and intelligently organizing notes. This enhanced build unlocks premium features, giving you full access to advanced AI transcription and note-taking tools without restrictions.\n\nWith premium activated, you can record lectures, interviews, meetings, and personal notes, then instantly generate accurate transcriptions in over 100 languages. The AI note taker creates structured notes, summaries, quizzes, and flashcards directly from your audio. Enjoy unlimited recording, call recording on Mac with system audio capture, and smart organization for all your recordings.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09623.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09625.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09624.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09627.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09622.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09626.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.0.161",
+      "versionDate": "2026-12-15T02:38:54.733+00:00",
+      "versionDescription": "Premium features activated. Enjoy full AI transcription and note-taking capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09628.ipa",
+      "size": 42056065,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.0.161",
+          "date": "2026-12-15T02:38:54.733+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full AI transcription and note-taking capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09628.ipa",
+          "size": 42056065,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Detail AI Video Editor",
       "bundleIdentifier": "co.detail.duo",
       "developerName": "Detail Technologies B.V.",
@@ -30893,38 +30925,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03373.ipa",
           "size": 10525113,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Sleep Fan",
-      "bundleIdentifier": "com.tattlebee.sleepfan",
-      "developerName": "Tattlebee",
-      "subtitle": "Smart sleep aid with premium features unlocked",
-      "localizedDescription": "Sleep Fan is the original sleep aid app that helps you fall asleep faster and stay asleep longer with a library of soothing sounds including fan noises, rain, nighttime crickets, meditation, waves, and river sounds. This enhanced build unlocks all premium features so you can enjoy the complete experience without restrictions.\n\nWith the premium features opened, you get full access to the expanded sound library, single-day sleep tracking with personalized Custom Sleep Score, and seamless Apple Health integration for monitoring sleep cycles, blood oxygen, and heart data from your Apple Watch or compatible trackers.\n\nThe app remains simple and easy to use with no signup required. Just open, pick your sound, and drift off to sleep with reliable audio playback and improved performance.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03321.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03318.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03323.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03319.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03322.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03320.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "5.1.4",
-      "versionDate": "2026-12-14T08:03:14.308+00:00",
-      "versionDescription": "Premium features unlocked for full access to all sounds and tracking. Includes under-the-hood improvements for smooth all-night playback and better performance.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03324.ipa",
-      "size": 126934377,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "5.1.4",
-          "date": "2026-12-14T08:03:14.308+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all sounds and tracking. Includes under-the-hood improvements for smooth all-night playback and better performance.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03324.ipa",
-          "size": 126934377,
-          "minOSVersion": "15.6"
         }
       ]
     }
