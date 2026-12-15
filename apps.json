@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Andalusi AI Design Photo Video",
+      "bundleIdentifier": "com.AppChief.ArabicArt",
+      "developerName": "AppChief Ltd",
+      "subtitle": "Unlocked premium Arabic & bilingual design tools",
+      "localizedDescription": "Andalusi is a creative design app for photos and videos with full Arabic and English support, built for designers, marketers, and content creators. This enhanced build unlocks all premium features, so you can sign in with any account and immediately access the full set of design tools without restrictions.\n\nCreate photo posts, video ads, invitations, and animated stories with Arabic RTL text, stickers, logos, filters, overlays, and animations. Export high-quality images or videos, including transparent PNGs, and use the AI tools to generate logos, flyers, cards, and model mockups. The unlocked build removes feature limits so every premium tool is available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12042.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12045.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12047.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12043.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12044.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12046.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "10.2",
+      "versionDate": "2026-12-15T06:45:40.5+00:00",
+      "versionDescription": "Version 10.2 includes the unlocked premium feature set, allowing any account to sign in and use all design and AI tools without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12048.ipa",
+      "size": 79571742,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "10.2",
+          "date": "2026-12-15T06:45:40.5+00:00",
+          "localizedDescription": "Version 10.2 includes the unlocked premium feature set, allowing any account to sign in and use all design and AI tools without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12048.ipa",
+          "size": 79571742,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Video Editor ·",
       "bundleIdentifier": "videoeditor.app",
       "developerName": "Luni",
@@ -30788,38 +30820,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06014.ipa",
           "size": 201297870,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Dark Tower: Tactical RPG",
-      "bundleIdentifier": "com.rawhand.darktower",
-      "developerName": "Rawhand",
-      "subtitle": "Tactical RPG with damage & defense multipliers",
-      "localizedDescription": "Dark Tower: Tactical RPG is a dark fantasy strategy RPG where you collect powerful mercenaries, build formations, and climb the tower through strategic battles. This enhanced build includes a damage multiplier and a defense multiplier, giving you a significant advantage in every fight.\n\nThe mod lets you deal increased damage and take reduced damage, making it easier to clear stages, dominate PvP raids, and progress through guild and co-op content. All core features remain intact, including mercenary collection, formation-based combat, skill timing, and growth systems.\n\nWhether you are climbing the tower or raiding rivals, the damage and defense boosts help you overcome tougher enemies and advance faster.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05932.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05929.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05928.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05930.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05933.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05931.jpg"
-      ],
-      "category": "Games",
-      "version": "1.1.25",
-      "versionDate": "2026-12-14T08:55:41.083+00:00",
-      "versionDescription": "Version 1.1.25 includes the damage and defense multipliers for enhanced combat performance.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05935.ipa",
-      "size": 416391181,
-      "minOSVersion": "15",
-      "versions": [
-        {
-          "version": "1.1.25",
-          "date": "2026-12-14T08:55:41.083+00:00",
-          "localizedDescription": "Version 1.1.25 includes the damage and defense multipliers for enhanced combat performance.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05935.ipa",
-          "size": 416391181,
-          "minOSVersion": "15"
         }
       ]
     }
