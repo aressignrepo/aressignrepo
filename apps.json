@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "The Rogue Prince of Persia",
+      "bundleIdentifier": "org.nxnative.01008d9022462000",
+      "developerName": "Evil Empire",
+      "subtitle": "Nintendo Switch action roguelite ported to iPhone 16 and newer",
+      "localizedDescription": "The Rogue Prince of Persia is a fast-paced action roguelite where you battle through ever-changing levels, master acrobatic combat, and uncover the secrets of a cursed kingdom. This build brings the Nintendo Switch version to iPhone 16 and newer devices running iOS 26 or later.\n\nExperience the full game with responsive touch controls, dynamic platforming, and a variety of weapons and abilities to unlock as you progress. Each run offers a fresh challenge with randomized layouts, enemies, and upgrades, encouraging you to adapt and improve your skills.\n\nThis release is specifically optimized for iPhone 16 and above and requires iOS 26 or later to run. No additional tweaks or modifications are included; it is a direct port of the Nintendo Switch title.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10798.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.1.0",
+      "versionDate": "2026-12-15T04:35:19.847+00:00",
+      "versionDescription": "Initial release of The Rogue Prince of Persia version 1.1.0 for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10799.ipa",
+      "size": 1481213942,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-15T04:35:19.847+00:00",
+          "localizedDescription": "Initial release of The Rogue Prince of Persia version 1.1.0 for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10799.ipa",
+          "size": 1481213942,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Sunrise Sunset Time SolarWatch",
       "bundleIdentifier": "com.fifteenjugglers.solarwatch",
       "developerName": "Fifteen Jugglers Software UG",
@@ -30782,38 +30808,6 @@
           "localizedDescription": "Unlocked all premium features for full access to every training program and routine.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04628.ipa",
           "size": 56313821,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Pedometer & Step Counter",
-      "bundleIdentifier": "com.abishkking.StepCounterSwift",
-      "developerName": "Leap Health",
-      "subtitle": "Unlocked step counter with all features free",
-      "localizedDescription": "Pedometer & Step Counter is a simple and battery-friendly app that uses your iPhone's built-in motion sensor to automatically count your daily steps, distance, calories burned, and active time. No GPS tracking is required, so it barely drains your battery, and all your activity is displayed in clear, easy-to-read graphs.\n\nThis enhanced build comes with all premium features unlocked from the start. You get full access to every report, graph, and tracking option without any hidden charges or subscriptions. Whether your phone is in your hand, pocket, bag, or armband, it will continue counting steps even when the screen is locked. Enjoy a completely ad-free experience and take advantage of unlimited history and detailed progress insights.\n\nWith no sign-in required and a strong focus on privacy, your data stays on your device. This version removes all restrictions, giving you the complete step-tracking experience with every feature available at no cost.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04591.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04601.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04595.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04614.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04600.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04611.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.1.5",
-      "versionDate": "2026-12-14T08:15:22.452+00:00",
-      "versionDescription": "Enhanced version with all features unlocked and ads removed. Based on version 2.1.5.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04634.ipa",
-      "size": 33067378,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.1.5",
-          "date": "2026-12-14T08:15:22.452+00:00",
-          "localizedDescription": "Enhanced version with all features unlocked and ads removed. Based on version 2.1.5.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04634.ipa",
-          "size": 33067378,
           "minOSVersion": "10.0"
         }
       ]
