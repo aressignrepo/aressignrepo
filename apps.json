@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "HeliCity",
+      "bundleIdentifier": "org.nxnative.010024c0200f4000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game port for iPhone 16 and iOS 26+",
+      "localizedDescription": "HeliCity is a Nintendo Switch game ported to run on iPhone 16 and newer devices. This build requires iOS 26 or later and delivers the full game experience on supported iPhones.\n\nThis is a direct port of the Nintendo Switch title, optimized for modern iPhone hardware. No additional tweaks or modifications are included beyond the base game port.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09240.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "0",
+      "versionDate": "2026-12-15T01:19:00.546+00:00",
+      "versionDescription": "Initial port of HeliCity for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09241.ipa",
+      "size": 1459771213,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "0",
+          "date": "2026-12-15T01:19:00.546+00:00",
+          "localizedDescription": "Initial port of HeliCity for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09241.ipa",
+          "size": 1459771213,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Racing Champions",
       "bundleIdentifier": "org.nxnative.010054a0210bc000",
       "developerName": "NXNative",
@@ -31030,38 +31056,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02712.ipa",
           "size": 175113961,
           "minOSVersion": "17"
-        }
-      ]
-    },
-    {
-      "name": "Balance: Meditation & Sleep",
-      "bundleIdentifier": "com.elevateapp.kamino.kamino",
-      "developerName": "The Mind Company",
-      "subtitle": "Personalized meditation coach with premium features unlocked",
-      "localizedDescription": "Balance is your personal meditation coach that creates daily guided meditations tailored to your experience, goals, and preferences. This enhanced build unlocks premium features, giving you full access to the complete meditation library and personalized programs without restrictions.\n\nSimply sign in with any account, close the app, and reopen it to activate the unlocked premium experience. Enjoy all the personalized meditation plans, sleep sounds, and stress-relief sessions designed to help you build a consistent mindfulness practice.\n\nWith thousands of audio files, Balance assembles a unique meditation every day based on your feedback, helping you improve focus, reduce stress, and sleep better.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02755.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02757.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02760.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02759.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02758.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02756.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.216.0",
-      "versionDate": "2026-12-14T07:59:38.704+00:00",
-      "versionDescription": "Premium features unlocked. Sign in with any account, close the app, and reopen to activate.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02779.ipa",
-      "size": 129590286,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.216.0",
-          "date": "2026-12-14T07:59:38.704+00:00",
-          "localizedDescription": "Premium features unlocked. Sign in with any account, close the app, and reopen to activate.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02779.ipa",
-          "size": 129590286,
-          "minOSVersion": "16.0"
         }
       ]
     }
