@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Animal Crossing",
+      "bundleIdentifier": "org.nxnative.01006F8002326000",
+      "developerName": "Nintendo",
+      "subtitle": "Nintendo Switch game port for iPhone with in-app data download",
+      "localizedDescription": "Animal Crossing brings the beloved life-simulation game to iPhone, letting you build a town, befriend animal villagers, and customize your world. This build is a Nintendo Switch game port packaged as an IPA for iOS 26 and newer, with an injected compatibility layer to help it run on supported devices.\n\nOn first launch, the game displays a prompt to download the required game files. Tap Download and wait for the process to finish, then close the game completely and reopen it to start playing. The build is intended for iPhone 16 and newer models running iOS 26 or later.\n\nOnce the data files are installed, you can enjoy the full Animal Crossing experience on your iPhone, including town life, fishing, bug catching, decorating, and interacting with villagers.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09179.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-15T00:11:03.421+00:00",
+      "versionDescription": "Initial version 1.0 release. On first launch, download the required game files, then close and reopen the app to begin playing. Requires iOS 26 or later and iPhone 16 or newer.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09180.ipa",
+      "size": 66323068,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T00:11:03.421+00:00",
+          "localizedDescription": "Initial version 1.0 release. On first launch, download the required game files, then close and reopen the app to begin playing. Requires iOS 26 or later and iPhone 16 or newer.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09180.ipa",
+          "size": 66323068,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "A Little Horror Story",
       "bundleIdentifier": "org.nxnative.0100e8b02808c000",
       "developerName": "NXNative",
@@ -31180,38 +31206,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02573.ipa",
           "size": 160878649,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Speak English with Loora AI",
-      "bundleIdentifier": "ai.loora.Loora-iOS",
-      "developerName": "Loora A.I LTD",
-      "subtitle": "AI English tutor with unlocked premium features",
-      "localizedDescription": "Speak English fluently with Loora, your personal AI English tutor. This enhanced build unlocks premium features, giving you full access to personalized lessons, real-time grammar and pronunciation feedback, and unlimited conversation practice. Simply sign in with any account to enjoy all the benefits without restrictions.\n\nLoora is available 24/7, so you can practice whenever it suits you. Chat for just five minutes a day or dive into longer sessions. The friendly, non-judgmental environment helps you build confidence, while real-time translation and speech recognition support your learning journey. With premium features unlocked, you get the most out of every coaching session.\n\nWhether you are a beginner or looking to refine your fluency, Loora adapts to your schedule and goals. Enjoy unlimited access to all coaching tools and make speaking English easy and fun.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02429.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02428.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02430.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02431.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02427.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02432.jpg"
-      ],
-      "category": "Education",
-      "version": "1.86.2",
-      "versionDate": "2026-12-14T07:57:58.42+00:00",
-      "versionDescription": "Unlocked premium features for full access. General performance improvements and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02433.ipa",
-      "size": 338014528,
-      "minOSVersion": "18.6",
-      "versions": [
-        {
-          "version": "1.86.2",
-          "date": "2026-12-14T07:57:58.42+00:00",
-          "localizedDescription": "Unlocked premium features for full access. General performance improvements and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02433.ipa",
-          "size": 338014528,
-          "minOSVersion": "18.6"
         }
       ]
     }
