@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Background Eraser - Remove BG",
+      "bundleIdentifier": "com.backgrounderaser.photoeditor",
+      "developerName": "Background Eraser",
+      "subtitle": "Remove backgrounds and edit photos with all Pro features unlocked",
+      "localizedDescription": "Background Eraser is a photo editing app designed to remove backgrounds and cut out subjects with precision. This enhanced build unlocks all premium features, giving you full access to the complete editing toolkit without restrictions.\n\nAll Pro features are unlocked in this version. To activate them, simply tap the purchase option and then cancel the prompt. Once unlocked, you can remove backgrounds automatically or manually, refine edges, and edit photos with the full set of tools. The app is ideal for creating transparent cutouts, product images, profile pictures, and clean compositions.\n\nThis build is intended for users who want the complete Background Eraser experience with every premium feature available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13721.png",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.5.1",
+      "versionDate": "2026-12-15T13:45:49.387+00:00",
+      "versionDescription": "Version 1.5.1 includes the full Background Eraser photo editing experience with all premium features unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13722.ipa",
+      "size": 32913766,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-15T13:45:49.387+00:00",
+          "localizedDescription": "Version 1.5.1 includes the full Background Eraser photo editing experience with all premium features unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13722.ipa",
+          "size": 32913766,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Tico: Cutout, Collage & Scrapbook",
       "bundleIdentifier": "com.miiiao.MySticker",
       "developerName": "Jing Li",
@@ -30638,38 +30664,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07770.ipa",
           "size": 158216459,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Merge City: Travel & Story",
-      "bundleIdentifier": "com.bigcool.puzzle.merge.city",
-      "developerName": "Hangzhou Mengku Technology Co., Ltd.",
-      "subtitle": "Unlimited gold, cash & energy in this merge puzzle adventure",
-      "localizedDescription": "Merge City: Travel & Story is a relaxing merge puzzle game where you restore a charming seaside town by matching and combining hundreds of unique items. This enhanced build comes with unlimited resources, letting you spend freely on city upgrades, buy items and decorations without limits, and play continuously without energy interruptions.\n\nWith unlimited gold, you can upgrade buildings and expand your town without worrying about costs. Unlimited cash lets you purchase any item or decoration you desire, while unlimited energy means you can keep merging and solving puzzles as long as you like. Enjoy the full adventure with no resource constraints.\n\nExplore the mystery of the seaside town, uncover its secrets, and design it your way. The game works offline, so you can play anywhere without Wi-Fi. Dive into a world of merge puzzles and creative building with all the resources you need.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07785.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07790.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07786.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07789.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07788.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07787.jpg"
-      ],
-      "category": "Games",
-      "version": "1.11.0",
-      "versionDate": "2026-12-14T09:29:04.408+00:00",
-      "versionDescription": "Version 1.11.0 includes unlimited gold, cash, and energy for an unrestricted merge adventure.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07791.ipa",
-      "size": 138749186,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "1.11.0",
-          "date": "2026-12-14T09:29:04.408+00:00",
-          "localizedDescription": "Version 1.11.0 includes unlimited gold, cash, and energy for an unrestricted merge adventure.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07791.ipa",
-          "size": 138749186,
-          "minOSVersion": "13.0"
         }
       ]
     }
