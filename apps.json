@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Prisma: Photo Editor, Filters",
+      "bundleIdentifier": "com.prisma-ai.app",
+      "developerName": "Prisma labs, inc.",
+      "subtitle": "Unlocked Prisma with all premium styles and filters",
+      "localizedDescription": "Prisma transforms your photos into captivating digital art with AI-powered filters and styles. This enhanced build unlocks all premium features, giving you full access to the complete library of artistic filters and effects without any restrictions.\n\nWith the premium features unlocked, you can explore over 500 styles, including exclusive Portrait styles designed for selfies, and apply them to your photos in seconds. The tweaked version removes paywalls and subscription requirements, so every filter, style, and editing tool is available immediately upon launch.\n\nEnjoy a seamless creative experience with no ads, no watermarks, and no limitations. Simply pick a photo, choose a style, and let Prisma's AI turn it into a masterpiece.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12049.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12054.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12052.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12051.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12053.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12050.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.8.6",
+      "versionDate": "2026-12-15T06:47:10.965+00:00",
+      "versionDescription": "This version includes all premium features unlocked, providing full access to the complete style library and removing all subscription restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12055.ipa",
+      "size": 160649671,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.8.6",
+          "date": "2026-12-15T06:47:10.965+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, providing full access to the complete style library and removing all subscription restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12055.ipa",
+          "size": 160649671,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Andalusi AI Design Photo Video",
       "bundleIdentifier": "com.AppChief.ArabicArt",
       "developerName": "AppChief Ltd",
@@ -30788,38 +30820,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05845.ipa",
           "size": 609577864,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Marine Squad: Idle Pixel RPG",
-      "bundleIdentifier": "com.dotbrick.marinesquad",
-      "developerName": "Sanghee Park",
-      "subtitle": "Idle pixel RPG with max resources, god mode & max damage",
-      "localizedDescription": "Marine Squad is an idle pixel RPG where you command a squad of marines against endless monster hordes. Build your card deck, call in support fire, and turn the tide of battle with tactical buffs. This enhanced build gives you a massive head start with boosted in-game resources, invincibility in every fight, and maximum damage output.\n\nInside this version, you will never fall in battle, your attacks always hit for maximum damage, and your resources are boosted so you can upgrade faster. The tweaks are designed to let you focus on strategy and deck-building without the grind, making every operation a showcase of your squad's power.\n\nKey enhancements include boosted resources (excluding gems), permanent survival in all battles, and maximum damage against every enemy. Whether you are pushing through the campaign or testing new card combinations, these modifications ensure you dominate the battlefield.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06011.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06008.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06009.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06013.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06012.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06010.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.18",
-      "versionDate": "2026-12-14T08:55:41.529+00:00",
-      "versionDescription": "Version 1.0.18 includes boosted resources, invincibility, and max damage tweaks. Also features faster opening story and beginner boost for new players.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06014.ipa",
-      "size": 201297870,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.18",
-          "date": "2026-12-14T08:55:41.529+00:00",
-          "localizedDescription": "Version 1.0.18 includes boosted resources, invincibility, and max damage tweaks. Also features faster opening story and beginner boost for new players.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06014.ipa",
-          "size": 201297870,
-          "minOSVersion": "15.0"
         }
       ]
     }
