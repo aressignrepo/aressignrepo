@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "B612 AI Photo & Video Editor",
+      "bundleIdentifier": "com.linecorp.b612",
+      "developerName": "SNOW Corporation",
+      "subtitle": "Premium unlocked AI photo & video editor with pro tools",
+      "localizedDescription": "B612 is a powerful all-in-one camera and photo/video editing app that helps you capture and enhance every moment with trendy effects, filters, and smart AI tools. This enhanced build unlocks premium features, giving you full access to professional AI-powered editing capabilities without restrictions.\n\nWith premium activated, you can edit photos and videos professionally using advanced AI tools. Enjoy a smarter camera with real-time filters and beauty recommendations, create your own custom filters, and explore daily updated AR effects and seasonal exclusive styles. The app also includes AR makeup, smart beauty adjustments, and a wide range of creative stickers and overlays.\n\nThis version includes all premium features unlocked, allowing you to use the complete set of editing tools, filters, and AI enhancements for free. Experience the full potential of B612 with no limitations on professional photo and video editing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09969.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09970.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09974.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09973.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09971.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09972.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "15.5.1",
+      "versionDate": "2026-12-15T03:45:41.286+00:00",
+      "versionDescription": "Premium features activated. Edit photos and videos professionally using AI with all pro tools unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09975.ipa",
+      "size": 172210947,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "15.5.1",
+          "date": "2026-12-15T03:45:41.286+00:00",
+          "localizedDescription": "Premium features activated. Edit photos and videos professionally using AI with all pro tools unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09975.ipa",
+          "size": 172210947,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "VEED Lite Quick Video Edits",
       "bundleIdentifier": "io.veed.appstore",
       "developerName": "VEED Ltd",
@@ -30800,38 +30832,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03837.ipa",
           "size": 70949752,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Activity Tracker FitnessView",
-      "bundleIdentifier": "com.funnmedia.fitnessview",
-      "developerName": "Funn Media, LLC",
-      "subtitle": "Unlocked premium fitness dashboard with all features",
-      "localizedDescription": "FitnessView is a comprehensive health and fitness dashboard that integrates with the Apple Watch Activity and Health apps, presenting your data in an insightful and customizable way. This enhanced build unlocks all premium features, giving you full access to every capability without restrictions.\n\nWith the unlocked version, you can track your Activity Rings, daily goals, recent workouts, and detailed health statistics. Log hydration, calories, and swimming workouts with pool length. Build strength routines from over 120 exercises, log sets with rest timers and Live Activities, and track personal bests and streaks. All data syncs with Apple Health and iCloud.\n\nEnjoy a seamless experience with no limitations, including advanced insights for each workout type such as Best Efforts for runs, Laps and SWOLF for swims, and sprints. The app provides a clean dashboard with week quick views and easy drill-down into your health data.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03786.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03785.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03783.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03782.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03784.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03787.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.3.3",
-      "versionDate": "2026-12-14T08:08:30.805+00:00",
-      "versionDescription": "Unlocked all premium features. Includes ability to add pool length while logging swimming workout, UI improvements, and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03788.ipa",
-      "size": 75248830,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.3.3",
-          "date": "2026-12-14T08:08:30.805+00:00",
-          "localizedDescription": "Unlocked all premium features. Includes ability to add pool length while logging swimming workout, UI improvements, and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03788.ipa",
-          "size": 75248830,
-          "minOSVersion": "15.0"
         }
       ]
     }
