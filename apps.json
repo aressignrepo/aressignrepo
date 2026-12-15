@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Loopsie: AI Image Effects",
+      "bundleIdentifier": "com.gamelounge.loopsie.ios",
+      "developerName": "MWM",
+      "subtitle": "Unlocked AI photo & video effects with premium features",
+      "localizedDescription": "Loopsie is an all-in-one AI photo and video editor that turns your pictures into dynamic, eye-catching content. This enhanced build unlocks the premium features, giving you full access to the app's AI effects, filters, and creative tools without restrictions.\n\nWith the premium features unlocked, you can explore the complete collection of AI image effects, anime-style filters, cinematic 3D photo animations, and weekly-updated presets. If your premium access does not activate immediately, simply tap Restore Purchases, close the app, and reopen it to refresh your unlocked status.\n\nLoopsie is designed for creators who want to make standout content quickly. From toon headshots to immersive motion effects, everything is available in this unlocked version so you can experiment freely and elevate your photos and videos.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12571.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12572.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12569.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12570.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12568.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12573.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.21.0",
+      "versionDate": "2026-12-15T08:51:35.632+00:00",
+      "versionDescription": "Version 8.21.0 includes premium features unlocked. If access does not activate, use Restore Purchases, close the app, and reopen it.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12574.ipa",
+      "size": 235096123,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "8.21.0",
+          "date": "2026-12-15T08:51:35.632+00:00",
+          "localizedDescription": "Version 8.21.0 includes premium features unlocked. If access does not activate, use Restore Purchases, close the app, and reopen it.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12574.ipa",
+          "size": 235096123,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Blur Photo Editor",
       "bundleIdentifier": "net.twinbit.photoblur",
       "developerName": "Sohel Ibna Saad",
@@ -30786,38 +30818,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06468.ipa",
           "size": 213427358,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Little Farm Story: Idle Tycoon",
-      "bundleIdentifier": "com.littlefarm.story",
-      "developerName": "SayGames LTD",
-      "subtitle": "Build your dream farm with free in-app purchases",
-      "localizedDescription": "Little Farm Story: Idle Tycoon is a charming arcade-style farming simulator where you build, customize, and grow your own farm from a humble plot into a thriving agricultural empire. Plant crops, unlock tools, expand your land, and progress through a delightful story while sharpening your business skills.\n\nThis enhanced build includes a free store feature that lets you make in-app purchases without being charged, then cancel the transaction. That means you can unlock premium items, speed up progress, and enjoy the full farming experience without spending real money. Dive into a world of endless customization and watch your garden blossom.\n\nWith a wide variety of plants, workshops, and buildings, the possibilities are endless. Cater to your customers, clear new land, and keep the money flowing as you turn your small farm into a bustling enterprise. Farming has never been this fun!",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06426.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06425.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06421.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06422.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06424.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06429.jpg"
-      ],
-      "category": "Games",
-      "version": "1.23.1",
-      "versionDate": "2026-12-14T09:03:52.084+00:00",
-      "versionDescription": "Version 1.23.1 includes the free store feature, allowing you to make in-app purchases at no cost by purchasing and then canceling the transaction.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06431.ipa",
-      "size": 404739002,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.23.1",
-          "date": "2026-12-14T09:03:52.084+00:00",
-          "localizedDescription": "Version 1.23.1 includes the free store feature, allowing you to make in-app purchases at no cost by purchasing and then canceling the transaction.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06431.ipa",
-          "size": 404739002,
-          "minOSVersion": "15.0"
         }
       ]
     }
