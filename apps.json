@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "RePixel: Enhancer & Analyzer",
+      "bundleIdentifier": "com.repixel.photoenhancer",
+      "developerName": "RePixel",
+      "subtitle": "AI photo enhancer with all premium features unlocked",
+      "localizedDescription": "RePixel is a photo enhancement and analysis app that uses AI to improve image quality, sharpen details, and restore clarity to your photos. This enhanced build unlocks all premium features, so you can access the full set of enhancement and analysis tools without any in-app purchase.\n\nAll paid features are unlocked and ready to use, including advanced image enhancement, quality analysis, and detail restoration. The build also includes stability fixes to help the app run smoothly on your device.\n\nWhether you want to upscale old photos, improve low-resolution images, or analyze image quality, RePixel gives you the full toolkit with every premium option enabled.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15230.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.6.1",
+      "versionDate": "2026-12-15T19:38:01.264+00:00",
+      "versionDescription": "Version 1.6.1 includes all premium features unlocked and stability improvements for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15231.ipa",
+      "size": 27360197,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.6.1",
+          "date": "2026-12-15T19:38:01.264+00:00",
+          "localizedDescription": "Version 1.6.1 includes all premium features unlocked and stability improvements for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15231.ipa",
+          "size": 27360197,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "GifLab - GIF Maker & Editor",
       "bundleIdentifier": "com.museworks.giflab",
       "developerName": "Maple Media Apps, LLC",
@@ -30802,32 +30828,6 @@
           "localizedDescription": "Initial iOS port of Sugardew Island version 1.0.0, compatible with iPhone 16 and newer running iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09253.ipa",
           "size": 1072021069,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Forrader Hero",
-      "bundleIdentifier": "org.nxnative.01007c801d5b8000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
-      "localizedDescription": "Forrader Hero brings the Nintendo Switch action experience to iPhone. This build is a direct port of the game, allowing you to play on supported devices without needing a console.\n\nThis version is designed specifically for iPhone 16 and newer models and requires iOS 26 or later. It delivers the full Forrader Hero gameplay with touch controls optimized for modern iPhones. No additional tweaks or modifications are included in this release.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09250.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T01:27:22.609+00:00",
-      "versionDescription": "Initial release of Forrader Hero for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09251.ipa",
-      "size": 281830991,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T01:27:22.609+00:00",
-          "localizedDescription": "Initial release of Forrader Hero for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09251.ipa",
-          "size": 281830991,
           "minOSVersion": "26.0"
         }
       ]
