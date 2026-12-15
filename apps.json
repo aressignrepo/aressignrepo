@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Monotone - BnW Film Emulation",
+      "bundleIdentifier": "com.xcstudio.monotone.pro",
+      "developerName": "talonsodev",
+      "subtitle": "Unlocked B&W photo & video editor with 300+ film filters",
+      "localizedDescription": "Monotone is a powerful black-and-white photo and video editor that transforms your visuals into timeless monochrome masterpieces. This enhanced build unlocks all premium features, giving you full access to the complete library of over 300 black-and-white filters, including rich duotones and authentic vintage presets. If the features do not activate automatically, simply tap Restore Purchases to unlock everything.\n\nWith the full feature set unlocked, you can edit both photos and videos with advanced controls such as curves, classic and natural vignettes, overlays, and custom film grain. Use HSL sliders tailored for black-and-white conversion, or dive into pro-level tools like Photoshop-style Calculations. You can also import and share presets by scanning, making it easy to apply your favorite looks across projects. Whether you are creating cinematic videos or striking stills, Monotone gives you the creative freedom to craft unique monochrome art.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14045.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14048.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14047.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14046.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14050.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14049.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.80",
+      "versionDate": "2026-12-15T15:47:00.546+00:00",
+      "versionDescription": "Version 1.80 includes all premium features unlocked. If features do not activate automatically, use Restore Purchases. Also resolves an issue with camera presets.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14051.ipa",
+      "size": 61197043,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.80",
+          "date": "2026-12-15T15:47:00.546+00:00",
+          "localizedDescription": "Version 1.80 includes all premium features unlocked. If features do not activate automatically, use Restore Purchases. Also resolves an issue with camera presets.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14051.ipa",
+          "size": 61197043,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Flip Art 2D Animation Creator",
       "bundleIdentifier": "com.flipdraw.animation.creator",
       "developerName": "Muhammad Talha",
@@ -30388,38 +30420,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08366.ipa",
           "size": 30033787,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Originals for Netflix",
-      "bundleIdentifier": "net.handya.Original-Release",
-      "developerName": "Digital Tools Ltd",
-      "subtitle": "Unlocked premium Netflix release tracker with alerts",
-      "localizedDescription": "Originals for Netflix is an informational companion app that helps you keep track of Netflix Original release dates, new season announcements, and production updates. This enhanced build unlocks all premium features, giving you full access to every tracking and notification tool without any restrictions.\n\nWith the premium features unlocked, you can set reminders for your favorite series, receive notifications about new seasons, episodes, and production changes, follow actors to be alerted when they appear in new shows or movies, and use smart subscriptions to help manage your streaming services. You can also track the shows and movies you have watched, monitor your watch progress, and chat with other fans about your favorite titles. This app is an informational tool only and does not stream or play content.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08356.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08355.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08358.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08354.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08353.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08357.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "2026.17",
-      "versionDate": "2026-12-14T18:56:03.251+00:00",
-      "versionDescription": "This build unlocks all premium features in Originals for Netflix version 2026.17, including full access to reminders, notifications, actor following, smart subscriptions, watch tracking, and community chat.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08359.ipa",
-      "size": 10485719,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "2026.17",
-          "date": "2026-12-14T18:56:03.251+00:00",
-          "localizedDescription": "This build unlocks all premium features in Originals for Netflix version 2026.17, including full access to reminders, notifications, actor following, smart subscriptions, watch tracking, and community chat.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08359.ipa",
-          "size": 10485719,
-          "minOSVersion": "15.6"
         }
       ]
     }
