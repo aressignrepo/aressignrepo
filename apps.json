@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Vidz - AI Video Generator",
+      "bundleIdentifier": "com.232.sora",
+      "developerName": "Vidz",
+      "subtitle": "AI video creation with all premium features unlocked",
+      "localizedDescription": "Vidz is an AI-powered video generator that turns your ideas into polished videos using artificial intelligence. This enhanced build unlocks all premium features, giving you full access to every AI video creation tool without restrictions.\n\nWith all features unlocked, you can generate AI videos from text prompts, apply smart templates and effects, and export high-quality results. The app is designed for creators who want fast, automated video production on iPhone and iPad, with no paywalls or feature limits blocking your workflow.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13843.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.2.2",
+      "versionDate": "2026-12-15T14:58:43.033+00:00",
+      "versionDescription": "Version 2.2.2 includes the full AI video generator with all premium features unlocked for unrestricted access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13844.ipa",
+      "size": 27460970,
+      "minOSVersion": "12.0",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-12-15T14:58:43.033+00:00",
+          "localizedDescription": "Version 2.2.2 includes the full AI video generator with all premium features unlocked for unrestricted access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13844.ipa",
+          "size": 27460970,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
       "name": "No Crop Square Fit Photo & Video",
       "bundleIdentifier": "com.odyssey.squarePhoto",
       "developerName": "Odyssey",
@@ -30410,38 +30436,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08077.ipa",
           "size": 160848478,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Amikin Legends: Magic RPG",
-      "bundleIdentifier": "com.heliogames.amikin.survival",
-      "developerName": "Helio Games",
-      "subtitle": "Modded magic RPG with damage multiplier, god mode & more",
-      "localizedDescription": "Amikin Legends: Magic RPG is a fantasy action RPG where you catch magical creatures, wield elemental spells, and transform into legendary beasts. This enhanced build includes a powerful mod menu that gives you an edge in every battle.\n\nThe mod menu features a damage multiplier to overpower enemies, god mode so you never die, a speed multiplier for faster movement and combat, unlimited weapon durability, split hack for dividing items or resources, and a max level option that grants experience points instantly. These tweaks let you explore the world of Amiterra without limits.\n\nWhether you're collecting rare Amikins or facing tough bosses, these enhancements make every adventure smoother and more enjoyable.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07946.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07947.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07945.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07948.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07949.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07950.jpg"
-      ],
-      "category": "Games",
-      "version": "3.0.1",
-      "versionDate": "2026-12-14T09:34:35.028+00:00",
-      "versionDescription": "Initial release of the modded version 3.0.1 with damage multiplier, god mode, speed multiplier, unlimited weapon durability, split hack, and max level.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07951.ipa",
-      "size": 583660182,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "3.0.1",
-          "date": "2026-12-14T09:34:35.028+00:00",
-          "localizedDescription": "Initial release of the modded version 3.0.1 with damage multiplier, god mode, speed multiplier, unlimited weapon durability, split hack, and max level.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07951.ipa",
-          "size": 583660182,
-          "minOSVersion": "16.0"
         }
       ]
     }
