@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VideoLUT",
+      "bundleIdentifier": "com.xcstudio.LUT-Master",
+      "developerName": "Enrique Garcia",
+      "subtitle": "Premium unlocked color grading with 6000+ LUTs & custom filters",
+      "localizedDescription": "VideoLUT is a professional color grading app for transforming videos and photos into cinematic masterpieces. This enhanced build unlocks all premium features, giving you full access to thousands of ready-made LUTs, the ability to create your own custom filters, and direct import and export of LUT files for use during shooting or editing.\n\nWith premium activated, you can use over 6000 presets, including 217 film emulations like Kodak Portra, Kodachrome, Ektar, Fuji Velvia, Provia, Ilford HP5, and Tri-X. Import more than 20 LUT formats such as .cube, .3dl, .look, .csp, .clf, .spi3d, .icc, CDL, Hald PNG, and Lightroom .xmp/.lrtemplate, and export float .cube, .3dl, and .look files.\n\nVideoLUT is fully compatible with professional editing software like DaVinci Resolve and LumaFusion, making it ideal for filmmakers and casual iPhone photographers alike. Record videos and take photos with your imported LUTs for ultimate creative control.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09955.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09958.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09957.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09959.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09960.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09956.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.67",
+      "versionDate": "2026-12-15T03:44:24.068+00:00",
+      "versionDescription": "Premium features activated. Full access to all LUTs, custom filter creation, and import/export capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09961.ipa",
+      "size": 174972690,
+      "minOSVersion": "16.6",
+      "versions": [
+        {
+          "version": "4.67",
+          "date": "2026-12-15T03:44:24.068+00:00",
+          "localizedDescription": "Premium features activated. Full access to all LUTs, custom filter creation, and import/export capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09961.ipa",
+          "size": 174972690,
+          "minOSVersion": "16.6"
+        }
+      ]
+    },
+    {
       "name": "MyVocab - Learn new words",
       "bundleIdentifier": "vladchechura.VocabularyEN",
       "developerName": "Positive Mindset sp. z o. o.",
@@ -30806,38 +30838,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03781.ipa",
           "size": 24393615,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Runna: Running Plans & Coach",
-      "bundleIdentifier": "com.runbuddy.prod",
-      "developerName": "Strava, Inc.",
-      "subtitle": "Unlocked premium running plans and coaching features",
-      "localizedDescription": "Runna is your comprehensive running companion, offering tailored training plans built by world-class coaches for distances from 5k to ultra marathons. This enhanced build unlocks premium features, giving you full access to all training plans and coaching tools without restrictions.\n\nWith the premium features unlocked, you can enjoy personalized training programs, advanced coaching insights, and all the tools you need to reach your running goals. Whether you are a beginner or a seasoned athlete, this version provides the complete Runna experience.\n\nTrain smarter with customized plans, track your progress, and get the most out of every run with all premium capabilities available.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03712.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03713.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03714.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03715.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03717.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03716.jpg"
-      ],
-      "category": "Utilities",
-      "version": "9.0.0",
-      "versionDate": "2026-12-14T08:08:00.752+00:00",
-      "versionDescription": "Premium features unlocked for full access to all training plans and coaching tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03718.ipa",
-      "size": 66621323,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "9.0.0",
-          "date": "2026-12-14T08:08:00.752+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all training plans and coaching tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03718.ipa",
-          "size": 66621323,
-          "minOSVersion": "17.0"
         }
       ]
     }
