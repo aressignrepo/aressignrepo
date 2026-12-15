@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "INTVL",
+      "bundleIdentifier": "com.intvl.app",
+      "developerName": "INTVL PTY LTD",
+      "subtitle": "Premium unlocked fitness game for walking, running & cycling",
+      "localizedDescription": "INTVL turns every walk, run, or bike ride into an interactive game played on the real world map. Complete loops to claim real-world territory, defend your ground, and compete with other players on global and local leaderboards. This enhanced build unlocks all premium features so you can enjoy the full experience without restrictions.\n\nWith premium features activated, you get full access to territory claiming, tactical route planning, and competitive leaderboards. The app transforms your movement into a strategic game where the map is always changing as players capture and defend real spaces. Whether you aim to dominate the global rankings or become the territory leader of your own suburb, everything is unlocked and ready to play.\n\nCompatible with iOS 18 and above, this version includes the latest sharing features, rebuilt stickers, 3D flyover views, and faster territory interactions on the Play map.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11082.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11086.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11083.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11087.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11084.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11085.jpg"
+      ],
+      "category": "Utilities",
+      "version": "4.1.0",
+      "versionDate": "2026-12-15T04:44:52.6+00:00",
+      "versionDescription": "Premium features activated. Includes rebuilt sharing with stickers, view recap for any activity, 3D flyover, and faster territory interactions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11088.ipa",
+      "size": 84172783,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "4.1.0",
+          "date": "2026-12-15T04:44:52.6+00:00",
+          "localizedDescription": "Premium features activated. Includes rebuilt sharing with stickers, view recap for any activity, 3D flyover, and faster territory interactions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11088.ipa",
+          "size": 84172783,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "TapeKit - Lab of Top Widgets & GIF",
       "bundleIdentifier": "com.widget-kid",
       "developerName": "Pavel Serdziukou",
@@ -30763,38 +30795,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04876.ipa",
           "size": 213043342,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Threads Plus",
-      "bundleIdentifier": "com.burbn.barcelona",
-      "developerName": "Instagram, Inc.",
-      "subtitle": "Ad-free Threads with privacy tweaks and custom themes",
-      "localizedDescription": "Threads Plus is an enhanced version of the Threads social app that brings a range of privacy and customization improvements. This build includes tweaks that disable autoplay for videos in the feed, block analytics tracking, and prevent screenshot detection, giving you more control over your experience.\n\nThe mod also lets you open links in an external browser, hide the Instagram button on profiles, and remove suggested accounts from your feed and profile. You can switch between multiple accent colors instantly and access a dedicated settings menu by long-pressing the home tab. All these features are designed to make your Threads experience cleaner and more private.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04850.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04855.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04854.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04853.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04852.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04851.jpg"
-      ],
-      "category": "Social",
-      "version": "458.0.0",
-      "versionDate": "2026-12-14T08:26:21.403+00:00",
-      "versionDescription": "Initial release of Threads Plus based on Threads 458.0.0, featuring privacy enhancements, autoplay control, and theme customization.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04862.ipa",
-      "size": 140618769,
-      "minOSVersion": "16.3",
-      "versions": [
-        {
-          "version": "458.0.0",
-          "date": "2026-12-14T08:26:21.403+00:00",
-          "localizedDescription": "Initial release of Threads Plus based on Threads 458.0.0, featuring privacy enhancements, autoplay control, and theme customization.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04862.ipa",
-          "size": 140618769,
-          "minOSVersion": "16.3"
         }
       ]
     }
