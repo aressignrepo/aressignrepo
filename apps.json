@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Defend The Rook",
+      "bundleIdentifier": "org.nxnative.0100806017374000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch roguelike tower defense for iPhone 16+",
+      "localizedDescription": "Defend The Rook is a tactical roguelike tower defense game where you command a lone hero and build defenses to survive waves of enemies. This build brings the Nintendo Switch version to iPhone, requiring iOS 26 or later and an iPhone 16 or newer model.\n\nPrepare for turn-based combat with roguelike progression, where each run offers new challenges and strategic choices. Place towers, upgrade your hero, and adapt your tactics to repel increasingly dangerous foes.\n\nThis release is specifically optimized for the latest iPhone hardware and iOS version, delivering the full Nintendo Switch experience on mobile.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09208.webp",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.13",
+      "versionDate": "2026-12-15T00:47:50.434+00:00",
+      "versionDescription": "Initial release of Defend The Rook version 1.13 for iPhone 16 and above, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09209.ipa",
+      "size": 462152941,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.13",
+          "date": "2026-12-15T00:47:50.434+00:00",
+          "localizedDescription": "Initial release of Defend The Rook version 1.13 for iPhone 16 and above, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09209.ipa",
+          "size": 462152941,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Prison Escape Simulator 2026",
       "bundleIdentifier": "org.nxnative.010059e027d4e000",
       "developerName": "NxNative",
@@ -31101,38 +31127,6 @@
           "localizedDescription": "Unlocked all premium features. Sign in with any account to access the full wallpaper, theme, and widget library.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02752.ipa",
           "size": 113395366,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Financial Calculator Ultra",
-      "bundleIdentifier": "com.brianyu.calculatorx",
-      "developerName": "Native",
-      "subtitle": "Unlocked financial calculator with loans, mortgages, GPA, units & BMI",
-      "localizedDescription": "Financial Calculator Ultra is a versatile calculator app that handles everything from basic arithmetic to complex financial tasks. This enhanced build unlocks all premium features, giving you full access to loan and mortgage calculators, GPA calculation, date and unit converters, and BMI tools without any restrictions.\n\nThe app includes multiple modes to adapt to your needs. Calculate loan payments, mortgage amortization, interest rates, and payoff dates. Convert currencies with daily-updated rates, and switch between units for length, area, volume, weight, temperature, speed, data, and fuel economy. Track your GPA, compute BMI, and manage date calculations. All features are fully unlocked in this version.\n\nEnjoy a clean, native interface for iPhone and iPad, with searchable history, tagging, and pinning of past calculations. No ads, no in-app purchases, and no limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02751.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02747.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02746.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02749.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02748.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02750.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.1.9",
-      "versionDate": "2026-12-14T07:59:05.804+00:00",
-      "versionDescription": "Unlocked all premium features. Bug fixes and stability improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02754.ipa",
-      "size": 61008189,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "2.1.9",
-          "date": "2026-12-14T07:59:05.804+00:00",
-          "localizedDescription": "Unlocked all premium features. Bug fixes and stability improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02754.ipa",
-          "size": 61008189,
           "minOSVersion": "17.0"
         }
       ]
