@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Counter Squad",
+      "bundleIdentifier": "org.nxnative.0100633028036000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch tactical shooter ported for iPhone 16 and iOS 26+",
+      "localizedDescription": "Counter Squad is a tactical shooter originally built for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build brings the full game to iOS, requiring iOS 26 or later to run.\n\nThis is a direct port of the Nintendo Switch title with no additional tweaks or modifications. It is designed specifically for iPhone 16 and above, leveraging the latest iOS 26 features for optimal performance. Enjoy the complete Counter Squad experience on your compatible iPhone.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10489.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T04:22:24.807+00:00",
+      "versionDescription": "Initial release of Counter Squad for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10490.ipa",
+      "size": 2093929140,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T04:22:24.807+00:00",
+          "localizedDescription": "Initial release of Counter Squad for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10490.ipa",
+          "size": 2093929140,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "TapeKit - Lab of Top Widgets & GIF",
       "bundleIdentifier": "com.widget-kid",
       "developerName": "Pavel Serdziukou",
@@ -30796,38 +30822,6 @@
           "localizedDescription": "Enhanced build with all premium features unlocked. Includes the full stretching library, targeted pain-relief routines, and complete 30/60/90-day splits programs.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04410.ipa",
           "size": 46193826,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Fitness Plus",
-      "bundleIdentifier": "com.bosphorus.fitnessplus",
-      "developerName": "Bosphorus Digital",
-      "subtitle": "Premium workout trainer with 400+ exercises unlocked",
-      "localizedDescription": "Fitness Plus is a complete fitness and bodybuilding companion built by professional trainers and fitness experts. It offers more than 400 guided exercises with video and animation demonstrations, ready-made workout plans, and step-by-step instructions suitable for beginners through advanced athletes. This enhanced build unlocks all premium features so you can access the full exercise library and every workout program without restrictions.\n\nInside this version, all paid content is available from the start. Browse the entire catalog of exercises, follow expert-designed routines for fat loss, heart health, and strength gains, and create your own custom training lists. The app also includes stability and crash fixes so the experience stays smooth while you train.\n\nWhether you want to shape your body, burn fat, or build strength, Fitness Plus gives you the tools and guidance to reach your goals with everything unlocked.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04367.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04375.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04366.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04400.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04379.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04374.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "1.2.0",
-      "versionDate": "2026-12-14T08:13:51.965+00:00",
-      "versionDescription": "Version 1.2.0 includes all premium features unlocked, along with crash and stability fixes for a smoother workout experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04411.ipa",
-      "size": 56627982,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.2.0",
-          "date": "2026-12-14T08:13:51.965+00:00",
-          "localizedDescription": "Version 1.2.0 includes all premium features unlocked, along with crash and stability fixes for a smoother workout experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04411.ipa",
-          "size": 56627982,
           "minOSVersion": "10.0"
         }
       ]
