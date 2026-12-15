@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "ArabiaWeather - First Weather App",
+      "bundleIdentifier": "com.arabiaweather.arabiaweather",
+      "developerName": "ArabiaWeather Inc.",
+      "subtitle": "Premium unlocked weather app with ad-free experience",
+      "localizedDescription": "ArabiaWeather is your global weather companion, delivering accurate forecasts for the Arab world and every corner of the globe. This enhanced build unlocks premium features and removes all advertisements, giving you a clean, uninterrupted weather experience.\n\nWith premium features activated, you can access detailed weather conditions, hourly forecasts, and personalized lifestyle recommendations without any distractions. The app supports both Arabic and English, and includes community features like Raseed to share weather experiences and predictions.\n\nEnjoy an ad-free interface with all premium capabilities unlocked, making it easier to stay informed and prepared for any weather, anywhere.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09789.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09791.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09790.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09793.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09794.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09792.jpg"
+      ],
+      "category": "Utilities",
+      "version": "6.0.16",
+      "versionDate": "2026-12-15T03:37:28.584+00:00",
+      "versionDescription": "Premium features activated and ads removed for an enhanced weather experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09795.ipa",
+      "size": 46013935,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "6.0.16",
+          "date": "2026-12-15T03:37:28.584+00:00",
+          "localizedDescription": "Premium features activated and ads removed for an enhanced weather experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09795.ipa",
+          "size": 46013935,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Unblink AI Face Photo Editor",
       "bundleIdentifier": "com.idevtal.Wallpapers",
       "developerName": "Talgat Kussainov",
@@ -30810,38 +30842,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03544.ipa",
           "size": 21780648,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "SoundLab - Audio Editor",
-      "bundleIdentifier": "com.castpeer.audioroom.ios",
-      "developerName": "Liu Bo",
-      "subtitle": "Unlocked premium audio editing features",
-      "localizedDescription": "SoundLab is a powerful mobile audio editor that brings desktop-grade editing, recording, and on-device AI to your iPhone or iPad. This enhanced build unlocks premium features, giving you full access to advanced tools without restrictions.\n\nWith the premium features unlocked, you can mix up to 16 tracks, separate vocals, clean up speech, and use precise editing tools like copy, cut, paste, trim, split, and more. Enjoy unlimited undo/redo and a professional multitrack workflow.\n\nWhether you're producing music, editing podcasts, or cleaning up recordings, SoundLab gives you the creative freedom to edit audio anytime, anywhere.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03413.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03426.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03419.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03434.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03437.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03414.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "2.11.7",
-      "versionDate": "2026-12-14T08:05:12.728+00:00",
-      "versionDescription": "Premium features unlocked in this version. Includes all standard SoundLab 2.11.7 updates.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03451.ipa",
-      "size": 143232118,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2.11.7",
-          "date": "2026-12-14T08:05:12.728+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Includes all standard SoundLab 2.11.7 updates.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03451.ipa",
-          "size": 143232118,
-          "minOSVersion": "16.0"
         }
       ]
     }
