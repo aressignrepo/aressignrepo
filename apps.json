@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Notability AI Notes & Planner",
+      "bundleIdentifier": "com.gingerlabs.Notability",
+      "developerName": "Ginger Labs",
+      "subtitle": "Premium unlocked note-taking with AI, handwriting & audio",
+      "localizedDescription": "Notability is a powerful note-taking and study app that combines handwriting, typed text, audio recording, and document annotation in one flexible workspace. This enhanced build unlocks premium features so you can use the full app without subscription limits.\n\nPremium features are activated, giving you access to advanced tools like unlimited note editing, handwriting recognition, math conversion, and more. Simply tap Restore Purchases after launching to enable the unlocked capabilities.\n\nEnjoy a seamless experience for lectures, meetings, and personal planning with AI-powered organization, customizable folders, and support for PDFs, images, and sketches.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11352.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11356.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11354.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11357.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11353.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11355.jpg"
+      ],
+      "category": "Productivity",
+      "version": "16.12.2",
+      "versionDate": "2026-12-15T05:01:03.717+00:00",
+      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11358.ipa",
+      "size": 233162546,
+      "minOSVersion": "17.5",
+      "versions": [
+        {
+          "version": "16.12.2",
+          "date": "2026-12-15T05:01:03.717+00:00",
+          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11358.ipa",
+          "size": 233162546,
+          "minOSVersion": "17.5"
+        }
+      ]
+    },
+    {
       "name": "QIMA Value - Trading Signals",
       "bundleIdentifier": "com.qima.finance",
       "developerName": "QIMA Techhub Limited",
@@ -30747,38 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05179.ipa",
           "size": 135189634,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "TikTok DL",
-      "bundleIdentifier": "com.zhiliaoapp.musically",
-      "developerName": "TikTok Ltd.",
-      "subtitle": "Ad-free TikTok with watermark-free downloads & 240-char comments",
-      "localizedDescription": "TikTok DL is an enhanced version of TikTok that lets you download every video and photo without a watermark, removes ads, and unlocks a wide range of customization and privacy features. This build includes the DLTikTok tweak, giving you more control over your feed, comments, and downloads.\n\nWith TikTok DL you can increase comment length to 240 characters, change the content region, view video creation dates, and see the total number of videos on any user's profile. The app can automatically go to the next video after the current one ends, hide interface buttons, save profile pictures, and play muted videos with sound. Links open directly in Safari, the app can launch on the Following feed instead of For You, and you can copy descriptions, usernames, and bios. Additional options include always showing the progress bar, preventing video loops, locking the app with Face ID or passcode, always showing the Watched button, and a Picture-in-Picture mode.\n\nAll these features are built into the app, giving you a more private, ad-free, and customizable TikTok experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04971.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04974.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04976.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04972.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04975.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04973.jpg"
-      ],
-      "category": "Social",
-      "version": "48.0.0",
-      "versionDate": "2026-12-14T08:30:58.575+00:00",
-      "versionDescription": "Initial release of TikTok DL based on TikTok 48.0.0, featuring watermark-free downloads, ad removal, extended comments, region change, and many customization options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04981.ipa",
-      "size": 539505310,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "48.0.0",
-          "date": "2026-12-14T08:30:58.575+00:00",
-          "localizedDescription": "Initial release of TikTok DL based on TikTok 48.0.0, featuring watermark-free downloads, ad removal, extended comments, region change, and many customization options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04981.ipa",
-          "size": 539505310,
-          "minOSVersion": "15.0"
         }
       ]
     }
