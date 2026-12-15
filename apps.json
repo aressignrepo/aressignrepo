@@ -12,6 +12,35 @@
   },
   "apps": [
     {
+      "name": "Retouch Photos: Remove Objects",
+      "bundleIdentifier": "com.jarustudios.retouchphotos",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Remove unwanted objects with all premium features unlocked",
+      "localizedDescription": "Retouch Photos: Remove Objects lets you erase unwanted content from your pictures with ease. This enhanced build comes with all premium features unlocked, giving you full access to every tool without any restrictions.\n\nUse the Zoom & Move tool to focus on the area you want to remove, then paint over it with the Brush tool to retouch your photo. The app works entirely offline, using your device's computational power to remove objects while keeping your files private and never sent to external servers. A built-in guide offers best practices for getting the best results, and all premium features are unlocked in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13183.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13184.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13185.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.301",
+      "versionDate": "2026-12-15T11:23:44.413+00:00",
+      "versionDescription": "This version includes all premium features unlocked and performance improvements for object removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13186.ipa",
+      "size": 10757811,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.301",
+          "date": "2026-12-15T11:23:44.413+00:00",
+          "localizedDescription": "This version includes all premium features unlocked and performance improvements for object removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13186.ipa",
+          "size": 10757811,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Daily Picture - Selfie a day",
       "bundleIdentifier": "com.jarustudios.DailyPicture",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30731,38 +30760,6 @@
           "localizedDescription": "Version 5.0.3 includes unlimited coins and all characters, skins, and hats unlocked. Remember to unlock basic items first for the mod to work properly.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07206.ipa",
           "size": 142739886,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Defend the Kingdom from Bed",
-      "bundleIdentifier": "com.njgames.kingdom",
-      "developerName": "SeungPyo Ko",
-      "subtitle": "Idle RPG with damage, defense, speed multipliers & no ads",
-      "localizedDescription": "Defend the Kingdom from Bed is an idle fantasy RPG where your knights keep fighting even while you're away. A titan has stolen the kingdom's treasure, and your heroes set out to chase it down while you recruit, build formations, and battle across endless fields. This enhanced build adds a set of gameplay multipliers and removes ads so you can focus on progression.\n\nIncluded in this version are a damage multiplier to boost your knights' attack power, a defense multiplier to increase damage resistance and survivability, an attack speed multiplier to speed up combat animations and strike frequency, and a movement speed multiplier to cross arenas and dungeons faster. Video ads are also removed, so play sessions stay uninterrupted.\n\nRecruit from 45 heroes ranging from Normal to Legendary, including Korean-style heroes like Damul, Bari, and Gangnim, and Chinese-style heroes such as Bai Long and Hong Lian. Build your formation, collect offline rewards for up to 12 hours, and travel from the Kingdom Plains through the Elven Woods, Blossom Village, Pirate Harbor, Northern Snowfield, and Cursed Ruins all the way to Lv.5000.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07106.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07103.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07104.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07108.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07107.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07105.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.18",
-      "versionDate": "2026-12-14T09:16:32.79+00:00",
-      "versionDescription": "Version 1.0.18 includes damage, defense, attack speed, and movement speed multipliers, plus an ad-free experience. The base game adds calmer onboarding guides and lets returning players collect rewards first without interruptions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07109.ipa",
-      "size": 499488877,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.18",
-          "date": "2026-12-14T09:16:32.79+00:00",
-          "localizedDescription": "Version 1.0.18 includes damage, defense, attack speed, and movement speed multipliers, plus an ad-free experience. The base game adds calmer onboarding guides and lets returning players collect rewards first without interruptions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07109.ipa",
-          "size": 499488877,
           "minOSVersion": "15.0"
         }
       ]
