@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MatchDay Football Live Scores",
+      "bundleIdentifier": "com.mdt.customerapp",
+      "developerName": "Abdulaziz Khashoggi",
+      "subtitle": "Premium live scores with instant alerts and stats",
+      "localizedDescription": "MatchDay Football Live Scores delivers real-time results from major Arab and international leagues, with instant notifications for goals, lineups, kick-off, and full-time results. This enhanced build activates premium features, giving you full access to comprehensive statistics and analysis of players and teams without restrictions.\n\nFollow live scores from top competitions with detailed match pages that include line-ups, player ratings, stats, match analysis, and win probability. Stay informed with spoiler-free alerts, prayer times alongside your matches, and goal videos and highlights where available.\n\nEnjoy a complete football companion with team, player, and league pages, standings, top scorers, and honours, all unlocked in this premium version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09472.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09473.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09477.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09475.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09476.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09474.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.4.1",
+      "versionDate": "2026-12-15T02:32:01.412+00:00",
+      "versionDescription": "Premium features activated. Live scores, instant notifications, and comprehensive statistics and analysis are fully unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09478.ipa",
+      "size": 52739506,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-15T02:32:01.412+00:00",
+          "localizedDescription": "Premium features activated. Live scores, instant notifications, and comprehensive statistics and analysis are fully unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09478.ipa",
+          "size": 52739506,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Sky Radar Weather Radar",
       "bundleIdentifier": "com.skyradarweather.skyRadar",
       "developerName": "Mohammed Alhassan",
@@ -30903,37 +30935,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03150.ipa",
           "size": 89731849,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Tarab Video",
-      "bundleIdentifier": "com.appmania.TarabApp",
-      "developerName": "Saed Hamdan",
-      "subtitle": "Ad-free music & video downloader with background playback",
-      "localizedDescription": "Tarab Video is a powerful free app for iPhone and iPad that lets you download your favorite video clips and files directly to your device. This enhanced build removes all advertisements, giving you a clean, uninterrupted experience while you import songs, music, and videos for offline listening and viewing.\n\nWith this version, you can download videos in multiple qualities, convert video to MP3 audio, and enjoy background playback without an internet connection. The app also lets you share downloaded videos to Snapchat without the usual photo library watermark, making them appear as if they were just recorded.\n\nEnjoy faster performance, smoother navigation, and a more stable listening experience with all ads removed.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03106.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03109.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03108.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03107.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03110.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "5.12",
-      "versionDate": "2026-12-14T08:01:55.055+00:00",
-      "versionDescription": "Tarab 5.12 update: Fixed several bugs reported by users, improved performance and navigation, and enhanced stability for a more comfortable listening experience. Ads removed in this build.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03127.ipa",
-      "size": 47360940,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "5.12",
-          "date": "2026-12-14T08:01:55.055+00:00",
-          "localizedDescription": "Tarab 5.12 update: Fixed several bugs reported by users, improved performance and navigation, and enhanced stability for a more comfortable listening experience. Ads removed in this build.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03127.ipa",
-          "size": 47360940,
-          "minOSVersion": "16.0"
         }
       ]
     }
