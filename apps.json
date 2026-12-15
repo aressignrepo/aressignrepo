@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Glass Wallpapers OS 27 - 4K",
+      "bundleIdentifier": "com.contactposter.wallpaper.app",
+      "developerName": "Nishan Singh",
+      "subtitle": "Premium unlocked 4K glass wallpapers with high-res downloads",
+      "localizedDescription": "Glass Wallpapers OS 27 brings a stunning collection of 4K, 8K, and live wallpapers designed for iPhone lock screens and home screens. This enhanced build unlocks premium features, allowing you to download all wallpapers in high resolution without restrictions.\n\nExplore thousands of glass, depth effect, dynamic island, aesthetic, festive, car, anime, nature, and AMOLED wallpapers across 50+ categories. The premium activation removes download limitations, so you can save any wallpaper in full quality directly to your device.\n\nEnjoy daily updates, AI-generated wallpapers, live wallpapers, and the ability to create your own live wallpaper from video. All premium content is fully accessible in this version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11447.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11451.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11448.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11450.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11449.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11452.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.3",
+      "versionDate": "2026-12-15T05:08:48.326+00:00",
+      "versionDescription": "Premium features activated for high-resolution downloads. Bug fixes and new wallpapers added.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11453.ipa",
+      "size": 36415591,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6.3",
+          "date": "2026-12-15T05:08:48.326+00:00",
+          "localizedDescription": "Premium features activated for high-resolution downloads. Bug fixes and new wallpapers added.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11453.ipa",
+          "size": 36415591,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Threads Plus",
       "bundleIdentifier": "com.burbn.barcelona",
       "developerName": "Instagram, Inc.",
@@ -30747,38 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05347.ipa",
           "size": 11642454,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Twitch: Live Streaming",
-      "bundleIdentifier": "tv.twitch",
-      "developerName": "Twitch Interactive, Inc.",
-      "subtitle": "Ad-free Twitch with instant streams, mod menu & privacy",
-      "localizedDescription": "Twitch is the ultimate destination for live streaming, where millions gather to watch and chat about gaming, music, sports, and more. This enhanced version of Twitch 29.5 includes a powerful mod menu that unlocks a suite of premium features and performance improvements, giving you a smoother, faster, and more private viewing experience.\n\nWith this tweaked build, you can enjoy ad-free viewing with an integrated ad-break scanner that prevents black screens, instant stream loading with playlist preloading for sub-second start times, and advanced privacy protection that blocks telemetry and hides network activity. The mod menu also includes enhanced news summaries, auto-publish cards, and network hiding options. To access the mod menu, simply press three fingers on the screen for four seconds.\n\nAdditional optimizations include improved background recovery connections, local transport port enhancements, TCP Keep-Alive activation, and UI path optimizations to ensure zero lag in the interface. Whether you're a viewer or a streamer, this version of Twitch delivers a seamless and feature-rich experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05262.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05258.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05260.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05259.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05261.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05263.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "29.5",
-      "versionDate": "2026-12-14T08:32:36.061+00:00",
-      "versionDescription": "Updated to support Twitch 29.5 with the new Composable Skyline UI. Added ad-break scanner, instant stream loading, enhanced privacy protections, and performance optimizations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05264.ipa",
-      "size": 147449402,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "29.5",
-          "date": "2026-12-14T08:32:36.061+00:00",
-          "localizedDescription": "Updated to support Twitch 29.5 with the new Composable Skyline UI. Added ad-break scanner, instant stream loading, enhanced privacy protections, and performance optimizations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05264.ipa",
-          "size": 147449402,
-          "minOSVersion": "16.4"
         }
       ]
     }
