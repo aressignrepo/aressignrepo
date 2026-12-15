@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Vmoon - Video Editor & Maker",
+      "bundleIdentifier": "com.csj.video",
+      "developerName": "Su Juan Chen",
+      "subtitle": "Watermark-free video editor with all premium features unlocked",
+      "localizedDescription": "Vmoon is a powerful and easy-to-use video editing app that lets you create stunning videos right on your iPhone. This enhanced build removes watermarks and unlocks all premium features, skipping the payment screen so you can access every tool without restrictions.\n\nWith Vmoon, you can merge multiple videos and images with a wide range of transition effects, create video collages in grid layouts with full control over playback timing, and enjoy a complete suite of editing tools designed for both beginners and professionals. The intuitive interface makes it simple to bring your creative ideas to life in just a few steps.\n\nThis version gives you full access to all editing capabilities with no watermarks and no paywalls, so you can export and share your videos freely.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13297.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13301.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13298.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13299.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13300.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13302.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.8.27",
+      "versionDate": "2026-12-15T11:55:39.679+00:00",
+      "versionDescription": "Version 1.8.27 includes all premium features unlocked and removes watermarks, with the payment screen skipped for unrestricted access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13303.ipa",
+      "size": 45270539,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.8.27",
+          "date": "2026-12-15T11:55:39.679+00:00",
+          "localizedDescription": "Version 1.8.27 includes all premium features unlocked and removes watermarks, with the payment screen skipped for unrestricted access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13303.ipa",
+          "size": 45270539,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Improve Photo Quality - Phance",
       "bundleIdentifier": "com.genovasoftworks.Damaged-Photo-Enhance",
       "developerName": "GENOVA Softworks",
@@ -30701,38 +30733,6 @@
           "localizedDescription": "Initial release of the modded version with god mode, one-hit kills, and unlimited resources.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07303.ipa",
           "size": 303049802,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "TownsFolk",
-      "bundleIdentifier": "com.shortcircuitstudio.TownsFolk",
-      "developerName": "Short Circuit Studio",
-      "subtitle": "Colony builder with unlimited coins and frozen currency",
-      "localizedDescription": "TownsFolk is a roguelite colony-building strategy game where you lead settlers into an unknown frontier, manage scarce resources, and build a thriving town. This enhanced build includes a built-in mod that multiplies your coins and freezes your currency, so you can expand and upgrade without worrying about running out of gold.\n\nThe mod gives you a significant coin multiplier, letting you quickly accumulate wealth to construct buildings, recruit settlers, and unlock upgrades faster. Currency freeze keeps your gold balance locked at a high amount, removing the grind and letting you focus on exploration, survival, and strategic decisions.\n\nBeyond the mod, the game offers deep roguelite strategy with new challenges each playthrough, a skirmish mode for standalone survival scenarios, puzzle challenges for rewards, and a charming pixel-art world with atmospheric music. Build, survive, and explore with the freedom of unlimited resources.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07326.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07327.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07330.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07328.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07331.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07329.jpg"
-      ],
-      "category": "Games",
-      "version": "1.8.0",
-      "versionDate": "2026-12-14T09:19:46.739+00:00",
-      "versionDescription": "Version 1.8.0 includes the coin multiplier and currency freeze mod, along with minor hot fixes and stability improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07332.ipa",
-      "size": 108435007,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.8.0",
-          "date": "2026-12-14T09:19:46.739+00:00",
-          "localizedDescription": "Version 1.8.0 includes the coin multiplier and currency freeze mod, along with minor hot fixes and stability improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07332.ipa",
-          "size": 108435007,
           "minOSVersion": "15.0"
         }
       ]
