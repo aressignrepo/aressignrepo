@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "ONE PIECE Bounty Rush",
+      "bundleIdentifier": "jp.co.bandainamcoent.BNEI0297",
+      "developerName": "Bandai Namco Entertainment Inc.",
+      "subtitle": "Enhanced with no skill cooldown & move speed multiplier",
+      "localizedDescription": "ONE PIECE Bounty Rush is a 3D anime battle arena treasure looting game set in the popular manga pirate world of One Piece. Join Luffy and your favorite characters in 4 vs 4 real-time PvP battles to rush and loot the most treasure for victory. This enhanced build adds powerful gameplay tweaks to give you a competitive edge.\n\nThis tweaked version includes no skill cooldown, allowing you to use character skills without waiting, and a move speed multiplier to outmaneuver opponents and secure treasure faster. These modifications are designed to enhance your battle performance and make looting more efficient.\n\nCreate the ultimate pirate crew, mix and match characters, and dominate the battlefield with these exclusive enhancements. Collect character fragments, level up your team, and enjoy the deep sea gameplay with a significant advantage over rival teams.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09162.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09165.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09166.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09163.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09164.jpg"
+      ],
+      "category": "Games",
+      "version": "95100",
+      "versionDate": "2026-12-15T00:05:39.154+00:00",
+      "versionDescription": "Enhanced build with no skill cooldown and move speed multiplier. Based on version 95100 with UI adjustments and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09167.ipa",
+      "size": 233169849,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "95100",
+          "date": "2026-12-15T00:05:39.154+00:00",
+          "localizedDescription": "Enhanced build with no skill cooldown and move speed multiplier. Based on version 95100 with UI adjustments and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09167.ipa",
+          "size": 233169849,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Brawl Stars KamoHacks",
       "bundleIdentifier": "nt.nb.ios",
       "developerName": "KamoHacks",
@@ -31192,38 +31223,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02649.ipa",
           "size": 62522166,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "NotePlan - To-Do List & Notes",
-      "bundleIdentifier": "co.noteplan.NotePlan3",
-      "developerName": "NotePlan LLC",
-      "subtitle": "Unlocked premium features for tasks, notes, and calendar.",
-      "localizedDescription": "NotePlan is a powerful productivity app that combines tasks, notes, and calendar in one place. This enhanced build unlocks premium features, giving you full access to all the tools you need to plan your day, manage projects, and organize your notes without limitations.\n\nWith the premium features unlocked, you can take advantage of advanced capabilities such as the Timeline widget for your Home Screen and Lock Screen, Web Clipper for Safari, and pinned notes. Enjoy a seamless experience with Markdown support, tags, mentions, and flexible recurring tasks, all designed to boost your efficiency.\n\nWhether you are a project manager, designer, researcher, writer, or student, NotePlan helps you stay organized and focused. This version includes all the latest updates and enhancements, ensuring you have the best possible experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02579.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02574.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02576.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02578.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02577.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02575.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.22.1",
-      "versionDate": "2026-12-14T07:57:48.05+00:00",
-      "versionDescription": "Unlocked premium features. Includes Timeline widget, Web Clipper, and pinned notes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02580.ipa",
-      "size": 120000069,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "3.22.1",
-          "date": "2026-12-14T07:57:48.05+00:00",
-          "localizedDescription": "Unlocked premium features. Includes Timeline widget, Web Clipper, and pinned notes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02580.ipa",
-          "size": 120000069,
-          "minOSVersion": "16.0"
         }
       ]
     }
