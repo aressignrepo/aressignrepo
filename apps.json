@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Minutes AI Meeting Note Taker",
+      "bundleIdentifier": "ventures.slam.minutes",
+      "developerName": "Minutes AI",
+      "subtitle": "AI meeting notes with premium features unlocked",
+      "localizedDescription": "Minutes records your meetings, lectures and interviews, then gives you a word-for-word transcript with speaker labels, organized notes, a summary and key points. This enhanced build unlocks all premium features, including AI-powered note writing, so you can stay in the conversation and let Minutes take the notes. When the meeting ends, your notes are ready to search, edit and share.\n\nWith premium features activated, you can write notes using artificial intelligence, generate transcripts with speaker labels, add custom words such as names and acronyms, import audio files like MP3, M4A and WAV, and work in more than 50 languages. Transcribe in one language and get notes in another, with automatic punctuation and capitalization for clean, ready-to-use notes.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10502.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10506.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10503.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10505.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10507.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10504.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.12.9",
+      "versionDate": "2026-12-15T04:12:34.987+00:00",
+      "versionDescription": "Premium features activated. Write notes with AI and enjoy full transcription capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10508.ipa",
+      "size": 28391106,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.12.9",
+          "date": "2026-12-15T04:12:34.987+00:00",
+          "localizedDescription": "Premium features activated. Write notes with AI and enjoy full transcription capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10508.ipa",
+          "size": 28391106,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "CarTV - M3U IPTV Player & Cast",
       "bundleIdentifier": "com.lyntra.player",
       "developerName": "Lyntra",
@@ -30791,32 +30823,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04312.ipa",
           "size": 40625564,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Step Counter Pedometer",
-      "bundleIdentifier": "com.pedometerapp.www",
-      "developerName": "Pedometer App",
-      "subtitle": "Unlocked premium features for tracking workouts and steps",
-      "localizedDescription": "Step Counter Pedometer is a fitness tracking app that helps you monitor your daily steps, distance, calories burned, and workout progress. This enhanced build unlocks premium features, giving you full access to advanced exercise tracking tools without any restrictions.\n\nWith all premium features unlocked, you can track a wide range of workouts, view detailed statistics, set personalized goals, and access exclusive insights to improve your fitness routine. The app provides accurate step counting and activity monitoring to keep you motivated and on track.\n\nEnjoy a seamless experience with no ads or limitations, allowing you to focus entirely on your health and fitness goals.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04273.jpg",
-      "screenshotURLs": [],
-      "category": "Lifestyle",
-      "version": "2.19",
-      "versionDate": "2026-12-14T08:12:52.192+00:00",
-      "versionDescription": "This version unlocks all premium features for complete workout tracking and step counting.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04275.ipa",
-      "size": 107443919,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "2.19",
-          "date": "2026-12-14T08:12:52.192+00:00",
-          "localizedDescription": "This version unlocks all premium features for complete workout tracking and step counting.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04275.ipa",
-          "size": 107443919,
-          "minOSVersion": "17.0"
         }
       ]
     }
