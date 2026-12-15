@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Foodventure Inc: Idle Tycoon",
+      "bundleIdentifier": "com.wbg.foodventure",
+      "developerName": "SayGames LTD",
+      "subtitle": "Unlock premium in-app purchases free in this idle tycoon game",
+      "localizedDescription": "Foodventure Inc: Idle Tycoon lets you build a restaurant empire from a humble pizzeria to a global food chain. This enhanced build unlocks all premium in-app purchases at no cost, so you can enjoy every upgrade, boost, and exclusive item without spending real money.\n\nWith free in-app purchases enabled, you can instantly access premium features, speed up your progress, and customize your restaurants with special items. Manage multiple eateries, serve delicious dishes, and watch your profits grow even when you're offline.\n\nThis tweaked version is perfect for players who want the full tycoon experience without limitations. Enjoy the game to its fullest and become the ultimate food tycoon!",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14530.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14531.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14535.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14533.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14534.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14532.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.28",
+      "versionDate": "2026-12-15T17:29:40.865+00:00",
+      "versionDescription": "Unlocked all premium in-app purchases for free. Enjoy the full game without limitations.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14536.ipa",
+      "size": 277483043,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.28",
+          "date": "2026-12-15T17:29:40.865+00:00",
+          "localizedDescription": "Unlocked all premium in-app purchases for free. Enjoy the full game without limitations.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14536.ipa",
+          "size": 277483043,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Tiny Hunter: Hunt & Explore",
       "bundleIdentifier": "com.qiiwi.tinyhunter",
       "developerName": "Qiiwi Games AB",
@@ -30449,32 +30481,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08838.ipa",
           "size": 36624434,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Turkish Cinema",
-      "bundleIdentifier": "com.osamh.turkishcinemaa",
-      "developerName": "Osamh",
-      "subtitle": "Stream Arabic and foreign movies and series",
-      "localizedDescription": "Turkish Cinema is a streaming app for watching Arabic and foreign movies and TV series. This build provides a straightforward way to browse and enjoy a wide selection of titles on your iPhone or iPad.\n\nThe app is designed for on-demand viewing, letting you explore movies and series across multiple genres. It supports iOS 10.0 and later, making it compatible with a broad range of devices. No additional tweaks or modifications are included in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08835.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "9.0.0",
-      "versionDate": "2026-12-14T21:14:33.36+00:00",
-      "versionDescription": "Version 9.0.0 includes general stability improvements and support for watching Arabic and foreign movies and series.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08836.ipa",
-      "size": 54490718,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "9.0.0",
-          "date": "2026-12-14T21:14:33.36+00:00",
-          "localizedDescription": "Version 9.0.0 includes general stability improvements and support for watching Arabic and foreign movies and series.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08836.ipa",
-          "size": 54490718,
-          "minOSVersion": "10.0"
         }
       ]
     }
