@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AI Art Photo & Image Generator",
+      "bundleIdentifier": "com.mobileocean.imageai",
+      "developerName": "Mobile Ocean",
+      "subtitle": "Unlocked AI art generator with all premium features",
+      "localizedDescription": "AI Art Photo & Image Generator turns your words into stunning AI-generated art, photos, portraits, emojis, and videos. Powered by Stable Diffusion, it lets you create, download, and share unique visuals with ease. This enhanced build unlocks all premium features, giving you unrestricted access to the full creative toolkit.\n\nWith all features unlocked, you can generate unlimited high-quality images, explore advanced AI models and effects, and enjoy faster, smoother creation without any paywalls or restrictions. Whether you're designing wallpapers, transforming photos, or experimenting with creative prompts, every tool is available from the start.\n\nDesigned for both quick generation and deeper creative exploration, the app delivers a seamless experience with a refreshed interface and improved performance. Create freely, download your results, and share your AI art with the world.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14032.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14034.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14037.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14033.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14035.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14036.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.0",
+      "versionDate": "2026-12-15T15:44:27.456+00:00",
+      "versionDescription": "Version 2.0 includes a refreshed interface, faster image generation, updated AI effects and models, and general performance improvements. All premium features are unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14038.ipa",
+      "size": 104867860,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-15T15:44:27.456+00:00",
+          "localizedDescription": "Version 2.0 includes a refreshed interface, faster image generation, updated AI effects and models, and general performance improvements. All premium features are unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14038.ipa",
+          "size": 104867860,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "AI Art: AI Photo Generator",
       "bundleIdentifier": "net.pixeltouch.aiphoto",
       "developerName": "PixelTouch",
@@ -30389,38 +30421,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08352.ipa",
           "size": 74473854,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "WATCH IT: Drama, Movies",
-      "bundleIdentifier": "co.panarabmedia.watchit",
-      "developerName": "Watch iT",
-      "subtitle": "Ad-free streaming of Arabic movies, series, and originals",
-      "localizedDescription": "WATCH IT is your on-demand streaming service for Arabic entertainment, offering a vast library of movies, TV shows, and exclusive originals. This enhanced version removes all advertisements, giving you uninterrupted access to your favorite content.\n\nEnjoy a seamless viewing experience with no ad interruptions. Browse the extensive collection of Arabic and Egyptian movies, top TV series, and WATCH IT Originals. Create multiple profiles for family members with personalized settings, and rest assured that the content is family-friendly. The ad-free modification ensures that you can binge-watch your favorite shows and movies without any commercial breaks.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08339.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08342.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08344.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08340.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08341.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08343.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "5.9.17",
-      "versionDate": "2026-12-14T18:52:19.624+00:00",
-      "versionDescription": "This version includes ad removal for uninterrupted streaming, along with performance enhancements and bug fixes for a smoother viewing experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08345.ipa",
-      "size": 63859480,
-      "minOSVersion": "15",
-      "versions": [
-        {
-          "version": "5.9.17",
-          "date": "2026-12-14T18:52:19.624+00:00",
-          "localizedDescription": "This version includes ad removal for uninterrupted streaming, along with performance enhancements and bug fixes for a smoother viewing experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08345.ipa",
-          "size": 63859480,
-          "minOSVersion": "15"
         }
       ]
     }
