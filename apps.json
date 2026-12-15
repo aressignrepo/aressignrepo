@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lensa AI: Photo Editor",
+      "bundleIdentifier": "com.prisma-ai.lensa-app",
+      "developerName": "Prisma Labs, Inc.",
+      "subtitle": "Unlocked premium photo editing with AI effects",
+      "localizedDescription": "Lensa AI is a powerful photo editor that helps you look your best, remove distractions, and add stunning effects to make every photo share-worthy. This enhanced build unlocks the premium features, giving you access to advanced editing tools and effects without restrictions. Note that AI-powered features are not functional in this version.\n\nWith Lensa, you can easily smooth out imperfections, brighten dull lighting, and add artistic touches to your selfies, family snapshots, and travel memories. The app offers a simple, fast, and fun editing experience perfect for social media and everyday moments. Enjoy the full range of premium effects and tools unlocked, allowing you to create scroll-stopping edits that feel effortless and natural.\n\nThis tweaked version includes all premium features unlocked, so you can explore the app's full potential. While AI-specific features are currently inactive, the core editing suite remains fully accessible for all your photo enhancement needs.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12056.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12059.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12058.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12057.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12061.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12060.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "9.1.1",
+      "versionDate": "2026-12-15T06:48:41.323+00:00",
+      "versionDescription": "Version 9.1.1 includes unlocked premium features and general performance improvements. Note that AI-powered features are not operational in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12062.ipa",
+      "size": 144548601,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "9.1.1",
+          "date": "2026-12-15T06:48:41.323+00:00",
+          "localizedDescription": "Version 9.1.1 includes unlocked premium features and general performance improvements. Note that AI-powered features are not operational in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12062.ipa",
+          "size": 144548601,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Prisma: Photo Editor, Filters",
       "bundleIdentifier": "com.prisma-ai.app",
       "developerName": "Prisma labs, inc.",
@@ -30788,38 +30820,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05894.ipa",
           "size": 696206476,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Mochi Burst",
-      "bundleIdentifier": "net.gameduo.eh",
-      "developerName": "Game Duo Co.,Ltd.",
-      "subtitle": "Adventure RPG with damage, defense multipliers & god mode",
-      "localizedDescription": "Mochi Burst is a charming RPG where you recruit superpowered students to defend humanity from the Devourers. This enhanced build includes a powerful mod menu that gives you an edge in every battle.\n\nUnlock the full potential of your squad with damage and defense multipliers that let you boost attack and defense stats on the fly. Activate god mode for complete immunity and never fall in battle. A debug menu is also included, though its options are in Korean and may require translation.\n\nWhether you're grinding through story missions or taking on tough bosses, these tweaks make progression faster and more enjoyable.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05841.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05838.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05839.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05840.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05837.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05842.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.30",
-      "versionDate": "2026-12-14T08:55:41.723+00:00",
-      "versionDescription": "Initial release of the modded version with damage and defense multipliers, god mode, and a debug menu.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05845.ipa",
-      "size": 609577864,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "1.0.30",
-          "date": "2026-12-14T08:55:41.723+00:00",
-          "localizedDescription": "Initial release of the modded version with damage and defense multipliers, god mode, and a debug menu.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05845.ipa",
-          "size": 609577864,
-          "minOSVersion": "13.0"
         }
       ]
     }
