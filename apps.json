@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MusicSmart - Liner Notes",
+      "bundleIdentifier": "br.com.marcosatanaka.musicwhiz",
+      "developerName": "Loop Apps LTDA",
+      "subtitle": "Unlocked premium music credits, lyrics & liner notes",
+      "localizedDescription": "MusicSmart reveals detailed song and artist credits, including writers, producers, and engineers. It connects with Apple Music, Spotify, and Shazam to explore music creation details. This enhanced build unlocks all premium features so you can access complete liner notes, lyrics, translations, and explanations without restrictions.\n\nWith premium features activated, you can view high-resolution album covers, booklets, disc art, inlays, and more. Smart Sections and Roles/Instruments Insights help you understand the music creation process and the responsibilities of each role. Navigate the catalog from within the main app or share music from Apple Music or Spotify to read details about any song. Shazam integration lets you access liner notes and learn more about songs playing around you.\n\nThis version includes support for song lyrics, translation into your preferred language, and explanations of meaning using Apple Intelligence on supported devices. Copy and share original lyrics and translations easily. Requires iOS 17 or later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10150.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10152.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10151.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10153.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10155.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10154.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "2.4.0",
+      "versionDate": "2026-12-15T03:56:33.133+00:00",
+      "versionDescription": "Premium features activated. Includes song lyrics support, translation, and explanations using Apple Intelligence. Resolved issues from previous version.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10157.ipa",
+      "size": 24756065,
+      "minOSVersion": "17",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-12-15T03:56:33.133+00:00",
+          "localizedDescription": "Premium features activated. Includes song lyrics support, translation, and explanations using Apple Intelligence. Resolved issues from previous version.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10157.ipa",
+          "size": 24756065,
+          "minOSVersion": "17"
+        }
+      ]
+    },
+    {
       "name": "Paraphrasing Tool Rewriter",
       "bundleIdentifier": "com.tr.paraphrasingtool.rewritertool.textrewriter",
       "developerName": "Talha Rehman",
@@ -30797,38 +30829,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03966.ipa",
           "size": 53733626,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "AI Calorie Tracker by Yazio",
-      "bundleIdentifier": "com.yazio.ios.YAZIO",
-      "developerName": "YAZIO",
-      "subtitle": "Unlocked premium calorie tracking, fasting & meal plans",
-      "localizedDescription": "Yazio is a powerful AI calorie tracker, intermittent fasting app, and food tracker that helps you lose weight, build muscle, or maintain a healthy lifestyle without extreme dieting. This enhanced build unlocks premium features so you can organize daily meals and stay on track with your fitness goals.\n\nWith premium features unlocked, you get full access to advanced calorie tracking, personalized meal plans, intermittent fasting schedules, detailed nutrition insights, and a massive food database covering 95% of all food items. The app uses AI to make smart food choices easier and supports sustainable weight loss, muscle gain, and weight maintenance.\n\nEnjoy an ad-free experience with all pro tools available, including calorie deficit tracking, macro breakdowns, water tracking, and progress analytics to help you reach your goals faster.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03767.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03769.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03768.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03770.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03766.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03771.jpg"
-      ],
-      "category": "Utilities",
-      "version": "26.49.0",
-      "versionDate": "2026-12-14T08:09:46.825+00:00",
-      "versionDescription": "Premium features unlocked for full access to calorie tracking, fasting plans, and personalized meal organization.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03774.ipa",
-      "size": 216133523,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "26.49.0",
-          "date": "2026-12-14T08:09:46.825+00:00",
-          "localizedDescription": "Premium features unlocked for full access to calorie tracking, fasting plans, and personalized meal organization.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03774.ipa",
-          "size": 216133523,
-          "minOSVersion": "16.0"
         }
       ]
     }
