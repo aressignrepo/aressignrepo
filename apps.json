@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "zTranslate - Translate YouTube",
+      "bundleIdentifier": "asia.zsoft.ztranslate",
+      "developerName": "dong huu quan",
+      "subtitle": "Translate YouTube subtitles into 110+ languages with premium unlocked",
+      "localizedDescription": "zTranslate helps you watch YouTube videos with subtitles translated into your preferred language. It uses the video's original subtitles and translates them into over 110 languages, making foreign-language content accessible and useful for language learning.\n\nThis enhanced build unlocks all premium features. Simply tap the purchase option and then cancel to activate the full version at no cost. You can compare original and translated subtitles side by side, look up words instantly with the built-in dictionary, and practice speaking with the shadowing technique. All advanced tools are available without restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12846.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12848.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12850.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12847.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12851.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12849.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.0.22",
+      "versionDate": "2026-12-15T09:59:35.71+00:00",
+      "versionDescription": "Version 1.0.22 includes premium feature unlock and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12852.ipa",
+      "size": 24782796,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.22",
+          "date": "2026-12-15T09:59:35.71+00:00",
+          "localizedDescription": "Version 1.0.22 includes premium feature unlock and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12852.ipa",
+          "size": 24782796,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "inFi - Vintage Analog Camera",
       "bundleIdentifier": "com.inchic.camera",
       "developerName": "Yingyu Xu",
@@ -30754,38 +30786,6 @@
           "localizedDescription": "Version 0.8.23 includes the resource-boosted build with 100 billion gold, 1,000,000 points, 100,000 diamonds, 100,000 summon packs, 100 upgrades, and the tutorial, guides, and hero unlocked.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06865.ipa",
           "size": 16255617,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Going Balls",
-      "bundleIdentifier": "com.pronetis.ironballride2",
-      "developerName": "SUPERSONIC STUDIOS LTD",
-      "subtitle": "Roll, balance, and race with unlimited coins and a mod menu",
-      "localizedDescription": "Going Balls is a fast-paced arcade runner where you swipe to steer a rolling ball along narrow sky-high tracks, dodge obstacles, and race to the finish line. This enhanced build adds a coin boost so you can grow your in-game resources right away, plus a developer menu with ten extra options for deeper control over your run.\n\nThe mod menu opens up advanced customization and tuning choices that go beyond the standard game, letting you adjust how you play and experiment with the physics challenge on your own terms. Combined with the added coins, you can unlock new balls and environments faster while enjoying the same addictive balance-based gameplay.\n\nWhether you are chasing high scores or just want a more flexible way to play, this version keeps the core one-swipe controls intact while giving you extra resources and menu tools to tailor the experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06742.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06738.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06744.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06743.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06737.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06740.jpg"
-      ],
-      "category": "Games",
-      "version": "1.4.44",
-      "versionDate": "2026-12-14T09:09:35.122+00:00",
-      "versionDescription": "Version 1.4.44 includes a coin resource boost and a developer menu with ten additional customization options for enhanced play.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06745.ipa",
-      "size": 228178138,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.4.44",
-          "date": "2026-12-14T09:09:35.122+00:00",
-          "localizedDescription": "Version 1.4.44 includes a coin resource boost and a developer menu with ten additional customization options for enhanced play.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06745.ipa",
-          "size": 228178138,
           "minOSVersion": "15.0"
         }
       ]
