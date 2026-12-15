@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Fountains",
+      "bundleIdentifier": "org.nxnative.010063302712a000",
+      "developerName": "Nintendo",
+      "subtitle": "Nintendo Switch game port for iPhone 16 and newer",
+      "localizedDescription": "Fountains is a Nintendo Switch game ported to run on iPhone 16 and newer models. This build requires iOS 26 or later and delivers the full game experience on supported devices.\n\nThis is a direct port of the Nintendo Switch title, optimized for the latest iPhone hardware. No additional tweaks or modifications are included beyond the base game port.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09229.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "2.1.1",
+      "versionDate": "2026-12-15T01:00:15.549+00:00",
+      "versionDescription": "Initial release of Fountains version 2.1.1 for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09230.ipa",
+      "size": 273323530,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2026-12-15T01:00:15.549+00:00",
+          "localizedDescription": "Initial release of Fountains version 2.1.1 for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09230.ipa",
+          "size": 273323530,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Lord Ambermaze",
       "bundleIdentifier": "org.nxnative.0100e89026b82000",
       "developerName": "NXNative",
@@ -31060,38 +31086,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02868.ipa",
           "size": 10146679,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "MapleRead CX",
-      "bundleIdentifier": "com.maplepop.bmcx",
-      "developerName": "Maplepop LLC",
-      "subtitle": "Unlocked premium features for a superior reading experience",
-      "localizedDescription": "MapleRead CX is a versatile e-book reader designed to provide a unique audio-visual reading experience. This enhanced build unlocks premium features, giving you full access to advanced customization and reading tools without limitations. Enjoy a seamless reading experience with no ads and no recurring subscription fees.\n\nWith the unlocked features, you can easily modify the publisher's original book style to better suit your aesthetic taste, instantly generate pseudo audiobooks, and take advantage of the built-in library server for easy book sharing across devices. The app supports a wide range of formats and offers a clean, distraction-free interface.\n\nWhether you're reading for leisure or study, MapleRead CX provides the tools you need to personalize your reading environment. The unlocked version ensures you get the most out of your e-books with enhanced functionality and convenience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02834.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02835.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02836.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02838.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02837.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02839.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "7.2",
-      "versionDate": "2026-12-14T07:59:30.587+00:00",
-      "versionDescription": "Unlocked premium features for full access to all reading tools and customization options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02840.ipa",
-      "size": 19141893,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "7.2",
-          "date": "2026-12-14T07:59:30.587+00:00",
-          "localizedDescription": "Unlocked premium features for full access to all reading tools and customization options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02840.ipa",
-          "size": 19141893,
-          "minOSVersion": "15.0"
         }
       ]
     }
