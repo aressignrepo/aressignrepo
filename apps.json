@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Remove person - Removex",
+      "bundleIdentifier": "com.rosenburgergames.Removex",
+      "developerName": "Ben Does Apps Ltd",
+      "subtitle": "Remove people from photos with AI, premium unlocked",
+      "localizedDescription": "Removex is a photo editing app that lets you remove unwanted people and objects from your photos using AI. This enhanced build unlocks the premium features, giving you full access to the app's advanced removal tools without restrictions.\n\nWith Removex, you can tap to remove people instead of drawing, making edits quicker and easier. The app uses advanced AI to accurately remove even large foreground subjects while reconstructing the background and preserving original photo quality. You can selectively remove some people while keeping others, move people closer together to fill gaps left after removal, and clean up vacation and group photos. A convenient option lets you select all people to remove and then choose who to exclude, making it easy to clean shots with many background people.\n\nThis version includes all premium features unlocked, so you can enjoy the full power of Removex's AI removal capabilities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11795.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11797.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11799.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11798.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11800.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11796.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "68",
+      "versionDate": "2026-12-15T05:39:24.626+00:00",
+      "versionDescription": "This build includes all premium features unlocked, providing full access to Removex's AI-powered people and object removal tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11801.ipa",
+      "size": 73332817,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "68",
+          "date": "2026-12-15T05:39:24.626+00:00",
+          "localizedDescription": "This build includes all premium features unlocked, providing full access to Removex's AI-powered people and object removal tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11801.ipa",
+          "size": 73332817,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "3D Modeling: Blender Shapeyard",
       "bundleIdentifier": "app.chudo",
       "developerName": "Magic Unicorn Inc.",
@@ -30775,38 +30807,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05670.ipa",
           "size": 265452345,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Magic Tiles 3: Piano Game",
-      "bundleIdentifier": "com.amanotes.magictiles",
-      "developerName": "Amanotes Pte. Ltd.",
-      "subtitle": "VIP features unlocked in this enhanced piano game",
-      "localizedDescription": "Magic Tiles 3 is a popular rhythm game where you tap tiles to the beat of hit songs across pop, rap, EDM, jazz, and more. This enhanced build unlocks VIP features, giving you access to premium content and exclusive perks without restrictions.\n\nWith VIP unlocked, you can enjoy additional songs, special instruments, and other premium benefits that are normally locked behind a paywall. The game includes over 1000 songs, online multiplayer battles, weekly tournaments, and band mode with multiple instruments.\n\nThis version is tweaked to provide a smoother experience with all VIP features enabled, letting you focus on the music and gameplay.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02302.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02305.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02306.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02304.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02303.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02307.jpg"
-      ],
-      "category": "Games",
-      "version": "13.121.007",
-      "versionDate": "2026-12-14T08:49:49.542+00:00",
-      "versionDescription": "Version 13.121.007 includes unlimited coins and lives, ad removal, and all songs unlocked via the built-in mod menu.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05690.ipa",
-      "size": 259194616,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "13.121.007",
-          "date": "2026-12-14T08:49:49.542+00:00",
-          "localizedDescription": "Version 13.121.007 includes unlimited coins and lives, ad removal, and all songs unlocked via the built-in mod menu.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05690.ipa",
-          "size": 259194616,
-          "minOSVersion": "15.6"
         }
       ]
     }
