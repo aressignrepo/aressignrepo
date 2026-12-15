@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Fitia: Calorie Counter & Diet",
+      "bundleIdentifier": "com.ulisesolave.Fitia",
+      "developerName": "Nutrition Technologies",
+      "subtitle": "Unlocked premium calorie counter, meal plans & AI coach",
+      "localizedDescription": "Fitia is a trusted calorie counter and nutrition tracker that helps you lose weight, build muscle, and eat healthier. This enhanced build unlocks premium features so you can access personalized meal plans, the AI coach, advanced tracking, and all paid tools without restrictions.\n\nWith the premium features unlocked, you can track calories by photo, voice, or text, get adaptive meal plans tailored to your goals, and use the AI coach that adjusts to your progress. You also get full access to grocery lists, recipes, smart food logging, weight and body fat tracking, intermittent fasting tools, and Apple Health sync.\n\nEverything is included in this version, giving you the complete Fitia experience for calorie counting, nutrition tracking, and reaching your fitness goals.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02047.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02042.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02044.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02046.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02043.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02045.jpg"
+      ],
+      "category": "Utilities",
+      "version": "25.4.5",
+      "versionDate": "2026-12-15T02:18:48.054+00:00",
+      "versionDescription": "Premium features activated in version 25.4.5. Wait a minute after opening, then tap Restore Purchases to unlock.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09301.ipa",
+      "size": 116887385,
+      "minOSVersion": "16",
+      "versions": [
+        {
+          "version": "25.4.5",
+          "date": "2026-12-15T02:18:48.054+00:00",
+          "localizedDescription": "Premium features activated in version 25.4.5. Wait a minute after opening, then tap Restore Purchases to unlock.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09301.ipa",
+          "size": 116887385,
+          "minOSVersion": "16"
+        }
+      ]
+    },
+    {
       "name": "Notability: AI Notes & Study",
       "bundleIdentifier": "com.gingerlabs.Notability",
       "developerName": "Ginger Labs",
@@ -30902,38 +30934,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03035.ipa",
           "size": 12609703,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Kaave: Tarot, Angel, Horoscope",
-      "bundleIdentifier": "com.kaavefali",
-      "developerName": "Didilabs BV",
-      "subtitle": "Unlocked premium features with unlimited coins",
-      "localizedDescription": "Kaave brings real fortune tellers and advanced AI intuition to your fingertips, offering tarot readings, coffee cup interpretations, angel cards, and astrology guidance. This enhanced build unlocks all premium features so you can explore every mystical service without restrictions.\n\nEnjoy unlimited coins to access readings and insights freely. If coins do not appear immediately, simply close and reopen the app to refresh your balance. Dive into the wisdom of Gloria and her friends with no paywalls holding you back.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02785.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02787.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02789.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02786.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02788.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02790.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "3.8.47",
-      "versionDate": "2026-12-14T08:00:38.516+00:00",
-      "versionDescription": "Unlocked all premium features and added unlimited coins. Restart the app if coins do not activate immediately.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02797.ipa",
-      "size": 291826543,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.8.47",
-          "date": "2026-12-14T08:00:38.516+00:00",
-          "localizedDescription": "Unlocked all premium features and added unlimited coins. Restart the app if coins do not activate immediately.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02797.ipa",
-          "size": 291826543,
-          "minOSVersion": "15.0"
         }
       ]
     }
