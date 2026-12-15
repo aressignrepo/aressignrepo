@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "LUT Studio: Color Grading App",
+      "bundleIdentifier": "com.solveit.lut-studio",
+      "developerName": "Phoneframes AG",
+      "subtitle": "Cinematic color grading with all premium features unlocked",
+      "localizedDescription": "LUT Studio is a professional color grading app for iPhone and iPad that brings cinematic film looks to your videos and photos. This enhanced build unlocks all premium features, giving you full access to the complete LUT library, advanced color adjustments, and professional-grade tools without any restrictions.\n\nWith all features unlocked, you can explore the entire collection of film-inspired LUTs, preview grades in real time, and fine-tune exposure, contrast, temperature, and tint. Use the 8-band HSL controls to adjust individual colors, save custom presets for consistent looks across clips and photos, and take advantage of Log profile support for professional footage. Whether you're editing a travel vlog, short film, or a series of photos, LUT Studio delivers a complete color grading workflow with every premium option available.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11733.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11736.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11735.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11737.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11734.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.1.6",
+      "versionDate": "2026-12-15T05:25:58.806+00:00",
+      "versionDescription": "This version includes all premium features unlocked, providing full access to the complete LUT library and advanced color grading tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11738.ipa",
+      "size": 184582044,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "4.1.6",
+          "date": "2026-12-15T05:25:58.806+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, providing full access to the complete LUT library and advanced color grading tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11738.ipa",
+          "size": 184582044,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Forza Football - Live Scores",
       "bundleIdentifier": "com.footballaddicts.livescoreaddicts",
       "developerName": "Forza Football AB",
@@ -30776,38 +30807,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05663.ipa",
           "size": 36973938,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Pixel Flow!",
-      "bundleIdentifier": "com.loomgames.pixelflow",
-      "developerName": "Loom Games",
-      "subtitle": "Unlimited boosters and lives in this enhanced build",
-      "localizedDescription": "Pixel Flow! is a fast-paced puzzle game where you tap to send pigs onto a conveyor, matching colors to blast pixel cubes. This enhanced build gives you unlimited boosters and unlimited lives, so you can keep the flow going without interruptions.\n\nThe modded version includes unlimited boosters and unlimited lives that increase instead of decrease, letting you play longer and progress faster. Enjoy the core one-tap gameplay with no resource limits.\n\nPerfect for quick sessions, Pixel Flow! challenges you to manage the conveyor and clear the board piece by piece. With unlimited resources, you can experiment freely and master every level.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05629.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05632.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05631.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05630.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05633.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05634.jpg"
-      ],
-      "category": "Games",
-      "version": "0.40.3",
-      "versionDate": "2026-12-14T08:48:00.55+00:00",
-      "versionDescription": "Enhanced with unlimited boosters and lives that increase instead of decrease. Enjoy uninterrupted gameplay in version 0.40.3.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05635.ipa",
-      "size": 263102292,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.40.3",
-          "date": "2026-12-14T08:48:00.55+00:00",
-          "localizedDescription": "Enhanced with unlimited boosters and lives that increase instead of decrease. Enjoy uninterrupted gameplay in version 0.40.3.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05635.ipa",
-          "size": 263102292,
-          "minOSVersion": "15.0"
         }
       ]
     }
