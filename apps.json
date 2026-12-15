@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Facetune: Photo & Video Editor",
+      "bundleIdentifier": "com.lightricks.Facetune2",
+      "developerName": "Lightricks Ltd.",
+      "subtitle": "All premium features unlocked for photo and video editing",
+      "localizedDescription": "Facetune is the ultimate photo and video editing app that helps you retouch, refine, and transform your images with professional-grade tools. This enhanced build unlocks all premium features, giving you full access to every editing capability without restrictions.\n\nWith all features unlocked, you can smooth skin, reshape facial features, whiten teeth, and apply virtual makeup. Experiment with 20+ hairstyles, beard and hair options, and festive presets. The app also includes advanced video editing tools, allowing you to apply the same high-quality retouching to your videos. Whether you're perfecting a selfie or creating stunning content for social media, Facetune provides the tools to make every shot unforgettable.\n\nThis version includes the complete suite of premium tools, from natural-looking enhancements to creative transformations, all available without any in-app purchases or subscriptions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14003.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14004.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14007.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14008.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14005.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14006.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "26.14.1",
+      "versionDate": "2026-12-15T15:37:33.899+00:00",
+      "versionDescription": "All premium features are unlocked in this version, including the full suite of retouching, styling, and video editing tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14009.ipa",
+      "size": 429176784,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "26.14.1",
+          "date": "2026-12-15T15:37:33.899+00:00",
+          "localizedDescription": "All premium features are unlocked in this version, including the full suite of retouching, styling, and video editing tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14009.ipa",
+          "size": 429176784,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Wallpaper Maker - Notched",
       "bundleIdentifier": "com.davidcaddy.xWallpaper",
       "developerName": "Armchair Engineering",
@@ -30396,38 +30428,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08303.ipa",
           "size": 112566115,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "OneFootball Live Soccer Scores",
-      "bundleIdentifier": "de.motain.iliga",
-      "developerName": "Onefootball GmbH",
-      "subtitle": "Ad-free soccer scores, news & highlights with Premium unlocked",
-      "localizedDescription": "OneFootball Live Soccer Scores brings you live match results, breaking news, transfer updates, and video highlights from the world's biggest leagues, including the Premier League, LaLiga, UEFA Champions League, MLS, and Liga MX. This enhanced build unlocks Premium features and removes advertising so you can follow every matchday without interruptions.\n\nEnjoy an ad-free experience across scores, news feeds, and highlight videos, with Premium features activated for full access to in-depth stats, player profiles, and exclusive content. The tweaked build also includes built-in ad-blocking components that keep the interface clean and responsive while you track live scores, fixtures, and match events.\n\nStay on top of every goal, lineup, and headline with a streamlined soccer companion that puts live results and premium coverage first.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08294.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08290.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08291.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08293.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08292.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08295.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "16.214",
-      "versionDate": "2026-12-14T17:16:47.266+00:00",
-      "versionDescription": "Version 16.214 includes Premium features activated and ad-blocking enhancements for an uninterrupted soccer scores and news experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08296.ipa",
-      "size": 118903122,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "16.214",
-          "date": "2026-12-14T17:16:47.266+00:00",
-          "localizedDescription": "Version 16.214 includes Premium features activated and ad-blocking enhancements for an uninterrupted soccer scores and news experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08296.ipa",
-          "size": 118903122,
-          "minOSVersion": "16.0"
         }
       ]
     }
