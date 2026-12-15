@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "World War Heroes: WW2 FPS PVP",
+      "bundleIdentifier": "com.gamedevltd.wwh",
+      "developerName": "Azur Interactive Games Limited",
+      "subtitle": "WW2 FPS with ammo freeze, no recoil, speed hacks & no ads",
+      "localizedDescription": "World War Heroes is a fast-paced WWII first-person shooter where you battle players from around the world in team and deathmatch modes across legendary warzones. This enhanced build adds powerful gameplay tweaks that give you a tactical edge on the battlefield.\n\nWith this version, you get unlimited ammo with freeze ammo, perfect accuracy with no recoil, adjustable jump height and gravity, increased move speed, and a customizable field of view. All ads are removed for uninterrupted combat.\n\nDominate every match with these unlocked advantages while enjoying the full original game experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14553.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14550.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14554.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14551.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14549.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14552.jpg"
+      ],
+      "category": "Games",
+      "version": "1.58.0",
+      "versionDate": "2026-12-15T17:50:40.208+00:00",
+      "versionDescription": "Enhanced build with ammo freeze, no recoil, jump/gravity/speed multipliers, FOV modifier, and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14555.ipa",
+      "size": 1057915233,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.58.0",
+          "date": "2026-12-15T17:50:40.208+00:00",
+          "localizedDescription": "Enhanced build with ammo freeze, no recoil, jump/gravity/speed multipliers, FOV modifier, and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14555.ipa",
+          "size": 1057915233,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Not Alone: Island Story",
       "bundleIdentifier": "com.modlestudio.notalone",
       "developerName": "Modle Studios Inc.",
@@ -30484,38 +30516,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08928.ipa",
           "size": 27640652,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "The Walking Dead: Aftermath",
-      "bundleIdentifier": "com.ares.twd",
-      "developerName": "Ares Interactive, Inc.",
-      "subtitle": "God Mode, damage & defense multipliers, unlimited ammo",
-      "localizedDescription": "The Walking Dead: Aftermath is a roguelite survival action RPG set in the AMC universe, featuring iconic characters like Rick Grimes, Daryl Dixon, Michonne, and Negan. This enhanced build includes powerful gameplay modifications that give you a decisive edge against walker swarms and hostile survivors.\n\nWith the included tweaks, you can activate God Mode to become invulnerable, adjust damage and defense multipliers to fine-tune combat difficulty, and enjoy unlimited ammo so you never run dry in a firefight. These features let you focus on the story, exploration, and character progression without the usual survival pressure.\n\nWhether you are a fan of the series or a roguelite enthusiast, this version lets you experience the post-apocalyptic world on your own terms, with faster progression and less frustration.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08913.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08912.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08916.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08911.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08914.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08915.jpg"
-      ],
-      "category": "Games",
-      "version": "4.0.1",
-      "versionDate": "2026-12-14T21:36:25.18+00:00",
-      "versionDescription": "This build includes the KamoHacks mod menu with God Mode, damage and defense multipliers, and unlimited ammo.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08917.ipa",
-      "size": 912090277,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "4.0.1",
-          "date": "2026-12-14T21:36:25.18+00:00",
-          "localizedDescription": "This build includes the KamoHacks mod menu with God Mode, damage and defense multipliers, and unlimited ammo.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08917.ipa",
-          "size": 912090277,
-          "minOSVersion": "10.0"
         }
       ]
     }
