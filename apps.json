@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Jianying - Video Editor & Beat Sync",
+      "bundleIdentifier": "com.mediaeditor.video",
+      "developerName": "Shanghai Jian Ji Software Technology Co., Ltd",
+      "subtitle": "Pro video editing with unlocked premium features",
+      "localizedDescription": "Jianying is a powerful video editing app that lets you create polished videos with clips, filters, subtitles, collages, dubbing, watermarks, stickers, and mirror effects. This enhanced build unlocks the premium features so you can use the full editing toolkit without restrictions.\n\nAll Pro capabilities are available, including advanced filters, multi-layer subtitles, sticker collages, dubbing tools, and beat-synced video templates. The premium unlock is applied through a purchase-and-cancel method, giving you access to the complete feature set.\n\nWhether you are editing for social media or making a short film, Jianying provides a comprehensive set of creative tools in one app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11809.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11813.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11811.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11814.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11812.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11810.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "5.16.6",
+      "versionDate": "2026-12-15T05:42:23.156+00:00",
+      "versionDescription": "Version 5.16.6 includes unlocked premium features and the full video editing toolkit.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11815.ipa",
+      "size": 132790985,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "5.16.6",
+          "date": "2026-12-15T05:42:23.156+00:00",
+          "localizedDescription": "Version 5.16.6 includes unlocked premium features and the full video editing toolkit.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11815.ipa",
+          "size": 132790985,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Adobe Express: Create Anything",
       "bundleIdentifier": "com.adobe.post",
       "developerName": "Adobe Inc.",
@@ -30775,38 +30807,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05701.ipa",
           "size": 212665051,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Block Blast!",
-      "bundleIdentifier": "com.blockpuzzle.us.ios",
-      "developerName": "Hungry Studio",
-      "subtitle": "Colorful block puzzle with no ads for uninterrupted play",
-      "localizedDescription": "Block Blast is a colorful block puzzle game where you place cube blocks on an 8x8 board, complete rows or columns, and watch them burst away. This enhanced build removes all advertisements, so you can enjoy every puzzle session without interruptions.\n\nWith no ads, you can focus entirely on the game. Take on fresh daily puzzles, chase high scores, and master the satisfying block-clearing mechanics. The clean interface and smooth gameplay make it easy to settle in for quick sessions or long strategic runs.\n\nWhether you're a casual player or a puzzle enthusiast, Block Blast offers endless fun with its simple yet rewarding gameplay. Plan your moves, clear lines, and see how far you can go.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05737.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05739.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05741.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05740.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05738.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05742.jpg"
-      ],
-      "category": "Games",
-      "version": "7.7.3",
-      "versionDate": "2026-12-14T08:50:01.661+00:00",
-      "versionDescription": "This version removes all advertisements for an uninterrupted puzzle experience. Enjoy the latest 7.7.3 build with no ads.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05743.ipa",
-      "size": 96865966,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "7.7.3",
-          "date": "2026-12-14T08:50:01.661+00:00",
-          "localizedDescription": "This version removes all advertisements for an uninterrupted puzzle experience. Enjoy the latest 7.7.3 build with no ads.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05743.ipa",
-          "size": 96865966,
-          "minOSVersion": "15.1"
         }
       ]
     }
