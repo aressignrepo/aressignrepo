@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo to Sketch - Drawify",
+      "bundleIdentifier": "pencil.sketch.pencilsketch.pencilsketchphotoeditor.sketchpic",
+      "developerName": "YAWAI LLC",
+      "subtitle": "Unlocked premium photo-to-sketch editor with all features free",
+      "localizedDescription": "Drawify is a powerful photo editing app that transforms your pictures into stunning pencil sketches, watercolor art, and oil painting effects. This enhanced build comes with all premium features unlocked from the start, so you can explore every artistic tool without any purchase prompts or restrictions.\n\nWith Drawify, you can convert any photo into a detailed pencil sketch, apply expressive watercolor effects, and experiment with a rich collection of filters and drawing styles. The intuitive stencil maker and drawing editor give you full creative control, while the unlocked premium access means every brush, effect, and export option is available immediately. Whether you want to create a quick sketch or a polished piece of photo art, Drawify delivers professional results right from your iPhone or iPad.\n\nThis version includes all features pre-unlocked, removing the need to tap any buy button. Enjoy unlimited access to the complete suite of photo-to-sketch tools, watercolor effects, oil painting filters, and advanced editing options. Perfect for artists, hobbyists, and anyone who loves turning everyday photos into beautiful drawings.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14978.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14981.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14979.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14977.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14980.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14982.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.2.2",
+      "versionDate": "2026-12-15T18:29:16.68+00:00",
+      "versionDescription": "Version 2.2.2 includes all premium features unlocked by default, along with various bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14983.ipa",
+      "size": 55828775,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-12-15T18:29:16.68+00:00",
+          "localizedDescription": "Version 2.2.2 includes all premium features unlocked by default, along with various bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14983.ipa",
+          "size": 55828775,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Wrapper Create AI Image, Video",
       "bundleIdentifier": "com.mycompany.aihub",
       "developerName": "YMDevs, LLC",
@@ -30651,32 +30683,6 @@
           "localizedDescription": "Version 0.22.5 brings the Nintendo Switch port of Cramped Room of Death to iPhone 16 and newer devices running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09119.ipa",
           "size": 143081812,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Sandream",
-      "bundleIdentifier": "org.nxnative.0100172019e30000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
-      "localizedDescription": "Sandream is a Nintendo Switch game brought to iPhone as a standalone IPA. This build is specifically adapted for iPhone 16 and newer models and requires iOS 26 or later to run.\n\nNo additional tweaks or modifications are injected into this package. It delivers the original game experience directly on supported devices, with the same core gameplay and content as the Switch release.\n\nMake sure your device meets the iPhone 16 or newer hardware requirement and is running iOS 26 or above before installing.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09109.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.178",
-      "versionDate": "2026-12-14T23:43:07.047+00:00",
-      "versionDescription": "Version 1.178 of Sandream for iPhone 16 and newer devices, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09110.ipa",
-      "size": 242250846,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.178",
-          "date": "2026-12-14T23:43:07.047+00:00",
-          "localizedDescription": "Version 1.178 of Sandream for iPhone 16 and newer devices, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09110.ipa",
-          "size": 242250846,
           "minOSVersion": "26.0"
         }
       ]
