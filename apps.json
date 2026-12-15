@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Knightin'+",
+      "bundleIdentifier": "org.nxnative.01005f8010d98000",
+      "developerName": "NxNative",
+      "subtitle": "Nintendo Switch action game ported for iPhone 16 and newer",
+      "localizedDescription": "Knightin'+ is a fast-paced action game originally released for Nintendo Switch, now available as a ported IPA for iPhone. This build brings the full game experience to mobile, with no injected tweaks or modifications — it is a direct port of the original title.\n\nThis version is specifically built for iPhone 16 and newer models and requires iOS 26.0 or later to run. It delivers the same core gameplay, controls, and content as the Switch release, optimized for the latest iPhone hardware. No additional features, unlocks, or changes have been added beyond the base game.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09186.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T00:22:57.843+00:00",
+      "versionDescription": "Initial release of Knightin'+ version 1.0.0 for iPhone 16 and newer, requiring iOS 26.0 or later. This is a direct port of the Nintendo Switch game with no additional modifications.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09187.ipa",
+      "size": 52640702,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T00:22:57.843+00:00",
+          "localizedDescription": "Initial release of Knightin'+ version 1.0.0 for iPhone 16 and newer, requiring iOS 26.0 or later. This is a direct port of the Nintendo Switch game with no additional modifications.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09187.ipa",
+          "size": 52640702,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Ages of Mages: the Last Keeper",
       "bundleIdentifier": "org.nxnative.0100e4700e040000",
       "developerName": "NXNative",
@@ -31162,38 +31188,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02698.ipa",
           "size": 10690439,
           "minOSVersion": "13.4"
-        }
-      ]
-    },
-    {
-      "name": "Noori - Arabic Kids Books & Stories",
-      "bundleIdentifier": "co.noory.books",
-      "developerName": "Noory",
-      "subtitle": "Unlocked premium features in Arabic children's story library",
-      "localizedDescription": "Noori is a digital Arabic library offering a wide range of stories and audiobooks for children, combining fun and learning in a safe, trusted environment. This enhanced build unlocks premium features, giving you full access to the library's content without restrictions.\n\nWith the premium features unlocked, you can enjoy all stories and books without needing a subscription. Simply tap purchase and then cancel to activate the unlocked features. Explore thousands of diverse stories including educational, moral, and bedtime stories, with content available in multiple languages to expand your child's horizons and imagination.\n\nStart now and make learning time a fun experience for your child with Noori's unlocked premium library.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02657.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02658.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02659.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02662.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02661.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02660.jpg"
-      ],
-      "category": "Education",
-      "version": "2026.11.21",
-      "versionDate": "2026-12-14T07:58:03.714+00:00",
-      "versionDescription": "Unlocked premium features for full access to the library. Enjoy all stories and books without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02663.ipa",
-      "size": 26710904,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "2026.11.21",
-          "date": "2026-12-14T07:58:03.714+00:00",
-          "localizedDescription": "Unlocked premium features for full access to the library. Enjoy all stories and books without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02663.ipa",
-          "size": 26710904,
-          "minOSVersion": "15.1"
         }
       ]
     }
