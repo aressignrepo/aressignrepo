@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Crsel: Carousel, Collage Maker",
+      "bundleIdentifier": "com.frameoneapps.Crsel",
+      "developerName": "Crsel Sp. z o.o.",
+      "subtitle": "Unlocked carousel, collage & story maker for Instagram",
+      "localizedDescription": "Crsel is the all-in-one design app for creating aesthetic Instagram carousels, collages, stories, and Reels covers. This enhanced build unlocks all premium features, giving you full access to every template, tool, and export option without restrictions.\n\nDesign seamless multi-slide carousel posts with visual alignment across frames and a live swipe preview. Choose from trendy layered collage templates, add text, and guide your audience through a visual story. Create matching stories and Reels covers that keep your feed cohesive. All Pro features are unlocked, so you can explore every layout, effect, and customization option freely.\n\nThis version also includes easier live text editing directly on your slide, performance improvements, and the viral \"My 2026 in pictures\" trend video generator. Whether you are building a lookbook, tutorial, or storytelling series, Crsel gives you everything you need to make posts that feel intentional and premium.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11825.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11827.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11823.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11824.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11828.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11826.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.7.1",
+      "versionDate": "2026-12-15T05:45:21.23+00:00",
+      "versionDescription": "Unlocked all premium features in version 1.7.1. Includes easier live text editing on slides, bug fixes, performance improvements, and the new \"My 2026 in pictures\" trend video feature.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11829.ipa",
+      "size": 129060340,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.7.1",
+          "date": "2026-12-15T05:45:21.23+00:00",
+          "localizedDescription": "Unlocked all premium features in version 1.7.1. Includes easier live text editing on slides, bug fixes, performance improvements, and the new \"My 2026 in pictures\" trend video feature.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11829.ipa",
+          "size": 129060340,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Audio Editor - Music Mixer",
       "bundleIdentifier": "com.hemin.mp3editor",
       "developerName": "HappyTimes Tech Co., Ltd.",
@@ -30775,38 +30807,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05764.ipa",
           "size": 175390340,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Block Blast!",
-      "bundleIdentifier": "com.blockpuzzle.us.ios",
-      "developerName": "Hungry Studio",
-      "subtitle": "Block puzzle with unlimited revives, score multiplier & auto-win",
-      "localizedDescription": "Block Blast is a colorful block puzzle game where you place cubes on an 8x8 board, complete rows or columns, and clear them for satisfying bursts. This enhanced build adds powerful mods that make every session more rewarding and stress-free.\n\nWith unlimited revives, your attempts never run out, so you can keep playing without interruption. The score multiplier doubles the points you earn, helping you climb the leaderboard faster. Auto-win instantly completes levels, and all premium content is unlocked from the start, giving you full access to everything the game offers.\n\nWhether you are solving daily puzzles or chasing a new high score, these tweaks let you enjoy Block Blast your way with no limits.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05749.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05746.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05744.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05747.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05748.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05745.jpg"
-      ],
-      "category": "Games",
-      "version": "7.7.3",
-      "versionDate": "2026-12-14T08:50:06.276+00:00",
-      "versionDescription": "Enhanced version 7.7.3 includes unlimited revives, score multiplier, auto-win, and all premium content unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05755.ipa",
-      "size": 98698877,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "7.7.3",
-          "date": "2026-12-14T08:50:06.276+00:00",
-          "localizedDescription": "Enhanced version 7.7.3 includes unlimited revives, score multiplier, auto-win, and all premium content unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05755.ipa",
-          "size": 98698877,
-          "minOSVersion": "15.1"
         }
       ]
     }
