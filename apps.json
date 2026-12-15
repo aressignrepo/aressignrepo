@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "OC2 AI",
+      "bundleIdentifier": "com.oc2ai.headshot.ios",
+      "developerName": "OC2 AI",
+      "subtitle": "AI photo generator with all premium features unlocked",
+      "localizedDescription": "OC2 AI is an AI-powered image generation app that creates realistic portraits, headshots, and creative artwork from your photos. This enhanced build unlocks all premium features so you can generate unlimited AI images without restrictions.\n\nAll in-app purchases and subscription perks are unlocked, giving you full access to every AI model, style, and generation tool the app offers. The build also includes stability fixes to ensure smooth performance on your device.\n\nWhether you want professional headshots, stylized portraits, or imaginative AI art, OC2 AI delivers fast, high-quality results with no paywalls or feature limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13810.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.0.6",
+      "versionDate": "2026-12-15T14:32:26.812+00:00",
+      "versionDescription": "Version 1.0.6 includes all premium features unlocked and stability improvements for a smoother AI image generation experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13811.ipa",
+      "size": 44497745,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-15T14:32:26.812+00:00",
+          "localizedDescription": "Version 1.0.6 includes all premium features unlocked and stability improvements for a smoother AI image generation experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13811.ipa",
+          "size": 44497745,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Slideshow Maker & Video Intro",
       "bundleIdentifier": "com.Andor.VideoMaker.ProVideo",
       "developerName": "Andor",
@@ -30493,38 +30519,6 @@
           "localizedDescription": "Version 1.7.2 includes the debug menu for debugging and cheat tools, and removes all advertisements for uninterrupted play.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08021.ipa",
           "size": 173660932,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Sunday City: Life Simulator",
-      "bundleIdentifier": "adventure.party.real.life",
-      "developerName": "Kefir",
-      "subtitle": "Life sim with faster movement speed mod",
-      "localizedDescription": "Sunday City: Life Simulator is an open-world life simulation game where you build a new life in a sunny, neon-lit city. Start as a courier and work your way up to multimillionaire by completing quests, racing sports cars, socializing, and opening businesses. This enhanced build includes a movement speed multiplier tweak that lets you explore the city at a faster pace.\n\nThe mod increases your character's walking and running speed, making it quicker to travel between locations, complete deliveries, and discover everything Sunday City has to offer. Whether you're grinding for cash or just cruising around, the speed boost saves time and keeps the action flowing.\n\nEnjoy the eternal summer vibe with all the original gameplay intact, plus the convenience of faster traversal. Build your empire, customize your lifestyle, and live the dream in Sunday City.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07552.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07550.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07548.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07549.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07553.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07551.jpg"
-      ],
-      "category": "Games",
-      "version": "1.15.1",
-      "versionDate": "2026-12-14T09:33:30.725+00:00",
-      "versionDescription": "Version 1.15.1 includes the movement speed multiplier tweak for faster traversal. Enjoy the enhanced gameplay with all original features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07560.ipa",
-      "size": 1250334050,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.15.1",
-          "date": "2026-12-14T09:33:30.725+00:00",
-          "localizedDescription": "Version 1.15.1 includes the movement speed multiplier tweak for faster traversal. Enjoy the enhanced gameplay with all original features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07560.ipa",
-          "size": 1250334050,
           "minOSVersion": "15.0"
         }
       ]
