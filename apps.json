@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Video Anonymizer Camera",
+      "bundleIdentifier": "com.jarustudios.Anonymizer",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Anonymize videos with face blur, voice distortion & photo edits",
+      "localizedDescription": "Video Anonymizer Camera lets you hide faces and distort voices in videos to keep identities private. Record anonymous videos directly or anonymize existing clips from your camera roll in seconds. This enhanced build unlocks all premium features through a purchase-then-cancel unlock method, and adds photo editing capabilities so you can anonymize still images as well as video.\n\nApply mosaic blur effects to faces or full bodies, and distort voices to low or high pitches for complete anonymity. The simple interface delivers fast results, and the unlocked build removes feature restrictions so you can access every anonymization tool without limits. Photo editing support extends the same privacy protection to your images.\n\nWhether you are recording new content or processing existing media, Video Anonymizer Camera provides a straightforward way to protect subject identities across both video and photos.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13213.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13216.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13214.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13215.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.295",
+      "versionDate": "2026-12-15T11:32:41.582+00:00",
+      "versionDescription": "Version 1.0.295 includes UI improvements, enhanced asset quality, and unlocked premium features with added photo editing support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13217.ipa",
+      "size": 28963245,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.295",
+          "date": "2026-12-15T11:32:41.582+00:00",
+          "localizedDescription": "Version 1.0.295 includes UI improvements, enhanced asset quality, and unlocked premium features with added photo editing support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13217.ipa",
+          "size": 28963245,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Slideshow Maker: Photo Videos",
       "bundleIdentifier": "com.jarustudios.SlideShowMaker",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30720,38 +30750,6 @@
           "localizedDescription": "Initial release of the modded version with Never Die and Damage Max features.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07220.ipa",
           "size": 176175172,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Monkey Evolution: Crowd Runner",
-      "bundleIdentifier": "com.ss.apes.evolve.win",
-      "developerName": "Sidra Sadeed",
-      "subtitle": "Evolved runner with debug menu and +10 cheat",
-      "localizedDescription": "Monkey Evolution: Crowd Runner is a fast-paced evolution runner where you guide an ape through obstacle-filled paths, pass through evolution gates, and transform into powerful new forms. This enhanced build includes a built-in debug menu and a +10 cheat, giving you extra control and a boost as you run, evolve, and dominate the jungle.\n\nUse the debug menu to adjust gameplay and test different strategies, while the +10 cheat helps you progress faster through levels. Collect upgrades, unlock unique looks and abilities, and see how quickly you can evolve your monkey into the ultimate champion. With smooth controls, colorful visuals, and satisfying progression, every run is a new chance to grow stronger.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07210.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07209.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07207.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07212.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07211.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07208.jpg"
-      ],
-      "category": "Games",
-      "version": "0.4.3",
-      "versionDate": "2026-12-14T09:17:02.855+00:00",
-      "versionDescription": "Version 0.4.3 includes a debug menu and a +10 cheat, along with general gameplay improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07213.ipa",
-      "size": 191030013,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.4.3",
-          "date": "2026-12-14T09:17:02.855+00:00",
-          "localizedDescription": "Version 0.4.3 includes a debug menu and a +10 cheat, along with general gameplay improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07213.ipa",
-          "size": 191030013,
           "minOSVersion": "15.0"
         }
       ]
