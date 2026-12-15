@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Oceanhorn",
+      "bundleIdentifier": "org.nxnative.01007d7001d0e000",
+      "developerName": "Cornfox & Bros.",
+      "subtitle": "Nintendo Switch port of the action-adventure RPG",
+      "localizedDescription": "Oceanhorn is an action-adventure RPG where you explore a mysterious island world, solve puzzles, battle monsters, and uncover the secrets of the Oceanhorn. This build is a Nintendo Switch game port packaged as an IPA for iOS.\n\nThis version is designed to run on iPhone 16 and newer devices and requires iOS 26.0 or later. It delivers the full Oceanhorn experience with touch controls, optimized for modern iPhones.\n\nExplore dungeons, upgrade your gear, sail between islands, and enjoy a classic Zelda-inspired adventure on your iPhone.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09160.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-15T00:03:39.993+00:00",
+      "versionDescription": "Initial release of Oceanhorn version 1.0.1 for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09161.ipa",
+      "size": 292246197,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-15T00:03:39.993+00:00",
+          "localizedDescription": "Initial release of Oceanhorn version 1.0.1 for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09161.ipa",
+          "size": 292246197,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "STNDRD Workout & Fitness Plans",
       "bundleIdentifier": "uni.cbum",
       "developerName": "Set The Standard LLC",
@@ -31204,38 +31230,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02634.ipa",
           "size": 25911564,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "SlimPix Photo Video Compressor",
-      "bundleIdentifier": "com.one4studio.slimpix",
-      "developerName": "One4Studio",
-      "subtitle": "Compress photos & videos up to 80% with unlocked features",
-      "localizedDescription": "SlimPix compresses your photos and videos so they take up less space on your device, with most files shrinking by up to 80% without visible quality loss. This enhanced build unlocks all premium features, giving you full access to advanced compression tools, adjustable quality presets, and codec options without restrictions.\n\nSelect photos and videos from your library, tap Optimize, and save. SlimPix preserves your metadata, creation dates, and color profiles automatically. The unlocked version includes adjustable quality sliders with Small, Balanced, and Large presets, plus HEVC and H.264 video codec options for maximum flexibility.\n\nEnjoy a cleaner, faster device with no ads or feature limitations. Perfect for freeing up storage while keeping your memories intact.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02651.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02650.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02652.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02655.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02654.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02653.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.2.0",
-      "versionDate": "2026-12-14T07:57:42.922+00:00",
-      "versionDescription": "Unlocked all premium features for full access to compression tools and settings.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02656.ipa",
-      "size": 15931776,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.2.0",
-          "date": "2026-12-14T07:57:42.922+00:00",
-          "localizedDescription": "Unlocked all premium features for full access to compression tools and settings.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02656.ipa",
-          "size": 15931776,
-          "minOSVersion": "17.0"
         }
       ]
     }
