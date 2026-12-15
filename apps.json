@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "IPTV Player M3U8 Xtream EPG",
+      "bundleIdentifier": "if.player.com",
+      "developerName": "Oleksandr Danchenko",
+      "subtitle": "Premium IPTV player with M3U, Xtream & EPG unlocked",
+      "localizedDescription": "Vixo is a powerful IPTV player for iPhone and iPad that supports M3U, M3U8, and Xtream Codes playlists. This enhanced build activates all premium features, giving you full access to live TV, movies, series, EPG, catch-up archives, subtitles, Chromecast, and AirPlay without any restrictions.\n\nWith premium unlocked, you can add multiple playlists and EPG sources, use parental controls, browse movies and series from Xtream sources, and enjoy archive/catch-up support when provided by your IPTV provider. The player includes subtitle and audio track selection, background playback, viewing history, favorites, search across playlists and channels, landscape mode, one-tap rotation, playback timer, and preview mode while browsing content.\n\nThis version also includes fixes and patches to ensure smooth playback and reliable performance on iOS 15.6 and later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09983.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09988.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09985.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09984.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09987.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09986.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.42.0",
+      "versionDate": "2026-12-15T03:45:46.864+00:00",
+      "versionDescription": "Premium features activated. Includes stability patches and fixes for smooth IPTV playback.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09989.ipa",
+      "size": 61407845,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "2.42.0",
+          "date": "2026-12-15T03:45:46.864+00:00",
+          "localizedDescription": "Premium features activated. Includes stability patches and fixes for smooth IPTV playback.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09989.ipa",
+          "size": 61407845,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "B612 AI Photo & Video Editor",
       "bundleIdentifier": "com.linecorp.b612",
       "developerName": "SNOW Corporation",
@@ -30800,38 +30832,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03676.ipa",
           "size": 202385622,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Taller - Maximize your height",
-      "bundleIdentifier": "com.virtualnetwork.taller",
-      "developerName": "Romandie.com",
-      "subtitle": "Unlock premium height prediction and growth plan features",
-      "localizedDescription": "Taller is the ultimate app to predict and maximize your height potential. This enhanced build unlocks premium features so you can access advanced analysis, personalized growth plans, and dynamic height updates without restrictions.\n\nAnswer lifestyle questions to build your plan, discover your future height, and get a personalized plan to potentially increase your HGH production. With premium features unlocked, you can fully explore all tools and insights designed to help you reach your tallest potential.\n\nPlease note that Taller does not provide medical advice. All suggestions are based on common growth-promoting practices. Consult a professional for personalized advice.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03830.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03835.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03831.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03832.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03834.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03833.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.2.8",
-      "versionDate": "2026-12-14T08:08:30.87+00:00",
-      "versionDescription": "Premium features unlocked in this version. UX/UI improvements included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03837.ipa",
-      "size": 70949752,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "2.2.8",
-          "date": "2026-12-14T08:08:30.87+00:00",
-          "localizedDescription": "Premium features unlocked in this version. UX/UI improvements included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03837.ipa",
-          "size": 70949752,
-          "minOSVersion": "15.1"
         }
       ]
     }
