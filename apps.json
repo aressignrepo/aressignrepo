@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Peek Weather: Rain Alerts",
+      "bundleIdentifier": "com.indiegoodies.Weather2",
+      "developerName": "Khuong Pham",
+      "subtitle": "Premium unlocked weather app with minute-by-minute rain alerts",
+      "localizedDescription": "Peek Weather is a beautiful, fast weather app that shows exactly when rain starts, minute by minute, with live skies that change with the weather and time of day. This enhanced build unlocks all premium features so you can access the full weather experience without restrictions.\n\nEnjoy minute-by-minute rain forecasts for the next hour, rain alerts before it starts where you are, and a rain countdown on the Lock Screen and Dynamic Island. Get hourly and 10-day forecasts with temperature range bars, severe weather alerts with safety tips, and detailed metrics like feels like, UV index, wind, humidity, dew point, pressure, and visibility.\n\nPremium features are fully activated, giving you access to interactive charts for temperature, rain, wind, UV, and humidity, saved cities with swipe navigation, daily morning forecast notifications, and beautiful widgets for your Home Screen.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10391.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10396.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10392.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10394.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10393.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10395.jpg"
+      ],
+      "category": "Utilities",
+      "version": "2.1.0",
+      "versionDate": "2026-12-15T04:06:51.625+00:00",
+      "versionDescription": "Premium features activated. Enjoy full access to all weather tools and alerts.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10397.ipa",
+      "size": 6278062,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-15T04:06:51.625+00:00",
+          "localizedDescription": "Premium features activated. Enjoy full access to all weather tools and alerts.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10397.ipa",
+          "size": 6278062,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Jdwal - Soccer Simply",
       "bundleIdentifier": "com.jdwel.app",
       "developerName": "Mohammed Kishmiri",
@@ -30783,38 +30815,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04176.ipa",
           "size": 24130563,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Thenx: Calisthenics Training",
-      "bundleIdentifier": "com.calisthenics.thenx",
-      "developerName": "Calisthenics Online LLC",
-      "subtitle": "Unlocked premium calisthenics workouts and skills",
-      "localizedDescription": "Thenx is a calisthenics and bodyweight fitness app that helps you build strength, endurance, and mobility with daily personalized workouts, expert-led programs, and advanced skill tutorials for moves like muscle-ups, handstands, and planche. This enhanced build unlocks premium features, giving you full access to all training content without restrictions.\n\nWith premium features unlocked, you can enjoy all daily recommended workouts, advanced skill tutorials, and complete training programs. Train anywhere with no equipment needed, and progress from beginner to elite athlete with full access to the app's entire library of exercises and routines.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04052.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04048.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04049.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04051.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04050.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04053.jpg"
-      ],
-      "category": "Utilities",
-      "version": "6.8.3",
-      "versionDate": "2026-12-14T08:11:46.399+00:00",
-      "versionDescription": "Premium features unlocked for full access to all calisthenics training content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04054.ipa",
-      "size": 145602693,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "6.8.3",
-          "date": "2026-12-14T08:11:46.399+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all calisthenics training content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04054.ipa",
-          "size": 145602693,
-          "minOSVersion": "16.0"
         }
       ]
     }
