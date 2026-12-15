@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Pic Stitch - Screenshot Stitch",
+      "bundleIdentifier": "bhs.photostitchingtool.com",
+      "developerName": "BHS Photo Stitching Tool",
+      "subtitle": "Stitch screenshots into one image with all premium features unlocked",
+      "localizedDescription": "Pic Stitch is a photo utility that combines multiple screenshots and images into a single seamless picture. This enhanced build unlocks all premium features, so you can merge images without restrictions and export clean, unified results.\n\nAll advanced stitching options are available from the start, including flexible layouts, image arrangement, and high-quality output. Stability fixes are also included to keep the app running smoothly on your device.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13819.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.0",
+      "versionDate": "2026-12-15T14:39:57.334+00:00",
+      "versionDescription": "Initial release of the enhanced build with all premium features unlocked and stability fixes applied.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13820.ipa",
+      "size": 9818577,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T14:39:57.334+00:00",
+          "localizedDescription": "Initial release of the enhanced build with all premium features unlocked and stability fixes applied.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13820.ipa",
+          "size": 9818577,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AR Drawing: Sketch & Draw",
       "bundleIdentifier": "bhs.ardrawingtracetosketch.com",
       "developerName": "AR Drawing",
@@ -30463,38 +30489,6 @@
           "localizedDescription": "Version 1.2.5 includes the enhanced mod menu with max attack, unlimited resources, unlimited keys, and all weapons unlocked, along with general stability fixes.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07930.ipa",
           "size": 408133275,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Bug Hunter Momo",
-      "bundleIdentifier": "com.stairs.momo",
-      "developerName": "Yujin Jeong",
-      "subtitle": "Ad-free bug-hunting RPG with damage, defense & EXP multipliers",
-      "localizedDescription": "Bug Hunter Momo is a charming idle RPG where a cat awakens hidden powers and becomes a hunter to sweep away a powerful bug army. This enhanced build includes a full mod menu that lets you customize your power curve and play without interruptions.\n\nUse the damage multiplier to boost your attack strength, the defense multiplier to reduce incoming damage, and the attack speed multiplier to strike faster and more frequently. Activate instant monster clear to defeat every enemy on screen at once, and speed up your progression with EXP and currency multipliers that help Momo level up and earn rewards much faster. Ads are completely removed, so you can focus on the hunt.\n\nThe mod menu is built in and easy to toggle, giving you full control over how you play. Whether you want a relaxed experience or a fast-paced power fantasy, these options let you tailor the game to your style.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07973.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07975.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07974.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07976.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07977.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07978.jpg"
-      ],
-      "category": "Games",
-      "version": "1.10.1",
-      "versionDate": "2026-12-14T09:33:57.223+00:00",
-      "versionDescription": "Version 1.10.1 includes the full mod menu with damage, defense, attack speed, EXP, and currency multipliers, instant monster clear, and ad removal.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08003.ipa",
-      "size": 188661693,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.10.1",
-          "date": "2026-12-14T09:33:57.223+00:00",
-          "localizedDescription": "Version 1.10.1 includes the full mod menu with damage, defense, attack speed, EXP, and currency multipliers, instant monster clear, and ad removal.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08003.ipa",
-          "size": 188661693,
           "minOSVersion": "15.0"
         }
       ]
