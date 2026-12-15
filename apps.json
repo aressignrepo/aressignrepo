@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "CutStory Reels & Story Maker",
+      "bundleIdentifier": "com.highglossy.cutStory",
+      "developerName": "Highglossy FZE",
+      "subtitle": "Premium video editor for Reels, Stories & Shorts",
+      "localizedDescription": "CutStory is a powerful video editor, splitter and automatic subtitle maker designed for vertical video. Record directly in the app or import your own clips, then edit on a multitrack timeline, generate captions from speech, and turn one long video into a series of clips ready for Reels, Stories, YouTube Shorts, TikTok, Telegram, WhatsApp, LinkedIn and other social platforms.\n\nThis enhanced build unlocks all premium features, giving you full access to advanced editing tools without restrictions. Enjoy AI-powered caption generation, background removal, commentary recording, and seamless splitting of long videos into perfectly sized segments for any social network.\n\nWith 21 ready presets and Quick Cut integration, you can split videos straight from the Photos app via the Share menu. Create word-by-word or line-by-line captions, edit text and timing, and customize your content with professional-grade tools—all ad-free and fully unlocked.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11338.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11339.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11340.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11341.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11343.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11342.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.6.1",
+      "versionDate": "2026-12-15T04:58:55.31+00:00",
+      "versionDescription": "Premium features unlocked in version 8.6.1. Full access to advanced editing tools, AI captions, background removal, and commentary recording.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11344.ipa",
+      "size": 255733196,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.6.1",
+          "date": "2026-12-15T04:58:55.31+00:00",
+          "localizedDescription": "Premium features unlocked in version 8.6.1. Full access to advanced editing tools, AI captions, background removal, and commentary recording.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11344.ipa",
+          "size": 255733196,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Polish - AI Photo Editor",
       "bundleIdentifier": "com.photoeditor.polish",
       "developerName": "Polish",
@@ -30747,38 +30779,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05109.ipa",
           "size": 173551278,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Messenger Flow",
-      "bundleIdentifier": "com.facebook.Messenger",
-      "developerName": "Meta Platforms, Inc.",
-      "subtitle": "Ad-free Messenger with hidden read receipts, story downloads & more",
-      "localizedDescription": "Messenger Flow is an enhanced build of the Messenger app that adds a wide set of privacy and customization tweaks on top of the standard chat and calling experience. This version removes ads and unwanted interface clutter while giving you control over how you appear to others.\n\nWith Flow, you can read messages without triggering read receipts, view stories anonymously, and replay stories as many times as you like. The tweak also adds a built-in story downloader, removes the Stories banner and the People You May Know section, and lets you hide the Stories and Friends tabs entirely. The AI circle is removed, and a confirmation prompt is shown before any call is placed to prevent accidental dialing. The typing indicator can also be disabled for extra privacy.\n\nAll the core Messenger features remain intact, including chats, calls, high-definition photo sharing, and shared albums, so you can stay connected while enjoying a cleaner, more private experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05159.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05161.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05163.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05160.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05162.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05164.jpg"
-      ],
-      "category": "Social",
-      "version": "566.0.0",
-      "versionDate": "2026-12-14T08:30:53.427+00:00",
-      "versionDescription": "Updated to Messenger version 566.0.0 with the Flow tweak, including ad removal, hidden read receipts, anonymous story viewing, story downloads, and interface cleanup options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05171.ipa",
-      "size": 104663273,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "566.0.0",
-          "date": "2026-12-14T08:30:53.427+00:00",
-          "localizedDescription": "Updated to Messenger version 566.0.0 with the Flow tweak, including ad removal, hidden read receipts, anonymous story viewing, story downloads, and interface cleanup options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05171.ipa",
-          "size": 104663273,
-          "minOSVersion": "15.1"
         }
       ]
     }
