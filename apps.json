@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Slow-Fast Motion Video Editor",
+      "bundleIdentifier": "com.hhp.videoSpeed",
+      "developerName": "Alan Cushway",
+      "subtitle": "Speed up or slow down videos with all premium features unlocked",
+      "localizedDescription": "Slow-Fast Motion Video Editor lets you speed up or slow down any section of your videos with ease. This enhanced build comes with all premium features unlocked, giving you full access to advanced editing tools without any in-app purchases.\n\nWith the premium features unlocked, you can enjoy unrestricted video length, corrected audio pitch, and smooth slow motion that creates in-between frames for stutter-free playback. Save your edited videos without watermarks and export in high quality. The app supports both portrait and landscape orientations on iPad, making it a versatile tool for creators.\n\nWhether you want to create dramatic slow-motion clips or fast-forward through long footage, this app provides a simple and intuitive interface. All premium features are available immediately, so you can start editing right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13348.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13349.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13352.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13350.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13351.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.17.0",
+      "versionDate": "2026-12-15T12:09:29.029+00:00",
+      "versionDescription": "This version includes all premium features unlocked, allowing you to use the full capabilities of the app without any additional purchases. Enjoy smooth slow motion, watermark-free exports, and unrestricted editing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13353.ipa",
+      "size": 16926982,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.17.0",
+          "date": "2026-12-15T12:09:29.029+00:00",
+          "localizedDescription": "This version includes all premium features unlocked, allowing you to use the full capabilities of the app without any additional purchases. Enjoy smooth slow motion, watermark-free exports, and unrestricted editing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13353.ipa",
+          "size": 16926982,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Halide Mark III - Pro Camera",
       "bundleIdentifier": "com.chromanoir.Zeit",
       "developerName": "Lux Optics Incorporated",
@@ -30696,38 +30727,6 @@
           "localizedDescription": "Updated to version 7.22 with the no-stress and no-fatigue gameplay tweaks included.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06717.ipa",
           "size": 1881838403,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "The Chase - World Tour",
-      "bundleIdentifier": "com.barnstormgames.chasewtus",
-      "developerName": "Barnstorm Games",
-      "subtitle": "Trivia quiz game with frozen timers and unlimited cash",
-      "localizedDescription": "The Chase - World Tour is the official trivia game based on the hit TV show, where you face famous Chasers from around the world to prove your quiz knowledge and win big. This enhanced build includes a built-in mod that freezes the cash accumulation timer and the final chase timer, giving you unlimited time to think and maximize your winnings.\n\nWith the frozen cash timer, your prize money keeps growing without the pressure of a countdown, allowing you to build larger offers before facing the Chaser. The final chase timer freeze ensures you can take as long as you need to answer questions and secure your victory. All original game features are intact, including all rounds from the show, a roster of international Chasers like The Beast, The Queen, and The Supernerd, power-ups, authentic graphics, and immersive sound.\n\nWhether you're a trivia enthusiast or a fan of the show, this modded version lets you enjoy the thrill of the chase without the stress of time limits.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07317.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07316.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07312.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07314.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07315.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07313.jpg"
-      ],
-      "category": "Games",
-      "version": "1.15.2",
-      "versionDate": "2026-12-14T09:20:49.665+00:00",
-      "versionDescription": "Version 1.15.2 includes the Croatian Case with new Chasers, updated shop and cases, and the ability to view Club Clash results. This build also features frozen cash and final chase timers for enhanced gameplay.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07318.ipa",
-      "size": 383248571,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.15.2",
-          "date": "2026-12-14T09:20:49.665+00:00",
-          "localizedDescription": "Version 1.15.2 includes the Croatian Case with new Chasers, updated shop and cases, and the ability to view Club Clash results. This build also features frozen cash and final chase timers for enhanced gameplay.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07318.ipa",
-          "size": 383248571,
           "minOSVersion": "15.0"
         }
       ]
