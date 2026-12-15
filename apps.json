@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Compress Photos Size Image",
+      "bundleIdentifier": "dzm.imageResizer.ios",
+      "developerName": "Dzine Media",
+      "subtitle": "Resize, optimize, and edit photos with premium features unlocked",
+      "localizedDescription": "Compress Photos Size Image is a powerful photo resizing and optimization tool that lets you quickly adjust image dimensions, reduce file sizes, and edit photos with ease. This enhanced build unlocks all premium features, giving you full access to advanced resizing options, quality adjustments, and batch processing without any restrictions.\n\nWith the premium features unlocked, you can resize single images or entire batches at once, choose from predefined size presets or set custom dimensions, and fine-tune compression quality to balance file size and visual clarity. The app also includes efficient editing tools to enhance and optimize your photos for sharing, storage, or professional use. If premium features do not appear immediately after launch, simply close the app from the background and reopen it to activate them.\n\nWhether you are a casual user looking to shrink photos for messaging or a professional needing precise control over image dimensions, this app provides a fast, reliable, and fully unlocked solution for all your image resizing and compression needs.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14790.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14791.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14788.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14787.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14786.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14789.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.5",
+      "versionDate": "2026-12-15T18:05:06.671+00:00",
+      "versionDescription": "Version 1.0.5 includes a complete redesign for a cleaner and faster experience, improved compression quality with more accurate resizing, and enhanced stability and usability throughout the app. Premium features are unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14792.ipa",
+      "size": 29735532,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-15T18:05:06.671+00:00",
+          "localizedDescription": "Version 1.0.5 includes a complete redesign for a cleaner and faster experience, improved compression quality with more accurate resizing, and enhanced stability and usability throughout the app. Premium features are unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14792.ipa",
+          "size": 29735532,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "OverPeak",
       "bundleIdentifier": "com.rusergames.overpeak",
       "developerName": "R Rahul",
@@ -30523,32 +30555,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08997.ipa",
           "size": 22149788,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Kora Live",
-      "bundleIdentifier": "com.corner.ap",
-      "developerName": "Kora Live",
-      "subtitle": "Live sports, 24/7 channels, news, and video highlights",
-      "localizedDescription": "Kora Live is a sports and entertainment streaming app that brings live match schedules, 24-hour sports channels, general entertainment channels, news, and video analysis and highlights together in one place. This build also unlocks access to Arabic and foreign movies and series through the built-in video player.\n\nTo open the movies and series section, launch the app, go to the video player section, enter the code 77999, and press Play. The app includes a match schedule, round-the-clock sports channels, a variety of general channels, news updates, and video analysis and summaries, all organized for quick browsing on iPhone and iPad.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08994.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.23",
-      "versionDate": "2026-12-14T21:54:29.677+00:00",
-      "versionDescription": "Version 1.23 includes the match schedule, 24-hour sports and general channels, news, video analysis and highlights, plus unlocked access to Arabic and foreign movies and series via the video player code 77999.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08995.ipa",
-      "size": 10034455,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "1.23",
-          "date": "2026-12-14T21:54:29.677+00:00",
-          "localizedDescription": "Version 1.23 includes the match schedule, 24-hour sports and general channels, news, video analysis and highlights, plus unlocked access to Arabic and foreign movies and series via the video player code 77999.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08995.ipa",
-          "size": 10034455,
-          "minOSVersion": "15.6"
         }
       ]
     }
