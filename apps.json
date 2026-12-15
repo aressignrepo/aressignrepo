@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "ID Photo - Passport Photo App",
+      "bundleIdentifier": "com.maximaapps.passportphoto",
+      "developerName": "Maxima Apps",
+      "subtitle": "Passport photo maker with background removal and unlocked features",
+      "localizedDescription": "ID Photo is a passport and ID photo creator that helps you capture, format, and edit professional photos for official documents. This enhanced build includes all premium features unlocked, giving you full access to background removal, smart image enhancement, and professional clothing options without restrictions.\n\nWith this version, you can arrange your portrait and remove the background automatically, then customize saturation, contrast, vibrancy, and brightness to meet document requirements. Choose from over 100 document types across 8 countries, follow on-screen guidelines for a perfect shot, and add professional attire for men, women, and children. Save or share your finished photo in JPEG format, or print multiple copies directly from the app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13954.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13958.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13956.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13955.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13959.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13957.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.2.1",
+      "versionDate": "2026-12-15T15:25:48.67+00:00",
+      "versionDescription": "Version 4.2.1 includes all premium features unlocked, with background removal and portrait arrangement tools available.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13960.ipa",
+      "size": 71224979,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "4.2.1",
+          "date": "2026-12-15T15:25:48.67+00:00",
+          "localizedDescription": "Version 4.2.1 includes all premium features unlocked, with background removal and portrait arrangement tools available.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13960.ipa",
+          "size": 71224979,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Tahani Greeting Cards & Photo Editor",
       "bundleIdentifier": "com.rommanapps.panorama.eid",
       "developerName": "Romman Smart Applications LLC",
@@ -30396,38 +30428,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08247.ipa",
           "size": 36365710,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "MySwimPro: #1 Swim Workout App",
-      "bundleIdentifier": "com.myswimpro.apps.MySwimPro",
-      "developerName": "MySwimPro, Inc.",
-      "subtitle": "Premium swim training unlocked with personalized workouts",
-      "localizedDescription": "MySwimPro is a personalized swim training app that helps you swim faster with custom workouts, training plans, and detailed tracking. This enhanced build unlocks all premium features, giving you full access to every plan, workout, and coaching tool without a subscription.\n\nWith premium activated, you can enjoy unlimited training plans for speed, endurance, weight loss, triathlon, and open water. Get a fresh Workout of the Day every day, smart intervals that adapt as you improve, and coach chat for personalized advice. Track your pool and open water swims with Apple Watch, monitor distance, pace, strokes, splits, SWOLF, and heart rate, and follow technique drills and dryland workouts for strength and mobility.\n\nThis version includes all premium content unlocked, so you can train with every feature available from the start. Simply create a new account to begin your swim training journey.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08234.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08235.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08236.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08239.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08238.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08237.jpg"
-      ],
-      "category": "Utilities",
-      "version": "9.11.2",
-      "versionDate": "2026-12-14T17:09:57.946+00:00",
-      "versionDescription": "Version 9.11.2 includes premium features activated and general performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08240.ipa",
-      "size": 66466087,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "9.11.2",
-          "date": "2026-12-14T17:09:57.946+00:00",
-          "localizedDescription": "Version 9.11.2 includes premium features activated and general performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08240.ipa",
-          "size": 66466087,
-          "minOSVersion": "17.0"
         }
       ]
     }
