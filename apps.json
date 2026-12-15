@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Auto BG Erase: Edit, Remove BG",
+      "bundleIdentifier": "com.quantum4u.bgRemover",
+      "developerName": "Quantum4U",
+      "subtitle": "Remove backgrounds and edit photos with all premium features unlocked",
+      "localizedDescription": "Auto BG Erase is a photo editing app that automatically removes backgrounds from your images and lets you refine them with a full set of editing tools. This enhanced build unlocks all premium features, so you can use every background removal and editing capability without restrictions.\n\nWith the premium features unlocked, you can erase backgrounds automatically, fine-tune cutouts, and edit your photos freely. The app is designed for quick, clean results on iPhone and iPad, making it easy to create transparent cutouts, swap backgrounds, and polish images for sharing or design work.\n\nThis version includes the full unlocked feature set from the original release, with no paywalls blocking the core background removal and editing tools.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14427.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "11",
+      "versionDate": "2026-12-15T17:15:00.287+00:00",
+      "versionDescription": "Version 11 includes the full unlocked premium feature set for background removal and photo editing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14428.ipa",
+      "size": 47666500,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "11",
+          "date": "2026-12-15T17:15:00.287+00:00",
+          "localizedDescription": "Version 11 includes the full unlocked premium feature set for background removal and photo editing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14428.ipa",
+          "size": 47666500,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Collage Maker - Combine Photo",
       "bundleIdentifier": "com.livintis.collagemakerplus",
       "developerName": "Livintis W.L.L.",
@@ -30413,38 +30439,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08751.ipa",
           "size": 40401892,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Guidus One",
-      "bundleIdentifier": "com.izzle.go",
-      "developerName": "izzle Inc.",
-      "subtitle": "Enhanced roguelike RPG with damage, defense, currency boosts & no ads",
-      "localizedDescription": "Guidus One is a real-time, grid-based pixel roguelike action RPG where you explore ever-changing dungeons, master strategic combat, and lead a roster of unique heroes to reclaim the Royal Palace. This enhanced build adds powerful gameplay multipliers and removes ads for a smoother adventure.\n\nWith the included tweaks, you can boost your attack power with a damage multiplier, increase your survivability with a defense multiplier, and earn resources faster with a currency multiplier. All ads are removed, so you can enjoy uninterrupted dungeon crawling.\n\nCombine buffs, level-ups, and classes to create your own build, discover new hero combinations, and take on the challenges of the dungeon with these added advantages.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08741.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08745.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08742.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08746.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08743.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08744.jpg"
-      ],
-      "category": "Games",
-      "version": "1.5.3",
-      "versionDate": "2026-12-14T20:52:47.955+00:00",
-      "versionDescription": "Enhanced build with damage, defense, and currency multipliers, plus ad removal for uninterrupted gameplay.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08747.ipa",
-      "size": 238871168,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.5.3",
-          "date": "2026-12-14T20:52:47.955+00:00",
-          "localizedDescription": "Enhanced build with damage, defense, and currency multipliers, plus ad removal for uninterrupted gameplay.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08747.ipa",
-          "size": 238871168,
-          "minOSVersion": "10.0"
         }
       ]
     }
