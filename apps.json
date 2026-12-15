@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Last Night of Winter",
+      "bundleIdentifier": "org.nxnative.0100d1e019c72000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
+      "localizedDescription": "Last Night of Winter is a dark fantasy action-adventure game originally released for Nintendo Switch, now packaged as an IPA for iPhone. This build brings the full game experience to mobile, with no injected tweaks or modifications.\n\nThis port is designed specifically for iPhone 16 and newer models and requires iOS 26.0 or later to run. It delivers the complete original gameplay, including exploration, combat, and atmospheric world design, without any added mods or unlocked features.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09693.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-15T02:53:23.349+00:00",
+      "versionDescription": "Initial release of Last Night of Winter version 1.0.1 for iPhone 16 and newer, requiring iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09694.ipa",
+      "size": 168941614,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-15T02:53:23.349+00:00",
+          "localizedDescription": "Initial release of Last Night of Winter version 1.0.1 for iPhone 16 and newer, requiring iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09694.ipa",
+          "size": 168941614,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "DRAGON BALL: Sparking! ZERO",
       "bundleIdentifier": "org.nxnative.010035F022078000",
       "developerName": "Bandai Namco Entertainment",
@@ -30876,38 +30902,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03252.ipa",
           "size": 193713749,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Radio FM: Music, News & Sports",
-      "bundleIdentifier": "com.radiofm.radiofm",
-      "developerName": "RadioFM",
-      "subtitle": "Ad-free live radio, music, news, sports & podcasts",
-      "localizedDescription": "Radio FM gives you access to more than 55,000 live radio stations and 4.2 million podcasts from around the world, covering music, news, sports, and talk. This enhanced build removes all advertisements, so you can enjoy uninterrupted listening without interruptions.\n\nWith the ad-free experience, you can browse and play stations instantly, discover new music across every genre, and follow your favorite programs without any commercial breaks. The clean interface makes it easy to find local and international broadcasts, while the removal of ads ensures a smoother and more enjoyable listening session.\n\nWhether you want pop, rock, jazz, classical, hip-hop, or live sports coverage, Radio FM delivers a seamless radio experience. The tweaked version keeps all the core features of the original app while eliminating ad interruptions for a premium feel.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03315.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03311.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03313.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03316.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03312.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03314.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "20.3.8",
-      "versionDate": "2026-12-14T08:04:10.585+00:00",
-      "versionDescription": "This version removes all advertisements for an uninterrupted listening experience. Enjoy live radio, music, news, sports, and podcasts without any ad interruptions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03317.ipa",
-      "size": 254210993,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "20.3.8",
-          "date": "2026-12-14T08:04:10.585+00:00",
-          "localizedDescription": "This version removes all advertisements for an uninterrupted listening experience. Enjoy live radio, music, news, sports, and podcasts without any ad interruptions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03317.ipa",
-          "size": 254210993,
-          "minOSVersion": "13.0"
         }
       ]
     }
