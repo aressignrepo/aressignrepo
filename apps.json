@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Design & Fonts for Cut Machine",
+      "bundleIdentifier": "com.Technoventive.cricut",
+      "developerName": "Technoventive",
+      "subtitle": "Full design studio with premium features unlocked",
+      "localizedDescription": "Design & Fonts for Cut Machine is a complete design studio for creating and preparing projects for cutting machines. This enhanced build unlocks the premium feature set, giving you full access to the app's design tools without restrictions.\n\nUse the studio to craft layouts, work with fonts and graphics, and prepare designs for your cutting workflow. All premium capabilities are enabled in this version, so you can explore the full design experience right away.\n\nThis release is based on version 7.0 and includes the unlocked feature set.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15083.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "7.0",
+      "versionDate": "2026-12-15T18:57:45.176+00:00",
+      "versionDescription": "Version 7.0 with all premium features unlocked for unrestricted access to the design studio.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15084.ipa",
+      "size": 210082881,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "7.0",
+          "date": "2026-12-15T18:57:45.176+00:00",
+          "localizedDescription": "Version 7.0 with all premium features unlocked for unrestricted access to the design studio.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15084.ipa",
+          "size": 210082881,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "KoTranslate: Korean Translator",
       "bundleIdentifier": "com.translate.korean",
       "developerName": "Xingyan Cao",
@@ -30687,32 +30713,6 @@
           "localizedDescription": "Version 1.9.0 of Sonic 1 SMS Remake, packaged for iPhone 16 and newer devices running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09192.ipa",
           "size": 52472079,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "ReTurn - Runaway",
-      "bundleIdentifier": "org.nxnative.01006ed015bd4000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game ported to iPhone 16 and newer",
-      "localizedDescription": "ReTurn - Runaway is a Nintendo Switch game brought to iPhone, offering the full experience on mobile. This build is specifically ported for iPhone 16 and newer models, requiring iOS 26 or later to run.\n\nEnjoy the complete game on your iPhone with no additional tweaks or modifications. The port focuses on delivering the original gameplay and content, optimized for the latest iPhone hardware and iOS version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09188.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "0.3.8",
-      "versionDate": "2026-12-15T00:25:12.931+00:00",
-      "versionDescription": "Initial release of ReTurn - Runaway for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09189.ipa",
-      "size": 322366280,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "0.3.8",
-          "date": "2026-12-15T00:25:12.931+00:00",
-          "localizedDescription": "Initial release of ReTurn - Runaway for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09189.ipa",
-          "size": 322366280,
           "minOSVersion": "26.0"
         }
       ]
