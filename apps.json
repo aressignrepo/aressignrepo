@@ -12,6 +12,35 @@
   },
   "apps": [
     {
+      "name": "Automatic Screenshot Stitcher",
+      "bundleIdentifier": "com.jarustudios.StitchPhotos",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Stitch screenshots into long images with premium unlocked",
+      "localizedDescription": "Automatic Screenshot Stitcher combines multiple sequential screenshots into one seamless long image using advanced computer vision. This enhanced build unlocks all premium features, giving you full access to automatic stitching, high-quality output, and all editing tools without restrictions.\n\nWith the premium features unlocked, you can stitch unlimited screenshots, remove watermarks, and export long images in full resolution. The app works entirely offline, processing images on your device so your data never leaves your phone. Perfect for sharing long chats, articles, or web pages as a single image.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13268.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13269.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13270.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.296",
+      "versionDate": "2026-12-15T11:47:49.952+00:00",
+      "versionDescription": "Version 1.0.296 includes premium feature unlock and general improvements to stitching quality and user interface.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13271.ipa",
+      "size": 13220329,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.296",
+          "date": "2026-12-15T11:47:49.952+00:00",
+          "localizedDescription": "Version 1.0.296 includes premium feature unlock and general improvements to stitching quality and user interface.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13271.ipa",
+          "size": 13220329,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Mute Video - Edit Clip Sound",
       "bundleIdentifier": "com.jarustudios.MuteVideo",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30708,38 +30737,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07254.ipa",
           "size": 376683384,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Horrorfield Multiplayer Horror",
-      "bundleIdentifier": "ru.malyshkin.survival",
-      "developerName": "CHEELY APPS (CHILI APPS), TOO",
-      "subtitle": "Unlimited frozen items and no cooldown in this horror mod",
-      "localizedDescription": "Horrorfield Multiplayer Horror is an online team-based action horror game where you and other players must survive against a terrifying butcher. Choose from seven unique survivor roles, each with special abilities, or play as one of four psychos. This enhanced build includes a mod that gives you unlimited frozen items and removes item cooldown, making survival easier.\n\nThe mod freezes your item counts so they never decrease during a match, and eliminates waiting time between uses. Note that items reset after each match, so make sure you have at least one of each type before starting. Enjoy the game with these tweaks for a less frustrating experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07263.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07262.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07266.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07265.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07267.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07264.jpg"
-      ],
-      "category": "Games",
-      "version": "1.9.9",
-      "versionDate": "2026-12-14T09:18:50.705+00:00",
-      "versionDescription": "Version 1.9.9 includes the unlimited items and no cooldown mod. Items will reset after each match, so stock up before playing.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07275.ipa",
-      "size": 187768947,
-      "minOSVersion": "15.2",
-      "versions": [
-        {
-          "version": "1.9.9",
-          "date": "2026-12-14T09:18:50.705+00:00",
-          "localizedDescription": "Version 1.9.9 includes the unlimited items and no cooldown mod. Items will reset after each match, so stock up before playing.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07275.ipa",
-          "size": 187768947,
-          "minOSVersion": "15.2"
         }
       ]
     }
