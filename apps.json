@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Tools for Procreate",
+      "bundleIdentifier": "helperproducts.Procreate-Brushes",
+      "developerName": "Tools Products FZ-LLC",
+      "subtitle": "Procreate brushes, fonts & assets with all features unlocked",
+      "localizedDescription": "Tools for Procreate is the ultimate companion app for Procreate users, offering a massive collection of handmade brushes, fonts, textures, stickers, 3D models, color palettes, and more. This enhanced build unlocks all premium features, giving you full access to every asset and tool without any restrictions.\n\nWith all features unlocked, you can install brushes, fonts, and other creative resources with a single tap directly into Procreate for iPad and Procreate Pocket. Enjoy unlimited downloads from the entire library, including exclusive brush sets, digital fashion elements, AI references, and Academy tutorials. The app also includes a powerful photo editing toolkit, allowing you to modify images with professional-grade adjustments and effects.\n\nWhether you're a professional illustrator or a hobbyist, Tools for Procreate provides everything you need to elevate your artwork. The unlocked version removes all paywalls, so you can explore every brush, font, texture, and tool without limits. Regular updates ensure you always have the latest assets and improvements.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13701.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13703.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13704.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13702.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13705.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.32",
+      "versionDate": "2026-12-15T13:41:31.217+00:00",
+      "versionDescription": "Version 2.32 includes all features unlocked, providing full access to the entire asset library and editing tools. Minor bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13706.ipa",
+      "size": 101937286,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.32",
+          "date": "2026-12-15T13:41:31.217+00:00",
+          "localizedDescription": "Version 2.32 includes all features unlocked, providing full access to the entire asset library and editing tools. Minor bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13706.ipa",
+          "size": 101937286,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Grab HD Video Frames - VidGrab",
       "bundleIdentifier": "com.framegrabber.app",
       "developerName": "Jordan Zeleny",
@@ -30639,38 +30670,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07672.ipa",
           "size": 367846602,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Hunter Raid: Idle RPG Games",
-      "bundleIdentifier": "studio.gameberry.idlehunter",
-      "developerName": "Gameberry Studio Inc",
-      "subtitle": "Idle RPG with damage, defense, and unlimited magic mods",
-      "localizedDescription": "Hunter Raid: Idle RPG Games is an immersive idle RPG where you lead hunters through diverse dungeons, engage in fast-paced battles, and progress even while away. This enhanced build includes powerful modifications that elevate your gameplay experience.\n\nWith this tweaked version, you benefit from a damage multiplier and defense multiplier, making your hunters significantly stronger in combat. Additionally, you gain unlimited magic points, frozen currencies, and unlimited coins for both spending and earning, allowing you to upgrade and progress without resource constraints. These mods are designed to provide a more relaxed and enjoyable idle RPG experience.\n\nExplore realms, advance your class, and dominate the battlefield with these enhancements. Whether you're a fan of idle games or action RPGs, this version offers a boosted adventure.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07757.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07756.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07758.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07760.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07759.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07761.jpg"
-      ],
-      "category": "Games",
-      "version": "3.0.0",
-      "versionDate": "2026-12-14T09:28:58.091+00:00",
-      "versionDescription": "Version 3.0.0 includes damage and defense multipliers, unlimited magic points, frozen currencies, and unlimited coins. Enjoy a boosted idle RPG experience with these enhancements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07763.ipa",
-      "size": 213904758,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.0.0",
-          "date": "2026-12-14T09:28:58.091+00:00",
-          "localizedDescription": "Version 3.0.0 includes damage and defense multipliers, unlimited magic points, frozen currencies, and unlimited coins. Enjoy a boosted idle RPG experience with these enhancements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07763.ipa",
-          "size": 213904758,
-          "minOSVersion": "15.0"
         }
       ]
     }
