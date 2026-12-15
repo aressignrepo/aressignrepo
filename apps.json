@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Game Maps IRL: SpawnMap GPS",
+      "bundleIdentifier": "gy.SpawnMap",
+      "developerName": "ASIYE GUNEY",
+      "subtitle": "Premium unlocked game-style GPS navigation with CarPlay",
+      "localizedDescription": "Navigate the real world like you're in a game with SpawnMap. This enhanced build unlocks all premium features, giving you full access to immersive, game-inspired map designs and advanced navigation tools without any restrictions.\n\nEnjoy unique map themes inspired by popular video games, turn-by-turn directions, and full CarPlay support. Save your home location for quick, personalized routes and experience your city in a whole new way with every journey.\n\nThis version includes premium features activated, ensuring a seamless and fun navigation experience with no ads or limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10807.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10808.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10811.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10809.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10810.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.0.96",
+      "versionDate": "2026-12-15T04:30:57.53+00:00",
+      "versionDescription": "Premium features activated. Includes minor improvements and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10812.ipa",
+      "size": 77674686,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.0.96",
+          "date": "2026-12-15T04:30:57.53+00:00",
+          "localizedDescription": "Premium features activated. Includes minor improvements and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10812.ipa",
+          "size": 77674686,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "iMotion",
       "bundleIdentifier": "net.fingerlab.imotionhd",
       "developerName": "SKETCHES SRL",
@@ -30786,38 +30817,6 @@
           "localizedDescription": "Enhanced version 1.4.5 with all premium features unlocked. Includes stability improvements and bug fixes for a smoother workout experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04587.ipa",
           "size": 50314900,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "21K Half Marathon Run Coach",
-      "bundleIdentifier": "com.MapMyRun.21KHalfMarathonTrainingFree",
-      "developerName": "Loyal Health & Fitness, Inc.",
-      "subtitle": "Half marathon trainer with all premium features unlocked",
-      "localizedDescription": "21K Half Marathon Run Coach is a complete training companion for anyone preparing for a half marathon. It builds a personalized running plan based on your fitness level, tracks your distance, pace, duration, calories burned, and real-time GPS routes, and helps you stay motivated from your first run to race day.\n\nThis enhanced build comes with all premium features unlocked, so you can access the full training experience without any in-app purchases. The modifications remove purchase restrictions and include stability fixes to keep the app running smoothly during your workouts. Whether you are a beginner or an experienced runner, you get the complete coaching toolkit right away.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04554.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04545.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04549.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04555.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04558.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04541.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.4.4",
-      "versionDate": "2026-12-14T08:15:05.792+00:00",
-      "versionDescription": "Version 1.4.4 includes all premium features unlocked and stability improvements for a smoother running experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04582.ipa",
-      "size": 23120997,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.4.4",
-          "date": "2026-12-14T08:15:05.792+00:00",
-          "localizedDescription": "Version 1.4.4 includes all premium features unlocked and stability improvements for a smoother running experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04582.ipa",
-          "size": 23120997,
           "minOSVersion": "10.0"
         }
       ]
