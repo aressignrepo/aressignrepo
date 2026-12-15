@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "iRetouch - Photo Video Eraser",
+      "bundleIdentifier": "com.photoedit.cleanwatermark",
+      "developerName": "Li Ma",
+      "subtitle": "Remove watermarks, objects & people from photos and videos",
+      "localizedDescription": "iRetouch is a powerful photo and video editing app that lets you erase unwanted objects, people, and watermarks with ease. This enhanced build unlocks all premium features, giving you full access to advanced watermark removal and object erasing tools without any restrictions.\n\nWith iRetouch, you can clean up your photos and videos by removing passers-by, debris, and unwanted items. The app also includes a variety of filters, effects like Spotlight, Adjust Hue, Highlight, Gloom, Blur, and Focus, plus text labels, emoticons, and stickers for both photos and videos. Crop, cut, and edit videos directly on your device.\n\nThis version comes with all professional features unlocked, including the ability to remove watermarks from images. Enjoy a seamless editing experience with no in-app purchases required.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13737.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13741.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13740.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13739.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13738.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.16",
+      "versionDate": "2026-12-15T13:51:17.029+00:00",
+      "versionDescription": "Improved photo restoration results and unlocked all premium features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13742.ipa",
+      "size": 242821848,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.16",
+          "date": "2026-12-15T13:51:17.029+00:00",
+          "localizedDescription": "Improved photo restoration results and unlocked all premium features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13742.ipa",
+          "size": 242821848,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Fixel Photo Editor",
       "bundleIdentifier": "com.appjud.fixel",
       "developerName": "AppJud",
@@ -30631,38 +30662,6 @@
           "localizedDescription": "Version 2.1.1 includes the free in-app purchase hack and ad removal. Activate the cheat from the mod menu to enjoy the enhanced experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07603.ipa",
           "size": 681614690,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "XP Hero",
-      "bundleIdentifier": "io.supercent.weaponrpg",
-      "developerName": "Supercent, Inc.",
-      "subtitle": "Modded RPG with unlimited coins, XP, and invincible hero",
-      "localizedDescription": "XP Hero is an action-packed survival RPG where you battle monsters, unlock powerful weapons, and grow stronger through every challenge. This enhanced build includes a mod menu that gives you a massive advantage: activate the coin feature to instantly receive all currencies, boost your experience points, and make your hero invincible so enemies can never attack.\n\nWith these tweaks, you can progress faster, unlock gear effortlessly, and survive even the toughest waves. The mod menu lets you toggle each cheat on demand, giving you full control over your gameplay. Whether you want to test new strategies or simply enjoy the story without grinding, this version delivers a smoother, more powerful experience.\n\nExplore dark realms, defeat epic bosses, and become the ultimate hero with these exclusive enhancements.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07795.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07796.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07792.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07793.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07797.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07794.jpg"
-      ],
-      "category": "Games",
-      "version": "29.0.0",
-      "versionDate": "2026-12-14T09:29:16.511+00:00",
-      "versionDescription": "Version 29.0.0 includes the XPHero mod menu with coin, XP, and invincibility cheats. Enjoy unlimited resources and a damage-free hero.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07798.ipa",
-      "size": 211117741,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "29.0.0",
-          "date": "2026-12-14T09:29:16.511+00:00",
-          "localizedDescription": "Version 29.0.0 includes the XPHero mod menu with coin, XP, and invincibility cheats. Enjoy unlimited resources and a damage-free hero.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07798.ipa",
-          "size": 211117741,
           "minOSVersion": "15.0"
         }
       ]
