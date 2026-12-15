@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "X Art: AI Photo Generator",
+      "bundleIdentifier": "ai.boby.backgroundai",
+      "developerName": "Boby AI",
+      "subtitle": "AI photo generator with all premium features unlocked",
+      "localizedDescription": "X Art is an AI-powered photo generator and editor that lets you create and transform images with artificial intelligence. This enhanced build unlocks all premium features, giving you full access to every AI tool and effect without restrictions.\n\nAll paid features are unlocked in this version. Simply tap Restore Purchases to activate the full feature set. Generate AI images, edit photos with smart AI tools, and explore the complete creative suite with no paywalls or limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14947.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "3.3.0",
+      "versionDate": "2026-12-15T18:22:20.384+00:00",
+      "versionDescription": "Version 3.3.0 includes all premium features unlocked. Tap Restore Purchases to activate full access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14948.ipa",
+      "size": 144025997,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-15T18:22:20.384+00:00",
+          "localizedDescription": "Version 3.3.0 includes all premium features unlocked. Tap Restore Purchases to activate full access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14948.ipa",
+          "size": 144025997,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Presets - Photo Editor Filters",
       "bundleIdentifier": "com.sontsao.lrfilters",
       "developerName": "Cogvance Inc",
@@ -30637,32 +30663,6 @@
           "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09093.ipa",
           "size": 875049056,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Bat Boy",
-      "bundleIdentifier": "org.nxnative.01008a7018472000",
-      "developerName": "Nintendo Switch Port",
-      "subtitle": "Retro action-platformer ported from Nintendo Switch",
-      "localizedDescription": "Bat Boy is a retro-inspired action-platformer where you play as a baseball-wielding hero on a quest to save his teammates from a mysterious invasion. This build is a Nintendo Switch game port for iPhone, requiring iOS 26 or later and running on iPhone 16 and newer models.\n\nEnjoy classic 8-bit style platforming with tight controls, challenging enemies, and a nostalgic adventure. The game features multiple stages, boss battles, and a charming pixel-art world. This version is optimized for modern iPhones and delivers the full console experience on mobile.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09090.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T23:27:30.214+00:00",
-      "versionDescription": "Initial release of Bat Boy for iPhone, ported from Nintendo Switch. Requires iOS 26 and iPhone 16 or newer.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09091.ipa",
-      "size": 109427404,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-14T23:27:30.214+00:00",
-          "localizedDescription": "Initial release of Bat Boy for iPhone, ported from Nintendo Switch. Requires iOS 26 and iPhone 16 or newer.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09091.ipa",
-          "size": 109427404,
           "minOSVersion": "26.0"
         }
       ]
