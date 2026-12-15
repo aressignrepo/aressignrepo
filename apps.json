@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Transcriber: Offline Speech",
+      "bundleIdentifier": "com.jarustudios.Transcriber",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Offline speech transcription with all premium features unlocked",
+      "localizedDescription": "Transcriber is a powerful offline speech-to-text app that uses on-device machine learning to transcribe audio from media files or live recordings without sending your data to any server. This enhanced build unlocks all premium features, giving you full access to the complete transcription toolkit.\n\nWith all features unlocked, you can record and transcribe live audio, import media files for transcription, and organize your transcripts for easy reading and sharing. The app processes everything locally on your iPhone or iPad, ensuring complete privacy. The unlocked version removes all restrictions, allowing you to use every advanced capability without limitations.\n\nThis version includes improvements to the user interface and enhanced asset quality for a smoother, more reliable transcription experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13145.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13144.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13143.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13146.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.1.323",
+      "versionDate": "2026-12-15T11:11:41.509+00:00",
+      "versionDescription": "This build unlocks all premium features and includes improvements to the user interface and asset quality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13147.ipa",
+      "size": 8817565,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.1.323",
+          "date": "2026-12-15T11:11:41.509+00:00",
+          "localizedDescription": "This build unlocks all premium features and includes improvements to the user interface and asset quality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13147.ipa",
+          "size": 8817565,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Instant Prompter: Teleprompter",
       "bundleIdentifier": "com.jarustudios.Teleprompter",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30747,38 +30777,6 @@
           "localizedDescription": "Version 2.0.6 includes the damage multiplier and no-death mod menu, along with minor bug fixes.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07048.ipa",
           "size": 305250782,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "DCKO: Super Hero Fighting Game",
-      "bundleIdentifier": "com.dropfake.wb.dcko",
-      "developerName": "Drop Fake Inc.",
-      "subtitle": "2v2 DC fighting with damage, defense & auto-play mods",
-      "localizedDescription": "DCKO is a 2v2 tag-team DC fighting game where you build a duo of Super Heroes and Super-Villains, tag between them mid-fight, and chain combos into Tag Team Super Moves. Battle in real-time PvP against players worldwide or take on story missions, Rifts, and Trials in PvE.\n\nThis enhanced build adds a set of gameplay modifiers on top of the standard experience. A damage multiplier amplifies your attacks, while a defense multiplier reduces incoming damage so your team survives longer exchanges. Skills are always ready, letting you cast without waiting out cooldowns, and the cooldown indicator is removed so you can swap characters instantly. Auto-play is also included, letting battles run on their own when you want to sit back.\n\nEverything else follows the core DCKO formula: a growing roster with a new Legend each month, tap-and-swipe controls built for mobile, and leaderboard-driven PvP competition.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07094.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07095.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07096.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07097.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07098.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07099.jpg"
-      ],
-      "category": "Games",
-      "version": "0.4.2",
-      "versionDate": "2026-12-14T09:14:49.428+00:00",
-      "versionDescription": "Version 0.4.2 includes the damage and defense multipliers, always-ready skills, removed cooldown indicator, and auto-play, along with general stability improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07102.ipa",
-      "size": 172947770,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.4.2",
-          "date": "2026-12-14T09:14:49.428+00:00",
-          "localizedDescription": "Version 0.4.2 includes the damage and defense multipliers, always-ready skills, removed cooldown indicator, and auto-play, along with general stability improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-07102.ipa",
-          "size": 172947770,
           "minOSVersion": "15.0"
         }
       ]
