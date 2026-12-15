@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Neon Skies Photo Editor",
+      "bundleIdentifier": "com.brainfevermedia.neonskies",
+      "developerName": "James Grote",
+      "subtitle": "Cyberpunk neon filters, sky detection, and timelapse effects",
+      "localizedDescription": "Neon Skies Photo Editor transforms your ordinary vacation photos into vibrant cyberpunk worlds filled with neon colors. This enhanced build unlocks all premium features, giving you full access to every filter, effect, and tool without restrictions.\n\nWith BrainFeverAI Sky Detection, you can effortlessly replace skies with stunning neon landscapes, apply a wide range of cyberpunk aesthetics, and create mesmerizing timelapse effects. The app also includes stability fixes to ensure a smooth editing experience on your device.\n\nWhether you want to make your photos pop for social media or experiment with futuristic visuals, Neon Skies provides the creative freedom to stand out. Enjoy all features unlocked and ready to use.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15222.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15221.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15218.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15217.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15220.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15219.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.6",
+      "versionDate": "2026-12-15T19:36:10.007+00:00",
+      "versionDescription": "Version 1.6 includes all features unlocked, along with crash fixes for improved stability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15223.ipa",
+      "size": 419267969,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-12-15T19:36:10.007+00:00",
+          "localizedDescription": "Version 1.6 includes all features unlocked, along with crash fixes for improved stability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-15223.ipa",
+          "size": 419267969,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Infinite Reflect Photo Editor",
       "bundleIdentifier": "com.brainfevermedia.infinitereflect",
       "developerName": "James Grote",
@@ -30791,32 +30823,6 @@
           "localizedDescription": "Initial release of Deathly Dangerous for iOS, ported from Nintendo Switch. Compatible with iPhone 16 and above running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09249.ipa",
           "size": 155689524,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Special Forces Strike: Tactical SWAT Shooter",
-      "bundleIdentifier": "org.nxnative.010008801d7ee000",
-      "developerName": "NxNative",
-      "subtitle": "Tactical SWAT shooter ported for iPhone 16 and newer",
-      "localizedDescription": "Special Forces Strike: Tactical SWAT Shooter is a tactical first-person shooter that puts you in command of an elite SWAT unit. This build is a Nintendo Switch game port adapted for iPhone 16 and newer devices, requiring iOS 26.0 or later.\n\nEngage in precision tactical combat, breach and clear hostile locations, and complete high-stakes missions as a special forces operator. The port delivers the full console experience on supported iPhones, with no additional tweaks or modifications injected.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09246.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T01:24:23.264+00:00",
-      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09247.ipa",
-      "size": 766985328,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T01:24:23.264+00:00",
-          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09247.ipa",
-          "size": 766985328,
           "minOSVersion": "26.0"
         }
       ]
