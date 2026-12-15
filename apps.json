@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "IPTV Player M3U8 Xtream - VIXO",
+      "bundleIdentifier": "if.player.com",
+      "developerName": "Oleksandr Danchenko",
+      "subtitle": "Premium IPTV player for M3U, M3U8 & Xtream with EPG",
+      "localizedDescription": "Vixo is a powerful IPTV player for iPhone and iPad that lets you add M3U, M3U8, or Xtream playlists and watch live TV, movies, and series with EPG, catch-up, subtitles, Chromecast, and AirPlay support. This enhanced build unlocks all premium features, giving you full access to the complete IPTV subscription player without any restrictions.\n\nWith premium features activated, you can enjoy multiple playlists, multiple EPG sources, parental controls, movies and series from Xtream sources, archive and catch-up support, Chromecast and AirPlay streaming, subtitle and audio track selection, background playback, viewing history, favorites, search across playlists and channels, landscape mode, playback timer, preview mode, and flexible player settings. Everything is unlocked for a seamless IPTV experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11373.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11384.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11379.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11377.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11380.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11381.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "2.35.0",
+      "versionDate": "2026-12-15T05:02:29.368+00:00",
+      "versionDescription": "Premium features activated in this build. Enjoy the full IPTV subscription player with all capabilities unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11386.ipa",
+      "size": 86653366,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "2.35.0",
+          "date": "2026-12-15T05:02:29.368+00:00",
+          "localizedDescription": "Premium features activated in this build. Enjoy the full IPTV subscription player with all capabilities unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11386.ipa",
+          "size": 86653366,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "FUTBIN FC 26 Evolutions & More",
       "bundleIdentifier": "com.futbin",
       "developerName": "Better Collective",
@@ -30746,38 +30778,6 @@
           "localizedDescription": "Initial release of YouTube YTLite based on version 21.24.3. Includes downloading, interface customization, player tweaks, and extra settings.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05186.ipa",
           "size": 145001700,
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "YouTube LRD",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "Google",
-      "subtitle": "Ad-free YouTube with background play and downloads",
-      "localizedDescription": "YouTube LRD is an enhanced build of the official YouTube app that removes the most common annoyances and adds useful playback and saving tools. Based on the source notes, this version strips out YouTube's intrusive ads, lets you download videos and save them directly to your Camera Roll, keeps audio playing in the background, and hides suggested video recommendations.\n\nEverything else works like the YouTube you know: browse your home feed, follow subscriptions, search for videos, and watch on iPhone or iPad. The tweaks are applied automatically, so there are no extra menus to configure. Enjoy cleaner playback, offline access to your favorite clips, and uninterrupted listening even when you leave the app.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05189.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05190.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05194.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05192.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05193.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05191.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "21.22.4",
-      "versionDate": "2026-12-14T08:31:10.553+00:00",
-      "versionDescription": "Initial release of YouTube LRD based on version 21.22.4, featuring ad removal, video downloads to the Camera Roll, background playback, and removal of suggested videos.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05195.ipa",
-      "size": 130659003,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "21.22.4",
-          "date": "2026-12-14T08:31:10.553+00:00",
-          "localizedDescription": "Initial release of YouTube LRD based on version 21.22.4, featuring ad removal, video downloads to the Camera Roll, background playback, and removal of suggested videos.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-05195.ipa",
-          "size": 130659003,
           "minOSVersion": "16.0"
         }
       ]
