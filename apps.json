@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Subcap: Captions AI, Subtitles",
+      "bundleIdentifier": "com.ratel.subcap",
+      "developerName": "RATEL",
+      "subtitle": "AI captions & subtitles with Pro features unlocked",
+      "localizedDescription": "Subcap is an AI-powered app for creating captions and subtitles effortlessly. This enhanced build unlocks Pro features, giving you full access to premium tools without restrictions. Whether you're a content creator, business owner, or just sharing moments, Subcap helps you engage your audience and make your videos accessible to everyone.\n\nWith Pro features unlocked, you can generate accurate captions in seconds, translate captions into 125+ languages, and customize font, size, color, and style to match your brand. The app also includes folders for organizing projects and subscription management, all without ads or limitations.\n\nEnjoy an improved auto-captioning experience with performance enhancements and bug fixes, making your video editing workflow smoother than ever.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14793.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14797.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14795.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14798.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14796.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14794.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.1.0",
+      "versionDate": "2026-12-15T18:06:00.96+00:00",
+      "versionDescription": "Pro features unlocked. Enjoy an even better auto-captioning experience with folders, subscription management, performance improvements, and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14799.ipa",
+      "size": 78516471,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.1.0",
+          "date": "2026-12-15T18:06:00.96+00:00",
+          "localizedDescription": "Pro features unlocked. Enjoy an even better auto-captioning experience with folders, subscription management, performance improvements, and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14799.ipa",
+          "size": 78516471,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Everything is Crab",
       "bundleIdentifier": "com.SecretMode.EverythingIsCrab",
       "developerName": "Secret Mode",
@@ -30540,32 +30572,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09017.ipa",
           "size": 30354345,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "HI TV",
-      "bundleIdentifier": "com.juquan.hitv",
-      "developerName": "Juquan",
-      "subtitle": "Ad-free movies and series streaming app",
-      "localizedDescription": "HI TV is a streaming app for watching movies and TV series on your iPhone or iPad. This build is ad-free, so you can browse and watch without interruptions.\n\nEnjoy a clean, distraction-free viewing experience with no banner ads, pop-ups, or video ads blocking your content. The app is designed for smooth playback of movies and series, with a simple interface that makes it easy to find something to watch.\n\nThis version requires iOS 10.0 or later and is optimized for both iPhone and iPad.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09014.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.1",
-      "versionDate": "2026-12-14T22:04:37.584+00:00",
-      "versionDescription": "Initial release of HI TV version 1.1, featuring ad-free movie and series streaming.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09015.ipa",
-      "size": 4438248,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.1",
-          "date": "2026-12-14T22:04:37.584+00:00",
-          "localizedDescription": "Initial release of HI TV version 1.1, featuring ad-free movie and series streaming.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-09015.ipa",
-          "size": 4438248,
-          "minOSVersion": "10.0"
         }
       ]
     }
