@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Remove Objects AI Retouch",
+      "bundleIdentifier": "com.picretouch.photoeditor",
+      "developerName": "3BodSy",
+      "subtitle": "AI-powered object removal with premium features unlocked",
+      "localizedDescription": "Remove Objects AI Retouch is a powerful photo editing tool that uses artificial intelligence to erase unwanted objects, people, text, or blemishes from your images with just a few taps. This enhanced build unlocks all premium features, giving you full access to advanced AI retouching tools without any limitations.\n\nWith premium activated, you can remove any unwanted object from your photos effortlessly. The AI automatically detects and fills the background seamlessly, making your edits look natural and professional. Whether you need to clean up a landscape, remove photobombers, or delete watermarks, this app handles it all with precision.\n\nEnjoy an ad-free experience and unrestricted access to high-resolution exports, batch processing, and all AI models. No subscriptions or hidden fees—just pure, powerful object removal at your fingertips.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09938.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.3.1",
+      "versionDate": "2026-12-15T03:42:53.329+00:00",
+      "versionDescription": "Premium features activated. Remove any unwanted objects from images using artificial intelligence.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09940.ipa",
+      "size": 36829170,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-15T03:42:53.329+00:00",
+          "localizedDescription": "Premium features activated. Remove any unwanted objects from images using artificial intelligence.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09940.ipa",
+          "size": 36829170,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Photoroom AI Photo & Video",
       "bundleIdentifier": "com.dr1ven.eraser",
       "developerName": "Photoroom",
@@ -30812,38 +30838,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03627.ipa",
           "size": 92704061,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "GymDone: Workout Planner & Log",
-      "bundleIdentifier": "com.gymdone.gymworkoutios",
-      "developerName": "Gor Aghavelyan",
-      "subtitle": "Unlocked workout planner with 686 demos & progress tracking",
-      "localizedDescription": "GymDone is a strength training planner and log that adapts routines to your goals, available equipment, and joint restrictions. This enhanced build unlocks all premium features, giving you full access to 686 exercise demonstrations, detailed progress tracking, and Apple Health and Apple Watch integration without any paywalls.\n\nLog every set in seconds with weights, reps, supersets, and completed workouts. See exactly which muscles you trained, track body measurements, consistency, calories, and workout history. The app includes sleep-aware workout adjustments and offline sync for seamless use.\n\nWith all features unlocked, you can build custom routines, follow ready-made plans, and review clear video demos to improve your form at home or in the gym.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03586.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03588.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03587.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03589.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03591.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03590.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.8.9",
-      "versionDate": "2026-12-14T08:07:37.523+00:00",
-      "versionDescription": "Unlocked all premium features. Includes sleep-aware workouts, onboarding chat improvements, and offline sync.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03598.ipa",
-      "size": 108716859,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "3.8.9",
-          "date": "2026-12-14T08:07:37.523+00:00",
-          "localizedDescription": "Unlocked all premium features. Includes sleep-aware workouts, onboarding chat improvements, and offline sync.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-03598.ipa",
-          "size": 108716859,
-          "minOSVersion": "17.0"
         }
       ]
     }
