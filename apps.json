@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Sherlock Holmes: The Hunt for Moriarty",
+      "bundleIdentifier": "org.nxnative.01004fd01b50c000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch mystery adventure ported for iPhone 16 and newer",
+      "localizedDescription": "Sherlock Holmes: The Hunt for Moriarty is a detective adventure game that puts you in the shoes of the legendary sleuth as he races to stop his greatest nemesis. This build is a Nintendo Switch game port adapted for iPhone 16 and newer devices, requiring iOS 26.0 or later.\n\nStep into Victorian London and follow the clues through atmospheric locations, interrogate suspects, and solve intricate puzzles to unravel Moriarty's latest scheme. The port delivers the full console experience on supported iPhones, with no additional tweaks or modifications injected.\n\nPlease note that this version is specifically intended for iPhone 16 and above running iOS 26 or later. Performance and compatibility may vary on other devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09262.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15T01:47:37.553+00:00",
+      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09263.ipa",
+      "size": 237178691,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-15T01:47:37.553+00:00",
+          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09263.ipa",
+          "size": 237178691,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Stolen Realm",
       "bundleIdentifier": "org.nxnative.010092c01b976000",
       "developerName": "NXNative",
@@ -30964,38 +30990,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02985.ipa",
           "size": 10291934,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Saudi Salaries",
-      "bundleIdentifier": "com.firstwire.saudisalary",
-      "developerName": "Adintop FZ LLC",
-      "subtitle": "Ad-free Saudi salary dates, Hijri calendar & calculators",
-      "localizedDescription": "Saudi Salaries is the most accurate app for tracking salary disbursement dates for employees in Saudi Arabia, with reminders based on the Gregorian calendar (the 27th of each month) and the corresponding Hijri date. This enhanced build removes all advertisements for a completely clean and uninterrupted experience.\n\nThe app includes a widget for viewing salary dates in both Hijri and Gregorian calendars, along with schedules for citizen account payments, retiree salaries, social security, Hafiz, the new school calendar, public events, Saudi IPOs, housing support, and seasons of the year. You can also create your own personal events and reminders.\n\nAdditional tools include an advanced Hijri-Gregorian date converter, the new employee salary scale, assignment calculator, cost calculator, citizen account calculator, and continuously updated news from Saudi Arabia.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-02945.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02949.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02947.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02946.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02948.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-02950.jpg"
-      ],
-      "category": "Finance",
-      "version": "4.1.4",
-      "versionDate": "2026-12-14T08:00:13.841+00:00",
-      "versionDescription": "This version includes general improvements and removes all advertisements for a cleaner experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02951.ipa",
-      "size": 21734990,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "4.1.4",
-          "date": "2026-12-14T08:00:13.841+00:00",
-          "localizedDescription": "This version includes general improvements and removes all advertisements for a cleaner experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-02951.ipa",
-          "size": 21734990,
-          "minOSVersion": "16.4"
         }
       ]
     }
