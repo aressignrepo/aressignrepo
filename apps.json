@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Clips - Video Editor",
+      "bundleIdentifier": "com.adirkol.AudioVideo",
+      "developerName": "Video Bakery Ltd.",
+      "subtitle": "Unlocked video editor with music, voiceover & no watermark",
+      "localizedDescription": "Clips is a powerful yet easy-to-use video editor built for adding music, voiceovers, and sound effects to videos, reels, and stories. This enhanced build unlocks all premium features, giving you full access to the complete editing toolkit without restrictions.\n\nAdd unlimited photos and videos to your project, layer multiple music tracks and voice recordings, trim both audio and video, and fine-tune track positioning. Choose from 50+ music genres, control video speed, add text, stickers, and picture-in-picture overlays, and export without watermarks or compression. Projects save automatically so you can keep several edits in progress and return to any of them at any time.\n\nShare your finished videos directly to TikTok, Instagram, Facebook, and other social platforms with no distorted output.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12942.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12944.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12946.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12945.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12943.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.10.0",
+      "versionDate": "2026-12-15T10:23:49.833+00:00",
+      "versionDescription": "Version 1.10.0 includes unlocked premium features and full access to music, voiceover, and editing tools. Projects now save automatically so you can resume any edit from My Projects.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12947.ipa",
+      "size": 42034380,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.10.0",
+          "date": "2026-12-15T10:23:49.833+00:00",
+          "localizedDescription": "Version 1.10.0 includes unlocked premium features and full access to music, voiceover, and editing tools. Projects now save automatically so you can resume any edit from My Projects.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12947.ipa",
+          "size": 42034380,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Phorase - AI Object Remover",
       "bundleIdentifier": "com.canoe.photoooo",
       "developerName": "Jianwei Xiao",
@@ -30751,38 +30782,6 @@
           "localizedDescription": "Version 1.20.0 includes the mod menu with unlimited gold, gems, resources, blueprints, no boss damage, no enemy damage, and one-hit kill.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06914.ipa",
           "size": 196545371,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "They Are Coming!",
-      "bundleIdentifier": "com.luna.theyarecoming",
-      "developerName": "Rollic Games",
-      "subtitle": "Tower defense action with a built-in mod menu",
-      "localizedDescription": "They Are Coming! is a fast-paced action game where you build defenses, gather your forces, and defeat every enemy wave that comes your way. This enhanced build includes a built-in mod menu that unlocks advanced options and controls so you can tailor the experience to your playstyle.\n\nThe mod menu is activated by tapping the top-left corner of the screen, giving you quick access to a range of adjustable settings and gameplay controls. Whether you want to fine-tune your strategy or simply explore the game with more flexibility, this version puts extra power right at your fingertips.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06918.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06917.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06919.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06915.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06916.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06920.jpg"
-      ],
-      "category": "Games",
-      "version": "4.28.4",
-      "versionDate": "2026-12-14T09:11:13.984+00:00",
-      "versionDescription": "Version 4.28.4 includes the built-in mod menu with advanced options and controls, along with general gameplay polish for smoother performance.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06921.ipa",
-      "size": 145289835,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.28.4",
-          "date": "2026-12-14T09:11:13.984+00:00",
-          "localizedDescription": "Version 4.28.4 includes the built-in mod menu with advanced options and controls, along with general gameplay polish for smoother performance.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-06921.ipa",
-          "size": 145289835,
           "minOSVersion": "15.0"
         }
       ]
