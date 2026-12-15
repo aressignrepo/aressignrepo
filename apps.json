@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Framed - Take Aesthetic Photos",
+      "bundleIdentifier": "com.frameapp.photo",
+      "developerName": "Aaron Langley",
+      "subtitle": "AI-guided framing, live tracking & full editor unlocked",
+      "localizedDescription": "Framed helps you take better photos before you even press the shutter. Point your camera at any scene, tap Scan, and Framed analyzes the lighting, subject, and composition to suggest the ideal shot. You can also draw your own frame around what catches your eye, and Framed will guide you step by step: where to move, how far to zoom, and the perfect moment to shoot. This build comes with all premium features unlocked, so you can access every tool without restrictions.\n\nOnce you've captured the shot, use the full editor to make it yours with film looks, frames, and fine adjustments. Live tracking keeps your frame locked on the subject as you move, and the shutter button lights up when you're perfectly aligned. With 200+ poses and a live guide right on the camera, plus the selfie camera and new aspect ratios, Framed gives you everything you need to compose aesthetic photos with confidence.\n\nThis enhanced version unlocks all features, giving you complete access to auto framing, custom frame drawing, live tracking, the full editor, and all pose guides. Whether you're shooting portraits, landscapes, or selfies, Framed helps you find the best composition and capture it effortlessly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12594.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12595.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12598.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12593.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12597.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12596.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.0.1",
+      "versionDate": "2026-12-15T08:56:44.939+00:00",
+      "versionDescription": "Version 2.0.1 includes 200+ poses with a live guide on the camera, plus the selfie camera, new aspect ratios, and general bug fixes and improvements. All premium features are unlocked in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12599.ipa",
+      "size": 50898370,
+      "minOSVersion": "15.1",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-15T08:56:44.939+00:00",
+          "localizedDescription": "Version 2.0.1 includes 200+ poses with a live guide on the camera, plus the selfie camera, new aspect ratios, and general bug fixes and improvements. All premium features are unlocked in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12599.ipa",
+          "size": 50898370,
+          "minOSVersion": "15.1"
+        }
+      ]
+    },
+    {
       "name": "Video Compressor - Shrink Vids",
       "bundleIdentifier": "com.jarustudios.VideoCompressor",
       "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
@@ -30783,38 +30815,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06503.ipa",
           "size": 243898459,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Match Valley",
-      "bundleIdentifier": "com.talemonster.matchvalley",
-      "developerName": "TaleMonster Games",
-      "subtitle": "Match-3 puzzle with unlimited coins, lives & boosts",
-      "localizedDescription": "Match Valley is a whimsical match-3 puzzle adventure where you match items to summon and upgrade heroes, defend your castle from quirky enemies, and explore enchanting valleys. This enhanced build removes the grind so you can focus on the fun.\n\nThe modded version includes unlimited coins, lives, potions, and boosters, plus zero-cost upgrades. That means you can unlock and power up heroes instantly, use boosters freely, and keep playing without waiting for lives to refill. Every move still counts strategically, but you'll never be held back by resources.\n\nEnjoy the full adventure offline, experiment with different hero combinations, and breeze through episodes with all the perks unlocked from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06515.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06516.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06511.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06512.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06513.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06514.jpg"
-      ],
-      "category": "Games",
-      "version": "4369",
-      "versionDate": "2026-12-14T09:04:44.317+00:00",
-      "versionDescription": "Updated to version 4369 with unlimited coins, lives, potions, boosters, and free upgrades included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06517.ipa",
-      "size": 189920508,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "4369",
-          "date": "2026-12-14T09:04:44.317+00:00",
-          "localizedDescription": "Updated to version 4369 with unlimited coins, lives, potions, boosters, and free upgrades included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06517.ipa",
-          "size": 189920508,
-          "minOSVersion": "13.0"
         }
       ]
     }
