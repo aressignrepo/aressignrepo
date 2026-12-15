@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Raheeb: File Manager & Saver",
+      "bundleIdentifier": "com.dev7e.raheib",
+      "developerName": "Abdulrahman Alqadiri",
+      "subtitle": "File manager with social media video downloads and unlocked Pro features.",
+      "localizedDescription": "Raheeb is a powerful file manager for iPhone and iPad that lets you organize files in folders, play media offline, and save content from the web directly to your device. This enhanced build unlocks the premium features and adds the ability to download videos from social media platforms, making it even easier to save and manage your favorite content.\n\nAll Pro features are unlocked, giving you access to advanced file management tools, offline media playback, and more. To activate the unlocked features, simply tap on the purchase option, cancel the prompt, and then tap Restore Purchases. The app includes a built-in browser for saving files from any website, support for nested folders, search and filtering, a video and audio player with background playback, Face ID lock, and automatic ZIP extraction. You can also recover deleted files for 30 days and access your files through the Files app.\n\nWith the added social media video downloader, you can save videos from popular platforms directly to your library. Whether you're organizing documents, watching videos offline, or downloading media, Raheeb provides a complete and convenient solution.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12251.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12255.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12254.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12253.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12256.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12252.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.295",
+      "versionDate": "2026-12-15T07:36:29.399+00:00",
+      "versionDescription": "This version includes unlocked Pro features and adds the ability to download videos from social media platforms. To activate the unlocked features, tap purchase, cancel, then tap Restore Purchases.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12257.ipa",
+      "size": 17400594,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.295",
+          "date": "2026-12-15T07:36:29.399+00:00",
+          "localizedDescription": "This version includes unlocked Pro features and adds the ability to download videos from social media platforms. To activate the unlocked features, tap purchase, cancel, then tap Restore Purchases.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12257.ipa",
+          "size": 17400594,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "StoryWave - Video Maker",
       "bundleIdentifier": "com.unstaticapps.StoryWave",
       "developerName": "Unstatic Ltd",
@@ -30780,38 +30812,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06056.ipa",
           "size": 354173416,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Voidpet Dungeon",
-      "bundleIdentifier": "com.voidpet.dungeon",
-      "developerName": "Voidpet Inc.",
-      "subtitle": "Turn-based RPG with always-critical hits and battle speed boost",
-      "localizedDescription": "Voidpet Dungeon is a turn-based RPG where emotions come to life as collectible monsters. Hatch and evolve over 200 Voidpets, each born from a feeling like Anger, Joy, or Patience, and lead your team through more than 1000 dungeon levels filled with elite enemies and epic bosses. This enhanced build gives your pets a permanent edge: every attack lands as a critical hit, battle animations can be sped up from 1x to 10x, and your Voidpets are completely immune to all negative status effects.\n\nWith always-on critical strikes, your team deals maximum damage on every turn, making even the toughest bosses fall faster. The adjustable battle speed multiplier lets you fast-forward through animations at up to ten times normal speed, so you can grind levels and farm gear without the wait. Negative effects like poison, stun, or debuffs simply never land on your pets, keeping your squad at full strength from the first turn to the final blow.\n\nBeyond the mods, the core game offers deep team building with legendary gear effects, five evolution stages per Voidpet, and limited-time events. Whether you are exploring the Void for the first time or pushing into the deepest dungeons, this version removes the friction and lets you focus on collecting, evolving, and dominating.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06174.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06176.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06175.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06178.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06179.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06177.jpg"
-      ],
-      "category": "Games",
-      "version": "5.29.103",
-      "versionDate": "2026-12-14T08:58:44.685+00:00",
-      "versionDescription": "Enhanced build with permanent critical hits, a 1x-10x battle speed multiplier, and full immunity to negative status effects. Includes the latest animation and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06180.ipa",
-      "size": 122660118,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "5.29.103",
-          "date": "2026-12-14T08:58:44.685+00:00",
-          "localizedDescription": "Enhanced build with permanent critical hits, a 1x-10x battle speed multiplier, and full immunity to negative status effects. Includes the latest animation and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-06180.ipa",
-          "size": 122660118,
-          "minOSVersion": "16.4"
         }
       ]
     }
