@@ -15,6 +15,32 @@
       "name": "GTA V Port",
       "bundleIdentifier": "io.github.playgta5ios.app",
       "developerName": "KamoHacks",
+      "subtitle": "Play GTA V on iPhone with enhanced controls and mods",
+      "localizedDescription": "GTA V Port brings the full Grand Theft Auto V experience directly to your iPhone. This enhanced build includes a comprehensive set of improvements and fixes that make playing on mobile smoother and more enjoyable, from refined mission mechanics to expanded mod support.\n\nVersion 1.4.3 focuses on mission stability and control enhancements. The Merryweather Heist (Offshore) now has working Trackify and a sub that reaches the device without imploding. Race results screens properly support Continue, Retry, and Pause. By the Book lets you hold RT and spin the right side fast to pull the tooth, Scouting the Port restores the Handler's arm lowering, and Chop allows switching back to Franklin. The mission failed screen now shows Retry and Exit options, and the endless \"Loading Story Mode\" issue after replays or save loads has been resolved.\n\nAdditional improvements include new buttons for detaching trailers, Cargobob hook, docks crane pick-up, and detonate. The minimap can be moved, tapped for the full map, and pinched to zoom. A sprint button setting prevents the stick from sprinting. Sound returns after calls and plays alongside your music. Mod support has been expanded with more room for add-on cars and the ability to use your own PC audio files for fuller engine sounds. Send log can now include your latest save, and experimental settings offer fewer grey grounds and faster engine threads. Note: changing quality settings may affect gameplay and cause crashes, so leave them as-is or adjust based on your device's capabilities. Do not exit the app during downloading and unpacking files, as this will cancel the process.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17393.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.4.3",
+      "versionDate": "2026-12-16T23:33:25.683+00:00",
+      "versionDescription": "Version 1.4.3 includes mission fixes for Merryweather Heist, Race results, By the Book, Scouting the Port, and Chop, plus a resolved endless loading issue. New buttons for trailer detach, Cargobob hook, crane pick-up, and detonate have been added, along with minimap controls, sprint settings, sound improvements, expanded mod support, and experimental performance options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17394.ipa",
+      "size": 91255823,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.4.3",
+          "date": "2026-12-16T23:33:25.683+00:00",
+          "localizedDescription": "Version 1.4.3 includes mission fixes for Merryweather Heist, Race results, By the Book, Scouting the Port, and Chop, plus a resolved endless loading issue. New buttons for trailer detach, Cargobob hook, crane pick-up, and detonate have been added, along with minimap controls, sprint settings, sound improvements, expanded mod support, and experimental performance options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17394.ipa",
+          "size": 91255823,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "GTA V Port",
+      "bundleIdentifier": "io.github.playgta5ios.app",
+      "developerName": "KamoHacks",
       "subtitle": "Play GTA V on iPhone with mod support and performance boosts",
       "localizedDescription": "GTA V Port brings the full Grand Theft Auto V experience directly to your iPhone. This enhanced build includes performance optimizations, mod support, and quality-of-life improvements to make playing on mobile smoother and more stable.\n\nVersion 1.4.4 introduces mission-specific enhancements like arrow indicators for the TV in Friend Request and button prompts for the phone camera in Scouting the Port. Performance is improved with about 17% less CPU usage at the same frame rate, reduced memory usage for leaves, fences, and smoke on iPhones before the 15 Pro, and fewer crashes during resolution changes or long sessions on 6-8 GB devices. Mod management is also upgraded: add-on cars no longer replace each other, mod changes apply on next start, unencrypted archives are skipped instead of stopping the game, and manually copied mods can be removed in Settings. Additional features include importing Story saves, a file access option when the folder picker fails, and subtitles positioned above the home bar.\n\nNote: Changing quality settings may affect gameplay and cause crashes; leave them at default or adjust based on your device's capabilities. Do not leave the app during downloading or unpacking files, as this will cancel the process.",
       "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17391.jpg",
@@ -30922,38 +30948,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11432.ipa",
           "size": 63923894,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "VideoLUT",
-      "bundleIdentifier": "com.xcstudio.LUT-Master",
-      "developerName": "Enrique Garcia",
-      "subtitle": "Premium color grading with 6000+ LUTs, unlocked",
-      "localizedDescription": "VideoLUT is a professional color grading app for videos and photos, offering thousands of ready-made LUTs and the ability to create custom filters. This enhanced build unlocks all premium features, giving you full access to the complete LUT library, import and export capabilities, and advanced editing tools without any restrictions.\n\nWith premium activated, you can import and export LUT files in multiple formats, use LUTs directly while recording or editing, and seamlessly integrate with professional editing software like DaVinci Resolve and LumaFusion. The app includes over 6000 presets, including 217 film emulations such as Kodak Portra, Kodachrome, Ektar, Fuji Velvia, Provia, Ilford HP5, and Tri-X.\n\nCreate your own custom filters, apply cinematic color grades to your footage, and export in float .cube, .3dl, and .look formats. Whether you're a professional filmmaker or a casual iPhone photographer, VideoLUT provides powerful tools to transform your media into stunning visual masterpieces.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11418.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11420.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11419.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11423.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11421.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11422.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.57",
-      "versionDate": "2026-12-15T05:07:45.477+00:00",
-      "versionDescription": "Premium features activated. Full access to all LUTs, import/export, and custom filter creation. Tap Restore Purchases to unlock.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11424.ipa",
-      "size": 184681484,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "4.57",
-          "date": "2026-12-15T05:07:45.477+00:00",
-          "localizedDescription": "Premium features activated. Full access to all LUTs, import/export, and custom filter creation. Tap Restore Purchases to unlock.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11424.ipa",
-          "size": 184681484,
-          "minOSVersion": "16.6"
         }
       ]
     }
