@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Subway Surfers KamoHacks",
+      "bundleIdentifier": "com.kiloo.subwaysurfers",
+      "developerName": "SYBO Games ApS",
+      "subtitle": "Endless runner with free store, unlocked outfits & no clip",
+      "localizedDescription": "Subway Surfers is the iconic endless runner where you dash, dodge trains, and outrun the grumpy Guard and his dog. This enhanced build includes KamoHacks modifications that unlock the in-game store for free, unlock character outfits, add a custom jump height slider, and enable a No Clip mode for exploring the tracks without obstacles.\n\nThe Free Store lets you browse and claim items without paying, while character outfits are unlocked so you can customize your crew right away. Custom Jump Height gives you control over how high your character leaps, and No Clip lets you pass through obstacles and trains. To exit a No Clip run, swipe left repeatedly until you feel dizzy, then swipe again to end the level.\n\nAll core Subway Surfers gameplay remains intact, including hoverboard surfing, jetpack boosts, and high-score chases with friends. This tweaked version is designed for players who want to experiment with the game and access customization options more freely.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17563.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17564.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17567.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17562.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17565.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17566.jpg"
+      ],
+      "category": "Games",
+      "version": "3.70.1",
+      "versionDate": "2026-12-16T23:49:33.901+00:00",
+      "versionDescription": "Updated to version 3.70.1 with KamoHacks features including Free Store, unlocked character outfits, custom jump height, and No Clip mode.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17568.ipa",
+      "size": 254779949,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.70.1",
+          "date": "2026-12-16T23:49:33.901+00:00",
+          "localizedDescription": "Updated to version 3.70.1 with KamoHacks features including Free Store, unlocked character outfits, custom jump height, and No Clip mode.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17568.ipa",
+          "size": 254779949,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "GTA V Port",
       "bundleIdentifier": "io.github.playgta5ios.app",
       "developerName": "KamoHacks",
@@ -30891,38 +30923,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11647.ipa",
           "size": 43939641,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Windy.com: Weather & Radar",
-      "bundleIdentifier": "com.windytv.ios",
-      "developerName": "Windyty, SE",
-      "subtitle": "Premium weather app with all features unlocked",
-      "localizedDescription": "Windy.com is a powerful weather visualization app that provides highly accurate forecasts using the best available weather models. This enhanced build unlocks all premium features, giving you full access to advanced weather tools without any restrictions.\n\nWith premium activated, you can explore more than 50 weather maps, including rain radar, satellite imagery, wind, temperature, and precipitation layers. Track storms, lightning, and other weather events in real time with high-resolution data from trusted sources like NOAA, ECMWF, and GFS.\n\nEnjoy an ad-free experience and access all premium layers and features, making it easier to monitor weather conditions for any location worldwide.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11634.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11639.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11636.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11635.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11637.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11638.jpg"
-      ],
-      "category": "Utilities",
-      "version": "51.020117.17510201",
-      "versionDate": "2026-12-15T05:18:40.791+00:00",
-      "versionDescription": "Premium features activated in this version. Enjoy full access to all weather tools and layers.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11640.ipa",
-      "size": 54217958,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "51.020117.17510201",
-          "date": "2026-12-15T05:18:40.791+00:00",
-          "localizedDescription": "Premium features activated in this version. Enjoy full access to all weather tools and layers.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11640.ipa",
-          "size": 54217958,
-          "minOSVersion": "10.0"
         }
       ]
     }
