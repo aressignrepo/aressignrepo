@@ -12,6 +12,68 @@
   },
   "apps": [
     {
+      "name": "Zoozic - Animal Sudoku Puzzle",
+      "bundleIdentifier": "com.fc.zoodoku.sodoku.puzzle",
+      "developerName": "FALCON GAMES",
+      "subtitle": "Unlimited coins and ad-free animal sudoku puzzle fun",
+      "localizedDescription": "Zoozic is a relaxing logic puzzle game that blends classic Sudoku-style deduction with a charming zoo theme. Find all the animals in the colorful tiles and complete the zoo while enjoying soothing sounds and gentle ASMR-like audio cues.\n\nThis enhanced build unlocks unlimited coins so you can spend freely without restrictions, and removes all advertisements for uninterrupted, calm gameplay. Place animals by double-tapping, ensure exactly one animal per row, column, and color zone, and keep animals from touching each other even diagonally. With unlimited coins and no ads, every puzzle session stays smooth and focused.\n\nThe rules are easy to learn but offer a satisfying brain challenge for fans of logic and brain games. Enjoy a cozy, ad-free experience with unlimited resources.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15656.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15655.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15659.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15654.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15658.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15657.jpg"
+      ],
+      "category": "Games",
+      "version": "3.3",
+      "versionDate": "2026-12-16T20:02:35.135+00:00",
+      "versionDescription": "Version 3.3 includes unlimited coins and removes all advertisements for uninterrupted gameplay, along with performance improvements for smoother play.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15660.ipa",
+      "size": 139386570,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.3",
+          "date": "2026-12-16T20:02:35.135+00:00",
+          "localizedDescription": "Version 3.3 includes unlimited coins and removes all advertisements for uninterrupted gameplay, along with performance improvements for smoother play.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15660.ipa",
+          "size": 139386570,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "GlowPaper: Mesh Wallpapers",
+      "bundleIdentifier": "com.mahersafadi.GlowPaper",
+      "developerName": "Maher Safadi",
+      "subtitle": "Unlocked premium features for creating mesh gradient wallpapers",
+      "localizedDescription": "GlowPaper lets you create stunning mesh gradient aurora blur wallpapers with an intuitive interface. This enhanced build unlocks all premium features, giving you full access to every customization option without restrictions.\n\nEnjoy limitless creativity with unlocked premium tools. Customize colors, intensity, and patterns effortlessly, and craft wallpapers that match your mood and style. The unlocked features remove limitations, allowing you to explore the full potential of the wallpaper engine and create mesmerizing designs with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15649.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15651.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15652.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15650.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1.0",
+      "versionDate": "2026-12-16T20:01:17.486+00:00",
+      "versionDescription": "Unlocked premium features for full access to all customization options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15653.ipa",
+      "size": 18395368,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-16T20:01:17.486+00:00",
+          "localizedDescription": "Unlocked premium features for full access to all customization options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15653.ipa",
+          "size": 18395368,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Brain Puzzle 3: Crazy Mind",
       "bundleIdentifier": "com.brain.crazy.joygame.ios",
       "developerName": "SmallStep Dev Team",
@@ -30873,64 +30935,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09614.ipa",
           "size": 87209447,
           "minOSVersion": "15"
-        }
-      ]
-    },
-    {
-      "name": "Rage Swarm",
-      "bundleIdentifier": "org.nxnative.0100827020752000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch action game ported to iPhone 16 and newer",
-      "localizedDescription": "Rage Swarm is a fast-paced action game originally released for Nintendo Switch, now packaged as an IPA for iPhone. This build is a direct port of the Nintendo Switch version, bringing the full game experience to mobile.\n\nThis release is specifically designed for iPhone 16 and newer models and requires iOS 26.0 or later. It includes the complete Rage Swarm gameplay with no additional modifications or injected tweaks.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09599.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.1",
-      "versionDate": "2026-12-15T02:37:44.494+00:00",
-      "versionDescription": "Initial release of Rage Swarm version 1.0.1 for iPhone 16 and newer, requiring iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09600.ipa",
-      "size": 176778099,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "date": "2026-12-15T02:37:44.494+00:00",
-          "localizedDescription": "Initial release of Rage Swarm version 1.0.1 for iPhone 16 and newer, requiring iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09600.ipa",
-          "size": 176778099,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Athkar - Azkar",
-      "bundleIdentifier": "com.fares.net.athkar",
-      "developerName": "Fares.net",
-      "subtitle": "Premium unlocked Islamic prayers, Quran & features",
-      "localizedDescription": "Athkar is a comprehensive Islamic app for daily prayers, Quran reading, and spiritual reminders. This enhanced build unlocks all premium features, giving you full access to the complete collection of Athkar, the Holy Quran, and many additional benefits without any subscription.\n\nWith premium activated, you can enjoy the entire library of morning and evening Athkar, Roquia, travel prayers, and the 99 Names of Allah. The app also includes accurate prayer times, Adhan notifications, Qibla direction, a digital counter, Hajj and Umrah guides, and iCloud sync across your devices.\n\nThis version removes all limitations, so you can use every feature freely, including custom Athkar creation, Apple Watch support, and dark mode, making it the perfect companion for your daily worship.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09572.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09576.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09574.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09575.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09571.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09573.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "10.2.2",
-      "versionDate": "2026-12-15T02:37:28.65+00:00",
-      "versionDescription": "Premium features activated. Enjoy full access to all Athkar, Quran, and exclusive tools without subscription.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09577.ipa",
-      "size": 170553532,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "10.2.2",
-          "date": "2026-12-15T02:37:28.65+00:00",
-          "localizedDescription": "Premium features activated. Enjoy full access to all Athkar, Quran, and exclusive tools without subscription.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09577.ipa",
-          "size": 170553532,
-          "minOSVersion": "10.0"
         }
       ]
     }
