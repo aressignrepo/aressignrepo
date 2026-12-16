@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Husk",
+      "subtitle": "Android & PS4 emulator for iOS with JIT and built-in store",
+      "localizedDescription": "Husk is a powerful Android and PS4 emulator for iOS that lets you run Android apps and games as well as PS4 titles on your iPhone or iPad. This version 3.1.0 brings a completely redesigned interface with a unified navy look across every screen, including Settings, plus a new Home, Library, Store, and game pages. Husk accounts are now supported, and you can sign in from the top of Settings. The new Import screen handles APK, split APKs (.xapk, .apkm, .apks), OBBs, and PS4 game folders, with drag-and-drop support on iPad. A small icon size option is available for the library, and Simplified Chinese is now supported throughout Husk, with the language you pick in setup applied to both Husk and your apps.\n\nThe built-in Store has been overhauled with a new app page, proper descriptions with bold text, lists, and links, short counts like 1B+ downloads and 37M reviews, full-screen zoomable screenshots, trailers, What's New sections, highlights, tags, and developer links. Store downloads can be stopped and are shown in the Downloads section. Android emulation improvements include a keyboard button for apps and games so typing works even without a text box, an in-app file picker that opens the iOS file picker when an app requests a file, fullscreen games centered and using the whole screen (including Plants vs. Zombies), Cocos Creator games starting, Godot 4.7 games saving, Flutter apps finding their fonts, .NET apps running further, apps protected with Dex2C working, Android system pop-ups (Bluetooth, NFC, etc.) no longer breaking apps, XAPKs with OBB files installing correctly, and battery, 24-hour clock, time zone, and language following your phone.\n\nAdditional enhancements include TrollStore and Dopamine on iOS 15–16 getting JIT even when iOS refuses the usual way, the TrollStore build opening on more devices, built-in StikJIT finding the pairing port automatically, and crash reports indicating when iOS closed Husk for using too much memory. A developer certificate is required for iOS 27 if you want to enable built-in JIT without a computer.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17151.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17154.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17152.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17153.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17150.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17155.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.1.0",
+      "versionDate": "2026-12-16T23:05:45.31+00:00",
+      "versionDescription": "Version 3.1.0 introduces a completely new navy UI, redesigned Home, Library, Store, and game pages, Husk accounts, an enhanced Import screen for APKs and PS4 folders, Simplified Chinese support, and numerous Android emulation improvements including keyboard input, file picker, fullscreen centering, and compatibility fixes for Cocos Creator, Godot 4.7, Flutter, .NET, and Dex2C apps. Also includes TrollStore/Dopamine JIT enhancements and automatic pairing port detection in StikJIT.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17156.ipa",
+      "size": 142743819,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-16T23:05:45.31+00:00",
+          "localizedDescription": "Version 3.1.0 introduces a completely new navy UI, redesigned Home, Library, Store, and game pages, Husk accounts, an enhanced Import screen for APKs and PS4 folders, Simplified Chinese support, and numerous Android emulation improvements including keyboard input, file picker, fullscreen centering, and compatibility fixes for Cocos Creator, Godot 4.7, Flutter, .NET, and Dex2C apps. Also includes TrollStore/Dopamine JIT enhancements and automatic pairing port detection in StikJIT.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17156.ipa",
+          "size": 142743819,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
+      "name": "Yu-Gi-Oh! Master Duel KamoHacks",
+      "bundleIdentifier": "jp.konami.masterduel",
+      "developerName": "KONAMI",
+      "subtitle": "Tweaked card duel game with reveal and auto-win mods",
+      "localizedDescription": "Yu-Gi-Oh! Master Duel is the definitive digital edition of the competitive trading card game, letting you duel players worldwide with fast-paced matches, HD visuals, and a dynamic soundtrack. This enhanced build includes a mod menu that changes how duels play out.\n\nThe tweaked version adds two powerful hack features: All Cards Face Up, which reveals your opponent's hand and field so you can see every card they hold, and Always Win, which grants automatic victory in duels. These modifications are designed for players who want to explore the game with an advantage or simply enjoy a more revealing and effortless duel experience.\n\nAll core Master Duel content remains intact, including deck building, tutorials, and online duels, with the mod menu layered on top for quick toggling of the hack features.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17131.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17130.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17127.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17132.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17129.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17128.jpg"
+      ],
+      "category": "Games",
+      "version": "2.9.0",
+      "versionDate": "2026-12-16T23:04:28.938+00:00",
+      "versionDescription": "Version 2.9.0 includes the KamoHacks mod menu with All Cards Face Up and Always Win features, along with the latest game updates and duel animations.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17133.ipa",
+      "size": 242565767,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.9.0",
+          "date": "2026-12-16T23:04:28.938+00:00",
+          "localizedDescription": "Version 2.9.0 includes the KamoHacks mod menu with All Cards Face Up and Always Win features, along with the latest game updates and duel animations.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17133.ipa",
+          "size": 242565767,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Royal Match KamoHacks",
       "bundleIdentifier": "com.dreamgames.royalmatch",
       "developerName": "Dream Games",
@@ -30916,68 +30980,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11188.ipa",
           "size": 66018611,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "MusicSmart - Liner Notes",
-      "bundleIdentifier": "br.com.marcosatanaka.musicwhiz",
-      "developerName": "Loop Apps LTDA",
-      "subtitle": "Premium unlocked: full song credits, lyrics & liner notes",
-      "localizedDescription": "MusicSmart reveals detailed song and artist credits, including writers, producers, and engineers. It connects with Apple Music, Spotify, and Shazam to explore music creation details. This enhanced build activates premium features, giving you full access to liner notes, lyrics, and in-depth music insights without restrictions.\n\nWith premium unlocked, you can view high-resolution album covers, booklets, disc art, and inlays. Smart Sections and Roles/Instruments Insights help you understand the music creation process and the responsibilities of each role. Share music from Apple Music or Spotify, or use Shazam to identify songs playing around you and instantly access their credits.\n\nThis version also includes song lyrics support, with options to translate lyrics into your preferred language and generate explanations of their meaning using Apple Intelligence on supported devices. Copy and share original lyrics and translations easily.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11168.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11172.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11169.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11173.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11171.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11170.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "2.3.8",
-      "versionDate": "2026-12-15T04:49:20.796+00:00",
-      "versionDescription": "Premium features unlocked. Includes song lyrics support, translation, and Apple Intelligence explanations. Fixed issues from previous version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11174.ipa",
-      "size": 24643724,
-      "minOSVersion": "17",
-      "versions": [
-        {
-          "version": "2.3.8",
-          "date": "2026-12-15T04:49:20.796+00:00",
-          "localizedDescription": "Premium features unlocked. Includes song lyrics support, translation, and Apple Intelligence explanations. Fixed issues from previous version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11174.ipa",
-          "size": 24643724,
-          "minOSVersion": "17"
-        }
-      ]
-    },
-    {
-      "name": "Car Link Connect - Auto Sync",
-      "bundleIdentifier": "car.connect.play.auto.sync",
-      "developerName": "App Ventures",
-      "subtitle": "Premium unlocked smart car dashboard with live navigation",
-      "localizedDescription": "Car Link Connect turns your iPhone or iPad into a complete smart dashboard, bringing real-time voice navigation, Google and Apple Maps, live traffic updates, and accurate ETA estimates right to your device. This enhanced build unlocks all premium features so you can enjoy the full driving assistant experience without restrictions.\n\nWith premium activated, you get access to the complete smart dashboard interface designed for any car. Use turn-by-turn navigation with voice guidance, switch between Google Maps and Apple Maps, view live traffic data and satellite imagery, and see real-time estimated arrival times. The app also provides full music control, quick access to contacts and calling, and a clean, modern layout optimized for driving.\n\nNote: Some features may require TrollStore to function fully. This version delivers the premium experience directly on your iPhone or iPad, making every drive smarter and more connected.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11163.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11166.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11164.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11165.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.8.3",
-      "versionDate": "2026-12-15T04:49:04.072+00:00",
-      "versionDescription": "Premium features activated in version 1.8.3. Enjoy the complete smart dashboard experience with real-time navigation, live traffic, and accurate ETA.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11167.ipa",
-      "size": 27136946,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.8.3",
-          "date": "2026-12-15T04:49:04.072+00:00",
-          "localizedDescription": "Premium features activated in version 1.8.3. Enjoy the complete smart dashboard experience with real-time navigation, live traffic, and accurate ETA.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11167.ipa",
-          "size": 27136946,
-          "minOSVersion": "10.0"
         }
       ]
     }
