@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Rocket Rally - Pocket Racing",
+      "bundleIdentifier": "com.rocketjump.racecars",
+      "developerName": "Rocket Jump",
+      "subtitle": "God mode, infinite boost, speed hacks & more",
+      "localizedDescription": "Rocket Rally - Pocket Racing is a fast-paced arcade rally racer built for quick, action-packed 30-second races. This enhanced build adds a powerful mod menu that unlocks God Mode, infinite boost, adjustable car speed, and the ability to drive on water, giving you total control over every race.\n\nThe mod menu includes a speed slider from 100% to 300% to scale your car's top speed, an opponent speed slider to hold back AI racers, and a freeze game timer option so the race clock never runs out. You can also add any amount of currencies, freeze fuel, add fuel to every car, and increase maximum fuel capacity for all vehicles.\n\nAdditional tweaks include no return to track when driving off course, so you can explore freely without being teleported back. Whether you want to dominate Time Attack, Head to Head, Rally X4, or Rally X6, this build gives you every advantage to win every race.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14319.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14318.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14320.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14323.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14322.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14321.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.8",
+      "versionDate": "2026-12-16T20:37:59.415+00:00",
+      "versionDescription": "Initial modded release of Rocket Rally - Pocket Racing v1.0.8 with a comprehensive mod menu including Never Die, Infinite Boost, speed control, water driving, timer freeze, coin addition, and fuel management.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15899.ipa",
+      "size": 185464961,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-12-16T20:37:59.415+00:00",
+          "localizedDescription": "Initial modded release of Rocket Rally - Pocket Racing v1.0.8 with a comprehensive mod menu including Never Die, Infinite Boost, speed control, water driving, timer freeze, coin addition, and fuel management.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15899.ipa",
+          "size": 185464961,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AI Animate: Photo to Video App",
       "bundleIdentifier": "com.mycompany.aianimate",
       "developerName": "YMDevs, LLC",
@@ -8917,38 +8949,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14333.ipa",
           "size": 112129192,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Rocket Rally - Pocket Racing",
-      "bundleIdentifier": "com.rocketjump.racecars",
-      "developerName": "Rocket Jump",
-      "subtitle": "God mode, infinite boost, speed hacks & more",
-      "localizedDescription": "Rocket Rally - Pocket Racing is a fast-paced arcade rally racer built for quick, action-packed 30-second races. This enhanced build adds a powerful mod menu that unlocks God Mode, infinite boost, adjustable car speed, and the ability to drive on water, giving you total control over every race.\n\nThe mod menu includes a speed slider from 100% to 300% to scale your car's top speed, an opponent speed slider to hold back AI racers, and a freeze game timer option so the race clock never runs out. You can also add any amount of currencies, freeze fuel, add fuel to every car, and increase maximum fuel capacity for all vehicles.\n\nAdditional tweaks include no return to track when driving off course, so you can explore freely without being teleported back. Whether you want to dominate Time Attack, Head to Head, Rally X4, or Rally X6, this build gives you every advantage to win every race.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-14319.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14318.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14320.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14323.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14322.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-14321.jpg"
-      ],
-      "category": "Games",
-      "version": "1.0.7",
-      "versionDate": "2026-12-15T16:59:40.753+00:00",
-      "versionDescription": "This build includes the full KamoHacks mod menu with God Mode, infinite boost, speed sliders, currency and fuel hacks, and more.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14324.ipa",
-      "size": 197467073,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.7",
-          "date": "2026-12-15T16:59:40.753+00:00",
-          "localizedDescription": "This build includes the full KamoHacks mod menu with God Mode, infinite boost, speed sliders, currency and fuel hacks, and more.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14324.ipa",
-          "size": 197467073,
-          "minOSVersion": "10.0"
         }
       ]
     },
