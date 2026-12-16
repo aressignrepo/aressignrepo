@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo Scanner App - PhotoTale",
+      "bundleIdentifier": "tap.photo.scan",
+      "developerName": "SMART MEDIA INTERNET MARKETING LTD",
+      "subtitle": "Unlocked premium photo scanning and editing features",
+      "localizedDescription": "PhotoTale helps you scan old photos, restore them with AI, and organize your memories into digital albums. This enhanced build unlocks all premium features so you can enjoy the full photo scanning and editing experience without restrictions.\n\nWith the premium features unlocked, you can access advanced AI restoration, bulk scanning, automatic edge detection, beautiful filters, and album organization by themes, location, and dates. Share your restored photos with friends and family effortlessly.\n\nThis version includes all the tools you need to bring your old photos back to life, with no limitations on the features you can use.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15409.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15407.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15405.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15406.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15410.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15408.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.2.0",
+      "versionDate": "2026-12-16T19:08:23.706+00:00",
+      "versionDescription": "Premium features unlocked for full access to photo scanning and editing tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15411.ipa",
+      "size": 65507028,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-16T19:08:23.706+00:00",
+          "localizedDescription": "Premium features unlocked for full access to photo scanning and editing tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15411.ipa",
+          "size": 65507028,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "ToonMe: AI Cartoon Face Maker",
       "bundleIdentifier": "com.informelab.toonme",
       "developerName": "Informe Laboratories, Inc.",
@@ -30912,32 +30944,6 @@
           "localizedDescription": "Initial release of The Legend of Zelda: Ocarina of Time for iPhone 17 and newer, requiring iOS 26 or later, with an injected compatibility tweak.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09275.ipa",
           "size": 75336097,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Fury Unleashed",
-      "bundleIdentifier": "org.nxnative.0100ece00c0c4000",
-      "developerName": "Nintendo Switch Port",
-      "subtitle": "Nintendo Switch action roguelike port for iPhone 16 and iOS 26+",
-      "localizedDescription": "Fury Unleashed is a fast-paced action roguelike where you blast through procedurally generated comic-book levels, upgrade your hero, and take down towering bosses. This build is a Nintendo Switch game port packaged as an IPA for iPhone 16 and newer devices.\n\nIt requires iOS 26.0 or later and is intended for modern iPhone hardware. The game delivers the full run-based action experience with dynamic combat, weapon upgrades, and replayable stages. No additional tweaks or modifications are injected in this build.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09272.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.8.9",
-      "versionDate": "2026-12-15T02:01:02.489+00:00",
-      "versionDescription": "Version 1.8.9 of the Nintendo Switch port, compatible with iPhone 16 and newer devices running iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09273.ipa",
-      "size": 826986740,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.8.9",
-          "date": "2026-12-15T02:01:02.489+00:00",
-          "localizedDescription": "Version 1.8.9 of the Nintendo Switch port, compatible with iPhone 16 and newer devices running iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09273.ipa",
-          "size": 826986740,
           "minOSVersion": "26.0"
         }
       ]
