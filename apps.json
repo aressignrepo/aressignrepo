@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lightroom Photo Editor & Video",
+      "bundleIdentifier": "com.adobe.lrmobilephone",
+      "developerName": "Adobe Inc.",
+      "subtitle": "Premium features unlocked in this enhanced build",
+      "localizedDescription": "Adobe Lightroom is a powerful AI photo and video editor that helps you bring out the best in every moment, from quick snapshots to professional-grade edits. This enhanced build unlocks the premium feature set, giving you access to advanced editing tools and creative options that are normally reserved for subscribers.\n\nWith the premium features unlocked, you can explore the full range of Lightroom's editing capabilities, including advanced masking, healing, and AI-powered enhancements, without the usual paywall restrictions. The build is designed to let you edit, retouch, and refine your photos and videos freely, with all premium tools available from the start.\n\nWhether you are curating a social feed or perfecting a portfolio shot, this version provides a streamlined experience with the premium features accessible immediately. Enjoy the complete Lightroom editing suite with unlocked capabilities in a single, easy-to-use app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12608.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12612.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12607.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12610.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12611.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12609.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "12.1.1",
+      "versionDate": "2026-12-16T18:24:33.087+00:00",
+      "versionDescription": "Unlocked premium features. Purchase and cancel to activate. Includes latest camera and lens support, bug fixes, and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15290.ipa",
+      "size": 213699022,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "12.1.1",
+          "date": "2026-12-16T18:24:33.087+00:00",
+          "localizedDescription": "Unlocked premium features. Purchase and cancel to activate. Includes latest camera and lens support, bug fixes, and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15290.ipa",
+          "size": 213699022,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Favela Zombie Shooter",
       "bundleIdentifier": "org.nxnative.010088e01ce94000",
       "developerName": "NXNative",
@@ -14193,38 +14225,6 @@
           "localizedDescription": "Version 12.0.11 includes unlocked premium features and is optimized for iPad. Enjoy full access to all editing tools without a subscription.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12620.ipa",
           "size": 213492463,
-          "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Lightroom Photo Editor & Video",
-      "bundleIdentifier": "com.adobe.lrmobilephone",
-      "developerName": "Adobe Inc.",
-      "subtitle": "Premium features unlocked in this enhanced build",
-      "localizedDescription": "Adobe Lightroom is a powerful AI photo and video editor that helps you bring out the best in every moment, from quick snapshots to professional-grade edits. This enhanced build unlocks the premium feature set, giving you access to advanced editing tools and creative options that are normally reserved for subscribers.\n\nWith the premium features unlocked, you can explore the full range of Lightroom's editing capabilities, including advanced masking, healing, and AI-powered enhancements, without the usual paywall restrictions. The build is designed to let you edit, retouch, and refine your photos and videos freely, with all premium tools available from the start.\n\nWhether you are curating a social feed or perfecting a portfolio shot, this version provides a streamlined experience with the premium features accessible immediately. Enjoy the complete Lightroom editing suite with unlocked capabilities in a single, easy-to-use app.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12608.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12612.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12607.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12610.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12611.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12609.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "12.0.11",
-      "versionDate": "2026-12-15T09:00:20.945+00:00",
-      "versionDescription": "Version 12.0.11 with premium features unlocked. Includes the full Lightroom editing suite with all advanced tools accessible without a subscription.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12613.ipa",
-      "size": 213572141,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "12.0.11",
-          "date": "2026-12-15T09:00:20.945+00:00",
-          "localizedDescription": "Version 12.0.11 with premium features unlocked. Includes the full Lightroom editing suite with all advanced tools accessible without a subscription.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12613.ipa",
-          "size": 213572141,
           "minOSVersion": "18.0"
         }
       ]
