@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Truecaller Gold",
+      "bundleIdentifier": "com.truesoftware.TrueCallerOther",
+      "developerName": "True Software Scandinavia AB",
+      "subtitle": "Gold membership unlocked with enhanced caller ID and blocking.",
+      "localizedDescription": "Truecaller is the leading caller ID and spam blocking app that helps you know who is calling and block unwanted calls. This enhanced build unlocks the Gold membership, giving you access to premium features without a subscription.\n\nWith Gold membership unlocked, you can enjoy an ad-free experience, advanced caller ID, and enhanced spam blocking. The tweak also ensures compatibility with sideloading for the first time, allowing you to install and use the app outside the App Store. Note that caller ID functionality may not work as expected in this version.\n\nExperience Truecaller with premium features unlocked and enjoy a cleaner, more private calling experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17478.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17484.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17482.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17479.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17481.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17480.jpg"
+      ],
+      "category": "Utilities",
+      "version": "26.40.5",
+      "versionDate": "2026-12-16T23:41:04.579+00:00",
+      "versionDescription": "Initial release of Truecaller with Gold membership unlocked and sideloading support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17486.ipa",
+      "size": 75366359,
+      "minOSVersion": "7.0",
+      "versions": [
+        {
+          "version": "26.40.5",
+          "date": "2026-12-16T23:41:04.579+00:00",
+          "localizedDescription": "Initial release of Truecaller with Gold membership unlocked and sideloading support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17486.ipa",
+          "size": 75366359,
+          "minOSVersion": "7.0"
+        }
+      ]
+    },
+    {
       "name": "Forward Assault KamoHacks",
       "bundleIdentifier": "com.blayzegames.newfps",
       "developerName": "Blayze Games",
@@ -30904,38 +30936,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11540.ipa",
           "size": 83244867,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "FaceVibe: AI Face Editor",
-      "bundleIdentifier": "com.gaft.imageeditor",
-      "developerName": "EverPixel Yazilim Anonim Sirketi",
-      "subtitle": "AI face editor with all premium features unlocked",
-      "localizedDescription": "FaceVibe is an AI-powered photo editor designed for selfies and portraits. This enhanced build unlocks all premium features, giving you full access to every AI tool and editing capability without restrictions.\n\nWith all features unlocked, you can retouch faces, apply makeup and hairstyles, whiten teeth, generate professional AI headshots from a selfie, turn text prompts into AI art, and erase unwanted objects from photos in one tap. The AI photo generator supports dozens of styles for profile pictures, corporate headshots, and viral social media trends, while the text-to-image tool lets you create custom art, wallpapers, and creative visuals instantly.\n\nThis version removes all paywalls and feature limits, so you can explore the complete FaceVibe experience freely. All AI tools, filters, and editing options are available from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11527.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11531.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11530.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11532.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11528.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11529.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.4.1",
-      "versionDate": "2026-12-15T05:12:41.762+00:00",
-      "versionDescription": "Version 3.4.1 includes all premium features unlocked, improved app performance, and bug fixes for a smoother editing experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11533.ipa",
-      "size": 64607041,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.4.1",
-          "date": "2026-12-15T05:12:41.762+00:00",
-          "localizedDescription": "Version 3.4.1 includes all premium features unlocked, improved app performance, and bug fixes for a smoother editing experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11533.ipa",
-          "size": 64607041,
-          "minOSVersion": "15.0"
         }
       ]
     }
