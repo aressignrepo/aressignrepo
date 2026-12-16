@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PixVibe: AI Edit Photo Editing",
+      "bundleIdentifier": "com.gaft.photoeraser",
+      "developerName": "EverPixel Yazilim Anonim Sirketi",
+      "subtitle": "AI photo editor with all premium features unlocked",
+      "localizedDescription": "PixVibe is a powerful AI photo editor that lets you remove objects, retouch portraits, enhance image quality, and generate AI art. This enhanced build unlocks all premium features, giving you full access to every editing tool without restrictions.\n\nWith the premium features unlocked, you can use the AI object eraser and inpainting tools to remove unwanted people, text, and blemishes with precision. The background remover and cutout tools let you create transparent backgrounds, change backgrounds, or extract objects from any image. You also get access to portrait retouching, image enhancement, and AI art generation — all available without any paywalls or limits.\n\nThis version includes all the core editing capabilities of PixVibe with every premium feature enabled, so you can enjoy the complete photo editing experience right away.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13425.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13427.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13429.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13428.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13430.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13426.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.1.2",
+      "versionDate": "2026-12-16T18:22:06.567+00:00",
+      "versionDescription": "Premium features unlocked in this version.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15288.ipa",
+      "size": 85758506,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.1.2",
+          "date": "2026-12-16T18:22:06.567+00:00",
+          "localizedDescription": "Premium features unlocked in this version.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15288.ipa",
+          "size": 85758506,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Child Run - City Surfers Runner",
       "bundleIdentifier": "org.nxnative.01009dd01b35a000",
       "developerName": "NXNative",
@@ -9962,38 +9994,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13437.ipa",
           "size": 126055767,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "PixVibe: AI Edit Photo Editing",
-      "bundleIdentifier": "com.gaft.photoeraser",
-      "developerName": "EverPixel Yazilim Anonim Sirketi",
-      "subtitle": "AI photo editor with all premium features unlocked",
-      "localizedDescription": "PixVibe is a powerful AI photo editor that lets you remove objects, retouch portraits, enhance image quality, and generate AI art. This enhanced build unlocks all premium features, giving you full access to every editing tool without restrictions.\n\nWith the premium features unlocked, you can use the AI object eraser and inpainting tools to remove unwanted people, text, and blemishes with precision. The background remover and cutout tools let you create transparent backgrounds, change backgrounds, or extract objects from any image. You also get access to portrait retouching, image enhancement, and AI art generation — all available without any paywalls or limits.\n\nThis version includes all the core editing capabilities of PixVibe with every premium feature enabled, so you can enjoy the complete photo editing experience right away.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-13425.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13427.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13429.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13428.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13430.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-13426.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.1.1",
-      "versionDate": "2026-12-15T12:27:34.35+00:00",
-      "versionDescription": "This build unlocks all premium features in PixVibe 3.1.1, including the AI object eraser, background remover, and all advanced editing tools. Performance improvements and bug fixes from the latest update are also included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13431.ipa",
-      "size": 82498091,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.1.1",
-          "date": "2026-12-15T12:27:34.35+00:00",
-          "localizedDescription": "This build unlocks all premium features in PixVibe 3.1.1, including the AI object eraser, background remover, and all advanced editing tools. Performance improvements and bug fixes from the latest update are also included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-13431.ipa",
-          "size": 82498091,
-          "minOSVersion": "15.0"
         }
       ]
     },
