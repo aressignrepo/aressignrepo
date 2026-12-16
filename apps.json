@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Makemoji - AI Emoji Generator",
+      "bundleIdentifier": "com.appatio.dreamoji",
+      "developerName": "Appatio",
+      "subtitle": "Turn any photo or text into custom AI emojis, unlocked",
+      "localizedDescription": "Makemoji is an AI-powered emoji generator that transforms any photo or text into unique, personalized emojis. This enhanced build unlocks all premium features, giving you full access to the complete emoji creation toolkit without restrictions.\n\nWith the premium features unlocked, you can generate custom emojis from your own images or written prompts, explore a wide range of styles, and save or share your creations instantly. The app uses advanced AI to deliver high-quality, expressive emoji results tailored to your input.\n\nEnjoy an ad-free experience and unrestricted access to all generation options, making it easy to create the perfect emoji for any conversation or social media post.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15396.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.6",
+      "versionDate": "2026-12-16T19:05:52.098+00:00",
+      "versionDescription": "This version unlocks all premium features, allowing unlimited emoji generation from photos and text without ads.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15397.ipa",
+      "size": 32979468,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-12-16T19:05:52.098+00:00",
+          "localizedDescription": "This version unlocks all premium features, allowing unlimited emoji generation from photos and text without ads.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15397.ipa",
+          "size": 32979468,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Headify: AI Headshot Generator",
       "bundleIdentifier": "com.photoshoot.headshotaigenerator",
       "developerName": "Tech Consolidated Inc",
@@ -30906,32 +30932,6 @@
           "localizedDescription": "Initial release of Tiny Crown for iPhone 16 and newer, requiring iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09271.ipa",
           "size": 97806802,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Zumba World - The Marble Monster Adventure",
-      "bundleIdentifier": "org.nxnative.0100bfc02401e000",
-      "developerName": "NXNATIVE",
-      "subtitle": "Nintendo Switch marble adventure game for iPhone 16 and newer",
-      "localizedDescription": "Zumba World - The Marble Monster Adventure is a marble-rolling adventure game originally released for Nintendo Switch, now packaged as an IPA for iPhone. Guide a marble through colorful, obstacle-filled worlds, avoid hazards, and collect items as you progress through the monster-themed stages.\n\nThis build is intended for iPhone 16 and newer devices and requires iOS 26.0 or later. It contains no additional tweaks or modifications beyond the base game.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09268.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T01:56:38.385+00:00",
-      "versionDescription": "Initial release of Zumba World - The Marble Monster Adventure for iPhone 16 and newer devices running iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09269.ipa",
-      "size": 595904620,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T01:56:38.385+00:00",
-          "localizedDescription": "Initial release of Zumba World - The Marble Monster Adventure for iPhone 16 and newer devices running iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09269.ipa",
-          "size": 595904620,
           "minOSVersion": "26.0"
         }
       ]
