@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "CarX Street - KamoHacks",
+      "bundleIdentifier": "com.carxtech.sr",
+      "developerName": "CarX Technologies",
+      "subtitle": "Street racing with unlimited gold, cash, fuel, nitro & all cars",
+      "localizedDescription": "CarX Street is an open-world street racing game where you build, tune, and race cars through Sunset City. This enhanced build includes a mod menu that unlocks premium resources and removes progression limits so you can jump straight into high-stakes races and customization.\n\nThe mod includes 2 million gold and cash that multiply as you spend, instant max level progression, the ability to buy all cars and unlock the full garage, unlimited fuel so you never need to refuel, and unlimited nitro for nonstop boosts. A download bar appears at the top when you first launch the game; wait for the data to finish downloading before playing. Use a secondary account as there is a ban risk.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17218.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17220.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17217.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17216.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17219.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17215.jpg"
+      ],
+      "category": "Games",
+      "version": "1.24.0",
+      "versionDate": "2026-12-16T23:20:00.784+00:00",
+      "versionDescription": "Updated to version 1.24.0 with the KamoHacks mod menu featuring unlimited resources, max level, all cars unlocked, and unlimited fuel and nitro.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17221.ipa",
+      "size": 808361118,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.24.0",
+          "date": "2026-12-16T23:20:00.784+00:00",
+          "localizedDescription": "Updated to version 1.24.0 with the KamoHacks mod menu featuring unlimited resources, max level, all cars unlocked, and unlimited fuel and nitro.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17221.ipa",
+          "size": 808361118,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Blazing Online",
       "bundleIdentifier": "dev.blazingonline.gameapp",
       "developerName": "Blazing Online",
@@ -30942,38 +30974,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11284.ipa",
           "size": 131038711,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Photoroom AI Photo Editor",
-      "bundleIdentifier": "com.dr1ven.eraser",
-      "developerName": "Photoroom",
-      "subtitle": "Premium AI photo editor with background removal & studio tools",
-      "localizedDescription": "Photoroom AI Photo Editor is a powerful AI-driven visual solution trusted by over 300 million users for creating professional product photos, listings, and video ads. This enhanced build unlocks all premium features, giving you full access to advanced AI tools without restrictions.\n\nWith premium activated, you can remove backgrounds instantly, adjust colors with precision, and generate studio-quality product images in seconds. Create AI fashion models, lifestyle images, ghost mannequins, flat lays, and product videos from a single photo. Batch edit your entire catalog with consistent results and connect directly to Shopify for seamless publishing.\n\nEnjoy the complete Photoroom experience with no watermarks, unlimited exports, and all pro editing capabilities unlocked. Perfect for e-commerce sellers, marketers, and creators who need professional visuals fast.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11234.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11237.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11236.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11239.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11238.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11235.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2026.40.01",
-      "versionDate": "2026-12-15T04:53:25.064+00:00",
-      "versionDescription": "Premium features activated. Create and edit professional AI-powered images, remove backgrounds, adjust colors, and generate studio-quality product photos in seconds.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11240.ipa",
-      "size": 251977354,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "2026.40.01",
-          "date": "2026-12-15T04:53:25.064+00:00",
-          "localizedDescription": "Premium features activated. Create and edit professional AI-powered images, remove backgrounds, adjust colors, and generate studio-quality product photos in seconds.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11240.ipa",
-          "size": 251977354,
-          "minOSVersion": "18.0"
         }
       ]
     }
