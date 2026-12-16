@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Skull Up",
+      "bundleIdentifier": "com.eu.euklqb",
+      "developerName": "EFUN PIONEER COMPANY LIMITED",
+      "subtitle": "Idle RPG with speed multiplier and freeze game mods",
+      "localizedDescription": "Skull Up is an idle RPG where you rise from a rookie skull to the Skull King, collecting over 60 unique Skellies to form teams and enjoy abundant idle rewards. This enhanced build includes a mod menu with two powerful hack features: a Speed Multiplier adjustable from 1 to 5 to accelerate idle rewards and gameplay, and a Freeze Game option to pause the action at any moment.\n\nWith the Speed Multiplier, you can speed up resource generation and progression, making idle management more efficient. The Freeze Game feature lets you pause the game instantly, giving you full control over the pace of your underworld adventures. These tweaks are designed to enhance your experience while exploring guilds, defeating enemies, and unlocking multiple adventures.\n\nCollect Skellies, amass resources, and evolve from a nobody into the Skull King with these added conveniences. The mod menu is accessible within the game, allowing you to toggle the features as needed.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17093.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17091.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17096.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17095.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17092.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17094.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.17",
+      "versionDate": "2026-12-16T22:54:42.164+00:00",
+      "versionDescription": "Initial release of Skull Up with mod menu featuring Speed Multiplier (1-5) and Freeze Game.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17097.ipa",
+      "size": 145523224,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.17",
+          "date": "2026-12-16T22:54:42.164+00:00",
+          "localizedDescription": "Initial release of Skull Up with mod menu featuring Speed Multiplier (1-5) and Freeze Game.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17097.ipa",
+          "size": 145523224,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Minecraft - KamoHacks",
       "bundleIdentifier": "com.mojang.minecraftpe",
       "developerName": "Mojang",
@@ -30939,38 +30971,6 @@
           "localizedDescription": "Premium features unlocked in this version. Complete the purchase and cancel flow, then restart the app to activate unlimited AI chats and tools.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11111.ipa",
           "size": 273312425,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Secret Photo Vault Keepsafe",
-      "bundleIdentifier": "com.keepsafe.KeepSafe",
-      "developerName": "KeepSafe Software, Inc",
-      "subtitle": "Premium unlocked photo vault with PIN, fingerprint & encryption",
-      "localizedDescription": "Secret Photo Vault Keepsafe is a trusted photo locker and album vault that secures your personal photos and videos with PIN protection, fingerprint touch ID, and military-grade encryption. This enhanced build activates premium features, giving you full access to private albums, advanced organization tools, and storage-saving options without any limitations.\n\nWith premium features unlocked, you can protect your memories and important documents in private albums with an easy-to-use interface. Organize your photos and videos effortlessly while freeing up storage space on your phone. Enjoy the peace of mind that comes with military-grade encryption and biometric security, all in a beautifully designed app trusted by millions.\n\nThis version includes all premium capabilities activated, ensuring you can store family photos, preserve special memories, protect copies of IDs and credit cards, and organize important documents with complete privacy and security.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11112.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11115.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11116.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11117.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11114.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11113.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "13.33.0",
-      "versionDate": "2026-12-15T04:46:47.523+00:00",
-      "versionDescription": "Premium features activated. Protect your photos and videos with PIN or fingerprint lock and military-grade encryption. Organize memories and documents in private albums while saving storage space.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11118.ipa",
-      "size": 98151277,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "13.33.0",
-          "date": "2026-12-15T04:46:47.523+00:00",
-          "localizedDescription": "Premium features activated. Protect your photos and videos with PIN or fingerprint lock and military-grade encryption. Organize memories and documents in private albums while saving storage space.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11118.ipa",
-          "size": 98151277,
           "minOSVersion": "10.0"
         }
       ]
