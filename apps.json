@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Food Gang - KamoHacks",
+      "bundleIdentifier": "com.bloop.food",
+      "developerName": "Bloop Games",
+      "subtitle": "Online food brawler with max attack and health hack",
+      "localizedDescription": "Food Gang is a fast-paced online multiplayer brawler where crazy food heroes battle with powerful weapons in explosive arena fights. This enhanced build includes a hack that maximizes your attack power and health points, giving you a decisive edge in every match.\n\nWith the ATK MAX and HP MAX modifications active, your food fighters hit harder and survive longer, making it easier to dominate real-time PvP battles and Party Battles against friends. Choose from a roster of unique food heroes, each with their own weapon and special ability, and upgrade them to become the ultimate kitchen champion.\n\nFight across multiple game modes, unlock new brawlers and skins, and enjoy the full arena experience with boosted combat stats.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17032.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17028.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17031.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17033.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17030.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17029.jpg"
+      ],
+      "category": "Games",
+      "version": "2.3.0",
+      "versionDate": "2026-12-16T22:45:20.965+00:00",
+      "versionDescription": "Updated to version 2.3.0 with the KamoHacks modification featuring ATK MAX and HP MAX for enhanced combat performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17034.ipa",
+      "size": 97793453,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-16T22:45:20.965+00:00",
+          "localizedDescription": "Updated to version 2.3.0 with the KamoHacks modification featuring ATK MAX and HP MAX for enhanced combat performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17034.ipa",
+          "size": 97793453,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Last Day on Earth: Survival - KamoHacks",
       "bundleIdentifier": "zombie.survival.craft.z",
       "developerName": "Kefir",
@@ -30940,38 +30972,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11055.ipa",
           "size": 30443026,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Toko AI English Tutor",
-      "bundleIdentifier": "com.tokoinc.tokotutor",
-      "developerName": "Toko Inc.",
-      "subtitle": "AI English tutor with premium features unlocked",
-      "localizedDescription": "Toko is an AI English tutor that helps you practice real English conversations anytime, anywhere. This enhanced build unlocks all premium features, giving you full access to advanced speaking practice, instant feedback, and personalized learning tools without any restrictions.\n\nWith premium activated, you can enjoy unlimited conversations across dozens of topics for work and daily life, take your time to respond without pressure, and listen again slower or view transcripts and translations anytime. Build a daily speaking habit with 5–10 minute sessions and improve your English speaking skills naturally.\n\nThis version includes all premium capabilities, ensuring a seamless and ad-free learning experience. Practice English speaking with an AI that responds like a real person, whether you're on the subway or at home.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11042.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11045.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11044.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11043.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11047.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11046.jpg"
-      ],
-      "category": "Education",
-      "version": "2.0.85",
-      "versionDate": "2026-12-15T04:42:52.312+00:00",
-      "versionDescription": "Premium features activated in version 2.0.85. Enjoy full access to all AI English tutoring tools without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11048.ipa",
-      "size": 51168988,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "2.0.85",
-          "date": "2026-12-15T04:42:52.312+00:00",
-          "localizedDescription": "Premium features activated in version 2.0.85. Enjoy full access to all AI English tutoring tools without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11048.ipa",
-          "size": 51168988,
-          "minOSVersion": "13.0"
         }
       ]
     }
