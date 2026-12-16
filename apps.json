@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Blasphemous 2",
+      "bundleIdentifier": "org.nxnative.010040801a4c8000",
+      "developerName": "The Game Kitchen",
+      "subtitle": "Nintendo Switch port for iPhone 16 and iOS 26+",
+      "localizedDescription": "Blasphemous 2 is the acclaimed dark gothic action-platformer, now available as a Nintendo Switch game port for iPhone 16 and newer devices running iOS 26 or later. Dive into a haunting world of twisted religion and brutal combat as the Penitent One returns to face new horrors.\n\nThis build delivers the full Blasphemous 2 experience with its signature hand-drawn art style, challenging boss battles, and deep exploration. Optimized for the latest iPhone hardware, it offers smooth performance and responsive controls for on-the-go gameplay.\n\nPlease note: This version requires an iPhone 16 or later and iOS 26 or higher to run properly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15312.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.8",
+      "versionDate": "2026-12-16T18:40:28.376+00:00",
+      "versionDescription": "Initial release of Blasphemous 2 version 1.0.8 for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15313.ipa",
+      "size": 1584100288,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-12-16T18:40:28.376+00:00",
+          "localizedDescription": "Initial release of Blasphemous 2 version 1.0.8 for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15313.ipa",
+          "size": 1584100288,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Morpholio Trace - Sketch CAD",
       "bundleIdentifier": "com.morpholioapps.trace",
       "developerName": "Vectorworks, Inc.",
@@ -30850,32 +30876,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08631.ipa",
           "size": 22385552,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Sega Football",
-      "bundleIdentifier": "com.segafootball.app",
-      "developerName": "Sega Football",
-      "subtitle": "Watch live football matches ad-free",
-      "localizedDescription": "Sega Football is a sports streaming app for watching live football matches. This enhanced build removes advertisements so you can enjoy matches without interruptions.\n\nAd blocking is built directly into the app through injected ad-blocking libraries, delivering a cleaner, faster viewing experience with no banner or pop-up ads. All core match-watching functionality remains intact, with the added benefit of an ad-free interface throughout the app.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1246/icon/APP-1246-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.0.5",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 1.0.5 includes built-in ad blocking for an ad-free match viewing experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08642.ipa",
-      "size": 19535177,
-      "minOSVersion": "12.0",
-      "versions": [
-        {
-          "version": "1.0.5",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 1.0.5 includes built-in ad blocking for an ad-free match viewing experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08642.ipa",
-          "size": 19535177,
-          "minOSVersion": "12.0"
         }
       ]
     }
