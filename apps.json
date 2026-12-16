@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Gumslinger 2: Ducks & Nukes",
+      "bundleIdentifier": "se.itatake.gumslinger2",
+      "developerName": "Itatake.com",
+      "subtitle": "Modded turn-based dueling with unlocked weapons, currencies & more",
+      "localizedDescription": "Gumslinger 2: Ducks & Nukes is a zany turn-based dueling game where your ammunition is the environment—suck up and launch everything from rubber ducks to nukes. This enhanced build includes a mod menu that unlocks all weapons and accessories from the start, grants unlimited currencies, and adds combat cheats like Dumb Enemies and One-Hit Kill for effortless victories.\n\nWith the mod menu, you can toggle Dumb Enemies to make opponents pose minimal threat, enable One-Hit Kill to defeat any foe in a single shot, and earn unlimited currencies for upgrades and unlocks. All accessories and weapons are immediately available, giving you instant access to every hat, cosmetic, and gun. The game itself features 12 vibrant worlds, over 150 characters, guns, and hats to collect, plus 50 amazing bullets and 6 Legendary bullets with special abilities. Every fight is brought to life by unique gummy physics, turning each shot into a hilarious spectacle.\n\nWhether you're in it for fun or competition, Gumslinger 2 promises sugary shootouts that are sure to satisfy. Download now and launch your first nuke or rubber duck.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16852.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16847.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16849.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16848.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16850.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16851.jpg"
+      ],
+      "category": "Games",
+      "version": "1.4.2",
+      "versionDate": "2026-12-16T22:21:08.098+00:00",
+      "versionDescription": "This version includes the mod menu with Dumb Enemies, One-Hit Kill, unlimited currencies, and all weapons and accessories unlocked. Enjoy instant access to every gun and cosmetic from the start.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16853.ipa",
+      "size": 351069411,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-16T22:21:08.098+00:00",
+          "localizedDescription": "This version includes the mod menu with Dumb Enemies, One-Hit Kill, unlimited currencies, and all weapons and accessories unlocked. Enjoy instant access to every gun and cosmetic from the start.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16853.ipa",
+          "size": 351069411,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Lara Croft GO",
       "bundleIdentifier": "com.squareenixmontreal.lcgo",
       "developerName": "Deca Live Operations GmbH",
@@ -30935,32 +30967,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10879.ipa",
           "size": 56590192,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "The Rogue Prince of Persia",
-      "bundleIdentifier": "org.nxnative.01008d9022462000",
-      "developerName": "Evil Empire",
-      "subtitle": "Nintendo Switch action roguelite ported to iPhone 16 and newer",
-      "localizedDescription": "The Rogue Prince of Persia is a fast-paced action roguelite where you battle through ever-changing levels, master acrobatic combat, and uncover the secrets of a cursed kingdom. This build brings the Nintendo Switch version to iPhone 16 and newer devices running iOS 26 or later.\n\nExperience the full game with responsive touch controls, dynamic platforming, and a variety of weapons and abilities to unlock as you progress. Each run offers a fresh challenge with randomized layouts, enemies, and upgrades, encouraging you to adapt and improve your skills.\n\nThis release is specifically optimized for iPhone 16 and above and requires iOS 26 or later to run. No additional tweaks or modifications are included; it is a direct port of the Nintendo Switch title.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10798.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.1.0",
-      "versionDate": "2026-12-15T04:35:19.847+00:00",
-      "versionDescription": "Initial release of The Rogue Prince of Persia version 1.1.0 for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10799.ipa",
-      "size": 1481213942,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2026-12-15T04:35:19.847+00:00",
-          "localizedDescription": "Initial release of The Rogue Prince of Persia version 1.1.0 for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10799.ipa",
-          "size": 1481213942,
-          "minOSVersion": "26.0"
         }
       ]
     }
