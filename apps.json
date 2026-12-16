@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Triple Fantasy",
+      "bundleIdentifier": "com.Gameplete.CardFantasy",
+      "developerName": "Jamnamu Inc.",
+      "subtitle": "Damage & Defense Multipliers for Triple Fantasy",
+      "localizedDescription": "Triple Fantasy is a pixel-style collectible card RPG where you combine three cards to unleash powerful attacks and outsmart opponents in turn-based battles. This enhanced build includes damage and defense multipliers, giving you a significant advantage in every fight.\n\nThe mod menu allows you to toggle damage multiplier and defense multiplier, making your heroes hit harder while taking less damage. Whether you're clearing story stages or competing in the arena, these tweaks help you progress faster and dominate the competition.\n\nEnjoy the core game with over 300 pixel heroes to collect, elemental tactics, and strategic card combos, now with the added power of customizable multipliers.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06383.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06393.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06384.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06391.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06382.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06385.jpg"
+      ],
+      "category": "Games",
+      "version": "7.116.0",
+      "versionDate": "2026-12-16T21:40:55.962+00:00",
+      "versionDescription": "Updated to version 7.116.0 with the damage and defense multiplier tweaks included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16381.ipa",
+      "size": 357184002,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "7.116.0",
+          "date": "2026-12-16T21:40:55.962+00:00",
+          "localizedDescription": "Updated to version 7.116.0 with the damage and defense multiplier tweaks included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16381.ipa",
+          "size": 357184002,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Background Eraser Changer Edit",
       "bundleIdentifier": "com.ozgur.Background-Changer",
       "developerName": "LIMBIC APPS YAZILIM LIMITED SIRKETI",
@@ -30914,38 +30946,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10404.ipa",
           "size": 61220388,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Peek Weather: Rain Alerts",
-      "bundleIdentifier": "com.indiegoodies.Weather2",
-      "developerName": "Khuong Pham",
-      "subtitle": "Premium unlocked weather app with minute-by-minute rain alerts",
-      "localizedDescription": "Peek Weather is a beautiful, fast weather app that shows exactly when rain starts, minute by minute, with live skies that change with the weather and time of day. This enhanced build unlocks all premium features so you can access the full weather experience without restrictions.\n\nEnjoy minute-by-minute rain forecasts for the next hour, rain alerts before it starts where you are, and a rain countdown on the Lock Screen and Dynamic Island. Get hourly and 10-day forecasts with temperature range bars, severe weather alerts with safety tips, and detailed metrics like feels like, UV index, wind, humidity, dew point, pressure, and visibility.\n\nPremium features are fully activated, giving you access to interactive charts for temperature, rain, wind, UV, and humidity, saved cities with swipe navigation, daily morning forecast notifications, and beautiful widgets for your Home Screen.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10391.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10396.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10392.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10394.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10393.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10395.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2.1.0",
-      "versionDate": "2026-12-15T04:06:51.625+00:00",
-      "versionDescription": "Premium features activated. Enjoy full access to all weather tools and alerts.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10397.ipa",
-      "size": 6278062,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "2.1.0",
-          "date": "2026-12-15T04:06:51.625+00:00",
-          "localizedDescription": "Premium features activated. Enjoy full access to all weather tools and alerts.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10397.ipa",
-          "size": 6278062,
-          "minOSVersion": "18.0"
         }
       ]
     }
