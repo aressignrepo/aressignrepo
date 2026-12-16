@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Little Kitty, Big City - KamoHacks",
+      "bundleIdentifier": "com.doubledaggerstudio.littlekittybigcity",
+      "developerName": "Double Dagger Studio",
+      "subtitle": "Full game unlocked, no in-app purchase needed",
+      "localizedDescription": "Little Kitty, Big City is a charming adventure game where you play as a curious cat exploring a vibrant city, making friends, and causing mischief. This enhanced build unlocks the full game without requiring any in-app purchase, giving you immediate access to all content and features.\n\nWith the full game unlocked, you can enjoy the complete adventure from the start, including the exclusive mobile AR feature that brings Little Kitty into the real world. Explore every corner of the city, collect Shinies, wear delightful hats, and interact with stray animals. All progress is saved, and there are no subscriptions or additional purchases needed.\n\nThis version includes the full game unlock, allowing you to bypass the initial free trial and play the entire experience right away. Whether you're a fan of cozy adventures or just love cats, this build offers the complete Little Kitty, Big City experience without any paywalls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17087.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17088.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17089.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17084.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17085.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17086.jpg"
+      ],
+      "category": "Games",
+      "version": "1261029.7654",
+      "versionDate": "2026-12-16T22:58:28.673+00:00",
+      "versionDescription": "Initial release of the full game unlocked version, providing access to all content without in-app purchase.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17090.ipa",
+      "size": 622305420,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1261029.7654",
+          "date": "2026-12-16T22:58:28.673+00:00",
+          "localizedDescription": "Initial release of the full game unlocked version, providing access to all content without in-app purchase.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17090.ipa",
+          "size": 622305420,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Pocket Scout FC",
       "bundleIdentifier": "com.EylulGames.PocketScoutFC",
       "developerName": "Mobge Ltd",
@@ -30946,32 +30978,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11125.ipa",
           "size": 51027823,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Link's Awakening",
-      "bundleIdentifier": "org.nxnative.01006BB00C6F0000",
-      "developerName": "NxNative",
-      "subtitle": "Nintendo Switch classic running on iPhone with setup guide",
-      "localizedDescription": "Link's Awakening brings the beloved Nintendo Switch adventure to your iPhone. This build includes a custom injected tweak that enables the game to run on iOS devices, with a straightforward first-launch setup process.\n\nWhen you open the game for the first time, a prompt will appear asking you to download the required game files. Tap Download and wait for the process to complete. Once finished, close the game completely and reopen it to start playing. The game is designed to work on iPhone 16 and newer models running iOS 26 or later.\n\nThis version is pre-configured with the necessary runtime components so you can get into the action quickly. Follow the on-screen download step carefully to ensure all game data is properly installed before your first play session.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11089.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T04:47:06.332+00:00",
-      "versionDescription": "Initial release of Link's Awakening for iOS with injected tweak support. Includes first-launch game file download and setup instructions for iPhone 16 and newer devices on iOS 26+.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11090.ipa",
-      "size": 426562890,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T04:47:06.332+00:00",
-          "localizedDescription": "Initial release of Link's Awakening for iOS with injected tweak support. Includes first-launch game file download and setup instructions for iPhone 16 and newer devices on iOS 26+.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11090.ipa",
-          "size": 426562890,
-          "minOSVersion": "26.0"
         }
       ]
     }
