@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Professional Stickers",
+      "bundleIdentifier": "com.stkrpro.www",
+      "developerName": "Nawaf Moha",
+      "subtitle": "Unlocked premium sticker maker with all features enabled",
+      "localizedDescription": "Professional Stickers is a powerful sticker creation app that gives you access to a huge library of unique expressions, pictures, and stickers. This enhanced build unlocks all premium features so you can use every section without restrictions.\n\nWith the premium features unlocked, you can freely browse and use all texts, images, and stickers. Each section is updated daily, and you can use the content across social media apps, messages, and conversation apps. The app includes carefully selected high-quality images and a wide variety of stickers to suit any need.\n\nThis version also includes stability improvements to prevent crashes and ensure smooth scrolling and content loading.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16620.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16619.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16622.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16624.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16621.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16623.jpg"
+      ],
+      "category": "Entertainment",
+      "version": "1.5.0",
+      "versionDate": "2026-12-16T21:58:25.183+00:00",
+      "versionDescription": "Unlocked all premium features. Includes stability improvements and crash fixes for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16625.ipa",
+      "size": 15743431,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-16T21:58:25.183+00:00",
+          "localizedDescription": "Unlocked all premium features. Includes stability improvements and crash fixes for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16625.ipa",
+          "size": 15743431,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "TraceMaster: Sketch & Trace",
       "bundleIdentifier": "com.MattSutton.Tracer",
       "developerName": "MasterMind Software LLC",
@@ -30915,32 +30947,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10543.ipa",
           "size": 684888012,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "CarTV - M3U IPTV Player & Cast",
-      "bundleIdentifier": "com.lyntra.player",
-      "developerName": "Lyntra",
-      "subtitle": "Premium M3U IPTV player with casting, subtitles & HEVC",
-      "localizedDescription": "CarTV is a comprehensive IPTV player for M3U/M3U8 playlists and HLS/HTTP streams. This enhanced build unlocks all premium features, giving you full access to advanced playback capabilities without restrictions.\n\nEnjoy support for HEVC, MKV, DTS, embedded and external subtitles, and hardware acceleration for smooth streaming. The app also includes casting functionality, allowing you to send content to compatible devices. All premium features are activated in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10593.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.1.5",
-      "versionDate": "2026-12-15T04:18:44.385+00:00",
-      "versionDescription": "Premium features activated. Comprehensive player for M3U/M3U8 playlists and HLS/HTTP streams with HEVC, MKV, DTS, subtitles, and hardware acceleration.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10594.ipa",
-      "size": 27991240,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.1.5",
-          "date": "2026-12-15T04:18:44.385+00:00",
-          "localizedDescription": "Premium features activated. Comprehensive player for M3U/M3U8 playlists and HLS/HTTP streams with HEVC, MKV, DTS, subtitles, and hardware acceleration.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10594.ipa",
-          "size": 27991240,
-          "minOSVersion": "10.0"
         }
       ]
     }
