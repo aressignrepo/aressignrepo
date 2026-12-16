@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Perfect Video Editor, Collage",
+      "bundleIdentifier": "com.tang.ivideofree",
+      "developerName": "Beijing Perfect Frame Technology Co., Ltd.",
+      "subtitle": "All premium features unlocked for video editing and collage",
+      "localizedDescription": "Perfect Video Editor, Collage is an easy-to-use, full-featured video and slideshow editing app. This enhanced build unlocks all premium features, giving you complete access to advanced editing tools without restrictions.\n\nWith all premium features enabled, you can use keyframe animations, picture-in-picture video, split screen, chroma key green/blue screen, mosaic video, real-time video color adjustments, and photo motion Ken Burns effects. The app also includes essential tools like trim, merge, split, reverse, rotate, mirror, flip, crop, subtitles, mosaic, watermark, photos, text, transitions, music, and recordings.\n\nExport your edited videos in high quality and enjoy a seamless editing experience with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16190.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16189.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16191.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16192.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "8.7.2",
+      "versionDate": "2026-12-16T21:16:41.745+00:00",
+      "versionDescription": "All premium features are now unlocked in this version.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16193.ipa",
+      "size": 25954430,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "8.7.2",
+          "date": "2026-12-16T21:16:41.745+00:00",
+          "localizedDescription": "All premium features are now unlocked in this version.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16193.ipa",
+          "size": 25954430,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Hill Bunker Blood",
       "bundleIdentifier": "com.superhit.bunkerdef.ios",
       "developerName": "SUPERHIT INC.",
@@ -30921,32 +30951,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10185.ipa",
           "size": 89350185,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Collection of Mana",
-      "bundleIdentifier": "org.nxnative.01002a600d7fc000",
-      "developerName": "Square Enix",
-      "subtitle": "Classic Mana trilogy for Nintendo Switch on iPhone",
-      "localizedDescription": "Collection of Mana brings three classic action RPGs from the Mana series together in one package: Final Fantasy Adventure, Secret of Mana, and Trials of Mana. This Nintendo Switch game build is designed for iPhone 16 and newer devices running iOS 26 or later.\n\nEnjoy the complete collection with all three games playable in a single app. The release preserves the original Switch version and is intended for modern iPhone hardware with the latest iOS firmware.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10142.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.1",
-      "versionDate": "2026-12-15T03:57:44.192+00:00",
-      "versionDescription": "Initial release of Collection of Mana version 1.0.1 for iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10143.ipa",
-      "size": 350564590,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "date": "2026-12-15T03:57:44.192+00:00",
-          "localizedDescription": "Initial release of Collection of Mana version 1.0.1 for iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10143.ipa",
-          "size": 350564590,
-          "minOSVersion": "26.0"
         }
       ]
     }
