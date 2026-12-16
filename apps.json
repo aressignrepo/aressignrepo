@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Grim Soul: Survival Magic RPG",
+      "bundleIdentifier": "fantasy.survival.game.rpg",
+      "developerName": "Brickworks Games",
+      "subtitle": "Tweaked survival RPG with mod menu and unlocked features",
+      "localizedDescription": "Grim Soul is a dark fantasy survival RPG set in the cursed Plaguelands, where you explore dangerous forests, ancient ruins, and mysterious dungeons while crafting weapons, armor, and tools to stay alive. This enhanced build includes a mod menu that unlocks additional capabilities to make your survival experience more flexible and customizable.\n\nThe tweaked version provides access to a mod menu with features designed to enhance gameplay, including options to adjust resources, speed, and other survival mechanics. You can explore the world with greater freedom, tackle challenging dungeons with modified advantages, and progress through quests and events at your own pace. The mod menu is accessible in-game and allows you to toggle various enhancements on or off as needed.\n\nWhether you are a new survivor or a veteran of the Plaguelands, this build offers a modified way to experience the dark fantasy world of Grim Soul with added convenience and customization options.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17077.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17080.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17081.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17082.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17079.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17078.jpg"
+      ],
+      "category": "Games",
+      "version": "8.6.0",
+      "versionDate": "2026-12-16T22:54:46.592+00:00",
+      "versionDescription": "Updated to version 8.6.0 with the latest mod menu features and compatibility improvements for iOS.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17083.ipa",
+      "size": 427186456,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.6.0",
+          "date": "2026-12-16T22:54:46.592+00:00",
+          "localizedDescription": "Updated to version 8.6.0 with the latest mod menu features and compatibility improvements for iOS.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17083.ipa",
+          "size": 427186456,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Skull Up",
       "bundleIdentifier": "com.eu.euklqb",
       "developerName": "EFUN PIONEER COMPANY LIMITED",
@@ -30940,38 +30972,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11090.ipa",
           "size": 426562890,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Chat Smith AI Chatbot & Agent",
-      "bundleIdentifier": "co.vulcanlabs.moodtracker",
-      "developerName": "Chat Smith OpCo",
-      "subtitle": "Premium AI chatbot unlocked with unlimited chats and tools",
-      "localizedDescription": "Chat Smith is a powerful AI chatbot and assistant for work, study, and everyday life, built on advanced models like GPT-6 Sol, GPT-5.6, Claude Sonnet 5, Gemini 3, and more. This enhanced build unlocks Premium features, giving you full access to unlimited AI conversations and advanced tools without restrictions.\n\nWith Premium activated, you can chat freely with the AI, use creative tools, deep research, AI humanizer, AI detector, and logo design features. Simply complete the purchase flow and cancel to activate, then restart the app from the background to enjoy all unlocked capabilities.\n\nWhether you need an AI writer, coding assistant, or research companion, Chat Smith brings productivity tools together in one app, now with all premium benefits available.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11105.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11107.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11110.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11106.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11109.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11108.jpg"
-      ],
-      "category": "Productivity",
-      "version": "9.260928.1",
-      "versionDate": "2026-12-15T04:47:05.02+00:00",
-      "versionDescription": "Premium features unlocked in this version. Complete the purchase and cancel flow, then restart the app to activate unlimited AI chats and tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11111.ipa",
-      "size": 273312425,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "9.260928.1",
-          "date": "2026-12-15T04:47:05.02+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Complete the purchase and cancel flow, then restart the app to activate unlimited AI chats and tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11111.ipa",
-          "size": 273312425,
-          "minOSVersion": "10.0"
         }
       ]
     }
