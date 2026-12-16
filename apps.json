@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Stick War: Legacy",
+      "bundleIdentifier": "com.stickpage.stickwar",
+      "developerName": "Max Games Studios",
+      "subtitle": "Unlimited gold, gems, and fast build in this modded strategy game",
+      "localizedDescription": "Stick War: Legacy brings the classic web game to mobile, where you command stick figure armies in epic battles. This enhanced version includes unlimited gold and gems, along with a fast build feature, giving you the resources to dominate every match without grinding.\n\nWith unlimited gold and gems, you can instantly recruit units, upgrade your army, and unleash powerful spells. The fast build option lets you construct units and defenses at lightning speed, giving you a strategic edge over your opponents. Enjoy the full game with all its missions, game modes, and territories, now with the freedom to play without resource limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08123.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08126.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08130.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08122.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08125.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08129.jpg"
+      ],
+      "category": "Games",
+      "version": "2026.1.3458",
+      "versionDate": "2026-12-16T19:45:40.225+00:00",
+      "versionDescription": "Updated to version 2026.1.3458 with free store and mod menu functionality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15568.ipa",
+      "size": 80531837,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2026.1.3458",
+          "date": "2026-12-16T19:45:40.225+00:00",
+          "localizedDescription": "Updated to version 2026.1.3458 with free store and mod menu functionality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15568.ipa",
+          "size": 80531837,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AI Photo Generator, Art Maker",
       "bundleIdentifier": "com.amazinpro.photoEditerImageMaker",
       "developerName": "AmazinPro",
@@ -30903,38 +30935,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09471.ipa",
           "size": 81221717,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Mojo AI Video & Reels Editor",
-      "bundleIdentifier": "archery.storify",
-      "developerName": "Archery Inc.",
-      "subtitle": "Premium unlocked AI video editor with templates & stories",
-      "localizedDescription": "Mojo is a powerful AI video and reels editor designed for creating trending social content for Instagram, TikTok, and more. This enhanced build unlocks all premium features, giving you full access to professional video editing tools, ready-made templates, and story designs without any restrictions.\n\nWith premium activated, you can explore over 1,200 unique templates, add auto-captions, text effects, filters, and create grids. The app includes trending templates paired with popular sounds, making it easy to produce engaging videos and stories. All pro editing capabilities are available immediately, so you can resize and share your content to any social platform with a single tap.\n\nThis version is optimized for professional editing and design, offering a seamless experience for creating high-quality videos and reels. Whether you are a content creator or just getting started, Mojo provides the tools you need to stand out on social media.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09438.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09435.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09434.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09436.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09440.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09437.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.286.0",
-      "versionDate": "2026-12-15T02:31:31.757+00:00",
-      "versionDescription": "Premium features activated. Includes professional video editing, ready-made templates, and story designs.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09443.ipa",
-      "size": 172811589,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.286.0",
-          "date": "2026-12-15T02:31:31.757+00:00",
-          "localizedDescription": "Premium features activated. Includes professional video editing, ready-made templates, and story designs.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09443.ipa",
-          "size": 172811589,
-          "minOSVersion": "16.0"
         }
       ]
     }
