@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Heroine's Porter: Backpack RPG",
+      "bundleIdentifier": "com.villainchango.porter",
+      "developerName": "Jungho Jang",
+      "subtitle": "Backpack auto-battler RPG with one-hit kills & unlimited gold",
+      "localizedDescription": "Heroine's Porter: Backpack RPG is a roguelike backpack auto-battler where you pack items into a bag and your heroine fights on her own. This enhanced build adds a powerful set of gameplay modifiers that make every run effortless and rewarding.\n\nWith the included tweaks, you can defeat enemies in a single hit, become immune to death, take no damage, and guarantee victory in every battle. You also get unlimited gold to buy anything from the shop, so you can freely experiment with item combinations and heroines without any grind.\n\nPack wands, boomerangs, potions, and shields, merge identical items to level them up, and discover recipe combinations. Ten heroines and ten areas await, and with these enhancements you can enjoy the full experience without limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07985.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07983.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07988.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07998.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07995.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07984.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.9",
+      "versionDate": "2026-12-16T20:08:56.407+00:00",
+      "versionDescription": "Version 1.0.9 includes the mod menu with one-hit kills, death immunity, no damage, guaranteed wins, and unlimited gold.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15705.ipa",
+      "size": 211612109,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.9",
+          "date": "2026-12-16T20:08:56.407+00:00",
+          "localizedDescription": "Version 1.0.9 includes the mod menu with one-hit kills, death immunity, no damage, guaranteed wins, and unlimited gold.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15705.ipa",
+          "size": 211612109,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Watermark Maker & Photo Video",
       "bundleIdentifier": "com.foonaiapps.watermarker",
       "developerName": "Eilon Krauthammer",
@@ -30895,32 +30927,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09672.ipa",
           "size": 207169684,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Dragon Sinker: Descendants of Legend",
-      "bundleIdentifier": "org.nxnative.0100356009860000",
-      "developerName": "NXNative",
-      "subtitle": "Classic RPG adventure with retro party building",
-      "localizedDescription": "Dragon Sinker: Descendants of Legend is a classic role-playing game where you assemble a party of adventurers, explore a vast fantasy world, and battle through turn-based combat. This build is a Nintendo Switch game ported for iPhone 16 and newer devices, requiring iOS 26 or later.\n\nRecruit and customize a diverse team of heroes, each with unique classes and abilities. Delve into dungeons, uncover hidden treasures, and engage in strategic battles against formidable foes. The game features retro-inspired pixel art, an engaging storyline, and deep party management that lets you tailor your squad to your playstyle.\n\nThis version is optimized for modern iOS hardware and delivers the full adventure experience on your iPhone. No additional tweaks or modifications are included; it is the original game running natively on supported devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09671.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.3",
-      "versionDate": "2026-12-15T02:41:03.015+00:00",
-      "versionDescription": "Initial release of Dragon Sinker: Descendants of Legend for iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09673.ipa",
-      "size": 46786001,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.3",
-          "date": "2026-12-15T02:41:03.015+00:00",
-          "localizedDescription": "Initial release of Dragon Sinker: Descendants of Legend for iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09673.ipa",
-          "size": 46786001,
-          "minOSVersion": "26.0"
         }
       ]
     }
