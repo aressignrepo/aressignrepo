@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "AI Photo Generator AI Art",
+      "bundleIdentifier": "evolly.app.aiartgenerator",
+      "developerName": "Evolly App",
+      "subtitle": "AI art generator with premium features unlocked",
+      "localizedDescription": "AI Photo Generator AI Art lets you create stunning images from text prompts using advanced artificial intelligence. This enhanced build unlocks all premium features, allowing you to generate unlimited AI art without restrictions. Simply describe what you want to see, and the app will produce unique, high-quality artwork in seconds.\n\nAll paid features are unlocked in this version. You can access every style, filter, and generation mode without any purchase. The app includes crash fixes and stability improvements to ensure smooth performance on your device. No ads or interruptions while you create.\n\nExplore a wide range of artistic styles, from photorealistic to anime, oil painting, and more. Save and share your creations directly from the app. Perfect for artists, designers, and anyone who loves creative expression.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16100.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.1.2",
+      "versionDate": "2026-12-16T21:04:34.702+00:00",
+      "versionDescription": "Premium features unlocked. Includes crash fixes and stability improvements for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16101.ipa",
+      "size": 24496383,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2026-12-16T21:04:34.702+00:00",
+          "localizedDescription": "Premium features unlocked. Includes crash fixes and stability improvements for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16101.ipa",
+          "size": 24496383,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Soccer Superstar",
       "bundleIdentifier": "soccer.score.star",
       "developerName": "Real Free Soccer",
@@ -30930,38 +30956,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10076.ipa",
           "size": 188994740,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Sunrise Sunset Time SolarWatch",
-      "bundleIdentifier": "com.fifteenjugglers.solarwatch",
-      "developerName": "Fifteen Jugglers Software UG",
-      "subtitle": "Premium unlocked: accurate sun, eclipse & golden hour tools",
-      "localizedDescription": "SolarWatch is the ultimate companion for outdoor enthusiasts and photographers, providing accurate sunrise, sunset, twilight times, and solar eclipse information. This enhanced build unlocks all premium features, so you can plan your day with confidence and never miss a perfect moment.\n\nWith premium activated, you get full access to interactive maps, augmented reality mode, and customizable alerts to help you choose the best time and location for viewing and photography. The app includes accurate sun-tracking for your location, AR mode and map overlays for perfect photo planning, and convenient widgets for your Home Screen, Lock Screen, and Watch.\n\nExplore the new Map tab showing day, night, and twilight across the globe, zoom in to see 3D sunlight and shadows on buildings and mountains, and jump to sunrise, solar noon, sunset, or solstices. All premium capabilities are unlocked for a complete solar experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10063.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10068.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10064.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10066.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10065.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10067.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2026.29",
-      "versionDate": "2026-12-15T03:49:53.889+00:00",
-      "versionDescription": "Premium features activated. Includes accurate sun and eclipse data, interactive maps, AR mode, and customizable alerts.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10069.ipa",
-      "size": 76598807,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "2026.29",
-          "date": "2026-12-15T03:49:53.889+00:00",
-          "localizedDescription": "Premium features activated. Includes accurate sun and eclipse data, interactive maps, AR mode, and customizable alerts.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10069.ipa",
-          "size": 76598807,
-          "minOSVersion": "26.0"
         }
       ]
     }
