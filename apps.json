@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dawn of Ages: Medieval Warfare",
+      "bundleIdentifier": "com.stratospheregames.dawnofages",
+      "developerName": "BoomBit, Inc.",
+      "subtitle": "Medieval strategy with damage, defense, and god mode mods",
+      "localizedDescription": "Dawn of Ages: Medieval Warfare is a medieval strategy game where you build your kingdom, command armies, and engage in fierce battles. This enhanced version includes a mod menu that gives you powerful advantages: damage multiplier, defense multiplier, never die, dumb enemy, and premium unlocked.\n\nWith the damage multiplier, your attacks hit harder, while the defense multiplier makes your troops more resilient. The never die option ensures your units survive any battle, and the dumb enemy setting makes opponents less effective. Premium is unlocked, giving you access to all premium features without restrictions.\n\nEnjoy the game with these tweaks that let you dominate the battlefield and progress faster. Build your empire, upgrade your warriors, and conquer your enemies with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15825.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15826.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15830.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15829.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15828.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15827.jpg"
+      ],
+      "category": "Games",
+      "version": "4.4.0",
+      "versionDate": "2026-12-16T20:30:28.907+00:00",
+      "versionDescription": "Version 4.4.0 includes the mod menu with damage multiplier, defense multiplier, never die, dumb enemy, and premium unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15831.ipa",
+      "size": 1449733040,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.4.0",
+          "date": "2026-12-16T20:30:28.907+00:00",
+          "localizedDescription": "Version 4.4.0 includes the mod menu with damage multiplier, defense multiplier, never die, dumb enemy, and premium unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15831.ipa",
+          "size": 1449733040,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Magic Fill",
       "bundleIdentifier": "com.made.video.editor",
       "developerName": "Instasize Inc.",
@@ -30962,38 +30994,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09781.ipa",
           "size": 97497743,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "ArabiaWeather - First Weather App",
-      "bundleIdentifier": "com.arabiaweather.arabiaweather",
-      "developerName": "ArabiaWeather Inc.",
-      "subtitle": "Premium unlocked weather app with ad-free experience",
-      "localizedDescription": "ArabiaWeather is your global weather companion, delivering accurate forecasts for the Arab world and every corner of the globe. This enhanced build unlocks premium features and removes all advertisements, giving you a clean, uninterrupted weather experience.\n\nWith premium features activated, you can access detailed weather conditions, hourly forecasts, and personalized lifestyle recommendations without any distractions. The app supports both Arabic and English, and includes community features like Raseed to share weather experiences and predictions.\n\nEnjoy an ad-free interface with all premium capabilities unlocked, making it easier to stay informed and prepared for any weather, anywhere.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09789.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09791.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09790.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09793.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09794.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09792.jpg"
-      ],
-      "category": "Utilities",
-      "version": "6.0.16",
-      "versionDate": "2026-12-15T03:37:28.584+00:00",
-      "versionDescription": "Premium features activated and ads removed for an enhanced weather experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09795.ipa",
-      "size": 46013935,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "6.0.16",
-          "date": "2026-12-15T03:37:28.584+00:00",
-          "localizedDescription": "Premium features activated and ads removed for an enhanced weather experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09795.ipa",
-          "size": 46013935,
-          "minOSVersion": "15.6"
         }
       ]
     }
