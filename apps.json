@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Trophy Hunter: Sniper Game",
+      "bundleIdentifier": "trophy.hunter.hunting.games.sniper.shooting",
+      "developerName": "Ten Square Games S.A.",
+      "subtitle": "Hunting game with Animal Vitals ESP wallhack",
+      "localizedDescription": "Trophy Hunter is a competitive hunting and sniper game where you face off in 1v1 PvP duels, join Hunting Clubs, and test your precision across varied locations. This enhanced build includes a built-in Animal Vitals ESP hack that is always active, giving you extra sensory perception and wallhack visibility of target weak points at all times.\n\nWith Animal Vitals ESP enabled, you can see the vital areas of animals through obstacles, making every shot more accurate and helping you climb the ranks faster. The mod is injected directly into the game and requires no additional setup.\n\nEnjoy the core Trophy Hunter experience with a permanent tactical advantage that highlights weak points for cleaner, more efficient hunts.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16747.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16751.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16749.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16750.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16748.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16746.jpg"
+      ],
+      "category": "Games",
+      "version": "3.33.0",
+      "versionDate": "2026-12-16T22:08:44.666+00:00",
+      "versionDescription": "Initial release of the enhanced build featuring always-on Animal Vitals ESP for wallhack visibility of weak points.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16752.ipa",
+      "size": 242122708,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.33.0",
+          "date": "2026-12-16T22:08:44.666+00:00",
+          "localizedDescription": "Initial release of the enhanced build featuring always-on Animal Vitals ESP for wallhack visibility of weak points.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16752.ipa",
+          "size": 242122708,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Ultimate Photo Blender/Video",
       "bundleIdentifier": "com.goldeneagle.superImposeblender",
       "developerName": "Mobisoft Labs",
@@ -30931,38 +30963,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10776.ipa",
           "size": 39968082,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Paraphrasing Tool AI Rewriter",
-      "bundleIdentifier": "com.tr.paraphrasingtool.rewritertool.textrewriter",
-      "developerName": "talha rehman",
-      "subtitle": "Premium AI paraphrasing unlocked with unlimited modes",
-      "localizedDescription": "Paraphrasing Tool AI Rewriter is a powerful AI-powered writing assistant that helps you rephrase sentences, paragraphs, and entire articles with natural, context-aware results. This enhanced build unlocks all premium features, giving you unlimited access to every paraphrasing mode without restrictions.\n\nWith premium features activated, you can rephrase speech and text effortlessly. Enjoy unlimited AI paraphrasing modes including standard, fluency, formal, and more, with no word limits. The app understands context and meaning, delivering polished and engaging rewrites that go beyond simple synonym replacement.\n\nWhether you need to improve clarity, adjust tone, or rewrite content for any purpose, this version provides the full suite of premium tools at no cost. Experience seamless, high-quality paraphrasing for all your writing needs.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10749.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10751.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10750.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10752.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10754.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10753.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.7.6",
-      "versionDate": "2026-12-15T04:28:00.69+00:00",
-      "versionDescription": "Premium features activated. Unlimited paraphrasing modes and word limits unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10755.ipa",
-      "size": 10875247,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.7.6",
-          "date": "2026-12-15T04:28:00.69+00:00",
-          "localizedDescription": "Premium features activated. Unlimited paraphrasing modes and word limits unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10755.ipa",
-          "size": 10875247,
-          "minOSVersion": "17.0"
         }
       ]
     }
