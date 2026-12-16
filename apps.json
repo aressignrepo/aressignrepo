@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Idle Strikers",
+      "bundleIdentifier": "com.idlestrikers.game",
+      "developerName": "FISHIT",
+      "subtitle": "Idle soccer manager with unlimited coins and no ads",
+      "localizedDescription": "Idle Strikers is an idle soccer management game where you build your dream team from humble beginnings, scout better players, and climb the divisions. This enhanced build includes a coin-adding feature that lets you boost your in-game currency balance at any time, plus ad-skipping so you can play without interruptions.\n\nUse the added coins to invest in your scouting network, sign stronger players, and upgrade your squad faster. The ad-skip feature removes ads from the game, keeping your management sessions smooth and uninterrupted. Everything else in the game remains intact, so you can enjoy the full idle progression experience with these convenient tweaks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16322.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16325.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16323.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16324.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16327.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16326.jpg"
+      ],
+      "category": "Games",
+      "version": "3.2.1",
+      "versionDate": "2026-12-16T21:30:32.181+00:00",
+      "versionDescription": "Version 3.2.1 includes the coin-adding feature and ad-skipping tweak for a smoother idle soccer management experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16328.ipa",
+      "size": 106738058,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.2.1",
+          "date": "2026-12-16T21:30:32.181+00:00",
+          "localizedDescription": "Version 3.2.1 includes the coin-adding feature and ad-skipping tweak for a smoother idle soccer management experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16328.ipa",
+          "size": 106738058,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "The Story Maker - StoryArt",
       "bundleIdentifier": "com.goldeneagle.unfoldstorymaker",
       "developerName": "Mobisoft Labs",
@@ -30911,38 +30943,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10322.ipa",
           "size": 202968957,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Photoroom AI Photo & Video",
-      "bundleIdentifier": "com.dr1ven.eraser",
-      "developerName": "Photoroom",
-      "subtitle": "Premium unlocked AI photo editor with background removal",
-      "localizedDescription": "Photoroom is the AI-powered visual solution trusted by over 300 million users for creating professional product listings and video ads in minutes. This enhanced build unlocks all premium features, giving you full access to studio-quality AI tools without restrictions.\n\nWith premium activated, you can create and edit professional AI-powered images, remove backgrounds instantly, adjust colors, and generate studio-quality product photos in seconds. Preserve every detail, from logos to textures, with advanced AI that delivers consistent, professional results.\n\nBatch edit your entire product catalogue, create lifestyle images, ghost mannequins, flat lays, and product videos from a single photo. Connect to Shopify to manage and publish listings directly, and turn product photos into ready-to-share video ads with the Video Ad Maker.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10289.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10290.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10294.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10293.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10292.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10291.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2026.45.01",
-      "versionDate": "2026-12-15T04:03:31.121+00:00",
-      "versionDescription": "Premium features activated. Create and edit professional AI-powered images, remove backgrounds, adjust colors, and generate studio-quality product photos in seconds.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10295.ipa",
-      "size": 203361741,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "2026.45.01",
-          "date": "2026-12-15T04:03:31.121+00:00",
-          "localizedDescription": "Premium features activated. Create and edit professional AI-powered images, remove backgrounds, adjust colors, and generate studio-quality product photos in seconds.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10295.ipa",
-          "size": 203361741,
-          "minOSVersion": "18.0"
         }
       ]
     }
