@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo Booth Events",
+      "bundleIdentifier": "com.photoboothapp.photobooth",
+      "developerName": "Appcano LLC",
+      "subtitle": "Unlocked premium photo booth features for parties and events",
+      "localizedDescription": "Photo Booth Events turns any gathering into a memorable photo experience with customizable layouts, personalized text, backgrounds, stickers, and effects. This enhanced build unlocks premium features so you can access all customization options without restrictions. If the unlocked features do not appear immediately, close the app completely from the background and reopen it.\n\nEnjoy full access to all layouts, text options, background choices, stickers, and effects. Set up countdowns and instant previews for guests, and share photos via iMessage, social media, or personal messages. Perfect for weddings, birthdays, corporate events, graduations, and more.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15713.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15717.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15716.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15712.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15715.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15714.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.4.1",
+      "versionDate": "2026-12-16T20:11:09.453+00:00",
+      "versionDescription": "Unlocked premium features for full customization. If features do not appear, close the app from the background and reopen.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15718.ipa",
+      "size": 91712982,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-16T20:11:09.453+00:00",
+          "localizedDescription": "Unlocked premium features for full customization. If features do not appear, close the app from the background and reopen.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15718.ipa",
+          "size": 91712982,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Voidpet Dungeon",
       "bundleIdentifier": "com.voidpet.dungeon",
       "developerName": "Voidpet Inc.",
@@ -30893,38 +30925,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09690.ipa",
           "size": 1703639926,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "StepsApp Pedometer",
-      "bundleIdentifier": "com.gunthermarktl.stepapp",
-      "developerName": "StepsApp GmbH",
-      "subtitle": "Unlocked Pro step counter with goals, streaks & challenges",
-      "localizedDescription": "StepsApp turns your iPhone into a sleek and efficient step counter without any extra hardware. Just put your phone in your pocket and start walking. Set your goals, count your steps, and burn calories.\n\nThis enhanced build unlocks all premium features, giving you full access to advanced analytics, workout tracking with heart rate zones, challenges with friends and coworkers, leaderboards, groups, and more.\n\nJoin the world's largest walking community and stay motivated with streaks, awards, and beautiful charts. Track your activity automatically, sync with Apple Health, and enjoy Apple Watch support, widgets, dark mode, and customizable icons.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-03884.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03886.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03889.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03885.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03888.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-03887.jpg"
-      ],
-      "category": "Utilities",
-      "version": "8.16.0",
-      "versionDate": "2026-12-15T02:44:13.55+00:00",
-      "versionDescription": "Premium features activated. Count steps and calories with full access to all pro tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09687.ipa",
-      "size": 245769648,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "8.16.0",
-          "date": "2026-12-15T02:44:13.55+00:00",
-          "localizedDescription": "Premium features activated. Count steps and calories with full access to all pro tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09687.ipa",
-          "size": 245769648,
-          "minOSVersion": "15.0"
         }
       ]
     }
