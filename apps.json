@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Infinite Lives - KamoHacks",
+      "bundleIdentifier": "com.MDickie.InfiniteLives",
+      "developerName": "MDickie Limited",
+      "subtitle": "Premium unlocked: all in-app purchases free in this 3D superhero brawler",
+      "localizedDescription": "Infinite Lives is a 3D open-world superhero brawler where superhumans and subhumans clash for control of a shared universe. This enhanced build unlocks the full premium experience, giving you access to all in-app purchases without spending a cent.\n\nDive into a city dominated by supernatural violence, develop powers that make you more than human, and fight alongside or against hundreds of unique heroes and villains. The ambitious control system lets you chain wrestling-inspired combos and unleash a spectrum of abilities that are easy to learn but hard to master. With all premium content unlocked, you can explore every corner of the map, customize your character, and experience the complete game from the start.\n\nWhether you want to tell your own origin story or simply dominate the streets with your powers, this tweaked version removes paywalls so you can enjoy everything Infinite Lives offers.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17228.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17227.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17224.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17226.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17229.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17225.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.8",
+      "versionDate": "2026-12-16T23:19:21.557+00:00",
+      "versionDescription": "Initial release of the tweaked build with all premium in-app purchases unlocked. Based on version 1.0.8 with full game content accessible.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17230.ipa",
+      "size": 354714989,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-12-16T23:19:21.557+00:00",
+          "localizedDescription": "Initial release of the tweaked build with all premium in-app purchases unlocked. Based on version 1.0.8 with full game content accessible.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17230.ipa",
+          "size": 354714989,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Old School 3D",
       "bundleIdentifier": "com.MDickie.OldSchool",
       "developerName": "MDickie Limited",
@@ -30948,38 +30980,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11270.ipa",
           "size": 98019579,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Renovate AI - Home Remodel App",
-      "bundleIdentifier": "app.renovateai",
-      "developerName": "Trial and Error, Inc",
-      "subtitle": "AI home design with premium features unlocked",
-      "localizedDescription": "Renovate AI is a powerful home design and renovation app that lets you visualize interiors, exteriors, and landscapes using AI. This enhanced build unlocks all premium features, giving you full access to 3D home furniture design and advanced remodeling tools without any subscription fees.\n\nWith premium activated, you can explore endless room design possibilities, experiment with furniture layouts, colors, and materials, and create stunning 3D visualizations of your home projects. Simply tap Restore Purchases to activate the unlocked features and start designing your dream space immediately.\n\nThe app includes AI-powered room planning, home planning, and design tools for both interior and exterior projects. Whether you are planning a full renovation or just redesigning a single room, Renovate AI provides everything you need to bring your ideas to life.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11271.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11273.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11274.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11275.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11276.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11272.jpg"
-      ],
-      "category": "AI & Smart Tools",
-      "version": "5.2.9",
-      "versionDate": "2026-12-15T04:52:57.209+00:00",
-      "versionDescription": "Premium features activated. Includes 3D home furniture design tools and all AI remodeling capabilities unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11277.ipa",
-      "size": 58964429,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "5.2.9",
-          "date": "2026-12-15T04:52:57.209+00:00",
-          "localizedDescription": "Premium features activated. Includes 3D home furniture design tools and all AI remodeling capabilities unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11277.ipa",
-          "size": 58964429,
-          "minOSVersion": "16.4"
         }
       ]
     }
