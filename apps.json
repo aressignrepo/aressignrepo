@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Camera360-Selfie Editor",
+      "bundleIdentifier": "com.vstudio.camera360",
+      "developerName": "PinGuo Technology (HK) Co., Limited",
+      "subtitle": "Pro photo editing and selfie retouching with all features unlocked",
+      "localizedDescription": "Camera360 is a professional yet easy-to-use photo editing and selfie retouching app. This enhanced build unlocks all premium features and skips the payment page, giving you full access to every editing tool without any subscription or in-app purchase.\n\nUse Camera360 to retouch selfies with smooth skin, blemish removal, and natural-looking face and body reshaping. Apply a wide variety of filters, including Magic Sky, painting effects, anime styles, and cinematic movie filters. Add stickers and makeup to complete your look. All premium filters, stickers, and beautification tools are fully unlocked in this version.\n\nWith its intuitive interface and powerful editing suite, Camera360 makes it easy to turn any photo into a polished masterpiece. Enjoy unlimited access to all features with no paywalls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12903.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12908.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12904.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12907.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12905.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12906.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "10.02.34",
+      "versionDate": "2026-12-16T18:37:32.834+00:00",
+      "versionDescription": "All premium features unlocked and payment screen skipped for unrestricted access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15311.ipa",
+      "size": 395735037,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "10.02.34",
+          "date": "2026-12-16T18:37:32.834+00:00",
+          "localizedDescription": "All premium features unlocked and payment screen skipped for unrestricted access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15311.ipa",
+          "size": 395735037,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Crash Puzzle Hammer-San",
       "bundleIdentifier": "org.nxnative.0100d4902017c000",
       "developerName": "NXNative",
@@ -13017,38 +13049,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12914.ipa",
           "size": 19875551,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Camera360-Selfie Editor",
-      "bundleIdentifier": "com.vstudio.camera360",
-      "developerName": "PinGuo Technology (HK) Co., Limited",
-      "subtitle": "Pro photo editing and selfie retouching with all features unlocked",
-      "localizedDescription": "Camera360 is a professional yet easy-to-use photo editing and selfie retouching app. This enhanced build unlocks all premium features and skips the payment page, giving you full access to every editing tool without any subscription or in-app purchase.\n\nUse Camera360 to retouch selfies with smooth skin, blemish removal, and natural-looking face and body reshaping. Apply a wide variety of filters, including Magic Sky, painting effects, anime styles, and cinematic movie filters. Add stickers and makeup to complete your look. All premium filters, stickers, and beautification tools are fully unlocked in this version.\n\nWith its intuitive interface and powerful editing suite, Camera360 makes it easy to turn any photo into a polished masterpiece. Enjoy unlimited access to all features with no paywalls.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12903.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12908.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12904.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12907.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12905.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12906.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "10.02.33",
-      "versionDate": "2026-12-15T10:14:25.677+00:00",
-      "versionDescription": "Version 10.02.33 includes all premium features unlocked and the payment page bypassed, along with general bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12909.ipa",
-      "size": 360763109,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "10.02.33",
-          "date": "2026-12-15T10:14:25.677+00:00",
-          "localizedDescription": "Version 10.02.33 includes all premium features unlocked and the payment page bypassed, along with general bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12909.ipa",
-          "size": 360763109,
-          "minOSVersion": "10.0"
         }
       ]
     },
