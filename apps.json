@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Doomsday Hunters",
+      "bundleIdentifier": "org.nxnative.0100a2c00e916000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch roguelike shooter ported to iPhone",
+      "localizedDescription": "Doomsday Hunters is a fast-paced roguelike action shooter originally released for Nintendo Switch, now ported to iPhone. This build brings the full game to mobile, featuring procedurally generated levels, intense twin-stick combat, and a wide arsenal of weapons and upgrades.\n\nThis port is designed for iPhone 16 and newer models and requires iOS 26 or later. It includes the complete 1.1.0 version of the game with all core content, including multiple playable characters, boss fights, and endless replayability through randomized runs.\n\nNote: This is a Nintendo Switch game port, not an App Store release. Ensure your device meets the minimum requirements before installing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15307.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.1.0",
+      "versionDate": "2026-12-16T18:33:35.942+00:00",
+      "versionDescription": "Initial release of Doomsday Hunters version 1.1.0 for iPhone, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15308.ipa",
+      "size": 345305425,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-16T18:33:35.942+00:00",
+          "localizedDescription": "Initial release of Doomsday Hunters version 1.1.0 for iPhone, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15308.ipa",
+          "size": 345305425,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Last 4 Survive: The Outbreak",
       "bundleIdentifier": "org.nxnative.0100bf401e1a4000",
       "developerName": "NXNative",
@@ -30850,32 +30876,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08694.ipa",
           "size": 28237857,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Mosai DisCover",
-      "bundleIdentifier": "com.qiafang.player",
-      "developerName": "Qiafang",
-      "subtitle": "Ad-free movie streaming with Arabic subtitles",
-      "localizedDescription": "Mosai DisCover is a movie streaming app that lets you watch films with Arabic subtitle support. This enhanced build removes all advertisements for an uninterrupted viewing experience.\n\nEnjoy ad-free playback across the entire app, with Arabic subtitles available for movies. The tweaked version includes ad-blocking for both standard and Unity-based ad networks, ensuring a cleaner, smoother interface while you browse and watch.\n\nWhether you're catching up on the latest releases or exploring classics, Mosai DisCover delivers a distraction-free way to enjoy movies with Arabic subtitles.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1261/icon/APP-1261-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "3.0",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 3.0 removes all advertisements and includes ad-blocking for both standard and Unity ad networks, along with Arabic subtitle support for movie playback.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08703.ipa",
-      "size": 25720312,
-      "minOSVersion": "12.4",
-      "versions": [
-        {
-          "version": "3.0",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 3.0 removes all advertisements and includes ad-blocking for both standard and Unity ad networks, along with Arabic subtitle support for movie playback.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08703.ipa",
-          "size": 25720312,
-          "minOSVersion": "12.4"
         }
       ]
     }
