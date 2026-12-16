@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "GTA V Port",
+      "bundleIdentifier": "io.github.playgta5ios.app",
+      "developerName": "KamoHacks",
+      "subtitle": "Play GTA V on iPhone with mod support and performance boosts",
+      "localizedDescription": "GTA V Port brings the full Grand Theft Auto V experience directly to your iPhone. This enhanced build includes performance optimizations, mod support, and quality-of-life improvements to make playing on mobile smoother and more stable.\n\nVersion 1.4.4 introduces mission-specific enhancements like arrow indicators for the TV in Friend Request and button prompts for the phone camera in Scouting the Port. Performance is improved with about 17% less CPU usage at the same frame rate, reduced memory usage for leaves, fences, and smoke on iPhones before the 15 Pro, and fewer crashes during resolution changes or long sessions on 6-8 GB devices. Mod management is also upgraded: add-on cars no longer replace each other, mod changes apply on next start, unencrypted archives are skipped instead of stopping the game, and manually copied mods can be removed in Settings. Additional features include importing Story saves, a file access option when the folder picker fails, and subtitles positioned above the home bar.\n\nNote: Changing quality settings may affect gameplay and cause crashes; leave them at default or adjust based on your device's capabilities. Do not leave the app during downloading or unpacking files, as this will cancel the process.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17391.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.4.4",
+      "versionDate": "2026-12-16T23:32:54.8+00:00",
+      "versionDescription": "Version 1.4.4 adds mission-specific enhancements, performance improvements with lower CPU and memory usage, and better mod management including the ability to remove manually copied mods. Also includes Story save import and subtitle positioning fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17392.ipa",
+      "size": 89273522,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.4.4",
+          "date": "2026-12-16T23:32:54.8+00:00",
+          "localizedDescription": "Version 1.4.4 adds mission-specific enhancements, performance improvements with lower CPU and memory usage, and better mod management including the ability to remove manually copied mods. Also includes Story save import and subtitle positioning fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17392.ipa",
+          "size": 89273522,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Dragon City: KamoHacks",
       "bundleIdentifier": "es.socialpoint.dragoncity",
       "developerName": "Socialpoint",
@@ -30928,38 +30954,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11424.ipa",
           "size": 184681484,
           "minOSVersion": "16.6"
-        }
-      ]
-    },
-    {
-      "name": "Pixelcut AI Photo Editor",
-      "bundleIdentifier": "com.circular.pixels",
-      "developerName": "Pixelcut Inc.",
-      "subtitle": "Premium AI photo editor unlocked with background removal & more",
-      "localizedDescription": "Pixelcut is a powerful AI photo and video editor trusted by millions of creators. This enhanced build unlocks all premium features, giving you full access to advanced AI tools without any subscription. Edit and create images, modify them, and remove backgrounds using artificial intelligence.\n\nWith premium features activated, you can instantly remove backgrounds from photos or videos, use the Magic Eraser to delete unwanted objects, upscale low-resolution images to sharp HD, generate images and videos from text prompts, and batch edit up to 100 photos at once. Simply tap Restore Purchases to activate all premium capabilities.\n\nEnjoy a seamless editing experience with AI-powered tools designed to make your photos and videos stand out. Whether you're a professional designer or a casual creator, this unlocked version provides everything you need to create stunning visuals.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11413.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11412.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11415.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11411.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11410.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11414.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "0.46.5",
-      "versionDate": "2026-12-15T05:07:04.639+00:00",
-      "versionDescription": "Premium features activated. Edit and create images, modify them, and remove backgrounds using AI. Tap Restore Purchases to unlock all premium capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11416.ipa",
-      "size": 137676041,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "0.46.5",
-          "date": "2026-12-15T05:07:04.639+00:00",
-          "localizedDescription": "Premium features activated. Edit and create images, modify them, and remove backgrounds using AI. Tap Restore Purchases to unlock all premium capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11416.ipa",
-          "size": 137676041,
-          "minOSVersion": "15.0"
         }
       ]
     }
