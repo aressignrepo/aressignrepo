@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Instagram KamoHacks",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Instagram with RyukGram tweaks and enhanced tools",
+      "localizedDescription": "Instagram is the photo and video sharing app where you can connect with friends, share moments, and discover content from creators. This enhanced build includes the RyukGram tool, adding a suite of customization and utility features on top of the standard Instagram experience.\n\nWith RyukGram injected, you get access to additional tools that let you personalize your Instagram app, manage media more easily, and unlock extra options not found in the stock version. The tweak integrates directly into the app, providing a modified interface and enhanced functionality while keeping the familiar Instagram layout.\n\nThis version is based on Instagram 452.0.1 and includes the RyukGram tweak along with plugin injection support. Enjoy Instagram with added flexibility and tools for a more tailored experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17320.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17323.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17322.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17325.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17324.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17321.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "452.0.1",
+      "versionDate": "2026-12-16T23:28:32.87+00:00",
+      "versionDescription": "Initial release of Instagram KamoHacks based on version 452.0.1, featuring the RyukGram tool and plugin injection for enhanced functionality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17326.ipa",
+      "size": 360583278,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "452.0.1",
+          "date": "2026-12-16T23:28:32.87+00:00",
+          "localizedDescription": "Initial release of Instagram KamoHacks based on version 452.0.1, featuring the RyukGram tool and plugin injection for enhanced functionality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17326.ipa",
+          "size": 360583278,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Dragon Ball Z Dokkan Battle KamoHacks",
       "bundleIdentifier": "jp.co.bandainamcogames.BNGI0221",
       "developerName": "Bandai Namco Entertainment Inc.",
@@ -30935,38 +30967,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11358.ipa",
           "size": 233162546,
           "minOSVersion": "17.5"
-        }
-      ]
-    },
-    {
-      "name": "QIMA Value - Trading Signals",
-      "bundleIdentifier": "com.qima.finance",
-      "developerName": "QIMA Techhub Limited",
-      "subtitle": "Premium trading signals for stocks, gold & indices",
-      "localizedDescription": "QIMA Value is a comprehensive investment tool covering US stocks, gold, and global indices. This enhanced build activates premium features, giving you full access to real-time tracking, buy and sell signals, and instant alerts so you can seize market opportunities as they happen.\n\nWith premium unlocked, you get professional investment strategies, advisory services, and daily market insights. The app helps you make more systematic and professional decisions by explaining not just what to buy, but why, backed by multi-dimensional strategic models.\n\nMonitor live signals for US stocks, gold, and major indices like S&P 500 and Nasdaq. Receive immediate notifications when opportunities appear, and follow curated portfolios and strategies from professional advisors to build a more disciplined trading approach.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11345.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11348.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11347.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11350.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11349.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11346.jpg"
-      ],
-      "category": "Finance",
-      "version": "1.6.72",
-      "versionDate": "2026-12-15T04:59:38.164+00:00",
-      "versionDescription": "Premium features activated in version 1.6.72. Enjoy full access to real-time signals, alerts, and professional investment strategies.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11351.ipa",
-      "size": 55016589,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.6.72",
-          "date": "2026-12-15T04:59:38.164+00:00",
-          "localizedDescription": "Premium features activated in version 1.6.72. Enjoy full access to real-time signals, alerts, and professional investment strategies.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11351.ipa",
-          "size": 55016589,
-          "minOSVersion": "10.0"
         }
       ]
     }
