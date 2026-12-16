@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Cover Highlights - Logo Maker",
+      "bundleIdentifier": "com.storycover",
+      "developerName": "MK Apps Private Limited",
+      "subtitle": "Unlocked premium covers, logos & AI ringtone maker",
+      "localizedDescription": "Cover Highlights - Logo Maker helps you create beautiful story covers, vintage logos, and custom graphics for your profile and business. This enhanced build unlocks all premium features, giving you full access to the complete library of covers, backgrounds, fonts, and the new AI ringtone maker without any purchase required.\n\nWith the premium features unlocked, you can browse 1000+ cover combinations, use premium backgrounds, and apply great fonts to design custom story covers. The AI ringtone feature lets you create custom ringtones with text prompts, customize language, duration, voice, genre, and sound, then generate, trim, rename, and download your creations.\n\nAll paid content is available immediately after opening the app, so you can personalize your profile and make an impression on your followers without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16360.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16363.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16365.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16362.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16361.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16364.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.7.8",
+      "versionDate": "2026-12-16T21:35:54.363+00:00",
+      "versionDescription": "Premium features unlocked. Includes AI ringtone maker with text prompts, customization options, and download support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16366.ipa",
+      "size": 56320733,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6.7.8",
+          "date": "2026-12-16T21:35:54.363+00:00",
+          "localizedDescription": "Premium features unlocked. Includes AI ringtone maker with text prompts, customization options, and download support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16366.ipa",
+          "size": 56320733,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Magic Eraser Background Editor",
       "bundleIdentifier": "com.hhp.magicEraser",
       "developerName": "Alan Cushway",
@@ -30911,32 +30943,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10351.ipa",
           "size": 150171294,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Breath of the Wild",
-      "bundleIdentifier": "org.nxnative.01007EF00011E000",
-      "developerName": "Nintendo",
-      "subtitle": "Nintendo Switch adventure game with in-app data download",
-      "localizedDescription": "Breath of the Wild brings the acclaimed open-world adventure to iPhone. This build includes an in-app data downloader that fetches the required game files on first launch so you can start exploring right away.\n\nAfter opening the game, a prompt appears to download the game files. Tap Download and wait for the process to finish, then close and reopen the game to begin playing. The build is designed for iPhone 16 and newer devices running iOS 26 or later.\n\nThis is a game emulator-style package with an injected helper library that manages the initial data download and launch flow.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10279.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T04:05:25.41+00:00",
-      "versionDescription": "Initial release 1.0 with in-app game file download support. Requires iPhone 16 or newer and iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10280.ipa",
-      "size": 765384523,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T04:05:25.41+00:00",
-          "localizedDescription": "Initial release 1.0 with in-app game file download support. Requires iPhone 16 or newer and iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10280.ipa",
-          "size": 765384523,
-          "minOSVersion": "26.0"
         }
       ]
     }
