@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Just Survival Multiplayer - KamoHacks",
+      "bundleIdentifier": "com.zkgames.just.survival.multiplayer.online",
+      "developerName": "Kerem Korkmaz",
+      "subtitle": "Online survival with ESP hack: player boxes, distance, snap lines",
+      "localizedDescription": "Just Survival Multiplayer is an online open-world survival game where you gather resources, build and defend your base, and fight real players in first-person PvP. This enhanced build includes a KamoHacks mod menu that adds visual ESP tools to help you track other players in the wilderness.\n\nThe mod menu provides Player ESP to reveal enemy positions on your screen, ESP Box to display bounding boxes around players, ESP Distance to show how far away each player is, and ESP Snap Line to draw lines connecting you to nearby enemies. These tools make it easier to scout rival compounds, avoid ambushes, and plan raids with better awareness of nearby players.\n\nAll core gameplay remains intact: build fortified shelters, expand your base with storage and defenses, compete for valuable resources, and raid enemy compounds. The ESP features are designed for players who want an extra tactical edge in online survival sessions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16572.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16571.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16583.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16573.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16579.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16574.jpg"
+      ],
+      "category": "Games",
+      "version": "0.5.2",
+      "versionDate": "2026-12-16T22:00:46.582+00:00",
+      "versionDescription": "Initial release of Just Survival Multiplayer with KamoHacks mod menu featuring Player ESP, ESP Box, ESP Distance, and ESP Snap Line.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16584.ipa",
+      "size": 496326214,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.5.2",
+          "date": "2026-12-16T22:00:46.582+00:00",
+          "localizedDescription": "Initial release of Just Survival Multiplayer with KamoHacks mod menu featuring Player ESP, ESP Box, ESP Distance, and ESP Snap Line.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16584.ipa",
+          "size": 496326214,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Video Editor With Music!",
       "bundleIdentifier": "com.quick7store.videomusic",
       "developerName": "Himanshu Yadav",
@@ -30913,38 +30945,6 @@
           "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all AI and study tools.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10629.ipa",
           "size": 235406901,
-          "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Moon Phase Calendar Plus",
-      "bundleIdentifier": "nz.co.petesmith.moonphasefree",
-      "developerName": "Fascinating Projects",
-      "subtitle": "Premium unlocked moon phases, rise/set times & lunar alerts",
-      "localizedDescription": "Moon Phase Calendar Plus gives you accurate, location-based lunar information including the current moon phase, real-time appearance, moonrise and moonset times, and a countdown to the next lunar phase. This enhanced build unlocks all premium features so you can access every tool without restrictions.\n\nWith premium activated, you can view detailed moon simulations for any date, use the moon locator compass, and receive notifications for upcoming lunar events. The app provides a calendar view of moon phases for past and future months, along with precise rise and set times to help you plan your lunar activities.\n\nAll premium capabilities are fully unlocked in this version, giving you complete access to the app's advanced lunar tracking and notification features.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10634.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10631.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10630.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10633.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10635.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10632.jpg"
-      ],
-      "category": "Utilities",
-      "version": "8.12.1",
-      "versionDate": "2026-12-15T04:20:48.237+00:00",
-      "versionDescription": "Premium features activated. Includes accurate moon information, phase countdown, and lunar event notifications.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10636.ipa",
-      "size": 42220232,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "8.12.1",
-          "date": "2026-12-15T04:20:48.237+00:00",
-          "localizedDescription": "Premium features activated. Includes accurate moon information, phase countdown, and lunar event notifications.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10636.ipa",
-          "size": 42220232,
           "minOSVersion": "18.0"
         }
       ]
