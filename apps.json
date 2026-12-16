@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Rune Night",
+      "bundleIdentifier": "com.bantamforge.runenight",
+      "developerName": "min ki Hong",
+      "subtitle": "Survivor roguelike with damage, defense & speed mods",
+      "localizedDescription": "Rune Night is a survivor-style roguelike where you dodge endless swarms, purify defeated monsters to fight by your side, and build your power with every level up. This enhanced build adds a set of gameplay modifiers that let you tailor the challenge and progress faster.\n\nInside this version you can activate a damage multiplier to hit enemies harder, a defense multiplier to withstand more punishment, and a game speed multiplier to speed up or slow down the action. You can also add currencies to your balance and enjoy the game without any advertisements interrupting your runs.\n\nAll modifiers are designed to give you more control over your survivor experience while keeping the core loop of dodging, purifying, and growing your legion intact.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06636.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06637.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06639.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06640.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06641.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06638.jpg"
+      ],
+      "category": "Games",
+      "version": "1.2.2",
+      "versionDate": "2026-12-16T19:55:16.243+00:00",
+      "versionDescription": "Version 1.2.2 includes the mod menu with damage and defense multipliers, currency addition, game speed control, and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15607.ipa",
+      "size": 289479121,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-12-16T19:55:16.243+00:00",
+          "localizedDescription": "Version 1.2.2 includes the mod menu with damage and defense multipliers, currency addition, game speed control, and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15607.ipa",
+          "size": 289479121,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Merge Sweets",
       "bundleIdentifier": "com.spcomes.emerge",
       "developerName": "Springcomes Co., Ltd.",
@@ -30895,38 +30927,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09535.ipa",
           "size": 59314773,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Serializd Premium",
-      "bundleIdentifier": "org.name.serializdmobile",
-      "developerName": "Serializd",
-      "subtitle": "Track TV shows with premium features unlocked",
-      "localizedDescription": "Serializd is the ultimate TV tracking app that lets you log every series you've watched, are watching, or want to watch. This enhanced build unlocks premium features, giving you full access to personalized notifications for the latest series and new movies, so you never miss an episode or release date.\n\nWith premium activated, you can rate individual episodes, seasons, or entire series, write reviews, and join discussions with a vibrant community of TV fans. Discover your next binge with trending, highly rated, and anticipated shows, and follow friends to see what everyone is watching.\n\nStay on top of upcoming episodes and release dates with personalized alerts, and enjoy an ad-free experience with all premium capabilities unlocked.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09522.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09525.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09526.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09524.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09527.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09523.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "1.1009",
-      "versionDate": "2026-12-15T02:34:09.432+00:00",
-      "versionDescription": "Premium features activated. Get alerts for the latest series and new movies.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09528.ipa",
-      "size": 80623605,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "1.1009",
-          "date": "2026-12-15T02:34:09.432+00:00",
-          "localizedDescription": "Premium features activated. Get alerts for the latest series and new movies.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09528.ipa",
-          "size": 80623605,
-          "minOSVersion": "15.1"
         }
       ]
     }
