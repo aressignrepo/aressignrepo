@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Little Kitty, Big City - KamoHacks",
+      "bundleIdentifier": "com.doubledaggerstudio.littlekittybigcity",
+      "developerName": "Double Dagger Studio",
+      "subtitle": "Full game unlocked, no in-app purchase needed",
+      "localizedDescription": "Little Kitty, Big City is a charming adventure game where you play as a curious cat exploring a vibrant city, making friends with stray animals, wearing delightful hats, and causing a little chaos along the way. This enhanced build unlocks the full game from the start, giving you immediate access to all content without any in-app purchase.\n\nWith the full game unlocked, you can enjoy the entire adventure, including the exclusive mobile AR feature that brings Little Kitty into the real world. All progress carries over, and there are no subscriptions or additional payments required. Explore every corner of the city, collect Shinies, and help Kitty find a way back home.\n\nThis version includes the complete game experience with no restrictions, allowing you to dive straight into the fun without any paywalls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17583.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17585.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17584.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17580.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17582.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17581.jpg"
+      ],
+      "category": "Games",
+      "version": "1261008.7592",
+      "versionDate": "2026-12-16T23:55:22.839+00:00",
+      "versionDescription": "Initial release of the fully unlocked version, providing access to the entire game without any in-app purchases.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17586.ipa",
+      "size": 627600543,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1261008.7592",
+          "date": "2026-12-16T23:55:22.839+00:00",
+          "localizedDescription": "Initial release of the fully unlocked version, providing access to the entire game without any in-app purchases.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17586.ipa",
+          "size": 627600543,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Grow Swordmaster KamoHacks",
       "bundleIdentifier": "com.pixelstar.gsm",
       "developerName": "gitae park",
@@ -30881,38 +30913,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11675.ipa",
           "size": 412100092,
           "minOSVersion": "16.1"
-        }
-      ]
-    },
-    {
-      "name": "Videoleap AI Video Editor",
-      "bundleIdentifier": "com.lightricks.Enlight-Video",
-      "developerName": "Lightricks Ltd.",
-      "subtitle": "Premium unlocked AI video editor with cinematic effects",
-      "localizedDescription": "Videoleap is a professional AI-powered video editor that makes it easy to create stunning content with cinematic effects, cutting and merging tools, green screen backgrounds, and advanced editing features. This enhanced build unlocks all premium features so you can access the full creative toolkit without restrictions.\n\nWith premium activated, you can use the complete AI video editor to apply incredible effects, transform video styles, and work with premade templates. Enjoy advanced tools like green screen compositing, professional transitions, filters, music and audio effects, and more to produce high-quality videos for Reels, TikToks, YouTube Shorts, or any platform.\n\nCreate from scratch or start with ready-to-use templates, then customize every detail with the intuitive editor. Whether you are making short-form content or longer videos, Videoleap gives you the power to edit like a pro.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11648.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11651.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11650.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11649.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11653.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11652.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2.87.1",
-      "versionDate": "2026-12-15T05:21:55.95+00:00",
-      "versionDescription": "Premium features activated in this build. Enjoy the full AI video editor with cinematic effects, green screen, and advanced tools for professional content creation.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11656.ipa",
-      "size": 392169656,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.87.1",
-          "date": "2026-12-15T05:21:55.95+00:00",
-          "localizedDescription": "Premium features activated in this build. Enjoy the full AI video editor with cinematic effects, green screen, and advanced tools for professional content creation.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11656.ipa",
-          "size": 392169656,
-          "minOSVersion": "15.0"
         }
       ]
     }
