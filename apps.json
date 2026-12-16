@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Harvester Survival: Action RPG",
+      "bundleIdentifier": "com.Hyperfun.HarvesterActionRPG",
+      "developerName": "tran anh tuan",
+      "subtitle": "Modded action RPG with unlimited currency, god mode & max damage",
+      "localizedDescription": "Harvester Survival: Action RPG is a top-down action roguelike where you fight through mutant hordes, master a deep perk tree, and turn monsters into allies. This enhanced build includes a mod menu that unlocks unlimited currency, prevents death, and maximizes your damage output.\n\nWith the mod menu enabled, you can spend freely to upgrade your sanctuary and team, stay alive through any encounter against mutant swarms, and deal maximum damage in every battle. The core game remains intact, including the Dynamon pet system, loot and crafting, and the roguelike perk tree, now made more accessible and less punishing.\n\nWhether you want to experiment with builds or simply enjoy the power fantasy, these tweaks let you progress without grinding and survive even the toughest fights.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16061.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16062.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16064.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16060.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16065.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16063.jpg"
+      ],
+      "category": "Games",
+      "version": "3.3",
+      "versionDate": "2026-12-16T20:57:05.931+00:00",
+      "versionDescription": "Version 3.3 includes the mod menu with unlimited currency, no death, and maximum damage, along with minor bug fixes and improvements to the roguelike mode perk tree.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16066.ipa",
+      "size": 196256046,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.3",
+          "date": "2026-12-16T20:57:05.931+00:00",
+          "localizedDescription": "Version 3.3 includes the mod menu with unlimited currency, no death, and maximum damage, along with minor bug fixes and improvements to the roguelike mode perk tree.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16066.ipa",
+          "size": 196256046,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Lum: AI Social Content Creator",
       "bundleIdentifier": "max-nechaev.content-app",
       "developerName": "Maksim Nechaev",
@@ -30942,38 +30974,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10003.ipa",
           "size": 98942637,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "GPTalk AI Chat Assistant",
-      "bundleIdentifier": "labs.mehmet.gptalk",
-      "developerName": "TAMERZA LLC",
-      "subtitle": "Premium AI chat unlocked with smart assistant features",
-      "localizedDescription": "GPTalk is an AI-powered chat assistant that lets you have natural conversations with an intelligent virtual companion. This enhanced build unlocks all premium features, giving you full access to the smart AI assistant without any restrictions.\n\nWith the premium features activated, you can chat freely with the AI, ask questions, get help with tasks, and explore a wide range of topics. The app is designed to provide fast, accurate, and helpful responses, making it a powerful tool for productivity, learning, and everyday assistance.\n\nThis version is compatible with iOS 17.6 and above, ensuring smooth performance on the latest devices. Enjoy an ad-free, fully unlocked experience with all premium capabilities included.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10011.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10012.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10016.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10014.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10013.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10015.jpg"
-      ],
-      "category": "AI & Smart Tools",
-      "version": "1.9.13",
-      "versionDate": "2026-12-15T03:46:37.682+00:00",
-      "versionDescription": "Premium features activated. Chat with the AI smart assistant. Compatibility with iOS 17.6 and above.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10017.ipa",
-      "size": 135782194,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "1.9.13",
-          "date": "2026-12-15T03:46:37.682+00:00",
-          "localizedDescription": "Premium features activated. Chat with the AI smart assistant. Compatibility with iOS 17.6 and above.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10017.ipa",
-          "size": 135782194,
-          "minOSVersion": "17.6"
         }
       ]
     }
