@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Warbox Sandbox",
+      "bundleIdentifier": "com.MadarGames.WarboxSandbox",
+      "developerName": "Savva Madar",
+      "subtitle": "Battle simulator with premium unlocked and full access",
+      "localizedDescription": "Warbox Sandbox is the ultimate battle simulator where you control epic clashes across time periods. Mix warriors and weapons from different eras to see who reigns supreme, and jump into the action firsthand. This enhanced build unlocks the premium tier, giving you full access to all features without restrictions.\n\nWith premium unlocked, you can enjoy every faction, unit, and tool the game offers. Create intense battles, experiment with endless combinations, and rewrite history as you become a legend. The mod removes all paywalls, so you can dive straight into the chaos and unleash your creativity.\n\nWhether you pit ancient warriors against modern soldiers or stage massive historical showdowns, Warbox Sandbox delivers unlimited sandbox fun. This tweaked version ensures you experience everything the game has to offer from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17282.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17279.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17283.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17280.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17278.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17281.jpg"
+      ],
+      "category": "Games",
+      "version": "1.91.7",
+      "versionDate": "2026-12-16T23:27:00.75+00:00",
+      "versionDescription": "Premium features fully unlocked in this build. Includes all factions and units with no restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17284.ipa",
+      "size": 579164477,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.91.7",
+          "date": "2026-12-16T23:27:00.75+00:00",
+          "localizedDescription": "Premium features fully unlocked in this build. Includes all factions and units with no restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17284.ipa",
+          "size": 579164477,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "The Eminence in Shadow RPG",
       "bundleIdentifier": "com.crunchyroll.eminenceinshadowrpg",
       "developerName": "Crunchyroll Games, LLC",
@@ -30929,38 +30961,6 @@
           "localizedDescription": "Premium features activated. All features are automatically enabled, bypassing the purchase page.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11337.ipa",
           "size": 148780581,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Chat Smith AI Chatbot & Agent",
-      "bundleIdentifier": "co.vulcanlabs.moodtracker",
-      "developerName": "Chat Smith OpCo",
-      "subtitle": "Premium unlocked AI chatbot with unlimited chats and tools",
-      "localizedDescription": "Chat Smith is a powerful AI chatbot and assistant for work, study, and everyday life, built on advanced models like GPT-6 Sol, GPT-5.6, GPT-5, GPT-4, Claude Sonnet 5, Gemini 3, DeepSeek V4, and Grok-4.5. This enhanced build activates premium features, giving you unlimited AI chats and access to creative tools, deep research, and more without restrictions.\n\nWith premium unlocked, you can chat freely with the AI, use the AI Humanizer to make text sound natural, detect AI-generated content, and design logos with the AI logo generator. The app brings all your productivity tools together in one place, helping you write, create, research, and plan more efficiently.\n\nSimply complete the in-app purchase flow and restart the app to enjoy the full premium experience. No ads or limitations—just smarter conversations and better answers.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11329.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11331.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11330.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11334.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11333.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11332.jpg"
-      ],
-      "category": "Productivity",
-      "version": "8.260921.1",
-      "versionDate": "2026-12-15T04:58:42.084+00:00",
-      "versionDescription": "Premium features activated in this build. Complete the purchase flow and restart the app to unlock unlimited AI chats and all creative tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11335.ipa",
-      "size": 271688770,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "8.260921.1",
-          "date": "2026-12-15T04:58:42.084+00:00",
-          "localizedDescription": "Premium features activated in this build. Complete the purchase flow and restart the app to unlock unlimited AI chats and all creative tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11335.ipa",
-          "size": 271688770,
           "minOSVersion": "10.0"
         }
       ]
