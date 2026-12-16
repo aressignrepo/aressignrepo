@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Subway Surfers KamoHacks",
+      "bundleIdentifier": "com.kiloo.subwaysurfers",
+      "developerName": "Sybo Games ApS",
+      "subtitle": "Subway Surfers with free store, unlocked outfits & custom jump",
+      "localizedDescription": "Subway Surfers is the endless runner where you dash, dodge trains, and outrun the Guard with Jake, Tricky, and Fresh. This enhanced build includes a set of gameplay modifications that unlock store items, character outfits, and movement controls for a more flexible experience.\n\nThe modded build features a free store that lets you access items without in-app purchases, unlocks character outfits, and adds a custom jump height option so you can adjust how high your character leaps. It also includes a No Clip mode that lets you pass through obstacles; to end the level, swipe left until you get dizzy, then swipe again to lose. All core Subway Surfers gameplay remains intact, including hoverboards, jetpacks, and high-speed train grinding.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16664.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16663.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16666.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16665.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16661.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16662.jpg"
+      ],
+      "category": "Games",
+      "version": "3.71.10",
+      "versionDate": "2026-12-16T22:04:02.291+00:00",
+      "versionDescription": "Updated to version 3.71.10 with the KamoHacks modifications, including free store access, unlocked character outfits, custom jump height, and No Clip mode.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16672.ipa",
+      "size": 252910303,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.71.10",
+          "date": "2026-12-16T22:04:02.291+00:00",
+          "localizedDescription": "Updated to version 3.71.10 with the KamoHacks modifications, including free store access, unlocked character outfits, custom jump height, and No Clip mode.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16672.ipa",
+          "size": 252910303,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "PICSPLAY 2 - Photo Editor",
       "bundleIdentifier": "com.jellybus.PicsPlay2",
       "developerName": "JellyBus Inc.",
@@ -30920,38 +30952,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10665.ipa",
           "size": 106819651,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Radarbot Speed Camera GPS",
-      "bundleIdentifier": "com.iteration-mobile.radarbot-free-ww",
-      "developerName": "Iteration Mobile S.L",
-      "subtitle": "Premium unlocked radar & speed camera alerts with offline maps",
-      "localizedDescription": "Radarbot is your essential driving companion for real-time alerts and offline detection of speed cameras, radar locations, and traffic enforcement zones. This enhanced build unlocks all premium features, giving you full access to comprehensive speed camera alerts, real-time traffic updates, and specific speed limit notifications for cars, motorcycles, trucks, and commercial vehicles.\n\nWith premium activated, you can detect fixed speed cameras, speed trap hotspots, tunnel cameras, average speed cameras, red light cameras, and school zone cameras. The app also alerts you to dangerous driving areas, seat belt and cell phone use cameras, potholes, and speed bumps. Simply tap restore purchases to activate all premium features.\n\nDrive more peacefully and avoid fines with clear warnings before reaching enforcement points. Radarbot works in any country and supports offline maps, so you stay protected even without an internet connection.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10660.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10657.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10662.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10661.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10659.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10658.jpg"
-      ],
-      "category": "Utilities",
-      "version": "9.47",
-      "versionDate": "2026-12-15T04:22:37.238+00:00",
-      "versionDescription": "Premium features activated. Detect camera and radar locations, including speed cameras and traffic enforcement zones. Tap restore purchases to unlock all premium functionality.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10664.ipa",
-      "size": 146343254,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "9.47",
-          "date": "2026-12-15T04:22:37.238+00:00",
-          "localizedDescription": "Premium features activated. Detect camera and radar locations, including speed cameras and traffic enforcement zones. Tap restore purchases to unlock all premium functionality.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10664.ipa",
-          "size": 146343254,
-          "minOSVersion": "15.0"
         }
       ]
     }
