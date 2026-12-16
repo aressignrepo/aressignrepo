@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PewDiePie's Tuber Simulator",
+      "bundleIdentifier": "com.outerminds.tubular",
+      "developerName": "Outerminds Inc.",
+      "subtitle": "Unlimited money, subs & views in this idle streamer sim",
+      "localizedDescription": "PewDiePie's Tuber Simulator lets you live the life of a streamer, making videos, going viral, and growing your channel from a bedroom vlogger to a famous influencer. This enhanced build comes with unlimited dollars, unlimited subscribers, and unlimited views, so you can progress faster and unlock everything without the grind.\n\nWith these mods, you can freely purchase gear, decorate your studio, and climb the rankings without worrying about resources. The unlimited subscribers and views help you complete quests and reach milestones quickly, while the core idle gameplay remains intact. Build up to four themed rooms, style your Tuber, and participate in community events with no limits holding you back.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06937.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06935.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06936.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06938.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06940.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06939.jpg"
+      ],
+      "category": "Games",
+      "version": "2.93.1",
+      "versionDate": "2026-12-16T20:20:08.213+00:00",
+      "versionDescription": "Updated to version 2.93.1 with unlimited dollars, subscribers, and views enabled.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15792.ipa",
+      "size": 219832098,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.93.1",
+          "date": "2026-12-16T20:20:08.213+00:00",
+          "localizedDescription": "Updated to version 2.93.1 with unlimited dollars, subscribers, and views enabled.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15792.ipa",
+          "size": 219832098,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Refine: Video & Photo Editor",
       "bundleIdentifier": "fl.photo.editor",
       "developerName": "FireArc Technologies Ltd.",
@@ -30958,32 +30990,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09736.ipa",
           "size": 11050021,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Ready or Nowhere",
-      "bundleIdentifier": "org.nxnative.0100aaf02813c000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game ported to iPhone 16 and newer",
-      "localizedDescription": "Ready or Nowhere is a Nintendo Switch game brought to iPhone as a standalone IPA. This build is specifically ported for iPhone 16 and newer models and requires iOS 26 or later to run.\n\nExperience the full game on supported devices with no additional tweaks or modifications included. The IPA is ready to install and play on compatible hardware.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09714.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T03:35:10.09+00:00",
-      "versionDescription": "Initial release of Ready or Nowhere for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09715.ipa",
-      "size": 1138151778,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T03:35:10.09+00:00",
-          "localizedDescription": "Initial release of Ready or Nowhere for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09715.ipa",
-          "size": 1138151778,
-          "minOSVersion": "26.0"
         }
       ]
     }
