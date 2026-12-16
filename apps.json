@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Rise & Loot: Idle Hero RPG",
+      "bundleIdentifier": "com.riseloop.idlerpg",
+      "developerName": "Ngoc Minh Le",
+      "subtitle": "Idle hero RPG with god mode and one-hit kills",
+      "localizedDescription": "Rise & Loot: Idle Hero RPG is an auto-battler where you fight wave after wave of enemies, collect loot, and build a powerful hero to defeat the Guardians. This enhanced build includes two major gameplay modifications: your hero never dies, allowing you to survive any encounter, and you can defeat enemies instantly with a single hit.\n\nWith these tweaks, you can breeze through levels, collect gear and cards without the risk of defeat, and experiment with different builds freely. The core game remains intact, featuring 193 run cards, 8 gear slots across 7 rarities, and automatic battles with strategic card choices between waves. The modifications simply remove the challenge of dying and make combat instantaneous, letting you focus on loot collection and hero progression.\n\nThis version is ideal for players who want to enjoy the game's progression and loot systems without the grind or difficulty. All original content, including mini-bosses, bosses, pets, and skills, is available and unaffected by the tweaks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15720.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15719.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15724.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15721.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15723.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15722.jpg"
+      ],
+      "category": "Games",
+      "version": "1.2.6",
+      "versionDate": "2026-12-16T20:11:42.081+00:00",
+      "versionDescription": "Initial release of the modified build featuring god mode and one-hit kill tweaks for version 1.2.6.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15725.ipa",
+      "size": 116094114,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.2.6",
+          "date": "2026-12-16T20:11:42.081+00:00",
+          "localizedDescription": "Initial release of the modified build featuring god mode and one-hit kill tweaks for version 1.2.6.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15725.ipa",
+          "size": 116094114,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Booth Events",
       "bundleIdentifier": "com.photoboothapp.photobooth",
       "developerName": "Appcano LLC",
@@ -30898,32 +30930,6 @@
           "localizedDescription": "Initial release of the Nintendo Switch port for DRAGON BALL: Sparking! ZERO. Includes the first-launch file download flow and setup tweak for iPhone 16 and newer on iOS 26+.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09692.ipa",
           "size": 773248422,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "AirStrike Command: Tactical Assault Operation",
-      "bundleIdentifier": "org.nxnative.0100fc301fb3e000",
-      "developerName": "NxNative",
-      "subtitle": "Tactical air combat game for iPhone 16 and iOS 26+",
-      "localizedDescription": "AirStrike Command: Tactical Assault Operation is a tactical air combat game that puts you in command of precision strike missions. This build is a Nintendo Switch game ported for iPhone 16 and newer devices, requiring iOS 26 or later to run.\n\nTake control of advanced aircraft and execute high-stakes assault operations with strategic planning and real-time action. The game delivers a focused tactical experience built for modern iPhone hardware, with no additional tweaks or modifications applied to this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09689.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T02:50:20.237+00:00",
-      "versionDescription": "Initial release version 1.0.0 of the Nintendo Switch port, compatible with iPhone 16 and newer running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09690.ipa",
-      "size": 1703639926,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T02:50:20.237+00:00",
-          "localizedDescription": "Initial release version 1.0.0 of the Nintendo Switch port, compatible with iPhone 16 and newer running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09690.ipa",
-          "size": 1703639926,
           "minOSVersion": "26.0"
         }
       ]
