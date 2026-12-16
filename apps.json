@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "SCRL Photo Collage Maker",
+      "bundleIdentifier": "com.dopedevelopment.Panels",
+      "developerName": "SCRL AB",
+      "subtitle": "Premium unlocked photo collage maker with pro editing tools",
+      "localizedDescription": "SCRL is the top-rated photo collage maker that turns your favorite memories into aesthetic collages, Instagram carousels, and stand-out photo dumps. This enhanced build unlocks all premium features, giving you full access to professional design and image editing tools without restrictions.\n\nWith premium activated, you can create designs and edit images in a professional way. Enjoy the complete collection of collage, carousel, and story templates, along with advanced editing capabilities that let you drag, resize, and layer photos freely on an open canvas or snap them into clean grids.\n\nIf premium features do not activate immediately, simply restart the app to apply the unlock.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09585.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09589.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09588.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09586.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09587.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09590.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "9.69",
+      "versionDate": "2026-12-16T18:25:52.019+00:00",
+      "versionDescription": "Premium features unlocked for full access to editing and arrangement tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15293.ipa",
+      "size": 110170858,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "9.69",
+          "date": "2026-12-16T18:25:52.019+00:00",
+          "localizedDescription": "Premium features unlocked for full access to editing and arrangement tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15293.ipa",
+          "size": 110170858,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Lightroom Photo Editor & Video",
       "bundleIdentifier": "com.adobe.lrmobilephone",
       "developerName": "Adobe Inc.",
@@ -18935,38 +18967,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11661.ipa",
           "size": 333653080,
           "minOSVersion": "16.1"
-        }
-      ]
-    },
-    {
-      "name": "SCRL Photo Collage Maker",
-      "bundleIdentifier": "com.dopedevelopment.Panels",
-      "developerName": "SCRL AB",
-      "subtitle": "Premium unlocked photo collage maker with pro editing tools",
-      "localizedDescription": "SCRL is the top-rated photo collage maker that turns your favorite memories into aesthetic collages, Instagram carousels, and stand-out photo dumps. This enhanced build unlocks all premium features, giving you full access to professional design and image editing tools without restrictions.\n\nWith premium activated, you can create designs and edit images in a professional way. Enjoy the complete collection of collage, carousel, and story templates, along with advanced editing capabilities that let you drag, resize, and layer photos freely on an open canvas or snap them into clean grids.\n\nIf premium features do not activate immediately, simply restart the app to apply the unlock.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09585.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09589.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09588.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09586.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09587.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09590.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "9.68",
-      "versionDate": "2026-12-15T05:21:42.149+00:00",
-      "versionDescription": "Version 9.68 includes all premium features unlocked, along with general bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11676.ipa",
-      "size": 108352869,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "9.68",
-          "date": "2026-12-15T05:21:42.149+00:00",
-          "localizedDescription": "Version 9.68 includes all premium features unlocked, along with general bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11676.ipa",
-          "size": 108352869,
-          "minOSVersion": "16.0"
         }
       ]
     },
