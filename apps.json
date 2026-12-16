@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Hill Climb Racing 3",
+      "bundleIdentifier": "com.fingersoft.hillclimbracing3",
+      "developerName": "Fingersoft",
+      "subtitle": "Modded racing with always first, fuel freeze, bot control",
+      "localizedDescription": "Hill Climb Racing 3 is the latest physics-driven racing game from Fingersoft, featuring Bill Newton in wild hill-climbing action. This enhanced build includes a mod menu that gives you an unfair advantage in every race.\n\nWith the mod menu, you can always finish in first place, freeze your fuel so you never run out, and control the speed of opponent bots. You can also freeze bots in place to keep them from competing, and enjoy unlimited boost that never depletes. These tweaks let you dominate both single-player and multiplayer modes with ease.\n\nWhether you're climbing hills in Adventure mode or racing rivals in Elimination, this modded version ensures you stay ahead of the pack. The game also includes real-time online multiplayer, but with these enhancements, you'll be unstoppable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16070.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16069.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16071.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16067.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16072.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16068.jpg"
+      ],
+      "category": "Games",
+      "version": "0.33.3",
+      "versionDate": "2026-12-16T20:59:53+00:00",
+      "versionDescription": "Updated to version 0.33.3 with the mod menu including always first, fuel freeze, bot speed control, bot freeze, and unlimited boost.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16073.ipa",
+      "size": 635341860,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "0.33.3",
+          "date": "2026-12-16T20:59:53+00:00",
+          "localizedDescription": "Updated to version 0.33.3 with the mod menu including always first, fuel freeze, bot speed control, bot freeze, and unlimited boost.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16073.ipa",
+          "size": 635341860,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Harvester Survival: Action RPG",
       "bundleIdentifier": "com.Hyperfun.HarvesterActionRPG",
       "developerName": "tran anh tuan",
@@ -30942,38 +30974,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10010.ipa",
           "size": 127026084,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Reveri Relief in Minutes",
-      "bundleIdentifier": "com.reveri.reverihealth",
-      "developerName": "Reveri Health",
-      "subtitle": "Premium unlocked self-hypnosis for stress, pain & sleep",
-      "localizedDescription": "Reveri offers guided, interactive self-hypnosis sessions developed with Stanford's Dr. David Spiegel to reduce stress, relieve pain, and improve sleep without drugs or side effects. This enhanced build unlocks all premium features, giving you full access to the complete library of clinically-based sessions that adapt to you in real time for fast results.\n\nWith premium activated, you can explore every guided session designed to help your mind directly change how your body feels. The experience asks what you need and adjusts moment by moment, so you can close your eyes, answer a few questions, and let your mind calm your body. No ads, no limitations, just the full therapeutic experience.\n\nBacked by over 50 years of research and clinical experience, Reveri is the real thing—not a stage trick. You don't need to believe in it for it to work. Most users feel meaningful relief in their first 10-minute session.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09997.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10001.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10000.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10002.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09999.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09998.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.24.0",
-      "versionDate": "2026-12-15T03:46:43.889+00:00",
-      "versionDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10003.ipa",
-      "size": 98942637,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "4.24.0",
-          "date": "2026-12-15T03:46:43.889+00:00",
-          "localizedDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10003.ipa",
-          "size": 98942637,
-          "minOSVersion": "16.0"
         }
       ]
     }
