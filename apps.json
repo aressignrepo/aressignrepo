@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Last 4 Survive: The Outbreak",
+      "bundleIdentifier": "org.nxnative.0100bf401e1a4000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch survival game ported for iPhone 16 and newer",
+      "localizedDescription": "Last 4 Survive: The Outbreak is a survival game originally released for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build is a direct port of the game and requires iOS 26 or later to run.\n\nThere are no injected tweaks or modified features in this package; it is the unmodified game build. It is intended for users on supported hardware who want to play the title on iOS.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15303.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-16T18:31:44.135+00:00",
+      "versionDescription": "Initial release of Last 4 Survive: The Outbreak for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15304.ipa",
+      "size": 765978804,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-16T18:31:44.135+00:00",
+          "localizedDescription": "Initial release of Last 4 Survive: The Outbreak for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15304.ipa",
+          "size": 765978804,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Photo To Sketch - Drawing book",
       "bundleIdentifier": "com.dsrtech.phototosketch",
       "developerName": "pixel force private limited",
@@ -30850,32 +30876,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08703.ipa",
           "size": 25720312,
           "minOSVersion": "12.4"
-        }
-      ]
-    },
-    {
-      "name": "FlixHub Ultimate",
-      "bundleIdentifier": "com.mogbox.play",
-      "developerName": "Mogbox",
-      "subtitle": "Ad-free movies and series streaming in one app",
-      "localizedDescription": "FlixHub Ultimate is a streamlined entertainment app for watching movies and TV series. This enhanced build removes advertisements so you can browse and stream without interruptions.\n\nEnjoy a cleaner, distraction-free viewing experience with ad-free playback across the app. The interface keeps movies and series easy to find, making it simple to jump straight into what you want to watch.\n\nThis version focuses on uninterrupted access to films and shows with no ad banners or video ads getting in the way.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1266/icon/APP-1266-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "4.0",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 4.0 delivers an ad-free experience for watching movies and series.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08720.ipa",
-      "size": 29141549,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "4.0",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 4.0 delivers an ad-free experience for watching movies and series.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08720.ipa",
-          "size": 29141549,
-          "minOSVersion": "10.0"
         }
       ]
     }
