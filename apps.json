@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sharp AI: Photo Enhancer",
+      "bundleIdentifier": "ai.unblur.photo.enhancer.neural.loopsie",
+      "developerName": "KRNL SRL",
+      "subtitle": "AI photo enhancer with premium features unlocked",
+      "localizedDescription": "Sharp AI is a powerful AI photo editor and enhancer that restores old, blurry, or damaged photos into stunning high-resolution images with a single tap. This enhanced build unlocks premium features, giving you full access to advanced AI tools without restrictions.\n\nWith the premium features unlocked, you can reshoot photos using your favorite selfie, improve image resolution smartly, magically add or remove elements with smart fill precision, and enhance portraits by switching facial expressions. All AI-powered editing capabilities are available instantly.\n\nEnjoy an ad-free experience and unrestricted access to every enhancement tool, making it easy to transform any image into a masterpiece.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15366.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15368.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15370.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15371.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15367.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15369.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.4.0",
+      "versionDate": "2026-12-16T18:59:40.964+00:00",
+      "versionDescription": "Premium features unlocked for full access to all AI editing tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15372.ipa",
+      "size": 46659735,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-16T18:59:40.964+00:00",
+          "localizedDescription": "Premium features unlocked for full access to all AI editing tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15372.ipa",
+          "size": 46659735,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Color Pop Photo Splash Effects",
       "bundleIdentifier": "com.idroid.colorpop",
       "developerName": "Asaduzzaman Khan",
@@ -30882,32 +30914,6 @@
           "localizedDescription": "Initial release of Stolen Realm for iOS, ported from Nintendo Switch. Compatible with iPhone 16 and newer devices running iOS 26.0 or higher.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09261.ipa",
           "size": 1327884318,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Trash Punk",
-      "bundleIdentifier": "org.nxnative.01008d801d9e6000",
-      "developerName": "NxNative",
-      "subtitle": "Nintendo Switch game ported to iPhone 16 and newer",
-      "localizedDescription": "Trash Punk is a Nintendo Switch game brought to iPhone, delivering the full action-packed experience on mobile. This build is a direct port of the Switch title, letting you play the complete game on your device.\n\nThis version is designed specifically for iPhone 16 and newer models and requires iOS 26 or later to run. No additional tweaks or modifications are included; it is a straight port of the original game for compatible devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09258.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.1.0",
-      "versionDate": "2026-12-15T01:41:33.875+00:00",
-      "versionDescription": "Initial release of Trash Punk version 1.1.0 for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09259.ipa",
-      "size": 180114451,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2026-12-15T01:41:33.875+00:00",
-          "localizedDescription": "Initial release of Trash Punk version 1.1.0 for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09259.ipa",
-          "size": 180114451,
           "minOSVersion": "26.0"
         }
       ]
