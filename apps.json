@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Golden Voyage",
+      "bundleIdentifier": "com.fw.gilded.treasure.adventure.rpg",
+      "developerName": "Seanear Limited",
+      "subtitle": "Ad-free idle RPG with unlimited gems, gold, XP & more",
+      "localizedDescription": "Golden Voyage is an idle RPG with rogue-like action where you auto-battle hordes of enemies, collect coins, upgrade skills, unlock powerful gear, and survive procedurally generated threats. This enhanced build removes all ad interruptions and unlocks premium progression features so you can focus on the adventure.\n\nAll ads are automatically disabled, and double speed is enabled to accelerate battles and progression. You get unlimited gems, gold, experience, and battle coins, plus instant hero level upgrades and unlimited upgrade scrolls. Hero colors are also unlocked for appearance customization, letting you personalize your hero while crushing increasingly strong enemies across new worlds.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15629.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15634.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15633.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15631.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15630.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15632.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.13",
+      "versionDate": "2026-12-16T19:59:22.676+00:00",
+      "versionDescription": "Version 1.0.13 includes automatic ad removal, double speed, unlimited gems, gold, experience, battle coins, and upgrade scrolls, instant hero level upgrades, and hero color customization.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15635.ipa",
+      "size": 168480472,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.13",
+          "date": "2026-12-16T19:59:22.676+00:00",
+          "localizedDescription": "Version 1.0.13 includes automatic ad removal, double speed, unlimited gems, gold, experience, battle coins, and upgrade scrolls, instant hero level upgrades, and hero color customization.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15635.ipa",
+          "size": 168480472,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "HeroMe - AI Superhero Makeover",
       "bundleIdentifier": "app.herome.prod",
       "developerName": "Sociaaal LLC",
@@ -30894,38 +30926,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09401.ipa",
           "size": 1662939838,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Voloco Vocal Recording Studio",
-      "bundleIdentifier": "com.resonantcavity.Voloco",
-      "developerName": "Resonant Cavity, Inc",
-      "subtitle": "Premium unlocked vocal studio with pro recording & editing",
-      "localizedDescription": "Voloco turns your phone into a professional vocal studio, letting you record, tune, and polish your voice with real-time effects and auto vocal tune. This enhanced build unlocks all premium features, giving you full access to advanced recording and audio editing tools without any restrictions.\n\nWith premium activated, you can record and edit audio with studio-quality results. Enjoy powerful voice effects, auto vocal tune, and the ability to create polished tracks directly from your device. The app is optimized for iOS 18 and above, with a special version available for iOS 16 users.\n\nWhether you're a singer, rapper, content creator, or just love making music, this unlocked version provides everything you need to sound professional. No expensive equipment or complicated software required.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09564.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09566.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09567.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09569.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09568.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09565.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "10.0.0",
-      "versionDate": "2026-12-15T02:36:29.991+00:00",
-      "versionDescription": "Premium features activated. Record and edit audio with full access. Compatible with iOS 18 and above, with a special version for iOS 16.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09570.ipa",
-      "size": 118366412,
-      "minOSVersion": "18.6",
-      "versions": [
-        {
-          "version": "10.0.0",
-          "date": "2026-12-15T02:36:29.991+00:00",
-          "localizedDescription": "Premium features activated. Record and edit audio with full access. Compatible with iOS 18 and above, with a special version for iOS 16.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09570.ipa",
-          "size": 118366412,
-          "minOSVersion": "18.6"
         }
       ]
     }
