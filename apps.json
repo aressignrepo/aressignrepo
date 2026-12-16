@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "ToonMe: AI Cartoon Face Maker",
+      "bundleIdentifier": "com.informelab.toonme",
+      "developerName": "Informe Laboratories, Inc.",
+      "subtitle": "AI cartoon face maker with all PRO features unlocked",
+      "localizedDescription": "ToonMe uses a special AI-driven algorithm to instantly turn your selfies into hand-drawn quality cartoon portraits. Just take or upload a photo and meet your cartoon self in a variety of styles.\n\nThis enhanced build unlocks all PRO features, giving you full access to premium filters, effects, and editing tools without any subscription. Enjoy the complete ToonMe experience with no limitations.\n\nCreate stunning cartoon avatars, join the #ToonMe challenge, and stand out on social media with unique, artistic portraits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15402.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15399.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15401.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15403.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15398.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15400.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "0.11.22",
+      "versionDate": "2026-12-16T19:07:26.293+00:00",
+      "versionDescription": "Unlocked all PRO features for free. Improved stability and performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15404.ipa",
+      "size": 136822261,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.11.22",
+          "date": "2026-12-16T19:07:26.293+00:00",
+          "localizedDescription": "Unlocked all PRO features for free. Improved stability and performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15404.ipa",
+          "size": 136822261,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Makemoji - AI Emoji Generator",
       "bundleIdentifier": "com.appatio.dreamoji",
       "developerName": "Appatio",
@@ -30906,32 +30938,6 @@
           "localizedDescription": "Version 1.8.9 of the Nintendo Switch port, compatible with iPhone 16 and newer devices running iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09273.ipa",
           "size": 826986740,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Tiny Crown",
-      "bundleIdentifier": "org.nxnative.010078902841e000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
-      "localizedDescription": "Tiny Crown is a Nintendo Switch game brought to iPhone as a standalone IPA. This build lets you play the game directly on supported devices without needing a Nintendo Switch console.\n\nThis version is designed for iPhone 16 and newer models and requires iOS 26.0 or later. No additional tweaks or modifications are included; it is a direct port of the original game.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09270.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T01:57:10.417+00:00",
-      "versionDescription": "Initial release of Tiny Crown for iPhone 16 and newer, requiring iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09271.ipa",
-      "size": 97806802,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T01:57:10.417+00:00",
-          "localizedDescription": "Initial release of Tiny Crown for iPhone 16 and newer, requiring iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09271.ipa",
-          "size": 97806802,
           "minOSVersion": "26.0"
         }
       ]
