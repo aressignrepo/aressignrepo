@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Tokyo Ghoul: Break the Chains",
+      "bundleIdentifier": "com.funcat.tgbtc",
+      "developerName": "Funcat Games Limited",
+      "subtitle": "Auto Win for PVE battles with full rewards",
+      "localizedDescription": "Tokyo Ghoul: Break the Chains brings the dark ghoul world of Tokyo to life with 3D cel-shaded battles and a roster of over 30 iconic characters. This enhanced build includes a powerful Auto Win feature for PVE battles, letting you claim instant victory and full rewards with a single toggle.\n\nTo use the mod, simply enable Auto Win (PVE) before entering any PVE battle. The battle will end immediately with all rewards granted. Remember to turn the feature off before entering Ranking or PVP modes to keep your account safe. All other game content, including story scenes and character collection, remains fully playable.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17210.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17209.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17211.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17208.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17206.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17207.jpg"
+      ],
+      "category": "Games",
+      "version": "3.12560",
+      "versionDate": "2026-12-16T23:17:43.081+00:00",
+      "versionDescription": "Initial release of the enhanced build featuring Auto Win for PVE battles with full rewards. Toggle the feature on for instant wins and off before Ranking or PVP.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17212.ipa",
+      "size": 603249200,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.12560",
+          "date": "2026-12-16T23:17:43.081+00:00",
+          "localizedDescription": "Initial release of the enhanced build featuring Auto Win for PVE battles with full rewards. Toggle the feature on for instant wins and off before Ranking or PVP.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17212.ipa",
+          "size": 603249200,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "FAIRY TAIL Wizard Chronicle",
       "bundleIdentifier": "jp.co.goodroid.fairy",
       "developerName": "GOODROID, Inc.",
@@ -30954,38 +30986,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11263.ipa",
           "size": 80950610,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Lyfta Gym Workout Tracker Log",
-      "bundleIdentifier": "com.lyftaios",
-      "developerName": "Lindberg Development AS",
-      "subtitle": "Premium unlocked gym tracker with unlimited routines",
-      "localizedDescription": "Lyfta is a powerful gym and workout tracker used by millions to log sets, track progress, and follow structured training programs. This enhanced build unlocks all premium features, giving you full access to exercise learning tools and advanced sports training content without any subscription or purchase.\n\nWith premium activated, you can explore detailed exercise instructions and training guidance to improve your form and results. The app still includes core tracking tools like set logging, rest timers, custom exercises, and unlimited routine creation, all ad-free.\n\nSimply install and start training. If prompted, use the purchase-cancel activation method to confirm premium status and enjoy every unlocked feature.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11244.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11248.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11243.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11246.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11245.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11247.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.162",
-      "versionDate": "2026-12-15T04:52:00.072+00:00",
-      "versionDescription": "Premium features activated in this version. Includes exercise learning and sports training content with no ads.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11249.ipa",
-      "size": 53412812,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.162",
-          "date": "2026-12-15T04:52:00.072+00:00",
-          "localizedDescription": "Premium features activated in this version. Includes exercise learning and sports training content with no ads.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11249.ipa",
-          "size": 53412812,
-          "minOSVersion": "10.0"
         }
       ]
     }
