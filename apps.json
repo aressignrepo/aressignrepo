@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Solitaire Story: Ava's Manor",
+      "bundleIdentifier": "com.uken.solitaire.story",
+      "developerName": "Uken Inc.",
+      "subtitle": "Unlimited resources mod for relaxing solitaire and story",
+      "localizedDescription": "Solitaire Story: Ava's Manor is a relaxing solitaire and story game where every level helps continue the storyline. Play solitaire levels, participate in merge events, restore the manor, unlock rooms, and follow Ava's journey through mystery and romance. This enhanced build includes a mod that makes all resources unlimited, so they increase instead of decrease when used.\n\nWith unlimited resources, you can freely spend coins, gems, and other in-game currencies without worrying about running out. Progress through levels, restore rooms, and uncover the secrets of Blackwood Manor without any resource constraints. The mod ensures that your resources grow rather than diminish, giving you the freedom to enjoy the game at your own pace.\n\nEnjoy the complete story of Ava as she inherits her great uncle's manor and discovers hidden clues, long-kept secrets, and new love. Complete card puzzles, earn rewards, choose furniture, and keep the story moving with the added benefit of unlimited resources.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15802.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15800.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15801.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15803.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15804.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15805.jpg"
+      ],
+      "category": "Games",
+      "version": "57.5.3",
+      "versionDate": "2026-12-16T20:22:40.22+00:00",
+      "versionDescription": "Updated to version 57.5.3 with the unlimited resources mod included. All resources now increase instead of decrease when used.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15806.ipa",
+      "size": 221145001,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "57.5.3",
+          "date": "2026-12-16T20:22:40.22+00:00",
+          "localizedDescription": "Updated to version 57.5.3 with the unlimited resources mod included. All resources now increase instead of decrease when used.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15806.ipa",
+          "size": 221145001,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Fx Master - Video Effect Maker",
       "bundleIdentifier": "com.video.fxmagic",
       "developerName": "Nothern Studio",
@@ -30958,37 +30990,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09735.ipa",
           "size": 172101098,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Nero Lens - AI Photo Enhancer",
-      "bundleIdentifier": "com.nero.image-upscaler",
-      "developerName": "Nero AG",
-      "subtitle": "Premium AI photo enhancer unlocked with pro editing tools",
-      "localizedDescription": "Nero Lens is a powerful AI photo enhancement app that instantly fixes blurry photos, restores old memories, removes backgrounds, and upscales images to 4K quality. This enhanced build unlocks all premium features, giving you full access to professional AI-powered editing tools without restrictions.\n\nWith premium activated, you can use advanced AI models to unblur motion shots, sharpen details, denoise grainy images, repair scratches, colorize black and white photos, and restore faded pictures. The app also includes AI video creation, background removal, and intelligent editing assistance to transform your images effortlessly.\n\nEnjoy the complete Nero Lens experience with no limitations, including the latest Reconstruct+ upscaling model, portrait enhancement, and all pro editing capabilities unlocked for free.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09745.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09746.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09748.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09747.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09744.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.20.1",
-      "versionDate": "2026-12-15T03:36:15.503+00:00",
-      "versionDescription": "Premium features activated. Includes AI photo enhancement, video enhance, and the new Film feature with improved stability.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09749.ipa",
-      "size": 81950295,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "4.20.1",
-          "date": "2026-12-15T03:36:15.503+00:00",
-          "localizedDescription": "Premium features activated. Includes AI photo enhancement, video enhance, and the new Film feature with improved stability.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09749.ipa",
-          "size": 81950295,
-          "minOSVersion": "16.6"
         }
       ]
     }
