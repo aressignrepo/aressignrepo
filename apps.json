@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Endless Wander - KamoHacks",
+      "bundleIdentifier": "com.FirstPickStudios.Endless-Wander",
+      "developerName": "First Pick Studios",
+      "subtitle": "Roguelike RPG with god mode and unlimited currency",
+      "localizedDescription": "Endless Wander is an offline pixel-art roguelike RPG where you explore a mysterious portal, battle fierce enemies, and rebuild the Wanderer's Guild. This enhanced build includes a mod menu that unlocks powerful cheats to make every run easier and more rewarding.\n\nThe mod menu adds Never Die, so you can survive any encounter without fear of defeat. Always Enough Currency ensures you never run short on resources, and Unlimited Currency makes your wealth grow continuously. These tweaks let you experiment freely with weapon abilities and magical runes, unlock characters faster, and enjoy the challenging action combat without the grind.\n\nWith simple touch controls, smart auto-aim, and infinite replayability, Endless Wander offers a satisfying mobile roguelike experience. This tweaked version is perfect for players who want to explore the game's content with extra advantages.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17534.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17531.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17535.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17532.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17533.jpg"
+      ],
+      "category": "Games",
+      "version": "4.2.6",
+      "versionDate": "2026-12-16T23:47:50.777+00:00",
+      "versionDescription": "Updated to version 4.2.6 with the KamoHacks mod menu featuring Never Die, Always Enough Currency, and Unlimited Currency.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17536.ipa",
+      "size": 417464773,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.2.6",
+          "date": "2026-12-16T23:47:50.777+00:00",
+          "localizedDescription": "Updated to version 4.2.6 with the KamoHacks mod menu featuring Never Die, Always Enough Currency, and Unlimited Currency.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17536.ipa",
+          "size": 417464773,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "VidGrab",
       "bundleIdentifier": "com.t4mag0.vidgrab",
       "developerName": "KamoHacks",
@@ -30898,38 +30929,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11600.ipa",
           "size": 138744642,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "MyVocab - Learn new words",
-      "bundleIdentifier": "vladchechura.VocabularyEN",
-      "developerName": "Positive Mindset sp. z o. o.",
-      "subtitle": "Premium unlocked vocabulary builder with daily reminders",
-      "localizedDescription": "MyVocab helps you expand your vocabulary, discover advanced English words, and actually remember what you learn. This enhanced build unlocks all premium features so you can learn new words easily and improve your writing and expression skills with confidence.\n\nWith premium activated, you get full access to features like choosing your level, saving words, listening to pronunciation, and using widgets and daily reminders for learning. Explore thousands of curated English words across different topics, save the ones you want to learn, and review them until they stick.\n\nDiscover expressive, sophisticated, and advanced vocabulary with clear definitions, pronunciation, and example sentences. Choose topics that interest you, from psychology and literature to science and business, and build your vocabulary naturally, one word at a time.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11606.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11603.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11602.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11604.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11605.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11601.jpg"
-      ],
-      "category": "Education",
-      "version": "1.4.5",
-      "versionDate": "2026-12-15T05:16:51.342+00:00",
-      "versionDescription": "Premium features activated in this version. Learn new words easily and improve your writing and expression skills with confidence.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11607.ipa",
-      "size": 89805491,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.4.5",
-          "date": "2026-12-15T05:16:51.342+00:00",
-          "localizedDescription": "Premium features activated in this version. Learn new words easily and improve your writing and expression skills with confidence.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11607.ipa",
-          "size": 89805491,
-          "minOSVersion": "15.0"
         }
       ]
     }
