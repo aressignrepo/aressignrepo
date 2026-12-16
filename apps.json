@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Baseball Boy!",
+      "bundleIdentifier": "com.itchmedia.ta3",
+      "developerName": "Voodoo",
+      "subtitle": "Endless baseball with frozen coins, gems & no ads",
+      "localizedDescription": "Baseball Boy! is an endless arcade baseball game where you swing for maximum distance, upgrade your stats, and unlock better bats. This enhanced build includes a built-in mod that freezes your coins and gems so you can upgrade without grinding, and removes all advertisements for uninterrupted play.\n\nWith frozen currency, every upgrade and unlock is available right away. Enjoy a premium, ad-free experience as you chase new distance records and collect better gear. The tweak is injected directly into the game, so the enhancements are active as soon as you launch.\n\nHit hard, go home, and play without limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15922.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15923.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15925.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15924.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15926.jpg"
+      ],
+      "category": "Games",
+      "version": "2.1.0",
+      "versionDate": "2026-12-16T20:40:13.884+00:00",
+      "versionDescription": "Version 2.1.0 includes the injected mod with frozen coins, frozen gems, and all ads removed.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15927.ipa",
+      "size": 158385351,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-16T20:40:13.884+00:00",
+          "localizedDescription": "Version 2.1.0 includes the injected mod with frozen coins, frozen gems, and all ads removed.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15927.ipa",
+          "size": 158385351,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Frogs Kitchen",
       "bundleIdentifier": "com.outloud.idlefrog",
       "developerName": "OUTLOUD SOFTWARE DEVELOPMENT LTD",
@@ -30942,38 +30973,6 @@
           "localizedDescription": "Premium features activated. Write notes with AI and enjoy full transcription and summarization capabilities.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09865.ipa",
           "size": 29773605,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "TapeKit - Lab of Top Widgets & GIF",
-      "bundleIdentifier": "com.widget-kid",
-      "developerName": "Pavel Serdziukou",
-      "subtitle": "Premium unlocked widget maker for GIFs, videos, photos & clocks",
-      "localizedDescription": "TapeKit lets you customize your iPhone or iPad home screen with creative widgets like GIFs, videos, photos, and clocks. This enhanced build unlocks all premium features, so you can access the full widget library and customization options without restrictions. Simply tap Restore Purchases to activate premium features.\n\nWith premium unlocked, you can add animated GIFs powered by GIPHY's massive library, dynamic video widgets, personal photos, stylish clocks, and themed calendars. Create unique home screen setups that match your style, mood, and personality. The app supports longer GIF loops, pinch-to-zoom timeline trimming, and optimized animation-heavy widgets.\n\nExplore new holiday widgets and enjoy a seamless, ad-free experience with all pro features available from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09847.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09845.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09848.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09846.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09849.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09850.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.8.4",
-      "versionDate": "2026-12-15T03:39:14.483+00:00",
-      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all pro widgets and customization options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09851.ipa",
-      "size": 127024552,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "3.8.4",
-          "date": "2026-12-15T03:39:14.483+00:00",
-          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all pro widgets and customization options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09851.ipa",
-          "size": 127024552,
           "minOSVersion": "17.0"
         }
       ]
