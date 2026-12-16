@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "90s Edits",
+      "bundleIdentifier": "com.maximgudzik.aesthetic",
+      "developerName": "7Logic LLC",
+      "subtitle": "Unlocked vintage video editor with all premium features",
+      "localizedDescription": "90s Edits is a stylish short video editor for vlogs, offering vintage filters, aesthetic effects, original music, and advanced editing tools. This enhanced build unlocks all premium features, so you can access every effect, filter, and function without any purchase or subscription.\n\nCreate stunning retro-inspired videos with glitch, VHS, retro, lo-fi, aesthetic, neon, mirror, split, trippy, and sparkling effects. Apply live filters like film, vintage, polaroid, rainbow, lomo, streamer, starry, rain, snow, and bling to give your clips a unique look. Segment-based effects let you highlight every moment, perfect for sharing on TikTok and Instagram.\n\nAll premium tools are fully unlocked in this version, including slow-mo, VHS mode, and the complete music library. No ads, no watermarks, and no limitations—just pure creative freedom for your video projects.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15513.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15512.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15511.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15510.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.5",
+      "versionDate": "2026-12-16T19:37:11.639+00:00",
+      "versionDescription": "Unlocked all premium features for unlimited creative editing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15514.ipa",
+      "size": 71246599,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.5",
+          "date": "2026-12-16T19:37:11.639+00:00",
+          "localizedDescription": "Unlocked all premium features for unlimited creative editing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15514.ipa",
+          "size": 71246599,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Slow Pro",
       "bundleIdentifier": "com.aliceunzhakova.slomo",
       "developerName": "7Logic LLC",
@@ -30909,32 +30939,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09378.ipa",
           "size": 87961090,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Silver Axe",
-      "bundleIdentifier": "org.nxnative.01006d601f594000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
-      "localizedDescription": "Silver Axe is a Nintendo Switch game brought to iPhone as a standalone IPA. This build is specifically adapted for iPhone 16 and newer models and requires iOS 26 or later to run.\n\nNo additional tweaks or modifications are included in this package. It delivers the original game experience with the compatibility adjustments needed for modern iPhone hardware.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09334.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "2.0.3",
-      "versionDate": "2026-12-15T02:25:24.2+00:00",
-      "versionDescription": "Version 2.0.3 provides compatibility for iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09335.ipa",
-      "size": 877118752,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "2.0.3",
-          "date": "2026-12-15T02:25:24.2+00:00",
-          "localizedDescription": "Version 2.0.3 provides compatibility for iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09335.ipa",
-          "size": 877118752,
-          "minOSVersion": "26.0"
         }
       ]
     }
