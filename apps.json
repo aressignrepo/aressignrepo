@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Idle Cat Gunner: Shooter RPG",
+      "bundleIdentifier": "com.Chodun.CatGunner",
+      "developerName": "Neptune Company",
+      "subtitle": "Modded idle shooter with damage, coin, and speed multipliers",
+      "localizedDescription": "Idle Cat Gunner: Shooter RPG is an idle shooter where you recruit cats, collect guns, and blast through stages. This enhanced build includes a mod menu that unlocks powerful multipliers and removes aiming ads for a smoother experience.\n\nThe mod menu lets you toggle damage, defense, coin, and movement speed multipliers, and coins increase when you spend them. Aiming ads are removed, and premium membership is unlocked. These tweaks make progression faster and more enjoyable.\n\nRecruit over 25 unique cats, master 35+ guns, fuse weapons, and use the rebirth system to grow stronger. Explore diverse maps and smash through obstacles with devastating firepower.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15759.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15761.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15762.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15763.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15758.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15760.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.70",
+      "versionDate": "2026-12-16T20:16:33.65+00:00",
+      "versionDescription": "Updated to version 1.1.70 with the mod menu including damage, defense, coin, and speed multipliers, no aiming ads, and unlocked premium membership.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15764.ipa",
+      "size": 117393567,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1.70",
+          "date": "2026-12-16T20:16:33.65+00:00",
+          "localizedDescription": "Updated to version 1.1.70 with the mod menu including damage, defense, coin, and speed multipliers, no aiming ads, and unlocked premium membership.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15764.ipa",
+          "size": 117393567,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Shadow of the Depth",
       "bundleIdentifier": "com.chillyroom.sotd",
       "developerName": "ChillyRoom",
@@ -30928,32 +30960,6 @@
           "localizedDescription": "Initial release of Hood Bound for iPhone 16 and newer, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09707.ipa",
           "size": 178625786,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Have a Nice Death",
-      "bundleIdentifier": "org.nxnative.0100125019a14000",
-      "developerName": "Magic Design Studios",
-      "subtitle": "Nintendo Switch action roguelike for iPhone 16 and iOS 26+",
-      "localizedDescription": "Have a Nice Death is a darkly humorous action roguelike where you play as Death, the overworked CEO of Death Incorporated, battling through procedurally generated departments to restore order. This build brings the Nintendo Switch version to iPhone, letting you experience the fast-paced combat, quirky bosses, and hand-drawn art on the go.\n\nThis release is specifically optimized for iPhone 16 and newer devices and requires iOS 26 or later. It includes the full game version 1.03 with no additional modifications, delivering the authentic Switch gameplay experience on mobile.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09704.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.03",
-      "versionDate": "2026-12-15T03:15:43.674+00:00",
-      "versionDescription": "Initial release of Have a Nice Death version 1.03 for iPhone 16 and iOS 26+. This build is based on the Nintendo Switch version and includes the complete game.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09705.ipa",
-      "size": 1313491526,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.03",
-          "date": "2026-12-15T03:15:43.674+00:00",
-          "localizedDescription": "Initial release of Have a Nice Death version 1.03 for iPhone 16 and iOS 26+. This build is based on the Nintendo Switch version and includes the complete game.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09705.ipa",
-          "size": 1313491526,
           "minOSVersion": "26.0"
         }
       ]
