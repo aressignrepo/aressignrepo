@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Penguin Smash! : Idle Game",
+      "bundleIdentifier": "com.kikibox.ios.pengidle",
+      "developerName": "KIKIBOX Inc.",
+      "subtitle": "Idle penguin smash with unlimited coins, no death, and more",
+      "localizedDescription": "Penguin Smash! : Idle Game is a charming idle game where a waddling crew of penguins smashes everything in its path. Recruit penguin buddies, grow your squad, and watch them fight automatically. This enhanced build includes a mod menu that unlocks powerful cheats to make your penguin army unstoppable.\n\nThe mod menu adds several cheats: add coins to boost your in-game currency, enable no death so your penguins never fall in battle, increase damage for stronger hits, eliminate all enemies on screen instantly, finish the current stage immediately, and complete daily tasks with a single tap. These features let you progress faster and enjoy the game without limits.\n\nWith a variety of weapons and penguin types to collect and merge, Penguin Smash! offers endless idle fun. The mod menu makes it even more enjoyable by removing obstacles and giving you full control over your progression.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16198.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16195.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16199.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16196.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16197.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16194.jpg"
+      ],
+      "category": "Games",
+      "version": "0.0.2",
+      "versionDate": "2026-12-16T21:17:21.207+00:00",
+      "versionDescription": "Initial release of the modded version with a mod menu featuring coin addition, no death, increased damage, enemy elimination, stage skip, and daily task completion.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16200.ipa",
+      "size": 135994364,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.0.2",
+          "date": "2026-12-16T21:17:21.207+00:00",
+          "localizedDescription": "Initial release of the modded version with a mod menu featuring coin addition, no death, increased damage, enemy elimination, stage skip, and daily task completion.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16200.ipa",
+          "size": 135994364,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Perfect Video Editor, Collage",
       "bundleIdentifier": "com.tang.ivideofree",
       "developerName": "Beijing Perfect Frame Technology Co., Ltd.",
@@ -30919,38 +30951,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10192.ipa",
           "size": 97420203,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "INTVL",
-      "bundleIdentifier": "com.intvl.app",
-      "developerName": "INTVL PTY LTD",
-      "subtitle": "Premium unlocked fitness game for walking, running & cycling",
-      "localizedDescription": "INTVL turns every walk, run, or bike ride into a game played on the real world. Complete loops to claim territory on the map and compete with other players for control of your neighborhood or the global leaderboard. This enhanced build unlocks all premium features so you can enjoy the full interactive fitness experience without restrictions.\n\nWith premium features activated, you get full access to territory claiming, tactical route planning, leaderboard competition, and all gameplay elements that make movement rewarding. The app works seamlessly on iOS 18 and above, letting you capture real-world space as you move and defend your turf against other players.\n\nWhether you want to dominate the global rankings or become the territory leader of your own suburb, this unlocked version gives you everything you need to play your way and hold ground.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10182.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10183.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10180.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10181.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10179.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10184.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.1.1",
-      "versionDate": "2026-12-15T03:57:47.005+00:00",
-      "versionDescription": "Premium features activated. Enjoy the full interactive fitness experience with all territory and leaderboard features unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10185.ipa",
-      "size": 89350185,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "4.1.1",
-          "date": "2026-12-15T03:57:47.005+00:00",
-          "localizedDescription": "Premium features activated. Enjoy the full interactive fitness experience with all territory and leaderboard features unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10185.ipa",
-          "size": 89350185,
-          "minOSVersion": "17.0"
         }
       ]
     }
