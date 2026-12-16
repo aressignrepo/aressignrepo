@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "The Pale Beyond",
+      "bundleIdentifier": "org.nxnative.010008f0159d4000",
+      "developerName": "Nintendo Switch Port",
+      "subtitle": "Nintendo Switch survival adventure ported to iPhone 16 and newer",
+      "localizedDescription": "The Pale Beyond is a narrative survival adventure game where you lead a stranded expedition through a frozen wasteland. This build is a Nintendo Switch port that runs on iPhone 16 and newer devices and requires iOS 26 or later.\n\nManage scarce resources, make difficult decisions, and keep your crew alive as you navigate the icy unknown. The game features a branching story with meaningful choices, resource management, and exploration across a frozen landscape.\n\nThis version is specifically adapted for iPhone 16 and above, delivering the full Nintendo Switch experience on supported iOS devices.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15291.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.00",
+      "versionDate": "2026-12-16T18:28:38.017+00:00",
+      "versionDescription": "Initial release of The Pale Beyond for iPhone 16 and newer, requiring iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15292.ipa",
+      "size": 1131603165,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.00",
+          "date": "2026-12-16T18:28:38.017+00:00",
+          "localizedDescription": "Initial release of The Pale Beyond for iPhone 16 and newer, requiring iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15292.ipa",
+          "size": 1131603165,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Adobe Premiere: Video Editor",
       "bundleIdentifier": "com.adobe.premiere.ios",
       "developerName": "Adobe Inc.",
@@ -30844,32 +30870,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04130.ipa",
           "size": 50264903,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Kegel Man",
-      "bundleIdentifier": "com.leapfitness.KegelMan",
-      "developerName": "Leap Fitness",
-      "subtitle": "Unlocked fitness app for pelvic floor training",
-      "localizedDescription": "Kegel Man is a dedicated sports and fitness application focused on pelvic floor exercises and overall wellness. This enhanced build unlocks premium features, giving you full access to all training content and tools without restrictions.\n\nThe unlocked version provides complete access to exercise routines, progress tracking, and personalized training plans. Enjoy an ad-free experience and all advanced features that help you strengthen pelvic muscles, improve control, and boost confidence.\n\nWhether you are a beginner or advanced user, Kegel Man offers guided workouts and detailed instructions to support your fitness journey. All premium capabilities are now available immediately after installation.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-0598/icon/APP-0598-real.jpg",
-      "screenshotURLs": [],
-      "category": "Utilities",
-      "version": "1.0.3",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Premium features unlocked for full access to all training content and tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04162.ipa",
-      "size": 87748788,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.3",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Premium features unlocked for full access to all training content and tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04162.ipa",
-          "size": 87748788,
-          "minOSVersion": "10.0"
         }
       ]
     }
