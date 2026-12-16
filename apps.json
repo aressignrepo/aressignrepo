@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Rising Racer - KamoHacks",
+      "bundleIdentifier": "com.sidewrks.risingracer",
+      "developerName": "Yigit Oguzhan Atmaca",
+      "subtitle": "One-thumb racing with unlimited currency and frozen rivals",
+      "localizedDescription": "Rising Racer is a one-thumb car racing game that puts you in the driver's seat of a racing career, from club racing all the way to the FX1 title. This enhanced build includes powerful hack features that give you unlimited resources and the ability to freeze opponents during races.\n\nWith Max All Currency, you'll have unlimited resources for upgrades and progression, letting you build your dream car and climb the ranks without grinding. Freeze Opponents lets you halt rival drivers mid-race, giving you a clear path to victory. Enjoy the thrill of street circuit racing with these added advantages.\n\nExperience the full racing career with 9 rivals, 5 teams, and 8 street circuits, now with the freedom to upgrade freely and dominate the competition.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16593.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16590.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16591.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16594.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16592.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16595.jpg"
+      ],
+      "category": "Games",
+      "version": "0.1.0",
+      "versionDate": "2026-12-16T21:58:56.11+00:00",
+      "versionDescription": "Initial release of Rising Racer with KamoHacks features: Max All Currency and Freeze Opponents.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16596.ipa",
+      "size": 155179136,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-16T21:58:56.11+00:00",
+          "localizedDescription": "Initial release of Rising Racer with KamoHacks features: Max All Currency and Freeze Opponents.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16596.ipa",
+          "size": 155179136,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Professional Stickers",
       "bundleIdentifier": "com.stkrpro.www",
       "developerName": "Nawaf Moha",
@@ -30915,38 +30947,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10601.ipa",
           "size": 85913227,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Chat Smith AI Chatbot & Agent",
-      "bundleIdentifier": "co.vulcanlabs.moodtracker",
-      "developerName": "Chat Smith OpCo",
-      "subtitle": "Premium unlocked AI chatbot with unlimited chats and tools",
-      "localizedDescription": "Chat Smith is a powerful AI chatbot and assistant for work, study, and everyday life, built on advanced models like GPT-6 Sol, GPT-5, GPT-4, Claude Sonnet 5, Gemini 3, and more. This enhanced build activates premium features, giving you unlimited AI conversations and access to all creative and productivity tools without subscription fees.\n\nWith premium unlocked, you can chat freely with the AI, use the AI humanizer to make text sound natural, detect AI-generated content, design logos, and leverage deep research and coding assistance. The tweak includes a purchase bypass, so after a simulated purchase, simply close the app from the background and reopen it to enjoy full premium access.\n\nThis version also includes stability fixes and ad acceleration tweaks, ensuring a smoother experience while using all the unlocked AI capabilities.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10537.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10538.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10539.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10542.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10540.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10541.jpg"
-      ],
-      "category": "Productivity",
-      "version": "9.261019.2",
-      "versionDate": "2026-12-15T04:19:05.707+00:00",
-      "versionDescription": "Premium features are now unlocked in this build. To activate, perform a simulated purchase, close the app from the background, and reopen it. Stability improvements and ad acceleration tweaks are also included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10543.ipa",
-      "size": 684888012,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "9.261019.2",
-          "date": "2026-12-15T04:19:05.707+00:00",
-          "localizedDescription": "Premium features are now unlocked in this build. To activate, perform a simulated purchase, close the app from the background, and reopen it. Stability improvements and ad acceleration tweaks are also included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10543.ipa",
-          "size": 684888012,
-          "minOSVersion": "16.0"
         }
       ]
     }
