@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Cartoon Photo Editor App",
+      "bundleIdentifier": "com.maplelabs.avatoon",
+      "developerName": "Maple Labs Co., Ltd",
+      "subtitle": "Unlocked pro cartoon effects, filters & art styles",
+      "localizedDescription": "Turn ordinary photos into stunning cartoon pictures, sketches, watercolors, oil paintings, pop art, and more with this enhanced photo editor. This build unlocks all premium features so you can access every cartoon effect, art style, filter, and editing tool without any purchase or subscription.\n\nEnjoy the full pro editor experience with Avatoon Photo Artify to transform images into real cartoon art, plus advanced adjustment tools for light, shadow, contrast, saturation, and more. Apply impressive filters like mono, chrome, fade, instant, noir, process, tonal, transfer, linear, thermal, comic, and sepia-tone to give your photos a unique style.\n\nCreate stylish collages, use the built-in camera, and explore all templates and layouts with no limitations. All premium features are unlocked for a complete creative experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16855.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16858.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16854.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16859.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16857.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16856.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.8.2",
+      "versionDate": "2026-12-16T22:18:29.499+00:00",
+      "versionDescription": "Premium features unlocked. Enjoy all cartoon effects, filters, and editing tools without purchase.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16860.ipa",
+      "size": 53832187,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.8.2",
+          "date": "2026-12-16T22:18:29.499+00:00",
+          "localizedDescription": "Premium features unlocked. Enjoy all cartoon effects, filters, and editing tools without purchase.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16860.ipa",
+          "size": 53832187,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Markdown Maker",
       "bundleIdentifier": "com.studio5.markuryapp",
       "developerName": "Studio5",
@@ -30925,38 +30957,6 @@
           "localizedDescription": "Premium features activated. Access exchange rates for all currencies of the world.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10859.ipa",
           "size": 13811290,
-          "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "IPTV Player M3U8 Xtream EPG",
-      "bundleIdentifier": "if.player.com",
-      "developerName": "Oleksandr Danchenko",
-      "subtitle": "Premium IPTV player with M3U, Xtream & EPG unlocked",
-      "localizedDescription": "Vixo is a powerful IPTV player for iPhone and iPad that supports M3U, M3U8, and Xtream Codes playlists. This enhanced build unlocks all premium features, giving you full access to live TV, movies, series, EPG, catch-up archives, subtitles, Chromecast, and AirPlay without any restrictions.\n\nWith premium activated, you can add multiple playlists and EPG sources, use parental controls, browse Xtream movies and series, and enjoy background playback, viewing history, favorites, and search across channels. The player also includes a playback timer, preview mode, and flexible settings for a complete IPTV experience.\n\nThis version is tweaked to remove limitations and provide a seamless streaming experience on iOS 15.6 and later.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10850.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10853.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10852.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10848.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10849.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10851.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "2.38.0",
-      "versionDate": "2026-12-15T04:33:57.848+00:00",
-      "versionDescription": "Premium features activated. Includes IPTV subscription player with full M3U, Xtream, and EPG support.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10854.ipa",
-      "size": 61233871,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "2.38.0",
-          "date": "2026-12-15T04:33:57.848+00:00",
-          "localizedDescription": "Premium features activated. Includes IPTV subscription player with full M3U, Xtream, and EPG support.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10854.ipa",
-          "size": 61233871,
           "minOSVersion": "15.6"
         }
       ]
