@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Naruto Blazing KamoHacks",
+      "bundleIdentifier": "com.reblazing.nbrc",
+      "developerName": "KamoHacks",
+      "subtitle": "Naruto Blazing revival with damage, defense and skill hacks",
+      "localizedDescription": "Naruto Blazing KamoHacks is a modified build of the classic Naruto Blazing action RPG, revived for players who want to revisit the ninja battles with enhanced gameplay. This version includes a built-in hack menu that lets you adjust combat parameters on the fly.\n\nThe mod menu provides a Damage Multiplier to amplify your attack output, a Defense Multiplier to reduce incoming damage, and Unlimited Skills so you can cast jutsu without cooldown restrictions. These tweaks are designed to make missions, raids, and story battles more flexible and enjoyable.\n\nWhether you are replaying the original campaign or testing different team compositions, the KamoHacks build gives you direct control over battle difficulty and skill usage.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17019.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "3.0.90",
+      "versionDate": "2026-12-16T22:45:33.397+00:00",
+      "versionDescription": "Initial KamoHacks build for Naruto Blazing version 3.0.90, featuring Damage Multiplier, Defense Multiplier, and Unlimited Skills.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17020.ipa",
+      "size": 201681244,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.0.90",
+          "date": "2026-12-16T22:45:33.397+00:00",
+          "localizedDescription": "Initial KamoHacks build for Naruto Blazing version 3.0.90, featuring Damage Multiplier, Defense Multiplier, and Unlimited Skills.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17020.ipa",
+          "size": 201681244,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Food Gang - KamoHacks",
       "bundleIdentifier": "com.bloop.food",
       "developerName": "Bloop Games",
@@ -30940,38 +30966,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11062.ipa",
           "size": 31454071,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "MusicBox Catalog and Organize",
-      "bundleIdentifier": "br.com.marcosatanaka.musicbox",
-      "developerName": "Loop Apps LTDA",
-      "subtitle": "Premium unlocked music catalog with notes, tags & metadata",
-      "localizedDescription": "MusicBox is a personal music library that lets you save and organize albums, songs, playlists, and podcasts from any service for later listening. This enhanced build activates all premium features, giving you full access to notes, tags, rich metadata, and advanced organization tools without restrictions.\n\nWith the premium features unlocked, you can write personal notes, assign custom tags and star ratings, and manage rich metadata for every item in your collection. The app supports saving from any music service, so you can build a unified library exactly the way you want.\n\nEnjoy a clean, ad-free experience with all pro capabilities enabled, including advanced sorting, auto-tagging rules, and seamless organization across iPhone and iPad.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11049.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11050.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11051.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11052.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11054.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11053.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "1.8.5",
-      "versionDate": "2026-12-15T04:43:11.015+00:00",
-      "versionDescription": "Premium features activated. Save and organize albums, songs, playlists, and podcasts with notes, tags, and rich metadata.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11055.ipa",
-      "size": 30443026,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.8.5",
-          "date": "2026-12-15T04:43:11.015+00:00",
-          "localizedDescription": "Premium features activated. Save and organize albums, songs, playlists, and podcasts with notes, tags, and rich metadata.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11055.ipa",
-          "size": 30443026,
-          "minOSVersion": "17.0"
         }
       ]
     }
