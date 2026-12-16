@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Firefighter: Pixel Shooter",
+      "bundleIdentifier": "net.alexplay.firefighter",
+      "developerName": "Aliaksandr Prakarym",
+      "subtitle": "Modded pixel shooter with one-hit kills, unlimited ammo & VIP",
+      "localizedDescription": "Firefighter: Pixel Shooter is a retro 3D pixel survival game where you battle fire monsters, upgrade your gear, and save the pixel world. This enhanced build includes a mod menu that unlocks powerful cheats for a more relaxed and customizable experience.\n\nWith the mod menu enabled, you can defeat any enemy instantly with One Hit Kill, never run out of ammunition with Unlimited Ammo, and unlock premium account benefits with Active VIP. You can also gain currency when upgrading gear thanks to a Negative Price to Upgrade option, and enjoy unlimited resources across the board with Infinite Everything. These tweaks let you progress faster and experiment freely without grinding.\n\nThe game itself features offline play, retro pixel graphics, multiple levels, and a variety of fire monsters to fight. Whether you want to breeze through levels or simply enjoy the pixel action without limits, this modded version delivers the full experience with added flexibility.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17070.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17071.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17074.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17073.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17072.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17075.jpg"
+      ],
+      "category": "Games",
+      "version": "0.0.7",
+      "versionDate": "2026-12-16T22:51:26.706+00:00",
+      "versionDescription": "Initial release of the modded build featuring One Hit Kill, Unlimited Ammo, Active VIP, Negative Price to Upgrade, and Infinite Everything cheats.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17076.ipa",
+      "size": 98048185,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.0.7",
+          "date": "2026-12-16T22:51:26.706+00:00",
+          "localizedDescription": "Initial release of the modded build featuring One Hit Kill, Unlimited Ammo, Active VIP, Negative Price to Upgrade, and Infinite Everything cheats.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17076.ipa",
+          "size": 98048185,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Travel Town - KamoHacks",
       "bundleIdentifier": "io.randomco.travel",
       "developerName": "Moon Active",
@@ -30940,38 +30972,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11081.ipa",
           "size": 252114521,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Sunrise Sunset Time SolarWatch",
-      "bundleIdentifier": "com.fifteenjugglers.solarwatch",
-      "developerName": "Fifteen Jugglers Software UG",
-      "subtitle": "Premium unlocked solar tracker with AR, maps & alerts",
-      "localizedDescription": "SolarWatch is the ultimate companion for outdoor enthusiasts and photographers, providing accurate sunrise, sunset, twilight times, and solar eclipse information. This enhanced build unlocks all premium features, giving you full access to interactive maps, augmented reality, and customizable alerts to help you choose the best time and location for viewing and photography.\n\nWith premium activated, you can plan your day with confidence using accurate sun-tracking for your location, AR mode and map overlays for perfect photo planning, and convenient widgets for your Home Screen, Lock Screen, and Watch. The new Map tab shows day, night, and twilight across the globe, while zooming in on any city reveals 3D shadows cast by buildings and mountains.\n\nNever miss a perfect moment again with customizable solar alarms and detailed eclipse information. Whether you're hiking, camping, or simply enjoying nature, SolarWatch helps you live in harmony with the sun's natural rhythm.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11092.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11091.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11094.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11095.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11093.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11096.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2026.27.8",
-      "versionDate": "2026-12-15T04:45:16.926+00:00",
-      "versionDescription": "Premium features activated. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11097.ipa",
-      "size": 75925188,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "2026.27.8",
-          "date": "2026-12-15T04:45:16.926+00:00",
-          "localizedDescription": "Premium features activated. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11097.ipa",
-          "size": 75925188,
-          "minOSVersion": "26.0"
         }
       ]
     }
