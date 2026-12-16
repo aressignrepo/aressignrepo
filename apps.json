@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Virals: Vintage Camera",
+      "bundleIdentifier": "com.virals.video.app",
+      "developerName": "Virals",
+      "subtitle": "Unlocked vintage photo effects with no payment screen",
+      "localizedDescription": "Virals: Vintage Camera lets you apply stylish vintage effects to your photos. This enhanced build unlocks all premium features and skips the payment screen, so you can access every filter and effect without any restrictions. The app includes stability fixes to ensure smooth performance while editing your images. Enjoy the full vintage camera experience with all effects available immediately.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15726.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.1",
+      "versionDate": "2026-12-16T20:12:16.918+00:00",
+      "versionDescription": "Unlocked all premium features and removed the payment screen. Includes stability improvements for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15727.ipa",
+      "size": 54552503,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-16T20:12:16.918+00:00",
+          "localizedDescription": "Unlocked all premium features and removed the payment screen. Includes stability improvements for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15727.ipa",
+          "size": 54552503,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Rise & Loot: Idle Hero RPG",
       "bundleIdentifier": "com.riseloop.idlerpg",
       "developerName": "Ngoc Minh Le",
@@ -30904,32 +30930,6 @@
           "localizedDescription": "Initial release of Last Night of Winter version 1.0.1 for iPhone 16 and newer, requiring iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09694.ipa",
           "size": 168941614,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "DRAGON BALL: Sparking! ZERO",
-      "bundleIdentifier": "org.nxnative.010035F022078000",
-      "developerName": "Bandai Namco Entertainment",
-      "subtitle": "Nintendo Switch game port for iPhone 16 and newer",
-      "localizedDescription": "DRAGON BALL: Sparking! ZERO brings the explosive arena fighting action of the Dragon Ball universe to your iPhone. This build is a Nintendo Switch game port designed for iPhone 16 and newer devices running iOS 26 or later.\n\nOn first launch, the game will prompt you to download the required game files. Tap Download and wait for the process to complete. Once finished, close the game completely and reopen it to start playing. The included tweak handles the initial file setup so the game can run properly on supported devices.\n\nNote: This port requires an iPhone 16 or newer model and iOS 26 or higher. Make sure you have enough free storage space for the game data before starting the download.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09691.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T02:52:36.536+00:00",
-      "versionDescription": "Initial release of the Nintendo Switch port for DRAGON BALL: Sparking! ZERO. Includes the first-launch file download flow and setup tweak for iPhone 16 and newer on iOS 26+.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09692.ipa",
-      "size": 773248422,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T02:52:36.536+00:00",
-          "localizedDescription": "Initial release of the Nintendo Switch port for DRAGON BALL: Sparking! ZERO. Includes the first-launch file download flow and setup tweak for iPhone 16 and newer on iOS 26+.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09692.ipa",
-          "size": 773248422,
           "minOSVersion": "26.0"
         }
       ]
