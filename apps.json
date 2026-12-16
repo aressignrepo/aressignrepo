@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "AI Image Enhancer & Upscaler",
+      "bundleIdentifier": "ai.photo.enhancer.editor",
+      "developerName": "Riafy Technologies Pvt. Ltd.",
+      "subtitle": "Unlock all premium AI photo enhancement features",
+      "localizedDescription": "Transform your photos into stunning high-resolution masterpieces with AI Image Enhancer & Upscaler. This enhanced build unlocks all premium features, allowing you to access the full power of AI-driven photo enhancement without any restrictions.\n\nEnjoy instant photo enhancement that turns blurry photos into sharp, clear images, upscales resolution while preserving quality, removes noise automatically, and restores old or damaged pictures. Professional-grade tools include smart AI enhancement, up to 8x resolution increase, advanced face enhancement, batch processing, real-time previews, and custom adjustment controls.\n\nWith an intuitive interface, lightning-fast processing, and no watermarks, your photos stay private on your device. This version provides the complete premium experience, so you can enhance every image with cutting-edge AI technology.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16259.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16260.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16263.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16262.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16261.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1",
+      "versionDate": "2026-12-16T21:23:55.025+00:00",
+      "versionDescription": "Unlocked all premium features for unlimited AI photo enhancement.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16264.ipa",
+      "size": 13863590,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1",
+          "date": "2026-12-16T21:23:55.025+00:00",
+          "localizedDescription": "Unlocked all premium features for unlimited AI photo enhancement.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16264.ipa",
+          "size": 13863590,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "War Factory - Merge & Battle",
       "bundleIdentifier": "games.war.factory",
       "developerName": "SayGames LTD",
@@ -30919,32 +30950,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10257.ipa",
           "size": 74198332,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Monument Valley 3",
-      "bundleIdentifier": "org.nxnative.0100ec70226f0000",
-      "developerName": "ustwo games",
-      "subtitle": "Nintendo Switch game port for iPhone 16 and iOS 26+",
-      "localizedDescription": "Monument Valley 3 is the acclaimed puzzle adventure where you guide a young architect through surreal, impossible architecture and mind-bending optical illusions. This build is a Nintendo Switch game port packaged for iPhone 16 and newer devices running iOS 26 or later.\n\nExplore beautifully crafted worlds filled with hidden paths, rotating structures, and perspective puzzles. The game delivers the full Monument Valley 3 experience with its signature minimalist art style, atmospheric soundtrack, and intuitive touch controls, optimized for modern iPhone hardware.\n\nPlease note that this port requires an iPhone 16 or newer model and iOS 26 or higher to run properly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10199.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.5.20160",
-      "versionDate": "2026-12-15T04:00:48.809+00:00",
-      "versionDescription": "Version 1.5.20160 brings the Nintendo Switch port of Monument Valley 3 to iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10201.ipa",
-      "size": 588074483,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.5.20160",
-          "date": "2026-12-15T04:00:48.809+00:00",
-          "localizedDescription": "Version 1.5.20160 brings the Nintendo Switch port of Monument Valley 3 to iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10201.ipa",
-          "size": 588074483,
-          "minOSVersion": "26.0"
         }
       ]
     }
