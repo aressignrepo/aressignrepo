@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Zombusters",
+      "bundleIdentifier": "com.lexenzolab.vs",
+      "developerName": "Voila Games",
+      "subtitle": "Unlimited gems, coins, energy and resources in this zombie shooter",
+      "localizedDescription": "Zombusters is a fast-paced zombie survival shooter where you battle endless hordes of the undead. This enhanced build includes a mod menu that freezes your in-game currencies and resources, so you can focus on the action without worrying about running out.\n\nThe mod menu lets you toggle freezes for gems, coins, energy, and other resources. With these cheats active, you can upgrade weapons, unlock gear, and push deeper into the outbreak without grinding. The game itself features one-hand portrait controls, 60-second adrenaline-spiked stages, thousands of enemies on screen, and over 50 upgradable weapons and armor. Trigger screen-clearing ultimate skills when cornered and explore ever-changing arenas across city ruins, frozen wastelands, and burning deserts.\n\nThis version is ideal for players who want to experience the full arsenal and progression without resource limitations. The mod menu is accessible in-game and can be toggled on or off at any time.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16779.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16770.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16767.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16778.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16769.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16768.jpg"
+      ],
+      "category": "Games",
+      "version": "3.9.0",
+      "versionDate": "2026-12-16T22:11:28.655+00:00",
+      "versionDescription": "Initial release of the modded build with gem, coin, energy, and resource freeze features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16780.ipa",
+      "size": 206698170,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.9.0",
+          "date": "2026-12-16T22:11:28.655+00:00",
+          "localizedDescription": "Initial release of the modded build with gem, coin, energy, and resource freeze features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16780.ipa",
+          "size": 206698170,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Pic Collage Maker PerfectImage",
       "bundleIdentifier": "iFocus",
       "developerName": "Hao Li",
@@ -30931,38 +30963,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10797.ipa",
           "size": 133893919,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Summarify AI For YouTube",
-      "bundleIdentifier": "nz.digitaltools.Tube-GPT",
-      "developerName": "Digital Tools Ltd",
-      "subtitle": "AI YouTube summaries with premium features unlocked",
-      "localizedDescription": "Summarify is an AI-powered app that generates concise summaries of YouTube videos, saving you time and helping you grasp key insights effortlessly. This enhanced build unlocks all premium features, giving you full access to advanced summarization styles, AI chat, and export options without any restrictions.\n\nWith premium activated, you can summarize YouTube clips using AI, ask questions about video content, search for key moments, and export summaries to PDF or Markdown. The app supports over 15 different summary styles, from simple overviews to detailed data extraction, making it a powerful tool for students, researchers, and professionals.\n\nEnjoy an ad-free experience and all premium capabilities unlocked, including chapter summaries and transcript-based navigation. Whether you need quick takeaways or in-depth analysis, Summarify delivers accurate and coherent summaries powered by cutting-edge AI technology.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10784.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10788.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10789.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10787.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10786.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10785.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.15",
-      "versionDate": "2026-12-15T04:29:27.887+00:00",
-      "versionDescription": "Premium features activated. Summarize YouTube clips using AI with all advanced styles and export options unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10790.ipa",
-      "size": 28972035,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "3.15",
-          "date": "2026-12-15T04:29:27.887+00:00",
-          "localizedDescription": "Premium features activated. Summarize YouTube clips using AI with all advanced styles and export options unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10790.ipa",
-          "size": 28972035,
-          "minOSVersion": "17.6"
         }
       ]
     }
