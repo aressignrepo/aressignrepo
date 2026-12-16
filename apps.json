@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "GTA V Port Online",
+      "bundleIdentifier": "io.github.playgta5ios.app",
+      "developerName": "KamoHacks",
+      "subtitle": "Play GTA V on iPhone with online multiplayer and mods",
+      "localizedDescription": "GTA V Port Online brings the open-world action of Grand Theft Auto V directly to your iPhone, iPad, and Mac. This enhanced build includes a built-in downloader to fetch game files from an external archive or directly inside the app, plus full online multiplayer support through Five Star Online. Join free roam sessions, contact missions, races, and heists with other players, and sign in with Telegram or Discord to keep your character, money, and progress.\n\nThe Online tab lets you choose Public, Invite Only, Friends Only, Join Friends, or Solo sessions. Proximity voice chat lets you hear nearby players, while crew chat keeps your team connected from anywhere. Quick Join works for contact missions, Special Vehicle Work, and Mobile Operations. A mods guide is available for customizing your experience. Note that changing quality settings may affect gameplay stability, so it is recommended to leave them at default or adjust only according to your device's capabilities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16499.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "2.0.0",
+      "versionDate": "2026-12-16T21:50:42.526+00:00",
+      "versionDescription": "Version 2.0.0 introduces Five Star Online multiplayer with free roam, jobs, contact missions, races, and heists. Adds Telegram and Discord sign-in, new Online tab with session options, proximity voice chat, Quick Join support, and various fixes for contact missions, cutscenes, and Online content.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16500.ipa",
+      "size": 156600632,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-16T21:50:42.526+00:00",
+          "localizedDescription": "Version 2.0.0 introduces Five Star Online multiplayer with free roam, jobs, contact missions, races, and heists. Adds Telegram and Discord sign-in, new Online tab with session options, proximity voice chat, Quick Join support, and various fixes for contact missions, cutscenes, and Online content.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16500.ipa",
+          "size": 156600632,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Formula Ride - KamoHacks",
       "bundleIdentifier": "com.sevenseas.formularide",
       "developerName": "7Seas Entertainment Limited",
@@ -30923,38 +30949,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10522.ipa",
           "size": 39021833,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Minutes AI Meeting Note Taker",
-      "bundleIdentifier": "ventures.slam.minutes",
-      "developerName": "Minutes AI",
-      "subtitle": "AI meeting notes with premium features unlocked",
-      "localizedDescription": "Minutes records your meetings, lectures and interviews, then gives you a word-for-word transcript with speaker labels, organized notes, a summary and key points. This enhanced build unlocks all premium features, including AI-powered note writing, so you can stay in the conversation and let Minutes take the notes. When the meeting ends, your notes are ready to search, edit and share.\n\nWith premium features activated, you can write notes using artificial intelligence, generate transcripts with speaker labels, add custom words such as names and acronyms, import audio files like MP3, M4A and WAV, and work in more than 50 languages. Transcribe in one language and get notes in another, with automatic punctuation and capitalization for clean, ready-to-use notes.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10502.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10506.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10503.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10505.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10507.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10504.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.12.9",
-      "versionDate": "2026-12-15T04:12:34.987+00:00",
-      "versionDescription": "Premium features activated. Write notes with AI and enjoy full transcription capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10508.ipa",
-      "size": 28391106,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.12.9",
-          "date": "2026-12-15T04:12:34.987+00:00",
-          "localizedDescription": "Premium features activated. Write notes with AI and enjoy full transcription capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10508.ipa",
-          "size": 28391106,
-          "minOSVersion": "17.0"
         }
       ]
     }
