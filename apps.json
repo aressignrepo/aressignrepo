@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "EverMerge: Merge Games & Story",
+      "bundleIdentifier": "com.bigfishgames.mergetalesios",
+      "developerName": "JetSynthesys Pvt Ltd",
+      "subtitle": "Merge, build, and explore with a built-in cheat menu",
+      "localizedDescription": "EverMerge is a relaxing merge puzzle adventure where you combine identical items to evolve them into bigger, better pieces and transform a fog-covered wilderness into a thriving kingdom. This enhanced build includes a built-in cheat menu that lets you toggle support options directly from the in-game settings.\n\nOpen the Settings menu and switch the support button to activate the cheat menu, giving you access to modified gameplay options without leaving the game. Everything else works like the standard merge experience: match clusters, uncover story chapters, complete quests, and expand your magical world at your own pace.\n\nWith its sandbox-style progression and charming characters, EverMerge offers a laid-back merge experience that is easy to pick up and rewarding to master. This version keeps the core gameplay intact while adding a convenient toggle for players who want extra flexibility.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15781.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15780.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15782.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15783.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15779.jpg"
+      ],
+      "category": "Games",
+      "version": "1.78.5",
+      "versionDate": "2026-12-16T20:19:13.316+00:00",
+      "versionDescription": "Version 1.78.5 includes the built-in cheat menu, which can be enabled by toggling the support button in Settings, along with general stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15784.ipa",
+      "size": 227714803,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.78.5",
+          "date": "2026-12-16T20:19:13.316+00:00",
+          "localizedDescription": "Version 1.78.5 includes the built-in cheat menu, which can be enabled by toggling the support button in Settings, along with general stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15784.ipa",
+          "size": 227714803,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Muzishot - Pro Video Editing",
       "bundleIdentifier": "com.picfy.muzishotlite",
       "developerName": "PICFY Technologies Private Limited",
@@ -30946,32 +30977,6 @@
           "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09713.ipa",
           "size": 1031916901,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "SOLATERIA",
-      "bundleIdentifier": "org.nxnative.01000d7024c08000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game port for iPhone 16 and iOS 26+",
-      "localizedDescription": "SOLATERIA is a Nintendo Switch game brought to iPhone as a standalone IPA. This build lets you play the full game directly on supported devices without needing a Switch console.\n\nThis port is designed for iPhone 16 and newer models and requires iOS 26 or later. It includes the complete game experience in a single installable package, with no additional tweaks or modifications applied.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09710.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.5",
-      "versionDate": "2026-12-15T03:28:25.938+00:00",
-      "versionDescription": "Initial release of SOLATERIA version 1.0.5 for iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09711.ipa",
-      "size": 1557892837,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.5",
-          "date": "2026-12-15T03:28:25.938+00:00",
-          "localizedDescription": "Initial release of SOLATERIA version 1.0.5 for iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09711.ipa",
-          "size": 1557892837,
           "minOSVersion": "26.0"
         }
       ]
