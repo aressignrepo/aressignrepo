@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dead Meridian - KamoHacks",
+      "bundleIdentifier": "com.obxsoftware.deadmeridian",
+      "developerName": "OBX Software Corporation",
+      "subtitle": "Zombie shooter with god mode, max damage, infinite ammo & premium unlocked",
+      "localizedDescription": "Dead Meridian is a first-person zombie shooter set on the collapsing Valdmark front in 2047. Fight through a ten-mission campaign, hold the line against escalating hordes, or become the Alpha and turn the defenders into your army. This enhanced build includes a mod menu that unlocks premium content and provides powerful cheats for an effortless experience.\n\nThe mod menu includes Never Die, so you can survive every encounter without losing health. Damage Max ensures every shot deals maximum damage, and Infinite Ammo means you never run out of ammunition. Premium Unlocked gives you access to all premium content and features. With these cheats, you can dominate the horde and enjoy the game without limits.\n\nExplore ten battlegrounds, from Kessel Bridge to The Pit, and complete objectives like restoring power, recovering samples, and defending an uplink. Whether you're fighting through the campaign or holding out against waves, the mod menu makes every mission a breeze.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16834.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16833.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16832.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16831.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16835.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16836.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.0",
+      "versionDate": "2026-12-16T22:21:22.361+00:00",
+      "versionDescription": "Initial release of Dead Meridian with mod menu featuring Never Die, Damage Max, Infinite Ammo, and Premium Unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16837.ipa",
+      "size": 490573182,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-16T22:21:22.361+00:00",
+          "localizedDescription": "Initial release of Dead Meridian with mod menu featuring Never Die, Damage Max, Infinite Ammo, and Premium Unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16837.ipa",
+          "size": 490573182,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Gumslinger 2: Ducks & Nukes",
       "bundleIdentifier": "se.itatake.gumslinger2",
       "developerName": "Itatake.com",
@@ -30935,38 +30967,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10902.ipa",
           "size": 64519905,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Lyfta Gym Workout Tracker Log",
-      "bundleIdentifier": "com.lyftaios",
-      "developerName": "Lindberg Development AS",
-      "subtitle": "Premium unlocked gym tracker with unlimited routines",
-      "localizedDescription": "Lyfta is a powerful gym and workout tracker that helps you log every set, follow ready-made programs, and build unlimited custom routines. This enhanced build activates premium features so you can access the full training experience without restrictions.\n\nWith premium unlocked, you can learn exercises and sports training, create unlimited workout routines, and track your progress with detailed logs. The app includes automatic rest timers, superset organization, custom exercise support, and the ability to record sets, reps, weight, RPE, and notes.\n\nThis version includes fixes for crashes and in-app purchase acceleration, ensuring a smooth experience while you focus on getting stronger.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10873.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10874.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10875.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10876.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10877.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10878.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.164",
-      "versionDate": "2026-12-15T04:35:24.885+00:00",
-      "versionDescription": "Premium features activated. Includes crash fixes and in-app purchase acceleration.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10879.ipa",
-      "size": 56590192,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.164",
-          "date": "2026-12-15T04:35:24.885+00:00",
-          "localizedDescription": "Premium features activated. Includes crash fixes and in-app purchase acceleration.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10879.ipa",
-          "size": 56590192,
-          "minOSVersion": "16.0"
         }
       ]
     }
