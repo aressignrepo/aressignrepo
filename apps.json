@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Coin Bounce!",
+      "bundleIdentifier": "com.mobsmile.coinbounce",
+      "developerName": "Mobsmile Games",
+      "subtitle": "Idle coin bouncing game with unlimited currency and free upgrades",
+      "localizedDescription": "Coin Bounce! is a relaxing idle arcade game where you drop coins, watch them bounce, and earn cash with every bounce. This enhanced build includes a mod menu that gives you massive amounts of in-game currency, free purchases, and free merges so you can progress faster and enjoy the game without grinding.\n\nThe mod menu lets you add 10 million coins, 50,000 gems, and 50,000 upgrade points with a single tap. You can also spawn 25 extra coins directly onto the playfield, fill the current stage progress bar instantly, make all coin purchases free, merge coins at no cost, and use additional pads without paying. These tweaks are designed to let you experiment with different setups and reach higher stages quickly.\n\nWith unlimited resources and free upgrades, you can focus on the satisfying coin physics and build your ultimate money machine. Whether you want to fill the screen with bouncing coins or push your merge chain to the limit, this version removes the paywalls and lets you play your way.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15673.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15677.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15674.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15676.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15675.jpg"
+      ],
+      "category": "Games",
+      "version": "1.6.0",
+      "versionDate": "2026-12-16T20:05:51.4+00:00",
+      "versionDescription": "Initial release of Coin Bounce! 1.6.0 with mod menu features including unlimited currency, free purchases, free merges, and free pads.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15678.ipa",
+      "size": 135001773,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-16T20:05:51.4+00:00",
+          "localizedDescription": "Initial release of Coin Bounce! 1.6.0 with mod menu features including unlimited currency, free purchases, free merges, and free pads.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15678.ipa",
+          "size": 135001773,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Nova Colony: Frontier",
       "bundleIdentifier": "com.novacolony.game",
       "developerName": "Cacti Pacti",
@@ -30891,38 +30922,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09642.ipa",
           "size": 44179882,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Athkari: Athkar & Dua",
-      "bundleIdentifier": "com.mbh.athkari",
-      "developerName": "MBH LTD",
-      "subtitle": "Premium unlocked: ad-free athkar, Quran, tasbih & more",
-      "localizedDescription": "Athkari is a comprehensive Islamic app for daily athkar, duas, Quran reading, and digital tasbih. This enhanced build unlocks all premium features, giving you full access to the complete collection of morning, evening, and sleep athkar, along with reminders and counters.\n\nWith premium activated, you can enjoy an ad-free experience while reading athkar and the Holy Quran. The app includes a voice-counting tasbih, session mode, customizable tasbih designs, and the ability to add your own athkar and duas. The Qibla compass works offline, and Ruqyah is easily accessible from the More page.\n\nThis version also includes fixes and patches to ensure smooth performance on your device, making it a reliable companion for your daily worship and remembrance.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09632.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09633.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09629.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09631.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09630.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09634.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "4.0.4",
-      "versionDate": "2026-12-15T02:39:10.631+00:00",
-      "versionDescription": "Premium features activated. Includes fixes and patches for smooth performance.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09635.ipa",
-      "size": 39882554,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.0.4",
-          "date": "2026-12-15T02:39:10.631+00:00",
-          "localizedDescription": "Premium features activated. Includes fixes and patches for smooth performance.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09635.ipa",
-          "size": 39882554,
-          "minOSVersion": "15.0"
         }
       ]
     }
