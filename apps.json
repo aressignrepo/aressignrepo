@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "MAGIC AI Avatar Generator",
+      "bundleIdentifier": "ai.notmagic.magic-avatar",
+      "developerName": "MAGIC AI",
+      "subtitle": "AI avatar generator with all premium features unlocked",
+      "localizedDescription": "MAGIC AI Avatar Generator lets you create stunning AI-powered avatars and images from your photos or text prompts. This enhanced build unlocks all premium features, giving you full access to every style, filter, and generation option without restrictions.\n\nGenerate unique avatars in seconds using advanced artificial intelligence. Choose from a wide range of artistic styles, from realistic portraits to anime, fantasy, and more. The unlocked version removes all paywalls and limitations, so you can create unlimited high-quality images.\n\nEnjoy a seamless experience with no ads or interruptions. All premium content is available immediately, allowing you to explore your creativity and produce professional-looking avatars for social media, gaming, or personal use.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16030.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.2.4",
+      "versionDate": "2026-12-16T20:52:36.056+00:00",
+      "versionDescription": "This version unlocks all premium features for unlimited AI avatar generation.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16031.ipa",
+      "size": 39191443,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2.4",
+          "date": "2026-12-16T20:52:36.056+00:00",
+          "localizedDescription": "This version unlocks all premium features for unlimited AI avatar generation.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16031.ipa",
+          "size": 39191443,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Avatar Maker & AI Art",
       "bundleIdentifier": "co.videobakery.AI-Avatar",
       "developerName": "Video Bakery Ltd.",
@@ -30949,32 +30975,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09968.ipa",
           "size": 95352889,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Sniper Warrior Elite",
-      "bundleIdentifier": "org.nxnative.01002ca0254d8000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch shooter ported for iPhone 16 and newer",
-      "localizedDescription": "Sniper Warrior Elite is a tactical sniper shooter originally built for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build requires iOS 26 or later and delivers the full game experience on supported hardware.\n\nTake on precision shooting missions with a focus on long-range combat, careful aiming, and tactical decision-making. The IPA is unmodified and contains no injected tweaks or additional dylibs, preserving the original game build.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09750.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.1",
-      "versionDate": "2026-12-15T03:44:37.016+00:00",
-      "versionDescription": "Version 1.0.1 of Sniper Warrior Elite for iPhone 16 and newer devices, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09751.ipa",
-      "size": 1363597119,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "date": "2026-12-15T03:44:37.016+00:00",
-          "localizedDescription": "Version 1.0.1 of Sniper Warrior Elite for iPhone 16 and newer devices, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09751.ipa",
-          "size": 1363597119,
-          "minOSVersion": "26.0"
         }
       ]
     }
