@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Grim Omens - Old School RPG",
+      "bundleIdentifier": "com.grimdev.grimquest2",
+      "developerName": "Monomyth d.o.o.",
+      "subtitle": "Unlimited coins and all in-app packs unlocked in this dark RPG",
+      "localizedDescription": "Grim Omens is a story-driven dark fantasy RPG and dungeon crawler with roguelike elements. Set in the moonlit realm of Nocturnia, you play as a fledgling vampire struggling to maintain your fading humanity while exploring a world of gothic mystery and lovecraftian horror. This enhanced build comes with unlimited coins and all in-app packs unlocked, allowing you to spend freely without restrictions and access every pack the game offers.\n\nWith unlimited coins, you can purchase any upgrades, items, or abilities without grinding, and all in-app packs are available from the start. Dive into a narrative-rich experience with multiple paths and endings, engage in classic turn-based combat against deadly enemies and challenging bosses, and enjoy immersive text-based events inspired by tabletop RPGs. Every choice shapes your journey in this dark, atmospheric adventure.\n\nThis version includes all the core gameplay of Grim Omens along with the unlocked content, giving you the freedom to explore Nocturnia at your own pace. Whether you're a fan of dark fantasy, roguelikes, or classic RPGs, this build offers a complete and unrestricted experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15691.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15686.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15687.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15690.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15689.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15688.jpg"
+      ],
+      "category": "Games",
+      "version": "1.7.9",
+      "versionDate": "2026-12-16T20:07:02.119+00:00",
+      "versionDescription": "Version 1.7.9 includes unlimited coins and all in-app packs unlocked, along with the base game's latest updates such as new localizations, UI animations, and bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15692.ipa",
+      "size": 161295599,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.7.9",
+          "date": "2026-12-16T20:07:02.119+00:00",
+          "localizedDescription": "Version 1.7.9 includes unlimited coins and all in-app packs unlocked, along with the base game's latest updates such as new localizations, UI animations, and bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15692.ipa",
+          "size": 161295599,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Background Blur: Blurify",
       "bundleIdentifier": "com.eilon.blurify",
       "developerName": "Eilon Krauthammer",
@@ -30890,38 +30922,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09662.ipa",
           "size": 114575935,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Detail AI Video Editor",
-      "bundleIdentifier": "co.detail.duo",
-      "developerName": "Detail Technologies B.V.",
-      "subtitle": "AI video editor with premium features unlocked",
-      "localizedDescription": "Detail combines the simplicity of a camera app with the power of a professional AI video editor. This enhanced build unlocks all premium features, giving you full access to AI-powered video design and editing tools without restrictions.\n\nCreate and edit videos using artificial intelligence with features like AI Auto-Edit, which finds the best moments, removes silences, and creates ready-to-share shorts and reels automatically. AI Director acts as your personal teleprompter, listening as you speak and keeping you on track for perfect takes. Multicam recording turns your iPhone and iPad into a multi-camera setup, and the intuitive interface makes professional editing accessible to everyone.\n\nWith premium features activated, you can design and edit videos with AI, enjoy all advanced tools, and produce polished content for YouTube, social media, podcasts, and live streams. This version is compatible with iOS 17 and above.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09647.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09644.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09645.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09648.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09646.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09643.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "6.1.1",
-      "versionDate": "2026-12-15T02:40:23.824+00:00",
-      "versionDescription": "Premium features activated. Design and edit videos using AI with full access to all advanced tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09649.ipa",
-      "size": 207177001,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "6.1.1",
-          "date": "2026-12-15T02:40:23.824+00:00",
-          "localizedDescription": "Premium features activated. Design and edit videos using AI with full access to all advanced tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09649.ipa",
-          "size": 207177001,
-          "minOSVersion": "18.0"
         }
       ]
     }
