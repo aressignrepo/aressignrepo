@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Mario vs. Donkey Kong",
+      "bundleIdentifier": "org.nxnative.0100b99019412000",
+      "developerName": "Nintendo",
+      "subtitle": "Nintendo Switch game port for iPhone 16 and newer",
+      "localizedDescription": "Mario vs. Donkey Kong brings the classic puzzle-platforming rivalry to iPhone. This build is a Nintendo Switch game port that runs on iPhone 16 and newer models and requires iOS 26 or later.\n\nGuide Mario through clever levels, solve puzzles, and outsmart Donkey Kong in a faithful handheld adaptation. The IPA is packaged for direct installation and is intended for compatible modern iPhones only.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15317.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-16T18:45:59.044+00:00",
+      "versionDescription": "Version 1.0.1 provides the Nintendo Switch game port for iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15318.ipa",
+      "size": 1684111644,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-16T18:45:59.044+00:00",
+          "localizedDescription": "Version 1.0.1 provides the Nintendo Switch game port for iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15318.ipa",
+          "size": 1684111644,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Raheeb: File Manager & Saver",
       "bundleIdentifier": "com.dev7e.raheib",
       "developerName": "Abdulrahman Alqadiri",
@@ -30855,32 +30881,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08620.ipa",
           "size": 14535701,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "HlTV - Video & Drama",
-      "bundleIdentifier": "com.guohua.ciner",
-      "developerName": "Guohua",
-      "subtitle": "Premium unlocked streaming for movies and series",
-      "localizedDescription": "HlTV is a video streaming app for watching movies and TV series. This enhanced build comes with all premium features unlocked from the start, so you can enjoy the full library without any in-app purchases or subscriptions.\n\nAll paid perks are enabled by default, giving you unrestricted access to the app's drama and film collection. No need to buy anything — simply install and start streaming. The app is optimized for iOS 12.0 and later and includes all core playback and browsing features.\n\nThis version is a modified release with premium access pre-unlocked, offering a seamless ad-free experience for discovering and watching your favorite shows and movies.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1242/icon/APP-1242-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "2.1.1",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 2.1.1 includes all premium features pre-unlocked, allowing immediate access to movies and series without any purchase.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08629.ipa",
-      "size": 24567883,
-      "minOSVersion": "12.0",
-      "versions": [
-        {
-          "version": "2.1.1",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 2.1.1 includes all premium features pre-unlocked, allowing immediate access to movies and series without any purchase.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08629.ipa",
-          "size": 24567883,
-          "minOSVersion": "12.0"
         }
       ]
     }
