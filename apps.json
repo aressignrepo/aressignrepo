@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "On Raft",
+      "bundleIdentifier": "com.on.raft",
+      "developerName": "24 HIT Riga SIA",
+      "subtitle": "Survival adventure with ad-free rewards and boosted resources",
+      "localizedDescription": "On Raft is a survival adventure game where you explore mysterious islands in the Bermuda Triangle, gather resources, craft tools, and uncover hidden secrets. This enhanced build removes ads and unlocks free rewards, so you can enjoy uninterrupted gameplay and claim bonuses instantly.\n\nWith the included tweaks, you can earn currency faster using a currency multiplier and gather materials at an accelerated rate with a resources multiplier. These modifications let you progress more quickly, upgrade your gear, and face dangerous enemies without waiting or watching ads. All core survival mechanics remain intact, but the grind is significantly reduced.\n\nWhether you are exploring alone or following the story of Riley and Marcus, this version delivers a smoother, more rewarding experience with instant rewards and boosted resource collection.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17594.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17598.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17597.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17603.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17595.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17596.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.0",
+      "versionDate": "2026-12-16T23:56:22.01+00:00",
+      "versionDescription": "Initial release of the enhanced build featuring ad removal, free rewards, and currency and resource multipliers.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17605.ipa",
+      "size": 363263740,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-16T23:56:22.01+00:00",
+          "localizedDescription": "Initial release of the enhanced build featuring ad removal, free rewards, and currency and resource multipliers.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17605.ipa",
+          "size": 363263740,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Swamp Attack 2 KamoHacks",
       "bundleIdentifier": "com.hyperdotstudios.swampattack2",
       "developerName": "Moving Eye",
@@ -30881,38 +30913,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11704.ipa",
           "size": 24532277,
           "minOSVersion": "17"
-        }
-      ]
-    },
-    {
-      "name": "MusicBox Catalog and Organize",
-      "bundleIdentifier": "br.com.marcosatanaka.musicbox",
-      "developerName": "Loop Apps LTDA",
-      "subtitle": "Premium unlocked music cataloging with notes, tags & metadata",
-      "localizedDescription": "MusicBox is a personal music library that lets you catalog and organize albums, songs, playlists, and podcasts from any service. This enhanced build unlocks all premium features, so you can save and organize your music collection for later listening with full support for notes, tags, and rich metadata.\n\nWith the premium features activated, you can write personal notes, assign custom tags, and manage rich metadata for every album, song, playlist, and podcast you save. Organize your collection exactly the way you think and rediscover your music library without limitations.\n\nEnjoy a clean, ad-free experience with all advanced cataloging tools available from the start. Build a music library you actually own and control, with powerful organization features at your fingertips.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11691.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11692.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11696.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11694.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11695.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11693.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "1.8.3",
-      "versionDate": "2026-12-15T05:23:14.611+00:00",
-      "versionDescription": "Premium features activated. Save and organize albums, songs, playlists, and podcasts with notes, tags, and rich metadata.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11697.ipa",
-      "size": 30333127,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.8.3",
-          "date": "2026-12-15T05:23:14.611+00:00",
-          "localizedDescription": "Premium features activated. Save and organize albums, songs, playlists, and podcasts with notes, tags, and rich metadata.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11697.ipa",
-          "size": 30333127,
-          "minOSVersion": "17.0"
         }
       ]
     }
