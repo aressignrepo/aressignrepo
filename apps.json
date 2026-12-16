@@ -12,6 +12,58 @@
   },
   "apps": [
     {
+      "name": "GTA V Port",
+      "bundleIdentifier": "io.github.playgta5ios.app",
+      "developerName": "KamoHacks",
+      "subtitle": "Play GTA V on iPhone with story mode and money cheat",
+      "localizedDescription": "GTA V Port brings the open-world action of Grand Theft Auto V directly to your iPhone. This build includes a built-in downloader that fetches the game files from an updated source, so you can install and start playing without a computer.\n\nThe port features new Story Mode improvements and a money cheat to enhance your gameplay. Quality settings are available, but it is recommended to leave them at their defaults or adjust only according to your device's capabilities to avoid crashes. During the download and unpacking process, keep the app in the foreground to prevent cancellation.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17494.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.3.4",
+      "versionDate": "2026-12-16T23:42:58.595+00:00",
+      "versionDescription": "Updated download link and added new Story Mode improvements along with a money cheat.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17495.ipa",
+      "size": 89851517,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.3.4",
+          "date": "2026-12-16T23:42:58.595+00:00",
+          "localizedDescription": "Updated download link and added new Story Mode improvements along with a money cheat.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17495.ipa",
+          "size": 89851517,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "GTA V Port",
+      "bundleIdentifier": "io.github.playgta5ios.app",
+      "developerName": "KamoHacks",
+      "subtitle": "Play GTA V on iPhone with mods, AirPlay and touch controls",
+      "localizedDescription": "GTA V Port brings the open-world action of Grand Theft Auto V directly to your iPhone, with a built-in downloader that fetches the game files inside the app. This build focuses on smooth performance, touch-friendly controls, and expanded mod support so you can play on the go without a console or PC.\n\nVersion 1.4 adds an Ultra Performance preset for iPhones with less memory, smoother sandbox play on 4 GB devices, and fewer missing textures when memory runs low. You can play on your TV with AirPlay or HDMI while keeping the controls on your phone, drop replacement game files into the Mods folder, and enable sharper upscaling. Mission prompts for buttons that are not on screen now appear, barber and shop menus work with touch, and you can aim and duck while driving without phone calls taking over the controls. The sprint button now sprints, character switching works in helicopters and planes, and set money saves and decreases when you spend it. This update also reduces crashes in photos, the pause map, TVs, Simeon's first mission, and resolution changes, restores sound after a call, and adds new button icons.\n\nNote: Changing quality settings can affect gameplay and may cause crashes, so leave them at their defaults or adjust only according to your device's capabilities. Do not leave the app while downloading or unpacking files, or the process will be canceled.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17483.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.4",
+      "versionDate": "2026-12-16T23:41:06.454+00:00",
+      "versionDescription": "Version 1.4 adds an Ultra Performance preset, smoother sandbox play on 4 GB iPhones, fewer missing textures, AirPlay and HDMI TV play, Mods folder support, sharper upscaling, improved touch menus and driving controls, and fewer crashes across photos, the pause map, TVs, missions, and resolution changes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17485.ipa",
+      "size": 90473672,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-16T23:41:06.454+00:00",
+          "localizedDescription": "Version 1.4 adds an Ultra Performance preset, smoother sandbox play on 4 GB iPhones, fewer missing textures, AirPlay and HDMI TV play, Mods folder support, sharper upscaling, improved touch menus and driving controls, and fewer crashes across photos, the pause map, TVs, missions, and resolution changes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17485.ipa",
+          "size": 90473672,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Truecaller Gold",
       "bundleIdentifier": "com.truesoftware.TrueCallerOther",
       "developerName": "True Software Scandinavia AB",
@@ -30872,70 +30924,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11542.ipa",
           "size": 189505338,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Minutes AI Meeting Note Taker",
-      "bundleIdentifier": "ventures.slam.minutes",
-      "developerName": "Minutes AI",
-      "subtitle": "AI meeting notes with premium features unlocked",
-      "localizedDescription": "Minutes records your meetings, lectures, and interviews, then provides word-for-word transcripts with speaker labels, organized notes, summaries, and key points. This enhanced build unlocks premium AI note-taking features so you can write notes with AI without restrictions.\n\nWith premium features activated, you can use AI to generate notes from your recordings, transcribe in over 50 languages, and get notes in another language. The app includes automatic punctuation, capitalization, and formatting, making your notes ready to use immediately.\n\nImport audio, video, and YouTube links easily, and enjoy a seamless experience with live transcripts and speaker labels. All premium capabilities are unlocked in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11543.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11544.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11547.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11546.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11548.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11545.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.12.7",
-      "versionDate": "2026-12-15T05:13:16.718+00:00",
-      "versionDescription": "Premium features activated. Write notes with AI and enjoy full transcription capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11549.ipa",
-      "size": 19667909,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.12.7",
-          "date": "2026-12-15T05:13:16.718+00:00",
-          "localizedDescription": "Premium features activated. Write notes with AI and enjoy full transcription capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11549.ipa",
-          "size": 19667909,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "IPTV Player M3U8 Xtream - Vixo",
-      "bundleIdentifier": "if.player.com",
-      "developerName": "Oleksandr Danchenko",
-      "subtitle": "Premium IPTV player with M3U, Xtream & EPG unlocked",
-      "localizedDescription": "Vixo is a powerful IPTV player for iPhone and iPad that supports M3U, M3U8, and Xtream Codes playlists. This enhanced build unlocks all premium features, giving you full access to live TV, movies, series, and advanced playback options without any restrictions.\n\nWith premium activated, you can enjoy multiple playlists, multiple EPG sources, catch-up archives, subtitles, audio track selection, Chromecast and AirPlay support, background playback, viewing history, favorites, search, landscape mode, playback timer, and preview mode. Parental controls are also included for a safe viewing experience.\n\nThis version is ready to use immediately after installation, with no additional purchases or subscriptions required.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11534.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11537.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11539.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11536.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11535.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11538.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "2.34.0",
-      "versionDate": "2026-12-15T05:12:43.469+00:00",
-      "versionDescription": "Premium features activated. Includes IPTV subscription player with full M3U, M3U8, and Xtream support.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11540.ipa",
-      "size": 83244867,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "2.34.0",
-          "date": "2026-12-15T05:12:43.469+00:00",
-          "localizedDescription": "Premium features activated. Includes IPTV subscription player with full M3U, M3U8, and Xtream support.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11540.ipa",
-          "size": 83244867,
-          "minOSVersion": "15.6"
         }
       ]
     }
