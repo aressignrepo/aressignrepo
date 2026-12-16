@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Boxing Manager",
+      "bundleIdentifier": "com.worldtitleboxingmanager.boxingmanager",
+      "developerName": "Sport and Financial Limited",
+      "subtitle": "Unlimited money, XP, potential & free IAP in this boxing sim",
+      "localizedDescription": "Boxing Manager is a deep boxing simulation where you build a gym, manage fighters, and guide careers from amateur bouts to world titles. This enhanced build removes the grind and paywalls, giving you unlimited resources and free in-app purchases so you can focus on strategy, matchmaking, and watching your fighters rise through the ranks.\n\nAll in-app purchase restrictions are removed, and you start with unlimited cash to spend on events, upgrades, and facilities. Experience points and fighter XP are unlimited, letting you max out stats instantly. Potential points for both fighters and managers are also unlimited, so you can unlock every attribute and ability without waiting. Manager XP is unlimited as well, allowing you to level up your management skills immediately and take full control of your boxing empire.\n\nWhether you want to create custom fighters, run title eliminators, or build your own fight cards, this version gives you the freedom to play without limits. The core simulation remains intact, including the 3D fight engine, detailed fighter statistics, and full career progression, but with all the resource constraints lifted.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05980.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05983.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05979.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05981.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05978.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05982.jpg"
+      ],
+      "category": "Games",
+      "version": "27.0.5",
+      "versionDate": "2026-12-16T21:03:08.85+00:00",
+      "versionDescription": "Version 27.0.5 includes the modded build with unlimited cash, XP, and potential points, plus all in-app purchases unlocked for free.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16076.ipa",
+      "size": 532959412,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "27.0.5",
+          "date": "2026-12-16T21:03:08.85+00:00",
+          "localizedDescription": "Version 27.0.5 includes the modded build with unlimited cash, XP, and potential points, plus all in-app purchases unlocked for free.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16076.ipa",
+          "size": 532959412,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Spool - Music Video Editor",
       "bundleIdentifier": "com.pixiteapps.spool",
       "developerName": "Pixite Inc.",
@@ -30936,38 +30968,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10046.ipa",
           "size": 162147732,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "myTuner Radio - Live Stations",
-      "bundleIdentifier": "mobi.digitalminds.itunerfree",
-      "developerName": "Appgeneration Software",
-      "subtitle": "Premium unlocked live radio with 50,000+ stations",
-      "localizedDescription": "myTuner Radio gives you access to more than 50,000 live radio stations from over 200 countries, covering sports, news, and music. This enhanced build unlocks all premium features, so you can enjoy the full radio streaming experience without restrictions.\n\nWith premium activated, you get an ad-free listening experience and access to exclusive features normally reserved for subscribers. Tune into your favorite stations from around the world, discover new music, and stay updated with news and sports broadcasts.\n\nWhether you're at home or abroad, myTuner Radio keeps you connected to the stations you love. Enjoy high-quality streaming, a simple interface, and the freedom of premium features unlocked.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10033.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10038.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10034.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10036.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10035.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10037.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "10.3.0",
-      "versionDate": "2026-12-15T03:48:27.365+00:00",
-      "versionDescription": "Premium features activated in this version. Enjoy ad-free listening and full access to all radio stations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10039.ipa",
-      "size": 98607192,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "10.3.0",
-          "date": "2026-12-15T03:48:27.365+00:00",
-          "localizedDescription": "Premium features activated in this version. Enjoy ad-free listening and full access to all radio stations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10039.ipa",
-          "size": 98607192,
-          "minOSVersion": "17.0"
         }
       ]
     }
