@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Airport Simulator: Plane City",
+      "bundleIdentifier": "com.playrion.airportmanager",
+      "developerName": "Playrion",
+      "subtitle": "Unlimited Sky Coins for faster airport upgrades",
+      "localizedDescription": "Airport Simulator: Plane City puts you in charge of your own airport. Start with a single runway and expand into a bustling hub with terminals, gates, cafés, and more. This enhanced build includes unlimited Sky Coins, giving you the freedom to build and upgrade without grinding for currency.\n\nWith unlimited Sky Coins, you can purchase in-game cash, unlock premium buildings, and accelerate your airport's growth. Design your terminal layout, manage flight schedules, and keep passengers moving efficiently. The mod removes currency limitations so you can focus on creating the ultimate airport experience.\n\nEnjoy the full game with the added benefit of unlimited Sky Coins. Build, manage, and expand your airport empire without worrying about resource constraints.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07508.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07507.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07510.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07506.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07511.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07509.jpg"
+      ],
+      "category": "Games",
+      "version": "2.02.0100",
+      "versionDate": "2026-12-16T20:46:21.126+00:00",
+      "versionDescription": "Version 2.02.0100 adds Vietnamese, Hindi, and Turkish languages, introduces Hangar Inventory storage, and updates the Where is Elfy minigame to reward Christmas Tokens. This build also includes unlimited Sky Coins.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15972.ipa",
+      "size": 215122800,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.02.0100",
+          "date": "2026-12-16T20:46:21.126+00:00",
+          "localizedDescription": "Version 2.02.0100 adds Vietnamese, Hindi, and Turkish languages, introduces Hangar Inventory storage, and updates the Where is Elfy minigame to reward Christmas Tokens. This build also includes unlimited Sky Coins.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15972.ipa",
+          "size": 215122800,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Backpack Brawl — Hero Battles",
       "bundleIdentifier": "com.rapidfiregames.backpackbrawl",
       "developerName": "Azur Interactive Games Limited",
@@ -30944,38 +30976,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09930.ipa",
           "size": 39983481,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Notability AI Notes & PDF",
-      "bundleIdentifier": "com.gingerlabs.Notability",
-      "developerName": "Ginger Labs",
-      "subtitle": "Premium unlocked note-taking with AI, PDF markup & audio",
-      "localizedDescription": "Notability is a powerful note-taking app for work and school, letting you write, type, sketch, annotate PDFs, record audio, and keep everything organized in one place. This enhanced build unlocks premium features so you can use the full app without subscription limits.\n\nPremium features are activated in this version. Simply tap Restore Purchases after installing to enable the unlocked capabilities. Enjoy advanced tools like AI-powered notes, unlimited edits, and full PDF annotation without restrictions.\n\nTake handwritten notes, mark up documents, record lectures, and stay organized with customizable folders. Whether you are a student or a professional, this unlocked version gives you the complete Notability experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09896.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09898.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09897.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09899.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09900.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09901.jpg"
-      ],
-      "category": "Productivity",
-      "version": "16.14",
-      "versionDate": "2026-12-15T03:42:02.179+00:00",
-      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09902.ipa",
-      "size": 271716421,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "16.14",
-          "date": "2026-12-15T03:42:02.179+00:00",
-          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09902.ipa",
-          "size": 271716421,
-          "minOSVersion": "18.0"
         }
       ]
     }
