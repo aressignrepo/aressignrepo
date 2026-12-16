@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Among Us - KamoHacks",
+      "bundleIdentifier": "com.innersloth.amongus",
+      "developerName": "InnerSloth LLC",
+      "subtitle": "Among Us with all skins, pets, hats unlocked and no ads",
+      "localizedDescription": "Among Us is the hit social deduction game where 4-15 players work together to prepare their spaceship for departure, but beware: one or more Impostors are among the crew and will do anything to stop you. This enhanced build includes a hack menu that unlocks all cosmetic content and removes advertisements for a cleaner experience.\n\nAll skins, pets, and hats are unlocked from the start, so you can customize your Crewmate with every available cosmetic without spending anything. Ads are completely removed, letting you focus on tasks, sabotage, and deception without interruptions. The core gameplay remains intact, including online multiplayer, optional roles, and full game customization.\n\nWhether you are a Crewmate trying to complete tasks or an Impostor plotting the perfect alibi, this version gives you full access to the game's cosmetic collection and an ad-free interface.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17178.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17182.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17181.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17180.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17179.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17183.jpg"
+      ],
+      "category": "Games",
+      "version": "2026.9.29",
+      "versionDate": "2026-12-16T23:12:43.179+00:00",
+      "versionDescription": "This build includes the KamoHacks mod with all skins, pets, and hats unlocked, plus ads removed. Based on Among Us version 2026.9.29.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17184.ipa",
+      "size": 770374197,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2026.9.29",
+          "date": "2026-12-16T23:12:43.179+00:00",
+          "localizedDescription": "This build includes the KamoHacks mod with all skins, pets, and hats unlocked, plus ads removed. Based on Among Us version 2026.9.29.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17184.ipa",
+          "size": 770374197,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Dragon Ball Z Dokkan Battle KamoHacks",
       "bundleIdentifier": "jp.co.bandainamcogames.BNGI0221",
       "developerName": "Bandai Namco Entertainment",
@@ -30954,32 +30986,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11226.ipa",
           "size": 94689938,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "CarTV - M3U IPTV Player & Cast",
-      "bundleIdentifier": "com.lyntra.player",
-      "developerName": "Lyntra",
-      "subtitle": "Premium M3U IPTV player with casting and full codec support",
-      "localizedDescription": "CarTV is a comprehensive IPTV player for M3U/M3U8 playlists and HLS/HTTP streams. This enhanced build activates all premium features, giving you unrestricted access to advanced playback capabilities without any limitations.\n\nEnjoy support for HEVC, MKV, DTS, embedded and external subtitles, and hardware acceleration for smooth streaming. The app includes casting functionality, allowing you to send content to compatible devices. All premium features are unlocked and ready to use immediately.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11218.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.0.9",
-      "versionDate": "2026-12-15T04:50:37.004+00:00",
-      "versionDescription": "Premium features activated. Full support for M3U/M3U8, HLS/HTTP, HEVC, MKV, DTS, subtitles, and hardware acceleration.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11219.ipa",
-      "size": 24224950,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.9",
-          "date": "2026-12-15T04:50:37.004+00:00",
-          "localizedDescription": "Premium features activated. Full support for M3U/M3U8, HLS/HTTP, HEVC, MKV, DTS, subtitles, and hardware acceleration.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11219.ipa",
-          "size": 24224950,
-          "minOSVersion": "10.0"
         }
       ]
     }
