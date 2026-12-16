@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "VidGrab",
+      "bundleIdentifier": "com.t4mag0.vidgrab",
+      "developerName": "KamoHacks",
+      "subtitle": "Download videos up to 4K, play PiP, browse ad-free",
+      "localizedDescription": "VidGrab is a powerful video downloader and player that works with YouTube and many other sites. This enhanced build lets you download videos in up to 4K quality, save audio as MP3 or M4A, grab entire playlists and channels at once, and run up to 10 downloads simultaneously. Downloads continue in the background when you leave the app, with a notification when they finish.\n\nThe built-in player supports picture-in-picture, background audio playback with the screen off, playback speed control on iOS 16 and newer, and automatically resumes where you left off. Your downloaded videos are saved as MP4 files so they play immediately and can be moved into Photos. A Private Vault hides videos behind a passcode, Face ID, or both, and you can select multiple videos to save, share, move, or delete at once.\n\nThe built-in browser detects playable videos and shows a Download button directly on them. It includes an ad blocker based on uBlock Origin Lite's filter lists, plus favorites and sign-in support for sites that require an account.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17537.jpg",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "1.3.6c",
+      "versionDate": "2026-12-16T23:47:18.534+00:00",
+      "versionDescription": "Version 1.3.6c includes video downloading up to 4K, MP3/M4A audio extraction, playlist and channel downloads, background downloads with completion notifications, picture-in-picture, background playback, playback speed control, Private Vault protection, and a built-in browser with ad blocking.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17538.ipa",
+      "size": 32666994,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.3.6c",
+          "date": "2026-12-16T23:47:18.534+00:00",
+          "localizedDescription": "Version 1.3.6c includes video downloading up to 4K, MP3/M4A audio extraction, playlist and channel downloads, background downloads with completion notifications, picture-in-picture, background playback, playback speed control, Private Vault protection, and a built-in browser with ad blocking.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17538.ipa",
+          "size": 32666994,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "9 Kings",
       "bundleIdentifier": "com.playdigious.9kings",
       "developerName": "Playdigious",
@@ -30904,38 +30930,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11607.ipa",
           "size": 89805491,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "FL Studio Mobile",
-      "bundleIdentifier": "com.imageline.FLStudioMobileHD",
-      "developerName": "Image Line Software",
-      "subtitle": "Full music studio with all premium features unlocked",
-      "localizedDescription": "FL Studio Mobile is a complete music production studio that lets you record, sequence, edit, mix, and render full multi-track songs on your iPhone or iPad. This enhanced build unlocks all premium features, giving you access to the full set of instruments, effects, and export options without any in-app purchases.\n\nWith all features unlocked, you can use every synthesizer, sampler, drum kit, and effect module to create professional-quality music. Record audio, import stems, edit notes in the piano roll, and mix with per-track controls. Export your projects in WAV, MP3, AAC, FLAC, or MIDI formats. The app also supports MIDI controllers, automation, and project sharing via Wi-Fi.\n\nThis version includes all the tools you need for mobile music production, with no restrictions on features or content. Whether you're a beginner or a pro, you can produce complete tracks anywhere.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11564.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11569.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11566.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11565.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11567.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11568.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "5.0.10",
-      "versionDate": "2026-12-15T05:15:38.84+00:00",
-      "versionDescription": "Version 5.0.10 includes all premium features unlocked, with no in-app purchases required. Enjoy full access to instruments, effects, and export options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11570.ipa",
-      "size": 381043125,
-      "minOSVersion": "16.3",
-      "versions": [
-        {
-          "version": "5.0.10",
-          "date": "2026-12-15T05:15:38.84+00:00",
-          "localizedDescription": "Version 5.0.10 includes all premium features unlocked, with no in-app purchases required. Enjoy full access to instruments, effects, and export options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11570.ipa",
-          "size": 381043125,
-          "minOSVersion": "16.3"
         }
       ]
     }
