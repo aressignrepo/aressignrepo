@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "AI Posts Maker",
+      "bundleIdentifier": "com.eilon.threadsmaker",
+      "developerName": "Eilon Krauthammer",
+      "subtitle": "Unlocked AI post designer with custom fonts & hashtags",
+      "localizedDescription": "AI Posts Maker helps you quickly create engaging social media posts and get content ideas using AI. This enhanced build unlocks all premium features and skips the payment screen, so you can use every tool without a subscription.\n\nCreate AI-generated posts based on your input, convert any text into a wide variety of custom fonts, and access endless categories of popular hashtags for your favorite social platforms. Everything is tap-to-copy for fast sharing.\n\nAll premium capabilities are fully unlocked in this version, giving you unlimited access to AI content generation, custom fonts, and hashtag libraries with no paywall.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15708.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15706.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15709.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15707.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.0",
+      "versionDate": "2026-12-16T20:09:37.959+00:00",
+      "versionDescription": "Premium features unlocked and payment screen skipped for full access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15710.ipa",
+      "size": 15998816,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-16T20:09:37.959+00:00",
+          "localizedDescription": "Premium features unlocked and payment screen skipped for full access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15710.ipa",
+          "size": 15998816,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Heroine's Porter: Backpack RPG",
       "bundleIdentifier": "com.villainchango.porter",
       "developerName": "Jungho Jang",
@@ -30895,38 +30925,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09686.ipa",
           "size": 137457498,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Detail AI Video Editor",
-      "bundleIdentifier": "co.detail.duo",
-      "developerName": "Detail Technologies B.V.",
-      "subtitle": "AI video editor with premium features unlocked",
-      "localizedDescription": "Detail combines the simplicity of a camera app with the power of a professional AI video editor. This enhanced build unlocks premium features, giving you full access to AI-powered video design and editing tools without restrictions.\n\nCreate reaction videos, polished YouTube vlogs, interviews, podcasts, and live streams all in one place. The AI Auto-Edit feature finds the best moments, removes silences, and creates ready-to-share shorts and reels automatically. AI Director acts as your personal teleprompter, keeping you on script for every take.\n\nWith premium features activated, you can fully utilize multicam recording, instant video creation, and advanced AI editing capabilities. This version is compatible with iOS 17 and above, ensuring a seamless experience on modern devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09666.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09668.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09670.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09665.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09667.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09669.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "6.1.0",
-      "versionDate": "2026-12-15T02:42:05.844+00:00",
-      "versionDescription": "Premium features activated. Full access to AI video editing tools. Compatible with iOS 17 and above.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09672.ipa",
-      "size": 207169684,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "6.1.0",
-          "date": "2026-12-15T02:42:05.844+00:00",
-          "localizedDescription": "Premium features activated. Full access to AI video editing tools. Compatible with iOS 17 and above.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09672.ipa",
-          "size": 207169684,
-          "minOSVersion": "18.0"
         }
       ]
     }
