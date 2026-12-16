@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Facebook Plus",
+      "bundleIdentifier": "com.facebook.Facebook",
+      "developerName": "Meta Platforms, Inc.",
+      "subtitle": "Enhanced Facebook with Facebook Plus tweaks and unlocked features",
+      "localizedDescription": "Facebook Plus is a tweaked version of the official Facebook app that brings additional customization and unlocked features through the FacebookPlus tweak. This build enhances your social networking experience with extra controls and improvements not found in the standard app.\n\nThe FacebookPlus tweak adds a range of enhancements designed to give you more control over your Facebook experience. Enjoy an ad-free feed, the ability to download photos and videos directly, and access to various customization options for the interface. The tweak also unlocks hidden features and provides additional privacy controls, making your time on Facebook more enjoyable and personalized.\n\nWith Facebook Plus, you can browse your feed without interruptions, save content for offline viewing, and tailor the app to your preferences. Whether you're catching up with friends, exploring groups, or watching reels, this enhanced version offers a smoother and more feature-rich experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16992.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16991.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16994.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16996.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16993.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16995.jpg"
+      ],
+      "category": "Social",
+      "version": "585.0.0",
+      "versionDate": "2026-12-16T22:43:36.121+00:00",
+      "versionDescription": "Updated to version 585.0.0 with the latest FacebookPlus tweak for enhanced features and improved stability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16997.ipa",
+      "size": 242936836,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "585.0.0",
+          "date": "2026-12-16T22:43:36.121+00:00",
+          "localizedDescription": "Updated to version 585.0.0 with the latest FacebookPlus tweak for enhanced features and improved stability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16997.ipa",
+          "size": 242936836,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Age of Aterra",
       "bundleIdentifier": "games.greenbee.aterra",
       "developerName": "Green Bee Games",
@@ -30940,38 +30972,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11034.ipa",
           "size": 33310544,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Moon Phase Calendar Plus",
-      "bundleIdentifier": "nz.co.petesmith.moonphasefree",
-      "developerName": "Fascinating Projects",
-      "subtitle": "Premium unlocked moon tracker with phases, rise/set times & alerts",
-      "localizedDescription": "Moon Phase Calendar Plus gives you accurate, location-based lunar information including the current moon phase, its real-time appearance, moonrise and moonset times, and a countdown to the next lunar phase. This enhanced build unlocks all premium features so you can access every tool without restrictions.\n\nWith premium activated, you can view a detailed calendar of moon phases for past and future months, use the moon locator compass to find the moon in the sky, and receive notifications for upcoming lunar events. The app provides precise countdowns to full, new, first quarter, and last quarter phases, helping you plan lunar activities with confidence.\n\nEnjoy a clean, ad-free experience with all advanced features available immediately. Whether you're an astronomer, photographer, or simply moon-curious, this version delivers the complete lunar toolkit.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11007.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11008.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11010.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11011.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11009.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11012.jpg"
-      ],
-      "category": "Utilities",
-      "version": "8.11.0",
-      "versionDate": "2026-12-15T04:41:11.48+00:00",
-      "versionDescription": "Premium features activated. Includes accurate moon information, phase countdowns, and lunar event notifications.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11013.ipa",
-      "size": 42022104,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "8.11.0",
-          "date": "2026-12-15T04:41:11.48+00:00",
-          "localizedDescription": "Premium features activated. Includes accurate moon information, phase countdowns, and lunar event notifications.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11013.ipa",
-          "size": 42022104,
-          "minOSVersion": "18.0"
         }
       ]
     }
