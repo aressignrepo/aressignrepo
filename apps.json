@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photo Collage Maker & Creator",
+      "bundleIdentifier": "com.cushwayapps.PhotoCollageElite",
+      "developerName": "Alan Cushway",
+      "subtitle": "Unlocked premium collage features, frames, and effects",
+      "localizedDescription": "Photo Collage Maker & Creator lets you combine multiple photos into beautifully framed collages with a powerful editor. This enhanced build unlocks premium features so you can access all paid tools without restrictions, including every layout, sticker, text style, border, filter, shape, and frame.\n\nCreate stunning collages with over 1000 free layouts and combine up to 20 photos. Enjoy unlocked premium templates for every occasion, high-resolution export up to 3264 x 3264, and full customization with patterns, stickers, text, borders, filters, shapes, and frames. Share your creations directly to Facebook, Twitter, Instagram, or save to your camera roll.\n\nAll premium features are unlocked in this version, giving you complete creative freedom without any purchase prompts or limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16776.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16775.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16774.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16771.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16772.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16773.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.63.0",
+      "versionDate": "2026-12-16T22:09:39.11+00:00",
+      "versionDescription": "Premium features unlocked. Includes new templates for every occasion, easier layout switching, and sharper saved images.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16777.ipa",
+      "size": 44814686,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.63.0",
+          "date": "2026-12-16T22:09:39.11+00:00",
+          "localizedDescription": "Premium features unlocked. Includes new templates for every occasion, easier layout switching, and sharper saved images.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16777.ipa",
+          "size": 44814686,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Trophy Hunter: Sniper Game",
       "bundleIdentifier": "trophy.hunter.hunting.games.sniper.shooting",
       "developerName": "Ten Square Games S.A.",
@@ -30931,38 +30963,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10769.ipa",
           "size": 35132026,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Paku - Air Quality & AQI Map",
-      "bundleIdentifier": "com.kylebashour.aqi-wtf",
-      "developerName": "Pitou Technologies, LLC",
-      "subtitle": "Premium unlocked: live AQI, widgets, alerts & more",
-      "localizedDescription": "Paku shows you the air you're actually breathing with live readings from thousands of PurpleAir and AirGradient sensors. This enhanced build unlocks all premium features, giving you full access to real-time AQI, temperature, humidity, and trend data on a fast, beautiful map.\n\nWith premium activated, you can place the nearest sensor, a favorite spot, or your own sensor on your Home Screen, Lock Screen, Apple Watch, or Mac desktop. Instant alerts notify you when air quality worsens, and Live Activities keep live air quality updates at a glance. Smart Select picks the most reliable sensor near you, not just the closest one.\n\nThis version is compatible with iOS 17 and above. Restart the app from the background to activate all premium features.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10774.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10773.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10772.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10770.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10775.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10771.jpg"
-      ],
-      "category": "Utilities",
-      "version": "7.4.1",
-      "versionDate": "2026-12-15T04:28:36.96+00:00",
-      "versionDescription": "Premium features activated. Includes real-time air quality monitoring, widgets, alerts, and Live Activities. Restart the app from the background to enable all features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10776.ipa",
-      "size": 39968082,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "7.4.1",
-          "date": "2026-12-15T04:28:36.96+00:00",
-          "localizedDescription": "Premium features activated. Includes real-time air quality monitoring, widgets, alerts, and Live Activities. Restart the app from the background to enable all features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10776.ipa",
-          "size": 39968082,
-          "minOSVersion": "10.0"
         }
       ]
     }
