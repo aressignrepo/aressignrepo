@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dead Ahead: Roadside",
+      "bundleIdentifier": "com.mobirate.deadaheadgo",
+      "developerName": "ABE Entertainment Limited",
+      "subtitle": "Zombie survival with damage, defense, gold & XP multipliers",
+      "localizedDescription": "Dead Ahead: Roadside is the next chapter in the legendary Dead Ahead universe, where you navigate a zombie-infested world, make tough choices, and build your survival strategy. This enhanced build includes a powerful hack menu that gives you full control over the game's core mechanics.\n\nWith the built-in hack features, you can activate a Damage Multiplier to boost your weapon output, a Defence Multiplier to strengthen your defenses, God Mode to become invulnerable, a Gold Multiplier to earn currency faster, and an XP Multiplier to level up quicker. These options let you tailor the difficulty and progression to your liking, making every run more rewarding.\n\nWhether you want to breeze through encounters or simply speed up your progress, this tweaked version provides the tools to play your way. Enjoy the apocalypse on your terms with enhanced multipliers and invincibility.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16957.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16958.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16959.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16960.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16961.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16964.jpg"
+      ],
+      "category": "Games",
+      "version": "0.8.3029",
+      "versionDate": "2026-12-16T22:36:10.482+00:00",
+      "versionDescription": "Initial release of the tweaked build featuring Damage, Defence, Gold, and XP multipliers plus God Mode.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16966.ipa",
+      "size": 130090013,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.8.3029",
+          "date": "2026-12-16T22:36:10.482+00:00",
+          "localizedDescription": "Initial release of the tweaked build featuring Damage, Defence, Gold, and XP multipliers plus God Mode.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16966.ipa",
+          "size": 130090013,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Ages of Conflict KamoHacks",
       "bundleIdentifier": "com.JoySparkGames.AgesOfConflict",
       "developerName": "JoySpark Games",
@@ -30946,38 +30978,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10962.ipa",
           "size": 219578424,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "IPTV Player M3U8 Xtream EPG",
-      "bundleIdentifier": "if.player.com",
-      "developerName": "Oleksandr Danchenko",
-      "subtitle": "Premium IPTV player with M3U, Xtream & EPG unlocked",
-      "localizedDescription": "Vixo is a powerful IPTV player for iPhone and iPad that supports M3U, M3U8, Xtream Codes, and EPG. This enhanced build unlocks all premium features, giving you full access to live TV, movies, series, catch-up archives, subtitles, Chromecast, and AirPlay without any restrictions.\n\nWith premium activated, you can add multiple playlists and EPG sources, use parental controls, browse movies and series from Xtream sources, and enjoy background playback, viewing history, favorites, and search across channels. The player also includes flexible settings, landscape mode, one-tap rotation, playback timer, and preview mode while browsing content.\n\nThis version is ready to use immediately after installation, with no ads or limitations. Simply add your IPTV subscription or playlist and start streaming your favorite channels in high quality.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10972.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10974.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10973.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10970.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10971.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10975.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "2.37.0",
-      "versionDate": "2026-12-15T04:38:59.285+00:00",
-      "versionDescription": "Premium features activated. Includes IPTV subscription player with full M3U, Xtream, and EPG support.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10976.ipa",
-      "size": 61095069,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "2.37.0",
-          "date": "2026-12-15T04:38:59.285+00:00",
-          "localizedDescription": "Premium features activated. Includes IPTV subscription player with full M3U, Xtream, and EPG support.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10976.ipa",
-          "size": 61095069,
-          "minOSVersion": "15.6"
         }
       ]
     }
