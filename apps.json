@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Spool - Music Video Editor",
+      "bundleIdentifier": "com.pixiteapps.spool",
+      "developerName": "Pixite Inc.",
+      "subtitle": "Unlocked music video editor with pro features",
+      "localizedDescription": "Spool is the easiest way to make awesome music videos with studio-quality visual effects on your iPhone or iPad. This enhanced build unlocks premium features so you can edit music in your videos without restrictions.\n\nWith the pro features unlocked, you can tap between video content and realtime effects, set up audio-reactive effects that automatically move and change in time with your music, and adjust, trim, colorize, and sync your footage to express your vision. Import your own clips or use the library of frequently updated content and effects.\n\nCreate portrait, landscape, or square video exports and perform your visuals to the music with 12 video pads and 6 realtime global effects. Enjoy a seamless creative experience with all the tools available.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16086.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16089.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16087.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16085.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16088.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16084.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.15",
+      "versionDate": "2026-12-16T21:02:46.395+00:00",
+      "versionDescription": "This version unlocks pro features for music video editing and includes the latest music library updates, bug fixes, and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16090.ipa",
+      "size": 67305670,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.15",
+          "date": "2026-12-16T21:02:46.395+00:00",
+          "localizedDescription": "This version unlocks pro features for music video editing and includes the latest music library updates, bug fixes, and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16090.ipa",
+          "size": 67305670,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AI Look Changer: Outfits Room",
       "bundleIdentifier": "phawk.ailookchanger.com",
       "developerName": "Phawk Infotech LLP",
@@ -30936,38 +30968,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10039.ipa",
           "size": 98607192,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Radarbot Speed Camera GPS",
-      "bundleIdentifier": "com.iteration-mobile.radarbot-free-ww",
-      "developerName": "Iteration Mobile S.L",
-      "subtitle": "Premium unlocked radar & speed camera alerts with offline maps",
-      "localizedDescription": "Radarbot is your essential driving companion, providing real-time alerts and offline detection for speed cameras, red light cameras, and dangerous driving areas. This enhanced build unlocks all premium features, giving you full access to advanced radar detection, camera location alerts, and comprehensive speed limit notifications for cars, motorcycles, trucks, and commercial vehicles.\n\nWith premium activated, you can detect fixed speed cameras, speed trap hotspots, tunnel cameras, average speed cameras, red light cameras, and school zone cameras. The app also alerts you to dangerous driving areas, seat belt and cell phone use cameras, potholes, and speed bumps. Simply tap restore purchases to activate all premium features and enjoy a safer, more peaceful driving experience.\n\nRadarbot works in any country and offers offline maps, real-time traffic updates, and specific speed limit notifications. Drive with confidence knowing you have the most comprehensive speed camera database and alert system at your fingertips.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10031.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10027.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10026.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10030.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10029.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10028.jpg"
-      ],
-      "category": "Utilities",
-      "version": "9.48",
-      "versionDate": "2026-12-15T03:48:25.767+00:00",
-      "versionDescription": "Premium features activated. Detect camera and radar locations. Tap restore purchases to unlock all premium features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10032.ipa",
-      "size": 159352737,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "9.48",
-          "date": "2026-12-15T03:48:25.767+00:00",
-          "localizedDescription": "Premium features activated. Detect camera and radar locations. Tap restore purchases to unlock all premium features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10032.ipa",
-          "size": 159352737,
-          "minOSVersion": "15.0"
         }
       ]
     }
