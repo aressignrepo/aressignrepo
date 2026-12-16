@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "FAIRY TAIL Wizard Chronicle",
+      "bundleIdentifier": "jp.co.goodroid.fairy",
+      "developerName": "GOODROID, Inc.",
+      "subtitle": "Modded FAIRY TAIL RPG with damage, defense, reward multipliers & no ads",
+      "localizedDescription": "FAIRY TAIL Wizard Chronicle brings the beloved anime series to mobile as a team-building RPG where you recruit iconic wizards like Natsu, Lucy, Erza, and Gray to take on S-Class quests. This enhanced build includes a built-in mod menu that lets you customize your gameplay experience with powerful multipliers and quality-of-life improvements.\n\nActivate the Damage Multiplier to boost your wizards' attack power, or use the Defense Multiplier to reduce incoming damage during battles. The Reward Multiplier helps you earn more loot from quests and fights, while the Instant Rage Skill lets you trigger powerful abilities without waiting for cooldowns. All advertisements are removed so you can play uninterrupted. These tweaks are designed to give you greater control over progression and combat pacing throughout your adventure.\n\nAssemble your ultimate team from over 80 playable characters, enjoy free gacha pulls, and experience a brand-new FAIRY TAIL story crafted exclusively for this game. Whether you're a longtime fan or new to the series, this modded version offers a more flexible and streamlined way to conquer S-Class quests.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17203.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17199.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17201.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17204.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17200.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17202.jpg"
+      ],
+      "category": "Games",
+      "version": "2.0.0",
+      "versionDate": "2026-12-16T23:15:26.694+00:00",
+      "versionDescription": "Initial release of the modded build featuring damage, defense, and reward multipliers, instant rage skill activation, and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17205.ipa",
+      "size": 711205024,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-16T23:15:26.694+00:00",
+          "localizedDescription": "Initial release of the modded build featuring damage, defense, and reward multipliers, instant rage skill activation, and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17205.ipa",
+          "size": 711205024,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Among Us - KamoHacks",
       "bundleIdentifier": "com.innersloth.amongus",
       "developerName": "InnerSloth LLC",
@@ -30954,38 +30986,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11249.ipa",
           "size": 53412812,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Reveri Relief in Minutes",
-      "bundleIdentifier": "com.reveri.reverihealth",
-      "developerName": "Reveri Health, Inc.",
-      "subtitle": "Premium unlocked: guided self-hypnosis for stress, pain & sleep",
-      "localizedDescription": "Reveri delivers guided, interactive self-hypnosis sessions developed with Stanford's Dr. David Spiegel, grounded in over 50 years of clinical research. This enhanced build unlocks all Premium features, giving you full access to every session and tool designed to reduce stress, relieve pain, and improve sleep—without drugs or side effects.\n\nThe app adapts to you in real time. Close your eyes, answer a few questions, and let your mind calm your body. Most users feel meaningful relief in their first 10-minute session. With Premium activated, you can explore the complete library of clinically-based sessions and personalized experiences, all ad-free and fully unlocked.\n\nNo subscription required. Experience the full power of clinical self-hypnosis, backed by science, and take control of your well-being today.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11220.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11223.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11224.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11222.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11221.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11225.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.19.0",
-      "versionDate": "2026-12-15T04:51:39.293+00:00",
-      "versionDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep improvement.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11226.ipa",
-      "size": 94689938,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "4.19.0",
-          "date": "2026-12-15T04:51:39.293+00:00",
-          "localizedDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep improvement.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11226.ipa",
-          "size": 94689938,
-          "minOSVersion": "16.0"
         }
       ]
     }
