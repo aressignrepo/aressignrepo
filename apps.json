@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "My Talking Tom Friends",
+      "bundleIdentifier": "com.outfit7.mytalkingtomfriends",
+      "developerName": "Outfit7 Limited",
+      "subtitle": "Unlimited coins and ad-free virtual pet fun with Tom and friends",
+      "localizedDescription": "My Talking Tom Friends brings together Talking Tom, Angela, Hank, Ginger, Ben, and Becca in one lively house where you feed, bathe, dress, and play with each character. This enhanced build removes ads and unlocks unlimited coins, so you can enjoy every activity without interruptions or waiting.\n\nWith unlimited coins, you can freely purchase outfits, furniture, food, and decorations for the whole crew. The ad-free experience keeps the focus on caring for your friends, designing stories, and exploring creative and sporty activities like gardening, swimming, and playing musical instruments. Customize the house and dress up all six characters however you like, with no limits on your in-game currency.\n\nThis version includes the full game with the modifications applied, offering a smoother and more relaxed virtual pet adventure for players who want to play without ads or coin restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15947.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15951.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15948.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15946.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15949.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15950.jpg"
+      ],
+      "category": "Games",
+      "version": "26.6.1",
+      "versionDate": "2026-12-16T20:43:38.355+00:00",
+      "versionDescription": "Version 26.6.1 includes unlimited coins and removes all advertisements for an uninterrupted play experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15952.ipa",
+      "size": 248209012,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "26.6.1",
+          "date": "2026-12-16T20:43:38.355+00:00",
+          "localizedDescription": "Version 26.6.1 includes unlimited coins and removes all advertisements for an uninterrupted play experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15952.ipa",
+          "size": 248209012,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Jeeves AI",
       "bundleIdentifier": "com.memes.jas",
       "developerName": "Memes Apps LLC",
@@ -30946,32 +30978,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09916.ipa",
           "size": 84336434,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "inMelo AI Video & Reel Maker",
-      "bundleIdentifier": "com.appbyte.InMelo",
-      "developerName": "AppByte",
-      "subtitle": "Premium unlocked video editor for Reels & Stories",
-      "localizedDescription": "inMelo is a video editing app designed for creating Reels and Stories for social media platforms like Instagram and TikTok. This enhanced build activates premium features, giving you access to advanced editing tools without restrictions.\n\nWith the premium features unlocked, you can create professional-quality videos with ease. The app includes a variety of editing tools, effects, and templates tailored for short-form content. Note that features requiring points may not work in this version.\n\nEnjoy an ad-free experience and full access to premium capabilities, making it easier to produce engaging content for your social media audience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09873.jpg",
-      "screenshotURLs": [],
-      "category": "Photo & Video",
-      "version": "2.2.0",
-      "versionDate": "2026-12-15T03:41:11.294+00:00",
-      "versionDescription": "Premium features activated in version 2.2.0. Note: Features requiring points may not work.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09874.ipa",
-      "size": 171593351,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2.2.0",
-          "date": "2026-12-15T03:41:11.294+00:00",
-          "localizedDescription": "Premium features activated in version 2.2.0. Note: Features requiring points may not work.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09874.ipa",
-          "size": 171593351,
-          "minOSVersion": "16.0"
         }
       ]
     }
