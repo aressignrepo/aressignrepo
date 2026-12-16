@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Pic Merger : Pic Joiner",
+      "bundleIdentifier": "com.goldeneagle.picmerger",
+      "developerName": "Mobisoft Labs",
+      "subtitle": "Merge photos into frames with all premium features unlocked",
+      "localizedDescription": "Pic Merger : Pic Joiner lets you combine multiple images into a single photo with horizontal or vertical scrolling, cropping, and color effects. This enhanced build unlocks all premium features, so you can merge photos into frames without any purchase required.\n\nAll paid features are open and ready to use. Simply select your output orientation, choose the photos you want to combine, apply edits and effects, and change the background color. The app includes stability fixes to prevent crashes while you work.\n\nCreate vertical and horizontal collages, crop your images, and add color effects for a polished look. The unlocked version gives you full access to every tool without interruptions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16862.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16865.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16863.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16864.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16861.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16866.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.5",
+      "versionDate": "2026-12-16T22:19:16.656+00:00",
+      "versionDescription": "Premium features are unlocked in this version. Stability improvements and crash fixes are included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16867.ipa",
+      "size": 23305902,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.5",
+          "date": "2026-12-16T22:19:16.656+00:00",
+          "localizedDescription": "Premium features are unlocked in this version. Stability improvements and crash fixes are included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16867.ipa",
+          "size": 23305902,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "OverPeak",
       "bundleIdentifier": "com.rusergames.overpeak",
       "developerName": "R Rahul",
@@ -30929,37 +30961,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10872.ipa",
           "size": 75335335,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Ai Photo Enhancer - Fix photos",
-      "bundleIdentifier": "com.jarustudios.PhotoEnhancer",
-      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
-      "subtitle": "AI photo enhancer with premium features unlocked",
-      "localizedDescription": "Unleash the power of AI to transform your photos like never before with Photo Enhancer. This enhanced build unlocks all premium features, giving you full access to professional-grade AI photo editing and quality improvement tools without any restrictions.\n\nEnjoy advanced AI models that smooth skin, correct colors, and optimize lighting for stunning portraits. The low light wizardry brightens and clarifies dimly lit shots, while the upscale feature lets you zoom in on your favorite moments without sacrificing quality. All premium capabilities are activated, so you can edit images and improve their quality professionally using artificial intelligence.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10860.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10864.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10863.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10862.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10861.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.0.174",
-      "versionDate": "2026-12-15T04:34:27.712+00:00",
-      "versionDescription": "Premium features activated. Edit images and improve their quality professionally using AI.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10865.ipa",
-      "size": 60233410,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.174",
-          "date": "2026-12-15T04:34:27.712+00:00",
-          "localizedDescription": "Premium features activated. Edit images and improve their quality professionally using AI.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10865.ipa",
-          "size": 60233410,
-          "minOSVersion": "15.0"
         }
       ]
     }
