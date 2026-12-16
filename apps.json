@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "ZY Cami",
+      "bundleIdentifier": "com.zhiyun.ZYFilmic",
+      "developerName": "Zhiyun Tech",
+      "subtitle": "Pro video editor with unlocked premium features",
+      "localizedDescription": "ZY Cami is a powerful mobile filmmaking app that lets you record, edit, and share high-quality videos with ease. This enhanced build unlocks premium features, giving you full access to advanced editing tools, SMART templates, and professional effects without restrictions.\n\nEnjoy 4K video recording at 60fps, one-touch AI beautification, and a refined editing system that shortens your learning curve. The unlocked version includes transition effects, special effects, fonts, stickers, and various editing templates and video filters, all available for free.\n\nWith crash fixes and performance improvements injected, this version ensures a smoother editing experience. Create stunning videos with just a single click using SMART mode templates and share your moments instantly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15378.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15376.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15375.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15373.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15377.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15374.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.5.4",
+      "versionDate": "2026-12-16T19:01:48.361+00:00",
+      "versionDescription": "Unlocked premium features and included crash fixes for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15379.ipa",
+      "size": 251248263,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.5.4",
+          "date": "2026-12-16T19:01:48.361+00:00",
+          "localizedDescription": "Unlocked premium features and included crash fixes for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15379.ipa",
+          "size": 251248263,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Sharp AI: Photo Enhancer",
       "bundleIdentifier": "ai.unblur.photo.enhancer.neural.loopsie",
       "developerName": "KRNL SRL",
@@ -30888,32 +30920,6 @@
           "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09263.ipa",
           "size": 237178691,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Stolen Realm",
-      "bundleIdentifier": "org.nxnative.010092c01b976000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch RPG ported for iPhone 16 and newer",
-      "localizedDescription": "Stolen Realm is a tactical turn-based RPG originally released for Nintendo Switch, now packaged as an iOS IPA for direct installation. This build is specifically adapted to run on iPhone 16 and newer devices and requires iOS 26.0 or later.\n\nExplore a rich fantasy world, build your party, and engage in strategic grid-based combat. The game features deep character customization, loot-driven progression, and challenging encounters. This port brings the full Nintendo Switch experience to supported iPhones without any additional modifications or injected tweaks.\n\nNote: This IPA is intended for iPhone 16 and above running iOS 26 or higher. Ensure your device meets these requirements before installation.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09260.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T01:46:39.334+00:00",
-      "versionDescription": "Initial release of Stolen Realm for iOS, ported from Nintendo Switch. Compatible with iPhone 16 and newer devices running iOS 26.0 or higher.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09261.ipa",
-      "size": 1327884318,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T01:46:39.334+00:00",
-          "localizedDescription": "Initial release of Stolen Realm for iOS, ported from Nintendo Switch. Compatible with iPhone 16 and newer devices running iOS 26.0 or higher.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09261.ipa",
-          "size": 1327884318,
           "minOSVersion": "26.0"
         }
       ]
