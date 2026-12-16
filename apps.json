@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Ultimate Photo Blender/Video",
+      "bundleIdentifier": "com.goldeneagle.superImposeblender",
+      "developerName": "Mobisoft Labs",
+      "subtitle": "Unlocked premium photo & video blending tools",
+      "localizedDescription": "Ultimate Photo Blender/Video lets you blend photos, create collages, mix pictures, and combine videos with creative tools. This enhanced build unlocks all premium features, so you can access every blending mode, AI effect, shape collage, and video blend without restrictions.\n\nSimply tap the purchase option and cancel to activate the unlocked features. Enjoy the full suite of creative tools including Blend Collage, Pic Mixer Collage, AI Blending, Shape Collage, Creative Collage, and Video Blend with no limitations.\n\nCreate stunning artistic blends and eye-catching compositions with ease, all in one place.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16753.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16754.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16758.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16755.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16756.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16757.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.0",
+      "versionDate": "2026-12-16T22:08:26.264+00:00",
+      "versionDescription": "Unlocked all premium features. Tap purchase and cancel to activate.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16759.ipa",
+      "size": 23703738,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-16T22:08:26.264+00:00",
+          "localizedDescription": "Unlocked all premium features. Tap purchase and cancel to activate.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16759.ipa",
+          "size": 23703738,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Travel Town - Merge Adventure",
       "bundleIdentifier": "io.randomco.travel",
       "developerName": "Moon Active",
@@ -30931,38 +30963,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10755.ipa",
           "size": 10875247,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Notability AI Notes & Planner",
-      "bundleIdentifier": "com.gingerlabs.Notability",
-      "developerName": "Ginger Labs",
-      "subtitle": "Premium unlocked note-taking with AI, handwriting & audio",
-      "localizedDescription": "Notability is a powerful note-taking and study app that combines handwriting, typed text, audio recording, and document annotation in one organized workspace. This enhanced build unlocks premium features, giving you full access to advanced tools without a subscription.\n\nWith premium activated, you can use all the AI-powered note features, unlimited edits, and premium templates. Simply tap Restore Purchases after installation to enable the unlocked capabilities. The app supports handwritten notes, PDF markup, audio synced to your notes, and flexible organization for school, work, or personal projects.\n\nEnjoy a seamless note-taking experience with all premium tools available, including advanced handwriting recognition, math conversion, and premium planners. This version is based on Notability 16.13.1 and includes the latest improvements for performance and stability.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10724.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10725.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10727.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10726.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10728.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10729.jpg"
-      ],
-      "category": "Productivity",
-      "version": "16.13",
-      "versionDate": "2026-12-15T04:27:52.763+00:00",
-      "versionDescription": "Premium features activated in this build. Tap Restore Purchases to unlock all premium tools. Based on Notability version 16.13.1 with performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10730.ipa",
-      "size": 233979418,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "16.13",
-          "date": "2026-12-15T04:27:52.763+00:00",
-          "localizedDescription": "Premium features activated in this build. Tap Restore Purchases to unlock all premium tools. Based on Notability version 16.13.1 with performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10730.ipa",
-          "size": 233979418,
-          "minOSVersion": "18.0"
         }
       ]
     }
