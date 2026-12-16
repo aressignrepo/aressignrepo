@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Viidure",
+      "bundleIdentifier": "com.vidure.6zhentan",
+      "developerName": "Shenzhen Xiaozhen Technology Co.,Ltd.",
+      "subtitle": "Unlocked dash cam & sports camera client with all features",
+      "localizedDescription": "Viidure is a client app for dash cams, sports cameras, and other devices that support multiple hardware solutions. This enhanced build unlocks all premium features, allowing you to sign in with any account and access the full functionality without restrictions.\n\nConnect to your device over WiFi to view, download, and manage photos and videos. The unlocked version provides complete access to all tools for forensics, sharing, and resource management, making it easier to handle your recordings.\n\nEnjoy a seamless experience with all features enabled, including advanced processing options and full control over your camera's media.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15322.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15319.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15320.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15323.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15321.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.11.1",
+      "versionDate": "2026-12-16T18:43:51.342+00:00",
+      "versionDescription": "Unlocked all features. Sign in with any account to access full functionality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15324.ipa",
+      "size": 195836789,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "3.11.1",
+          "date": "2026-12-16T18:43:51.342+00:00",
+          "localizedDescription": "Unlocked all features. Sign in with any account to access full functionality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15324.ipa",
+          "size": 195836789,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "ibis Paint X",
       "bundleIdentifier": "jp.ne.ibis.ibisPaintX",
       "developerName": "ibis inc.",
@@ -30850,32 +30881,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08629.ipa",
           "size": 24567883,
           "minOSVersion": "12.0"
-        }
-      ]
-    },
-    {
-      "name": "Dofu Player",
-      "bundleIdentifier": "com.dofuplayer",
-      "developerName": "Dofu",
-      "subtitle": "Ad-free sports streaming with encrypted channels",
-      "localizedDescription": "Dofu Player is a sports streaming app that lets you follow match results and watch encrypted sports channels. This enhanced build removes all advertisements for a cleaner, uninterrupted viewing experience.\n\nEnjoy ad-free access to live sports channels and real-time match scores. The tweaked version includes stability fixes to prevent crashes, ensuring smooth playback and reliable performance on your device.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1243/icon/APP-1243-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Initial release of Dofu Player with ad-free viewing, encrypted sports channel access, and crash fixes for stable performance.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08631.ipa",
-      "size": 22385552,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Initial release of Dofu Player with ad-free viewing, encrypted sports channel access, and crash fixes for stable performance.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08631.ipa",
-          "size": 22385552,
-          "minOSVersion": "10.0"
         }
       ]
     }
