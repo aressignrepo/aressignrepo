@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Power Rangers: Legacy Wars KamoHacks",
+      "bundleIdentifier": "com.nway.powerrangerslegacywars",
+      "developerName": "nWay",
+      "subtitle": "Modded Power Rangers with damage and defense multipliers",
+      "localizedDescription": "Power Rangers: Legacy Wars is a real-time PvP fighting game where you assemble a team of Rangers and villains to battle opponents in fast-paced matches. This enhanced build includes a dedicated mod menu that gives you direct control over combat multipliers.\n\nUse the Damage Multiplier to increase your attack output and the Defense Multiplier to reduce incoming damage, letting you customize the difficulty and dominate matches. The mod menu is injected directly into the game and can be toggled on or off as needed.\n\nAll core gameplay modes, characters, and progression remain intact, with the added multipliers available for players who want an edge in battle.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17341.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "3.8.11",
+      "versionDate": "2026-12-16T23:29:46.574+00:00",
+      "versionDescription": "Initial release of the modded build featuring Damage and Defense Multiplier options via an in-game mod menu.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17342.ipa",
+      "size": 166258925,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.8.11",
+          "date": "2026-12-16T23:29:46.574+00:00",
+          "localizedDescription": "Initial release of the modded build featuring Damage and Defense Multiplier options via an in-game mod menu.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17342.ipa",
+          "size": 166258925,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Bluey's Quest for The Gold Pen",
       "bundleIdentifier": "com.halfbrick.bluey",
       "developerName": "Halfbrick Studios",
@@ -30935,38 +30961,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11401.ipa",
           "size": 139210579,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "WhatsApp Watusi N",
-      "bundleIdentifier": "net.whatsapp.WhatsApp",
-      "developerName": "WhatsApp Inc.",
-      "subtitle": "Enhanced WhatsApp with Watusi tweaks and unlocked features",
-      "localizedDescription": "WhatsApp Watusi N is a modified version of WhatsApp that integrates the latest Watusi tweak, offering enhanced customization and privacy controls. This build includes the full Watusi feature set, unlocked and activated, allowing you to personalize your messaging experience beyond the standard app.\n\nWith Watusi, you can enjoy advanced options such as hiding your online status, disabling read receipts, customizing the interface, and much more. The tweak also provides tools to manage your privacy, appearance, and chat behavior, giving you greater control over how you use WhatsApp.\n\nThis version is pre-activated, so you can access all Watusi features without additional steps. Experience WhatsApp with expanded functionality and a tailored interface that puts you in charge.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04913.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04915.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04918.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04917.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04914.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04916.jpg"
-      ],
-      "category": "Social",
-      "version": "26.47.74",
-      "versionDate": "2026-12-15T05:03:42.933+00:00",
-      "versionDescription": "Updated to WhatsApp version 26.47.74 with the new Watusi tool integrated and fully activated.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11387.ipa",
-      "size": 189611358,
-      "minOSVersion": "15.5",
-      "versions": [
-        {
-          "version": "26.47.74",
-          "date": "2026-12-15T05:03:42.933+00:00",
-          "localizedDescription": "Updated to WhatsApp version 26.47.74 with the new Watusi tool integrated and fully activated.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11387.ipa",
-          "size": 189611358,
-          "minOSVersion": "15.5"
         }
       ]
     }
