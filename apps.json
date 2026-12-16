@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lara Croft GO",
+      "bundleIdentifier": "com.squareenixmontreal.lcgo",
+      "developerName": "Deca Live Operations GmbH",
+      "subtitle": "Turn-based puzzle adventure with free in-app purchases",
+      "localizedDescription": "Lara Croft GO is a turn-based puzzle-adventure set in a long-forgotten world. Explore the ruins of an ancient civilization, discover well-kept secrets, and face deadly challenges as you uncover the myth of the Queen of Venom. This enhanced build includes free in-app purchases, allowing you to unlock all content without spending real money.\n\nNavigate using simple swipe-to-move controls, fight menacing enemies, overcome dangerous obstacles, and escape deadly traps. Solve more than 115 puzzles split into 7 chapters, collect ancient relics, and unlock new outfits for Lara. With free IAP, you can access all chapters, outfits, and relics from the start.\n\nExperience lush visuals and a captivating soundtrack in this award-winning mobile game. This tweaked version removes the need for real-money transactions, giving you full access to the complete adventure.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16820.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16817.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16818.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16819.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16821.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16816.jpg"
+      ],
+      "category": "Games",
+      "version": "2.10.4",
+      "versionDate": "2026-12-16T22:21:04.946+00:00",
+      "versionDescription": "Updated to version 2.10.4 with free in-app purchases enabled.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16822.ipa",
+      "size": 580910500,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.10.4",
+          "date": "2026-12-16T22:21:04.946+00:00",
+          "localizedDescription": "Updated to version 2.10.4 with free in-app purchases enabled.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16822.ipa",
+          "size": 580910500,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Pic Merger : Pic Joiner",
       "bundleIdentifier": "com.goldeneagle.picmerger",
       "developerName": "Mobisoft Labs",
@@ -30928,38 +30960,6 @@
           "localizedDescription": "Initial release of The Rogue Prince of Persia version 1.1.0 for iPhone 16 and newer, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10799.ipa",
           "size": 1481213942,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Sunrise Sunset Time SolarWatch",
-      "bundleIdentifier": "com.fifteenjugglers.solarwatch",
-      "developerName": "Fifteen Jugglers Software UG",
-      "subtitle": "Premium unlocked solar tracker with AR, maps & alerts",
-      "localizedDescription": "SolarWatch is the ultimate companion for outdoor enthusiasts and photographers, providing accurate sunrise, sunset, twilight times, and solar eclipse information. This enhanced build unlocks all premium features, giving you full access to interactive maps, augmented reality, and customizable alerts to help you choose the best time and location for viewing and photography.\n\nWith premium activated, you can plan your day with confidence using accurate sun-tracking for your location, AR mode and map overlays for perfect photo planning, and convenient widgets for your Home Screen, Lock Screen, and Watch. The app also includes a new Map tab showing day, night, and twilight across the globe, with 3D sunlight and shadow visualization for any city.\n\nNever miss a perfect moment again with customizable solar alarms and detailed eclipse information, all without ads or limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10866.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10871.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10867.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10870.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10869.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10868.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2026.28",
-      "versionDate": "2026-12-15T04:34:53.619+00:00",
-      "versionDescription": "Premium features activated. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10872.ipa",
-      "size": 75335335,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "2026.28",
-          "date": "2026-12-15T04:34:53.619+00:00",
-          "localizedDescription": "Premium features activated. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10872.ipa",
-          "size": 75335335,
           "minOSVersion": "26.0"
         }
       ]
