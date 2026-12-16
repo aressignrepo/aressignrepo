@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Video Editor with Music VidLab",
+      "bundleIdentifier": "com.apperto.vidlab",
+      "developerName": "Onelight Apps CY Ltd",
+      "subtitle": "Unlocked Pro video editor with music, text, filters & effects",
+      "localizedDescription": "VidLab is a powerful video editor that lets you create stunning videos and photo stories by adding music, text, overlays, sound effects, voice-overs, and more. This enhanced build unlocks all Pro features, giving you full access to premium tools without restrictions.\n\nWith the Pro features unlocked, you can enjoy the complete collection of fonts, collage templates, filters, and effects. Add and animate text over videos with full control over positioning, animation, opacity, and size. Create impressive video collages using unique templates, and easily add custom fonts from your own collection.\n\nThis version also includes stability fixes to prevent crashes, ensuring a smooth editing experience. Whether you're making content for social media or personal projects, VidLab Pro gives you everything you need to make your videos look amazing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16413.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16411.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16416.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16414.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16415.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16412.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.56.2",
+      "versionDate": "2026-12-16T21:45:55.868+00:00",
+      "versionDescription": "Unlocked Pro features and included crash fixes for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16417.ipa",
+      "size": 176093648,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.56.2",
+          "date": "2026-12-16T21:45:55.868+00:00",
+          "localizedDescription": "Unlocked Pro features and included crash fixes for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16417.ipa",
+          "size": 176093648,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Protake - Mobile Cinema Camera",
       "bundleIdentifier": "com.blink.academy.protake",
       "developerName": "Beijing Lingguang Zaixian Information Technology Limited",
@@ -30914,38 +30946,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10390.ipa",
           "size": 556807546,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "VDIT Captions & Subtitles",
-      "bundleIdentifier": "me.imgbase.videoday",
-      "developerName": "ImgBase, Inc.",
-      "subtitle": "AI video editor with premium features unlocked",
-      "localizedDescription": "VDIT is a powerful AI-powered video editor that turns speech into captions and subtitles, making it easy to create professional Reels, Shorts, and vlogs on iPhone and iPad. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without restrictions.\n\nWith premium activated, you can use AI Auto Cut to automatically edit highlights, generate captions from speech on-device, enhance clarity, remove backgrounds, reduce video and audio noise, and use Object Tracking to make text, stickers, and picture-in-picture layers follow moving subjects. AI creation tools are also fully unlocked, allowing you to turn text into videos, images, voiceovers with captions, background music, and sound effects.\n\nEnjoy a seamless editing experience with all pro features available from the start, including AI templates, sticker packs, and advanced export options, making VDIT the ultimate tool for content creators.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10430.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10429.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10427.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10431.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10426.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10428.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.4.0",
-      "versionDate": "2026-12-15T04:09:12.043+00:00",
-      "versionDescription": "Premium features activated. Includes AI Templates, Christmas Sticker Pack, and all pro editing tools unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10432.ipa",
-      "size": 210146031,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "4.4.0",
-          "date": "2026-12-15T04:09:12.043+00:00",
-          "localizedDescription": "Premium features activated. Includes AI Templates, Christmas Sticker Pack, and all pro editing tools unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10432.ipa",
-          "size": 210146031,
-          "minOSVersion": "16.0"
         }
       ]
     }
