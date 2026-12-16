@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Nova Colony: Frontier",
+      "bundleIdentifier": "com.novacolony.game",
+      "developerName": "Cacti Pacti",
+      "subtitle": "Cozy sci-fi colony builder with unlimited resources & VIP",
+      "localizedDescription": "Nova Colony: Frontier is a cozy sci-fi colony builder where your escape pod crash-lands on a beautiful alien world. Gather wood, raise a shelter, welcome fellow survivors, and grow a humble camp into a gleaming Titanium super-colony. This enhanced build gives you a massive head start with added resources, premium currency, and research points, plus VIP membership activated.\n\nJump straight into building and expanding without grinding for materials. The mod includes instant resource boosts to fuel your construction, premium currency to spend freely on upgrades and cosmetic items, and research points to unlock technologies without delay. VIP membership is also enabled, granting you exclusive perks and features.\n\nWith over 150 buildings, 90 technologies, and seven tiers of colony architecture, you can shape your colony exactly as you envision. Recruit survivors with unique traits, assign them to jobs, and watch your settlement thrive. Whether you're designing a sprawling utopia or a efficient machine, this version lets you focus on the fun of creation.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05995.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05994.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05992.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05996.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05993.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05997.jpg"
+      ],
+      "category": "Games",
+      "version": "2.0.1",
+      "versionDate": "2026-12-16T20:04:48.853+00:00",
+      "versionDescription": "Version 2.0.1 includes stability fixes and a mod menu that adds resources, premium currency, research points, and activates VIP membership.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15670.ipa",
+      "size": 311864790,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-16T20:04:48.853+00:00",
+          "localizedDescription": "Version 2.0.1 includes stability fixes and a mod menu that adds resources, premium currency, research points, and activates VIP membership.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15670.ipa",
+          "size": 311864790,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AI Photo Editor Image Enhancer",
       "bundleIdentifier": "com.innovativedigitaltechnologies.Image-Enhancer",
       "developerName": "Innovative Digital Technologies",
@@ -30891,38 +30923,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09635.ipa",
           "size": 39882554,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "VDIT AI Captions & Subtitles",
-      "bundleIdentifier": "me.imgbase.videoday",
-      "developerName": "ImgBase, Inc.",
-      "subtitle": "Premium unlocked AI video editor with captions & subtitles",
-      "localizedDescription": "VDIT is a powerful AI-powered video editor that turns speech into captions and subtitles, making it easy to create professional Reels, Shorts, and vlogs on iPhone and iPad. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without restrictions.\n\nWith premium activated, you can use AI Auto Cut to automatically edit highlights, generate captions from speech on your device, enhance clarity, remove backgrounds, and reduce video and audio noise. Object Tracking lets text, stickers, and picture-in-picture layers follow moving subjects, and on devices with Apple Intelligence, you can add Image Playground images to your edits.\n\nCreate with AI using credits to turn text into videos, images, voiceovers with captions, background music, and sound effects. All premium capabilities are unlocked for a seamless, ad-free editing experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09601.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09604.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09602.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09605.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09603.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09610.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "5.0.1",
-      "versionDate": "2026-12-15T02:39:10.465+00:00",
-      "versionDescription": "Premium features activated. Enjoy full access to AI editing tools, captions, and creative features without limitations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09613.ipa",
-      "size": 226238892,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "5.0.1",
-          "date": "2026-12-15T02:39:10.465+00:00",
-          "localizedDescription": "Premium features activated. Enjoy full access to AI editing tools, captions, and creative features without limitations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09613.ipa",
-          "size": 226238892,
-          "minOSVersion": "18.0"
         }
       ]
     }
