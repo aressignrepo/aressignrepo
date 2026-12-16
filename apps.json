@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "AI Headshot Profile Picture",
+      "bundleIdentifier": "com.27group.headshot",
+      "developerName": "27 Group",
+      "subtitle": "AI-powered profile picture creator with unlocked premium features",
+      "localizedDescription": "AI Headshot Profile Picture is a powerful AI-driven photo editing app that transforms your selfies into professional, studio-quality headshots. This enhanced build unlocks all premium features, giving you full access to every AI tool and style without restrictions. Create stunning profile pictures for social media, resumes, and professional profiles with just a few taps. The app uses advanced artificial intelligence to enhance facial features, adjust lighting, and apply realistic backgrounds, making every photo look like it was taken by a professional photographer. With the premium features unlocked, you can explore all AI styles, remove watermarks, and export high-resolution images without any limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15602.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.0.7",
+      "versionDate": "2026-12-16T19:49:54.276+00:00",
+      "versionDescription": "This version unlocks all premium features, providing full access to every AI tool and style without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15603.ipa",
+      "size": 67903254,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-12-16T19:49:54.276+00:00",
+          "localizedDescription": "This version unlocks all premium features, providing full access to every AI tool and style without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15603.ipa",
+          "size": 67903254,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "Zombie Drive: Last Outpost",
       "bundleIdentifier": "com.pokokostudio.lastfarmer",
       "developerName": "pokoko Studio",
@@ -30901,38 +30927,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09513.ipa",
           "size": 80930845,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "CutStory: Split & Cut Video",
-      "bundleIdentifier": "com.highglossy.cutStory",
-      "developerName": "Highglossy FZE",
-      "subtitle": "Premium unlocked video splitter, editor & subtitle maker",
-      "localizedDescription": "CutStory is a powerful video editor, splitter, and automatic subtitle maker designed for vertical video. This enhanced build unlocks all premium features, giving you full access to advanced editing tools, AI-powered captions, and seamless sharing to social media platforms.\n\nWith premium activated, you can split long videos into perfectly sized clips for Reels, Stories, YouTube Shorts, TikTok, Telegram, WhatsApp, LinkedIn, and more. Enjoy automatic subtitle generation from speech, multitrack timeline editing, and a wide range of beautiful effects and customization options.\n\nRecord video directly in the app or import your own, then edit with precision. Add subtitles to your clips, apply stunning filters, and export in high quality without watermarks or limitations. CutStory makes it easy to create engaging content for all your social channels.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09457.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09460.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09461.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09463.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09462.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09458.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "8.8.3",
-      "versionDate": "2026-12-15T02:33:11.715+00:00",
-      "versionDescription": "Premium features activated. Enjoy full access to all editing tools, subtitle generation, and watermark-free exports.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09464.ipa",
-      "size": 262883501,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "8.8.3",
-          "date": "2026-12-15T02:33:11.715+00:00",
-          "localizedDescription": "Premium features activated. Enjoy full access to all editing tools, subtitle generation, and watermark-free exports.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09464.ipa",
-          "size": 262883501,
-          "minOSVersion": "10.0"
         }
       ]
     }
