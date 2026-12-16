@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AFK Journey KamoHacks",
+      "bundleIdentifier": "com.farlightgames.igame.ios",
+      "developerName": "Farlight Games",
+      "subtitle": "Tweaked AFK Journey with high damage and instant skills",
+      "localizedDescription": "AFK Journey is a beautifully illustrated fantasy RPG where you play as the legendary mage Merlin, recruit heroes, and outsmart foes in strategic card battles across the enchanted land of Esperia. This enhanced build includes a dedicated mod menu that unlocks combat advantages for a faster, more powerful experience.\n\nThe tweaked version adds High Damage, which increases your attack power in battle, and Instant Skill, which lets you activate abilities without delay. These modifications are designed to make progression smoother and give you an edge in every encounter while keeping the core storybook world and hero collection intact.\n\nExplore Esperia, build your dream formation, and enjoy the strategic gameplay with these unlocked combat enhancements.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16668.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16667.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16671.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16670.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16669.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16673.jpg"
+      ],
+      "category": "Games",
+      "version": "1.8.21",
+      "versionDate": "2026-12-16T22:06:49.335+00:00",
+      "versionDescription": "Updated to version 1.8.21 with the KamoHacks mod menu, featuring High Damage and Instant Skill enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16679.ipa",
+      "size": 965014174,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.8.21",
+          "date": "2026-12-16T22:06:49.335+00:00",
+          "localizedDescription": "Updated to version 1.8.21 with the KamoHacks mod menu, featuring High Damage and Instant Skill enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16679.ipa",
+          "size": 965014174,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Blur Image Background",
       "bundleIdentifier": "com.quick7store.BlurImage",
       "developerName": "Himanshu Yadav",
@@ -30924,32 +30956,6 @@
           "localizedDescription": "Initial release of Metroid Dread for iPhone 16 and newer on iOS 26+. Includes the in-app game file downloader and streamlined first-launch setup.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10734.ipa",
           "size": 71301812,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Monument Valley 2",
-      "bundleIdentifier": "org.nxnative.010078c021280000",
-      "developerName": "ustwo games",
-      "subtitle": "Nintendo Switch port of Monument Valley 2 for iPhone 16 and iOS 26+",
-      "localizedDescription": "Monument Valley 2 is a surreal puzzle adventure where you guide a mother and child through a world of impossible architecture and optical illusions. This build is a Nintendo Switch game port that runs on iPhone 16 and newer devices, and requires iOS 26 or later.\n\nExplore beautifully crafted levels, manipulate the environment to reveal hidden paths, and experience a touching story of growth and connection. The game features intuitive touch controls, a minimalist art style, and a hauntingly beautiful soundtrack.\n\nThis version is specifically adapted for modern iPhones, offering smooth performance and full compatibility with the latest iOS releases. No additional tweaks or modifications are included beyond the Switch port itself.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10731.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.385",
-      "versionDate": "2026-12-15T04:26:12.976+00:00",
-      "versionDescription": "Initial release of the Nintendo Switch port for Monument Valley 2, version 1.0.385. Compatible with iPhone 16 and above running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10732.ipa",
-      "size": 355787940,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.385",
-          "date": "2026-12-15T04:26:12.976+00:00",
-          "localizedDescription": "Initial release of the Nintendo Switch port for Monument Valley 2, version 1.0.385. Compatible with iPhone 16 and above running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10732.ipa",
-          "size": 355787940,
           "minOSVersion": "26.0"
         }
       ]
