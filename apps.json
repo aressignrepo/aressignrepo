@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Refine: Video & Photo Editor",
+      "bundleIdentifier": "fl.photo.editor",
+      "developerName": "FireArc Technologies Ltd.",
+      "subtitle": "Unlocked premium photo editor with all filters and effects",
+      "localizedDescription": "Refine is a powerful photo and video editor that lets you capture and enhance stunning images with a wide range of filters and effects. This enhanced build unlocks all premium features, giving you full access to every filter, cartoon transformation, and editing tool without any subscription or limitations.\n\nWith all premium features unlocked, you can apply exclusive filters, turn yourself into a unique cartoon character, and download or share your creations on social media instantly. The app includes a variety of editing tools to modify your photos in seconds, making it perfect for creating new avatars or having fun with different facial expressions.\n\nEnjoy an ad-free experience with no watermarks and complete access to all advanced editing capabilities. Whether you're a casual user or a creative enthusiast, this unlocked version provides everything you need to produce professional-quality edits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15786.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15789.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15788.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15785.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15790.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15787.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.3.0",
+      "versionDate": "2026-12-16T20:19:26.106+00:00",
+      "versionDescription": "Unlocked all premium features and filters. Enjoy full access to cartoon transformations and advanced editing tools without any subscription.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15791.ipa",
+      "size": 115174957,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-16T20:19:26.106+00:00",
+          "localizedDescription": "Unlocked all premium features and filters. Enjoy full access to cartoon transformations and advanced editing tools without any subscription.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15791.ipa",
+          "size": 115174957,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "EverMerge: Merge Games & Story",
       "bundleIdentifier": "com.bigfishgames.mergetalesios",
       "developerName": "JetSynthesys Pvt Ltd",
@@ -30951,32 +30983,6 @@
           "localizedDescription": "Initial release of Ready or Nowhere for iPhone 16 and newer, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09715.ipa",
           "size": 1138151778,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Football 26 League Superstar",
-      "bundleIdentifier": "org.nxnative.0100293027dea000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch football game ported for iPhone 16 and newer",
-      "localizedDescription": "Football 26 League Superstar is a Nintendo Switch football game ported to run on iPhone 16 and newer devices. This build brings the full console football experience to iOS, with no injected tweaks or modifications.\n\nPlease note that this port requires iOS 26.0 or later and is designed specifically for iPhone 16 and above. It delivers the complete game as-is, with no additional unlocked features or changes.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09712.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T03:31:22.348+00:00",
-      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09713.ipa",
-      "size": 1031916901,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T03:31:22.348+00:00",
-          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices, requiring iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09713.ipa",
-          "size": 1031916901,
           "minOSVersion": "26.0"
         }
       ]
