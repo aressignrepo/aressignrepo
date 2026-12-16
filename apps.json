@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Selfie 360 - Photo Editor",
+      "bundleIdentifier": "com.goldeneagle.selfiethreesixty",
+      "developerName": "Mobisoft Labs",
+      "subtitle": "360° selfie camera with unlocked premium features",
+      "localizedDescription": "Selfie 360 - Photo Editor lets you capture beautiful selfies in 360 degrees with over 50 overlays and stunning effects. This enhanced build unlocks all premium features, so you can enjoy the full experience without any purchase restrictions.\n\nCreate picture-in-picture frames in awesome shapes like bottles and photo negatives, and use the full-featured photo editor to transform your photos with one-tap auto enhance, filters, effects, frames, fun stickers, color balance, crop, rotate, sharpen, blur, color splash, focus, draw, text, memes, and collage tools.\n\nAll premium capabilities are unlocked in this version, giving you complete access to every tool and effect for creating and editing amazing selfies and photos.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15296.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15297.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15298.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15301.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15299.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15300.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.7",
+      "versionDate": "2026-12-16T18:29:16.282+00:00",
+      "versionDescription": "This version unlocks all premium features, providing full access to the 360-degree selfie camera, overlays, effects, and photo editing tools without any purchase restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15302.ipa",
+      "size": 65819154,
+      "minOSVersion": "17.6",
+      "versions": [
+        {
+          "version": "1.7",
+          "date": "2026-12-16T18:29:16.282+00:00",
+          "localizedDescription": "This version unlocks all premium features, providing full access to the 360-degree selfie camera, overlays, effects, and photo editing tools without any purchase restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15302.ipa",
+          "size": 65819154,
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
       "name": "The Pale Beyond",
       "bundleIdentifier": "org.nxnative.010008f0159d4000",
       "developerName": "Nintendo Switch Port",
@@ -30844,32 +30876,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08720.ipa",
           "size": 29141549,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "FitnessGo: Workout Planner",
-      "bundleIdentifier": "com.radpony.workout",
-      "developerName": "Radpony",
-      "subtitle": "Unlocked premium workout planner with all features",
-      "localizedDescription": "FitnessGo: Workout Planner is a comprehensive fitness app designed to help you plan and track your workouts effectively. This enhanced build unlocks all premium features, giving you full access to advanced workout planning tools, personalized routines, and progress tracking without any restrictions.\n\nWith the premium features unlocked, you can create custom workout plans, access a wide range of exercises with detailed instructions, and monitor your fitness journey with detailed analytics. The app is perfect for both beginners and experienced athletes looking to optimize their training.\n\nEnjoy an ad-free experience and all the exclusive content that was previously locked behind a paywall, now available to you at no cost.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-0583/icon/APP-0583-real.jpg",
-      "screenshotURLs": [],
-      "category": "Utilities",
-      "version": "1.7.1",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "This version unlocks all premium features for an enhanced workout planning experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04130.ipa",
-      "size": 50264903,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.7.1",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "This version unlocks all premium features for an enhanced workout planning experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04130.ipa",
-          "size": 50264903,
-          "minOSVersion": "16.0"
         }
       ]
     }
