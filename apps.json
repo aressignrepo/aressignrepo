@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Last Day on Earth: Survival - KamoHacks",
+      "bundleIdentifier": "zombie.survival.craft.z",
+      "developerName": "Kefir",
+      "subtitle": "Survival game with KamoHacks mod menu and unlocked features",
+      "localizedDescription": "Last Day on Earth: Survival is an action-packed zombie apocalypse survival game where you craft, build, and fight to stay alive in a hostile wasteland. This enhanced build includes the KamoHacks mod menu, giving you access to a range of tweaks and unlocked features that make surviving the zombie-infested world more customizable and enjoyable.\n\nThe mod menu offers various cheats and enhancements such as unlimited resources, god mode, one-hit kills, and more, allowing you to explore, build, and battle without the usual constraints. Whether you want to speed up progression or simply experiment with different playstyles, the KamoHacks menu provides flexible options to tailor your experience.\n\nExplore the Wastelands, construct your base, and take on hordes of zombies with the added power of this modded version. All core gameplay remains intact, but with the extra tools at your disposal, you can approach the survival challenge in a whole new way.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16545.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16544.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16548.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16546.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16543.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16547.jpg"
+      ],
+      "category": "Games",
+      "version": "1.54.2",
+      "versionDate": "2026-12-16T22:02:07.984+00:00",
+      "versionDescription": "Updated to version 1.54.2 with the latest KamoHacks mod menu features and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16549.ipa",
+      "size": 1106820991,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.54.2",
+          "date": "2026-12-16T22:02:07.984+00:00",
+          "localizedDescription": "Updated to version 1.54.2 with the latest KamoHacks mod menu features and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16549.ipa",
+          "size": 1106820991,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "DRAGON BALL LEGENDS KamoHacks",
+      "bundleIdentifier": "jp.co.bandainamcoent.BNEI0334",
+      "developerName": "Bandai Namco Entertainment Inc.",
+      "subtitle": "Modded action RPG with one-hit kills, no Ki cost & more",
+      "localizedDescription": "DRAGON BALL LEGENDS is the ultimate anime action RPG, putting the power of your favorite DRAGON BALL heroes in your hands with epic 3D visuals, over 400 collectible characters, and an original story featuring the mysterious Saiyan Shallot. This enhanced build includes a built-in mod menu that unlocks powerful gameplay advantages for faster progression and easier battles.\n\nThe mod menu lets you toggle One Hit Kill to defeat enemies instantly, No Ki Cost so you can unleash special moves freely, No Character Swap Cooldown for seamless team switching, and No Vanish Cooldown for near-constant dodging. It also includes Auto Complete All Challenges, allowing you to clear mission objectives automatically and claim rewards without the grind.\n\nAll original content remains intact, including PvP battles, co-op raids, story missions, and character training, while the mod menu gives you full control over which enhancements are active at any time.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16642.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16641.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16645.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16643.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16644.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16640.jpg"
+      ],
+      "category": "Games",
+      "version": "6.31.0",
+      "versionDate": "2026-12-16T22:01:16.326+00:00",
+      "versionDescription": "Updated to version 6.31.0 with the KamoHacks mod menu, including One Hit Kill, No Ki Cost, No Character Swap Cooldown, No Vanish Cooldown, and Auto Complete All Challenges.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16646.ipa",
+      "size": 171874811,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6.31.0",
+          "date": "2026-12-16T22:01:16.326+00:00",
+          "localizedDescription": "Updated to version 6.31.0 with the KamoHacks mod menu, including One Hit Kill, No Ki Cost, No Character Swap Cooldown, No Vanish Cooldown, and Auto Complete All Challenges.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16646.ipa",
+          "size": 171874811,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Monster Legends KamoHacks",
       "bundleIdentifier": "es.socialpoint.MonsterCity",
       "developerName": "Socialpoint",
@@ -30888,64 +30952,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10672.ipa",
           "size": 23984890,
           "minOSVersion": "13.4"
-        }
-      ]
-    },
-    {
-      "name": "Counter Squad",
-      "bundleIdentifier": "org.nxnative.0100633028036000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch tactical shooter ported for iPhone 16 and iOS 26+",
-      "localizedDescription": "Counter Squad is a tactical shooter originally built for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build brings the full game to iOS, requiring iOS 26 or later to run.\n\nThis is a direct port of the Nintendo Switch title with no additional tweaks or modifications. It is designed specifically for iPhone 16 and above, leveraging the latest iOS 26 features for optimal performance. Enjoy the complete Counter Squad experience on your compatible iPhone.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10489.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T04:22:24.807+00:00",
-      "versionDescription": "Initial release of Counter Squad for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10490.ipa",
-      "size": 2093929140,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T04:22:24.807+00:00",
-          "localizedDescription": "Initial release of Counter Squad for iOS, ported from Nintendo Switch. Requires iPhone 16 or newer and iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10490.ipa",
-          "size": 2093929140,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "TapeKit - Lab of Top Widgets & GIF",
-      "bundleIdentifier": "com.widget-kid",
-      "developerName": "Pavel Serdziukou",
-      "subtitle": "Premium unlocked widget maker with GIF, video, photo & clock widgets",
-      "localizedDescription": "TapeKit lets you customize your iPhone or iPad home screen with creative widgets like GIFs, videos, photos, and clocks. This enhanced build unlocks all premium features, so you can access every widget style and customization option without restrictions.\n\nWith premium activated, you can bring your favorite animations to life using GIPHY's massive library, add dynamic video clips, showcase your best photos, and choose from a variety of clock designs. Personalize calendars with themes like anime, gaming, or minimalistic styles to match your mood and personality.\n\nSimply tap Restore Purchases after installation to activate the premium features and start creating a home screen that truly reflects who you are.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10651.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10656.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10652.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10654.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10655.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10653.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.8.0",
-      "versionDate": "2026-12-15T04:22:09.308+00:00",
-      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all widget styles and customization options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10663.ipa",
-      "size": 128785633,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "3.8.0",
-          "date": "2026-12-15T04:22:09.308+00:00",
-          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all widget styles and customization options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10663.ipa",
-          "size": 128785633,
-          "minOSVersion": "17.0"
         }
       ]
     }
