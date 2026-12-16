@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Slow Pro",
+      "bundleIdentifier": "com.aliceunzhakova.slomo",
+      "developerName": "7Logic LLC",
+      "subtitle": "Unlocked slow-motion video editor with all pro features",
+      "localizedDescription": "Slow Pro lets you create stunning slow-motion, time-lapse, and stop-motion videos right from your iPhone. This enhanced build unlocks all premium features, so you can edit video speed up to 240fps or 12x faster or slower without any subscription or purchase.\n\nWith the pro features fully unlocked, you can adjust video speed from specific frames, hold a particular portion of the video, and export in high resolution with quick processing. The simple, intuitive interface makes it easy to apply professional-grade speed effects to any video in your library.\n\nEnjoy complete access to every editing tool and effect without interruptions or paywalls, giving you full creative control over your video projects.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15507.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15505.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15508.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15506.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.2.4",
+      "versionDate": "2026-12-16T19:32:59.499+00:00",
+      "versionDescription": "Unlocked all premium features for free. Minor bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15509.ipa",
+      "size": 123851096,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2.4",
+          "date": "2026-12-16T19:32:59.499+00:00",
+          "localizedDescription": "Unlocked all premium features for free. Minor bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15509.ipa",
+          "size": 123851096,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Aviary+",
       "bundleIdentifier": "com.maximgudzik.pictureeditor",
       "developerName": "7Logic LLC",
@@ -30905,38 +30935,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09335.ipa",
           "size": 877118752,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "PUSH Workout & Gym Tracker",
-      "bundleIdentifier": "com.ADPTVLTD.push",
-      "developerName": "ADPTV LIMITED",
-      "subtitle": "Premium unlocked: science-based muscle building & smart training",
-      "localizedDescription": "PUSH is a smart, scientifically researched training app designed to build muscle faster and more effectively. This enhanced build unlocks all Premium features, giving you full access to the intelligent workout system without restrictions.\n\nThe app creates a personalized exercise program based on your level, time, and activity, and it evolves as you progress. It uses published peer-reviewed research to fine-tune volume, frequency, rep ranges, and exercise selection. You can view referenced articles throughout the app to understand the science behind your training.\n\nWith Premium activated, you get the complete PUSH experience: the new Progression Engine, advanced program editor, one-off workout builder, and all customization options. Train smarter with data-driven insights and periodized programming that adapts to your sleep, stress, gender, and available time.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09351.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09350.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09355.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09354.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09352.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09353.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.3.4",
-      "versionDate": "2026-12-15T02:24:28.988+00:00",
-      "versionDescription": "Premium features activated. Includes the new Progression Engine, upgraded program editor, and one-off workout builder from version 4.4.0.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09356.ipa",
-      "size": 81221717,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "4.3.4",
-          "date": "2026-12-15T02:24:28.988+00:00",
-          "localizedDescription": "Premium features activated. Includes the new Progression Engine, upgraded program editor, and one-off workout builder from version 4.4.0.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09356.ipa",
-          "size": 81221717,
-          "minOSVersion": "16.4"
         }
       ]
     }
