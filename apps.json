@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Hill Bunker Blood",
+      "bundleIdentifier": "com.superhit.bunkerdef.ios",
+      "developerName": "SUPERHIT INC.",
+      "subtitle": "Tactical hill defense with unlimited coins, god mode, and no ads",
+      "localizedDescription": "Hill Bunker Blood is a tactical strategy game where you command mercenary Silas Vane to hold hills, mine resources, and build bunkers against relentless enemy attacks. This enhanced build includes a mod menu that unlocks powerful advantages: add unlimited coins to boost your economy, enable god mode to protect your character from all damage, increase your damage output for stronger attacks, instantly eliminate all enemies on the map, and remove all advertisements for uninterrupted gameplay.\n\nWith these tweaks, you can focus on strategy and base building without the grind. Use the coin boost to quickly construct drill halls and bunkers, rely on god mode to survive intense assaults, and clear the map with a single tap when overwhelmed. The ad-free experience keeps you immersed in the action from start to finish.\n\nLead your squad, fortify your position, and dominate the high ground with these powerful modifications.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16182.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16185.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16184.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16187.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16186.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16183.jpg"
+      ],
+      "category": "Games",
+      "version": "0.5.67",
+      "versionDate": "2026-12-16T21:15:43.763+00:00",
+      "versionDescription": "Version 0.5.67 includes bug fixes and system updates, along with the mod menu features: unlimited coins, god mode, increased damage, enemy elimination, and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16188.ipa",
+      "size": 187119247,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.5.67",
+          "date": "2026-12-16T21:15:43.763+00:00",
+          "localizedDescription": "Version 0.5.67 includes bug fixes and system updates, along with the mod menu features: unlimited coins, god mode, increased damage, enemy elimination, and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16188.ipa",
+          "size": 187119247,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AI Image Creator - Draw AI",
       "bundleIdentifier": "com.wowooapps.nft.scorecard",
       "developerName": "Wowoo Dijital Hizmetler Limited Sirketi",
@@ -30915,38 +30947,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10143.ipa",
           "size": 350564590,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "MusicHarbor - Track New Music",
-      "bundleIdentifier": "br.com.marcosatanaka.music-harbor",
-      "developerName": "Loop Apps LTDA",
-      "subtitle": "Premium unlocked: track new releases, get alerts, preview & add albums",
-      "localizedDescription": "MusicHarbor is an award-winning app for keeping track of new music releases, music videos, news, and concerts from all your favorite artists and record labels. This enhanced build unlocks premium features, giving you full access to all releases from the artists you follow, notifications for new releases, and the ability to filter, preview, and add albums directly to your music library.\n\nWith premium activated, you can stay on top of every new release without limitations. The app displays all releases from your followed artists, sends alerts when new music drops, and lets you filter albums to find exactly what you want. Preview tracks before adding them, and add albums straight to your music library with a single tap.\n\nEnjoy a seamless experience with all premium capabilities unlocked, so you never miss a release from your favorite artists.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10172.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10175.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10173.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10176.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10177.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10174.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "5.4.1",
-      "versionDate": "2026-12-15T03:57:28.554+00:00",
-      "versionDescription": "Premium features activated. Displays all releases from followed artists, notifies you of new releases, and lets you filter, preview, and add albums directly to your music library.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10178.ipa",
-      "size": 38852563,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "5.4.1",
-          "date": "2026-12-15T03:57:28.554+00:00",
-          "localizedDescription": "Premium features activated. Displays all releases from followed artists, notifies you of new releases, and lets you filter, preview, and add albums directly to your music library.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10178.ipa",
-          "size": 38852563,
-          "minOSVersion": "17.0"
         }
       ]
     }
