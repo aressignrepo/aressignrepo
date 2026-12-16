@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lum: AI Social Content Creator",
+      "bundleIdentifier": "max-nechaev.content-app",
+      "developerName": "Maksim Nechaev",
+      "subtitle": "Unlocked AI content creator for posts, scripts & translations",
+      "localizedDescription": "Lum is your personal AI writing assistant for creating engaging social content, stories, and scripts. This enhanced build unlocks all premium features so you can generate unlimited posts, get personalized content ideas, and translate your creations into multiple languages without restrictions.\n\nWith the premium features unlocked, you can enjoy limitless creativity without hitting creative blocks. Generate unlimited posts and scripts that resonate with your audience, from blog entries to video scripts. Get a stream of customized content suggestions tailored to your style and preferences, and instantly translate your creations to connect with audiences worldwide.\n\nInteractive in-app tips and guides are also included to help you make the most of your content creation journey. This version is optimized for stability and includes all unlocked capabilities for a seamless experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16053.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16056.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16054.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16058.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16055.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16057.jpg"
+      ],
+      "category": "Productivity",
+      "version": "1.8",
+      "versionDate": "2026-12-16T20:56:37.057+00:00",
+      "versionDescription": "Unlocked premium features for unlimited content creation and translations. Improved performance and stability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16059.ipa",
+      "size": 21622768,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.8",
+          "date": "2026-12-16T20:56:37.057+00:00",
+          "localizedDescription": "Unlocked premium features for unlimited content creation and translations. Improved performance and stability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16059.ipa",
+          "size": 21622768,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Remove Object from Photo AI",
       "bundleIdentifier": "com.video.removebackground",
       "developerName": "Nothern Studio",
@@ -30942,38 +30974,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10017.ipa",
           "size": 135782194,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "StudyCards",
-      "bundleIdentifier": "com.cameronshemilt.StudyCards",
-      "developerName": "Cameron Shemilt",
-      "subtitle": "Premium unlocked flashcard app with iCloud storage tools",
-      "localizedDescription": "StudyCards is a powerful flashcard app that helps you create and memorize information using spaced repetition. This enhanced build unlocks premium features, giving you full access to advanced tools for managing your study materials and storage.\n\nWith premium activated, you can archive individual flashcards to keep your deck organized, improve iCloud storage management, and compress imported images and sketch previews to save valuable space. These features make it easier to maintain a large flashcard collection across your devices.\n\nThe app also includes intuitive swipe controls, import and export options, detailed study statistics, and seamless syncing across iPhone, iPad, and Mac. Personalize your cards with Markdown formatting and images for a richer learning experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09990.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09992.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09993.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09995.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09991.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09994.jpg"
-      ],
-      "category": "Education",
-      "version": "3.3.4",
-      "versionDate": "2026-12-15T03:45:54.487+00:00",
-      "versionDescription": "Premium features activated, including individual flashcard archiving, improved iCloud storage management, and image compression to save space.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09996.ipa",
-      "size": 74267397,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "3.3.4",
-          "date": "2026-12-15T03:45:54.487+00:00",
-          "localizedDescription": "Premium features activated, including individual flashcard archiving, improved iCloud storage management, and image compression to save space.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09996.ipa",
-          "size": 74267397,
-          "minOSVersion": "17.0"
         }
       ]
     }
