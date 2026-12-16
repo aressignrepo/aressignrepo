@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "B612 VIP",
+      "bundleIdentifier": "com.linecorp.b612",
+      "developerName": "SNOW Corporation",
+      "subtitle": "AI photo & video editor with VIP features unlocked",
+      "localizedDescription": "B612 is an all-in-one camera and photo/video editing app packed with trendy filters, AR effects, stickers, and beauty tools. This enhanced build unlocks the VIP membership features so you can enjoy the full editing experience without restrictions.\n\nWith VIP features unlocked, you get access to premium filters, effects, and editing tools that are normally reserved for subscribers. Capture selfies with real-time beauty and AR makeup, create your own custom filters, and edit photos and videos with the app's full creative toolkit. Daily updated effects and seasonal filters keep your content fresh, while smart beauty recommendations help you find your best look.\n\nWhether you're making quick social media edits or polished creative videos, this build gives you the complete B612 experience with VIP perks available out of the box.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17634.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17629.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17630.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17633.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17631.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17632.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "15.4.1",
+      "versionDate": "2026-12-16T23:59:26.18+00:00",
+      "versionDescription": "Version 15.4.1 with VIP features unlocked for full access to premium filters, effects, and editing tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17635.ipa",
+      "size": 162101303,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "15.4.1",
+          "date": "2026-12-16T23:59:26.18+00:00",
+          "localizedDescription": "Version 15.4.1 with VIP features unlocked for full access to premium filters, effects, and editing tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17635.ipa",
+          "size": 162101303,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "On Raft",
       "bundleIdentifier": "com.on.raft",
       "developerName": "24 HIT Riga SIA",
@@ -30881,38 +30913,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11683.ipa",
           "size": 299419556,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "MusicSmart - Liner Notes",
-      "bundleIdentifier": "br.com.marcosatanaka.musicwhiz",
-      "developerName": "Loop Apps LTDA",
-      "subtitle": "Premium unlocked music credits, lyrics & liner notes",
-      "localizedDescription": "MusicSmart reveals detailed song and artist credits, including writers, producers, and engineers. It connects with Apple Music, Spotify, and Shazam to explore music creation details. This enhanced build unlocks all premium features, giving you full access to liner notes, credits, lyrics, and more without restrictions.\n\nWith premium activated, you can dive deep into the creative process behind any song. Access high-resolution album covers, booklets, disc art, and inlays. Explore Smart Sections and Roles/Instruments Insights to understand each contributor's role. Share music from Apple Music or Spotify, or use Shazam to identify songs playing around you and instantly view their credits.\n\nThis version also includes song lyrics support, with options to translate lyrics into your preferred language and generate explanations of their meaning using Apple Intelligence on supported devices. Copy and share original lyrics and translations easily. Requires iOS 17 or later.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11698.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11700.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11703.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11702.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11699.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11701.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "2.3.7",
-      "versionDate": "2026-12-15T05:23:18.727+00:00",
-      "versionDescription": "Premium features activated. Includes song lyrics support with translation and Apple Intelligence explanations. Requires iOS 17 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11704.ipa",
-      "size": 24532277,
-      "minOSVersion": "17",
-      "versions": [
-        {
-          "version": "2.3.7",
-          "date": "2026-12-15T05:23:18.727+00:00",
-          "localizedDescription": "Premium features activated. Includes song lyrics support with translation and Apple Intelligence explanations. Requires iOS 17 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11704.ipa",
-          "size": 24532277,
-          "minOSVersion": "17"
         }
       ]
     }
