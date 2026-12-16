@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "The Operator - KamoHacks",
+      "bundleIdentifier": "com.Bureau-81.OPERATOR",
+      "developerName": "Bureau 81",
+      "subtitle": "Full game unlocked with all cases and content accessible",
+      "localizedDescription": "The Operator is a narrative-driven investigation game where you step into the role of an FDI operator, assisting field agents by analyzing evidence, searching databases, and solving cases involving murders, missing persons, and cyber attacks. This enhanced build unlocks the full game, giving you immediate access to all cases and content without any restrictions.\n\nWith the full game unlocked, you can dive straight into every case and storyline the game offers. Use cutting-edge FDI software to examine clues, follow twisting evidence trails, and uncover the truth behind each mind-bending case. Whether you're fact-checking for agents or identifying suspects, all content is available from the start.\n\nThis version includes the complete game experience with all cases and chapters accessible, allowing you to play through the entire narrative without needing to purchase or unlock anything separately.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16911.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16914.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16915.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16913.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16916.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16912.jpg"
+      ],
+      "category": "Games",
+      "version": "2.3.25",
+      "versionDate": "2026-12-16T22:33:49.189+00:00",
+      "versionDescription": "Full game unlocked with all cases and content accessible. Includes all chapters and storylines from the complete game.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16917.ipa",
+      "size": 591345358,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.3.25",
+          "date": "2026-12-16T22:33:49.189+00:00",
+          "localizedDescription": "Full game unlocked with all cases and content accessible. Includes all chapters and storylines from the complete game.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16917.ipa",
+          "size": 591345358,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "No Limit Drag Racing 2 - KamoHacks",
       "bundleIdentifier": "com.battlecreek.nolimit2",
       "developerName": "Battle Creek Games, LLC",
@@ -30946,38 +30978,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10941.ipa",
           "size": 24459760,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Hours Tracker Time Tracking",
-      "bundleIdentifier": "com.carlosribas.HoursTrackerLite",
-      "developerName": "Cribasoft, LLC",
-      "subtitle": "Premium unlocked time tracking with smart timers & earnings",
-      "localizedDescription": "Hours Tracker makes it easy to track work hours and earnings with smart timers that support breaks and pauses. This enhanced build unlocks all premium features, so you can immediately use tips, mileage tracking, and automatic location-based clock-in and clock-out reminders without any subscription.\n\nWith premium activated, you get full access to advanced time tracking tools. Record time using flexible timers, pick any start or stop time, and let geofencing automatically remind you to clock in or out when you arrive at or leave a job location. Track pay including tips and mileage, and make flexible time and earnings adjustments.\n\nThis version also includes manual time entry with smart adaptive defaults, comments on entries, and Apple Watch support for controlling timers and dictating comments. All premium capabilities are unlocked for a seamless time tracking experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10928.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10929.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10932.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10931.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10930.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10933.jpg"
-      ],
-      "category": "Productivity",
-      "version": "8.3.2",
-      "versionDate": "2026-12-15T04:37:21.632+00:00",
-      "versionDescription": "Premium features activated. Easily track work hours and earnings with smart timers, tips, mileage, and automatic location reminders.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10934.ipa",
-      "size": 33539155,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "8.3.2",
-          "date": "2026-12-15T04:37:21.632+00:00",
-          "localizedDescription": "Premium features activated. Easily track work hours and earnings with smart timers, tips, mileage, and automatic location reminders.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10934.ipa",
-          "size": 33539155,
-          "minOSVersion": "17.6"
         }
       ]
     }
