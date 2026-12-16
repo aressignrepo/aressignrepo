@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Dynasty Legends 2: Musang Jeonran",
+      "bundleIdentifier": "com.moossangjr.mjko",
+      "developerName": "Moossang",
+      "subtitle": "Hacked action RPG with damage and defense multipliers",
+      "localizedDescription": "Dynasty Legends 2: Musang Jeonran is an action-packed mobile RPG set in a chaotic dynasty era. This enhanced build includes a built-in mod menu that gives you direct control over combat multipliers, making every battle more flexible and customizable.\n\nThe mod menu features a Damage Multiplier to amplify your attack power and a Defense Multiplier to strengthen your damage resistance. Adjust these values to tailor the difficulty to your playstyle, whether you want to breeze through tough enemies or experiment with different combat scenarios. All features are accessible through a simple in-game interface.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17213.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.40.602",
+      "versionDate": "2026-12-16T23:17:46.421+00:00",
+      "versionDescription": "Initial release of the modded build featuring damage and defense multiplier options via an in-game menu.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17214.ipa",
+      "size": 586827896,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.40.602",
+          "date": "2026-12-16T23:17:46.421+00:00",
+          "localizedDescription": "Initial release of the modded build featuring damage and defense multiplier options via an in-game menu.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17214.ipa",
+          "size": 586827896,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Tokyo Ghoul: Break the Chains",
       "bundleIdentifier": "com.funcat.tgbtc",
       "developerName": "Funcat Games Limited",
@@ -30954,38 +30980,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11256.ipa",
           "size": 150224706,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "INTVL",
-      "bundleIdentifier": "com.intvl.app",
-      "developerName": "INTVL PTY LTD",
-      "subtitle": "Premium unlocked fitness game for walking, running & cycling",
-      "localizedDescription": "INTVL turns every walk, run, or bike ride into an interactive game played on the real world map. Complete loops to capture real territories, defend your ground, and compete with players around you. This enhanced build unlocks all premium features so you can enjoy the full experience without restrictions.\n\nWith premium activated, you get access to advanced territory tools, leaderboard features, and customization options that are normally locked behind a subscription. Track your routes, claim new areas, and rise through the ranks as you move. The app works seamlessly with iOS 18 and above, delivering a smooth and immersive fitness gaming experience.\n\nWhether you're chasing the global leaderboard or dominating your local suburb, INTVL makes every workout a strategic adventure. Explore new routes, defend your turf, and turn your daily exercise into a game you'll want to keep playing.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11257.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11258.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11260.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11261.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11262.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11259.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.0.9",
-      "versionDate": "2026-12-15T04:52:25.669+00:00",
-      "versionDescription": "Premium features activated. Enjoy the full INTVL experience with all locked content unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11263.ipa",
-      "size": 80950610,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "4.0.9",
-          "date": "2026-12-15T04:52:25.669+00:00",
-          "localizedDescription": "Premium features activated. Enjoy the full INTVL experience with all locked content unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11263.ipa",
-          "size": 80950610,
-          "minOSVersion": "17.0"
         }
       ]
     }
