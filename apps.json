@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AI Cartoon Generator App",
+      "bundleIdentifier": "com.wowooapps.ai.avatar.maker",
+      "developerName": "WOWOO LTD",
+      "subtitle": "AI photo-to-cartoon converter with unlocked premium features",
+      "localizedDescription": "AI Cartoon Generator App uses advanced artificial intelligence to transform your everyday photos into vibrant, captivating cartoon portraits, anime avatars, and fun caricatures. This enhanced build unlocks all premium features, giving you full access to every cartoon style, filter, and export option without restrictions.\n\nTurn family photos into animated series characters, create comic-themed invitations, or reinvent your social media profile picture with a standout toonme-style portrait. The unlocked version removes watermarks and limitations, allowing unlimited high-quality cartoon conversions for yourself, friends, and pets.\n\nEnjoy a seamless creative experience with all AI styles available, no ads, and the ability to save and share your cartoon creations in full resolution.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15851.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15850.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15849.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15848.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15847.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15846.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.3.0",
+      "versionDate": "2026-12-16T20:27:50.142+00:00",
+      "versionDescription": "Unlocked premium features for unlimited AI cartoon conversions without watermarks or ads.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15852.ipa",
+      "size": 57383129,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-16T20:27:50.142+00:00",
+          "localizedDescription": "Unlocked premium features for unlimited AI cartoon conversions without watermarks or ads.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15852.ipa",
+          "size": 57383129,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Video to GIF - GIF Maker",
       "bundleIdentifier": "com.ngongocchien.videotogif",
       "developerName": "Ngo Ngoc Chien",
@@ -30962,32 +30994,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09774.ipa",
           "size": 111902306,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "proRadar",
-      "bundleIdentifier": "com.proradar.app1",
-      "developerName": "proRadar",
-      "subtitle": "Premium radar & speed camera alerts unlocked",
-      "localizedDescription": "proRadar is a navigation companion that detects fixed and mobile speed cameras, average speed cameras, and provides real-time alerts while driving. This enhanced build unlocks all premium features, giving you full access to voice notifications, live speed limit warnings, and accurate GPS-based camera detection without any subscription or in-app purchases.\n\nWith premium activated, you can rely on precise alerts for fixed and mobile speed cameras, average speed zones, and live speed limit warnings. The app uses accurate GPS positioning to keep you informed on the road, helping you drive safely and avoid fines. Voice notifications ensure you stay focused on driving while receiving timely alerts.\n\nAll premium capabilities are fully unlocked in this version, including real-time camera detection, voice alerts, and speed limit warnings, making it a complete solution for safer driving.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09766.jpg",
-      "screenshotURLs": [],
-      "category": "Utilities",
-      "version": "1.4.1",
-      "versionDate": "2026-12-15T03:36:57.866+00:00",
-      "versionDescription": "Premium features activated. Includes detection of fixed and mobile speed cameras, average speed cameras, real-time alerts, voice notifications, and live speed limit warnings.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09767.ipa",
-      "size": 43443705,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.4.1",
-          "date": "2026-12-15T03:36:57.866+00:00",
-          "localizedDescription": "Premium features activated. Includes detection of fixed and mobile speed cameras, average speed cameras, real-time alerts, voice notifications, and live speed limit warnings.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09767.ipa",
-          "size": 43443705,
-          "minOSVersion": "10.0"
         }
       ]
     }
