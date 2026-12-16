@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "PixShard",
+      "bundleIdentifier": "com.pixshard.game",
+      "developerName": "Kaio Victor Noleto Alencar Jansen",
+      "subtitle": "Voxel action RPG with god mode, big damage & VIP unlocked",
+      "localizedDescription": "PixShard is an isometric action RPG set in a voxel fantasy world where you dodge attacks, combine abilities, and find your rhythm in combat. This enhanced build includes a built-in mod menu that unlocks powerful advantages, letting you play without taking damage, deal massive hits, and enjoy unlimited gold and VIP perks from the start.\n\nThe mod menu gives you instant access to Never Die, so you never take damage during battle, and Big Damage, which lets you inflict severe harm on enemies. You also get Infinite Gold to buy anything you need, VIP features unlocked for premium member benefits, and the ability to add XP on demand for instant leveling. Whether you want to explore the 23 regions stress-free or test your skills with overwhelming power, these tweaks put you in full control.\n\nExplore a voxel fantasy world, master classes like the Awakened, and experience fluid combat on iPhone and iPad. With this tweaked version, you can customize your difficulty and progression exactly how you want.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06068.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06064.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06065.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06067.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06069.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06066.jpg"
+      ],
+      "category": "Games",
+      "version": "2.9.88",
+      "versionDate": "2026-12-16T19:51:02.774+00:00",
+      "versionDescription": "Version 2.9.88 includes the full mod menu with Never Die, Big Damage, Infinite Gold, Add XP, and unlocked VIP features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15604.ipa",
+      "size": 331788374,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.9.88",
+          "date": "2026-12-16T19:51:02.774+00:00",
+          "localizedDescription": "Version 2.9.88 includes the full mod menu with Never Die, Big Damage, Infinite Gold, Add XP, and unlocked VIP features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15604.ipa",
+          "size": 331788374,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AI Headshot Profile Picture",
       "bundleIdentifier": "com.27group.headshot",
       "developerName": "27 Group",
@@ -30895,38 +30927,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09514.ipa",
           "size": 59194389,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "PUSH Workout & Gym Tracker",
-      "bundleIdentifier": "com.ADPTVLTD.push",
-      "developerName": "ADPTV LIMITED",
-      "subtitle": "Premium unlocked: science-based muscle building & smart training",
-      "localizedDescription": "PUSH is a smart, scientifically researched training app designed to build muscle faster and more effectively. This enhanced build unlocks all Premium features, giving you full access to the intelligent workout system without restrictions.\n\nThe app creates a personalized exercise program based on your level, available time, and activity, and it evolves as you progress. Workouts are built on peer-reviewed research, with referenced articles available throughout the app. PUSH fine-tunes volume, frequency, rep range, and exercise selection based on your experience, sleep, gender, stress, and training time.\n\nWith Premium activated, you can enjoy the complete PUSH experience, including advanced progression, program editing, and one-off workout generation, all powered by the latest Progression Engine.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09508.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09507.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09509.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09510.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09511.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09512.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.3.3",
-      "versionDate": "2026-12-15T02:33:26.037+00:00",
-      "versionDescription": "Premium features activated. Includes the new Progression Engine, enhanced program editor, and one-off workout builder.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09513.ipa",
-      "size": 80930845,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "4.3.3",
-          "date": "2026-12-15T02:33:26.037+00:00",
-          "localizedDescription": "Premium features activated. Includes the new Progression Engine, enhanced program editor, and one-off workout builder.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09513.ipa",
-          "size": 80930845,
-          "minOSVersion": "16.4"
         }
       ]
     }
