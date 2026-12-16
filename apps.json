@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "SNOW VIP",
+      "bundleIdentifier": "com.campmobile.snow",
+      "developerName": "SNOW Corporation",
+      "subtitle": "AI selfie camera with all VIP features unlocked",
+      "localizedDescription": "SNOW is a popular AI-powered camera app used by over 200 million people worldwide to create stunning selfies, stylish AR makeup looks, and professional photo edits. This enhanced build unlocks all SNOW VIP features, giving you full access to premium effects, filters, and editing tools without any subscription.\n\nWith VIP features unlocked, you can enjoy exclusive seasonal filters, thousands of daily-updated stickers, custom beauty effects, and advanced photo editing tools. Create and save your own personalized beauty effects, apply stylish AR makeup, and decorate your photos with unique text styles and animated stickers. All premium content is available immediately, with no paywalls or restrictions.\n\nThis version includes the complete SNOW experience with every VIP perk enabled, allowing you to explore all creative possibilities and make every selfie profile-worthy.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17599.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17600.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17606.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17601.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17604.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17602.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "15.4.6",
+      "versionDate": "2026-12-16T23:55:41.738+00:00",
+      "versionDescription": "This build unlocks all SNOW VIP features, providing full access to premium filters, stickers, beauty effects, and editing tools without a subscription.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17607.ipa",
+      "size": 162447496,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "15.4.6",
+          "date": "2026-12-16T23:55:41.738+00:00",
+          "localizedDescription": "This build unlocks all SNOW VIP features, providing full access to premium filters, stickers, beauty effects, and editing tools without a subscription.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17607.ipa",
+          "size": 162447496,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Little Kitty, Big City - KamoHacks",
       "bundleIdentifier": "com.doubledaggerstudio.littlekittybigcity",
       "developerName": "Double Dagger Studio",
@@ -30881,38 +30913,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11690.ipa",
           "size": 54605950,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Verba AI Captions Reels Maker",
-      "bundleIdentifier": "ai.verba.ios",
-      "developerName": "Verba Creative Inc.",
-      "subtitle": "Premium AI video editor with captions, translations & effects",
-      "localizedDescription": "Verba is an AI-powered video editor and caption generator for short-form video creators who want to record, edit, and publish polished videos faster. This enhanced build unlocks all premium features, giving you full access to AI translations for videos in over 30 languages, advanced video editing tools, quality improvements, and a wide range of effects.\n\nWith premium activated, you can generate AI translations for your videos in more than 30 languages, edit videos and improve their quality, add effects, and enjoy many more awesome features. Whether you're adding dynamic AI captions, cleaning up background noise, or styling subtitles to match your brand, Verba handles it all in one place.\n\nThis version includes all premium capabilities without restrictions, so you can create professional-looking content with studio-quality audio, publish in 1080p or 4K, and customize captions with 50+ presets, custom fonts, colors, animations, and gradient styles.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11672.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11673.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11674.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11669.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11671.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11670.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.67.0",
-      "versionDate": "2026-12-15T05:22:34.434+00:00",
-      "versionDescription": "Premium features activated. Generate AI translations for videos in over 30 languages, edit videos and improve their quality, add effects, and enjoy many more awesome features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11675.ipa",
-      "size": 412100092,
-      "minOSVersion": "16.1",
-      "versions": [
-        {
-          "version": "3.67.0",
-          "date": "2026-12-15T05:22:34.434+00:00",
-          "localizedDescription": "Premium features activated. Generate AI translations for videos in over 30 languages, edit videos and improve their quality, add effects, and enjoy many more awesome features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11675.ipa",
-          "size": 412100092,
-          "minOSVersion": "16.1"
         }
       ]
     }
