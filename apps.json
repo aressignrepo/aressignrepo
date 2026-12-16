@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Blur Image Background",
+      "bundleIdentifier": "com.quick7store.BlurImage",
+      "developerName": "Himanshu Yadav",
+      "subtitle": "Blur photo backgrounds with premium features unlocked",
+      "localizedDescription": "Blur Image Background lets you quickly blur unwanted parts of your photos. Select an image from your gallery or take a new picture with the camera, then use the brush to blur specific areas. You can adjust brush size, undo and redo edits, and save or share your final image to social media.\n\nThis enhanced build unlocks all premium features, so you can access the full set of blurring tools without subscription restrictions. Enjoy the complete editing experience with no limitations.\n\nAdditional stability improvements are included to ensure smooth performance while editing your photos.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16711.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16713.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16712.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16716.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16714.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16715.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.8",
+      "versionDate": "2026-12-16T22:06:11.101+00:00",
+      "versionDescription": "Premium features unlocked. Stability improvements and bug fixes for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16717.ipa",
+      "size": 13562552,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6.8",
+          "date": "2026-12-16T22:06:11.101+00:00",
+          "localizedDescription": "Premium features unlocked. Stability improvements and bug fixes for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16717.ipa",
+          "size": 13562552,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Arabic Stickers for Messages",
       "bundleIdentifier": "com.jghassan.arabicstickers",
       "developerName": "Ghassan Jaam",
@@ -30918,38 +30950,6 @@
           "localizedDescription": "Initial release of the Nintendo Switch port for Monument Valley 2, version 1.0.385. Compatible with iPhone 16 and above running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10732.ipa",
           "size": 355787940,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Bots - AI Chat & Assistant",
-      "bundleIdentifier": "com.talgat.AIChat",
-      "developerName": "Talgat Kussainov",
-      "subtitle": "Premium AI chat unlocked with image generator & tools",
-      "localizedDescription": "Bots is an all-in-one AI assistant for writing, creativity, productivity, learning, and everyday tasks. This enhanced build unlocks premium features so you can chat naturally, generate text, create images, summarize documents, search the web, and more without restrictions.\n\nPremium features are activated, giving you full access to smart AI-powered chat for work, study, programming, and daily tasks. The app includes quick tasks, specialized assistants, chat history, and an image generator for fast content creation and problem-solving.\n\nWhether you are working on professional projects, school studies, or creative ideas, this tweaked version brings advanced GPT-powered tools to your fingertips with all premium capabilities unlocked.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10710.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10712.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10715.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10714.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10711.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10713.jpg"
-      ],
-      "category": "Productivity",
-      "version": "3.52",
-      "versionDate": "2026-12-15T04:24:55.688+00:00",
-      "versionDescription": "Premium features unlocked in version 3.52. Enjoy full access to AI chat, image generation, and specialized assistants.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10716.ipa",
-      "size": 71922105,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "3.52",
-          "date": "2026-12-15T04:24:55.688+00:00",
-          "localizedDescription": "Premium features unlocked in version 3.52. Enjoy full access to AI chat, image generation, and specialized assistants.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10716.ipa",
-          "size": 71922105,
           "minOSVersion": "26.0"
         }
       ]
