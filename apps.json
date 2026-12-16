@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Travel Town - Merge Adventure",
+      "bundleIdentifier": "io.randomco.travel",
+      "developerName": "Moon Active",
+      "subtitle": "Merge adventure with Freeze Energy hack",
+      "localizedDescription": "Travel Town - Merge Adventure is a relaxing merge game where you combine objects to restore a storm-ravaged seaside town, complete villager missions, and discover hundreds of items across dozens of levels. This enhanced build includes a Freeze Energy modification that keeps your energy from depleting, so you can keep merging and progressing without waiting for refills.\n\nWith Freeze Energy active, you can play through levels, fulfill requests from the town's 55 villagers, and upgrade buildings without energy interruptions. The core merge gameplay remains intact: drag and match identical objects to evolve them into more valuable items, unlock new areas, and bring Travel Town back to its former beauty. Whether you are completing timed events or simply enjoying the story, the energy freeze lets you play at your own pace.\n\nThis version is based on the official 2.12.1831 release and includes the injected modification for continuous energy. All standard features such as villager quests, town restoration, and item collection are available as usual.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16520.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16521.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16523.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16524.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16526.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16522.jpg"
+      ],
+      "category": "Games",
+      "version": "2.12.1831",
+      "versionDate": "2026-12-16T21:54:43.517+00:00",
+      "versionDescription": "Updated to version 2.12.1831 with the Freeze Energy modification included for uninterrupted merging.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16528.ipa",
+      "size": 157878279,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.12.1831",
+          "date": "2026-12-16T21:54:43.517+00:00",
+          "localizedDescription": "Updated to version 2.12.1831 with the Freeze Energy modification included for uninterrupted merging.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16528.ipa",
+          "size": 157878279,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Logo Maker: Create A Logo",
       "bundleIdentifier": "com.appostrophe.logomaker",
       "developerName": "SCRL AB",
@@ -30915,38 +30947,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10564.ipa",
           "size": 71979653,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "VideoLUT",
-      "bundleIdentifier": "com.xcstudio.LUT-Master",
-      "developerName": "Enrique Garcia",
-      "subtitle": "Premium unlocked color grading with 6000+ LUTs",
-      "localizedDescription": "VideoLUT is a professional color grading app for videos and photos, offering thousands of ready-made LUTs and the ability to create your own custom filters. This enhanced build unlocks all premium features, giving you full access to the complete LUT library, import and export capabilities, and advanced color tools without any restrictions.\n\nWith premium activated, you can import over 20 LUT formats including .cube, .3dl, .look, and Lightroom presets, then apply them directly while recording or editing. The app supports professional workflows with compatibility for DaVinci Resolve and LumaFusion, and includes 217 film emulations such as Kodak Portra, Fuji Velvia, and Ilford HP5.\n\nCreate and export your own custom LUTs in float .cube, .3dl, and .look formats. Use the built-in camera to shoot with your imported LUTs in real time, or fine-tune colors with powerful editing tools. Simply tap Restore Purchases to activate all premium features instantly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10544.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10546.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10547.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10548.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10545.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10549.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.63",
-      "versionDate": "2026-12-15T04:16:28.893+00:00",
-      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all LUTs and export options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10556.ipa",
-      "size": 104820061,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "4.63",
-          "date": "2026-12-15T04:16:28.893+00:00",
-          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all LUTs and export options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10556.ipa",
-          "size": 104820061,
-          "minOSVersion": "16.6"
         }
       ]
     }
