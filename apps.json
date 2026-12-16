@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Diggy's Adventure Quest",
+      "bundleIdentifier": "com.pixelfederation.diggy",
+      "developerName": "Pixel Federation Games",
+      "subtitle": "Modded maze adventure with speed hack, infinite stamina & more",
+      "localizedDescription": "Diggy's Adventure Quest is a puzzle-filled mining adventure where you guide Diggy through ancient labyrinths, solve riddles, and uncover hidden treasures. This enhanced build includes a comprehensive set of gameplay modifications that make exploration faster and more rewarding.\n\nWith the mod menu, you can dig and move at 5x speed, enjoy infinite stamina so you never have to wait for energy recovery, and instantly reveal fog to uncover hidden areas. The Find Best Tile feature highlights the most rewarding dig spots, while Preview Tile Loot lets you see rewards before you dig. Tester Vision improves visibility for maze navigation, and a wider zoom-out option lets you view more of the map at once. You can also queue up to 100 digs in advance, complete digs instantly with no delay, and play without forced interstitial ads interrupting your session.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16435.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16432.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16437.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16436.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16433.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16434.jpg"
+      ],
+      "category": "Games",
+      "version": "2.21.2",
+      "versionDate": "2026-12-16T21:46:57.74+00:00",
+      "versionDescription": "Initial release of the modded build featuring speed hack, infinite stamina, tile preview, fog reveal, instant digging, and ad-free interstitials.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16438.ipa",
+      "size": 176226894,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.21.2",
+          "date": "2026-12-16T21:46:57.74+00:00",
+          "localizedDescription": "Initial release of the modded build featuring speed hack, infinite stamina, tile preview, fog reveal, instant digging, and ad-free interstitials.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16438.ipa",
+          "size": 176226894,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Carousel Post Collage SwipeMix",
       "bundleIdentifier": "com.museworks.swipemix",
       "developerName": "Onelight Apps CY Ltd",
@@ -30919,38 +30951,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10460.ipa",
           "size": 129234107,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Paku - Air Quality & AQI Map",
-      "bundleIdentifier": "com.kylebashour.aqi-wtf",
-      "developerName": "Pitou Technologies, LLC",
-      "subtitle": "Live AQI map with premium features unlocked",
-      "localizedDescription": "Paku shows you live air quality readings from thousands of PurpleAir and AirGradient sensors, so you know exactly what you're breathing. This enhanced build unlocks all premium features, giving you full access to real-time AQI, temperature, humidity, and instant alerts when air quality worsens.\n\nWith premium activated, you can monitor air quality through interactive widgets on your Home Screen, Lock Screen, Apple Watch, and Live Activities. The app includes a fast, beautiful map of every public sensor, Smart Select to find the most reliable sensor near you, and customizable alerts that keep you informed without opening the app.\n\nEnjoy an ad-free experience with all advanced features unlocked, including detailed sensor trends, data source selection, and the ability to track your own outdoor or indoor sensor. Perfect for planning outdoor activities, managing allergies, or simply staying aware of the air around you.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10463.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10465.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10462.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10466.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10464.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10461.jpg"
-      ],
-      "category": "Utilities",
-      "version": "7.5.0",
-      "versionDate": "2026-12-15T04:10:47.959+00:00",
-      "versionDescription": "Premium features activated. Restart the app from the background to apply changes. Compatible with iOS 17 and above.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10467.ipa",
-      "size": 74531012,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "7.5.0",
-          "date": "2026-12-15T04:10:47.959+00:00",
-          "localizedDescription": "Premium features activated. Restart the app from the background to apply changes. Compatible with iOS 17 and above.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10467.ipa",
-          "size": 74531012,
-          "minOSVersion": "26.0"
         }
       ]
     }
