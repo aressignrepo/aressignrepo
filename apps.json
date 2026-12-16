@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Royal Wonders",
+      "bundleIdentifier": "com.appladder.royalwonders",
+      "developerName": "Ihor Vydysh",
+      "subtitle": "Merge puzzle with unlimited coins and museum restoration",
+      "localizedDescription": "Royal Wonders is a relaxing merge puzzle game where you discover amazing treasures and restore a royal museum. Join the King on a royal adventure, merge items, complete orders, and bring the museum back to life.\n\nThis enhanced build includes a coin mod that adds coins to your in-game balance, letting you progress faster and unlock upgrades without grinding. Merge identical items to create new and more valuable objects, complete orders, and earn rewards as you explore new locations.\n\nRestore unique exhibits, upgrade museum halls, and watch them come to life. Discover dinosaur skeletons, ocean treasures, royal artifacts, and many other wonders as you fill your museum with amazing exhibits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16279.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16280.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16283.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16284.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16282.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16281.jpg"
+      ],
+      "category": "Games",
+      "version": "1.09",
+      "versionDate": "2026-12-16T21:26:06.384+00:00",
+      "versionDescription": "This version includes a coin mod that increases your in-game coin balance, along with the Ocean Wonders museum hall and general bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16285.ipa",
+      "size": 160167991,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.09",
+          "date": "2026-12-16T21:26:06.384+00:00",
+          "localizedDescription": "This version includes a coin mod that increases your in-game coin balance, along with the Ocean Wonders museum hall and general bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16285.ipa",
+          "size": 160167991,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Poster Maker - AI Flyer Design",
       "bundleIdentifier": "com.mkapps.PosterMaker",
       "developerName": "Poster App LLP",
@@ -30918,38 +30950,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10264.ipa",
           "size": 72137482,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Paraphrasing Tool Rewriter",
-      "bundleIdentifier": "com.tr.paraphrasingtool.rewritertool.textrewriter",
-      "developerName": "talha rehman",
-      "subtitle": "AI paraphrasing with premium features unlocked",
-      "localizedDescription": "Paraphrasing Tool Rewriter is an AI-powered writing assistant that helps you rephrase sentences, paragraphs, and entire articles with natural, context-aware results. This enhanced build unlocks all premium features, giving you unlimited access to every paraphrasing mode and word limit without restrictions.\n\nWith premium activated, you can freely use unlimited AI paraphrasing modes including standard, fluency, formal, and more. There are no word limits, so you can paraphrase essays, reports, and long documents effortlessly. The app understands context and meaning, delivering polished and engaging rewrites that go beyond simple synonym replacement.\n\nWhether you need to rephrase speech, improve clarity, or adjust tone, this version provides a seamless experience with all advanced capabilities available from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10271.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10273.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10274.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10272.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10276.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10277.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.7.9",
-      "versionDate": "2026-12-15T04:01:30.216+00:00",
-      "versionDescription": "Premium features unlocked in this version. Unlimited paraphrasing modes and no word limits.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10278.ipa",
-      "size": 10940257,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.7.9",
-          "date": "2026-12-15T04:01:30.216+00:00",
-          "localizedDescription": "Premium features unlocked in this version. Unlimited paraphrasing modes and no word limits.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10278.ipa",
-          "size": 10940257,
-          "minOSVersion": "17.0"
         }
       ]
     }
