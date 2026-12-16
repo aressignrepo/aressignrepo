@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Last Warning: Tower Defense",
+      "bundleIdentifier": "com.ozgames.towerdefense",
+      "developerName": "Safa Oz",
+      "subtitle": "Unlimited coins, lives, free towers, no ads",
+      "localizedDescription": "Last Warning: Tower Defense is a story-driven tower defense game where cute aliens race toward Earth and you must build defenses to stop them. This enhanced build includes a mod menu that gives you unlimited coins, unlimited lives, immunity from death, stronger tower damage, free tower construction and upgrades, and ad-free gameplay.\n\nWith these tweaks, you can enjoy the full campaign without grinding for resources. Build and upgrade any tower for free, survive every wave with unlimited lives and invincibility, and deal massive damage to enemies. The mod menu lets you toggle these features on or off, giving you complete control over your experience.\n\nExperience all 150 levels across 5 chapters, each with unique weapons and enemies, without interruptions from ads. Whether you want to relax and enjoy the story or challenge yourself with overpowered defenses, this version lets you play your way.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06411.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06410.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06415.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06412.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06414.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06413.jpg"
+      ],
+      "category": "Games",
+      "version": "1.2.0",
+      "versionDate": "2026-12-16T21:38:44.029+00:00",
+      "versionDescription": "Version 1.2.0 includes a mod menu with coin addition, unlimited lives, death immunity, increased tower damage, free towers and upgrades, and ad skipping.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16375.ipa",
+      "size": 145611384,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-16T21:38:44.029+00:00",
+          "localizedDescription": "Version 1.2.0 includes a mod menu with coin addition, unlimited lives, death immunity, increased tower damage, free towers and upgrades, and ad skipping.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16375.ipa",
+          "size": 145611384,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Bloons Blitz",
+      "bundleIdentifier": "com.ninjakiwi.bloonsblitz",
+      "developerName": "Ninja Kiwi",
+      "subtitle": "Unlimited energy, gold, bloodstones & one-hit kills",
+      "localizedDescription": "Bloons Blitz is an action-packed roguelike where you battle endless waves of Bloons across the universe. This enhanced build includes a powerful mod menu that gives you a huge advantage: never die, kill enemies in one hit, and enjoy unlimited resources.\n\nThe mod menu lets you toggle god mode so you never die, activate one-hit kills to destroy any Bloon instantly, and get unlimited gold, bloodstones, and energy. Simply earn some of each resource in-game to see your totals become unlimited. These cheats make it easy to progress faster, unlock upgrades, and dominate the leaderboards.\n\nWhether you're a seasoned player or new to the Bloons universe, this tweaked version offers a stress-free way to experience all the action and strategy of Bloons Blitz with maximum power at your fingertips.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07291.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07295.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07292.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07296.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07293.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07294.jpg"
+      ],
+      "category": "Games",
+      "version": "2.1.0",
+      "versionDate": "2026-12-16T21:37:52.918+00:00",
+      "versionDescription": "This version includes the Endless Mode update with new stages and a dangerous new Bloon type, plus all the modded features: invincibility, one-hit kills, and unlimited gold, blood stones, and energy.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16367.ipa",
+      "size": 304231792,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-16T21:37:52.918+00:00",
+          "localizedDescription": "This version includes the Endless Mode update with new stages and a dangerous new Bloon type, plus all the modded features: invincibility, one-hit kills, and unlimited gold, blood stones, and energy.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16367.ipa",
+          "size": 304231792,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Video Maker Birthday Photos",
       "bundleIdentifier": "com.goldeneagle.birthdayvideomaker",
       "developerName": "Mobisoft Labs",
@@ -30879,70 +30943,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10381.ipa",
           "size": 93298971,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Lyfta Gym Workout Tracker",
-      "bundleIdentifier": "com.lyftaios",
-      "developerName": "Lindberg Development AS",
-      "subtitle": "Premium unlocked gym tracker with unlimited routines",
-      "localizedDescription": "Lyfta is a powerful gym and workout tracker used by millions to log sets, track progress, and follow structured training programs. This enhanced build unlocks all premium features, giving you full access to advanced workout planning, unlimited routines, and every training tool without any subscription or in-app purchases.\n\nWith premium activated, you can create unlimited custom routines, access all ready-made programs, and log every set with detailed metrics like weight, reps, RPE, and notes. The app includes automatic rest timers, superset and drop set organization, and the ability to add custom exercises tailored to your training style.\n\nThis version also includes fixes for stability and smooth in-app purchase handling, ensuring a seamless experience as you track your strength progress and make every gym session count.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10359.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10363.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10362.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10364.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10361.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10360.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.165",
-      "versionDate": "2026-12-15T04:06:00.135+00:00",
-      "versionDescription": "Premium features activated. Includes stability fixes and improved in-app purchase handling.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10365.ipa",
-      "size": 56757918,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.165",
-          "date": "2026-12-15T04:06:00.135+00:00",
-          "localizedDescription": "Premium features activated. Includes stability fixes and improved in-app purchase handling.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10365.ipa",
-          "size": 56757918,
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "MusicHarbor - Track New Music",
-      "bundleIdentifier": "br.com.marcosatanaka.music-harbor",
-      "developerName": "Loop Apps LTDA",
-      "subtitle": "Premium unlocked: track new releases, get alerts, preview & add albums",
-      "localizedDescription": "MusicHarbor is an award-winning app for keeping track of new music releases, music videos, news, and concerts from all your favorite artists and record labels. This enhanced build unlocks premium features, giving you full access to all releases from the artists you follow, notifications for new releases, and the ability to filter, preview, and add albums directly to your music library.\n\nWith premium activated, you can stay on top of every new drop without limitations. The app displays all releases from your followed artists, sends alerts when new music arrives, and lets you filter albums, preview tracks, and add them straight to your library. It's the complete MusicHarbor experience, ready to use.\n\nCritically acclaimed by MacStories, 9to5Mac, iOS Today, and AppleInsider, MusicHarbor is a modern, fully featured app that takes advantage of the latest iOS technologies to keep your music collection up to date.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10366.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10371.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10369.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10368.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10370.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10367.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "5.3.9",
-      "versionDate": "2026-12-15T04:05:45.141+00:00",
-      "versionDescription": "Premium features activated. Displays all releases from followed artists, notifies you of new releases, and lets you filter, preview, and add albums directly to your music library.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10372.ipa",
-      "size": 38814531,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "5.3.9",
-          "date": "2026-12-15T04:05:45.141+00:00",
-          "localizedDescription": "Premium features activated. Displays all releases from followed artists, notifies you of new releases, and lets you filter, preview, and add albums directly to your music library.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10372.ipa",
-          "size": 38814531,
-          "minOSVersion": "17.0"
         }
       ]
     }
