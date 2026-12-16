@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Idle Truck Tycoon: Pixel City",
+      "bundleIdentifier": "truck.tycoon.pixelcity",
+      "developerName": "Vladislava Katsnelson",
+      "subtitle": "Idle trucking tycoon with unlimited coins and boosted resources",
+      "localizedDescription": "Idle Truck Tycoon: Pixel City is a relaxing idle tycoon game where you build a trucking empire from a humble farm. Buy resource sites, upgrade production, and watch your trucks haul cargo to grow a sleepy village into a bustling pixel metropolis. This enhanced version includes a tweak that adds all coins, instantly boosting your resources so you can expand faster and enjoy the game without grinding.\n\nWith the added coins, you can immediately purchase farms, mines, and oil fields, upgrade your fleet from old-timer trucks to modern road trains, and build factories to turn raw materials into goods. The tweak lets you skip the slow progression and dive straight into building your transport empire. Enjoy the pixel art style and relaxing gameplay with all the resources you need to create your own bustling city.\n\nKey features include buying and upgrading resource sites, expanding your truck fleet, building production chains like mills and steelworks, and growing your city. The added coins tweak ensures you have plenty of funds to unlock everything quickly and experience the full tycoon gameplay without waiting.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15728.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15733.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15732.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15729.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15731.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15730.jpg"
+      ],
+      "category": "Games",
+      "version": "0.2.4",
+      "versionDate": "2026-12-16T20:13:18.134+00:00",
+      "versionDescription": "Version 0.2.4 includes the added coins tweak, giving you unlimited resources to boost your trucking empire instantly.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15734.ipa",
+      "size": 115595764,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.2.4",
+          "date": "2026-12-16T20:13:18.134+00:00",
+          "localizedDescription": "Version 0.2.4 includes the added coins tweak, giving you unlimited resources to boost your trucking empire instantly.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15734.ipa",
+          "size": 115595764,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Virals: Vintage Camera",
       "bundleIdentifier": "com.virals.video.app",
       "developerName": "Virals",
@@ -30904,32 +30936,6 @@
           "localizedDescription": "Initial release of NieR: Automata - The End of YoRHa Edition for iPhone. Includes the in-game data download prompt and setup instructions for iPhone 16 and newer on iOS 26+.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09697.ipa",
           "size": 95961860,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Last Night of Winter",
-      "bundleIdentifier": "org.nxnative.0100d1e019c72000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
-      "localizedDescription": "Last Night of Winter is a dark fantasy action-adventure game originally released for Nintendo Switch, now packaged as an IPA for iPhone. This build brings the full game experience to mobile, with no injected tweaks or modifications.\n\nThis port is designed specifically for iPhone 16 and newer models and requires iOS 26.0 or later to run. It delivers the complete original gameplay, including exploration, combat, and atmospheric world design, without any added mods or unlocked features.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09693.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.1",
-      "versionDate": "2026-12-15T02:53:23.349+00:00",
-      "versionDescription": "Initial release of Last Night of Winter version 1.0.1 for iPhone 16 and newer, requiring iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09694.ipa",
-      "size": 168941614,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "date": "2026-12-15T02:53:23.349+00:00",
-          "localizedDescription": "Initial release of Last Night of Winter version 1.0.1 for iPhone 16 and newer, requiring iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09694.ipa",
-          "size": 168941614,
           "minOSVersion": "26.0"
         }
       ]
