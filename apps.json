@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Magic Fill",
+      "bundleIdentifier": "com.made.video.editor",
+      "developerName": "Instasize Inc.",
+      "subtitle": "AI photo & video resizer with Pro features unlocked",
+      "localizedDescription": "Magic Fill is the easiest way to resize and crop your photos or videos to fit perfectly on any social platform, including Instagram, Snapchat, Pinterest, Twitter, and more. This enhanced build unlocks all Pro features, giving you full access to the AI-powered Magic Fill tool without a subscription. If premium features do not activate immediately, simply close the app from the background and reopen it.\n\nWith Magic Fill Pro unlocked, you can extend and uncrop images to any aspect ratio using cutting-edge AI that intelligently generates pixels for seamless blending. Eliminate white borders and fit your content perfectly for social media, web design, and all forms of digital content creation. The tweaked version also includes stability fixes to prevent crashes, ensuring a smooth editing experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15861.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15863.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15865.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15860.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15862.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15864.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.0.1",
+      "versionDate": "2026-12-16T20:29:57.739+00:00",
+      "versionDescription": "Pro features unlocked. If premium does not activate, close the app from the background and reopen.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15866.ipa",
+      "size": 17841780,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-16T20:29:57.739+00:00",
+          "localizedDescription": "Pro features unlocked. If premium does not activate, close the app from the background and reopen.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15866.ipa",
+          "size": 17841780,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Clothona: AI Clothes Changer",
       "bundleIdentifier": "ai.clothona.ClothonaApp",
       "developerName": "Generative Technologies LLC",
@@ -30962,38 +30994,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09795.ipa",
           "size": 46013935,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Unblink AI Face Photo Editor",
-      "bundleIdentifier": "com.idevtal.Wallpapers",
-      "developerName": "Talgat Kussainov",
-      "subtitle": "Premium AI photo editor unlocked with AI image generation",
-      "localizedDescription": "Unblink AI Face Photo Editor is a powerful AI photo editing app that fixes imperfect photos and creates stunning images. This enhanced build unlocks all premium features, giving you full access to AI-powered tools without restrictions.\n\nWith premium activated, you can generate and create images and backgrounds using artificial intelligence. Fix closed eyes, add natural smiles, adjust lighting, and enhance skin with just a few taps. The app also includes a full AI photo studio with background removal, object erasing, frame expansion, and style transfers.\n\nAdditionally, you can turn photos into videos with trending templates or generate videos from text descriptions. All pro features are unlocked for a seamless creative experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09782.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09785.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09783.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09784.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09786.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09787.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "5.96",
-      "versionDate": "2026-12-15T03:37:18.132+00:00",
-      "versionDescription": "Premium features activated. Generate and create images and backgrounds with AI. Compatibility with iOS 17 and above.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09788.ipa",
-      "size": 41425966,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "5.96",
-          "date": "2026-12-15T03:37:18.132+00:00",
-          "localizedDescription": "Premium features activated. Generate and create images and backgrounds with AI. Compatibility with iOS 17 and above.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09788.ipa",
-          "size": 41425966,
-          "minOSVersion": "26.0"
         }
       ]
     }
