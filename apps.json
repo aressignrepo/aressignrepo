@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "GoCut - Video Effects Maker",
+      "bundleIdentifier": "com.videoedit.gocut",
+      "developerName": "Hangzhou Zhuying Technology Co., Ltd",
+      "subtitle": "Unlocked premium video effects, neon brushes & stickers",
+      "localizedDescription": "GoCut is a powerful video effects maker that lets you create stunning videos with neon glowing brushes, neon stickers, retro filters, and transition effects. This enhanced build unlocks all premium features so you can access the full creative toolkit without restrictions.\n\nWith the premium features unlocked, you can customize animations with the magic neon glowing brush, add neon stickers like hearts, angel wings, spirals, guitars, stars, and music styles, and apply magic neon spiral effects to make your videos stand out. All pro tools and effects are available for free in this version.\n\nTurn everyday moments into works of art with GoCut's powerful toolset and impress the world with your masterpiece.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15751.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15753.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15754.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15755.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15756.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15752.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.9.16",
+      "versionDate": "2026-12-16T20:15:34.812+00:00",
+      "versionDescription": "Premium features unlocked in this version. Bug fixes and performance improvements included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15757.ipa",
+      "size": 63587563,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.9.16",
+          "date": "2026-12-16T20:15:34.812+00:00",
+          "localizedDescription": "Premium features unlocked in this version. Bug fixes and performance improvements included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15757.ipa",
+          "size": 63587563,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "VFX: Video Editing & Filters",
       "bundleIdentifier": "com.video.editor.vfx",
       "developerName": "VFX Studio",
@@ -30916,32 +30948,6 @@
           "localizedDescription": "Initial release of HunterX for iOS, compatible with iPhone 16 and newer devices running iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09703.ipa",
           "size": 1268800269,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Need for Speed: Hot Pursuit Remastered",
-      "bundleIdentifier": "org.nxnative.010029B0118E8000",
-      "developerName": "Electronic Arts",
-      "subtitle": "Switch port of the remastered racing classic for iPhone 16+",
-      "localizedDescription": "Need for Speed: Hot Pursuit Remastered brings the high-speed cops-versus-racers action to iPhone. This build is a Nintendo Switch game port packaged as an IPA, with a compatibility tweak injected so it can run on supported devices.\n\nAccording to the source notes, the game works on iPhone 16 and newer models and requires iOS 26 or later. It includes the full remastered Hot Pursuit experience, with arcade racing, police chases, and the Autolog social competition system.\n\nThis is a ported console game rather than a native App Store release, so performance and compatibility depend on your device and iOS version. Make sure you meet the iPhone 16 and iOS 26 requirements before installing.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09700.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T03:05:06.169+00:00",
-      "versionDescription": "Initial version 1.0 of the Nintendo Switch port. Requires iPhone 16 or newer and iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09701.ipa",
-      "size": 84411074,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T03:05:06.169+00:00",
-          "localizedDescription": "Initial version 1.0 of the Nintendo Switch port. Requires iPhone 16 or newer and iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09701.ipa",
-          "size": 84411074,
           "minOSVersion": "26.0"
         }
       ]
