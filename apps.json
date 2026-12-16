@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Picadd - Add Text On Photo Image",
+      "bundleIdentifier": "com.bitdance.text.behind.image",
+      "developerName": "Shuhuan Guan",
+      "subtitle": "Unlocked premium text & photo editing features",
+      "localizedDescription": "Picadd is a creative photo editing tool that lets you add text to images, remove backgrounds, and apply artistic effects. This enhanced build unlocks premium features so you can access all text overlay options, background removal tools, and creative editing capabilities without restrictions.\n\nWith the premium features unlocked, you can freely use versatile text overlays, smart portrait background removal, creative background editing, and the full sticker library. If the unlocked features do not activate immediately, simply close the app from the background and reopen it to apply the changes.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15569.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15572.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15573.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15570.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15571.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.3.5",
+      "versionDate": "2026-12-16T19:46:01.66+00:00",
+      "versionDescription": "This version unlocks premium features for full access to text overlay, background removal, and creative editing tools. If features do not activate, restart the app from the background.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15574.ipa",
+      "size": 58018485,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.3.5",
+          "date": "2026-12-16T19:46:01.66+00:00",
+          "localizedDescription": "This version unlocks premium features for full access to text overlay, background removal, and creative editing tools. If features do not activate, restart the app from the background.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15574.ipa",
+          "size": 58018485,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Stick War: Legacy",
       "bundleIdentifier": "com.stickpage.stickwar",
       "developerName": "Max Games Studios",
@@ -30903,38 +30934,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09485.ipa",
           "size": 12752653,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "PUSH Workout & Gym Tracker",
-      "bundleIdentifier": "com.ADPTVLTD.push",
-      "developerName": "ADPTV LIMITED",
-      "subtitle": "Premium unlocked science-based muscle building trainer",
-      "localizedDescription": "PUSH is a smart, scientifically researched training app designed to build muscle faster and more effectively. This enhanced build unlocks all premium features, giving you full access to the complete training experience without restrictions.\n\nThe app creates a personalized workout program based on your level, time, and activity, and it evolves as you progress. It uses an algorithm built strictly on published peer-reviewed research, fine-tuning volume, frequency, rep range, and exercise selection based on your experience, sleep, gender, stress, and available training time. You can tap referenced articles throughout the app to verify the science yourself.\n\nWith premium features activated, you get the full power of PUSH: a program that periodizes and progresses over time, actionable insights from your data, and a rebuilt Progression Engine that handles different set structures like reverse pyramids. The program editor gives you more control over your workouts, and you can even create one-off workouts by selecting muscles, time, and equipment.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09466.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09467.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09465.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09469.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09468.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09470.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.3.4",
-      "versionDate": "2026-12-15T02:31:40.116+00:00",
-      "versionDescription": "Premium features activated. Includes the new Progression Engine, upgraded program editor, and one-off workout builder.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09471.ipa",
-      "size": 81221717,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "4.3.4",
-          "date": "2026-12-15T02:31:40.116+00:00",
-          "localizedDescription": "Premium features activated. Includes the new Progression Engine, upgraded program editor, and one-off workout builder.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09471.ipa",
-          "size": 81221717,
-          "minOSVersion": "16.4"
         }
       ]
     }
