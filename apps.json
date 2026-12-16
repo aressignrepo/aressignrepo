@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Brain Puzzle 3: Crazy Mind",
+      "bundleIdentifier": "com.brain.crazy.joygame.ios",
+      "developerName": "SmallStep Dev Team",
+      "subtitle": "Unlimited hints, lives, skips & all levels unlocked",
+      "localizedDescription": "Brain Puzzle 3: Crazy Mind is a creative brain teaser game packed with tricky levels, unexpected solutions, and fun challenges that test your logic and creativity. This enhanced build includes a full set of tweaks that remove the game's limits and make every puzzle easier to explore.\n\nAll hints are revealed and hint items never run out, so you can use as many as you need. Infinite hearts refill your lives without waiting, and free time boosts add extra play time at no cost. You can skip any level you cannot solve, unlock all standard levels from the start, and even turn a failed attempt into a win. The result is a relaxed, unrestricted way to enjoy every puzzle in the game.\n\nWhether you play for fun or want to breeze through challenging stages, this tweaked version keeps the experience smooth and frustration-free.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15643.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15647.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15644.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15646.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15642.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15645.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.6",
+      "versionDate": "2026-12-16T20:01:14.937+00:00",
+      "versionDescription": "Version 1.1.6 includes the full tweak set: unlimited hints, infinite hearts, free time boosts, level skipping, all standard levels unlocked, and failed attempts counted as wins.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15648.ipa",
+      "size": 225906806,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-16T20:01:14.937+00:00",
+          "localizedDescription": "Version 1.1.6 includes the full tweak set: unlimited hints, infinite hearts, free time boosts, level skipping, all standard levels unlocked, and failed attempts counted as wins.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15648.ipa",
+          "size": 225906806,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Petflix Picture Studio",
       "bundleIdentifier": "app.petify.prod",
       "developerName": "Sociaaal LLC",
@@ -30899,38 +30931,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09577.ipa",
           "size": 170553532,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "AI Photo Generator: Unblink",
-      "bundleIdentifier": "com.idevtal.Wallpapers",
-      "developerName": "Talgat Kussainov",
-      "subtitle": "Premium AI photo editor with unlocked Pro features",
-      "localizedDescription": "Unblink is an AI-powered photo editor that fixes imperfect photos in seconds. Open closed eyes, add a natural smile, adjust lighting, and enhance skin with just a tap. This enhanced build unlocks all premium features, giving you full access to the complete AI photo studio without restrictions.\n\nWith premium activated, you can generate and create images and backgrounds using AI, remove backgrounds for free, erase unwanted objects, expand frames, and edit photos by describing changes in your own words. Turn photos into trending videos with templates or create videos from text prompts. All Pro tools are unlocked for unlimited use.\n\nCompatible with iOS 17 and above, this version includes all premium capabilities activated, allowing you to explore the full potential of AI-driven photo editing and generation.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09578.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09580.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09582.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09583.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09581.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09579.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "6.01",
-      "versionDate": "2026-12-15T02:36:33.026+00:00",
-      "versionDescription": "Premium features activated in version 6.01. Generate and create images and backgrounds with AI. Compatible with iOS 17 and above.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09584.ipa",
-      "size": 44180242,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "6.01",
-          "date": "2026-12-15T02:36:33.026+00:00",
-          "localizedDescription": "Premium features activated in version 6.01. Generate and create images and backgrounds with AI. Compatible with iOS 17 and above.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09584.ipa",
-          "size": 44180242,
-          "minOSVersion": "26.0"
         }
       ]
     }
