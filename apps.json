@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Frame Grabber",
+      "bundleIdentifier": "de.arthurhammer.framegrabber",
+      "developerName": "Appcano LLC",
+      "subtitle": "Export HD video frames with premium features unlocked",
+      "localizedDescription": "Frame Grabber is the easiest app to export HD video frames to pictures. Save your favorite moments from any video, whether it's a selfie, gym form check, social media thumbnail, or a 4K holiday clip. This enhanced build unlocks all premium features, so you can access the full functionality without a subscription. If the app ever asks for a subscription, simply close it from the background, reopen it, and wait a few seconds for the features to activate automatically.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15415.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15419.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15414.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15417.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15416.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15418.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.6.4",
+      "versionDate": "2026-12-16T19:10:40.873+00:00",
+      "versionDescription": "Premium features unlocked. If a subscription prompt appears, close the app from the background and reopen it to activate.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15420.ipa",
+      "size": 34826762,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.6.4",
+          "date": "2026-12-16T19:10:40.873+00:00",
+          "localizedDescription": "Premium features unlocked. If a subscription prompt appears, close the app from the background and reopen it to activate.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15420.ipa",
+          "size": 34826762,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AI Photo Generator - Headshot",
       "bundleIdentifier": "com.AiVirtualTryOn.iOS.app",
       "developerName": "AI Virtual Try On",
@@ -30918,32 +30950,6 @@
           "localizedDescription": "Initial release of Whacking Hell! version 1.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09279.ipa",
           "size": 608503975,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "One Piece: Pirate Warriors 3 Deluxe Edition",
-      "bundleIdentifier": "org.nxnative.0100774009cf6000",
-      "developerName": "Bandai Namco Entertainment",
-      "subtitle": "Musou action with the Straw Hat crew, enhanced for iPhone",
-      "localizedDescription": "One Piece: Pirate Warriors 3 Deluxe Edition brings the hit musou action game to iPhone, letting you battle through iconic story arcs with Luffy and the Straw Hat Pirates. This enhanced build includes a custom injected tweak for smoother performance and compatibility on newer devices.\n\nPlay through the Dressrosa and other legendary arcs, unlock dozens of playable characters, and unleash over-the-top combo attacks against hordes of enemies. The Deluxe Edition includes additional missions, costumes, and content, all optimized for iPhone 17 and newer running iOS 26 or later.\n\nThis version is specifically adapted for modern iPhones, delivering responsive controls and stable gameplay for fans of the One Piece universe.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09276.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T02:02:53.428+00:00",
-      "versionDescription": "Initial release of the Deluxe Edition adapted for iPhone 17 and newer, requiring iOS 26 or later. Includes a custom tweak for improved compatibility and performance.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09277.ipa",
-      "size": 33122360,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T02:02:53.428+00:00",
-          "localizedDescription": "Initial release of the Deluxe Edition adapted for iPhone 17 and newer, requiring iOS 26 or later. Includes a custom tweak for improved compatibility and performance.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09277.ipa",
-          "size": 33122360,
           "minOSVersion": "26.0"
         }
       ]
