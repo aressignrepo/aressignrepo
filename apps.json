@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Silent Strike Drone Unit",
+      "bundleIdentifier": "com.silent.unit.game",
+      "developerName": "Playnix Labs (SMC-Private) Limited",
+      "subtitle": "Tactical drone shooter with a built-in mod menu",
+      "localizedDescription": "Silent Strike Drone Unit is a tactical air-combat game where you command a drone unit through challenging missions, manage your movements, and take out targets with precision. This enhanced build includes a built-in mod menu that gives you direct control over the game's difficulty and resources.\n\nThe mod menu lets you freeze your cash balance so it never changes, enable invincibility to protect your unit from all damage, boost your attack power with higher damage, and wipe out every enemy in the current mission with a single toggle. You can also keep your ammunition permanently full and disable aim-down-sights (ADS) for a different aiming experience. All options can be switched on or off at any time during gameplay.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16217.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16219.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16222.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16221.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16220.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16218.jpg"
+      ],
+      "category": "Games",
+      "version": "0.0.6",
+      "versionDate": "2026-12-16T21:20:01.127+00:00",
+      "versionDescription": "Version 0.0.6 adds a built-in mod menu with cash freeze, invincibility, higher damage, kill-all-enemies, max ammo, and ADS disable options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16223.ipa",
+      "size": 94445308,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.0.6",
+          "date": "2026-12-16T21:20:01.127+00:00",
+          "localizedDescription": "Version 0.0.6 adds a built-in mod menu with cash freeze, invincibility, higher damage, kill-all-enemies, max ammo, and ADS disable options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16223.ipa",
+          "size": 94445308,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Face Swap: fun faceapp montage",
       "bundleIdentifier": "com.vicman.face",
       "developerName": "Linerock Investments LTD",
@@ -30913,38 +30945,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10222.ipa",
           "size": 62199972,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "One4Wall Wallpapers & Themes",
-      "bundleIdentifier": "one4studio.wallpaper.one4wall",
-      "developerName": "One4Studio",
-      "subtitle": "Premium unlocked: download 4K wallpapers in high resolution",
-      "localizedDescription": "One4Wall is the ultimate app for themes, widgets, and wallpapers, letting you transform your iPhone into a personalized masterpiece with cohesive theme packs, custom app icons, matching widgets, and stunning wallpapers. This enhanced build unlocks premium features, allowing you to download wallpapers in high resolution without restrictions.\n\nWith premium activated, you can access the full library of 4K Ultra wallpapers, 8K desktop wallpapers, HD live wallpapers with motion, and daily fresh content across curated categories like Nature, Abstract, Minimal, Dark, Light, and Aesthetic. The AI wallpaper generator lets you create one-of-a-kind wallpapers by describing your vision, and multiple widget sizes and styles help you personalize your home screen.\n\nEnjoy complete device themes with one-tap transformation, clock widgets, photo widgets, and aesthetic widgets. This version is compatible with iOS 17 and above, ensuring smooth performance and full access to all premium content.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10202.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10204.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10206.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10207.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10203.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10205.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "5.1.22",
-      "versionDate": "2026-12-15T03:59:34.219+00:00",
-      "versionDescription": "Premium features activated to download wallpapers in high resolution. Compatible with iOS 17 and above.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10208.ipa",
-      "size": 111102111,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "5.1.22",
-          "date": "2026-12-15T03:59:34.219+00:00",
-          "localizedDescription": "Premium features activated to download wallpapers in high resolution. Compatible with iOS 17 and above.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10208.ipa",
-          "size": 111102111,
-          "minOSVersion": "17.0"
         }
       ]
     }
