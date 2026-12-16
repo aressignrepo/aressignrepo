@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Instagram KamoHacks",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Instagram with RyukGram tool and FLEX debugging",
+      "localizedDescription": "Instagram is the popular photo and video sharing social network where you connect with friends, discover content, and share moments through Reels, Stories, and Feed. This enhanced build includes the RyukGram tool, a powerful modification utility that adds extra functionality and customization options to the app.\n\nTo access the RyukGram tool, simply go to your Profile section and long-press the three-arrow icon in the top right corner of the screen. The build also includes FLEX debugging tools, allowing you to inspect and modify the app's interface and behavior in real time. These enhancements are designed for users who want deeper control and additional features beyond the standard Instagram experience.\n\nThis version is based on Instagram 453.0.0 and includes the RyukGram tool along with FLEXing and Flex debugging capabilities. Enjoy the familiar Instagram experience with added tools for customization and exploration.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17120.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17121.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17124.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17123.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17122.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17125.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "453.0.0",
+      "versionDate": "2026-12-16T23:02:24.563+00:00",
+      "versionDescription": "Initial release of Instagram KamoHacks based on version 453.0.0, featuring the RyukGram tool and FLEX debugging capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17126.ipa",
+      "size": 307436291,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "453.0.0",
+          "date": "2026-12-16T23:02:24.563+00:00",
+          "localizedDescription": "Initial release of Instagram KamoHacks based on version 453.0.0, featuring the RyukGram tool and FLEX debugging capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17126.ipa",
+          "size": 307436291,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Glory Ages - Samurais",
       "bundleIdentifier": "com.lalapp.gloryagessamurais",
       "developerName": "VLADISLAV VASILEV",
@@ -30952,38 +30984,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11104.ipa",
           "size": 414151810,
           "minOSVersion": "16.1"
-        }
-      ]
-    },
-    {
-      "name": "Forza Football - Live Scores",
-      "bundleIdentifier": "com.footballaddicts.livescoreaddicts",
-      "developerName": "Forza Football AB",
-      "subtitle": "Premium live football scores with ad-free coverage",
-      "localizedDescription": "Forza Football delivers lightning-fast live scores, lineups, and match events for over 1450 leagues and cups worldwide. This enhanced build activates premium features, giving you unrestricted access to live coverage of football match results without interruptions.\n\nEnjoy real-time goal alerts, detailed match statistics, and comprehensive coverage of both men's and women's football. The premium activation unlocks the full experience, ensuring you stay ahead with the fastest notifications and in-depth match data.\n\nFollow your favorite teams and leagues with customizable alerts for goals, lineups, and final scores. With premium features enabled, you get a seamless, ad-free experience for all your football tracking needs.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11135.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11138.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11137.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11136.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11139.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11140.jpg"
-      ],
-      "category": "Utilities",
-      "version": "7.1.3",
-      "versionDate": "2026-12-15T04:48:36.936+00:00",
-      "versionDescription": "Premium features activated for live football coverage.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11141.ipa",
-      "size": 150224706,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "7.1.3",
-          "date": "2026-12-15T04:48:36.936+00:00",
-          "localizedDescription": "Premium features activated for live football coverage.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11141.ipa",
-          "size": 150224706,
-          "minOSVersion": "16.0"
         }
       ]
     }
