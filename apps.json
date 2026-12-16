@@ -12,6 +12,34 @@
   },
   "apps": [
     {
+      "name": "Background Eraser",
+      "bundleIdentifier": "com.rommanapps.BackgroundRemoval",
+      "developerName": "Romman Smart Applications LLC",
+      "subtitle": "Remove photo backgrounds with auto & manual tools, unlocked",
+      "localizedDescription": "Background Eraser is a powerful photo background removal app for iPhone and iPad. This enhanced build unlocks all premium features, allowing you to erase backgrounds automatically with the Auto Eraser tool or manually with precise editing tools. Easily hide backgrounds, cut out objects, and undo any change to restore the original image.\n\nThe app includes an optional magnifying lens for precise edge work, a cut control tool to select areas to delete or keep, and undo/redo options for every edit. Save your edited images to the camera roll or share them directly to social media.\n\nAll paid features are unlocked in this version, giving you full access to every background removal tool without restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15482.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15481.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0",
+      "versionDate": "2026-12-16T19:27:17.468+00:00",
+      "versionDescription": "Unlocked all premium features for full background removal capabilities.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15483.ipa",
+      "size": 30124197,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-16T19:27:17.468+00:00",
+          "localizedDescription": "Unlocked all premium features for full background removal capabilities.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15483.ipa",
+          "size": 30124197,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Gaming Intro Maker",
       "bundleIdentifier": "com.video.gamingintro",
       "developerName": "Nothern Studio",
@@ -30909,38 +30937,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09333.ipa",
           "size": 43500510,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Athkari: Athkar & Dua",
-      "bundleIdentifier": "com.mbh.athkari",
-      "developerName": "MBH LTD",
-      "subtitle": "Premium unlocked: ad-free athkar, Quran, tasbih & Qibla",
-      "localizedDescription": "Athkari is your daily companion for athkar, duas, Quran reading, and digital tasbih. This enhanced build unlocks all premium features so you can focus on remembrance without interruptions.\n\nPremium features are fully activated, giving you unrestricted access to morning and evening athkar, sleep duas, voice counting, session mode, customizable tasbih designs, personal athkar, offline Qibla compass, and the complete Quran. The app is ad-free and ready to use immediately.\n\nEnjoy a seamless spiritual experience with all content unlocked, including Ruqyah access and backup support for your personal additions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09320.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09325.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09323.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09324.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09322.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09321.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "4.0.6",
-      "versionDate": "2026-12-15T02:22:14.473+00:00",
-      "versionDescription": "Premium features activated. Enjoy ad-free access to all athkar, Quran, tasbih, and Qibla tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09326.ipa",
-      "size": 40311472,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.0.6",
-          "date": "2026-12-15T02:22:14.473+00:00",
-          "localizedDescription": "Premium features activated. Enjoy ad-free access to all athkar, Quran, tasbih, and Qibla tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09326.ipa",
-          "size": 40311472,
-          "minOSVersion": "15.0"
         }
       ]
     }
