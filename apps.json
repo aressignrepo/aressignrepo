@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Age Evolution",
+      "bundleIdentifier": "com.horusent.age.evolution",
+      "developerName": "HORUS ENTERTAINMENT PTE. LTD.",
+      "subtitle": "Runner game with developer tools and advanced controls",
+      "localizedDescription": "Age Evolution is a runner game where you upgrade weapons, strengthen your army, and grow through every era. Enter battle, collect new weapons, unlock skill cards, and break through dynasties in a thrilling age evolution adventure. This enhanced build includes a developer tool that provides advanced development controls, giving you extra flexibility and customization options.\n\nThe developer tool adds advanced controls for development, allowing you to adjust game parameters and test features more freely. Core gameplay remains intact: upgrade before battle, collect new weapons, unlock skill cards, and break through dynasties as your power evolves through time. Whether you are looking to experiment or simply enjoy the game with additional control, this version offers a modified experience.\n\nKey features include the developer tool with advanced development controls, alongside the original runner gameplay where you strengthen your army, improve your economy, and push deeper into every era. Grow stronger with each run and experience the evolution of your dynasty.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15544.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15541.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15545.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15542.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15543.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15546.jpg"
+      ],
+      "category": "Games",
+      "version": "0.2.9",
+      "versionDate": "2026-12-16T19:43:00.592+00:00",
+      "versionDescription": "Version 0.2.9 includes the developer tool with advanced development controls and general bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15547.ipa",
+      "size": 296756032,
+      "minOSVersion": "16.1",
+      "versions": [
+        {
+          "version": "0.2.9",
+          "date": "2026-12-16T19:43:00.592+00:00",
+          "localizedDescription": "Version 0.2.9 includes the developer tool with advanced development controls and general bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15547.ipa",
+          "size": 296756032,
+          "minOSVersion": "16.1"
+        }
+      ]
+    },
+    {
       "name": "Rizz God - AI Pick Up Lines",
       "bundleIdentifier": "app.rizzgod.prod",
       "developerName": "Sociaaal LLC",
@@ -30905,38 +30937,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09450.ipa",
           "size": 58898814,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Detail AI Video Editor",
-      "bundleIdentifier": "co.detail.duo",
-      "developerName": "Detail Technologies B.V.",
-      "subtitle": "AI video editor with premium features unlocked",
-      "localizedDescription": "Detail combines the simplicity of a camera app with the power of a professional AI video editor. This enhanced build unlocks premium features, giving you full access to AI-powered video design and editing tools without restrictions.\n\nCreate and edit videos using artificial intelligence with all premium capabilities activated. Enjoy AI Auto-Edit to instantly find the best moments, remove silences, and create ready-to-share shorts and reels. Use AI Director as your personal teleprompter to stay on script, and take advantage of multicam recording and other advanced editing features.\n\nThis version is compatible with iOS 17 and above, providing a seamless experience for content creators, educators, and presenters who want professional results with minimal effort.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09423.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09424.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09427.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09425.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09426.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09428.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "6.1.3",
-      "versionDate": "2026-12-15T02:29:59.739+00:00",
-      "versionDescription": "Premium features activated. Design and edit videos using AI with full access to all advanced tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09429.ipa",
-      "size": 207841505,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "6.1.3",
-          "date": "2026-12-15T02:29:59.739+00:00",
-          "localizedDescription": "Premium features activated. Design and edit videos using AI with full access to all advanced tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09429.ipa",
-          "size": 207841505,
-          "minOSVersion": "18.0"
         }
       ]
     }
