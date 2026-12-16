@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "GTA V Port",
+      "bundleIdentifier": "io.github.playgta5ios.app",
+      "developerName": "KamoHacks",
+      "subtitle": "Play GTA V natively on iPhone with mods, controller support & more",
+      "localizedDescription": "GTA V Port brings the full Grand Theft Auto V experience directly to your iPhone. This version introduces a new native engine that runs the game natively on Apple chips instead of through WebAssembly, delivering higher FPS on most devices while using the same game files. The start screen, Settings, and menus have been completely redone in the game's own style for a more authentic look and feel.\n\nDownload game files directly inside the app from the new Game files screen, with background downloading supported on iOS 26. Mods and patches are now supported, including C# mods via ScriptHookVDotNet, add-on maps, and engine sound packs. Official patches are on the way, starting with the game's original sound files as an optional download. Enjoy PlayStation button prompts, controller support in every menu, and haptic rumble that makes your phone vibrate with the game's action. Additional improvements include pause menu graphics that persist after a restart, iPhone Duo laptop mode, and a new \"Cool down when hot\" setting to help manage device temperature.\n\nPlease note: Changing quality settings may affect gameplay and could cause crashes. It is recommended to leave quality settings as they are or adjust them based on your device's capabilities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16974.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.6.0.2",
+      "versionDate": "2026-12-16T22:38:32.143+00:00",
+      "versionDescription": "Version 1.6.0 introduces a new native engine for higher FPS, a redesigned interface in GTA V style, in-app game file downloads with background support on iOS 26, expanded mod support including C# mods and add-on maps, PlayStation button prompts, controller support, haptic rumble, and various bug fixes and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16975.ipa",
+      "size": 127563608,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.6.0.2",
+          "date": "2026-12-16T22:38:32.143+00:00",
+          "localizedDescription": "Version 1.6.0 introduces a new native engine for higher FPS, a redesigned interface in GTA V style, in-app game file downloads with background support on iOS 26, expanded mod support including C# mods and add-on maps, PlayStation button prompts, controller support, haptic rumble, and various bug fixes and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16975.ipa",
+          "size": 127563608,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Blender Camera: Photo Collage",
       "bundleIdentifier": "com.goldeneagle.blendercamera",
       "developerName": "Mobisoft Labs",
@@ -30946,38 +30972,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10983.ipa",
           "size": 213315947,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "GPTalk AI Chat Assistant",
-      "bundleIdentifier": "labs.mehmet.gptalk",
-      "developerName": "TAMERZA LLC",
-      "subtitle": "Premium AI chat unlocked with smart assistant features",
-      "localizedDescription": "GPTalk is an AI-powered chat assistant that lets you have natural conversations with a smart virtual companion. This enhanced build unlocks all premium features, giving you full access to the AI chat capabilities without any restrictions.\n\nWith the premium features activated, you can chat freely with the AI smart assistant, ask questions, get help with tasks, and explore creative ideas. The tweaked version removes limitations so you can enjoy unlimited conversations and advanced AI responses.\n\nThis build is compatible with iOS 17.6 and above, ensuring smooth performance on modern devices. Experience the full potential of AI chat with all premium features unlocked.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10984.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10989.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10987.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10986.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10985.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10988.jpg"
-      ],
-      "category": "AI & Smart Tools",
-      "version": "1.9.12",
-      "versionDate": "2026-12-15T04:40:25.256+00:00",
-      "versionDescription": "Premium features activated. Chat with the AI smart assistant without limitations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10990.ipa",
-      "size": 135773031,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "1.9.12",
-          "date": "2026-12-15T04:40:25.256+00:00",
-          "localizedDescription": "Premium features activated. Chat with the AI smart assistant without limitations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10990.ipa",
-          "size": 135773031,
-          "minOSVersion": "17.6"
         }
       ]
     }
