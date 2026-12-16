@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Video to Live Wallpapers Maker",
+      "bundleIdentifier": "com.live.photo.video.wallpaper",
+      "developerName": "Plane Cubes",
+      "subtitle": "Create live wallpapers from videos with unlocked premium features",
+      "localizedDescription": "Video to Live Wallpapers Maker lets you turn your videos into stunning live photos and animated wallpapers for your iPhone lock screen. This enhanced build unlocks all premium features, so you can enjoy the full experience without any purchase or subscription.\n\nCreate live wallpapers in three easy steps: record or choose a video, trim the exact part you want, and set it as your lock screen wallpaper. Edit the key photo to control what you see before the animation plays, and use 3D Touch to preview your live photo.\n\nWith premium features unlocked, you get access to all editing tools, unlimited live photo creation, and the ability to set any video as a live wallpaper without restrictions. No ads or watermarks interfere with your creations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15428.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15432.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15431.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15429.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15427.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15430.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.5.1",
+      "versionDate": "2026-12-16T19:13:08.689+00:00",
+      "versionDescription": "Premium features unlocked. Performance improvements and crash fixes included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15433.ipa",
+      "size": 28210668,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-16T19:13:08.689+00:00",
+          "localizedDescription": "Premium features unlocked. Performance improvements and crash fixes included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15433.ipa",
+          "size": 28210668,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Motion Blur - Photo Effect",
       "bundleIdentifier": "studio.onepixel.motion-blur",
       "developerName": "One Pixel Studio",
@@ -30929,32 +30961,6 @@
           "localizedDescription": "Initial release of FPS Bullet Storm for iPhone 16 and newer, requiring iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09283.ipa",
           "size": 1618884348,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Football Mini Stars",
-      "bundleIdentifier": "org.nxnative.010098f0214b6000",
-      "developerName": "NX Native",
-      "subtitle": "Nintendo Switch football game ported for iPhone 16 and newer",
-      "localizedDescription": "Football Mini Stars is a fast-paced arcade football game originally built for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build brings the compact, action-packed football experience to iOS, with support for iOS 26 and above.\n\nThe game focuses on quick matches, simple controls, and accessible arcade gameplay. This release is specifically intended for modern iPhone hardware and requires iOS 26 or later to run. No additional tweaks or modifications are included in this IPA.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09280.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T02:10:08.97+00:00",
-      "versionDescription": "Initial iOS release of Football Mini Stars version 1.0.0, supporting iPhone 16 and newer devices running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09281.ipa",
-      "size": 140626590,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T02:10:08.97+00:00",
-          "localizedDescription": "Initial iOS release of Football Mini Stars version 1.0.0, supporting iPhone 16 and newer devices running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09281.ipa",
-          "size": 140626590,
           "minOSVersion": "26.0"
         }
       ]
