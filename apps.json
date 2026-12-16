@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Markdown Maker",
+      "bundleIdentifier": "com.studio5.markuryapp",
+      "developerName": "Studio5",
+      "subtitle": "Add watermarks to photos with premium features unlocked",
+      "localizedDescription": "Markdown Maker is a photo editing tool designed for adding watermarks and copyright marks to your images. This enhanced build unlocks all premium features, allowing you to access the full set of watermarking tools without any restrictions. Simply purchase and cancel to activate the unlocked features, giving you complete control over your photo watermarking needs.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16838.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.5.1",
+      "versionDate": "2026-12-16T22:17:17.045+00:00",
+      "versionDescription": "This version unlocks all premium features for watermarking photos. Enjoy full access to all tools without restrictions.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16839.ipa",
+      "size": 95789770,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.5.1",
+          "date": "2026-12-16T22:17:17.045+00:00",
+          "localizedDescription": "This version unlocks all premium features for watermarking photos. Enjoy full access to all tools without restrictions.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16839.ipa",
+          "size": 95789770,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Typic 2: Text & Photo Editor",
       "bundleIdentifier": "Hi-Mom-S.A.S.Typic-2",
       "developerName": "Steve Urrego",
@@ -30932,38 +30958,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10854.ipa",
           "size": 61233871,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Photoroom AI Photo Editor",
-      "bundleIdentifier": "com.dr1ven.eraser",
-      "developerName": "Photoroom",
-      "subtitle": "Premium AI photo editor unlocked for pro image creation",
-      "localizedDescription": "Photoroom AI Photo Editor is a powerful AI-driven photo editing app trusted by millions for creating professional product images, removing backgrounds, and generating studio-quality visuals in seconds. This enhanced build unlocks premium features, giving you full access to advanced AI tools without restrictions.\n\nWith premium activated, you can create and edit professional AI-powered images, remove backgrounds cleanly, adjust colors precisely, and generate studio-quality product photos instantly. The app preserves every detail, from logos to textures, using cutting-edge AI technology.\n\nAdditional premium capabilities include batch editing for entire product catalogs, AI fashion models, lifestyle images, ghost mannequins, flat lays, and the ability to turn product photos into ready-to-share video ads. Connect to Shopify to manage and publish listings directly from the app.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10832.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10830.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10827.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10829.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10828.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10831.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2026.42.01",
-      "versionDate": "2026-12-15T04:32:54.336+00:00",
-      "versionDescription": "Premium features activated in version 2026.42.1. Enjoy full access to AI-powered image creation, background removal, color editing, and studio-quality product photo generation without limitations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10833.ipa",
-      "size": 233090450,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "2026.42.01",
-          "date": "2026-12-15T04:32:54.336+00:00",
-          "localizedDescription": "Premium features activated in version 2026.42.1. Enjoy full access to AI-powered image creation, background removal, color editing, and studio-quality product photo generation without limitations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10833.ipa",
-          "size": 233090450,
-          "minOSVersion": "18.0"
         }
       ]
     }
