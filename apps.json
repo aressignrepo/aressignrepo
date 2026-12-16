@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "GTA V Port",
+      "bundleIdentifier": "io.github.playgta5ios.app",
+      "developerName": "KamoHacks",
+      "subtitle": "Play GTA V on iPhone with mods, custom controls & HUD editor",
+      "localizedDescription": "GTA V Port brings the full Grand Theft Auto V experience directly to your iPhone, with a dedicated iOS port that includes story mode, mod support, and extensive control customization. This version 1.5.1 focuses on stability and usability, fixing key story missions and common crashes while adding powerful new features for modders and players.\n\nNotable enhancements include desktop Menyoo mod compatibility, the ability to assign mod keys to on-screen buttons with custom icons, an Xbox button layout, and a HUD layout editor that lets you reposition the minimap, FPS counter, phone, and more. Sandbox mode now supports character switching. For iPhone Duo users, the game runs full screen and adapts when folding while you play. On 4 GB iPhones, memory allocation for the city has been increased, significantly reducing grey ground textures.\n\nStory fixes cover Eye in the Sky, the Monkey Business dive, The Drag, beach telescopes, ATMs, garages, the barber, and the Jewel Store save. Five common crashes have been resolved, and the game now displays a reason when it must stop. Driving controls no longer turn into menu arrows when certain script mods are installed, while ATM screens and open mod menus like Menyoo still receive the arrows. A built-in download link for GTA V assets is provided inside the app. Please note that changing quality settings may affect gameplay and could cause crashes; leave them at default unless you are sure your device supports the change. Do not leave the app during downloading or unpacking, or the process will be canceled.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17240.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.5.1",
+      "versionDate": "2026-12-16T23:21:14.396+00:00",
+      "versionDescription": "Version 1.5.1 fixes several story missions and common crashes, adds desktop Menyoo mod support with custom on-screen buttons, introduces an Xbox button layout and HUD editor, improves memory handling on 4 GB iPhones, and adds full-screen and folding support for iPhone Duo.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17241.ipa",
+      "size": 89977798,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-12-16T23:21:14.396+00:00",
+          "localizedDescription": "Version 1.5.1 fixes several story missions and common crashes, adds desktop Menyoo mod support with custom on-screen buttons, introduces an Xbox button layout and HUD editor, improves memory handling on 4 GB iPhones, and adds full-screen and folding support for iPhone Duo.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17241.ipa",
+          "size": 89977798,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "CarX Street - KamoHacks",
       "bundleIdentifier": "com.carxtech.sr",
       "developerName": "CarX Technologies",
@@ -30941,38 +30967,6 @@
           "localizedDescription": "Ads removed for a clean experience. Bug fixes and performance improvements.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11297.ipa",
           "size": 156547307,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "1998 Cam - Vintage Camera",
-      "bundleIdentifier": "com.h3d2.1998cam",
-      "developerName": "AAAI Studio LLC",
-      "subtitle": "Premium vintage camera with pro editing unlocked",
-      "localizedDescription": "1998 Cam - Vintage Camera brings the nostalgic look and feel of 90s film photography to your iPhone. This enhanced build unlocks all premium features, giving you full access to professional photography tools and advanced photo editing capabilities without any restrictions.\n\nWith premium activated, you can shoot with authentic vintage filters and effects, then fine-tune your images using the complete editing suite. Adjust colors, apply film grain, and perfect your retro shots with professional-grade controls that are normally locked behind a subscription.\n\nRelive the magic of analog photography with real-time previews, cinematic effects, and a wide range of vintage filters. Whether you're capturing everyday moments or creating artistic compositions, this unlocked version provides everything you need to produce stunning retro-inspired photos.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11278.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11282.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11281.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11279.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11280.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11283.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2.4.5",
-      "versionDate": "2026-12-15T04:53:53.663+00:00",
-      "versionDescription": "Premium features activated. Enjoy professional photography and full photo editing tools unlocked in this version.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11284.ipa",
-      "size": 131038711,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.4.5",
-          "date": "2026-12-15T04:53:53.663+00:00",
-          "localizedDescription": "Premium features activated. Enjoy professional photography and full photo editing tools unlocked in this version.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11284.ipa",
-          "size": 131038711,
           "minOSVersion": "10.0"
         }
       ]
