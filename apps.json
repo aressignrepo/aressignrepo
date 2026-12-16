@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Angry Birds Dream Blast",
+      "bundleIdentifier": "com.rovio.dream",
+      "developerName": "Rovio Entertainment Oyj",
+      "subtitle": "Puzzle game with infinite moves, lives & boosters",
+      "localizedDescription": "Angry Birds Dream Blast is a relaxing bubble puzzle game where you pop, match, and blast through thousands of colorful levels alongside Red, Bomb, and Chuck. This enhanced build includes a mod menu that unlocks infinite moves, infinite lives, and infinite boosters, letting you play without limits.\n\nWith the mod menu enabled, you can enjoy endless gameplay without worrying about running out of moves or lives, and use boosters freely to clear challenging levels. The game retains its charming cartoon world, weekly new puzzles, and beloved Angry Birds characters while removing the usual resource constraints.\n\nWhether you're unwinding or tackling tough stages, this tweaked version gives you the freedom to play at your own pace with unlimited resources.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17517.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17519.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17518.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17520.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17522.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17521.jpg"
+      ],
+      "category": "Games",
+      "version": "2.10.1",
+      "versionDate": "2026-12-16T23:44:28.963+00:00",
+      "versionDescription": "Updated to version 2.10.1 with the mod menu featuring infinite moves, infinite lives, and infinite boosters.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17523.ipa",
+      "size": 215877087,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-16T23:44:28.963+00:00",
+          "localizedDescription": "Updated to version 2.10.1 with the mod menu featuring infinite moves, infinite lives, and infinite boosters.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17523.ipa",
+          "size": 215877087,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Crushed In Time",
       "bundleIdentifier": "com.DrawMeAPixel.CIT",
       "developerName": "Draw Me A Pixel",
@@ -30904,38 +30936,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11593.ipa",
           "size": 58964429,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "TapeKit - Lab of Top Widgets & GIF",
-      "bundleIdentifier": "com.widget-kid",
-      "developerName": "Pavel Serdziukou",
-      "subtitle": "Premium unlocked widget maker with GIF, video, photo & clock widgets",
-      "localizedDescription": "TapeKit lets you customize your iPhone or iPad home screen with creative widgets like GIFs, videos, photos, clocks, and calendars. This enhanced build unlocks all premium features, so you can access every widget style and customization option without restrictions.\n\nWith premium activated, you can bring your favorite animations to life using GIPHY's massive library, add dynamic video clips, showcase your best photos, and choose from timeless or modern clock designs. Personalize calendars with themes like anime, gaming, or minimalistic styles to match your mood and personality.\n\nSimply tap Restore Purchases to activate the premium features and start transforming your device into a unique creative canvas.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11578.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11579.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11581.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11583.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11582.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11580.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.6.0",
-      "versionDate": "2026-12-15T05:15:05.291+00:00",
-      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all widget styles and customization options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11584.ipa",
-      "size": 138744642,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "3.6.0",
-          "date": "2026-12-15T05:15:05.291+00:00",
-          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all widget styles and customization options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11584.ipa",
-          "size": 138744642,
-          "minOSVersion": "16.0"
         }
       ]
     }
