@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Color Pop Photo Splash Effects",
+      "bundleIdentifier": "com.idroid.colorpop",
+      "developerName": "Asaduzzaman Khan",
+      "subtitle": "Unlocked premium filters & tools for color splash edits",
+      "localizedDescription": "Color Pop Photo Splash Effects lets you selectively color or recolor parts of a photo that has been turned into a grayscale or black and white image. This enhanced build unlocks premium features so you can access all filters and tools without a subscription.\n\nWith the premium features unlocked, you can use over 200 filters, add stickers and decorations, adjust brush size and opacity, and recolor anything in your image. The app includes redo and undo functionality, real-time paint preview, and easy sharing to Instagram, Facebook, Messenger, and other platforms.\n\nSimply select an image from your gallery or capture one with your camera, then pan and zoom to draw perfectly. Save your edited photos to your device storage and share your creative color splash artwork with friends.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15359.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15360.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15362.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15363.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15364.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15361.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.2",
+      "versionDate": "2026-12-16T18:58:25.569+00:00",
+      "versionDescription": "Premium features unlocked. Fixed small bugs.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15365.ipa",
+      "size": 34447318,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2026-12-16T18:58:25.569+00:00",
+          "localizedDescription": "Premium features unlocked. Fixed small bugs.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15365.ipa",
+          "size": 34447318,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Printing Design & Mockup Space",
       "bundleIdentifier": "com.technoventive.printify",
       "developerName": "Technoventive",
@@ -30876,32 +30908,6 @@
           "localizedDescription": "Initial release of Trash Punk version 1.1.0 for iPhone 16 and newer, requiring iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09259.ipa",
           "size": 180114451,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Hot Rider Racing Simulator",
-      "bundleIdentifier": "org.nxnative.010022801dea4000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch racing simulator ported for iPhone 16 and newer",
-      "localizedDescription": "Hot Rider Racing Simulator is a racing game originally built for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build requires iOS 26 or later and delivers the full racing simulator experience on supported iPhones.\n\nThis is a direct port of the Nintendo Switch title with no additional tweaks or modifications. It is intended for users with compatible hardware running iOS 26 and above. Enjoy realistic racing action, responsive controls, and the complete game as designed for the Switch, now playable on your iPhone.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09256.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T01:40:46.305+00:00",
-      "versionDescription": "Initial release of Hot Rider Racing Simulator for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09257.ipa",
-      "size": 786802807,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T01:40:46.305+00:00",
-          "localizedDescription": "Initial release of Hot Rider Racing Simulator for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09257.ipa",
-          "size": 786802807,
           "minOSVersion": "26.0"
         }
       ]
