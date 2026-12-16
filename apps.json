@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Smoothrase - AI erase on photo",
+      "bundleIdentifier": "com.uzero.cn.eraseit",
+      "developerName": "Uzero Technology",
+      "subtitle": "AI object eraser with premium features unlocked",
+      "localizedDescription": "Smoothrase is a powerful AI-powered photo editing tool that lets you erase unwanted objects, people, blemishes, wires, and more from your images with seamless results. This enhanced build unlocks all premium features, giving you full access to the app's advanced erasing technology without any subscription fees.\n\nWith premium unlocked, you can remove any unwanted element from your photos effortlessly. The app processes images locally on your iPhone, ensuring your privacy is protected. Enjoy unlimited erasing of lines, wires, noise, facial blemishes, tattoos, passersby, buildings, and more.\n\nExperience the full potential of Smoothrase with all premium capabilities available at no cost.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15920.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15917.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15918.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15916.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15919.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15915.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.8",
+      "versionDate": "2026-12-16T20:40:32.648+00:00",
+      "versionDescription": "Premium features unlocked. Fix the issue where images on the homepage may not be displayed.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15921.ipa",
+      "size": 199540311,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.8",
+          "date": "2026-12-16T20:40:32.648+00:00",
+          "localizedDescription": "Premium features unlocked. Fix the issue where images on the homepage may not be displayed.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15921.ipa",
+          "size": 199540311,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Baseball Boy!",
       "bundleIdentifier": "com.itchmedia.ta3",
       "developerName": "Voodoo",
@@ -30942,38 +30974,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09872.ipa",
           "size": 57830983,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Minutes AI Meeting Note Taker",
-      "bundleIdentifier": "ventures.slam.minutes",
-      "developerName": "Minutes AI",
-      "subtitle": "AI meeting notes with premium features unlocked",
-      "localizedDescription": "Minutes AI Meeting Note Taker records your meetings, lectures, and interviews, then provides word-for-word transcripts with speaker labels, organized notes, summaries, and key points. This enhanced build unlocks premium AI note-writing features, allowing you to generate notes using artificial intelligence without any restrictions.\n\nWith premium features activated, you can write notes with AI, transcribe in over 50 languages, import audio files, and get formatted notes with automatic punctuation and capitalization. The app includes speaker labels, custom vocabulary support, and the ability to transcribe in one language while taking notes in another.\n\nThis version includes all premium capabilities, ensuring you have full access to AI-powered note-taking, transcription, and summarization tools for productive meetings and lectures.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09859.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09860.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09863.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09861.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09864.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09862.jpg"
-      ],
-      "category": "Productivity",
-      "version": "1.12.10",
-      "versionDate": "2026-12-15T03:39:31.729+00:00",
-      "versionDescription": "Premium features activated. Write notes with AI and enjoy full transcription and summarization capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09865.ipa",
-      "size": 29773605,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.12.10",
-          "date": "2026-12-15T03:39:31.729+00:00",
-          "localizedDescription": "Premium features activated. Write notes with AI and enjoy full transcription and summarization capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09865.ipa",
-          "size": 29773605,
-          "minOSVersion": "17.0"
         }
       ]
     }
