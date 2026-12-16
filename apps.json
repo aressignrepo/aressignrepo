@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "SlashLand.io",
+      "bundleIdentifier": "gs.hadi.slashlandio",
+      "developerName": "GRAND-ATTIC",
+      "subtitle": "Modded action roguelite with unlimited coins, god mode & all stages unlocked",
+      "localizedDescription": "SlashLand.io is a colorful action roguelite where you slash through monster-packed arenas, combine elemental skills, and battle challenging bosses. This enhanced build includes a built-in mod menu that unlocks powerful cheats to make every run easier and more fun.\n\nWith the mod menu, you can add coins to boost your balance, enable god mode to protect your hero from all incoming damage, increase your attack damage for stronger hits, and instantly eliminate all enemies on screen. You can also finish the current chapter with a win, unlock all stages immediately, and remove ads for uninterrupted gameplay.\n\nEnjoy the fast-paced one-finger combat, discover devastating combos, upgrade your gear, and bring a loyal pet into battle — now with the freedom to play exactly how you want.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16265.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16269.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16268.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16267.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16270.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16266.jpg"
+      ],
+      "category": "Games",
+      "version": "1.3.0",
+      "versionDate": "2026-12-16T21:25:01.756+00:00",
+      "versionDescription": "Version 1.2.0 includes a built-in mod menu with coin addition, god mode, damage boost, enemy elimination, instant chapter win, all stages unlocked, and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16271.ipa",
+      "size": 269082681,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-16T21:25:01.756+00:00",
+          "localizedDescription": "Version 1.2.0 includes a built-in mod menu with coin addition, god mode, damage boost, enemy elimination, instant chapter win, all stages unlocked, and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16271.ipa",
+          "size": 269082681,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AI Image Enhancer & Upscaler",
       "bundleIdentifier": "ai.photo.enhancer.editor",
       "developerName": "Riafy Technologies Pvt. Ltd.",
@@ -30918,38 +30950,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10250.ipa",
           "size": 110755776,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "StudyCards",
-      "bundleIdentifier": "com.cameronshemilt.StudyCards",
-      "developerName": "Cameron Shemilt",
-      "subtitle": "Premium unlocked flashcard app with iCloud storage optimization",
-      "localizedDescription": "StudyCards is a powerful flashcard app that helps you create and memorize information using spaced repetition. This enhanced build unlocks all premium features, giving you full access to advanced tools for a more efficient learning experience.\n\nWith premium activated, you can archive individual flashcards to keep your deck organized, improve iCloud storage management, and compress imported images and sketch previews to save valuable storage space. These enhancements make it easier to manage large collections of study materials across your devices.\n\nEnjoy seamless navigation with intuitive swipe controls, import and export flashcards to share with others, track your progress with detailed statistics, and personalize cards with Markdown formatting and images. Available on iPhone, iPad, and Mac with automatic syncing.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10252.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10255.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10251.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10253.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10256.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10254.jpg"
-      ],
-      "category": "Education",
-      "version": "3.3.3",
-      "versionDate": "2026-12-15T04:00:58.46+00:00",
-      "versionDescription": "Premium features activated, including individual flashcard archiving, improved iCloud storage management, and image compression to save space.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10257.ipa",
-      "size": 74198332,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "3.3.3",
-          "date": "2026-12-15T04:00:58.46+00:00",
-          "localizedDescription": "Premium features activated, including individual flashcard archiving, improved iCloud storage management, and image compression to save space.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10257.ipa",
-          "size": 74198332,
-          "minOSVersion": "17.0"
         }
       ]
     }
