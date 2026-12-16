@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "GTA V Port",
+      "bundleIdentifier": "io.github.playgta5ios.app",
+      "developerName": "KamoHacks",
+      "subtitle": "Play GTA V on iPhone with mods, downloads & touch controls",
+      "localizedDescription": "GTA V Port brings the full Grand Theft Auto V experience to your iPhone, letting you play directly on your device. This build includes a built-in downloader for game files, so you can either download manually or fetch everything right inside the app. It also supports torrent downloads for game files, making setup easier than ever.\n\nVersion 1.6.1 focuses on stability and expanded mod support. The most common crash near fences and buildings is fixed, along with crashes involving modded characters, police chases, and LiveContainer. Mission checkpoints and markers are visible again, so flight school and other missions work properly. Car engines now play with normal game files and DLC cars, and full PC engine sounds are available via the Mods & patches section. The sandbox has its weapons restored, and Menyoo's vehicle spawner works again. Touch controls have been improved with tap-to-aim and duck in cars, glowing action buttons, and new Hide HUD, flashlight, and Talk buttons. Graphics settings now warn you when a setting exceeds your iPhone's memory, helping prevent grey textures. The new menu design also includes Spawn vehicle and Mods & patches options.\n\nPlease note that changing quality settings may affect gameplay and could cause crashes. It is recommended to leave quality settings at their default or adjust them based on your device's capabilities.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16895.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.6.1",
+      "versionDate": "2026-12-16T22:27:53.571+00:00",
+      "versionDescription": "Version 1.6.1 fixes the most common crash near fences and buildings, along with crashes involving modded characters, police chases, and LiveContainer. Mission checkpoints and markers are visible again, car engines play with normal and DLC files, and the sandbox has its weapons back. Touch controls gain tap-to-aim, duck, Hide HUD, flashlight, and Talk buttons, plus a new menu look and memory warnings for graphics settings.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16896.ipa",
+      "size": 128867105,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.6.1",
+          "date": "2026-12-16T22:27:53.571+00:00",
+          "localizedDescription": "Version 1.6.1 fixes the most common crash near fences and buildings, along with crashes involving modded characters, police chases, and LiveContainer. Mission checkpoints and markers are visible again, car engines play with normal and DLC files, and the sandbox has its weapons back. Touch controls gain tap-to-aim, duck, Hide HUD, flashlight, and Talk buttons, plus a new menu look and memory warnings for graphics settings.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16896.ipa",
+          "size": 128867105,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Coin Master KamoHacks",
       "bundleIdentifier": "com.mobile-softing.coinmaster",
       "developerName": "Moon Active",
@@ -30940,32 +30966,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10894.ipa",
           "size": 210876647,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Hollow Knight: Silksong",
-      "bundleIdentifier": "org.nxnative.010013c00e930000",
-      "developerName": "Team Cherry",
-      "subtitle": "Nintendo Switch port of Hollow Knight: Silksong for iPhone 16 and newer",
-      "localizedDescription": "Hollow Knight: Silksong is the highly anticipated sequel to the acclaimed action-adventure game, bringing the beloved dark, atmospheric world of Hallownest to a new adventure. This build is a Nintendo Switch port adapted for iOS, allowing you to experience the full game on your iPhone.\n\nThis version is specifically designed to run on iPhone 16 and newer models and requires iOS 26 or later. It includes a custom injected library to ensure compatibility and performance on supported devices. Dive into the role of Hornet, explore a vast interconnected kingdom, and engage in challenging combat with refined controls.\n\nPlease note that this is a port of the Nintendo Switch version and is not an official App Store release. It is intended for users with compatible hardware who want to enjoy the game on their iPhone.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10888.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.40000",
-      "versionDate": "2026-12-15T04:36:13.351+00:00",
-      "versionDescription": "Initial release of the Nintendo Switch port for iOS, version 1.0.40000. Compatible with iPhone 16 and newer running iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10895.ipa",
-      "size": 87881929,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.40000",
-          "date": "2026-12-15T04:36:13.351+00:00",
-          "localizedDescription": "Initial release of the Nintendo Switch port for iOS, version 1.0.40000. Compatible with iPhone 16 and newer running iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10895.ipa",
-          "size": 87881929,
-          "minOSVersion": "26.0"
         }
       ]
     }
