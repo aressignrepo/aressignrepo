@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Warbox Sandbox",
+      "bundleIdentifier": "com.MadarGames.WarboxSandbox",
+      "developerName": "Savva Madar",
+      "subtitle": "Battle simulator with Premium fully unlocked",
+      "localizedDescription": "Warbox Sandbox is a sandbox battle simulator where you create epic clashes across time periods, mixing warriors and weapons from different eras to see who reigns supreme. This enhanced build unlocks Premium, giving you full access to all features without restrictions.\n\nJump into the fray and control the chaos firsthand, experiment with endless combinations of factions and units, and rewrite history in your own battles. With Premium unlocked, every feature of the sandbox is available from the start.\n\nThis version includes the latest faction updates, AI improvements, and additional destructibility for more dynamic battles.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16486.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16489.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16487.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16491.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16488.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16490.jpg"
+      ],
+      "category": "Games",
+      "version": "1.92.0",
+      "versionDate": "2026-12-16T21:51:45.176+00:00",
+      "versionDescription": "Premium is fully unlocked for complete access to all features. Includes new Napoleonic and Vietnam factions, updated Western and WW2 factions, AI fixes and improvements, more destructibility, and general bug fixes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16492.ipa",
+      "size": 666987571,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.92.0",
+          "date": "2026-12-16T21:51:45.176+00:00",
+          "localizedDescription": "Premium is fully unlocked for complete access to all features. Includes new Napoleonic and Vietnam factions, updated Western and WW2 factions, AI fixes and improvements, more destructibility, and general bug fixes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16492.ipa",
+          "size": 666987571,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Text Art: Typography & Word",
       "bundleIdentifier": "com.appostrophe.textart",
       "developerName": "SCRL AB",
@@ -30917,38 +30949,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10529.ipa",
           "size": 75335335,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "TapeKit - Lab of Top Widgets & GIF",
-      "bundleIdentifier": "com.widget-kid",
-      "developerName": "Pavel Serdziukou",
-      "subtitle": "Premium unlocked widget maker with GIF, video, photo & clock widgets",
-      "localizedDescription": "TapeKit lets you customize your iPhone or iPad home screen with creative widgets like GIFs, videos, photos, and clocks. This enhanced build unlocks all premium features, so you can access the full widget library and customization options without any restrictions.\n\nWith premium activated, you can bring your favorite animations to life using GIPHY's massive library, add dynamic video clips, showcase your best photos, and choose from a variety of clock designs. Personalize calendars with themes like anime, gaming, or minimalistic styles to match your mood and style.\n\nSimply tap Restore Purchases to activate the premium features and start transforming your device into a unique creative canvas.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10509.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10512.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10510.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10513.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10514.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10511.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.8.1",
-      "versionDate": "2026-12-15T04:13:29.629+00:00",
-      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all widget options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10515.ipa",
-      "size": 129212014,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "3.8.1",
-          "date": "2026-12-15T04:13:29.629+00:00",
-          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all widget options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10515.ipa",
-          "size": 129212014,
-          "minOSVersion": "17.0"
         }
       ]
     }
