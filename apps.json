@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Bleach: Brave Souls - KamoHacks",
+      "bundleIdentifier": "com.klab.bleach",
+      "developerName": "KLab Inc.",
+      "subtitle": "Modded Bleach action RPG with God Mode, One Hit Kill & more",
+      "localizedDescription": "Bleach: Brave Souls is an action RPG based on the popular anime and manga series, where you can play as your favorite characters and battle through iconic scenes. This enhanced build includes a mod menu that alters core gameplay mechanics for a more relaxed or overpowered experience.\n\nThe mod includes AI No Attack, which makes enemies stand idle, God Mode for invincibility, One Hit Kill for instant enemy defeat, and No Skill Cooldown so you can cast abilities freely. Additionally, No Swap Cooldown lets you switch characters instantly. These features are intended for solo play only and are not recommended for co-op modes. Wait a few seconds after opening the game before activating the mod.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17508.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17497.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17499.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17500.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17498.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17496.jpg"
+      ],
+      "category": "Games",
+      "version": "18.1.10",
+      "versionDate": "2026-12-16T23:43:35.73+00:00",
+      "versionDescription": "Initial release of the modded build for Bleach: Brave Souls version 18.1.10, featuring AI No Attack, God Mode, One Hit Kill, No Skill Cooldown, and No Swap Cooldown.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17509.ipa",
+      "size": 156757484,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "18.1.10",
+          "date": "2026-12-16T23:43:35.73+00:00",
+          "localizedDescription": "Initial release of the modded build for Bleach: Brave Souls version 18.1.10, featuring AI No Attack, God Mode, One Hit Kill, No Skill Cooldown, and No Swap Cooldown.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17509.ipa",
+          "size": 156757484,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "War Dragons KamoHacks",
       "bundleIdentifier": "com.pocketgems.dragon",
       "developerName": "Pocket Gems, Inc.",
@@ -30898,38 +30930,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11577.ipa",
           "size": 36375853,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "VideoLUT",
-      "bundleIdentifier": "com.xcstudio.LUT-Master",
-      "developerName": "Enrique Garcia",
-      "subtitle": "Premium unlocked: 6000+ LUTs, custom filters, import/export",
-      "localizedDescription": "VideoLUT is a professional color grading app for videos and photos, offering thousands of ready-made LUTs and powerful editing tools. This enhanced build unlocks all premium features, giving you full access to the complete LUT library, custom filter creation, and advanced import/export options without any restrictions.\n\nWith premium activated, you can import and export LUT files in over 20 formats, including .cube, .3dl, .look, and Lightroom presets, and use them directly while recording or editing. The app is fully compatible with professional editing software like DaVinci Resolve and LumaFusion, making it easy to integrate your custom looks into any workflow.\n\nCreate your own LUTs, apply film emulations such as Kodak Portra, Fuji Velvia, and Ilford HP5, and enjoy seamless color grading on the go. Simply tap Restore Purchases to activate all premium features instantly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11550.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11554.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11552.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11555.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11553.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11551.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.55",
-      "versionDate": "2026-12-15T05:14:00.785+00:00",
-      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all LUTs and tools. Improved stability when saving videos.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11556.ipa",
-      "size": 184667680,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "4.55",
-          "date": "2026-12-15T05:14:00.785+00:00",
-          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all LUTs and tools. Improved stability when saving videos.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11556.ipa",
-          "size": 184667680,
-          "minOSVersion": "16.6"
         }
       ]
     }
