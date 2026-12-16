@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Shadow of the Depth",
+      "bundleIdentifier": "com.chillyroom.sotd",
+      "developerName": "ChillyRoom",
+      "subtitle": "Modded roguelike with gold, keys, drops & instant win",
+      "localizedDescription": "Shadow of the Depth is a top-down action roguelike set in a dark medieval fantasy world. You play as Arthur, a blacksmith's son seeking revenge after monsters destroyed his village, joined by a swordsman, hunter, mage, and other heroes as you descend into perilous dungeons.\n\nThis enhanced build includes a built-in mod menu that lets you add gold and keys, force weapon, diamond, rune, and scroll drops, instantly win battles, and restore health and mana at any time. These tweaks make it easy to experiment with different characters and builds without grinding.\n\nWhether you want to breeze through the depths or test every weapon and ability, the mod menu gives you full control over your resources and progression.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15744.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15747.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15743.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15742.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15745.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15746.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.9",
+      "versionDate": "2026-12-16T20:15:45.14+00:00",
+      "versionDescription": "Version 1.1.9 includes the full mod menu with gold and key additions, forced item drops, instant win, and health/mana restoration.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15749.ipa",
+      "size": 515349824,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.1.9",
+          "date": "2026-12-16T20:15:45.14+00:00",
+          "localizedDescription": "Version 1.1.9 includes the full mod menu with gold and key additions, forced item drops, instant win, and health/mana restoration.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15749.ipa",
+          "size": 515349824,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "GoCut - Video Effects Maker",
       "bundleIdentifier": "com.videoedit.gocut",
       "developerName": "Hangzhou Zhuying Technology Co., Ltd",
@@ -30922,32 +30954,6 @@
           "localizedDescription": "Initial release of Have a Nice Death version 1.03 for iPhone 16 and iOS 26+. This build is based on the Nintendo Switch version and includes the complete game.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09705.ipa",
           "size": 1313491526,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "HunterX",
-      "bundleIdentifier": "org.nxnative.010069d018ac2000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch action game for iPhone 16 and newer",
-      "localizedDescription": "HunterX is a fast-paced 2.5D action game originally released for Nintendo Switch, now packaged as an IPA for iPhone. This build brings the full game to iOS devices, letting you explore a dark fantasy world, battle monsters, and upgrade your hunter's skills.\n\nThis release is specifically intended for iPhone 16 and newer models and requires iOS 26.0 or later. No additional tweaks or modifications are included; it is a direct port of the original game.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09702.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T03:11:15.111+00:00",
-      "versionDescription": "Initial release of HunterX for iOS, compatible with iPhone 16 and newer devices running iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09703.ipa",
-      "size": 1268800269,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T03:11:15.111+00:00",
-          "localizedDescription": "Initial release of HunterX for iOS, compatible with iPhone 16 and newer devices running iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09703.ipa",
-          "size": 1268800269,
           "minOSVersion": "26.0"
         }
       ]
