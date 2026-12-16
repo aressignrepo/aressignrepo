@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Photoroom Pro",
+      "bundleIdentifier": "com.dr1ven.eraser",
+      "developerName": "Photoroom",
+      "subtitle": "AI photo editor with Max subscription unlocked",
+      "localizedDescription": "Photoroom is an AI-powered photo editing app trusted by over 300 million users for creating professional product listings, social media visuals, and video ads in minutes. This enhanced build unlocks the Max subscription, giving you full access to all premium features without restrictions.\n\nWith Max unlocked, you can remove backgrounds instantly, generate AI backgrounds, use AI Fashion Models, create ghost mannequins and flat lays, and batch edit entire product catalogs with consistent studio-quality results. You can also turn product photos into ready-to-share video ads with the Video Ad Maker, complete with AI actors and customizable scripts.\n\nAll premium tools, effects, and export options are available from the start, so you can edit at scale and publish directly to Shopify or social platforms without any paywalls.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17452.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17448.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17453.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17449.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17450.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17451.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2026.42.01",
+      "versionDate": "2026-12-16T23:39:28.872+00:00",
+      "versionDescription": "Updated to version 2026.42.01 with Max subscription unlocked, providing full access to all premium AI editing tools and features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17454.ipa",
+      "size": 238873744,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "2026.42.01",
+          "date": "2026-12-16T23:39:28.872+00:00",
+          "localizedDescription": "Updated to version 2026.42.01 with Max subscription unlocked, providing full access to all premium AI editing tools and features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17454.ipa",
+          "size": 238873744,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Hole.io - KamoHacks",
       "bundleIdentifier": "com.nguyenvh.holeio",
       "developerName": "Voodoo",
@@ -30910,38 +30942,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11512.ipa",
           "size": 31160705,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "YouCam Perfect AI Photo Editor",
-      "bundleIdentifier": "com.cyberlink.youperfect",
-      "developerName": "PERFECT MOBILE CORP.",
-      "subtitle": "Premium unlocked AI photo editor with smart beauty tools",
-      "localizedDescription": "YouCam Perfect is a powerful AI photo editor and beauty camera that helps you create stunning selfies and eye-catching photos. This enhanced build unlocks all premium features, giving you full access to smart beauty tools, professional filters, and one-touch video creation from your ordinary photos.\n\nWith premium activated, you can transform your photos into stunning videos with just one touch. Enjoy smart beauty features that enhance your selfies, apply premium filters, and use multiple options to make your photos stand out. The app includes AI-powered editing tools, background remover, collage maker, and photo retouch capabilities.\n\nTake your photo editing to the next level with all premium features unlocked, allowing you to create professional-quality images and videos effortlessly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11484.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11489.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11487.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11485.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11488.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11486.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "6.21.2",
-      "versionDate": "2026-12-15T05:11:20.55+00:00",
-      "versionDescription": "Premium features activated in version 6.21.2. Transform ordinary photos into stunning videos with one touch, and enjoy smart beauty features, premium filters, and multiple options for eye-catching selfies.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11491.ipa",
-      "size": 127093384,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "6.21.2",
-          "date": "2026-12-15T05:11:20.55+00:00",
-          "localizedDescription": "Premium features activated in version 6.21.2. Transform ordinary photos into stunning videos with one touch, and enjoy smart beauty features, premium filters, and multiple options for eye-catching selfies.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11491.ipa",
-          "size": 127093384,
-          "minOSVersion": "10.0"
         }
       ]
     }
