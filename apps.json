@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Child Run - City Surfers Runner",
+      "bundleIdentifier": "org.nxnative.01009dd01b35a000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch runner game ported for iPhone 16 and newer",
+      "localizedDescription": "Child Run - City Surfers Runner is a fast-paced endless runner originally built for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. Guide a young runner through busy city streets, dodging obstacles and collecting items as the pace steadily increases.\n\nThis build is a direct port of the Nintendo Switch title and requires iOS 26.0 or later. It is designed specifically for iPhone 16 and above, delivering smooth touch controls and the same arcade-style challenge as the original console release.\n\nJump, slide, and weave through urban environments while chasing high scores. The game includes the full runner experience with escalating difficulty and responsive gameplay optimized for modern iPhone hardware.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15284.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "0.1",
+      "versionDate": "2026-12-16T18:20:36.422+00:00",
+      "versionDescription": "Initial IPA release of Child Run - City Surfers Runner version 0.1, ported from Nintendo Switch for iPhone 16 and newer devices running iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15285.ipa",
+      "size": 704807147,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "0.1",
+          "date": "2026-12-16T18:20:36.422+00:00",
+          "localizedDescription": "Initial IPA release of Child Run - City Surfers Runner version 0.1, ported from Nintendo Switch for iPhone 16 and newer devices running iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15285.ipa",
+          "size": 704807147,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Spectra - Music Visualizer",
       "bundleIdentifier": "com.specter.Sine-Graph",
       "developerName": "Spectre Software Inc.",
@@ -30843,32 +30869,6 @@
           "localizedDescription": "Version 2.0 removes advertisements and automatically directs users to the movies and series section after a short wait on launch.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08633.ipa",
           "size": 18113774,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "PlayerXtreme",
-      "bundleIdentifier": "mca.mcplayer",
-      "developerName": "PlayerXtreme",
-      "subtitle": "IPTV player with unlocked premium features",
-      "localizedDescription": "PlayerXtreme is a media player designed for streaming movies and series through IPTV subscriptions. This enhanced build unlocks the premium features, giving you full access to the app's advanced playback and IPTV capabilities without restrictions.\n\nUse your IPTV subscription to browse and watch movies and series directly in the player. The unlocked build removes feature limitations, so you can enjoy the complete PlayerXtreme experience with all premium options enabled. Stability fixes are also included to help the app run smoothly on your device.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1248/icon/APP-1248-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "2.0.14",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 2.0.14 includes unlocked premium features for IPTV movie and series streaming, along with stability and crash fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08651.ipa",
-      "size": 34471079,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.0.14",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 2.0.14 includes unlocked premium features for IPTV movie and series streaming, along with stability and crash fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08651.ipa",
-          "size": 34471079,
           "minOSVersion": "10.0"
         }
       ]
