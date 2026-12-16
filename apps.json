@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lucky Pirates - Ahoy",
+      "bundleIdentifier": "com.STUCKPIXEL.NOC",
+      "developerName": "JunYoung Park",
+      "subtitle": "Pirate adventure with god mode, one-hit kills & unlimited currency",
+      "localizedDescription": "Set sail across a vast ocean and lead your own pirate crew on a legendary voyage in Lucky Pirates - Ahoy. This enhanced build includes a powerful mod menu that unlocks god mode, one-hit kills, enemy freezing, instant rage activation, and unlimited currency, letting you recruit and upgrade without limits.\n\nWith these tweaks, you can stay in the fight indefinitely, defeat any enemy instantly, immobilize foes during combat, and activate your special ability immediately. Unlimited currency removes all spending restrictions, so you can build the ultimate pirate crew and explore every sea without grinding.\n\nThe game itself offers a charming 2D pixel art style, a choice-driven growth system with diverse skills, and endless ocean exploration filled with danger and mystery. Whether you want a relaxed adventure or an overpowered rampage, this modded version delivers the full experience with no limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17169.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17165.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17166.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17167.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17164.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17168.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.19",
+      "versionDate": "2026-12-16T23:08:31.16+00:00",
+      "versionDescription": "Initial release of the modded build featuring god mode, one-hit kills, enemy freeze, instant rage, and unlimited currency.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17170.ipa",
+      "size": 150927307,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.19",
+          "date": "2026-12-16T23:08:31.16+00:00",
+          "localizedDescription": "Initial release of the modded build featuring god mode, one-hit kills, enemy freeze, instant rage, and unlimited currency.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17170.ipa",
+          "size": 150927307,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Grim Soul: Survival Magic RPG",
       "bundleIdentifier": "fantasy.survival.game.rpg",
       "developerName": "Brickworks Games",
@@ -30948,38 +30980,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11187.ipa",
           "size": 63025612,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Diamond Finder for Minecraft +",
-      "bundleIdentifier": "com.mcdiamondfinder.app",
-      "developerName": "Digital App Group GmbH",
-      "subtitle": "Premium unlocked Minecraft ore, biome & structure finder",
-      "localizedDescription": "Diamond Finder for Minecraft helps you easily locate rare resources like diamonds, emeralds, gold, iron, lapis, redstone, and coal in your world. This enhanced build unlocks all premium features so you can speed up resource gathering and explore important biomes and structures without limitations.\n\nWith premium features activated, you get full access to advanced tools for finding valuable ores, biomes, and structures. Simply enter your world seed and coordinates to see exact locations of diamond veins and other resources deep underground. The app supports Bedrock and Java editions, works on all devices, and includes compatibility with the latest Minecraft updates.\n\nPerfect for both beginners and experienced players, this unlocked version removes restrictions and provides a complete resource-finding experience to plan your mining strategy efficiently.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11190.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11192.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11195.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11193.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11194.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11191.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "9.2.5",
-      "versionDate": "2026-12-15T04:49:56.977+00:00",
-      "versionDescription": "Premium features activated. Bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11196.ipa",
-      "size": 51722299,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "9.2.5",
-          "date": "2026-12-15T04:49:56.977+00:00",
-          "localizedDescription": "Premium features activated. Bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11196.ipa",
-          "size": 51722299,
-          "minOSVersion": "15.0"
         }
       ]
     }
