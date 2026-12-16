@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Travel Town - KamoHacks",
+      "bundleIdentifier": "io.randomco.travel",
+      "developerName": "Moon Active",
+      "subtitle": "Merge adventure with Freeze Energy hack",
+      "localizedDescription": "Travel Town is a relaxing merge adventure where you combine objects to restore a seaside town, meet villagers, and complete missions. This enhanced build includes a Freeze Energy hack that keeps your energy from depleting, so you can play longer without waiting for refills.\n\nWith Freeze Energy active, you can merge and build without energy limits, making it easier to progress through levels and upgrade items. The core gameplay remains the same: drag and match objects to evolve them, help townsfolk, and uncover the town's secrets. This modded version is designed for players who want a more relaxed, uninterrupted experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17068.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17064.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17065.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17063.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17066.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17067.jpg"
+      ],
+      "category": "Games",
+      "version": "2.12.1813",
+      "versionDate": "2026-12-16T22:51:12.796+00:00",
+      "versionDescription": "Initial release of Travel Town - KamoHacks with Freeze Energy feature.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17069.ipa",
+      "size": 156946641,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.12.1813",
+          "date": "2026-12-16T22:51:12.796+00:00",
+          "localizedDescription": "Initial release of Travel Town - KamoHacks with Freeze Energy feature.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17069.ipa",
+          "size": 156946641,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Contra Guns - KamoHacks",
       "bundleIdentifier": "com.edkongames.cgsg",
       "developerName": "Edkon Games GmbH",
@@ -30940,38 +30972,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11097.ipa",
           "size": 75925188,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "INTVL",
-      "bundleIdentifier": "com.intvl.app",
-      "developerName": "INTVL PTY LTD",
-      "subtitle": "Premium unlocked fitness game for walking, running & cycling",
-      "localizedDescription": "INTVL turns every walk, run, or bike ride into an interactive game played on the real world map. Complete loops to claim real-world territory, defend your ground, and compete with other players on global and local leaderboards. This enhanced build unlocks all premium features so you can enjoy the full experience without restrictions.\n\nWith premium features activated, you get full access to territory claiming, tactical route planning, and competitive leaderboards. The app transforms your movement into a strategic game where the map is always changing as players capture and defend real spaces. Whether you aim to dominate the global rankings or become the territory leader of your own suburb, everything is unlocked and ready to play.\n\nCompatible with iOS 18 and above, this version includes the latest sharing features, rebuilt stickers, 3D flyover views, and faster territory interactions on the Play map.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11082.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11086.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11083.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11087.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11084.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11085.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.1.0",
-      "versionDate": "2026-12-15T04:44:52.6+00:00",
-      "versionDescription": "Premium features activated. Includes rebuilt sharing with stickers, view recap for any activity, 3D flyover, and faster territory interactions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11088.ipa",
-      "size": 84172783,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "4.1.0",
-          "date": "2026-12-15T04:44:52.6+00:00",
-          "localizedDescription": "Premium features activated. Includes rebuilt sharing with stickers, view recap for any activity, 3D flyover, and faster territory interactions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11088.ipa",
-          "size": 84172783,
-          "minOSVersion": "17.0"
         }
       ]
     }
