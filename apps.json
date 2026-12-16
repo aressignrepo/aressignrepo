@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Grand Hotel Mania My Manager",
+      "bundleIdentifier": "com.deuscraft.TurboTeam",
+      "developerName": "DCGamePub Limited",
+      "subtitle": "Hotel idle game with unlimited lives for nonstop play",
+      "localizedDescription": "Grand Hotel Mania is a charming hotel idle game where you manage a chain of first-class hotels, serve guests, and grow your hospitality empire. This enhanced build includes unlimited lives, so you can keep playing and developing your hotels without waiting for life refills.\n\nStep into the role of hotel manager and work alongside assistants Ted and Monica to keep every guest happy. Enjoy addictive idle gameplay, beautiful graphics, and regular updates that introduce new dream hotels. With unlimited lives, you can tackle challenges and progress faster whenever you want.\n\nWhether you are upgrading rooms, unlocking new locations, or perfecting service, Grand Hotel Mania delivers a relaxing and rewarding hotel simulation experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15580.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15577.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15575.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15579.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15578.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15576.jpg"
+      ],
+      "category": "Games",
+      "version": "4.21.2",
+      "versionDate": "2026-12-16T19:47:38.802+00:00",
+      "versionDescription": "This version includes unlimited lives, allowing you to play and progress without life limits. It also features the new Old Quarter Inn hotel with a cozy interior and fresh guest requests.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15581.ipa",
+      "size": 177933903,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.21.2",
+          "date": "2026-12-16T19:47:38.802+00:00",
+          "localizedDescription": "This version includes unlimited lives, allowing you to play and progress without life limits. It also features the new Old Quarter Inn hotel with a cozy interior and fresh guest requests.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15581.ipa",
+          "size": 177933903,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Picadd - Add Text On Photo Image",
       "bundleIdentifier": "com.bitdance.text.behind.image",
       "developerName": "Shuhuan Guan",
@@ -30902,38 +30934,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09478.ipa",
           "size": 52739506,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Sky Radar Weather Radar",
-      "bundleIdentifier": "com.skyradarweather.skyRadar",
-      "developerName": "Mohammed Alhassan",
-      "subtitle": "Ad-free live weather radar with rain, satellite & lightning",
-      "localizedDescription": "Sky Radar shows the weather moment by moment on a fast, interactive map. This enhanced build removes all advertisements so you can track rain, storms, clouds, and lightning without interruptions.\n\nFollow live rain radar with animated recent frames across Europe, North America, the Gulf and more. View high-resolution satellite imagery, see lightning strikes as they happen, and get accurate forecasts for temperature, wind, rain, pressure, and humidity from global models like ECMWF, GFS, and ICON.\n\nExplore many layers including animated wind, isobars, clouds, and temperature. Open the app to instantly see local weather conditions. The ad-free experience makes it easier to focus on the weather data you need.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09479.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09484.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09480.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09481.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09483.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09482.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.0.19",
-      "versionDate": "2026-12-15T02:31:52.962+00:00",
-      "versionDescription": "Ads removed for an uninterrupted weather tracking experience. Includes faster map performance, improved radar and satellite layers, and general stability enhancements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09485.ipa",
-      "size": 12752653,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.0.19",
-          "date": "2026-12-15T02:31:52.962+00:00",
-          "localizedDescription": "Ads removed for an uninterrupted weather tracking experience. Includes faster map performance, improved radar and satellite layers, and general stability enhancements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09485.ipa",
-          "size": 12752653,
-          "minOSVersion": "15.0"
         }
       ]
     }
