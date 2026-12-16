@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Pixel Flow!",
+      "bundleIdentifier": "com.loomgames.pixelflow",
+      "developerName": "Loom Games",
+      "subtitle": "Unlimited boosters and lives in this enhanced build",
+      "localizedDescription": "Pixel Flow! is a fast-paced puzzle game where you tap to send pigs onto a conveyor, matching colors to blast pixel cubes. This enhanced build gives you unlimited boosters and unlimited lives, so you can keep the flow going without interruptions.\n\nThe modded version includes unlimited boosters and unlimited lives that increase instead of decrease, letting you play longer and progress faster. Enjoy the core one-tap gameplay with no resource limits.\n\nPerfect for quick sessions, Pixel Flow! challenges you to manage the conveyor and clear the board piece by piece. With unlimited resources, you can experiment freely and master every level.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-05629.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05632.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05631.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05630.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05633.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-05634.jpg"
+      ],
+      "category": "Games",
+      "version": "0.40.4",
+      "versionDate": "2026-12-16T19:52:06.33+00:00",
+      "versionDescription": "Version 0.40.4 includes unlimited boosters and unlimited lives, both increasing rather than depleting, along with the core Pixel Flow! gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15605.ipa",
+      "size": 263543200,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "0.40.4",
+          "date": "2026-12-16T19:52:06.33+00:00",
+          "localizedDescription": "Version 0.40.4 includes unlimited boosters and unlimited lives, both increasing rather than depleting, along with the core Pixel Flow! gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15605.ipa",
+          "size": 263543200,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "PixShard",
       "bundleIdentifier": "com.pixshard.game",
       "developerName": "Kaio Victor Noleto Alencar Jansen",
@@ -30895,38 +30927,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09521.ipa",
           "size": 40013139,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Lyfta Gym & Workout Tracker",
-      "bundleIdentifier": "com.lyftaios",
-      "developerName": "Lindberg Development AS",
-      "subtitle": "Premium unlocked gym tracker with unlimited routines",
-      "localizedDescription": "Lyfta is a powerful gym and workout tracker used by millions to log sets, track progress, and build unlimited routines. This enhanced build activates premium features, giving you full access to advanced exercise learning and sports training tools without any subscription or in-app purchases.\n\nWith premium unlocked, you can explore detailed exercise instructions, follow structured training programs, and customize your workout plans to match your goals. The app includes automatic rest timers, superset organization, custom exercise creation, and complete workout history tracking.\n\nAll premium content is available immediately after installation. Simply use the purchase-cancel activation method if prompted, and enjoy the full Lyfta experience with no ads and no limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08311.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08314.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08315.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08312.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08313.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08316.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.171",
-      "versionDate": "2026-12-15T02:33:37.918+00:00",
-      "versionDescription": "Premium features activated in version 1.171. Unlock exercise and sports training content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09514.ipa",
-      "size": 59194389,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.171",
-          "date": "2026-12-15T02:33:37.918+00:00",
-          "localizedDescription": "Premium features activated in version 1.171. Unlock exercise and sports training content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09514.ipa",
-          "size": 59194389,
-          "minOSVersion": "16.0"
         }
       ]
     }
