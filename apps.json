@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "RTL Writer Pro",
+      "bundleIdentifier": "com.mfApp.RTLWriter2",
+      "developerName": "Alireza Namazian",
+      "subtitle": "Write beautiful RTL text with unlocked premium features",
+      "localizedDescription": "RTL Writer Pro helps you create perfect right-to-left text for comments, captions, and bios in languages like Arabic, Hebrew, Farsi, Pashto, and Urdu. This enhanced build unlocks all premium features so you can write with beautiful fonts and mix English characters and emojis without breaking your RTL text.\n\nWith the pro features unlocked, you can insert emojis and English characters into RTL text seamlessly, add white spaces to your captions or bios, and enjoy a smooth writing experience. The app includes stability improvements to prevent crashes and ensure reliable performance.\n\nWhether you are posting on social media or crafting a bio, RTL Writer Pro keeps your text perfectly formatted and visually appealing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16510.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16508.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16511.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16509.jpg"
+      ],
+      "category": "Social",
+      "version": "1.11",
+      "versionDate": "2026-12-16T21:52:19.435+00:00",
+      "versionDescription": "Unlocked premium features and included crash fixes for a smoother writing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16512.ipa",
+      "size": 3072968,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.11",
+          "date": "2026-12-16T21:52:19.435+00:00",
+          "localizedDescription": "Unlocked premium features and included crash fixes for a smoother writing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16512.ipa",
+          "size": 3072968,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Warbox Sandbox",
       "bundleIdentifier": "com.MadarGames.WarboxSandbox",
       "developerName": "Savva Madar",
@@ -30917,38 +30947,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10557.ipa",
           "size": 35456569,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Sunrise Sunset Time SolarWatch",
-      "bundleIdentifier": "com.fifteenjugglers.solarwatch",
-      "developerName": "Fifteen Jugglers Software UG",
-      "subtitle": "Premium unlocked solar tracker with AR, maps & alerts",
-      "localizedDescription": "SolarWatch is the ultimate companion for outdoor enthusiasts and photographers, providing accurate sunrise, sunset, twilight times, and solar eclipse information. This enhanced build unlocks all premium features, giving you full access to interactive maps, augmented reality, and customizable alerts to help you choose the best time and location for viewing and photography.\n\nWith premium activated, you can plan your day with confidence using accurate sun-tracking for your location, AR mode and map overlays for perfect photo planning, and convenient widgets for your Home Screen, Lock Screen, and Watch. Never miss a perfect moment again with customizable solar alarms.\n\nExplore the new Map tab showing day, night, and twilight across the globe, zoom in to see sunlight and shadows in 3D, and jump to sunrise, solar noon, sunset, or the solstices to see which way each location faces.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10523.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10524.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10528.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10525.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10527.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10526.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2026.28",
-      "versionDate": "2026-12-15T04:14:35.403+00:00",
-      "versionDescription": "Premium features unlocked. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10529.ipa",
-      "size": 75335335,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "2026.28",
-          "date": "2026-12-15T04:14:35.403+00:00",
-          "localizedDescription": "Premium features unlocked. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10529.ipa",
-          "size": 75335335,
-          "minOSVersion": "26.0"
         }
       ]
     }
