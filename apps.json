@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "VFX: Video Editing & Filters",
+      "bundleIdentifier": "com.video.editor.vfx",
+      "developerName": "VFX Studio",
+      "subtitle": "Unlocked premium video effects and filters",
+      "localizedDescription": "VFX: Video Editing & Filters is a powerful video design tool that lets you create stunning videos with beautiful effects and filters. This enhanced build unlocks all premium features and skips the payment screen, giving you full access to the complete editing toolkit without restrictions.\\n\\nWith the premium features unlocked, you can apply a wide range of high-quality visual effects, cinematic filters, and creative editing tools to your videos. The app is designed to be intuitive, making it easy to produce professional-looking content directly from your device.\\n\\nThis version includes stability improvements and crash fixes to ensure smooth performance while you edit and export your videos.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15748.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "2.5",
+      "versionDate": "2026-12-16T20:15:02.441+00:00",
+      "versionDescription": "Premium features unlocked and payment screen skipped. Includes stability improvements and crash fixes for smoother editing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15750.ipa",
+      "size": 149943646,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.5",
+          "date": "2026-12-16T20:15:02.441+00:00",
+          "localizedDescription": "Premium features unlocked and payment screen skipped. Includes stability improvements and crash fixes for smoother editing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15750.ipa",
+          "size": 149943646,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photo2Art - Aesthetic Drawing",
       "bundleIdentifier": "com.skysoft.freestyle",
       "developerName": "LIE KUN JI",
@@ -30916,32 +30942,6 @@
           "localizedDescription": "Initial version 1.0 of the Nintendo Switch port. Requires iPhone 16 or newer and iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09701.ipa",
           "size": 84411074,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Moomin: Midsummer Madness",
-      "bundleIdentifier": "org.nxnative.010009e0263ca000",
-      "developerName": "Nintendo",
-      "subtitle": "Nintendo Switch game ported for iPhone 16 and newer",
-      "localizedDescription": "Moomin: Midsummer Madness brings the charming Nintendo Switch adventure to iPhone. This build is a port of the original Switch game, allowing you to enjoy the whimsical world of the Moomins on your phone.\n\nThis version is specifically designed to run on iPhone 16 and newer models, and it requires iOS 26 or later. No additional tweaks or modifications are included; it is a direct port of the game for compatible devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09698.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.1",
-      "versionDate": "2026-12-15T03:04:35.847+00:00",
-      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09699.ipa",
-      "size": 1314165107,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.1",
-          "date": "2026-12-15T03:04:35.847+00:00",
-          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09699.ipa",
-          "size": 1314165107,
           "minOSVersion": "26.0"
         }
       ]
