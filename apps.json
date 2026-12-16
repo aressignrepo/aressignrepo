@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Petflix Picture Studio",
+      "bundleIdentifier": "app.petify.prod",
+      "developerName": "Sociaaal LLC",
+      "subtitle": "Unlocked premium pet photo filters and editing features",
+      "localizedDescription": "Petflix Picture Studio is a photo filter app designed for pet lovers, letting you transform your furry friends into hilarious and adorable photo adventures. This enhanced build unlocks all premium features, giving you full access to the complete filter collection and advanced editing tools without restrictions.\n\nEnjoy the entire treasure trove of quirky, cute, and comical filters that bring out the best in your pets. From whimsical whiskers to fantastic fur-coats, every premium filter and effect is now available. Share your creations instantly on social media and join a vibrant community of pet enthusiasts.\n\nWith regular updates and endless variety, you'll always have new and exciting filters to try. All locked features are now open, so your imagination is the only limit.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15637.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15640.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15638.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15636.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15639.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1.9",
+      "versionDate": "2026-12-16T19:59:52.842+00:00",
+      "versionDescription": "Unlocked all premium features and filters for unlimited pet photo editing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15641.ipa",
+      "size": 18181583,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.1.9",
+          "date": "2026-12-16T19:59:52.842+00:00",
+          "localizedDescription": "Unlocked all premium features and filters for unlimited pet photo editing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15641.ipa",
+          "size": 18181583,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Golden Voyage",
       "bundleIdentifier": "com.fw.gilded.treasure.adventure.rpg",
       "developerName": "Seanear Limited",
@@ -30899,32 +30930,6 @@
           "localizedDescription": "Premium features activated in version 6.01. Generate and create images and backgrounds with AI. Compatible with iOS 17 and above.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09584.ipa",
           "size": 44180242,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Critical Strike Shooter: SWAT Rescue Missions",
-      "bundleIdentifier": "org.nxnative.01007b3020960000",
-      "developerName": "NXNative",
-      "subtitle": "SWAT rescue shooter ported for iPhone 16 and newer",
-      "localizedDescription": "Critical Strike Shooter: SWAT Rescue Missions is a tactical first-person shooter that puts you in command of an elite SWAT unit. This build is a Nintendo Switch game port prepared for iPhone 16 and newer devices, requiring iOS 26 or later.\n\nTake on high-stakes rescue operations, clear hostile compounds, and protect civilians as a trained SWAT operator. The port is designed to run on the latest iPhone hardware and software, delivering the full rescue-mission experience on mobile.\n\nThis release is intended for iPhone 16 and above running iOS 26 or newer. No additional tweaks or modifications are included in this build.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09400.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T02:36:30.833+00:00",
-      "versionDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices. Requires iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09401.ipa",
-      "size": 1662939838,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T02:36:30.833+00:00",
-          "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices. Requires iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09401.ipa",
-          "size": 1662939838,
           "minOSVersion": "26.0"
         }
       ]
