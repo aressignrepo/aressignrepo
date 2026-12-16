@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Photo Lab AI Image Editor",
+      "bundleIdentifier": "com.photo",
+      "developerName": "Photo Lab",
+      "subtitle": "Unlocked AI photo editor with premium features",
+      "localizedDescription": "Photo Lab is a powerful AI-powered image editor that lets you enhance, edit, and generate photos with ease. This enhanced build unlocks all premium features, giving you full access to advanced AI tools, filters, effects, and editing capabilities without any restrictions.\n\nWith the premium features unlocked, you can enjoy the complete suite of AI-driven enhancements, including automatic photo generation, professional-grade filters, artistic effects, and advanced retouching tools. All paid features are available for free, allowing you to create stunning images effortlessly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15434.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "3.12.54",
+      "versionDate": "2026-12-16T19:14:51.724+00:00",
+      "versionDescription": "This version unlocks all premium features for free, providing full access to AI image editing and generation tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15435.ipa",
+      "size": 142246071,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "3.12.54",
+          "date": "2026-12-16T19:14:51.724+00:00",
+          "localizedDescription": "This version unlocks all premium features for free, providing full access to AI image editing and generation tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15435.ipa",
+          "size": 142246071,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Video to Live Wallpapers Maker",
       "bundleIdentifier": "com.live.photo.video.wallpaper",
       "developerName": "Plane Cubes",
@@ -30936,32 +30962,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09291.ipa",
           "size": 44962280,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "FPS Bullet Storm",
-      "bundleIdentifier": "org.nxnative.010035502462a000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch FPS port for iPhone 16 and iOS 26+",
-      "localizedDescription": "FPS Bullet Storm is a first-person shooter originally built for Nintendo Switch, now packaged as an IPA for iPhone. This build brings the fast-paced bullet-storm action to mobile, with the same core gameplay and controls adapted for touch.\n\nThis release is specifically intended for iPhone 16 and newer models and requires iOS 26.0 or later. No additional tweaks or modifications are injected; it is a direct port of the Nintendo Switch title for compatible devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09282.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0.0",
-      "versionDate": "2026-12-15T02:15:51.451+00:00",
-      "versionDescription": "Initial release of FPS Bullet Storm for iPhone 16 and newer, requiring iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09283.ipa",
-      "size": 1618884348,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2026-12-15T02:15:51.451+00:00",
-          "localizedDescription": "Initial release of FPS Bullet Storm for iPhone 16 and newer, requiring iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09283.ipa",
-          "size": 1618884348,
-          "minOSVersion": "26.0"
         }
       ]
     }
