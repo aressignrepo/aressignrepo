@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Headify: AI Headshot Generator",
+      "bundleIdentifier": "com.photoshoot.headshotaigenerator",
+      "developerName": "Tech Consolidated Inc",
+      "subtitle": "AI headshot maker with unlocked premium features",
+      "localizedDescription": "Headify: AI Headshot Generator transforms your regular photos into professional, studio-quality headshots using advanced AI. Perfect for LinkedIn, resumes, yearbooks, and social media profiles, the app offers a wide range of styles and powerful photo enhancement tools.\n\nThis enhanced build unlocks all premium features, giving you full access to every AI-powered portrait style, advanced editing tools, and high-resolution exports without restrictions. Enjoy the complete creative suite to perfect your professional image.\n\nWith an intuitive interface and AI precision, you can elevate your photos in just a few taps. Whether you need a corporate headshot or a polished social media avatar, Headify delivers picture-perfect results every time.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15392.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15389.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15394.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15393.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15390.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15391.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.18.3",
+      "versionDate": "2026-12-16T19:04:54.957+00:00",
+      "versionDescription": "Unlocked all premium features for full access to AI headshot styles and editing tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15395.ipa",
+      "size": 81280698,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "4.18.3",
+          "date": "2026-12-16T19:04:54.957+00:00",
+          "localizedDescription": "Unlocked all premium features for full access to AI headshot styles and editing tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15395.ipa",
+          "size": 81280698,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Interion - AI Home Design",
       "bundleIdentifier": "com.talgat.Interion",
       "developerName": "Talgat Kussainov",
@@ -30900,32 +30932,6 @@
           "localizedDescription": "Initial release of Zumba World - The Marble Monster Adventure for iPhone 16 and newer devices running iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09269.ipa",
           "size": 595904620,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Hadean Tactics",
-      "bundleIdentifier": "org.nxnative.0100ca1015dec000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch roguelike deckbuilder for iPhone 16 and iOS 26+",
-      "localizedDescription": "Hadean Tactics is a roguelike deckbuilding strategy game where you command a party of heroes through the underworld, combining tactical grid-based combat with card-based abilities. This build is a Nintendo Switch game port packaged for iPhone 16 and newer devices, requiring iOS 26 or later.\n\nBuild your deck, position your units, and adapt your strategy each run as you battle through procedurally generated encounters. The game includes the full tactical deckbuilding experience with hero progression, card synergies, and challenging boss fights.\n\nThis version is specifically optimized for iPhone 16 and above and requires iOS 26.0 or higher to run.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09266.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "2.1.24",
-      "versionDate": "2026-12-15T01:54:45.779+00:00",
-      "versionDescription": "Version 2.1.24 of Hadean Tactics for iPhone 16 and above, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09267.ipa",
-      "size": 1613098704,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "2.1.24",
-          "date": "2026-12-15T01:54:45.779+00:00",
-          "localizedDescription": "Version 2.1.24 of Hadean Tactics for iPhone 16 and above, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09267.ipa",
-          "size": 1613098704,
           "minOSVersion": "26.0"
         }
       ]
