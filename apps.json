@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Crash Puzzle Hammer-San",
+      "bundleIdentifier": "org.nxnative.0100d4902017c000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch puzzle game ported for iPhone 16 and newer",
+      "localizedDescription": "Crash Puzzle Hammer-San is a Nintendo Switch puzzle game brought to iPhone as a playable port. This build is designed for iPhone 16 and newer devices and requires iOS 26 or later to run.\n\nSmash through puzzle stages with Hammer-San in a compact, arcade-style experience. The IPA is a direct game port with no additional tweaks or modifications injected, so the gameplay remains faithful to the original release.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15309.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.03",
+      "versionDate": "2026-12-16T18:34:59.5+00:00",
+      "versionDescription": "Version 1.03 of the Nintendo Switch game port, compatible with iPhone 16 and newer devices running iOS 26 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15310.ipa",
+      "size": 226012979,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.03",
+          "date": "2026-12-16T18:34:59.5+00:00",
+          "localizedDescription": "Version 1.03 of the Nintendo Switch game port, compatible with iPhone 16 and newer devices running iOS 26 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15310.ipa",
+          "size": 226012979,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Planner 5D: AI Home Design",
       "bundleIdentifier": "com.planner5d.Planner-5D",
       "developerName": "Planner5D, UAB",
@@ -30850,32 +30876,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08642.ipa",
           "size": 19535177,
           "minOSVersion": "12.0"
-        }
-      ]
-    },
-    {
-      "name": "Anime Starz",
-      "bundleIdentifier": "com.anime.starztrivia",
-      "developerName": "Anime Starz",
-      "subtitle": "Lifetime unlocked anime streaming with all qualities",
-      "localizedDescription": "Anime Starz is an anime streaming app that lets you watch and download your favorite series. This enhanced build comes with a lifetime activation already applied, so you can enjoy the full experience without any subscription or in-app purchase.\n\nAll viewing qualities are unlocked, giving you access to every available resolution for streaming. All download qualities are also open, allowing you to save episodes in the quality of your choice for offline viewing. No tweaks or dylibs are injected; the modifications are applied directly to the app's premium status.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1259/icon/APP-1259-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "16.0",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 16.0 includes lifetime activation with all streaming and download qualities unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08694.ipa",
-      "size": 28237857,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "16.0",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 16.0 includes lifetime activation with all streaming and download qualities unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08694.ipa",
-          "size": 28237857,
-          "minOSVersion": "10.0"
         }
       ]
     }
