@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "GTA V Port",
+      "bundleIdentifier": "io.github.playgta5ios.app",
+      "developerName": "KamoHacks",
+      "subtitle": "Play GTA V on iPhone with optimized performance and mod support",
+      "localizedDescription": "GTA V Port brings the full Grand Theft Auto V experience directly to your iPhone. This enhanced build includes a built-in download link for the game files and a streamlined setup process that lets you add the game folder or its archive directly through the Files app. Version 1.5.2 focuses on stability and performance, delivering a smoother and more reliable way to play on mobile.\n\nThe latest update significantly reduces CPU usage by about 40% for the same frame rate and cuts memory consumption by roughly 200 MB. On 4 GB iPhones, you will see far fewer missing roads and ground textures while driving, and the Alamo Sea water no longer leaves large bare patches after an update. Default graphics settings have been improved for 6 GB iPhones using a free Apple ID, and a crash when starting without mods has been fixed. Additional bug fixes and improvements are included.\n\nPlease note that changing quality settings may affect gameplay and could cause crashes, so it is recommended to leave them at their default values or adjust only according to your device's capabilities. Do not leave the app while downloading or unpacking files, as this will cancel the process. A mods guide is available for further customization.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17134.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.5.2",
+      "versionDate": "2026-12-16T23:03:44.083+00:00",
+      "versionDescription": "Version 1.5.2 delivers a lighter and steadier experience with about 40% less CPU work, 200 MB less memory usage, improved rendering on 4 GB iPhones, fixed water patches, better default graphics for 6 GB devices, and a crash fix when starting without mods.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17135.ipa",
+      "size": 91807720,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.5.2",
+          "date": "2026-12-16T23:03:44.083+00:00",
+          "localizedDescription": "Version 1.5.2 delivers a lighter and steadier experience with about 40% less CPU work, 200 MB less memory usage, improved rendering on 4 GB iPhones, fixed water patches, better default graphics for 6 GB devices, and a crash fix when starting without mods.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17135.ipa",
+          "size": 91807720,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Instagram KamoHacks",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "Instagram, Inc.",
@@ -30952,38 +30978,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11155.ipa",
           "size": 54444641,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Verba AI Captions Reels Maker",
-      "bundleIdentifier": "ai.verba.ios",
-      "developerName": "Verba Creative Inc.",
-      "subtitle": "AI video editor with premium features unlocked",
-      "localizedDescription": "Verba is an AI-powered video editor and caption generator for short-form video creators who want to record, edit, and publish polished videos faster. This enhanced build unlocks premium features, giving you full access to AI translations for videos in over 30 languages, advanced video editing and quality improvement tools, and a wide range of video effects.\n\nWith premium activated, you can generate AI translations for your videos in more than 30 languages, edit videos and improve their quality, add effects to videos, and enjoy many more awesome features. Whether you're adding dynamic AI captions, cleaning up background noise, or styling subtitles to match your brand, Verba handles it all in one place.\n\nRated 4.9 by creators who say Verba captures audio accurately even in noisy environments, where other apps fall short. Publish in 1080p or 4K, make subtitles yours with 50+ caption presets, custom fonts, colors, animations, and gradient styles, and achieve studio-quality audio with Audio Enhancement that removes background noise.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11100.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11101.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11103.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11098.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11099.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11102.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.68.0",
-      "versionDate": "2026-12-15T04:48:43.767+00:00",
-      "versionDescription": "Premium features activated. Generate AI translations for videos in over 30 languages, edit videos and improve their quality, add effects to videos, and many more awesome features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11104.ipa",
-      "size": 414151810,
-      "minOSVersion": "16.1",
-      "versions": [
-        {
-          "version": "3.68.0",
-          "date": "2026-12-15T04:48:43.767+00:00",
-          "localizedDescription": "Premium features activated. Generate AI translations for videos in over 30 languages, edit videos and improve their quality, add effects to videos, and many more awesome features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11104.ipa",
-          "size": 414151810,
-          "minOSVersion": "16.1"
         }
       ]
     }
