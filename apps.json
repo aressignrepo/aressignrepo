@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Raheeb: File Manager & Saver",
+      "bundleIdentifier": "com.dev7e.raheib",
+      "developerName": "Abdulrahman Alqadiri",
+      "subtitle": "File manager with social media video downloads and unlocked Pro features.",
+      "localizedDescription": "Raheeb is a powerful file manager for iPhone and iPad that lets you organize files in folders, play media offline, and save content from the web directly to your device. This enhanced build unlocks the premium features and adds the ability to download videos from social media platforms, making it even easier to save and manage your favorite content.\n\nAll Pro features are unlocked, giving you access to advanced file management tools, offline media playback, and more. To activate the unlocked features, simply tap on the purchase option, cancel the prompt, and then tap Restore Purchases. The app includes a built-in browser for saving files from any website, support for nested folders, search and filtering, a video and audio player with background playback, Face ID lock, and automatic ZIP extraction. You can also recover deleted files for 30 days and access your files through the Files app.\n\nWith the added social media video downloader, you can save videos from popular platforms directly to your library. Whether you're organizing documents, watching videos offline, or downloading media, Raheeb provides a complete and convenient solution.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12251.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12255.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12254.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12253.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12256.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12252.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.296",
+      "versionDate": "2026-12-16T18:44:25.967+00:00",
+      "versionDescription": "Premium features unlocked, including social media video downloading. Minor bug fixes and performance enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15325.ipa",
+      "size": 16746691,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.296",
+          "date": "2026-12-16T18:44:25.967+00:00",
+          "localizedDescription": "Premium features unlocked, including social media video downloading. Minor bug fixes and performance enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15325.ipa",
+          "size": 16746691,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Viidure",
       "bundleIdentifier": "com.vidure.6zhentan",
       "developerName": "Shenzhen Xiaozhen Technology Co.,Ltd.",
@@ -16233,38 +16265,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12264.ipa",
           "size": 292971274,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Raheeb: File Manager & Saver",
-      "bundleIdentifier": "com.dev7e.raheib",
-      "developerName": "Abdulrahman Alqadiri",
-      "subtitle": "File manager with social media video downloads and unlocked Pro features.",
-      "localizedDescription": "Raheeb is a powerful file manager for iPhone and iPad that lets you organize files in folders, play media offline, and save content from the web directly to your device. This enhanced build unlocks the premium features and adds the ability to download videos from social media platforms, making it even easier to save and manage your favorite content.\n\nAll Pro features are unlocked, giving you access to advanced file management tools, offline media playback, and more. To activate the unlocked features, simply tap on the purchase option, cancel the prompt, and then tap Restore Purchases. The app includes a built-in browser for saving files from any website, support for nested folders, search and filtering, a video and audio player with background playback, Face ID lock, and automatic ZIP extraction. You can also recover deleted files for 30 days and access your files through the Files app.\n\nWith the added social media video downloader, you can save videos from popular platforms directly to your library. Whether you're organizing documents, watching videos offline, or downloading media, Raheeb provides a complete and convenient solution.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12251.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12255.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12254.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12253.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12256.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12252.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.295",
-      "versionDate": "2026-12-15T07:36:29.399+00:00",
-      "versionDescription": "This version includes unlocked Pro features and adds the ability to download videos from social media platforms. To activate the unlocked features, tap purchase, cancel, then tap Restore Purchases.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12257.ipa",
-      "size": 17400594,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.295",
-          "date": "2026-12-15T07:36:29.399+00:00",
-          "localizedDescription": "This version includes unlocked Pro features and adds the ability to download videos from social media platforms. To activate the unlocked features, tap purchase, cancel, then tap Restore Purchases.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12257.ipa",
-          "size": 17400594,
-          "minOSVersion": "15.0"
         }
       ]
     },
