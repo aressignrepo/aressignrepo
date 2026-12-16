@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sketchbook",
+      "bundleIdentifier": "com.autodesk.ios.SketchBookPro3",
+      "developerName": "Sketchbook, Inc",
+      "subtitle": "Unlocked pro drawing tools, brushes, and features",
+      "localizedDescription": "Sketchbook is a professional-grade sketching, painting, and drawing app loved by artists and illustrators for its natural drawing experience and highly customizable tools. This enhanced build unlocks all premium features, giving you full access to the complete brush set, advanced layer controls, and precision tools without any subscription or purchase required.\n\nWith the pro features unlocked, you can explore every brush type including pencils, markers, airbrushes, and smudge tools, each fully customizable to match your style. Use guides, rulers, and stroke tools for precise work, and take advantage of layers with blend modes to build up complex artwork. The clean, distraction-free interface lets you focus entirely on your creativity.\n\nSimply tap purchase and then cancel to activate the unlocked features, and enjoy the full Sketchbook experience with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16798.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16796.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16800.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16799.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16795.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16797.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "6.1.0",
+      "versionDate": "2026-12-16T22:12:50.414+00:00",
+      "versionDescription": "Unlocked all premium features for free. Bug fixes and performance improvements included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16801.ipa",
+      "size": 110193419,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6.1.0",
+          "date": "2026-12-16T22:12:50.414+00:00",
+          "localizedDescription": "Unlocked all premium features for free. Bug fixes and performance improvements included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16801.ipa",
+          "size": 110193419,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Zombusters",
       "bundleIdentifier": "com.lexenzolab.vs",
       "developerName": "Voila Games",
@@ -30931,38 +30963,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10812.ipa",
           "size": 77674686,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "iMotion",
-      "bundleIdentifier": "net.fingerlab.imotionhd",
-      "developerName": "SKETCHES SRL",
-      "subtitle": "Premium unlocked time-lapse & stop-motion studio",
-      "localizedDescription": "iMotion is a powerful time-lapse and stop-motion studio that lets you bring photos and objects to life with smooth, professional animations. This enhanced build unlocks all premium features, giving you full access to every capture mode, manual camera control, and high-resolution export option without restrictions.\n\nCreate stunning time-lapse videos and animations with ease using multiple shooting modes, including time-lapse, manual capture, microphone trigger, and library import. Take complete control over focus, exposure, and white balance for perfect framing and lighting in every shot. Export your creations as videos, photos, or animated GIFs in up to 4K UHD quality, then save them to your Photo Library or share directly to social media.\n\nWith premium features activated, you can enjoy the full creative potential of iMotion without limitations, making it ideal for storytelling, learning, memories, and social content.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10791.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10793.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10796.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10795.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10794.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10792.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "6.6",
-      "versionDate": "2026-12-15T04:30:07.361+00:00",
-      "versionDescription": "Premium features activated. Enjoy full access to all capture modes, manual camera controls, and 4K export options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10797.ipa",
-      "size": 133893919,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "6.6",
-          "date": "2026-12-15T04:30:07.361+00:00",
-          "localizedDescription": "Premium features activated. Enjoy full access to all capture modes, manual camera controls, and 4K export options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10797.ipa",
-          "size": 133893919,
-          "minOSVersion": "13.0"
         }
       ]
     }
