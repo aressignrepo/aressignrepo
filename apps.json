@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Age of Aterra",
+      "bundleIdentifier": "games.greenbee.aterra",
+      "developerName": "Green Bee Games",
+      "subtitle": "Adventure RPG with god mode, max damage & AI freeze",
+      "localizedDescription": "Age of Aterra is a fantasy RPG where you recruit heroes, craft gear, and battle the forces corrupting the land. This enhanced build includes a mod menu that unlocks powerful cheats for a more relaxed or experimental experience.\n\nThe mod menu adds Never Die, so your heroes survive any hit; Max Damage, letting every attack deal maximum harm; and AI Freeze, which locks enemy actions in place. These options can be toggled on or off at any time, giving you full control over the challenge. Beyond the cheats, the game offers 40+ hero classes, a Blessings Tree for specialization, auto and manual battle modes, and deep crafting and reforging systems. Explore the world, take on bosses, and compete in the arena at your own pace.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17002.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17001.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16998.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17003.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16999.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17000.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.3",
+      "versionDate": "2026-12-16T22:42:24.306+00:00",
+      "versionDescription": "Initial release of the modded build featuring Never Die, Max Damage, and AI Freeze cheats via an in-game mod menu.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17004.ipa",
+      "size": 86443603,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-16T22:42:24.306+00:00",
+          "localizedDescription": "Initial release of the modded build featuring Never Die, Max Damage, and AI Freeze cheats via an in-game mod menu.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17004.ipa",
+          "size": 86443603,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Elementra: The Boy's Adventure - KamoHacks",
       "bundleIdentifier": "com.longgammagames.elementra.journy",
       "developerName": "LongGammaGames Online Gaming Services L.L.C.",
@@ -30940,38 +30972,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11013.ipa",
           "size": 42022104,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "1Blocker Ad Blocker",
-      "bundleIdentifier": "com.khanov.BlockerX",
-      "developerName": "1Blocker LLC",
-      "subtitle": "Premium ad blocker with all features unlocked",
-      "localizedDescription": "1Blocker lets you block obtrusive ads, sneaky trackers, and annoying elements on websites. This enhanced build unlocks all Premium features, giving you the complete ad-blocking experience without any limitations.\n\nWith Premium activated, you get access to the full set of blocking rules and customization options. The app remains lightweight and native, extending Safari naturally without draining your battery. Blocking is super fast because Safari handles it directly using the filters provided by 1Blocker.\n\nEnjoy a cleaner, faster, and more private browsing experience with all premium capabilities enabled in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11000.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11001.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11004.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11005.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11002.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11003.jpg"
-      ],
-      "category": "Utilities",
-      "version": "6.7",
-      "versionDate": "2026-12-15T04:40:56.524+00:00",
-      "versionDescription": "Premium features are now activated in this build, unlocking the full ad-blocking experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11006.ipa",
-      "size": 61524443,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "6.7",
-          "date": "2026-12-15T04:40:56.524+00:00",
-          "localizedDescription": "Premium features are now activated in this build, unlocking the full ad-blocking experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11006.ipa",
-          "size": 61524443,
-          "minOSVersion": "16.0"
         }
       ]
     }
