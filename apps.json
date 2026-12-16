@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Bug Hunter Momo",
+      "bundleIdentifier": "com.stairs.momo",
+      "developerName": "Yujin Jeong",
+      "subtitle": "Ad-free bug-hunting RPG with damage, defense & EXP multipliers",
+      "localizedDescription": "Bug Hunter Momo is a charming idle RPG where a cat awakens hidden powers and becomes a hunter to sweep away a powerful bug army. This enhanced build includes a full mod menu that lets you customize your power curve and play without interruptions.\n\nUse the damage multiplier to boost your attack strength, the defense multiplier to reduce incoming damage, and the attack speed multiplier to strike faster and more frequently. Activate instant monster clear to defeat every enemy on screen at once, and speed up your progression with EXP and currency multipliers that help Momo level up and earn rewards much faster. Ads are completely removed, so you can focus on the hunt.\n\nThe mod menu is built in and easy to toggle, giving you full control over how you play. Whether you want a relaxed experience or a fast-paced power fantasy, these options let you tailor the game to your style.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-07973.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07975.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07974.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07976.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07977.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-07978.jpg"
+      ],
+      "category": "Games",
+      "version": "1.10.2",
+      "versionDate": "2026-12-16T19:56:25.136+00:00",
+      "versionDescription": "Version 1.10.2 includes the full set of gameplay modifiers: damage, defense, attack speed, EXP and coin multipliers, instant enemy defeat, and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15608.ipa",
+      "size": 191203403,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.10.2",
+          "date": "2026-12-16T19:56:25.136+00:00",
+          "localizedDescription": "Version 1.10.2 includes the full set of gameplay modifiers: damage, defense, attack speed, EXP and coin multipliers, instant enemy defeat, and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15608.ipa",
+          "size": 191203403,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Rune Night",
       "bundleIdentifier": "com.bantamforge.runenight",
       "developerName": "min ki Hong",
@@ -30894,38 +30926,6 @@
           "localizedDescription": "Premium features activated. Enjoy AI-powered real-time scores, detailed match statistics, and full tournament coverage.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09549.ipa",
           "size": 86290834,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "QIMA Value - Trading Signals",
-      "bundleIdentifier": "com.qima.finance",
-      "developerName": "QIMA Techhub Limited",
-      "subtitle": "Premium trading signals for stocks, gold & indices",
-      "localizedDescription": "QIMA Value is a comprehensive investment tool covering US stocks, gold, and global indices. This enhanced build activates premium features, giving you full access to real-time tracking, buy and sell signals, and instant alerts so you can seize market opportunities as they happen.\n\nWith premium unlocked, you can follow professional advisor strategies and portfolio combinations, receive daily market insights, and use advisory services that explain not just what to buy, but why. The purchase page is bypassed, so all premium capabilities are available immediately without any in-app payments.\n\nStay ahead of the market with real-time monitoring of key indices like S&P 500 and Nasdaq, along with professional readings that help you make more systematic and professional trading decisions.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09529.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09530.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09534.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09533.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09531.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09532.jpg"
-      ],
-      "category": "Finance",
-      "version": "1.7.63",
-      "versionDate": "2026-12-15T02:34:18.742+00:00",
-      "versionDescription": "Premium features activated in version 1.7.63. Purchase page bypassed for immediate access to all trading signals and insights.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09535.ipa",
-      "size": 59314773,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.7.63",
-          "date": "2026-12-15T02:34:18.742+00:00",
-          "localizedDescription": "Premium features activated in version 1.7.63. Purchase page bypassed for immediate access to all trading signals and insights.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09535.ipa",
-          "size": 59314773,
           "minOSVersion": "15.0"
         }
       ]
