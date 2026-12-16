@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AFK Journey KamoHacks",
+      "bundleIdentifier": "com.farlightgames.igame.ios",
+      "developerName": "Farlight Games",
+      "subtitle": "Enhanced AFK Journey with high damage and instant skills",
+      "localizedDescription": "AFK Journey is a strategic card battle RPG set in the enchanted land of Esperia, where you play as the legendary mage Merlin and explore a beautifully illustrated storybook world. This enhanced build includes KamoHacks modifications that give you a significant advantage in battles.\n\nThe tweaked version features High Damage, which increases your attack power, and Instant Skill, allowing you to activate abilities without delay. These modifications let you outsmart your foes more easily and progress through the game with greater ease. Enjoy the strategic depth of the original game while benefiting from these powerful enhancements.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16718.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16720.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16723.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16719.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16721.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16722.jpg"
+      ],
+      "category": "Games",
+      "version": "1.8.21",
+      "versionDate": "2026-12-16T22:09:52.706+00:00",
+      "versionDescription": "Initial release of AFK Journey KamoHacks based on version 1.8.21, featuring High Damage and Instant Skill modifications.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16728.ipa",
+      "size": 964979593,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.8.21",
+          "date": "2026-12-16T22:09:52.706+00:00",
+          "localizedDescription": "Initial release of AFK Journey KamoHacks based on version 1.8.21, featuring High Damage and Instant Skill modifications.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16728.ipa",
+          "size": 964979593,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Collage Maker & Creator",
       "bundleIdentifier": "com.cushwayapps.PhotoCollageElite",
       "developerName": "Alan Cushway",
@@ -30931,38 +30963,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10762.ipa",
           "size": 96993532,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "DataCamp Data Science & AI",
-      "bundleIdentifier": "com.datacamp",
-      "developerName": "Datacamp",
-      "subtitle": "Premium unlocked AI, Python, SQL & data skills learning",
-      "localizedDescription": "DataCamp is an interactive learning platform for data science, AI, Python, SQL, R, and more. This enhanced build unlocks all premium features, giving you full access to the complete course library, hands-on projects, certifications, and AI-powered learning tools without restrictions.\n\nWith premium activated, you can dive into expert-led courses, practice with real-world datasets, and earn industry-recognized certifications. The AI-driven features help personalize your learning path, while the unlocked content covers everything from beginner programming to advanced data engineering and AI engineering.\n\nEnjoy an ad-free, fully unlocked experience with all pro features enabled, so you can focus entirely on building in-demand data and AI skills.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10763.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10767.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10768.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10764.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10765.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10766.jpg"
-      ],
-      "category": "Education",
-      "version": "166.0.0",
-      "versionDate": "2026-12-15T04:28:40.322+00:00",
-      "versionDescription": "Premium features activated. Full access to all courses, projects, and AI tools unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10769.ipa",
-      "size": 35132026,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "166.0.0",
-          "date": "2026-12-15T04:28:40.322+00:00",
-          "localizedDescription": "Premium features activated. Full access to all courses, projects, and AI tools unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10769.ipa",
-          "size": 35132026,
-          "minOSVersion": "15.1"
         }
       ]
     }
