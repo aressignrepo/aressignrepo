@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "GTA V Port",
+      "bundleIdentifier": "io.github.playgta5ios.app",
+      "developerName": "KamoHacks",
+      "subtitle": "Play GTA V on iPhone with mods, trainers, and add-on cars",
+      "localizedDescription": "GTA V Port brings the full Grand Theft Auto V experience directly to your iPhone, allowing you to play the game on the go. This enhanced build includes a built-in mod manager and trainer support, so you can customize your gameplay with car and skin replacements, add-on vehicles, and OpenIV packages (.oiv) exactly as downloaded.\n\nVersion 1.4.1 adds a dedicated Mods section in Settings where you can pick a file and the app automatically places everything in the right location. Trainers like Simple Trainer are fully supported with a Mods button that shows their keys, a virtual pad for navigating trainer menus, and a keyboard for typing car names. The update also improves stability on Pro and Pro Max iPhones with more memory, provides a lighter startup mode for iPhone 8, 8 Plus, and X, enables yoga poses with touch controls, and fixes scrolling on websites viewed in the in-game phone.\n\nPlease note that changing quality settings may affect performance and could cause crashes, so it is recommended to leave them at default or adjust only according to your device's capabilities. Do not exit the app while downloading or unpacking files, as this will cancel the process.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17425.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.4.1",
+      "versionDate": "2026-12-16T23:37:59.352+00:00",
+      "versionDescription": "Version 1.4.1 introduces a full mod manager with support for car and skin replacements, add-on cars, OpenIV packages, and trainers like Simple Trainer. It also adds trainer controls, improves memory handling on Pro and Pro Max iPhones, provides a lighter startup for iPhone 8, 8 Plus, and X, enables yoga poses with touch controls, and fixes in-game phone website scrolling.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17426.ipa",
+      "size": 91018367,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-16T23:37:59.352+00:00",
+          "localizedDescription": "Version 1.4.1 introduces a full mod manager with support for car and skin replacements, add-on cars, OpenIV packages, and trainers like Simple Trainer. It also adds trainer controls, improves memory handling on Pro and Pro Max iPhones, provides a lighter startup for iPhone 8, 8 Plus, and X, enables yoga poses with touch controls, and fixes in-game phone website scrolling.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17426.ipa",
+          "size": 91018367,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Bug Squad Tactics",
       "bundleIdentifier": "io.adisoft.bugsquadtactics",
       "developerName": "Adisoft Gaming Co., LTD",
@@ -30910,38 +30936,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11463.ipa",
           "size": 95438548,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "VocaCircle Vocabulary Builder",
-      "bundleIdentifier": "com.genau.MemoryCircle",
-      "developerName": "Genau Factory",
-      "subtitle": "AI-powered vocabulary builder with premium features unlocked",
-      "localizedDescription": "VocaCircle is a personalized vocabulary app that helps you collect and study words from books, articles, videos, classes, and everyday life. Enter a word, and the app automatically provides its definition, pronunciation, and example sentences. This enhanced build unlocks all premium features, giving you full access to AI-powered smart flashcards, word definitions, example sentences, pronunciation, and synonyms without any restrictions.\n\nWith premium activated, you can build unlimited vocabulary lists from your own content, extract words and expressions from photos of books and articles, and generate AI images to create visual memory cues for difficult words. The app also includes quizzes and review tools to help you remember words longer, all ad-free and fully unlocked.\n\nEnjoy a seamless learning experience with all advanced features available from the start, including automatic vocabulary extraction from text and personalized study tools designed to expand your language skills efficiently.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11464.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11465.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11468.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11469.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11466.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11467.jpg"
-      ],
-      "category": "Education",
-      "version": "3.5.6",
-      "versionDate": "2026-12-15T05:09:52.693+00:00",
-      "versionDescription": "Premium features activated in version 3.5.6. Enjoy full access to AI-powered vocabulary tools, smart flashcards, and all unlocked content.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11470.ipa",
-      "size": 15139444,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "3.5.6",
-          "date": "2026-12-15T05:09:52.693+00:00",
-          "localizedDescription": "Premium features activated in version 3.5.6. Enjoy full access to AI-powered vocabulary tools, smart flashcards, and all unlocked content.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11470.ipa",
-          "size": 15139444,
-          "minOSVersion": "16.0"
         }
       ]
     }
