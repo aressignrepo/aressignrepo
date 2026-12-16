@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "9 Kings",
+      "bundleIdentifier": "com.playdigious.9kings",
+      "developerName": "Playdigious",
+      "subtitle": "Unlock full game: all kings, quests, multiplayer & more",
+      "localizedDescription": "9 Kings is a fast-paced roguelike kingdom builder where you grow your empire, craft your deck, and fight massive battles to become the King of Kings. This enhanced build unlocks the full game, giving you immediate access to all nine kings, every quest, multiplayer mode, and all premium content without any in-app purchases.\n\nChoose from nine unique kings, each with their own playstyle: stockpile gold to hire mercenaries, harness the forces of nature, warp time, dabble in dark magic, or raise hordes of fiendish imps. Strategically place cards to expand your citadel, upgrade buildings and towers, recruit troops, and boost them with stacked effects and spells. Loot rival kings to combine their cards with yours and create powerful synergies. Defend your kingdom as long as you can and break the game with insane builds.\n\nThis version includes all premium content unlocked from the start, so you can dive straight into the full experience with no restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17528.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17524.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17527.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17526.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17525.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17529.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.3",
+      "versionDate": "2026-12-16T23:45:46.585+00:00",
+      "versionDescription": "Initial release of the unlocked build featuring all kings, quests, multiplayer, and premium content accessible from the start.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17530.ipa",
+      "size": 170979601,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-12-16T23:45:46.585+00:00",
+          "localizedDescription": "Initial release of the unlocked build featuring all kings, quests, multiplayer, and premium content accessible from the start.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17530.ipa",
+          "size": 170979601,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Angry Birds Dream Blast",
       "bundleIdentifier": "com.rovio.dream",
       "developerName": "Rovio Entertainment Oyj",
@@ -30904,38 +30936,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11570.ipa",
           "size": 381043125,
           "minOSVersion": "16.3"
-        }
-      ]
-    },
-    {
-      "name": "Renovate AI - Home Remodel App",
-      "bundleIdentifier": "app.renovateai",
-      "developerName": "Trial and Error, Inc",
-      "subtitle": "Premium unlocked AI home design, remodel & 3D furniture",
-      "localizedDescription": "Renovate AI is a powerful home design and renovation app that lets you explore interior, exterior, and landscape ideas using AI. This enhanced build unlocks all premium features, giving you full access to advanced tools without restrictions.\n\nWith premium activated, you can design 3D home furniture, experiment with room layouts, colors, and materials, and create stunning visuals for your projects. Simply tap Restore Purchases to enable the unlocked features and start transforming your space.\n\nWhether you are planning a full remodel or just refreshing a room, this version provides the complete toolkit for AI-powered home design and 3D furniture planning.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11587.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11588.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11591.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11592.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11589.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11590.jpg"
-      ],
-      "category": "AI & Smart Tools",
-      "version": "5.2.9",
-      "versionDate": "2026-12-15T05:15:37.678+00:00",
-      "versionDescription": "Premium features activated. Includes 3D home furniture design and full access to AI remodeling tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11593.ipa",
-      "size": 58964429,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "5.2.9",
-          "date": "2026-12-15T05:15:37.678+00:00",
-          "localizedDescription": "Premium features activated. Includes 3D home furniture design and full access to AI remodeling tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11593.ipa",
-          "size": 58964429,
-          "minOSVersion": "16.4"
         }
       ]
     }
