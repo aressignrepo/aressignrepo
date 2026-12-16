@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "AI Clothes Changer: AI Outfit",
+      "bundleIdentifier": "com.hung.ai.clothes.changer.outfit.generator",
+      "developerName": "Hung",
+      "subtitle": "AI-powered outfit changer with premium features unlocked",
+      "localizedDescription": "AI Clothes Changer: AI Outfit lets you swap outfits in photos using advanced artificial intelligence. This enhanced build unlocks premium features so you can instantly try different clothing styles, generate new looks, and transform your images with realistic results.\n\nThe app uses AI to detect clothing in your photos and replace it with a wide range of outfits, from casual wear to formal attire. With premium features unlocked, you get full access to all styles, high-resolution exports, and faster processing without limitations.\n\nEnjoy an ad-free experience and all pro tools included, making it easy to visualize new looks, create fashion content, or just have fun with AI-powered wardrobe changes.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15890.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.3",
+      "versionDate": "2026-12-16T20:35:23.332+00:00",
+      "versionDescription": "This version unlocks all premium features for AI-powered outfit changing, giving you full access to styles, high-quality exports, and an ad-free experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15891.ipa",
+      "size": 86522403,
+      "minOSVersion": "14.0",
+      "versions": [
+        {
+          "version": "1.3",
+          "date": "2026-12-16T20:35:23.332+00:00",
+          "localizedDescription": "This version unlocks all premium features for AI-powered outfit changing, giving you full access to styles, high-quality exports, and an ad-free experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15891.ipa",
+          "size": 86522403,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "Cutout Pro Passport",
       "bundleIdentifier": "com.cutoutpro.cut.out.passport.photo.maker.idphoto.visaphotomaker",
       "developerName": "Cutout Pro",
@@ -30956,38 +30982,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09823.ipa",
           "size": 92416959,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Live Photo Converter - Intolive",
-      "bundleIdentifier": "com.shipinshikuang.good",
-      "developerName": "Juanjuan Guo",
-      "subtitle": "Convert videos, images & GIFs to Live Photos with premium unlocked",
-      "localizedDescription": "Live Photo Converter - Intolive is a powerful tool that instantly transforms your ordinary videos, pictures, and GIFs into vivid animated Live Photos. This enhanced build unlocks all premium features, giving you full access to batch processing and direct saving to your photo library without any limitations.\n\nWith the premium features activated, you can convert videos, images, and GIFs into animated Live Photos with ease. The app supports batch processing, allowing you to convert multiple files at once, and saves them directly to your photo library for immediate use as dynamic wallpapers or for sharing on social media.\n\nEnjoy a user-friendly interface with zero learning curve, high-quality output up to 4K resolution, and a lightweight, efficient app that runs smoothly on your device. Whether you're creating personalized dynamic wallpapers or adding motion to your memories, this unlocked version provides the ultimate Live Photo conversion experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09824.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09826.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09828.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09827.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09825.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09829.jpg"
-      ],
-      "category": "Utilities",
-      "version": "5.3.7",
-      "versionDate": "2026-12-15T03:38:07.907+00:00",
-      "versionDescription": "Premium features activated. Convert videos, images, and GIFs into animated Live Photos with batch processing and direct saving to your photo library.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09830.ipa",
-      "size": 3687204,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "5.3.7",
-          "date": "2026-12-15T03:38:07.907+00:00",
-          "localizedDescription": "Premium features activated. Convert videos, images, and GIFs into animated Live Photos with batch processing and direct saving to your photo library.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09830.ipa",
-          "size": 3687204,
-          "minOSVersion": "10.0"
         }
       ]
     }
