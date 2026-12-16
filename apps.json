@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "ONE PIECE Bounty Rush",
+      "bundleIdentifier": "jp.co.bandainamcoent.BNEI0297",
+      "developerName": "Bandai Namco Entertainment Inc.",
+      "subtitle": "Modded 4v4 pirate battle with no cooldowns & speed boost",
+      "localizedDescription": "ONE PIECE Bounty Rush is a 4v4 real-time multiplayer treasure looting game set in the One Piece universe. This enhanced build includes a mod menu that removes skill cooldowns and adds a move speed multiplier, giving you a significant advantage in every match.\n\nWith no skill cooldowns, you can unleash character abilities continuously, and the adjustable move speed multiplier lets you rush to grab Berry coins faster than ever. The mod menu is accessible in-game, allowing you to toggle these features on or off as needed.\n\nEnjoy the full Bounty Rush experience with these powerful tweaks, perfect for players looking to dominate the arena and collect treasure effortlessly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17358.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17359.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17361.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17357.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17356.jpg"
+      ],
+      "category": "Games",
+      "version": "95000",
+      "versionDate": "2026-12-16T23:32:06.921+00:00",
+      "versionDescription": "Initial release of the modded build featuring no skill cooldown and a move speed multiplier.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17362.ipa",
+      "size": 232699834,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "95000",
+          "date": "2026-12-16T23:32:06.921+00:00",
+          "localizedDescription": "Initial release of the modded build featuring no skill cooldown and a move speed multiplier.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17362.ipa",
+          "size": 232699834,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Monster Legends KamoHacks",
       "bundleIdentifier": "es.socialpoint.MonsterCity",
       "developerName": "Socialpoint",
@@ -30929,38 +30960,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11408.ipa",
           "size": 194143530,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Twitch: Live Streaming",
-      "bundleIdentifier": "tv.twitch",
-      "developerName": "Twitch Interactive, Inc.",
-      "subtitle": "Ad-free Twitch with clip, stream, and VOD downloads",
-      "localizedDescription": "Twitch is the live streaming platform where millions gather to watch games, music, esports, podcasts, and IRL content. This enhanced build removes ads and adds powerful download tools so you can save your favorite moments directly from the app.\n\nWith this tweaked version, you can long-press to download clips, streams, and videos. You can also set a custom download duration from the tool's settings, giving you control over how much content is saved. Additionally, you can save profile pictures with a simple tap. Enjoy an uninterrupted, ad-free viewing experience while building your personal offline collection.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04864.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04865.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04868.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04867.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04866.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04869.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "32.5",
-      "versionDate": "2026-12-15T05:05:54.52+00:00",
-      "versionDescription": "This version includes ad removal and download enhancements: long-press to download clips, streams, and videos, with adjustable duration settings, plus the ability to save profile pictures.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11409.ipa",
-      "size": 213628713,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "32.5",
-          "date": "2026-12-15T05:05:54.52+00:00",
-          "localizedDescription": "This version includes ad removal and download enhancements: long-press to download clips, streams, and videos, with adjustable duration settings, plus the ability to save profile pictures.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11409.ipa",
-          "size": 213628713,
-          "minOSVersion": "16.4"
         }
       ]
     }
