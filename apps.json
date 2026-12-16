@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Train of Hope: Survival Game",
+      "bundleIdentifier": "com.samfinaco.tos",
+      "developerName": "Samfinaco LLC",
+      "subtitle": "Unlimited resources, hero XP, and free in-app purchases",
+      "localizedDescription": "Train of Hope is an immersive strategy and survival game set in a lush post-apocalyptic world where you command a train across a modern America engulfed by a dense, toxic jungle. This enhanced build includes unlimited resources and hero experience that increase instead of decrease, along with free in-app purchases, giving you the freedom to upgrade your train, gather supplies, and rescue survivors without grinding or spending.\n\nTransform your locomotive into a survival powerhouse with every upgrade, venture beyond your base to collect essential resources, build shelters, and fight plant-infected creatures and zombies. With unlimited resources and hero XP, you can progress faster, unlock new packs of thematic devices and decorations, and take on the brand-new board game event to win Nemesis, a powerful new character. The train is your lifeline—your only hope against nature's relentless growth.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15979.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15975.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15977.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15976.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15980.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15978.jpg"
+      ],
+      "category": "Games",
+      "version": "2.1.0",
+      "versionDate": "2026-12-16T20:47:57.041+00:00",
+      "versionDescription": "This version includes unlimited resources and hero experience that increase instead of decrease, plus free in-app purchases. It also adds new thematic device packs, decorations, and a board game event where you can win the powerful Nemesis character.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15981.ipa",
+      "size": 206329072,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-16T20:47:57.041+00:00",
+          "localizedDescription": "This version includes unlimited resources and hero experience that increase instead of decrease, plus free in-app purchases. It also adds new thematic device packs, decorations, and a board game event where you can win the powerful Nemesis character.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15981.ipa",
+          "size": 206329072,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "FREY: One-Tap Face Editor",
       "bundleIdentifier": "com.tickettothemoon.photo.frey",
       "developerName": "Ticket To The Moon",
@@ -30938,38 +30970,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09940.ipa",
           "size": 36829170,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Photoroom AI Photo & Video",
-      "bundleIdentifier": "com.dr1ven.eraser",
-      "developerName": "Photoroom",
-      "subtitle": "Premium unlocked AI photo editor with background removal",
-      "localizedDescription": "Photoroom is the AI-powered photo and video editor trusted by over 300 million users for creating professional product listings, marketing visuals, and video ads. This enhanced build unlocks all premium features, giving you full access to studio-quality AI tools without restrictions.\n\nWith premium features activated, you can remove backgrounds instantly, adjust colors, and generate professional product photos in seconds. Create AI fashion models, lifestyle images, ghost mannequins, flat lays, and product videos from a single photo. Batch edit your entire catalog with consistent results and connect to Shopify for seamless publishing.\n\nEnjoy unlimited access to Video Ad Maker, turning product photos into ready-to-share video ads with customizable styles, scripts, and AI actors. All premium capabilities are unlocked for a complete, ad-free editing experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09903.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09908.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09907.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09904.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09905.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09906.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2026.47.01",
-      "versionDate": "2026-12-15T03:42:30.616+00:00",
-      "versionDescription": "Premium features activated. Unlock all AI editing tools, background removal, and video ad creation without limitations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09909.ipa",
-      "size": 206072263,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "2026.47.01",
-          "date": "2026-12-15T03:42:30.616+00:00",
-          "localizedDescription": "Premium features activated. Unlock all AI editing tools, background removal, and video ad creation without limitations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09909.ipa",
-          "size": 206072263,
-          "minOSVersion": "18.0"
         }
       ]
     }
