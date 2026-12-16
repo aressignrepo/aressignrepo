@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lost Twins 2",
+      "bundleIdentifier": "com.playdew.losttwins2",
+      "developerName": "Playdew",
+      "subtitle": "Unlock full game and bonus coins in this puzzle adventure",
+      "localizedDescription": "Lost Twins 2 is a charming puzzle adventure where you guide Abi and Ben through a whimsical world, solving inventive puzzles by moving platforms and swapping tiles to create paths. This enhanced build includes a mod menu that unlocks the full game and grants bonus coins, giving you immediate access to the complete experience.\n\nTo unlock the full game, simply enter the shop, tap the Unlock Game purchase, and cancel the in-app purchase prompt. For bonus currency, do the same with the x10 Coins purchase. Note that only one feature should be enabled at a time. Enjoy the stress-free cerebral adventure with all content unlocked from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17384.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17385.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17387.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17388.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17386.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17389.jpg"
+      ],
+      "category": "Games",
+      "version": "1.5",
+      "versionDate": "2026-12-16T23:33:50.982+00:00",
+      "versionDescription": "Initial release of the modded build with unlock full game and bonus coins features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17390.ipa",
+      "size": 284122740,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.5",
+          "date": "2026-12-16T23:33:50.982+00:00",
+          "localizedDescription": "Initial release of the modded build with unlock full game and bonus coins features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17390.ipa",
+          "size": 284122740,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Contra Guns - KamoHacks",
       "bundleIdentifier": "com.edkongames.cgsg",
       "developerName": "Edkon Games GmbH",
@@ -30916,38 +30948,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11453.ipa",
           "size": 36415591,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Threads Plus",
-      "bundleIdentifier": "com.burbn.barcelona",
-      "developerName": "Instagram, Inc.",
-      "subtitle": "Ad-free Threads with privacy tweaks and custom themes",
-      "localizedDescription": "Threads Plus is an enhanced version of the Threads social app that brings a range of privacy and customization improvements. This build includes tweaks that disable autoplay for videos in the feed, block analytics tracking, and prevent screenshot detection, giving you more control over your experience.\n\nThe mod also lets you open links in an external browser, hide the Instagram button on profiles, and remove suggested accounts from your feed and profile. You can switch between multiple accent colors instantly and access a dedicated settings menu by long-pressing the home tab. All these features are designed to make your Threads experience cleaner and more private.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-04850.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04855.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04854.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04853.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04852.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-04851.jpg"
-      ],
-      "category": "Social",
-      "version": "459.0.0",
-      "versionDate": "2026-12-15T05:08:32.848+00:00",
-      "versionDescription": "Initial release of Threads Plus based on Threads 459.0.0, featuring autoplay control, analytics blocking, external browser link handling, hidden suggestions, screenshot detection blocking, theme colors, and a long-press settings shortcut.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11425.ipa",
-      "size": 140952834,
-      "minOSVersion": "16.3",
-      "versions": [
-        {
-          "version": "459.0.0",
-          "date": "2026-12-15T05:08:32.848+00:00",
-          "localizedDescription": "Initial release of Threads Plus based on Threads 459.0.0, featuring autoplay control, analytics blocking, external browser link handling, hidden suggestions, screenshot detection blocking, theme colors, and a long-press settings shortcut.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11425.ipa",
-          "size": 140952834,
-          "minOSVersion": "16.3"
         }
       ]
     }
