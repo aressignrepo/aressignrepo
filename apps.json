@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "My Little Pomodoro: Focus",
+      "bundleIdentifier": "net.devfloor.pomodor",
+      "developerName": "DEVFLOOR Co.,Ltd.",
+      "subtitle": "Unlimited tomatoes for endless focus and room decorating",
+      "localizedDescription": "My Little Pomodoro helps you stay focused and away from your phone while you concentrate, using the Pomodoro technique. Enjoy cozy music, build your own warm room, and let cute friends Pommi and Doro keep you company. This enhanced build includes a tweak that gives you unlimited tomatoes, so you can focus and decorate without ever running out.\n\nWith unlimited tomatoes, you can freely set focus time, short breaks, and long breaks without worrying about limits. The more you focus, the more you can decorate your room with new items. Enjoy emotional OST, piano tunes, and nature sounds to boost your concentration. Count your squats to stay healthy, and view your focus, rest, and exercise statistics easily. Customize character hair, skin, and eye colors, add a home screen widget, block other apps while focusing, and play music in the background.\n\nThis version includes the unlimited tomatoes tweak, allowing you to increase your tomato count instead of decreasing it. Focus longer, decorate more, and make your day more meaningful and fulfilling with Pommi and Doro by your side.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15999.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15997.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15996.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15995.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16000.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15998.jpg"
+      ],
+      "category": "Productivity",
+      "version": "2.15",
+      "versionDate": "2026-12-16T20:49:30.732+00:00",
+      "versionDescription": "This build includes the unlimited tomatoes tweak, letting you gain tomatoes instead of losing them. It also brings character customization, a home screen widget, app blocking during focus, new noise sounds, background music playback, and improved stability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16001.ipa",
+      "size": 151627331,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.15",
+          "date": "2026-12-16T20:49:30.732+00:00",
+          "localizedDescription": "This build includes the unlimited tomatoes tweak, letting you gain tomatoes instead of losing them. It also brings character customization, a home screen widget, app blocking during focus, new noise sounds, background music playback, and improved stability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16001.ipa",
+          "size": 151627331,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Baby Photo Editor: Pic Journal",
       "bundleIdentifier": "com.plusminusone.baby.journal.pregnancy.photo.editor",
       "developerName": "PlusMinusOne, Inc.",
@@ -30943,38 +30975,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09947.ipa",
           "size": 151764139,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Persona Beauty Camera",
-      "bundleIdentifier": "com.tickettothemoon.video.persona",
-      "developerName": "Ticket To The Moon, Inc.",
-      "subtitle": "AI-powered beauty camera with premium features unlocked",
-      "localizedDescription": "Persona Beauty Camera is an AI-powered photo and video editing app that helps you create stunning images and videos with professional beauty tools. This enhanced build unlocks all premium features, giving you full access to advanced AI editing capabilities without any restrictions.\n\nWith premium features activated, you can create images and videos in multiple ways using AI. Edit photos and videos professionally with AI-powered tools, apply beauty filters, retouch skin naturally, and adjust facial features to achieve your perfect look. The app supports iOS 17 and above, ensuring compatibility with the latest devices.\n\nEnjoy a seamless editing experience with a wide range of beauty filters, skin retouching options, and easy-to-use editing tools. Whether you want a natural glow or a bold glamorous look, Persona Beauty Camera provides everything you need to enhance your photos and videos effortlessly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09918.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09927.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09923.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09919.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09924.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09929.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "10.17.4",
-      "versionDate": "2026-12-15T03:43:14.797+00:00",
-      "versionDescription": "Premium features activated. Create images and videos using AI with professional editing tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09931.ipa",
-      "size": 180164587,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "10.17.4",
-          "date": "2026-12-15T03:43:14.797+00:00",
-          "localizedDescription": "Premium features activated. Create images and videos using AI with professional editing tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09931.ipa",
-          "size": 180164587,
-          "minOSVersion": "10.0"
         }
       ]
     }
