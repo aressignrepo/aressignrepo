@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Motion Blur - Photo Effect",
+      "bundleIdentifier": "studio.onepixel.motion-blur",
+      "developerName": "One Pixel Studio",
+      "subtitle": "Unlocked pro features and ad-free motion blur photo editor",
+      "localizedDescription": "Experience the next level of photographic creativity with Motion Blur - Photo Effect, a cutting-edge mobile app that redefines the art of capturing dynamic moments. This enhanced build unlocks all premium features and removes ads, so you can focus entirely on your creative work without interruptions.\n\nTransform your still photos into captivating moments with innovative motion blur effects. Simulate the feeling of speed, action, or fluidity, adding an extra layer of excitement to your images. The intuitive interface makes it easy for anyone to dive into motion blur photography, with all pro tools and settings fully accessible.\n\nEnjoy an ad-free experience with all paid features unlocked, allowing you to explore the full range of artistic possibilities without limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15421.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15423.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15424.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15422.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15425.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.2",
+      "versionDate": "2026-12-16T19:11:47.129+00:00",
+      "versionDescription": "Unlocked all premium features and removed ads for an uninterrupted creative experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15426.ipa",
+      "size": 1821297,
+      "minOSVersion": "16.0",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-16T19:11:47.129+00:00",
+          "localizedDescription": "Unlocked all premium features and removed ads for an uninterrupted creative experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15426.ipa",
+          "size": 1821297,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Frame Grabber",
       "bundleIdentifier": "de.arthurhammer.framegrabber",
       "developerName": "Appcano LLC",
@@ -30924,32 +30955,6 @@
           "localizedDescription": "Initial iOS release of Football Mini Stars version 1.0.0, supporting iPhone 16 and newer devices running iOS 26 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09281.ipa",
           "size": 140626590,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Whacking Hell!",
-      "bundleIdentifier": "org.nxnative.010041301f1a8000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch action game ported to iPhone 16 and newer",
-      "localizedDescription": "Whacking Hell! is a fast-paced action game originally built for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. This build runs on iOS 26.0 and above, delivering the full game experience on supported hardware.\n\nThis is a direct port of the Nintendo Switch title with no additional tweaks or modifications injected. It is intended for users with compatible devices who want to play Whacking Hell! on their iPhone.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09278.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T02:07:01.484+00:00",
-      "versionDescription": "Initial release of Whacking Hell! version 1.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09279.ipa",
-      "size": 608503975,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T02:07:01.484+00:00",
-          "localizedDescription": "Initial release of Whacking Hell! version 1.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09279.ipa",
-          "size": 608503975,
           "minOSVersion": "26.0"
         }
       ]
