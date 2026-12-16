@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Blazing Online",
+      "bundleIdentifier": "dev.blazingonline.gameapp",
+      "developerName": "Blazing Online",
+      "subtitle": "Naruto RPG with damage, defense & unlimited jutsu mods",
+      "localizedDescription": "Blazing Online is a Naruto Shippuden-inspired online RPG where you build a ninja, master jutsu, and battle through a persistent world. This enhanced build includes a built-in mod menu that unlocks powerful combat advantages for your character.\n\nThe mod menu adds a Damage Multiplier to boost your attack power, a Defense Multiplier to increase your damage resistance, and Unlimited Skills so you can use every jutsu without restriction. These tweaks are injected directly into the game and can be adjusted on the fly, giving you full control over your combat performance.\n\nWhether you are grinding missions, dueling other players, or exploring the world, this tweaked version lets you push your ninja to the limit with customizable multipliers and unrestricted skill usage.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17238.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "2.28.0",
+      "versionDate": "2026-12-16T23:19:57.092+00:00",
+      "versionDescription": "Updated to version 2.28.0 with the KamoHacks mod menu featuring Damage Multiplier, Defense Multiplier, and Unlimited Skills.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17239.ipa",
+      "size": 96045891,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.28.0",
+          "date": "2026-12-16T23:19:57.092+00:00",
+          "localizedDescription": "Updated to version 2.28.0 with the KamoHacks mod menu featuring Damage Multiplier, Defense Multiplier, and Unlimited Skills.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17239.ipa",
+          "size": 96045891,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Infinite Lives - KamoHacks",
       "bundleIdentifier": "com.MDickie.InfiniteLives",
       "developerName": "MDickie Limited",
@@ -30948,38 +30974,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11240.ipa",
           "size": 251977354,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Secret Photo Vault Keepsafe",
-      "bundleIdentifier": "com.keepsafe.KeepSafe",
-      "developerName": "KeepSafe Software, Inc",
-      "subtitle": "Premium unlocked photo vault with PIN, fingerprint & encryption",
-      "localizedDescription": "Secret Photo Vault Keepsafe is a trusted photo locker and album vault that protects your personal photos and videos with PIN protection, fingerprint touch ID, and military-grade encryption. This enhanced build unlocks premium features so you can secure your private memories and important documents without limitations.\n\nWith premium features activated, you can organize your photos and videos into private albums with an easy-to-use interface, protect sensitive documents like IDs and credit cards, and free up storage space on your phone. The app provides a smooth, beautiful design for viewing and managing your private media.\n\nEnjoy the full privacy and security experience with all premium capabilities unlocked in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11264.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11267.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11269.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11265.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11266.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11268.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "13.32.0",
-      "versionDate": "2026-12-15T04:53:19.265+00:00",
-      "versionDescription": "Premium features activated in version 13.32.0.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11270.ipa",
-      "size": 98019579,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "13.32.0",
-          "date": "2026-12-15T04:53:19.265+00:00",
-          "localizedDescription": "Premium features activated in version 13.32.0.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11270.ipa",
-          "size": 98019579,
-          "minOSVersion": "10.0"
         }
       ]
     }
