@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Idle Ninja Online KamoHacks",
+      "bundleIdentifier": "com.puzzlemonsters.growninja",
+      "developerName": "UnionJam",
+      "subtitle": "Idle Ninja Online with hit multiplier, no cooldown, and more",
+      "localizedDescription": "Idle Ninja Online is a relaxing idle RPG where you grow a ninja, collect powerful shurikens, and team up with friends for raids. This enhanced build includes a mod menu that unlocks powerful cheats to accelerate your progress and customize your gameplay.\n\nThe mod menu offers a Hit Count Multiplier to increase your damage output, a Move Speed Multiplier for faster exploration, and the ability to disable enemy skills for easier battles. You can also remove skill cooldowns and mana costs, allowing you to spam abilities without limits. These tweaks are designed to give you an edge in both solo and multiplayer modes.\n\nEnjoy the core game with these added advantages, and continue to collect shurikens, upgrade pets, and conquer new realms with your guild.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17539.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17544.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17543.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17542.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17540.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17541.jpg"
+      ],
+      "category": "Games",
+      "version": "2.770",
+      "versionDate": "2026-12-16T23:47:57.634+00:00",
+      "versionDescription": "Updated to version 2.770 with the KamoHacks mod menu featuring hit count multiplier, enemy skill disable, move speed multiplier, no skill cooldown, and no mana skills.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17545.ipa",
+      "size": 164469522,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.770",
+          "date": "2026-12-16T23:47:57.634+00:00",
+          "localizedDescription": "Updated to version 2.770 with the KamoHacks mod menu featuring hit count multiplier, enemy skill disable, move speed multiplier, no skill cooldown, and no mana skills.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17545.ipa",
+          "size": 164469522,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Endless Wander - KamoHacks",
       "bundleIdentifier": "com.FirstPickStudios.Endless-Wander",
       "developerName": "First Pick Studios",
@@ -30897,38 +30929,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11621.ipa",
           "size": 35131174,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "TapeKit - Lab of Top Widgets & GIF",
-      "bundleIdentifier": "com.widget-kid",
-      "developerName": "Pavel Serdziukou",
-      "subtitle": "Premium unlocked widget maker with GIF, video, photo & clock widgets",
-      "localizedDescription": "TapeKit lets you customize your iPhone or iPad home screen with creative widgets like GIFs, videos, photos, and clocks. This enhanced build unlocks all premium features, so you can access the full widget library and customization options without any restrictions.\n\nWith premium activated, you can bring your favorite animations to life using GIPHY's massive library, add dynamic video clips, showcase your best photos, and choose from a variety of clock designs. Personalize calendars with themes like anime, gaming, or minimalistic styles, and enjoy longer GIF loops with pinch-to-zoom trimming.\n\nSimply tap Restore Purchases to activate the premium features and start transforming your device into a unique creative canvas.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11594.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11597.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11599.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11596.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11598.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11595.jpg"
-      ],
-      "category": "Utilities",
-      "version": "3.6.0",
-      "versionDate": "2026-12-15T05:16:51.791+00:00",
-      "versionDescription": "Premium features activated. Tap Restore Purchases to unlock all widget customization options.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11600.ipa",
-      "size": 138744642,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "3.6.0",
-          "date": "2026-12-15T05:16:51.791+00:00",
-          "localizedDescription": "Premium features activated. Tap Restore Purchases to unlock all widget customization options.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11600.ipa",
-          "size": 138744642,
-          "minOSVersion": "16.0"
         }
       ]
     }
