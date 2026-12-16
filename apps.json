@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Pachinko RPG - Tower Defense",
+      "bundleIdentifier": "com.game.pachinkorpg",
+      "developerName": "SayGames LTD",
+      "subtitle": "Modded pachinko tower defense with cheats and no ads",
+      "localizedDescription": "Pachinko RPG - Tower Defense blends pachinko physics with tower defense strategy as you guide a hero along the wall and drop balls into a pin field to trigger chain reactions against the undead. This enhanced build includes a mod menu that unlocks powerful cheats and removes advertisements for a smoother experience.\n\nThe mod menu lets you add coins to boost your balance, enable no death to protect your hero from enemy damage, and increase damage for stronger hits. You can also instantly clear all enemies in the current wave, jump directly to the boss fight, or claim an immediate victory by defeating the boss. For faster progression, force level up or add five levels at once. All ads are removed, so you can play without interruptions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16203.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16205.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16204.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16206.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16207.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16208.jpg"
+      ],
+      "category": "Games",
+      "version": "1.3.7",
+      "versionDate": "2026-12-16T21:18:41.308+00:00",
+      "versionDescription": "Version 1.3.7 includes the full mod menu with coin addition, no death, damage boost, wave clear, boss skip, instant win, level up options, and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16209.ipa",
+      "size": 176558485,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.3.7",
+          "date": "2026-12-16T21:18:41.308+00:00",
+          "localizedDescription": "Version 1.3.7 includes the full mod menu with coin addition, no death, damage boost, wave clear, boss skip, instant win, level up options, and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16209.ipa",
+          "size": 176558485,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Letsy: Try On Outfits with AI",
       "bundleIdentifier": "com.metacortext.letsy",
       "developerName": "Metacortext",
@@ -30913,38 +30945,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10215.ipa",
           "size": 32126367,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Prayer Times Pro: Athan, Quran",
-      "bundleIdentifier": "com.islamalimi",
-      "developerName": "Mobilegion Software",
-      "subtitle": "Premium unlocked: Quran, mosque finder, Qibla & adhan",
-      "localizedDescription": "Prayer Times Pro is a comprehensive Islamic app that provides accurate prayer times, Qibla direction, the Holy Quran, and Ramadan features. This enhanced build unlocks all premium features, giving you full access to the complete Quran with translations and recitations, a mosque finder to locate the nearest mosques, precise adhan times, and Qibla direction.\n\nWith premium activated, you can read the Holy Quran with multiple translations and audio recitations, search for nearby mosques, get accurate prayer time notifications, and determine the Qibla direction from anywhere. The app also includes Live Activity support, widgets, and Apple Watch integration for seamless prayer tracking.\n\nEnjoy an ad-free experience with all advanced features unlocked, including Ramadan mode, fasting tracker, and customizable adhan notifications, making it easier to stay connected to your faith throughout the day.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10195.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10197.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10193.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10194.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10198.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10196.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "3.0.5",
-      "versionDate": "2026-12-15T03:58:58.738+00:00",
-      "versionDescription": "Premium features activated. Includes Quran with translations and recitations, mosque finder, adhan times, and Qibla direction.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10200.ipa",
-      "size": 152459060,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.0.5",
-          "date": "2026-12-15T03:58:58.738+00:00",
-          "localizedDescription": "Premium features activated. Includes Quran with translations and recitations, mosque finder, adhan times, and Qibla direction.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10200.ipa",
-          "size": 152459060,
-          "minOSVersion": "15.0"
         }
       ]
     }
