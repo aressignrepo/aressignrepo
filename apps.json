@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Husk",
+      "subtitle": "Android & PS4 emulator for iOS with JIT and shader cache",
+      "localizedDescription": "Husk is a powerful emulator for iOS that lets you run Android apps and games as well as PlayStation 4 titles on your iPhone or iPad. This version 3.0 introduces a console-style home screen, a redesigned library interface, and a proper first-run experience with a full setup guide and optional walkthrough. It also adds support for PS4 games, including the ability to install PKG files, folders of PKGs, or extracted game folders, with updates installed alongside their games. Tested titles include Bloodborne, Minecraft: PlayStation 4 Edition, and Sonic Mania.\n\nThe Android emulator side brings 366 newly working games, unofficial ports such as Sonic Robo Blast 2, Nethack, and PokeWilds, and support for Godot 4. Store downloads now include OBB files, typing works in all games, and optional language fonts (Chinese, Japanese, and more) are available. Shader caching keeps shaders between launches for smoother performance, and the iOS keyboard opens automatically when a game requires keyboard input. Additional improvements include numerous bug fixes, fully completed TrollStore JIT support, and iOS 15.5 compatibility. A developer certificate is required to use the emulator.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17427.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17432.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17431.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17429.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17428.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17430.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.0.0",
+      "versionDate": "2026-12-16T23:38:26.763+00:00",
+      "versionDescription": "Version 3.0 adds a console-style home screen, new library UI, proper first-run setup with guide, PS4 game support, 366 newly working Android games, Godot 4, OBB downloads, improved typing, optional language fonts, shader cache, TrollStore JIT completion, and iOS 15.5 support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17438.ipa",
+      "size": 142801722,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-16T23:38:26.763+00:00",
+          "localizedDescription": "Version 3.0 adds a console-style home screen, new library UI, proper first-run setup with guide, PS4 game support, 366 newly working Android games, Godot 4, OBB downloads, improved typing, optional language fonts, shader cache, TrollStore JIT completion, and iOS 15.5 support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17438.ipa",
+          "size": 142801722,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Travel Town - KamoHacks",
       "bundleIdentifier": "io.randomco.travel",
       "developerName": "Moon Active",
@@ -30909,38 +30941,6 @@
           "localizedDescription": "Premium features activated in version 1.6.70. Enjoy full access to real-time signals, strategies, and market insights.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11490.ipa",
           "size": 56699330,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Crypto Signals & Trade Signals",
-      "bundleIdentifier": "com.temtek.csapp",
-      "developerName": "CSTechnology LLC",
-      "subtitle": "Premium unlocked AI crypto signals, alerts & market insights",
-      "localizedDescription": "Crypto Signals & Trade Signals is an advanced AI-powered trading signals app designed to help traders maximize profits in the cryptocurrency market. This enhanced build unlocks all premium features, giving you full access to real-time tracking of stocks, gold, and global indices, along with buy/sell signals and instant alerts to help you seize opportunities.\n\nWith premium activated, you can receive highly accurate SPOT and FUTURES trading signals powered by advanced AI and machine learning algorithms, covering Bitcoin, Ethereum, Solana, and over 100 altcoins. The app provides investment strategies, advisory services, and daily market insights, enabling you to make more professional and systematic decisions.\n\nStay ahead of the market with real-time crypto alerts, price alerts, take profit and stop loss triggers, and AI-powered BTC sentiment analysis. The dashboard includes live Bitcoin and Ethereum prices, Fear & Greed Index, market cap, BTC dominance, long/short ratio by exchange, and open interest tracking.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11472.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11475.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11474.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11473.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11476.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11471.jpg"
-      ],
-      "category": "Finance",
-      "version": "6.1.8",
-      "versionDate": "2026-12-15T05:10:20.921+00:00",
-      "versionDescription": "Premium features activated. Includes real-time tracking, buy/sell signals, instant alerts, investment strategies, and daily market insights.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11477.ipa",
-      "size": 24786539,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "6.1.8",
-          "date": "2026-12-15T05:10:20.921+00:00",
-          "localizedDescription": "Premium features activated. Includes real-time tracking, buy/sell signals, instant alerts, investment strategies, and daily market insights.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11477.ipa",
-          "size": 24786539,
           "minOSVersion": "10.0"
         }
       ]
