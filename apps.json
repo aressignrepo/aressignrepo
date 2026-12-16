@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Watermark Maker & Photo Video",
+      "bundleIdentifier": "com.foonaiapps.watermarker",
+      "developerName": "Eilon Krauthammer",
+      "subtitle": "Unlocked watermark maker for photos and videos",
+      "localizedDescription": "Watermark Maker & Photo Video lets you easily add text, images, or your own handwritten signature to photos and videos, making your media truly yours. This enhanced build unlocks all premium features and skips the payment screen, giving you full access to every watermarking tool without restrictions.\n\nCreate unique watermarks with customizable text options including fonts, colors, opacity, and shadows. Add your own images or signatures as watermarks, and apply them to any photo or video. The app is designed to be simple and intuitive, so you can protect and personalize your content in seconds.\n\nWith all features unlocked, you can use every watermarking capability without limitations. Whether you need to brand your social media posts, protect your photography, or add a personal touch to your videos, this version provides the complete toolkit for free.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15700.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15702.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15703.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15699.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15701.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.01",
+      "versionDate": "2026-12-16T20:08:23.454+00:00",
+      "versionDescription": "Unlocked all premium features and bypassed the payment screen for full access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15704.ipa",
+      "size": 21674757,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.01",
+          "date": "2026-12-16T20:08:23.454+00:00",
+          "localizedDescription": "Unlocked all premium features and bypassed the payment screen for full access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15704.ipa",
+          "size": 21674757,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Blemish Remover Face Retouch",
       "bundleIdentifier": "com.eilon.RemovePimples",
       "developerName": "Eilon Krauthammer",
@@ -30890,37 +30921,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09673.ipa",
           "size": 46786001,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "PXPlay Remote Play",
-      "bundleIdentifier": "com.grill.psplay",
-      "developerName": "Florian Grill",
-      "subtitle": "Premium unlocked remote play with 4K upscaling & low latency",
-      "localizedDescription": "PXPlay lets you stream and play your console games remotely on iPhone, iPad, and Apple TV with high quality, minimal latency, full controller support, and 3D spatial audio. This enhanced build unlocks all premium features, so you can enjoy the complete remote play experience without restrictions.\n\nWith premium activated, you get access to advanced capabilities like 4K and 2K upscaling, smooth low-latency streaming over Wi-Fi or mobile data, and full support for external controllers. Play titles like GTA V, Fortnite, The Last of Us, FIFA, and more from anywhere.\n\nThis version includes stability fixes, iCloud settings sync, improved UI navigation, and external display support with Metal or MetalFX upscaling. All premium features are unlocked and ready to use.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09678.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09674.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09675.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09676.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09677.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "3.1.0",
-      "versionDate": "2026-12-15T02:40:59.625+00:00",
-      "versionDescription": "Premium features activated. Includes external display fixes, iCloud sync, UI improvements, and stability enhancements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09679.ipa",
-      "size": 23653680,
-      "minOSVersion": "14",
-      "versions": [
-        {
-          "version": "3.1.0",
-          "date": "2026-12-15T02:40:59.625+00:00",
-          "localizedDescription": "Premium features activated. Includes external display fixes, iCloud sync, UI improvements, and stability enhancements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09679.ipa",
-          "size": 23653680,
-          "minOSVersion": "14"
         }
       ]
     }
