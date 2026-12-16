@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "BandLab – Music Maker & Beats",
+      "bundleIdentifier": "com.bandlab.bandlab.iphone",
+      "developerName": "BandLab Singapore Pte Ltd",
+      "subtitle": "Unlocked music maker with pro features and beats",
+      "localizedDescription": "BandLab is a powerful mobile music studio that lets you record vocals, make beats, mix demos, and collaborate with creators worldwide. This enhanced build unlocks premium features so you can create, share, and discover music without limits.\n\nWith the pro features unlocked, you get access to exclusive creation tools, AI-powered features, and advanced instruments that are normally reserved for BandLab Membership. Enjoy a seamless music-making experience with all the premium capabilities enabled.\n\nCreate release-ready tracks, explore a wide range of virtual instruments, and connect with a global community of musicians. Whether you're a beginner or a pro, this unlocked version gives you everything you need to bring your musical ideas to life.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15351.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15354.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15353.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15350.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15352.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15355.jpg"
+      ],
+      "category": "Music & Audio",
+      "version": "10.98.0",
+      "versionDate": "2026-12-16T18:56:12.426+00:00",
+      "versionDescription": "Unlocked pro features and premium tools for unlimited music creation.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15356.ipa",
+      "size": 111809138,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "10.98.0",
+          "date": "2026-12-16T18:56:12.426+00:00",
+          "localizedDescription": "Unlocked pro features and premium tools for unlimited music creation.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15356.ipa",
+          "size": 111809138,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "AI Logo Generator Brand Maker",
       "bundleIdentifier": "com.havu.ai.logo.maker",
       "developerName": "Ha Vu Thi",
@@ -30871,32 +30903,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08605.ipa",
           "size": 33857837,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Drama Slayer TV",
-      "bundleIdentifier": "com.drama.games.tv",
-      "developerName": "Drama Slayer",
-      "subtitle": "Stream movies and series with premium features unlocked",
-      "localizedDescription": "Drama Slayer TV is a streaming app for watching movies and TV series. This enhanced build unlocks all premium features, giving you full access to the entire library without restrictions.\n\nEnjoy unlimited streaming of movies and series with all premium perks enabled. The app has been optimized for stability with crash fixes applied, ensuring smooth playback on iOS 10.0 and later. All premium features are open, so you can browse and watch without any paywalls or limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1237/icon/APP-1237-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "10",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 10 includes all premium features unlocked, along with crash fixes for a smoother streaming experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08614.ipa",
-      "size": 29499258,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "10",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 10 includes all premium features unlocked, along with crash fixes for a smoother streaming experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08614.ipa",
-          "size": 29499258,
-          "minOSVersion": "10.0"
         }
       ]
     }
