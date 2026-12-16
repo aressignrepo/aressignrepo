@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Pirates of the Caribbean: ToW KamoHacks",
+      "bundleIdentifier": "com.joycity.potc",
+      "developerName": "JOYCITY Corp",
+      "subtitle": "Pirate strategy game with battle speed, one-hit kills, and unlimited resources.",
+      "localizedDescription": "Pirates of the Caribbean: ToW is a pirate strategy game where you build fleets, recruit pirates, and battle across the Caribbean. This enhanced build includes a mod menu with powerful cheats to accelerate your progress and dominate the seas.\n\nThe mod menu offers Battle Speed to accelerate combat encounters, Fortress One Hit Kill to defeat fortress enemies instantly, Free Cannons for cost-free cannon use, Unlimited Bomber for unlimited bomber deployment, and Force Stage Win to guarantee victory on any fortress stage. In Blast mode, you get Unlimited Turns, Instant Stage Clear, Never Fail, and Unlimited Items, allowing you to play indefinitely without depletion.\n\nThese cheats are designed to make gameplay faster and more enjoyable, letting you focus on strategy and exploration without resource constraints.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16613.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16612.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16614.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16617.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16616.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16615.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.372",
+      "versionDate": "2026-12-16T22:01:03.359+00:00",
+      "versionDescription": "Initial release of the modded build with all hack features enabled, including battle speed, fortress cheats, and Blast mode enhancements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16618.ipa",
+      "size": 450279348,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.372",
+          "date": "2026-12-16T22:01:03.359+00:00",
+          "localizedDescription": "Initial release of the modded build with all hack features enabled, including battle speed, fortress cheats, and Blast mode enhancements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16618.ipa",
+          "size": 450279348,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Setto: Photo Presets Filters",
       "bundleIdentifier": "com.pinsotech.photopresetedit",
       "developerName": "Pinso, Inc.",
@@ -30914,38 +30946,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10650.ipa",
           "size": 44706259,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "VideoLUT",
-      "bundleIdentifier": "com.xcstudio.LUT-Master",
-      "developerName": "Enrique Garcia",
-      "subtitle": "Premium unlocked color grading with 6000+ LUTs",
-      "localizedDescription": "VideoLUT is a professional color grading app for videos and photos, offering thousands of ready-made LUTs and powerful tools to create custom filters. This enhanced build unlocks all premium features, giving you full access to the complete LUT library and advanced editing capabilities without restrictions.\n\nWith premium activated, you can import and export LUT files in over 20 formats, use LUTs live while recording or editing, and seamlessly integrate with professional editing software like DaVinci Resolve and LumaFusion. The app includes 217 film emulations such as Kodak Portra, Kodachrome, Ektar, Fuji Velvia, Provia, Ilford HP5, and Tri-X.\n\nCreate your own custom filters, apply cinematic color grades with ease, and export your work in float .cube, .3dl, and .look formats. Whether you are a professional filmmaker or a casual iPhone photographer, this unlocked version provides the ultimate creative control for stunning results.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10642.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10637.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10639.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10640.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10641.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10638.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.61",
-      "versionDate": "2026-12-15T04:21:08.332+00:00",
-      "versionDescription": "Premium features activated. Full access to all LUTs, import/export options, and live recording filters.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10643.ipa",
-      "size": 104802807,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "4.61",
-          "date": "2026-12-15T04:21:08.332+00:00",
-          "localizedDescription": "Premium features activated. Full access to all LUTs, import/export options, and live recording filters.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10643.ipa",
-          "size": 104802807,
-          "minOSVersion": "16.6"
         }
       ]
     }
