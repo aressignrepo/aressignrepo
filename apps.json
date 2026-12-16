@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Husk",
+      "subtitle": "Android & PS4 emulator for iOS with Play without JIT",
+      "localizedDescription": "Husk is a powerful emulator for iOS that lets you run Android apps and games as well as PS4 titles on your iPhone or iPad. This enhanced build includes the latest 3.2.1 update with a new Play without JIT mode, improved game compatibility, and a built-in PS4 emulation layer.\n\nThe standout feature is Play without JIT, which allows most translation-layer games to run without a debugger or StikJIT. Simply enable it in Settings, import the certificate SideStore or AltStore installed Husk with (or a .p12 file), and Husk will convert the game's libraries on first launch. After that, games start normally. StikJIT remains available if you prefer it. This build also brings major compatibility improvements: Unity 6 games such as Flying Gorilla and Deep Rock Galactic Survivor get further, OpenGL ES 3.1 requests no longer crash on launch, Unity games loading Firebase or extra plugins through UnityPlayer.loadLibrary now start, Minecraft's large libraries load, Python-for-Android games convert bundled libraries, and games that JIT their own code (LuaJIT, PCRE2) fall back gracefully instead of requiring Husk's JIT.\n\nAdditional fixes include certificate passwords (including empty ones) now working correctly, compatibility reports waiting if the site is down before sending, and numerous stability improvements under Play without JIT so Unity and C++ games don't crash on the first exception. Note that some games still require JIT, Hollow Knight and Cuphead currently have no sound, some titles like Disco Elysium and Muse Dash don't accept touch input, 32-bit only apps don't run, and full Android emulation remains slow and crashy—use Play without JIT or the translation layer for games. A developer certificate is required for iOS 27 if you want to enable built-in JIT without a computer.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17143.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17145.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17146.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17148.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17144.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17147.jpg"
+      ],
+      "category": "Utilities",
+      "version": "3.2.1",
+      "versionDate": "2026-12-16T23:04:11.913+00:00",
+      "versionDescription": "Version 3.2.1 introduces Play without JIT, allowing most translation-layer games to run without a debugger or StikJIT. It also improves compatibility with Unity 6 games, OpenGL ES 3.1 requests, Firebase/plugin loading, Minecraft libraries, and Python-for-Android games, while fixing certificate password handling and stability under Play without JIT.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17149.ipa",
+      "size": 142904836,
+      "minOSVersion": "15.5",
+      "versions": [
+        {
+          "version": "3.2.1",
+          "date": "2026-12-16T23:04:11.913+00:00",
+          "localizedDescription": "Version 3.2.1 introduces Play without JIT, allowing most translation-layer games to run without a debugger or StikJIT. It also improves compatibility with Unity 6 games, OpenGL ES 3.1 requests, Firebase/plugin loading, Minecraft libraries, and Python-for-Android games, while fixing certificate password handling and stability under Play without JIT.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17149.ipa",
+          "size": 142904836,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "GTA V Port",
       "bundleIdentifier": "io.github.playgta5ios.app",
       "developerName": "KamoHacks",
@@ -30945,38 +30977,6 @@
           "localizedDescription": "Premium features activated in version 1.163. Unlock exercise learning and sports training content.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11162.ipa",
           "size": 53582317,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "QIMA Value - Trading Signals",
-      "bundleIdentifier": "com.qima.finance",
-      "developerName": "QIMA Techhub Limited",
-      "subtitle": "Premium trading signals for stocks, gold & indices",
-      "localizedDescription": "QIMA Value is a comprehensive investment tool covering US stocks, gold, and global indices. This enhanced build activates premium features, giving you full access to real-time tracking, buy and sell signals, and instant alerts so you can seize market opportunities as they happen.\n\nWith premium unlocked, you get professional investment strategies, advisory services, and daily market insights. The app helps you make more professional and systematic decisions by explaining not just what to buy, but why to buy it.\n\nMonitor real-time signals based on multi-dimensional strategic models, receive instant notifications when opportunities appear, and follow major markets including the S&P 500 and Nasdaq with continuous updates.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11149.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11153.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11150.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11151.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11152.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11154.jpg"
-      ],
-      "category": "Finance",
-      "version": "1.6.81",
-      "versionDate": "2026-12-15T04:49:02.473+00:00",
-      "versionDescription": "Premium features activated in version 1.6.81. Enjoy full access to real-time signals, professional strategies, and daily market insights.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11155.ipa",
-      "size": 54444641,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.6.81",
-          "date": "2026-12-15T04:49:02.473+00:00",
-          "localizedDescription": "Premium features activated in version 1.6.81. Enjoy full access to real-time signals, professional strategies, and daily market insights.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11155.ipa",
-          "size": 54444641,
           "minOSVersion": "10.0"
         }
       ]
