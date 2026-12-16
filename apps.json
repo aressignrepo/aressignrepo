@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Adobe Premiere: Video Editor",
+      "bundleIdentifier": "com.adobe.premiere.ios",
+      "developerName": "Adobe Inc.",
+      "subtitle": "Unlocked Premium video editor with AI tools & no watermark",
+      "localizedDescription": "Adobe Premiere mobile is a fast, AI-powered video editor built for creators who want professional results without complexity. This enhanced build unlocks the full Premium subscription, giving you access to all advanced editing tools, AI features, and exclusive content with no ads or watermarks.\n\nWith the Premium tier unlocked, you can edit on a precise multi-track timeline, apply AI-powered enhancements, and access Adobe's extensive library of free assets, templates, and sound effects. The app includes studio-quality audio tools, auto captions, and keyframe presets for polished animations. Simply sign in with any account, select the highest plan, and the Premium features will be activated after restarting the app.\n\nEnjoy a seamless editing experience with all Premium benefits available from the start, including advanced AI video generation, exclusive templates, and the ability to export without watermarks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12427.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12431.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12426.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12429.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12428.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12430.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "26.26.0",
+      "versionDate": "2026-12-16T18:27:53.114+00:00",
+      "versionDescription": "Unlocked premium features with ad-free experience. Includes custom keyframe ease curves, text format panel, and caption highlighting.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15295.ipa",
+      "size": 121395456,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "26.26.0",
+          "date": "2026-12-16T18:27:53.114+00:00",
+          "localizedDescription": "Unlocked premium features with ad-free experience. Includes custom keyframe ease curves, text format panel, and caption highlighting.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15295.ipa",
+          "size": 121395456,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "Adobe Lightroom for iPad",
       "bundleIdentifier": "com.adobe.lrmobile",
       "developerName": "Adobe Inc.",
@@ -15144,38 +15176,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12439.ipa",
           "size": 97179677,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Adobe Premiere: Video Editor",
-      "bundleIdentifier": "com.adobe.premiere.ios",
-      "developerName": "Adobe Inc.",
-      "subtitle": "Unlocked Premium video editor with AI tools & no watermark",
-      "localizedDescription": "Adobe Premiere mobile is a fast, AI-powered video editor built for creators who want professional results without complexity. This enhanced build unlocks the full Premium subscription, giving you access to all advanced editing tools, AI features, and exclusive content with no ads or watermarks.\n\nWith the Premium tier unlocked, you can edit on a precise multi-track timeline, apply AI-powered enhancements, and access Adobe's extensive library of free assets, templates, and sound effects. The app includes studio-quality audio tools, auto captions, and keyframe presets for polished animations. Simply sign in with any account, select the highest plan, and the Premium features will be activated after restarting the app.\n\nEnjoy a seamless editing experience with all Premium benefits available from the start, including advanced AI video generation, exclusive templates, and the ability to export without watermarks.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12427.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12431.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12426.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12429.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12428.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12430.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "26.25.0",
-      "versionDate": "2026-12-15T08:16:29.284+00:00",
-      "versionDescription": "This version includes the Premium subscription unlock, providing access to all advanced editing tools, AI features, and exclusive content without ads or watermarks.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12432.ipa",
-      "size": 118965548,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "26.25.0",
-          "date": "2026-12-15T08:16:29.284+00:00",
-          "localizedDescription": "This version includes the Premium subscription unlock, providing access to all advanced editing tools, AI features, and exclusive content without ads or watermarks.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12432.ipa",
-          "size": 118965548,
-          "minOSVersion": "18.0"
         }
       ]
     },
