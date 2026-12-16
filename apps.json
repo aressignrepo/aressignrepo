@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Favela Zombie Shooter",
+      "bundleIdentifier": "org.nxnative.010088e01ce94000",
+      "developerName": "NXNative",
+      "subtitle": "Nintendo Switch zombie shooter ported for iPhone 16 and newer",
+      "localizedDescription": "Favela Zombie Shooter is a fast-paced zombie survival shooter originally built for Nintendo Switch, now packaged as an IPA for iPhone 16 and newer devices. Fight through infested favela streets, manage your weapons and ammo, and survive relentless waves of the undead in a compact action experience.\n\nThis build is a direct Nintendo Switch game port with no additional tweaks or modifications. It requires iOS 26.0 or later and is intended for iPhone 16 and newer hardware. Expect the original Switch gameplay, controls adapted for touch, and the same intense zombie-shooting action.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15286.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.0",
+      "versionDate": "2026-12-16T18:23:43.423+00:00",
+      "versionDescription": "Initial release of Favela Zombie Shooter version 1.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15287.ipa",
+      "size": 680830895,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-16T18:23:43.423+00:00",
+          "localizedDescription": "Initial release of Favela Zombie Shooter version 1.0 for iPhone 16 and newer devices running iOS 26.0 or later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15287.ipa",
+          "size": 680830895,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "InFrame - Photo Editor Collage",
       "bundleIdentifier": "com.snaperfect.inframe",
       "developerName": "INFRAME CO., LIMITED",
@@ -30843,32 +30869,6 @@
           "localizedDescription": "Premium features unlocked for full access to all training content and tools.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026/FILE-04162.ipa",
           "size": 87748788,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Oslive Journey",
-      "bundleIdentifier": "com.beuto.jogging",
-      "developerName": "Oslive",
-      "subtitle": "Ad-free movies and series streaming app",
-      "localizedDescription": "Oslive Journey is a streaming app for watching movies and TV series. This build removes advertisements so you can browse and start watching without interruptions.\n\nWhen you open the app, simply wait a few seconds and it will automatically take you to the movies and series section. The interface stays focused on browsing and playback, with no ad banners or pop-ups getting in the way.\n\nThis version is designed for smooth, ad-free access to the movie and series catalog, making it quicker to find something to watch and get straight to playback.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1245/icon/APP-1245-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "2.0",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Version 2.0 removes advertisements and automatically directs users to the movies and series section after a short wait on launch.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08633.ipa",
-      "size": 18113774,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.0",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Version 2.0 removes advertisements and automatically directs users to the movies and series section after a short wait on launch.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08633.ipa",
-          "size": 18113774,
           "minOSVersion": "10.0"
         }
       ]
