@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Narin: Secrets of Dwarvenia",
+      "bundleIdentifier": "com.OsOs.Narin",
+      "developerName": "1Der Entertainment",
+      "subtitle": "Unlimited gems, gold, and inventory items in this action RPG",
+      "localizedDescription": "Narin: Secrets of Dwarvenia is a fast-paced 2.5D action RPG where you become a brave dwarf warrior on a quest to liberate Dwarvenia from invading goblins, trolls, and monstrous creatures. This enhanced build includes a mod menu that unlocks unlimited resources, letting you spend gems freely on upgrades and unlocks, purchase gear and equipment without limits using unlimited gold, and carry and store everything you collect with unlimited inventory items.\n\nMaster tactical combat with powerful axes and a crossbow, exploring five unique regions and completing challenging quests. Level up Narin, improve his attributes, and upgrade your equipment to prepare for increasingly dangerous battles. With unlimited gems, gold, and inventory items, you can fully customize your warrior and enjoy the adventure without resource constraints.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17015.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17012.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17017.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17016.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17013.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17014.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.382",
+      "versionDate": "2026-12-16T22:44:40.152+00:00",
+      "versionDescription": "This build includes a mod menu with unlimited gems, gold, and inventory items, along with the axe throw overhaul for reliable hits and enemy slicing.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17018.ipa",
+      "size": 203430331,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.382",
+          "date": "2026-12-16T22:44:40.152+00:00",
+          "localizedDescription": "This build includes a mod menu with unlimited gems, gold, and inventory items, along with the axe throw overhaul for reliable hits and enemy slicing.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17018.ipa",
+          "size": 203430331,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Facebook Plus",
       "bundleIdentifier": "com.facebook.Facebook",
       "developerName": "Meta Platforms, Inc.",
@@ -30940,38 +30972,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11033.ipa",
           "size": 97443412,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Athkari Premium",
-      "bundleIdentifier": "com.mbh.athkari",
-      "developerName": "MBH LTD",
-      "subtitle": "Premium unlocked: Athkar, Quran, tasbih & reminders",
-      "localizedDescription": "Athkari helps you remember Allah throughout the day with morning and evening athkar, sleep duas, a digital tasbih counter, Quran reading, personal duas, and an offline Qibla compass. This enhanced build unlocks all premium features so you can focus fully on your worship without interruptions.\n\nPremium features are activated in this version, giving you complete access to reading athkar and the Holy Quran along with many additional benefits. You can set reminders for your daily remembrances, use voice counting for tasbih, customize your own athkar categories, and enjoy a seamless ad-free experience.\n\nEverything is included: morning, evening, and sleep athkar with individual counters, session mode for focused dhikr, multiple tasbih designs, the ability to add and edit your own athkar, and Ruqyah access right from the More page.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11032.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11031.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11027.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11029.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11028.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11025.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "3.8.40",
-      "versionDate": "2026-12-15T04:41:59.525+00:00",
-      "versionDescription": "Premium features activated. Full access to athkar, Quran, and all premium benefits.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11034.ipa",
-      "size": 33310544,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.8.40",
-          "date": "2026-12-15T04:41:59.525+00:00",
-          "localizedDescription": "Premium features activated. Full access to athkar, Quran, and all premium benefits.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11034.ipa",
-          "size": 33310544,
-          "minOSVersion": "15.0"
         }
       ]
     }
