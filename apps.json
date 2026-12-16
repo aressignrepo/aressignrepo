@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VideoShot - Screen Recorder",
+      "bundleIdentifier": "com.god.videohand",
+      "developerName": "Shanghai Jian Ji Software Technology Co., Ltd",
+      "subtitle": "Unlocked screen recorder & video editor with all premium features",
+      "localizedDescription": "VideoShot is a powerful screen recorder and video editor for iPhone and iPad that lets you capture your favorite games, apps, tutorials, and video calls in high quality. This enhanced build unlocks all premium features, giving you full access to advanced recording and editing tools without restrictions.\n\nWith the premium features unlocked, you can record HD screen videos with Face Cam reactions, edit your recordings with a wide range of tools, and export your creations directly for YouTube or other platforms. The app includes many editing options to design and modify your videos, making it easy to create professional content on the go.\n\nEnjoy a seamless experience with crash fixes and stability improvements included in this version, ensuring smooth recording and editing sessions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15664.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15666.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15668.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15663.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15665.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15667.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "4.2",
+      "versionDate": "2026-12-16T20:04:00.246+00:00",
+      "versionDescription": "Unlocked all premium features and included crash fixes for improved stability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15669.ipa",
+      "size": 102949406,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.2",
+          "date": "2026-12-16T20:04:00.246+00:00",
+          "localizedDescription": "Unlocked all premium features and included crash fixes for improved stability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15669.ipa",
+          "size": 102949406,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "illus - Face Effects Editor",
       "bundleIdentifier": "com.pic.illustration",
       "developerName": "illus",
@@ -30897,38 +30929,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09628.ipa",
           "size": 42056065,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Detail AI Video Editor",
-      "bundleIdentifier": "co.detail.duo",
-      "developerName": "Detail Technologies B.V.",
-      "subtitle": "AI video editor with premium features unlocked",
-      "localizedDescription": "Detail combines the simplicity of a camera app with the power of a professional AI video editor. This enhanced build unlocks premium features, giving you full access to AI-powered video design and editing tools without restrictions.\n\nWith premium activated, you can use AI Auto-Edit to automatically find the best moments, remove silences, and create ready-to-share shorts and reels. AI Director acts as your personal teleprompter, keeping you on script for every take. Multicam recording turns your iPhone and iPad into a multi-camera studio, and the built-in editor lets you fine-tune your videos with professional tools.\n\nThis version is compatible with iOS 17 and above, delivering a seamless editing experience for creators, educators, and presenters.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09593.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09594.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09595.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09592.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09596.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09597.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "6.1.2",
-      "versionDate": "2026-12-15T02:38:35.252+00:00",
-      "versionDescription": "Premium features activated in version 6.1.2. Enjoy full access to AI video editing tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09598.ipa",
-      "size": 207182559,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "6.1.2",
-          "date": "2026-12-15T02:38:35.252+00:00",
-          "localizedDescription": "Premium features activated in version 6.1.2. Enjoy full access to AI video editing tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09598.ipa",
-          "size": 207182559,
-          "minOSVersion": "18.0"
         }
       ]
     }
