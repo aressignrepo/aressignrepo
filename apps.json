@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "illus - Face Effects Editor",
+      "bundleIdentifier": "com.pic.illustration",
+      "developerName": "illus",
+      "subtitle": "Unlocked photo editor with premium face effects and backgrounds",
+      "localizedDescription": "illus is a creative face effects editor that lets you transform photos with artistic filters, overlays, and background edits. This enhanced build unlocks premium features so you can download backgrounds and edit images without restrictions.\n\nAll paid tools are available from the start, giving you full access to exclusive face effects, background packs, and advanced editing options. Enjoy a complete photo editing experience with no ads or feature limits.\n\nThe app is optimized for smooth performance and includes stability improvements to prevent crashes while working on your projects.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15661.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "6.3",
+      "versionDate": "2026-12-16T20:02:58.857+00:00",
+      "versionDescription": "This version unlocks all premium features and includes stability fixes for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15662.ipa",
+      "size": 146643209,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "6.3",
+          "date": "2026-12-16T20:02:58.857+00:00",
+          "localizedDescription": "This version unlocks all premium features and includes stability fixes for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15662.ipa",
+          "size": 146643209,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Zoozic - Animal Sudoku Puzzle",
       "bundleIdentifier": "com.fc.zoodoku.sodoku.puzzle",
       "developerName": "FALCON GAMES",
@@ -30903,38 +30929,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09598.ipa",
           "size": 207182559,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Background Remover: BG Eraser",
-      "bundleIdentifier": "com.nero.erasee.remove.background",
-      "developerName": "Nero AG",
-      "subtitle": "AI background remover with premium features unlocked",
-      "localizedDescription": "Background Remover: BG Eraser lets you remove image backgrounds in one tap using powerful AI, edit photos by chatting with AI, and create studio-quality product photos for your online store. This enhanced build activates premium features, giving you full access to all AI tools without restrictions.\n\nWith premium unlocked, you can use the one-tap background remover for clean cutouts even around hair, generate any background scene with AI, remove unwanted objects and people, and access the Product Studio tools like clothing try-on, shoe try-on, ghost mannequin, and wrinkle removal. The collage and photo stitch features are also fully available.\n\nEnjoy an ad-free experience and all advanced editing capabilities without any subscription or watermark limits.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09606.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09608.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09609.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09611.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09607.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09612.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2.11.2",
-      "versionDate": "2026-12-15T02:38:15.762+00:00",
-      "versionDescription": "Premium features activated. Enjoy full access to all AI background removal and editing tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09614.ipa",
-      "size": 87209447,
-      "minOSVersion": "15",
-      "versions": [
-        {
-          "version": "2.11.2",
-          "date": "2026-12-15T02:38:15.762+00:00",
-          "localizedDescription": "Premium features activated. Enjoy full access to all AI background removal and editing tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09614.ipa",
-          "size": 87209447,
-          "minOSVersion": "15"
         }
       ]
     }
