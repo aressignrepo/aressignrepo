@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Instagram KamoHacks",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Instagram with RyukGram tool for enhanced control",
+      "localizedDescription": "Instagram is the social media platform for sharing photos, videos, and stories with friends and discovering content from creators. This enhanced build includes the RyukGram tool, which adds advanced customization and control options to the standard Instagram experience.\n\nTo access the RyukGram tool, simply go to your profile section and long-press the three-arrow icon at the top right corner of the screen. This opens a menu with additional features and settings that are not available in the standard app. The build also includes NoPluginsPatch for improved stability and compatibility.\n\nEnjoy all the core Instagram features—Reels, Stories, Feed, Direct Messaging, and Explore—with the added power of RyukGram for a more personalized and controlled experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17005.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17009.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17010.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17008.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17007.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17006.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "454.0.0",
+      "versionDate": "2026-12-16T22:44:55.982+00:00",
+      "versionDescription": "Updated to version 454.0.0 with RyukGram tool integration and NoPluginsPatch for improved performance.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17011.ipa",
+      "size": 327403528,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "454.0.0",
+          "date": "2026-12-16T22:44:55.982+00:00",
+          "localizedDescription": "Updated to version 454.0.0 with RyukGram tool integration and NoPluginsPatch for improved performance.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17011.ipa",
+          "size": 327403528,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Narin: Secrets of Dwarvenia",
       "bundleIdentifier": "com.OsOs.Narin",
       "developerName": "1Der Entertainment",
@@ -30940,38 +30972,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11041.ipa",
           "size": 86880859,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Reveri Relief in Minutes",
-      "bundleIdentifier": "com.reveri.reverihealth",
-      "developerName": "Reveri Health, Inc.",
-      "subtitle": "Premium unlocked: guided self-hypnosis for stress, pain & sleep",
-      "localizedDescription": "Reveri delivers guided, interactive self-hypnosis sessions developed with Stanford's Dr. David Spiegel, grounded in over 50 years of clinical research. This enhanced build unlocks all premium features, giving you full access to every session for stress relief, pain management, and better sleep without drugs or side effects.\n\nThe app adapts to you in real time, asking what you need and adjusting the experience for fast results. Most users feel meaningful relief within their first 10-minute session. With premium activated, you can explore the complete library of clinically-based sessions and personalized tools designed to help your mind calm your body.\n\nNo ads, no limitations—just the full Reveri experience, ready to help you reduce stress, relieve pain, and improve sleep whenever you need it.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11023.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11024.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11030.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11022.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11021.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11026.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.20.0",
-      "versionDate": "2026-12-15T04:42:00.412+00:00",
-      "versionDescription": "Premium features fully activated. Enjoy unlimited access to all guided sessions for stress, pain, and sleep.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11033.ipa",
-      "size": 97443412,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "4.20.0",
-          "date": "2026-12-15T04:42:00.412+00:00",
-          "localizedDescription": "Premium features fully activated. Enjoy unlimited access to all guided sessions for stress, pain, and sleep.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11033.ipa",
-          "size": 97443412,
-          "minOSVersion": "16.0"
         }
       ]
     }
