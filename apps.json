@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Voidpet Dungeon",
+      "bundleIdentifier": "com.voidpet.dungeon",
+      "developerName": "Voidpet Inc.",
+      "subtitle": "Turn-based RPG with always-critical hits and battle speed boost",
+      "localizedDescription": "Voidpet Dungeon is a turn-based RPG where emotions come to life as collectible monsters. Hatch and evolve over 200 Voidpets, each born from a feeling like Anger, Joy, or Patience, and lead your team through more than 1000 dungeon levels filled with elite enemies and epic bosses. This enhanced build gives your pets a permanent edge: every attack lands as a critical hit, battle animations can be sped up from 1x to 10x, and your Voidpets are completely immune to all negative status effects.\n\nWith always-on critical strikes, your team deals maximum damage on every turn, making even the toughest bosses fall faster. The adjustable battle speed multiplier lets you fast-forward through animations at up to ten times normal speed, so you can grind levels and farm gear without the wait. Negative effects like poison, stun, or debuffs simply never land on your pets, keeping your squad at full strength from the first turn to the final blow.\n\nBeyond the mods, the core game offers deep team building with legendary gear effects, five evolution stages per Voidpet, and limited-time events. Whether you are exploring the Void for the first time or pushing into the deepest dungeons, this version removes the friction and lets you focus on collecting, evolving, and dominating.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-06174.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06176.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06175.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06178.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06179.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-06177.jpg"
+      ],
+      "category": "Games",
+      "version": "5.29.108",
+      "versionDate": "2026-12-16T20:10:04.242+00:00",
+      "versionDescription": "Enhanced build with mod menu featuring permanent critical hits, a 1x-10x battle speed multiplier, and immunity to negative status effects.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15711.ipa",
+      "size": 123968248,
+      "minOSVersion": "16.4",
+      "versions": [
+        {
+          "version": "5.29.108",
+          "date": "2026-12-16T20:10:04.242+00:00",
+          "localizedDescription": "Enhanced build with mod menu featuring permanent critical hits, a 1x-10x battle speed multiplier, and immunity to negative status effects.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15711.ipa",
+          "size": 123968248,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "AI Posts Maker",
       "bundleIdentifier": "com.eilon.threadsmaker",
       "developerName": "Eilon Krauthammer",
@@ -30893,38 +30925,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09687.ipa",
           "size": 245769648,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "AI Cleaner: Clean Up Storage",
-      "bundleIdentifier": "ai.cleaner.app",
-      "developerName": "GRIMLAX TRADE, S.L.",
-      "subtitle": "AI-powered storage cleaner with premium features unlocked",
-      "localizedDescription": "AI Cleaner helps you reclaim storage and boost your iPhone's performance by removing unnecessary files using smart AI techniques. This enhanced build unlocks all premium features, giving you full access to the complete cleaning toolkit without limitations.\n\nWith premium activated, you can use the AI Smart Storage Cleaner to quickly free up space, remove duplicate photos and videos, swipe to clean your gallery, compress media files, clean your email inbox, protect private files, and manage contacts and events. The app's comprehensive cleaning mode runs all functions simultaneously for maximum storage recovery in minimal time.\n\nEnjoy a faster, more efficient device with optimized performance and a clutter-free experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09680.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09684.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09682.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09683.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09681.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09685.jpg"
-      ],
-      "category": "Utilities",
-      "version": "6.4",
-      "versionDate": "2026-12-15T02:42:09.366+00:00",
-      "versionDescription": "Premium features activated. Improve your device's performance by cleaning up unwanted files using AI techniques.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09686.ipa",
-      "size": 137457498,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "6.4",
-          "date": "2026-12-15T02:42:09.366+00:00",
-          "localizedDescription": "Premium features activated. Improve your device's performance by cleaning up unwanted files using AI techniques.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09686.ipa",
-          "size": 137457498,
-          "minOSVersion": "16.0"
         }
       ]
     }
