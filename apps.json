@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "FREY: One-Tap Face Editor",
+      "bundleIdentifier": "com.tickettothemoon.photo.frey",
+      "developerName": "Ticket To The Moon",
+      "subtitle": "AI-powered photo editor with all premium features unlocked",
+      "localizedDescription": "FREY is a powerful AI-driven photo editing app that lets you enhance and retouch your images with a single tap. This enhanced build unlocks all premium features, giving you full access to every advanced tool without any restrictions.\n\nWith FREY, you can automatically improve portraits, adjust facial features, apply artistic filters, and achieve professional-quality results in seconds. The AI technology intelligently analyzes each photo to deliver natural-looking enhancements, from skin smoothing to lighting corrections.\n\nAll premium capabilities are now available, including advanced retouching tools, exclusive filters, and high-resolution export options. Enjoy a complete, ad-free editing experience with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15973.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.0.5",
+      "versionDate": "2026-12-16T20:47:15.043+00:00",
+      "versionDescription": "This version unlocks all premium features, providing full access to AI-powered editing tools and exclusive filters.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15974.ipa",
+      "size": 45454526,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-16T20:47:15.043+00:00",
+          "localizedDescription": "This version unlocks all premium features, providing full access to AI-powered editing tools and exclusive filters.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15974.ipa",
+          "size": 45454526,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Airport Simulator: Plane City",
       "bundleIdentifier": "com.playrion.airportmanager",
       "developerName": "Playrion",
@@ -30944,38 +30970,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09909.ipa",
           "size": 206072263,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "MusicHarbor - Track New Music",
-      "bundleIdentifier": "br.com.marcosatanaka.music-harbor",
-      "developerName": "Loop Apps LTDA",
-      "subtitle": "Premium unlocked: track new releases from all your favorite artists",
-      "localizedDescription": "MusicHarbor is an award-winning app for keeping track of new music releases, music videos, news, and concerts from all your favorite artists and record labels. This enhanced build unlocks all premium features, giving you full access to every release from the artists you follow, with notifications for new drops, filtering options, previews, and the ability to add albums directly to your music library.\n\nWith premium activated, you can effortlessly stay on top of your favorite artists. Filter releases by type, preview tracks before adding them, and get notified the moment new music drops. The app integrates seamlessly with your music library, letting you add albums instantly without leaving the app.\n\nCritically acclaimed by MacStories, 9to5Mac, iOS Today, and AppleInsider, MusicHarbor is the ultimate tool for music enthusiasts who never want to miss a release from the artists they love.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09925.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09921.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09926.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09920.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09922.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09928.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "5.4.2",
-      "versionDate": "2026-12-15T03:42:26.878+00:00",
-      "versionDescription": "Premium features activated. Enjoy full access to all releases, notifications, filtering, previews, and direct library integration.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09930.ipa",
-      "size": 39983481,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "5.4.2",
-          "date": "2026-12-15T03:42:26.878+00:00",
-          "localizedDescription": "Premium features activated. Enjoy full access to all releases, notifications, filtering, previews, and direct library integration.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09930.ipa",
-          "size": 39983481,
-          "minOSVersion": "17.0"
         }
       ]
     }
