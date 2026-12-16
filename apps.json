@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Yu-Gi-Oh! Duel Links - KamoHacks",
+      "bundleIdentifier": "jp.konami.yugiohmobile",
+      "developerName": "KONAMI",
+      "subtitle": "Duel Links with card reveal, best tactics & enemy hand view",
+      "localizedDescription": "Yu-Gi-Oh! Duel Links brings the iconic card game to mobile with fast-paced duels, beginner-friendly controls, and online competition. This enhanced build includes a set of duel-assist modifications designed to give you a clearer view of the field and smarter tactical guidance during matches.\n\nThe tweaked version adds several in-duel information and assistance features: always-on best tactics suggestions, face-up card visibility, the ability to see your opponent's hand cards, a display of monster and status information, and the ability to view the cards in your opponent's deck. These enhancements are integrated directly into the game experience, helping you read the board and plan your plays with more confidence.\n\nBeyond the modifications, the core Duel Links experience remains intact, including character-based duels, card collection, events, and online play. Whether you are learning the rules or refining your strategy, this build offers extra insight into every duel.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17251.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17249.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17248.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17254.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17250.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17252.jpg"
+      ],
+      "category": "Games",
+      "version": "11.1.0",
+      "versionDate": "2026-12-16T23:22:30.491+00:00",
+      "versionDescription": "Updated to version 11.1.0 with the KamoHacks duel-assist modifications, including best tactics, face-up card visibility, opponent hand and deck reveal, and monster status display.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17256.ipa",
+      "size": 88456125,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "11.1.0",
+          "date": "2026-12-16T23:22:30.491+00:00",
+          "localizedDescription": "Updated to version 11.1.0 with the KamoHacks duel-assist modifications, including best tactics, face-up card visibility, opponent hand and deck reveal, and monster status display.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17256.ipa",
+          "size": 88456125,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "GTA V Port",
       "bundleIdentifier": "io.github.playgta5ios.app",
       "developerName": "KamoHacks",
@@ -30936,38 +30968,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11312.ipa",
           "size": 66018611,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "FUTBIN FC 26 Evolutions & More",
-      "bundleIdentifier": "com.futbin",
-      "developerName": "Better Collective",
-      "subtitle": "Ad-free FUTBIN with player price tracking and alerts",
-      "localizedDescription": "FUTBIN FC 26 Evolutions & More is the essential companion for Ultimate Team players, providing real-time player prices, squad building tools, SBC solutions, and market insights. This enhanced build removes all advertisements, allowing you to track and follow player prices without interruptions.\n\nWith ads removed, you can seamlessly monitor market trends, view historical price graphs, and receive notifications for player, market, squad, and SBC alerts. The app includes a full database for FC 26 and previous years, evolution hub, pack scanner, tax calculator, and player comparison tools.\n\nStay ahead of the market with clean, uninterrupted access to all FUTBIN features, including squad builder with chemistry suggestions, TOTW and promo squads, and the ability to save squads across devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11287.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11289.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11296.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11288.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11295.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11294.jpg"
-      ],
-      "category": "Utilities",
-      "version": "8.4.2",
-      "versionDate": "2026-12-15T04:55:07.04+00:00",
-      "versionDescription": "Ads removed for a clean experience. Bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11297.ipa",
-      "size": 156547307,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "8.4.2",
-          "date": "2026-12-15T04:55:07.04+00:00",
-          "localizedDescription": "Ads removed for a clean experience. Bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11297.ipa",
-          "size": 156547307,
-          "minOSVersion": "10.0"
         }
       ]
     }
