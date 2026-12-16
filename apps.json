@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Survivor: Ace",
+      "bundleIdentifier": "com.survivor.ace",
+      "developerName": "Gorilla Games",
+      "subtitle": "Vertical shooter with God Mode and Attack Multiplier",
+      "localizedDescription": "Survivor: Ace is a fast-paced vertical bullet hell shooter where every run feels new with random stages, skills, and endless build combinations. This enhanced build includes a God Mode hack that lets you fly through enemy fire unharmed, plus an Attack Multiplier to boost your damage output.\n\nDive into deep space and rolling cloud seas, dodge dense bullet patterns, and strike with precision. With simple one-hand controls, you can jump in anytime for quick sessions. The God Mode and Attack Multiplier make it easier to progress and enjoy the aerial showdown without frustration.\n\nThis tweaked version is perfect for players who want to experience the thrill of classic sky battles with an extra edge. Fly through waves of bullets, unlock new playstyles, and assemble your squad of ace pilots in a clean, bright visual style.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17307.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17310.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17308.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17311.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17306.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17309.jpg"
+      ],
+      "category": "Games",
+      "version": "1.2.0",
+      "versionDate": "2026-12-16T23:27:34.599+00:00",
+      "versionDescription": "Initial release of Survivor: Ace with God Mode and Attack Multiplier hacks included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17312.ipa",
+      "size": 219431378,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-16T23:27:34.599+00:00",
+          "localizedDescription": "Initial release of Survivor: Ace with God Mode and Attack Multiplier hacks included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17312.ipa",
+          "size": 219431378,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Warbox Sandbox",
       "bundleIdentifier": "com.MadarGames.WarboxSandbox",
       "developerName": "Savva Madar",
@@ -30935,32 +30967,6 @@
           "localizedDescription": "Premium features unlocked in version 8.6.1. Full access to advanced editing tools, AI captions, background removal, and commentary recording.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11344.ipa",
           "size": 255733196,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Polish - AI Photo Editor",
-      "bundleIdentifier": "com.photoeditor.polish",
-      "developerName": "Polish",
-      "subtitle": "Premium AI photo editor with all pro features unlocked",
-      "localizedDescription": "Polish is a powerful AI-powered photo editor that lets you enhance and edit your photos with professional-grade tools. This enhanced build unlocks all premium features, giving you full access to advanced editing capabilities without any subscription or in-app purchases.\n\nWith the premium features activated, you can raise photo quality using AI, apply professional edits, and explore a wide range of creative tools. All features are automatically enabled, so you can skip the purchase page and start editing immediately.\n\nEnjoy a seamless editing experience with no ads or limitations, perfect for both casual users and professionals looking to elevate their photos.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11336.jpg",
-      "screenshotURLs": [],
-      "category": "Photo & Video",
-      "version": "2.10.0",
-      "versionDate": "2026-12-15T04:58:42.514+00:00",
-      "versionDescription": "Premium features activated. All features are automatically enabled, bypassing the purchase page.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11337.ipa",
-      "size": 148780581,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "2.10.0",
-          "date": "2026-12-15T04:58:42.514+00:00",
-          "localizedDescription": "Premium features activated. All features are automatically enabled, bypassing the purchase page.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11337.ipa",
-          "size": 148780581,
           "minOSVersion": "10.0"
         }
       ]
