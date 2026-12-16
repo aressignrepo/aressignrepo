@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Livensa: AI Video Maker",
+      "bundleIdentifier": "com.feraset.livensa",
+      "developerName": "Feraset",
+      "subtitle": "Unlocked AI video effects and premium features",
+      "localizedDescription": "Livensa is an AI-powered video maker that lets you add stunning effects to your videos with ease. This enhanced build unlocks all premium features, giving you full access to the complete effects library and advanced editing tools without a subscription. If the app ever asks you to subscribe, simply close it and reopen to restore unlocked access.\n\nEnjoy every AI effect, filter, and creative tool included in the app. Create professional-looking videos with unique visual styles, transitions, and enhancements that are normally locked behind a paywall. The unlocked version ensures you can explore all capabilities freely and produce high-quality content for social media or personal projects.\n\nNo ads or interruptions, just pure creative freedom. Whether you are making short clips, reels, or full videos, Livensa provides the tools to transform your footage with cutting-edge AI technology.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15436.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "5.8.7",
+      "versionDate": "2026-12-16T19:15:34.944+00:00",
+      "versionDescription": "Unlocked all premium features. If a subscription prompt appears, close and reopen the app to regain access.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15437.ipa",
+      "size": 56230344,
+      "minOSVersion": "13.4",
+      "versions": [
+        {
+          "version": "5.8.7",
+          "date": "2026-12-16T19:15:34.944+00:00",
+          "localizedDescription": "Unlocked all premium features. If a subscription prompt appears, close and reopen the app to regain access.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15437.ipa",
+          "size": 56230344,
+          "minOSVersion": "13.4"
+        }
+      ]
+    },
+    {
       "name": "Photo Lab AI Image Editor",
       "bundleIdentifier": "com.photo",
       "developerName": "Photo Lab",
@@ -30930,38 +30956,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09290.ipa",
           "size": 50958114,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "World Clock Time Zone Widget",
-      "bundleIdentifier": "com.lasmit.World-Time",
-      "developerName": "Lasmit TLB Ltd",
-      "subtitle": "Premium world clock with widgets, Apple Watch & 8 time zones",
-      "localizedDescription": "World Clock Time Zone Widget keeps you in sync with people across the globe by showing multiple cities and time zones with clear day and night status, so you always know the best time to communicate. This enhanced build unlocks all Premium features, letting you organize meetings and track up to 8 time zones quickly without any purchase prompts.\n\nWith Premium activated, you can add unlimited clocks, label them meaningfully, and filter your list. Widgets for iPhone home screen, lock screen, and StandBy display your most important times at a glance, while Apple Watch integration keeps everything on your wrist. The world map now includes time zone borders, and you can tap any zone to see its time and UTC offset.\n\nCompatible with iOS 17 and above, this version bypasses the purchase page so all Pro capabilities are available immediately after installation.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09284.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09289.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09288.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09286.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09287.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09285.jpg"
-      ],
-      "category": "Utilities",
-      "version": "2026.19",
-      "versionDate": "2026-12-15T02:16:19.562+00:00",
-      "versionDescription": "Premium features are now activated, including unlimited clocks, labels, and all widget options. The purchase page is bypassed for immediate access to Pro capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09291.ipa",
-      "size": 44962280,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "2026.19",
-          "date": "2026-12-15T02:16:19.562+00:00",
-          "localizedDescription": "Premium features are now activated, including unlimited clocks, labels, and all widget options. The purchase page is bypassed for immediate access to Pro capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09291.ipa",
-          "size": 44962280,
-          "minOSVersion": "17.0"
         }
       ]
     }
