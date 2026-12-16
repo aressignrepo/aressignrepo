@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Frogs Kitchen",
+      "bundleIdentifier": "com.outloud.idlefrog",
+      "developerName": "OUTLOUD SOFTWARE DEVELOPMENT LTD",
+      "subtitle": "Idle cooking tycoon with free in-app purchases",
+      "localizedDescription": "Frogs Kitchen is a whimsical idle cooking game where you build and manage a culinary empire staffed by adorable frog chefs. This enhanced build includes free in-app purchases, giving you access to all premium content without spending real money.\n\nDive into a flavorful world and expand your kitchen across exotic locations, each with unique themes and mouthwatering dishes. Hire and upgrade frog chefs, customize your head chef with charming costumes, and watch your restaurant thrive as you serve hungry customers. With all in-app purchases unlocked, you can enjoy the full experience from the start, including boosts, special items, and cosmetic upgrades.\n\nVersion 2.8.0 brings refined game mechanics, improved balance, and bug fixes for a smoother, more enjoyable cooking adventure.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15910.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15906.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15909.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15911.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15908.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15907.jpg"
+      ],
+      "category": "Games",
+      "version": "2.8.0",
+      "versionDate": "2026-12-16T20:39:07.407+00:00",
+      "versionDescription": "Version 2.8.0 includes refined game mechanics, rebalanced gameplay, and various bug fixes. All in-app purchases are free in this build.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15913.ipa",
+      "size": 174133560,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "2.8.0",
+          "date": "2026-12-16T20:39:07.407+00:00",
+          "localizedDescription": "Version 2.8.0 includes refined game mechanics, rebalanced gameplay, and various bug fixes. All in-app purchases are free in this build.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15913.ipa",
+          "size": 174133560,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "AI Interior Design: Decor Home",
       "bundleIdentifier": "com.27group.interiordesign",
       "developerName": "27 Group",
@@ -30943,38 +30975,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09851.ipa",
           "size": 127024552,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Reveri Relief in Minutes",
-      "bundleIdentifier": "com.reveri.reverihealth",
-      "developerName": "Reveri Health, Inc.",
-      "subtitle": "Premium unlocked self-hypnosis for stress, pain & sleep",
-      "localizedDescription": "Reveri delivers guided, interactive self-hypnosis sessions developed with Stanford's Dr. David Spiegel, grounded in over 50 years of clinical research. This enhanced build unlocks all premium features, giving you full access to sessions that help reduce stress, relieve pain, and improve sleep without drugs or side effects.\n\nThe app adapts to your needs in real time, asking what you need and adjusting the experience accordingly. With premium activated, you can explore the complete library of clinically-based sessions, personalized recommendations, and advanced tools designed to help your mind calm your body. Most users feel meaningful relief in their first 10-minute session.\n\nNo ads, no limitations—just the full Reveri experience, ready to help you find relief in minutes.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09838.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09840.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09839.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09843.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09842.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09841.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.26.0",
-      "versionDate": "2026-12-15T03:39:06.859+00:00",
-      "versionDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep improvement.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09844.ipa",
-      "size": 99027028,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "4.26.0",
-          "date": "2026-12-15T03:39:06.859+00:00",
-          "localizedDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep improvement.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09844.ipa",
-          "size": 99027028,
-          "minOSVersion": "16.0"
         }
       ]
     }
