@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Sync.Ly - Music Video Maker",
+      "bundleIdentifier": "com.daudmodan.Musicallyvideo",
+      "developerName": "Maxima Apps",
+      "subtitle": "Unlocked premium music video maker with all features",
+      "localizedDescription": "Sync.Ly is a powerful music video maker and editor that lets you create eye-catching videos with cool soundtracks and impressive effects. This enhanced build unlocks all premium features, giving you full access to the app's advanced tools without restrictions.\n\nWith this tweaked version, you can add soundtracks from the built-in library, apply various effects, and create stunning lyrical music videos for social media. All premium capabilities are unlocked, allowing you to use every feature freely.\n\nThe app includes crash fixes and stability improvements to ensure smooth performance while you edit and share your creations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16144.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16145.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16146.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16147.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16149.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16148.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.1",
+      "versionDate": "2026-12-16T21:11:06.447+00:00",
+      "versionDescription": "Unlocked all premium features. Includes crash fixes and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16150.ipa",
+      "size": 87040551,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.1",
+          "date": "2026-12-16T21:11:06.447+00:00",
+          "localizedDescription": "Unlocked all premium features. Includes crash fixes and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16150.ipa",
+          "size": 87040551,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Galaxy Attack: Alien Shooter",
       "bundleIdentifier": "com.alien.shooter.galaxy.attack",
       "developerName": "Dino Game Limited",
@@ -30921,32 +30953,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10099.ipa",
           "size": 429138659,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Super Mario RPG",
-      "bundleIdentifier": "org.nxnative.0100BC0018138000",
-      "developerName": "Nintendo",
-      "subtitle": "Classic Mario RPG adventure with enhanced compatibility",
-      "localizedDescription": "Super Mario RPG brings the beloved role-playing adventure to your iPhone, featuring the classic story, turn-based battles, and memorable characters. This enhanced build includes a custom compatibility tweak that allows the game to run on iOS 26 and later, specifically optimized for iPhone 16 and newer devices.\n\nUpon first launch, the game will prompt you to download required game files. Simply tap Download and wait for the process to complete, then close and reopen the game to start playing. The injected tweak ensures smooth operation on supported hardware, letting you enjoy the full RPG experience with timed hits, special moves, and exploration.\n\nThis version is designed for users on iOS 26 or higher with an iPhone 16 or later, providing a seamless way to experience the classic adventure on modern devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10054.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T03:55:41.365+00:00",
-      "versionDescription": "Initial release of Super Mario RPG with a custom tweak for iOS 26 and iPhone 16 compatibility. Includes a guided download process for game files on first launch.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10055.ipa",
-      "size": 2069749774,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T03:55:41.365+00:00",
-          "localizedDescription": "Initial release of Super Mario RPG with a custom tweak for iOS 26 and iPhone 16 compatibility. Includes a guided download process for game files on first launch.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10055.ipa",
-          "size": 2069749774,
-          "minOSVersion": "26.0"
         }
       ]
     }
