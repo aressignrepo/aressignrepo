@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "My Little Bakery Empire",
+      "bundleIdentifier": "com.seagullgame.idlebakery",
+      "developerName": "Seagull Game",
+      "subtitle": "Idle bakery game with unlimited coins and no ads",
+      "localizedDescription": "My Little Bakery Empire is a charming idle baking game where you whip up cakes, pastries, and sweet treats for hungry customers, upgrade stations, hire staff, and grow your tiny shop into a bustling bakery empire. This enhanced build includes a coin boost that increases your in-game balance so you can afford upgrades and unlock new recipes faster, plus ad-skipping that lets you keep baking without interruptions.\n\nWith the added coins, you can invest in better ovens, expand your menu, and hire adorable helpers right away. The ad-skip feature removes forced ad breaks so your bakery keeps running smoothly, whether you are actively playing or checking in while away. Enjoy a relaxed, rewarding idle experience with fewer barriers and more time spent building your sweet empire.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16295.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16297.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16296.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16299.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16298.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.7",
+      "versionDate": "2026-12-16T21:28:12.026+00:00",
+      "versionDescription": "Version 1.0.7 includes a coin boost for faster upgrades and recipe unlocks, plus ad-skipping for uninterrupted baking.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16300.ipa",
+      "size": 318926222,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-12-16T21:28:12.026+00:00",
+          "localizedDescription": "Version 1.0.7 includes a coin boost for faster upgrades and recipe unlocks, plus ad-skipping for uninterrupted baking.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16300.ipa",
+          "size": 318926222,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Magic AI Video & Art Generator",
       "bundleIdentifier": "com.tappz.magicai",
       "developerName": "Tappz",
@@ -30912,38 +30943,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10302.ipa",
           "size": 25798756,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Paku - Air Quality & AQI Map",
-      "bundleIdentifier": "com.kylebashour.aqi-wtf",
-      "developerName": "Pitou Technologies, LLC",
-      "subtitle": "Premium unlocked: live AQI map, widgets & alerts",
-      "localizedDescription": "Paku shows you live air quality readings from thousands of PurpleAir and AirGradient sensors, so you know exactly what you're breathing. This enhanced build unlocks all premium features, giving you full access to real-time AQI, temperature, humidity, and instant alerts when air quality worsens.\n\nWith premium activated, you can place the nearest sensor, a favorite spot, or your own sensor on your Home Screen, Lock Screen, Apple Watch, and Mac desktop. Live Activities keep air quality updates visible at a glance, and Smart Select automatically picks the most reliable sensor near you.\n\nMonitor indoor and outdoor sensors on a fast, beautiful map, choose which data networks you see, and get alerts that help you decide when it's safe to open windows, exercise, or send the kids outside.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10282.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10283.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10286.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10285.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10287.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10284.jpg"
-      ],
-      "category": "Utilities",
-      "version": "7.5.1",
-      "versionDate": "2026-12-15T04:02:27.5+00:00",
-      "versionDescription": "Premium features activated in this build. Restart the app from the background to ensure full activation. Compatible with iOS 17 and above.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10288.ipa",
-      "size": 74536655,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "7.5.1",
-          "date": "2026-12-15T04:02:27.5+00:00",
-          "localizedDescription": "Premium features activated in this build. Restart the app from the background to ensure full activation. Compatible with iOS 17 and above.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10288.ipa",
-          "size": 74536655,
-          "minOSVersion": "26.0"
         }
       ]
     }
