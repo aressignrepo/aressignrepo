@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "AI Look Changer: Outfits Room",
+      "bundleIdentifier": "phawk.ailookchanger.com",
+      "developerName": "Phawk Infotech LLP",
+      "subtitle": "AI outfit & tattoo generator with premium features unlocked",
+      "localizedDescription": "AI Look Changer: Outfits Room lets you instantly visualize yourself in any outfit using advanced AI. Upload a photo and generate realistic clothing styles, experiment with colors, change backgrounds, and even design unique AI tattoos.\n\nThis enhanced build unlocks premium features, giving you full access to all AI outfit generation tools, background editing, and tattoo design capabilities without restrictions. Enjoy improved photo quality and a smoother experience with crash fixes included.\n\nTransform your look for any occasion, from business suits to traditional wear, and explore limitless creative possibilities with AI-powered style changes.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16082.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16079.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16081.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16078.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16077.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16080.jpg"
+      ],
+      "category": "Lifestyle",
+      "version": "1.0",
+      "versionDate": "2026-12-16T21:01:20.679+00:00",
+      "versionDescription": "Premium features unlocked and crash fixes applied for a smoother experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16083.ipa",
+      "size": 33108754,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-16T21:01:20.679+00:00",
+          "localizedDescription": "Premium features unlocked and crash fixes applied for a smoother experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16083.ipa",
+          "size": 33108754,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "New Profile Pic Editor Picture",
       "bundleIdentifier": "com.hung.newprofile.picture.ai.editor",
       "developerName": "Hung",
@@ -30936,38 +30968,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10032.ipa",
           "size": 159352737,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "HTTPBot API & HTTP Client",
-      "bundleIdentifier": "com.behindtechlines.HTTPBot",
-      "developerName": "Arvindh Sukumar",
-      "subtitle": "Premium unlocked API client with HTTP, HTTPS & WebSocket debugging",
-      "localizedDescription": "HTTPBot is a powerful API client and debugger that lets you send HTTP/HTTPS requests, connect to WebSockets, inspect JSON and HTML responses, and debug APIs directly from your phone. This enhanced build unlocks all premium features, giving you full access to advanced request editing, Postman collection import and export, and professional response handling without restrictions.\n\nWith premium features activated, you can make requests and view responses from anywhere, debug API issues even while away from your terminal, and work with JSON, HTML, XML, and raw text responses effortlessly. The advanced editor provides a GUI for easily editing HTTP, HTTPS, and WebSocket requests, while support for importing and exporting Postman collections makes collaboration seamless.\n\nThis version is compatible with iOS 18 and above, ensuring smooth performance on the latest devices. Whether you are a developer testing endpoints or a team syncing via Postman, HTTPBot gives you the tools to handle APIs professionally on the go.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10024.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10019.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10021.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10022.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10023.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10020.jpg"
-      ],
-      "category": "Developer Tools",
-      "version": "2026.7.2",
-      "versionDate": "2026-12-15T03:47:35.094+00:00",
-      "versionDescription": "Premium features activated. Includes advanced request editor, Postman collection support, and full API debugging capabilities.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10025.ipa",
-      "size": 38401123,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "2026.7.2",
-          "date": "2026-12-15T03:47:35.094+00:00",
-          "localizedDescription": "Premium features activated. Includes advanced request editor, Postman collection support, and full API debugging capabilities.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10025.ipa",
-          "size": 38401123,
-          "minOSVersion": "18.0"
         }
       ]
     }
