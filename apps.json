@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Playport",
+      "bundleIdentifier": "dev.playport.app",
+      "developerName": "Playport",
+      "subtitle": "Run PC games from Steam, GOG & Epic on iPhone",
+      "localizedDescription": "Playport lets you play PC games from your Steam, GOG, and Epic Games libraries directly on your iPhone. This build provides the Playport client for iOS, enabling you to launch and stream compatible titles on your device.\n\nA developer certificate is required to use Playport on iOS. The app is designed for iOS 26 and later, and you can enable JIT (Just-In-Time compilation) for improved performance by following the setup guide. Compatible games are listed on the official Playport website.\n\nThis is the 0.4.0 release of Playport, packaged for sideloading. No additional tweaks or modifications are included beyond the standard Playport functionality.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17253.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "0.4.0",
+      "versionDate": "2026-12-16T23:23:12.453+00:00",
+      "versionDescription": "Initial release of Playport 0.4.0 for iOS, allowing users to play PC games from Steam, GOG, and Epic Games on their iPhone with a developer certificate.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17255.ipa",
+      "size": 183341647,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "date": "2026-12-16T23:23:12.453+00:00",
+          "localizedDescription": "Initial release of Playport 0.4.0 for iOS, allowing users to play PC games from Steam, GOG, and Epic Games on their iPhone with a developer certificate.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17255.ipa",
+          "size": 183341647,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Bus Simulator: EVO",
       "bundleIdentifier": "bussimulator2015",
       "developerName": "KamoHacks",
@@ -30930,38 +30956,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11326.ipa",
           "size": 31438387,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Persona Beauty Camera",
-      "bundleIdentifier": "com.tickettothemoon.video.persona",
-      "developerName": "Ticket To The Moon, Inc.",
-      "subtitle": "AI beauty camera with premium features unlocked",
-      "localizedDescription": "Persona Beauty Camera is an AI-powered beauty camera and editor that lets you create stunning images and videos with professional-grade tools. This enhanced build unlocks all premium features, giving you full access to advanced AI-driven editing capabilities without restrictions.\n\nWith premium activated, you can create and edit photos and videos in multiple ways using artificial intelligence. Enjoy professional retouching, beauty filters, and AI-powered enhancements that make every shot look flawless. The app supports iOS 17 and above, ensuring smooth performance on modern devices.\n\nUnlock the full potential of your creativity with AI-backed tools for professional photo and video editing, all in one intuitive app.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11299.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11304.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11301.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11303.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11300.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11302.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "10.16.10",
-      "versionDate": "2026-12-15T04:55:36.467+00:00",
-      "versionDescription": "Premium features activated. Create and edit images and videos with AI-powered professional tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11305.ipa",
-      "size": 202511999,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "10.16.10",
-          "date": "2026-12-15T04:55:36.467+00:00",
-          "localizedDescription": "Premium features activated. Create and edit images and videos with AI-powered professional tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11305.ipa",
-          "size": 202511999,
-          "minOSVersion": "10.0"
         }
       ]
     }
