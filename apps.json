@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "AI Interior Design: Decor Home",
+      "bundleIdentifier": "com.27group.interiordesign",
+      "developerName": "27 Group",
+      "subtitle": "AI-powered home design with all premium features unlocked",
+      "localizedDescription": "AI Interior Design: Decor Home lets you reimagine any room using artificial intelligence. This enhanced build unlocks all premium features, giving you full access to advanced AI design tools without restrictions. Experiment with different styles, colors, and layouts to visualize your dream home instantly.\n\nWith the premium features unlocked, you can generate unlimited design ideas, access exclusive decor styles, and use high-resolution rendering for realistic previews. The app is optimized for stability and smooth performance, ensuring a seamless creative experience on your device.\n\nWhether you are renovating a single room or planning a complete home makeover, this version provides the complete toolkit to bring your interior design visions to life.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15912.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.0.1",
+      "versionDate": "2026-12-16T20:38:25.687+00:00",
+      "versionDescription": "This version unlocks all premium features for unlimited AI interior design. Stability improvements ensure a smooth and reliable experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15914.ipa",
+      "size": 13261989,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-16T20:38:25.687+00:00",
+          "localizedDescription": "This version unlocks all premium features for unlimited AI interior design. Stability improvements ensure a smooth and reliable experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15914.ipa",
+          "size": 13261989,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Rocket Rally - Pocket Racing",
       "bundleIdentifier": "com.rocketjump.racecars",
       "developerName": "Rocket Jump",
@@ -30949,38 +30975,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09844.ipa",
           "size": 99027028,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "MusicBox Catalog and Organize",
-      "bundleIdentifier": "br.com.marcosatanaka.musicbox",
-      "developerName": "Loop Apps LTDA",
-      "subtitle": "Premium unlocked music catalog with notes, tags & metadata",
-      "localizedDescription": "MusicBox is a personal music library that lets you save and organize albums, songs, playlists, and podcasts for later listening. This enhanced build unlocks all premium features, so you can use notes, tags, rich metadata, and advanced organization tools without any restrictions.\n\nWith the premium features activated, you can catalog music from any service, write personal notes, assign custom tags and star ratings, and rediscover your collection exactly the way you want. The app supports saving albums, songs, playlists, and podcasts with full metadata, making it easy to build a read-later library for music.\n\nEnjoy a clean, ad-free experience with all pro capabilities unlocked, including advanced sorting, auto-tagging rules, and unified search across your library.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09853.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09855.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09854.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09857.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09852.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09856.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "1.8.7",
-      "versionDate": "2026-12-15T03:39:03.897+00:00",
-      "versionDescription": "Premium features activated. Save and organize albums, songs, playlists, and podcasts with notes, tags, and rich metadata.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09858.ipa",
-      "size": 31896575,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.8.7",
-          "date": "2026-12-15T03:39:03.897+00:00",
-          "localizedDescription": "Premium features activated. Save and organize albums, songs, playlists, and podcasts with notes, tags, and rich metadata.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09858.ipa",
-          "size": 31896575,
-          "minOSVersion": "17.0"
         }
       ]
     }
