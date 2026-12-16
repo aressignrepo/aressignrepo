@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Video Speed Slow Motion Editor",
+      "bundleIdentifier": "com.jarustudios.VideoSpeed",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Speed up or slow down videos with all premium features unlocked",
+      "localizedDescription": "Video Speed Slow Motion Editor lets you easily speed up or slow down any video with a simple slider, create beautiful slow-motion clips, and edit only specific parts of your footage. This enhanced build unlocks all premium features so you can use every tool without restrictions.\n\nAll paid features are open and ready to use. If the unlock does not activate automatically, simply tap Restore Purchases to enable full access. Enjoy real-time previews, range-based speed adjustments, and one-tap export to your camera roll or sharing.\n\nCreate stunning fast-forward or slow-motion videos from any footage, fine-tune the speed of selected segments, and export your results instantly. Perfect for social media, creative projects, and everyday video editing.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15441.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15440.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15438.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15439.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.1.250",
+      "versionDate": "2026-12-16T19:16:42.142+00:00",
+      "versionDescription": "Premium features unlocked. If not activated automatically, tap Restore Purchases.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15442.ipa",
+      "size": 16872895,
+      "minOSVersion": "12.0",
+      "versions": [
+        {
+          "version": "1.1.250",
+          "date": "2026-12-16T19:16:42.142+00:00",
+          "localizedDescription": "Premium features unlocked. If not activated automatically, tap Restore Purchases.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15442.ipa",
+          "size": 16872895,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
       "name": "Livensa: AI Video Maker",
       "bundleIdentifier": "com.feraset.livensa",
       "developerName": "Feraset",
@@ -30924,38 +30954,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09299.ipa",
           "size": 106843346,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Podcast App 3BodSy",
-      "bundleIdentifier": "com.evolve.podcast",
-      "developerName": "Evolve Global, Inc.",
-      "subtitle": "Podcast player with premium features unlocked",
-      "localizedDescription": "Podcast App is a fast, intuitive podcast player that helps you discover and listen to your favorite shows. This enhanced build unlocks premium features so you can enjoy the full podcast listening experience without restrictions.\n\nPremium features are activated, giving you access to all the app's capabilities. If the features do not appear immediately after installation, simply restart the app from the background to refresh the activation.\n\nEnjoy seamless podcast listening with a clean interface and reliable playback, now with premium unlocked.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08220.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08221.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08225.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08224.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08222.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08223.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "7.27.0",
-      "versionDate": "2026-12-15T02:16:35.106+00:00",
-      "versionDescription": "Premium features activated. Restart the app from the background if features do not activate immediately.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09290.ipa",
-      "size": 50958114,
-      "minOSVersion": "16.4",
-      "versions": [
-        {
-          "version": "7.27.0",
-          "date": "2026-12-15T02:16:35.106+00:00",
-          "localizedDescription": "Premium features activated. Restart the app from the background if features do not activate immediately.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09290.ipa",
-          "size": 50958114,
-          "minOSVersion": "16.4"
         }
       ]
     }
