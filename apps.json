@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Perfect Video - Videoder",
+      "bundleIdentifier": "com.maplelabs.videoeditor",
+      "developerName": "Maple Labs Co., Ltd",
+      "subtitle": "Unlocked video editor with all premium features enabled",
+      "localizedDescription": "Perfect Video - Videoder is a powerful video maker and smart editor for iPhone and iPad that lets you create outstanding videos in minutes. This enhanced build unlocks all premium features, so you can access the full editing toolkit without any purchase or subscription.\n\nWith the premium features unlocked, you can trim, cut, and merge videos, adjust speed for time-lapse or slow-motion effects, and create square videos with blurred, colored, or patterned borders ready for Instagram. Rotate, flip, and crop videos with multiple aspect ratios, add your own music, voice-overs, and sound effects, and control volume for both original audio and background music. Apply filters and text overlays to make your videos stand out.\n\nThis version also includes stability fixes to prevent crashes, ensuring a smooth editing experience. Share your creations directly to any social media platform with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16810.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16809.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16812.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16808.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16814.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16813.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.6",
+      "versionDate": "2026-12-16T22:13:18.529+00:00",
+      "versionDescription": "Unlocked premium features and included crash fixes for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16815.ipa",
+      "size": 35609158,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-12-16T22:13:18.529+00:00",
+          "localizedDescription": "Unlocked premium features and included crash fixes for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16815.ipa",
+          "size": 35609158,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Sketchbook",
       "bundleIdentifier": "com.autodesk.ios.SketchBookPro3",
       "developerName": "Sketchbook, Inc",
@@ -30932,37 +30964,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10806.ipa",
           "size": 266837661,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Game Maps IRL: SpawnMap GPS",
-      "bundleIdentifier": "gy.SpawnMap",
-      "developerName": "ASIYE GUNEY",
-      "subtitle": "Premium unlocked game-style GPS navigation with CarPlay",
-      "localizedDescription": "Navigate the real world like you're in a game with SpawnMap. This enhanced build unlocks all premium features, giving you full access to immersive, game-inspired map designs and advanced navigation tools without any restrictions.\n\nEnjoy unique map themes inspired by popular video games, turn-by-turn directions, and full CarPlay support. Save your home location for quick, personalized routes and experience your city in a whole new way with every journey.\n\nThis version includes premium features activated, ensuring a seamless and fun navigation experience with no ads or limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10807.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10808.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10811.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10809.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10810.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.0.96",
-      "versionDate": "2026-12-15T04:30:57.53+00:00",
-      "versionDescription": "Premium features activated. Includes minor improvements and bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10812.ipa",
-      "size": 77674686,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.0.96",
-          "date": "2026-12-15T04:30:57.53+00:00",
-          "localizedDescription": "Premium features activated. Includes minor improvements and bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10812.ipa",
-          "size": 77674686,
-          "minOSVersion": "17.0"
         }
       ]
     }
