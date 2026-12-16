@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Neon - Aesthetic Video Effects",
+      "bundleIdentifier": "com.radpony.videoeditor",
+      "developerName": "Radpony",
+      "subtitle": "Unlocked VHS & retro effects for photos and videos",
+      "localizedDescription": "Neon - Aesthetic Video Effects lets you capture or import photos and videos and instantly apply classic VHS and retro effects for a nostalgic 90s look. This enhanced build unlocks all premium features, giving you full access to every effect and tool without any purchase required.\n\nWith the premium features unlocked, you can freely use all VHS filters, classic effects, and editing tools to transform your media. Simply capture directly from the app or import from your camera roll, then apply the aesthetic effects you love with no limitations.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15466.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "3.2",
+      "versionDate": "2026-12-16T19:22:43.127+00:00",
+      "versionDescription": "This version unlocks all premium features, allowing full access to VHS and retro effects without any purchase.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15467.ipa",
+      "size": 20779809,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.2",
+          "date": "2026-12-16T19:22:43.127+00:00",
+          "localizedDescription": "This version unlocks all premium features, allowing full access to VHS and retro effects without any purchase.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15467.ipa",
+          "size": 20779809,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Polarr Pro Photo Editor",
       "bundleIdentifier": "co.polarr.ppeosx.lite",
       "developerName": "Polarrcan Software Inc",
@@ -30916,38 +30942,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09316.ipa",
           "size": 305909674,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "Verba AI Edits, Video Reels",
-      "bundleIdentifier": "ai.verba.ios",
-      "developerName": "Verba Creative Inc.",
-      "subtitle": "AI video editor with premium features unlocked",
-      "localizedDescription": "Verba is an AI-powered video editor and caption generator for short-form video creators who want to record, edit, and publish polished videos faster. This enhanced build unlocks premium features, giving you full access to AI translations for videos in over 30 languages, advanced video editing tools, quality enhancement, and a wide range of video effects.\n\nWith premium activated, you can generate AI translations for your videos in more than 30 languages, edit videos and improve their quality, add effects, and enjoy many more awesome features. Whether you're adding dynamic AI captions, cleaning up background noise, or styling subtitles to match your brand, Verba handles it all in one place.\n\nThis version includes all premium capabilities without restrictions, allowing you to create professional content with studio-quality audio, 1080p or 4K publishing, and customizable caption presets, fonts, colors, animations, and gradient styles.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09303.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09308.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09306.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09304.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09305.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09307.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.75.0",
-      "versionDate": "2026-12-15T02:21:35.792+00:00",
-      "versionDescription": "Premium features activated. Generate AI translations for videos in over 30 languages, edit videos and improve their quality, add effects, and enjoy many more awesome features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09309.ipa",
-      "size": 466990851,
-      "minOSVersion": "16.1",
-      "versions": [
-        {
-          "version": "3.75.0",
-          "date": "2026-12-15T02:21:35.792+00:00",
-          "localizedDescription": "Premium features activated. Generate AI translations for videos in over 30 languages, edit videos and improve their quality, add effects, and enjoy many more awesome features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09309.ipa",
-          "size": 466990851,
-          "minOSVersion": "16.1"
         }
       ]
     }
