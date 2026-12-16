@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Voxel Gunner",
+      "bundleIdentifier": "com.Hyperlab.VoxelGunner",
+      "developerName": "Hyperlab Games",
+      "subtitle": "Idle voxel shooter with unlimited coins and no ads",
+      "localizedDescription": "Voxel Gunner is an idle shooter RPG where your squad of up to three gunners fires automatically with unlimited ammo. Steer your leader with one finger or let the squad walk and aim on its own while targets shatter into flying voxels and coins pour in. This enhanced build adds a coin boost that credits your balance and skips in-game advertisements so you can focus on action and progression.\n\nSpend coins on Power, Speed, and Money upgrades to make your guns hit harder, fire faster, and earn more. Collect and merge 65 guns across 13 ranks from D to ZZZ, including pistols, shotguns, piercing rifles, lasers, missiles, and explosive blasters. Merge two guns of the same rank to forge a stronger one and equip your best three. Load your armory with bullets for critical hits, unlock skins and pets, and rebirth to grow stronger every run.\n\nThe tweaked build includes an add-coins option that adds coins to your balance and an ad-skip option that bypasses in-game advertisements, giving you a smoother, uninterrupted idle shooter experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16308.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16309.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16312.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16310.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16311.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16313.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.1",
+      "versionDate": "2026-12-16T21:29:15.63+00:00",
+      "versionDescription": "Version 1.0.1 includes the coin boost and ad-skip enhancements along with general bug fixes and performance improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16314.ipa",
+      "size": 88321692,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-16T21:29:15.63+00:00",
+          "localizedDescription": "Version 1.0.1 includes the coin boost and ad-skip enhancements along with general bug fixes and performance improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16314.ipa",
+          "size": 88321692,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Vizmato: Video Editor & Maker",
       "bundleIdentifier": "com.globaldelight.gameyourvideo",
       "developerName": "Global Delight Technologies Pvt. Ltd",
@@ -30911,38 +30943,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10323.ipa",
           "size": 44820886,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Athkari Premium",
-      "bundleIdentifier": "com.mbh.athkari",
-      "developerName": "MBH LTD",
-      "subtitle": "Ad-free Athkar, Quran, Qibla & tasbih with premium unlocked",
-      "localizedDescription": "Athkari helps you remember Allah throughout the day with morning and evening athkar, sleep duas, a digital tasbih counter, Quran reading, personal duas, and an offline Qibla compass. This enhanced build unlocks all premium features so you can focus fully on your worship without interruptions.\n\nPremium features are activated in this version, giving you complete access to the full athkar library, voice counting, session mode, customizable tasbih designs, and the ability to add and edit your own athkar. You can also read the Quran, keep your personal duas, and use the Qibla compass offline.\n\nAll content is available ad-free, and the Ruqyah section is included for easy access. The app is fully translated into English for a seamless experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10303.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10308.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10304.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10307.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10305.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10306.jpg"
-      ],
-      "category": "Lifestyle",
-      "version": "3.8.46",
-      "versionDate": "2026-12-15T04:02:54.149+00:00",
-      "versionDescription": "Premium features activated. Ad-free experience with full access to athkar, Quran, Qibla compass, and Ruqyah.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10309.ipa",
-      "size": 35825133,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.8.46",
-          "date": "2026-12-15T04:02:54.149+00:00",
-          "localizedDescription": "Premium features activated. Ad-free experience with full access to athkar, Quran, Qibla compass, and Ruqyah.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10309.ipa",
-          "size": 35825133,
-          "minOSVersion": "15.0"
         }
       ]
     }
