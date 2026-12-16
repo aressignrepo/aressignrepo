@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Bolt – Video Editor",
+      "bundleIdentifier": "com.dayworks.bolt",
+      "developerName": "Dayworks",
+      "subtitle": "Unlocked Pro video editor with all premium features",
+      "localizedDescription": "Bolt is a powerful video editor designed for creating stunning vertical videos perfect for Instagram, Snapchat, and IGTV. This enhanced build unlocks all Pro features, giving you complete access to every premium tool without any subscription or limitations.\n\nWith the Pro features fully unlocked, you can enjoy over 50 beautiful filters designed specifically for videos, add music from your iTunes library to set the perfect mood, and access an ever-growing music library updated monthly. You have complete creative control with the ability to trim, reorder, and delete clips, adjust speed and volume for every clip, and share your creations anywhere.\n\nThis version includes stability improvements and crash fixes to ensure a smooth editing experience. All premium editing tools are available immediately, allowing you to create professional-quality vertical videos with ease.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15986.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15985.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15984.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15983.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15982.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.2.3",
+      "versionDate": "2026-12-16T20:48:28.463+00:00",
+      "versionDescription": "Unlocked all Pro features and included stability improvements for a smoother editing experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15987.ipa",
+      "size": 51370556,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.2.3",
+          "date": "2026-12-16T20:48:28.463+00:00",
+          "localizedDescription": "Unlocked all Pro features and included stability improvements for a smoother editing experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15987.ipa",
+          "size": 51370556,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Train of Hope: Survival Game",
       "bundleIdentifier": "com.samfinaco.tos",
       "developerName": "Samfinaco LLC",
@@ -30943,32 +30974,6 @@
           "localizedDescription": "Premium features are now fully activated in this build, providing unrestricted access to all athkar, Quran reading, voice counting, and customization options.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09939.ipa",
           "size": 37968611,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Remove Objects AI Retouch",
-      "bundleIdentifier": "com.picretouch.photoeditor",
-      "developerName": "3BodSy",
-      "subtitle": "AI-powered object removal with premium features unlocked",
-      "localizedDescription": "Remove Objects AI Retouch is a powerful photo editing tool that uses artificial intelligence to erase unwanted objects, people, text, or blemishes from your images with just a few taps. This enhanced build unlocks all premium features, giving you full access to advanced AI retouching tools without any limitations.\n\nWith premium activated, you can remove any unwanted object from your photos effortlessly. The AI automatically detects and fills the background seamlessly, making your edits look natural and professional. Whether you need to clean up a landscape, remove photobombers, or delete watermarks, this app handles it all with precision.\n\nEnjoy an ad-free experience and unrestricted access to high-resolution exports, batch processing, and all AI models. No subscriptions or hidden fees—just pure, powerful object removal at your fingertips.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09938.jpg",
-      "screenshotURLs": [],
-      "category": "Photo & Video",
-      "version": "1.3.1",
-      "versionDate": "2026-12-15T03:42:53.329+00:00",
-      "versionDescription": "Premium features activated. Remove any unwanted objects from images using artificial intelligence.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09940.ipa",
-      "size": 36829170,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.3.1",
-          "date": "2026-12-15T03:42:53.329+00:00",
-          "localizedDescription": "Premium features activated. Remove any unwanted objects from images using artificial intelligence.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09940.ipa",
-          "size": 36829170,
           "minOSVersion": "15.0"
         }
       ]
