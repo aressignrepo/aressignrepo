@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "WrapPin",
+      "bundleIdentifier": "com.suversal.wrappin",
+      "developerName": "Suversal",
+      "subtitle": "Spoof your location anywhere with automatic date and time sync",
+      "localizedDescription": "WrapPin is a location spoofing utility that lets you change your device's location to anywhere in the world. This enhanced build is designed for iOS 27 and above, giving you full control over your virtual position without needing a computer.\n\nWhen you change your location, WrapPin automatically adjusts your device's date and time to match the selected region. To prevent this from affecting time-sensitive apps or games, simply disable Set Time Zone Automatically in Settings > General > Date & Time before spoofing. The app also supports enabling JIT on iOS 27 without a computer, making setup quick and convenient.\n\nKey features include the ability to teleport to any location worldwide, automatic date and time adjustment based on your chosen region, compatibility with iOS 27 and later, and a straightforward interface for managing your spoofed location.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17476.jpg",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "1.0.18",
+      "versionDate": "2026-12-16T23:40:14.115+00:00",
+      "versionDescription": "Initial release of WrapPin 1.0.18 with location spoofing support for iOS 27 and above, plus automatic date and time synchronization.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17477.ipa",
+      "size": 7312507,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.18",
+          "date": "2026-12-16T23:40:14.115+00:00",
+          "localizedDescription": "Initial release of WrapPin 1.0.18 with location spoofing support for iOS 27 and above, plus automatic date and time synchronization.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17477.ipa",
+          "size": 7312507,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Grand Summoners - KamoHacks",
       "bundleIdentifier": "jp.goodsmile.grandsummonersglobal",
       "developerName": "NextNinja Co.,Ltd.",
@@ -30910,38 +30936,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11519.ipa",
           "size": 31249495,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Concepts",
-      "bundleIdentifier": "com.tophatch.Concepts",
-      "developerName": "TopHatch, Inc.",
-      "subtitle": "Unlocked Pro features for vector sketching and design",
-      "localizedDescription": "Concepts is a flexible vector-based sketchbook that lets you take ideas from concept to reality on an infinite canvas. This enhanced build unlocks the app's premium features, giving you full access to the complete creative toolkit without restrictions.\n\nAll Pro features are unlocked, including advanced brushes, the full toolset, and the ability to export your work. The unlock is applied through a one-time purchase flow that is then cancelled, so you can enjoy the full experience immediately. Whether you're sketching plans, designing products, or creating storyboards, every stroke remains editable and scalable with the Nudge, Slice, and Select tools.\n\nWith the infinite canvas and unlocked premium capabilities, you can iterate and explore ideas freely, organize your thoughts, and experiment with designs just like professional creators.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11492.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11496.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11494.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11495.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11493.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11497.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "6.38.1",
-      "versionDate": "2026-12-15T05:11:32.726+00:00",
-      "versionDescription": "Version 6.38.1 includes the unlocked Pro features and general bug fixes and stability improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11498.ipa",
-      "size": 159231984,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "6.38.1",
-          "date": "2026-12-15T05:11:32.726+00:00",
-          "localizedDescription": "Version 6.38.1 includes the unlocked Pro features and general bug fixes and stability improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11498.ipa",
-          "size": 159231984,
-          "minOSVersion": "15.0"
         }
       ]
     }
