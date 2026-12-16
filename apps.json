@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Royal Match KamoHacks",
+      "bundleIdentifier": "com.dreamgames.royalmatch",
+      "developerName": "Dream Games",
+      "subtitle": "Match-3 puzzle with unlimited coins, lives, boosters and VIP perks",
+      "localizedDescription": "Royal Match is a vibrant match-3 puzzle game where you solve levels to restore the Royal Castle and unlock new areas. This enhanced build includes a mod menu that unlocks premium features and removes resource limits for a more relaxed experience.\n\nThe mod menu provides unlimited coins, freezes stars, and gives you unlimited lives so you can play without waiting. It also unlocks VIP frame, badge, and name style, and lets you set moves and boosters to maximum. Additionally, you can choose the color of spawned pieces for easier matching. All features are accessible through the in-game mod menu.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16608.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16606.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16605.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16609.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16607.jpg"
+      ],
+      "category": "Games",
+      "version": "40220",
+      "versionDate": "2026-12-16T21:59:20.039+00:00",
+      "versionDescription": "Initial release of Royal Match KamoHacks with mod menu featuring unlimited coins, lives, boosters, and VIP unlocks.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16611.ipa",
+      "size": 217030038,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "40220",
+          "date": "2026-12-16T21:59:20.039+00:00",
+          "localizedDescription": "Initial release of Royal Match KamoHacks with mod menu featuring unlimited coins, lives, boosters, and VIP unlocks.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16611.ipa",
+          "size": 217030038,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Hill Climb Racing 2 KamoHacks",
       "bundleIdentifier": "com.fingersoft.hillclimbracing2",
       "developerName": "Fingersoft",
@@ -30915,38 +30946,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10622.ipa",
           "size": 61233871,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Noori - Arabic Kids Books & Stories",
-      "bundleIdentifier": "co.noory.books",
-      "developerName": "Noory",
-      "subtitle": "Premium unlocked Arabic children's stories and audiobooks",
-      "localizedDescription": "Noori is a digital Arabic library offering a wide range of stories and audiobooks for children, combining fun and learning in a safe, trusted experience. This enhanced build unlocks all premium features, giving you full access to the entire library without restrictions.\n\nEnjoy thousands of diverse stories including educational, bedtime, and moral tales in multiple languages. The premium activation removes limitations, allowing unlimited reading and listening to Arabic stories and children's stories, perfect for developing language skills and a love of reading.\n\nWith this tweaked version, you can explore the complete collection, download stories for offline listening, and provide your child with an enriching, ad-free experience tailored to Arab values.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10609.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10614.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10613.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10612.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10610.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10611.jpg"
-      ],
-      "category": "Education",
-      "version": "2026.10.20",
-      "versionDate": "2026-12-15T04:19:21.805+00:00",
-      "versionDescription": "Premium features activated. Read Arabic stories and children's stories without limitations.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10615.ipa",
-      "size": 25786048,
-      "minOSVersion": "15.1",
-      "versions": [
-        {
-          "version": "2026.10.20",
-          "date": "2026-12-15T04:19:21.805+00:00",
-          "localizedDescription": "Premium features activated. Read Arabic stories and children's stories without limitations.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10615.ipa",
-          "size": 25786048,
-          "minOSVersion": "15.1"
         }
       ]
     }
