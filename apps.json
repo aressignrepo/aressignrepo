@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Blast Busters: PVP Mob Battles",
+      "bundleIdentifier": "com.mob.volley",
+      "developerName": "Highcore Labs LLC",
+      "subtitle": "Modded PvP shooter with auto win, unlimited currency & more",
+      "localizedDescription": "Blast Busters is a real-time 1v1 PvP shooting game where two squads of soldiers battle on a fully destructible battlefield. This enhanced build includes a mod menu that gives you powerful advantages: Auto Win for instant victory in every battle, ADD Currency for unlimited resources to upgrade your squad, Never Die for complete invincibility during combat, and Damage Max for maximum weapon power and instant eliminations.\n\nWith these tweaks, you can dominate every match, upgrade your squad without limits, and experience the destruction like never before. The mod menu is easy to access and toggle, allowing you to customize your gameplay experience.\n\nEnjoy the original fast-paced 1v1 battles with an extra edge. Build your squad of four, take aim, fire powerful weapons, and destroy enemy positions—now with the ability to win instantly and never fall in combat.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16891.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16892.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16893.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16888.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16890.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16889.jpg"
+      ],
+      "category": "Games",
+      "version": "0.9.1",
+      "versionDate": "2026-12-16T22:28:45.23+00:00",
+      "versionDescription": "Initial release of the modded build featuring Auto Win, ADD Currency, Never Die, and Damage Max.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16894.ipa",
+      "size": 317128690,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-12-16T22:28:45.23+00:00",
+          "localizedDescription": "Initial release of the modded build featuring Auto Win, ADD Currency, Never Die, and Damage Max.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16894.ipa",
+          "size": 317128690,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "GTA V Port",
       "bundleIdentifier": "io.github.playgta5ios.app",
       "developerName": "KamoHacks",
@@ -30933,38 +30965,6 @@
           "localizedDescription": "Premium features activated in version 1.1.2. Full support for M3U/M3U8 playlists, HLS/HTTP streams, HEVC, MKV, DTS, subtitles, and hardware acceleration.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10904.ipa",
           "size": 26104841,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Persona Beauty Camera",
-      "bundleIdentifier": "com.tickettothemoon.video.persona",
-      "developerName": "Ticket To The Moon, Inc.",
-      "subtitle": "AI beauty camera with premium features unlocked",
-      "localizedDescription": "Persona Beauty Camera is an AI-powered beauty camera and editor that lets you create stunning images and videos with professional-grade tools. This enhanced build unlocks all premium features, giving you full access to advanced AI editing capabilities without restrictions.\n\nWith premium features activated, you can create images and videos in multiple ways using AI, apply professional beauty filters, retouch skin naturally, and edit photos and videos with intelligent tools. Enjoy a seamless experience with all paid features available for free.\n\nCompatible with iOS 17 and above, this version delivers the complete Persona experience, from beauty filters and skin retouching to AI-driven content creation, all in one app.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10887.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10889.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10893.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10890.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10892.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10891.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "10.17.0",
-      "versionDate": "2026-12-15T04:36:20.172+00:00",
-      "versionDescription": "Premium features activated. Create images and videos in multiple ways using AI. Professional photo and video editing supported by artificial intelligence.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10894.ipa",
-      "size": 210876647,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "10.17.0",
-          "date": "2026-12-15T04:36:20.172+00:00",
-          "localizedDescription": "Premium features activated. Create images and videos in multiple ways using AI. Professional photo and video editing supported by artificial intelligence.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10894.ipa",
-          "size": 210876647,
           "minOSVersion": "10.0"
         }
       ]
