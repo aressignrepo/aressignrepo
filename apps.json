@@ -12,6 +12,36 @@
   },
   "apps": [
     {
+      "name": "Image Utils - Image Editor",
+      "bundleIdentifier": "com.jarustudios.ImageUtils",
+      "developerName": "Arthur Eduardo Skaetta Alvarez Desenvolvimento de Software LTDA.",
+      "subtitle": "Unlocked pro filters and editing tools for photos",
+      "localizedDescription": "Image Utils is a powerful collection of tools and pro filters that lets you edit, stylize, and enhance your photos and images with ease. This enhanced build unlocks all premium features, giving you full access to every filter and editing capability without restrictions.\n\nResize, rotate, flip, and apply over 30 professional filters across five collections: Photo Filters, Halftone Effects, Stylize Filters, Blur Filters, and Sharpen Filters. Export your creations to popular formats including JPG, PNG, GIF, BMP, and PDF.\n\nWith all pro features unlocked, you can unleash your creativity and create the perfect version of any picture effortlessly.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15339.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15341.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15338.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15340.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.0.375",
+      "versionDate": "2026-12-16T18:53:30.522+00:00",
+      "versionDescription": "Unlocked all premium features and pro filters. Includes UI improvements and enhanced asset quality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15342.ipa",
+      "size": 8675591,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.0.375",
+          "date": "2026-12-16T18:53:30.522+00:00",
+          "localizedDescription": "Unlocked all premium features and pro filters. Includes UI improvements and enhanced asset quality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15342.ipa",
+          "size": 8675591,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "SquareDude - Square Fit Photo",
       "bundleIdentifier": "tech.miidii.SquareDude",
       "developerName": "MD Studio",
@@ -30860,32 +30890,6 @@
           "localizedDescription": "Initial release of the enhanced build with all premium features unlocked and stability fixes applied.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08616.ipa",
           "size": 11494993,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "MovieBox",
-      "bundleIdentifier": "MovieBox.aflame",
-      "developerName": "MovieBox",
-      "subtitle": "Ad-free streaming for movies and TV series",
-      "localizedDescription": "MovieBox is a streaming app for watching movies and TV series on your iPhone or iPad. This enhanced build removes all advertisements, giving you an uninterrupted viewing experience from start to finish.\n\nWith ads stripped out, browsing and playback stay clean and distraction-free. The app keeps its core movie and series streaming functionality while eliminating pop-ups, banners, and video ad interruptions.",
-      "iconURL": "https://ipa.aressign.com/apps/APP-1239/icon/APP-1239-real.jpg",
-      "screenshotURLs": [],
-      "category": "Entertainment",
-      "version": "1.0",
-      "versionDate": "2026-12-15T01:40:06.008883+00:00",
-      "versionDescription": "Initial release of MovieBox version 1.0 with all advertisements removed for uninterrupted movie and series streaming.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08618.ipa",
-      "size": 3042414,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T01:40:06.008883+00:00",
-          "localizedDescription": "Initial release of MovieBox version 1.0 with all advertisements removed for uninterrupted movie and series streaming.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/14-12-2026-2/FILE-08618.ipa",
-          "size": 3042414,
           "minOSVersion": "10.0"
         }
       ]
