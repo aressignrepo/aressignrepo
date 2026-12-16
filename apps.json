@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Negative Photo Video Stories",
+      "bundleIdentifier": "com.goldeneagle.negativephotovideo",
+      "developerName": "Mobisoft Labs",
+      "subtitle": "Unlocked premium filters, effects & signature tools",
+      "localizedDescription": "Negative Photo Video Stories lets you convert photos and videos into negative and artistic styles in real time. This enhanced build unlocks the premium features so you can access all filters, effects, drawing tools, and the signature module without a subscription. Simply tap purchase and cancel to activate the unlocked content.\n\nEnjoy the full creative suite including real-time negative effects on camera snapshots, videos, and gallery photos. Apply color effects, filters, and sketch functions to make your pictures look funny or scary. The drawing tool and signature module are fully available, and you can save or share your creations directly from the app.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15770.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15769.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15765.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15766.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15768.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15767.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "1.5",
+      "versionDate": "2026-12-16T20:16:48.279+00:00",
+      "versionDescription": "Premium features unlocked. Enhanced user interface, added signature module, and integrated attractive filters and effects.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15771.ipa",
+      "size": 56186112,
+      "minOSVersion": "15.6",
+      "versions": [
+        {
+          "version": "1.5",
+          "date": "2026-12-16T20:16:48.279+00:00",
+          "localizedDescription": "Premium features unlocked. Enhanced user interface, added signature module, and integrated attractive filters and effects.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15771.ipa",
+          "size": 56186112,
+          "minOSVersion": "15.6"
+        }
+      ]
+    },
+    {
       "name": "Idle Cat Gunner: Shooter RPG",
       "bundleIdentifier": "com.Chodun.CatGunner",
       "developerName": "Neptune Company",
@@ -30934,32 +30966,6 @@
           "localizedDescription": "Initial release of the Nintendo Switch port for iPhone 16 and newer devices running iOS 26.0 or later.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09709.ipa",
           "size": 1473501842,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Hood Bound",
-      "bundleIdentifier": "org.nxnative.0100a7402755a000",
-      "developerName": "NXNative",
-      "subtitle": "Nintendo Switch game ported to iPhone 16 and newer",
-      "localizedDescription": "Hood Bound is a Nintendo Switch game brought to iPhone, delivering the full original experience on mobile. This build is specifically ported for iPhone 16 and newer models.\n\nRequires iOS 26 or later to run. No additional tweaks or modifications are included; it is a direct port of the game for compatible devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09706.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T03:16:46.487+00:00",
-      "versionDescription": "Initial release of Hood Bound for iPhone 16 and newer, requiring iOS 26 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09707.ipa",
-      "size": 178625786,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T03:16:46.487+00:00",
-          "localizedDescription": "Initial release of Hood Bound for iPhone 16 and newer, requiring iOS 26 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09707.ipa",
-          "size": 178625786,
           "minOSVersion": "26.0"
         }
       ]
