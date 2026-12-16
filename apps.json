@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "GTA V Port",
+      "bundleIdentifier": "io.github.playgta5ios.app",
+      "developerName": "KamoHacks",
+      "subtitle": "Play GTA V directly on your iPhone with optimized settings",
+      "localizedDescription": "GTA V Port brings the full Grand Theft Auto V experience to your iPhone, allowing you to play the game directly on your device. This build includes support for iOS 16 and later, with improved settings and smoother gameplay performance.\n\nThe app includes a built-in download link for the game files, so you can get started quickly. Please note that changing the quality settings may affect gameplay and could cause crashes, so it is recommended to leave them at default or adjust only according to your device's capabilities. Also, avoid leaving the app while downloading or unpacking files, as this will cancel the process.\n\nThis is a third-party port and requires a certificate for installation. Enjoy GTA V on the go with this optimized version.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17560.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "1.3.3",
+      "versionDate": "2026-12-16T23:49:10.476+00:00",
+      "versionDescription": "Initial release of GTA V Port version 1.3.3, featuring iOS 16 support, improved settings, and smoother gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17561.ipa",
+      "size": 90026902,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.3.3",
+          "date": "2026-12-16T23:49:10.476+00:00",
+          "localizedDescription": "Initial release of GTA V Port version 1.3.3, featuring iOS 16 support, improved settings, and smoother gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17561.ipa",
+          "size": 90026902,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Travel Town - KamoHacks",
       "bundleIdentifier": "io.randomco.travel",
       "developerName": "Moon Active",
@@ -30897,38 +30923,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11640.ipa",
           "size": 54217958,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "VDIT - Video Caption Editor",
-      "bundleIdentifier": "me.imgbase.videoday",
-      "developerName": "ImgBase, Inc.",
-      "subtitle": "Premium unlocked AI video editor with captions & effects",
-      "localizedDescription": "VDIT is a powerful AI-powered video editor that turns speech into captions and helps you create polished Reels, Shorts, and vlogs on iPhone and iPad. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without any subscription or in-app purchases.\n\nWith premium activated, you can use AI Auto Cut to automatically edit highlights, generate captions from speech on your device, enhance clarity, remove backgrounds, reduce video and audio noise, and use Object Tracking to make text, stickers, and picture-in-picture layers follow moving subjects. You also get access to AI Templates, Christmas Sticker Pack, and other creative tools.\n\nEdit faster with AI, create videos from text, images, and voiceovers with captions, background music, and sound effects. All premium features are unlocked for a seamless editing experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11623.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11625.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11622.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11626.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11627.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11624.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.3.0",
-      "versionDate": "2026-12-15T05:18:10.793+00:00",
-      "versionDescription": "Premium features activated. Includes AI Templates, Christmas Sticker Pack, and all advanced editing tools unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11628.ipa",
-      "size": 213315947,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "4.3.0",
-          "date": "2026-12-15T05:18:10.793+00:00",
-          "localizedDescription": "Premium features activated. Includes AI Templates, Christmas Sticker Pack, and all advanced editing tools unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11628.ipa",
-          "size": 213315947,
-          "minOSVersion": "16.0"
         }
       ]
     }
