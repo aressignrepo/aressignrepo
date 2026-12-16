@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Bloody Bastards - KamoHacks",
+      "bundleIdentifier": "com.tibith.badboxing2",
+      "developerName": "Tibith",
+      "subtitle": "Physics-based medieval fighting with unlimited gold and god mode",
+      "localizedDescription": "Bloody Bastards is a physics-based medieval fighting game where you battle your bastard brothers using an arsenal of daggers, axes, swords, maces, and hammers in the arena of champions. This enhanced build includes a full set of hack features that remove progression limits and make every fight more accessible.\n\nUnlimited Gold lets you buy any weapon, shield, and gear without limits, while Unlock Everything makes all items and combinations available from the start. God Mode ensures you take no damage from enemies, One-Hit Kill lets you defeat any opponent with a single strike, and Infinite Stamina allows you to attack and move without energy limits. Ads are also removed for uninterrupted fighting sessions.\n\nWith hundreds of equipment pieces, challenging enemies, and ragdoll physics combat, this tweaked version delivers the complete arena experience with all restrictions lifted.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16925.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16926.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16928.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16930.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16929.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-16927.jpg"
+      ],
+      "category": "Games",
+      "version": "5.0.6",
+      "versionDate": "2026-12-16T22:32:00.362+00:00",
+      "versionDescription": "Version 5.0.6 includes the KamoHacks feature set with unlimited gold, full item unlocks, no ads, god mode, one-hit kill, and infinite stamina.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16931.ipa",
+      "size": 106598152,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "5.0.6",
+          "date": "2026-12-16T22:32:00.362+00:00",
+          "localizedDescription": "Version 5.0.6 includes the KamoHacks feature set with unlimited gold, full item unlocks, no ads, god mode, one-hit kill, and infinite stamina.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16931.ipa",
+          "size": 106598152,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Captain Tsubasa: My Golden XI MG11",
       "bundleIdentifier": "com.alpsestudio.pjct",
       "developerName": "ALPSE PTE, LTE.",
@@ -30946,32 +30978,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10924.ipa",
           "size": 73548938,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Legend of Mana",
-      "bundleIdentifier": "org.nxnative.01003570130E2000",
-      "developerName": "Square Enix",
-      "subtitle": "Classic action RPG with enhanced iOS compatibility",
-      "localizedDescription": "Legend of Mana is a beloved action role-playing game where you explore a vibrant fantasy world, complete quests, and shape the land itself. This enhanced build includes a custom compatibility tweak that allows the game to run on iOS 26 and later, including iPhone 16 and newer devices.\n\nOn first launch, the game will prompt you to download required game files. Simply tap Download and wait for the process to complete, then close and reopen the game to start playing. The included tweak ensures smooth operation on supported devices without additional configuration.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10926.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T04:37:12.031+00:00",
-      "versionDescription": "Initial release of Legend of Mana with a custom tweak for iOS 26+ compatibility, including support for iPhone 16 and newer devices. First launch requires downloading game files.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10927.ipa",
-      "size": 54419347,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T04:37:12.031+00:00",
-          "localizedDescription": "Initial release of Legend of Mana with a custom tweak for iOS 26+ compatibility, including support for iPhone 16 and newer devices. First launch requires downloading game files.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10927.ipa",
-          "size": 54419347,
-          "minOSVersion": "26.0"
         }
       ]
     }
