@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Bluey's Quest for The Gold Pen",
+      "bundleIdentifier": "com.halfbrick.bluey",
+      "developerName": "Halfbrick Studios",
+      "subtitle": "Unlocked full game, debug mode & unlimited currency",
+      "localizedDescription": "Bluey's Quest for The Gold Pen is a family-friendly adventure game featuring a brand-new story from the show's creator. Join Bluey and her family as they set off on an epic quest to recover the Gold Pen, exploring vibrant hand-drawn worlds, solving tricky puzzles, and enjoying fully animated cutscenes.\n\nThis enhanced build includes the full game unlocked from the start, so you can access all content immediately without any in-app purchases. Debug mode is enabled, giving you access to developer tools, and unlimited currency lets you spend freely throughout your adventure. Enjoy the complete experience with no restrictions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17330.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17331.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17332.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17327.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17329.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17328.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.8",
+      "versionDate": "2026-12-16T23:29:25.033+00:00",
+      "versionDescription": "Version 1.1.8 includes the full game unlocked, debug mode enabled, and unlimited currency for unrestricted gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17333.ipa",
+      "size": 566258471,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.8",
+          "date": "2026-12-16T23:29:25.033+00:00",
+          "localizedDescription": "Version 1.1.8 includes the full game unlocked, debug mode enabled, and unlimited currency for unrestricted gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17333.ipa",
+          "size": 566258471,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Space Colonizers Idle Clicker",
       "bundleIdentifier": "com.capplay.spacecolonizers",
       "developerName": "CapPlay Interactive Inc.",
@@ -30935,38 +30967,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11387.ipa",
           "size": 189611358,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Lyfta Gym Workout Tracker Log",
-      "bundleIdentifier": "com.lyftaios",
-      "developerName": "Lindberg Development AS",
-      "subtitle": "Premium unlocked gym tracker with unlimited routines",
-      "localizedDescription": "Lyfta is a powerful gym and workout tracker that helps you log every set, track your progress, and build unlimited routines. This enhanced build unlocks all premium features, giving you full access to advanced exercise learning and sports training tools without any restrictions.\n\nWith premium activated, you can explore detailed exercise instructions, follow structured training programs, and customize your workout plans to match your goals. Log sets, reps, weight, RPE, and notes, organize supersets and drop sets, and use automatic rest timers to stay focused between sets.\n\nWhether you're a beginner learning proper form or an experienced lifter tracking complex routines, this version provides everything you need to make every session count, completely ad-free and without limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11376.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11382.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11375.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11374.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11378.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11383.jpg"
-      ],
-      "category": "Utilities",
-      "version": "1.161",
-      "versionDate": "2026-12-15T05:02:34.241+00:00",
-      "versionDescription": "Premium features activated. Learn exercises and sports training with full access.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11385.ipa",
-      "size": 50681047,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.161",
-          "date": "2026-12-15T05:02:34.241+00:00",
-          "localizedDescription": "Premium features activated. Learn exercises and sports training with full access.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11385.ipa",
-          "size": 50681047,
-          "minOSVersion": "10.0"
         }
       ]
     }
