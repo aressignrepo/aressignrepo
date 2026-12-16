@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Minecraft - KamoHacks",
+      "bundleIdentifier": "com.mojang.minecraftpe",
+      "developerName": "Mojang",
+      "subtitle": "Paid Minecraft build with TrollStore sign-in support",
+      "localizedDescription": "Minecraft is the open-world sandbox where you gather resources, craft tools, survive the night, and build anything you can imagine one block at a time. This KamoHacks build delivers the full paid Minecraft experience with a modified installation that supports sign-in exclusively through TrollStore.\n\nExplore infinite randomly generated worlds in Creative mode with unlimited resources or test your skills in Survival mode against hostile mobs and hunger. Play solo or with friends across platforms in Bedrock Edition multiplayer, build cities, farms, and redstone contraptions, and experiment with the limits of your imagination. This build is intended for TrollStore users and includes the paid App Store version unlocked for installation.\n\nNote that sign-in is supported only when installed via TrollStore, so use that installation method to access your account and online features.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17038.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17039.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17037.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17040.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17035.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17036.jpg"
+      ],
+      "category": "Games",
+      "version": "1.26.60",
+      "versionDate": "2026-12-16T22:52:39.457+00:00",
+      "versionDescription": "Updated to version 1.26.60 with the paid Minecraft build and TrollStore-only sign-in support.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17041.ipa",
+      "size": 730074452,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.26.60",
+          "date": "2026-12-16T22:52:39.457+00:00",
+          "localizedDescription": "Updated to version 1.26.60 with the paid Minecraft build and TrollStore-only sign-in support.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17041.ipa",
+          "size": 730074452,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Firefighter: Pixel Shooter",
       "bundleIdentifier": "net.alexplay.firefighter",
       "developerName": "Aliaksandr Prakarym",
@@ -30940,38 +30972,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11118.ipa",
           "size": 98151277,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Photoroom AI Photo Editor",
-      "bundleIdentifier": "com.dr1ven.eraser",
-      "developerName": "Photoroom",
-      "subtitle": "Premium AI photo editor with background removal & studio tools",
-      "localizedDescription": "Photoroom AI Photo Editor is a powerful AI-driven visual solution trusted by over 300 million users for creating professional product photos, listings, and video ads. This enhanced build unlocks all premium features, giving you full access to advanced AI tools without restrictions.\n\nWith premium activated, you can remove backgrounds instantly, adjust colors with precision, and generate studio-quality product images in seconds. The app includes AI Fashion Models, lifestyle image creation, ghost mannequins, flat lays, and batch editing for entire catalogs. You can also turn product photos into ready-to-share video ads with customizable scripts and AI actors.\n\nThis version is fully unlocked, allowing you to edit at scale, connect to Shopify, and produce consistent, professional results for e-commerce and social media. No watermarks or feature limitations—just pure AI-powered creativity.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11078.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11076.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11079.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11075.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11080.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11077.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2026.41.02",
-      "versionDate": "2026-12-15T04:45:44.265+00:00",
-      "versionDescription": "Premium features activated. Enjoy full access to AI background removal, color editing, studio-quality product photo generation, and video ad creation without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11081.ipa",
-      "size": 252114521,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "2026.41.02",
-          "date": "2026-12-15T04:45:44.265+00:00",
-          "localizedDescription": "Premium features activated. Enjoy full access to AI background removal, color editing, studio-quality product photo generation, and video ad creation without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11081.ipa",
-          "size": 252114521,
-          "minOSVersion": "18.0"
         }
       ]
     }
