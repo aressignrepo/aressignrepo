@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Letsy: Try On Outfits with AI",
+      "bundleIdentifier": "com.metacortext.letsy",
+      "developerName": "Metacortext",
+      "subtitle": "AI outfit try-on with unlocked premium features",
+      "localizedDescription": "Letsy uses AI to help you choose the right clothing colors and styles for you. This enhanced build unlocks premium features so you can access all AI-powered outfit recommendations without restrictions. Try on different looks and get personalized suggestions to find what suits you best.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-16201.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "3.0.1",
+      "versionDate": "2026-12-16T21:17:56.183+00:00",
+      "versionDescription": "Premium features unlocked. Includes crash fixes and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16202.ipa",
+      "size": 52065161,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.0.1",
+          "date": "2026-12-16T21:17:56.183+00:00",
+          "localizedDescription": "Premium features unlocked. Includes crash fixes and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-16202.ipa",
+          "size": 52065161,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Penguin Smash! : Idle Game",
       "bundleIdentifier": "com.kikibox.ios.pengidle",
       "developerName": "KIKIBOX Inc.",
@@ -30919,38 +30945,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10200.ipa",
           "size": 152459060,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Reveri Relief in Minutes",
-      "bundleIdentifier": "com.reveri.reverihealth",
-      "developerName": "Reveri Health, Inc.",
-      "subtitle": "Premium unlocked self-hypnosis for stress, pain & sleep",
-      "localizedDescription": "Reveri delivers guided, interactive self-hypnosis sessions developed with Stanford's Dr. David Spiegel, grounded in over 50 years of clinical research. This enhanced build unlocks all premium features, giving you full access to sessions that help reduce stress, relieve pain, and improve sleep without drugs or side effects.\n\nThe app adapts to your needs in real time, asking what you need and adjusting the experience accordingly. With premium activated, you can explore the complete library of clinically-based sessions designed to calm your mind and body, often providing meaningful relief within the first 10 minutes.\n\nNo ads, no limitations—just the full Reveri experience, ready to help you manage stress, ease discomfort, and sleep better using evidence-based self-hypnosis techniques.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10188.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10187.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10189.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10186.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10191.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10190.jpg"
-      ],
-      "category": "Utilities",
-      "version": "4.23.1",
-      "versionDate": "2026-12-15T03:58:20.033+00:00",
-      "versionDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep improvement.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10192.ipa",
-      "size": 97420203,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "4.23.1",
-          "date": "2026-12-15T03:58:20.033+00:00",
-          "localizedDescription": "Premium features activated. Full access to all guided sessions for stress, pain, and sleep improvement.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-10192.ipa",
-          "size": 97420203,
-          "minOSVersion": "16.0"
         }
       ]
     }
