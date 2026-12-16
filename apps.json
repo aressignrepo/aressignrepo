@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "AI Animate: Photo to Video App",
+      "bundleIdentifier": "com.mycompany.aianimate",
+      "developerName": "YMDevs, LLC",
+      "subtitle": "Unlocked AI photo-to-video features, ad-free",
+      "localizedDescription": "AI Animate transforms your still photos into dynamic videos using advanced AI technology. Upload a photo and a source video, and the app animates your photo to mimic the movements and poses of the video. This enhanced build unlocks all premium features, giving you full access to the AI animation tools without restrictions.\n\nWith the unlocked version, you can enjoy the complete photo-to-video transformation experience, including pose mimicking technology and the latest AI video models. The app is ad-free and includes stability fixes to ensure smooth performance. Whether you are a professional animator or a hobbyist, you can create lifelike animations with ease.\n\nThis version also includes the viral Hailuo AI models for even more creative possibilities. All features are available immediately, with no in-app purchases required.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15900.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15904.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15902.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15903.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15901.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "2.0.0",
+      "versionDate": "2026-12-16T20:37:39.021+00:00",
+      "versionDescription": "Unlocked all premium features and removed ads. Includes stability improvements and access to the latest AI video models.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15905.ipa",
+      "size": 69144516,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-16T20:37:39.021+00:00",
+          "localizedDescription": "Unlocked all premium features and removed ads. Includes stability improvements and access to the latest AI video models.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15905.ipa",
+          "size": 69144516,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Bloom - Photo Editor",
       "bundleIdentifier": "photo.editor.bloom",
       "developerName": "SMART MEDIA INTERNET MARKETING LTD",
@@ -30950,38 +30981,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09858.ipa",
           "size": 31896575,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "HAnime TV: Kawaii Anime Shows",
-      "bundleIdentifier": "com.kunio.animeshon",
-      "developerName": "Kunio Nomura",
-      "subtitle": "Premium unlocked anime streaming with movies and series",
-      "localizedDescription": "HAnime TV is an anime discovery and streaming app that lets you browse and watch anime movies and series in a polished visual catalogue. This enhanced build activates premium features, giving you full access to watch anime episodes and movies without restrictions.\n\nWith premium unlocked, you can enjoy a clean interface designed for quick decisions, save titles you want to revisit later, and review details before deciding what to watch. The app helps you organize your anime interests in one simple place while providing direct access to streaming content.\n\nNote: Some sources may not work; you can switch and test sources from the app settings to find the best available streams.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09831.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09835.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09833.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09836.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09832.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09834.jpg"
-      ],
-      "category": "Entertainment",
-      "version": "4.0.1",
-      "versionDate": "2026-12-15T03:38:31.737+00:00",
-      "versionDescription": "Premium features activated. Watch anime episodes and movies. Switch and test sources from app settings if some sources don't work.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09837.ipa",
-      "size": 22044496,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "4.0.1",
-          "date": "2026-12-15T03:38:31.737+00:00",
-          "localizedDescription": "Premium features activated. Watch anime episodes and movies. Switch and test sources from app settings if some sources don't work.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09837.ipa",
-          "size": 22044496,
-          "minOSVersion": "10.0"
         }
       ]
     }
