@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Grim Soul: Survival Magic RPG",
+      "bundleIdentifier": "fantasy.survival.game.rpg",
+      "developerName": "Brickworks Games",
+      "subtitle": "Dark fantasy survival RPG with enhanced mod features",
+      "localizedDescription": "Grim Soul is a dark fantasy survival RPG set in the cursed Plaguelands, where you explore dangerous forests, abandoned castles, and ancient ruins while fighting off threats and gathering resources. This enhanced build includes a mod menu that unlocks powerful gameplay advantages, making survival and progression more accessible.\n\nThe mod menu provides access to features such as unlimited resources, god mode, high damage, and other cheats that let you customize your experience. Whether you want to build your fortress without grinding or explore dungeons with ease, these tweaks give you the freedom to play your way. The core game remains intact, with crafting, quests, and dungeon exploration all available.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17157.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17158.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17161.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17162.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17160.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17159.jpg"
+      ],
+      "category": "Games",
+      "version": "8.6.0",
+      "versionDate": "2026-12-16T23:08:18.931+00:00",
+      "versionDescription": "Updated to version 8.6.0 with the latest mod menu features and improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17163.ipa",
+      "size": 427046975,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.6.0",
+          "date": "2026-12-16T23:08:18.931+00:00",
+          "localizedDescription": "Updated to version 8.6.0 with the latest mod menu features and improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17163.ipa",
+          "size": 427046975,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Husk",
       "bundleIdentifier": "com.husk.app",
       "developerName": "Husk",
@@ -30948,38 +30980,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11196.ipa",
           "size": 51722299,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Sunrise Sunset Time SolarWatch",
-      "bundleIdentifier": "com.fifteenjugglers.solarwatch",
-      "developerName": "Fifteen Jugglers Software UG",
-      "subtitle": "Premium unlocked solar tracker with AR, maps & eclipse alerts",
-      "localizedDescription": "SolarWatch is the ultimate companion for outdoor enthusiasts and photographers, providing accurate sunrise, sunset, twilight, and solar eclipse information. This enhanced build unlocks all premium features, giving you full access to interactive maps, augmented reality, and customizable alerts to help you choose the best time and location for viewing and photography.\n\nWith premium activated, you can plan your day with confidence using accurate sun-tracking for your location, AR mode and map overlays for perfect photo planning, and convenient widgets for your Home Screen, Lock Screen, and Apple Watch. The new Map tab shows day, night, and twilight across the globe, while zooming in reveals sunlight and shadows in 3D.\n\nNever miss a perfect moment again with customizable solar alarms and detailed eclipse information, all without any limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11175.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11177.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11176.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11185.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11186.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11184.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2026.27.6",
-      "versionDate": "2026-12-15T04:49:30.78+00:00",
-      "versionDescription": "Premium features activated. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11188.ipa",
-      "size": 66018611,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "2026.27.6",
-          "date": "2026-12-15T04:49:30.78+00:00",
-          "localizedDescription": "Premium features activated. Includes accurate sunrise, sunset, and solar eclipse information with interactive maps, augmented reality, and customizable alerts.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11188.ipa",
-          "size": 66018611,
-          "minOSVersion": "26.0"
         }
       ]
     }
