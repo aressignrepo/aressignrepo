@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Morpholio Trace - Sketch CAD",
+      "bundleIdentifier": "com.morpholioapps.trace",
+      "developerName": "Vectorworks, Inc.",
+      "subtitle": "Unlocked Pro features for sketching and CAD design",
+      "localizedDescription": "Morpholio Trace is an award-winning design and architecture app that combines the beauty and speed of sketching with the intelligence of computer-aided design (CAD). Ideal for architects, interior designers, landscape architects, industrial designers, urban planners, lighting designers, and engineers, Trace lets you develop ideas in layers, communicate through drawing markup, and work fluidly through all phases of the design process. Draw on top of images, PDFs, maps, photos, drawing sets, DWGs, 3D models, and background templates to scale using exceptional designer tools, brushes, and pens.\n\nThis enhanced version unlocks all premium features, giving you full access to Trace's advanced capabilities without any subscription. Enjoy the complete set of designer tools, including vector drawing and editing, sketched shape recognition, 3D model clipping and rendering modes, DWG import and export for CAD/BIM compatibility, and expanded layer capacity with grouping and management. All features are available immediately upon installation—simply tap purchase and cancel to unlock everything.\n\nExperience the full power of Trace with no restrictions. Whether you're sketching concepts, marking up drawings, or creating detailed CAD drawings, this unlocked build provides the entire toolkit for your creative workflow. Requires iOS 14.0 or later.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11608.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11612.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11613.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11609.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11610.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11611.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "7.3",
+      "versionDate": "2026-12-16T18:40:22.519+00:00",
+      "versionDescription": "Unlocked pro features for Morpholio Trace version 7.3. Tap purchase then cancel to activate premium tools.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15314.ipa",
+      "size": 421555935,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "7.3",
+          "date": "2026-12-16T18:40:22.519+00:00",
+          "localizedDescription": "Unlocked pro features for Morpholio Trace version 7.3. Tap purchase then cancel to activate premium tools.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15314.ipa",
+          "size": 421555935,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "Camera360-Selfie Editor",
       "bundleIdentifier": "com.vstudio.camera360",
       "developerName": "PinGuo Technology (HK) Co., Limited",
@@ -19293,38 +19325,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11621.ipa",
           "size": 35131174,
           "minOSVersion": "15.1"
-        }
-      ]
-    },
-    {
-      "name": "Morpholio Trace - Sketch CAD",
-      "bundleIdentifier": "com.morpholioapps.trace",
-      "developerName": "Vectorworks, Inc.",
-      "subtitle": "Unlocked Pro features for sketching and CAD design",
-      "localizedDescription": "Morpholio Trace is an award-winning design and architecture app that combines the beauty and speed of sketching with the intelligence of computer-aided design (CAD). Ideal for architects, interior designers, landscape architects, industrial designers, urban planners, lighting designers, and engineers, Trace lets you develop ideas in layers, communicate through drawing markup, and work fluidly through all phases of the design process. Draw on top of images, PDFs, maps, photos, drawing sets, DWGs, 3D models, and background templates to scale using exceptional designer tools, brushes, and pens.\n\nThis enhanced version unlocks all premium features, giving you full access to Trace's advanced capabilities without any subscription. Enjoy the complete set of designer tools, including vector drawing and editing, sketched shape recognition, 3D model clipping and rendering modes, DWG import and export for CAD/BIM compatibility, and expanded layer capacity with grouping and management. All features are available immediately upon installation—simply tap purchase and cancel to unlock everything.\n\nExperience the full power of Trace with no restrictions. Whether you're sketching concepts, marking up drawings, or creating detailed CAD drawings, this unlocked build provides the entire toolkit for your creative workflow. Requires iOS 14.0 or later.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11608.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11612.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11613.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11609.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11610.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11611.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "7.2",
-      "versionDate": "2026-12-15T05:17:15.732+00:00",
-      "versionDescription": "Version 7.2 includes all premium features unlocked, with the redesigned vector and raster engine, sketched shape recognition, 3D model clipping, DWG import/export, and expanded layer management. Requires iOS 14.0 or later.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11614.ipa",
-      "size": 421469056,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "7.2",
-          "date": "2026-12-15T05:17:15.732+00:00",
-          "localizedDescription": "Version 7.2 includes all premium features unlocked, with the redesigned vector and raster engine, sketched shape recognition, 3D model clipping, DWG import/export, and expanded layer management. Requires iOS 14.0 or later.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11614.ipa",
-          "size": 421469056,
-          "minOSVersion": "26.0"
         }
       ]
     },
