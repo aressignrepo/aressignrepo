@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Zombie Drive: Last Outpost",
+      "bundleIdentifier": "com.pokokostudio.lastfarmer",
+      "developerName": "pokoko Studio",
+      "subtitle": "Survival driving game with a developer menu for enhanced control",
+      "localizedDescription": "Zombie Drive: Last Outpost is a post-apocalyptic survival game where you build and defend your outpost, gather resources, and arm your truck to fight through zombie-infested wasteland. This enhanced build includes a developer menu that gives you access to a custom set of options designed for developers.\n\nThe developer menu provides additional control over the game, allowing you to adjust various parameters and test features. Beyond that, the core experience remains intact: chop wood, mine resources, construct buildings, and grow your economy while the undead close in. Upgrade your truck with guns and armor, then take it out on the road to prove your survival skills.\n\nWith the developer menu, you can explore the game in new ways, tweak settings, and enjoy a more customizable experience. Whether you're building your outpost or driving into the apocalypse, this version offers extra flexibility for players who want more control.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15597.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15598.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15600.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15596.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-15599.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.2",
+      "versionDate": "2026-12-16T19:48:46.976+00:00",
+      "versionDescription": "Initial release of Zombie Drive: Last Outpost with developer menu included for enhanced customization.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15601.ipa",
+      "size": 112044508,
+      "minOSVersion": "15.0",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-16T19:48:46.976+00:00",
+          "localizedDescription": "Initial release of Zombie Drive: Last Outpost with developer menu included for enhanced customization.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15601.ipa",
+          "size": 112044508,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Captions For Videos – AutoCaps",
       "bundleIdentifier": "com.sergunow.CaptionKit",
       "developerName": "Dmitry Sergunov",
@@ -30902,38 +30933,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09464.ipa",
           "size": 262883501,
           "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "SCRL Photo Collage Maker",
-      "bundleIdentifier": "com.dopedevelopment.Panels",
-      "developerName": "SCRL AB",
-      "subtitle": "Premium unlocked photo collage maker with pro editing tools",
-      "localizedDescription": "SCRL is the top-rated photo collage maker that turns your favorite memories into aesthetic collages, Instagram carousels, and stand-out photo dumps. This enhanced build unlocks all premium features, giving you full access to professional design and image editing tools without any restrictions.\n\nWith premium activated, you can create designs and edit images in a professional way. Enjoy the complete collection of collage, carousel, and story templates, along with advanced editing capabilities that let you drag, resize, and layer freely on an open canvas or snap into clean grids. Every photo gets its place, and every collage turns out exactly as you imagined.\n\nIf premium features do not activate immediately, simply restart the app to apply the unlock. Share more of what you love without having to choose just one photo.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09493.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09497.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09494.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09495.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09496.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09498.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "9.67",
-      "versionDate": "2026-12-15T02:32:52.045+00:00",
-      "versionDescription": "Premium features activated. Restart the app if features are not enabled after first launch.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09499.ipa",
-      "size": 105635732,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "9.67",
-          "date": "2026-12-15T02:32:52.045+00:00",
-          "localizedDescription": "Premium features activated. Restart the app if features are not enabled after first launch.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09499.ipa",
-          "size": 105635732,
-          "minOSVersion": "16.0"
         }
       ]
     }
