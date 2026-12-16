@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "AI Photo Generator - Headshot",
+      "bundleIdentifier": "com.AiVirtualTryOn.iOS.app",
+      "developerName": "AI Virtual Try On",
+      "subtitle": "AI photo generator with all premium features unlocked",
+      "localizedDescription": "AI Photo Generator - Headshot is an AI-powered photo creation app that lets you generate stunning images and professional headshots from simple text prompts. This enhanced build unlocks all premium features, giving you full access to every AI generation tool without restrictions.\n\nWith all premium features unlocked, you can create unlimited AI-generated photos, access advanced headshot styles, and use every editing tool available in the app. The tweaked version removes paywalls and limitations, allowing you to explore the full potential of AI image generation.\n\nEnjoy a seamless creative experience with no ads or interruptions, and take advantage of the complete set of AI filters, effects, and customization options to bring your ideas to life.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-15412.jpg",
+      "screenshotURLs": [],
+      "category": "Photo & Video",
+      "version": "1.6",
+      "versionDate": "2026-12-16T19:09:31.545+00:00",
+      "versionDescription": "This version unlocks all premium features for unlimited AI photo generation and headshot creation.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15413.ipa",
+      "size": 27714868,
+      "minOSVersion": "13.0",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2026-12-16T19:09:31.545+00:00",
+          "localizedDescription": "This version unlocks all premium features for unlimited AI photo generation and headshot creation.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-15413.ipa",
+          "size": 27714868,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Photo Scanner App - PhotoTale",
       "bundleIdentifier": "tap.photo.scan",
       "developerName": "SMART MEDIA INTERNET MARKETING LTD",
@@ -30918,32 +30944,6 @@
           "localizedDescription": "Initial release of the Deluxe Edition adapted for iPhone 17 and newer, requiring iOS 26 or later. Includes a custom tweak for improved compatibility and performance.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09277.ipa",
           "size": 33122360,
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "The Legend of Zelda: Ocarina of Time",
-      "bundleIdentifier": "org.nxnative.0400486024DEC000",
-      "developerName": "Nintendo",
-      "subtitle": "Classic Zelda adventure, enhanced for iPhone 17 and iOS 26+",
-      "localizedDescription": "The Legend of Zelda: Ocarina of Time brings the landmark action-adventure classic to iPhone, letting you explore Hyrule, solve dungeons, and wield the Master Sword in a faithful portable experience. This enhanced build includes a dedicated compatibility tweak so the game runs properly on iPhone 17 and newer devices.\n\nThis release is specifically prepared for iOS 26 and above, with the injected Ocarina of Time tweak handling device compatibility and runtime behavior. No gameplay content has been removed; the focus is on making the classic adventure playable on the latest hardware.\n\nRequires an iPhone 17 or newer running iOS 26 or later.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09274.jpg",
-      "screenshotURLs": [],
-      "category": "Games",
-      "version": "1.0",
-      "versionDate": "2026-12-15T02:01:31.235+00:00",
-      "versionDescription": "Initial release of The Legend of Zelda: Ocarina of Time for iPhone 17 and newer, requiring iOS 26 or later, with an injected compatibility tweak.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09275.ipa",
-      "size": 75336097,
-      "minOSVersion": "26.0",
-      "versions": [
-        {
-          "version": "1.0",
-          "date": "2026-12-15T02:01:31.235+00:00",
-          "localizedDescription": "Initial release of The Legend of Zelda: Ocarina of Time for iPhone 17 and newer, requiring iOS 26 or later, with an injected compatibility tweak.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-09275.ipa",
-          "size": 75336097,
           "minOSVersion": "26.0"
         }
       ]
