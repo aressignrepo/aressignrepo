@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "ONE PIECE Bounty Rush",
+      "bundleIdentifier": "jp.co.bandainamcoent.BNEI0297",
+      "developerName": "Bandai Namco Entertainment Inc.",
+      "subtitle": "4v4 pirate battle with no skill cooldown & speed boost",
+      "localizedDescription": "ONE PIECE Bounty Rush is a 4v4 real-time multiplayer treasure looting game set in the One Piece universe. Join Luffy and the Straw Hat Pirates in fast-paced capture-the-flag style battles where two teams of four rush to grab the most Berry coins and claim victory.\n\nThis enhanced build includes a mod menu with two key gameplay tweaks: No Skills Cooldown, allowing you to use character abilities without waiting, and a Move Speed Multiplier, letting you adjust your movement speed for faster looting and evasion. These modifications give you a significant edge in every match.\n\nBuild your ultimate pirate crew by mixing and matching popular characters from the series, collect fragments to unlock new fighters, and dive into deep sea gameplay with a level-up system. Whether you are a longtime fan or new to the game, this tweaked version offers a more dynamic and customizable battle experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18003.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18002.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17997.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18005.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17996.jpg"
+      ],
+      "category": "Games",
+      "version": "94000",
+      "versionDate": "2026-12-17T00:33:28.811+00:00",
+      "versionDescription": "Initial release of the tweaked build featuring No Skills Cooldown and Move Speed Multiplier.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18007.ipa",
+      "size": 231867530,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "94000",
+          "date": "2026-12-17T00:33:28.811+00:00",
+          "localizedDescription": "Initial release of the tweaked build featuring No Skills Cooldown and Move Speed Multiplier.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18007.ipa",
+          "size": 231867530,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Monster Country Idle Tycoon",
       "bundleIdentifier": "monster.country.idle",
       "developerName": "KANO/APPS",
@@ -30874,38 +30905,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12077.ipa",
           "size": 66765440,
           "minOSVersion": "15"
-        }
-      ]
-    },
-    {
-      "name": "Square Fit Photo Video Editor",
-      "bundleIdentifier": "com.cushwayapps.SquareAspect",
-      "developerName": "Alan Cushway",
-      "subtitle": "Unlocked Pro photo & video editor for social media",
-      "localizedDescription": "Square Fit Photo Video Editor lets you post full-size photos and videos to Instagram and other social platforms without cropping. Move, rotate, scale, and flip your media with ease, then apply professional filters, stickers, text, borders, frames, blurred backgrounds, shapes, rounded edges, shadows, patterns, and solid colors.\n\nThis enhanced build unlocks the premium features. When prompted to purchase, simply tap Buy and then Cancel to activate the Pro features at no cost. Enjoy all filters, backgrounds, and editing tools without restrictions.\n\nWith various canvas sizes for Facebook, Instagram posts and stories, you can export high-resolution, print-quality images and share directly to your favorite apps.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12064.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12065.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12067.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12069.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12066.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12068.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2.2.0",
-      "versionDate": "2026-12-15T06:51:17.67+00:00",
-      "versionDescription": "Version 2.2.0 includes a new Layers panel to reorder, lock, or delete items, plus tapping an item no longer jumps it to the front, along with other fixes and polish. Premium features are unlocked in this build.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12070.ipa",
-      "size": 26819943,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "2.2.0",
-          "date": "2026-12-15T06:51:17.67+00:00",
-          "localizedDescription": "Version 2.2.0 includes a new Layers panel to reorder, lock, or delete items, plus tapping an item no longer jumps it to the front, along with other fixes and polish. Premium features are unlocked in this build.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12070.ipa",
-          "size": 26819943,
-          "minOSVersion": "15.6"
         }
       ]
     }
