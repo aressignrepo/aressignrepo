@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Grim Soul: Survival Magic RPG",
+      "bundleIdentifier": "fantasy.survival.game.rpg",
+      "developerName": "Brickworks Games",
+      "subtitle": "Tweaked survival RPG with enhanced mod features",
+      "localizedDescription": "Grim Soul is a dark fantasy survival RPG set in the cursed Plaguelands, where you explore dangerous ruins, craft gear, and fight to stay alive. This enhanced build includes a mod menu that unlocks extra capabilities to make your survival journey more flexible.\n\nThe tweaked version provides access to a mod menu with features such as unlimited resources, god mode, and other survival enhancements. These modifications are designed to give players more control over their experience while exploring dungeons, completing quests, and building their fortress.\n\nExplore a mysterious world, enter challenging dungeons, follow quests, and uncover secrets. Survive and craft everything from weapons and armor to tools as you navigate the Plaguelands.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18069.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18078.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18066.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18068.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18067.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18072.jpg"
+      ],
+      "category": "Games",
+      "version": "8.5.0",
+      "versionDate": "2026-12-17T00:42:33.838+00:00",
+      "versionDescription": "Updated to version 8.5.0 with the latest mod menu features and stability improvements.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18079.ipa",
+      "size": 414246816,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "8.5.0",
+          "date": "2026-12-17T00:42:33.838+00:00",
+          "localizedDescription": "Updated to version 8.5.0 with the latest mod menu features and stability improvements.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18079.ipa",
+          "size": 414246816,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Bike Race: Free Style Games - KamoHacks",
       "bundleIdentifier": "com.topfreegames.bikeracefree",
       "developerName": "Wildlife Studios",
@@ -30873,32 +30905,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12155.ipa",
           "size": 145958988,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Zebra: Carousel & Story Maker",
-      "bundleIdentifier": "biser.zebra",
-      "developerName": "Biser",
-      "subtitle": "Photo editor with filters and unlocked premium features",
-      "localizedDescription": "Zebra is a creative photo editing app designed for making carousel posts, stories, and standout social media visuals. This enhanced build unlocks the premium features, giving you full access to the complete editing toolkit without restrictions.\n\nEdit your photos with a wide collection of filters and creative tools to quickly transform images for carousels, stories, and posts. All premium options are open, so you can explore every filter and feature freely and export polished results ready to share.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12147.jpg",
-      "screenshotURLs": [],
-      "category": "Photo & Video",
-      "version": "3.70",
-      "versionDate": "2026-12-15T07:12:34.171+00:00",
-      "versionDescription": "Version 3.70 with premium features unlocked and full access to the photo editing filters and carousel/story creation tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12148.ipa",
-      "size": 62666454,
-      "minOSVersion": "18.6",
-      "versions": [
-        {
-          "version": "3.70",
-          "date": "2026-12-15T07:12:34.171+00:00",
-          "localizedDescription": "Version 3.70 with premium features unlocked and full access to the photo editing filters and carousel/story creation tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12148.ipa",
-          "size": 62666454,
-          "minOSVersion": "18.6"
         }
       ]
     }
