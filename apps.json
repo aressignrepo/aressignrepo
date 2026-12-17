@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Pixel Defenders: Merge TD Game - KamoHacks",
+      "bundleIdentifier": "com.ondi.fortias.defense",
+      "developerName": "ONDI TECHNOLOGY JSC",
+      "subtitle": "Tower defense with damage, defense, and god mode cheats",
+      "localizedDescription": "Pixel Defenders: Merge TD Game is a pixel-art tower defense strategy game where you summon heroes, build formations, and protect your castle from waves of enemies. This enhanced build includes a mod menu with powerful cheat options that let you adjust combat multipliers and enable invincibility for both your units and your castle.\n\nUse the Unit Damage Multiplier to increase hero attack power, the Unit Defence Multiplier to boost durability, and the Castle Defence Multiplier to strengthen your defenses. You can also activate Unit God Mode to make your heroes invincible and Castle God Mode to make your castle indestructible. These options give you full control over the difficulty and let you experiment freely with different hero combinations and strategies.\n\nBeyond the cheats, the game offers classic merge mechanics: summon heroes through gacha, merge duplicates to raise their star level, and unlock stronger abilities. Position your heroes on castle walls or the battlefield to create the perfect formation and stop incoming enemies.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18136.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18137.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18138.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18140.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18141.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18139.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.8",
+      "versionDate": "2026-12-17T00:52:51.844+00:00",
+      "versionDescription": "Version 1.0.8 includes the KamoHacks mod menu with unit damage, unit defense, castle defense multipliers, and god mode options for units and castle.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18142.ipa",
+      "size": 409743232,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-12-17T00:52:51.844+00:00",
+          "localizedDescription": "Version 1.0.8 includes the KamoHacks mod menu with unit damage, unit defense, castle defense multipliers, and god mode options for units and castle.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18142.ipa",
+          "size": 409743232,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Beast Evo: Blade Survivor",
       "bundleIdentifier": "com.greenwormsentertainment.beastevo",
       "developerName": "Greenworms Entertainment",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12209.ipa",
           "size": 52665706,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Licowa - Photo Booth, Wallpaper",
-      "bundleIdentifier": "com.unbing.collage.new",
-      "developerName": "Shining Ai Inc.",
-      "subtitle": "Unlocked photo booth strips, 4K live wallpapers & AI tools",
-      "localizedDescription": "LiCoWa makes it easy to create viral photo booth strips and 4K live wallpapers in seconds. This enhanced build unlocks the app's premium features, giving you full access to advanced AI tools, a library of over 1,000 designer templates, and all creative effects without restrictions.\n\nWith the unlocked version, you can snap classic four-photo booth collages with a single tap, apply thousands of stickers, filters, frames, and backgrounds, and design stunning live wallpapers with professional effects. The patch removes feature gates so you can explore every template and tool freely, turning your creative vision into reality with just a few taps.\n\nThis version also includes the latest photo booth improvements, such as virtual backgrounds, wide-angle zoom for group selfies, and optimized iPad support, along with general stability fixes.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12196.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12198.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12201.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12197.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12200.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12199.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.30.0",
-      "versionDate": "2026-12-15T07:24:54.259+00:00",
-      "versionDescription": "Unlocked all premium features and templates. Added virtual backgrounds, wide-angle zoom, iPad optimization, and general stability improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12202.ipa",
-      "size": 145079078,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.30.0",
-          "date": "2026-12-15T07:24:54.259+00:00",
-          "localizedDescription": "Unlocked all premium features and templates. Added virtual backgrounds, wide-angle zoom, iPad optimization, and general stability improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12202.ipa",
-          "size": 145079078,
-          "minOSVersion": "15.0"
         }
       ]
     }
