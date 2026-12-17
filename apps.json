@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Among Us KamoHacks",
+      "bundleIdentifier": "com.innersloth.amongus",
+      "developerName": "InnerSloth LLC",
+      "subtitle": "Among Us with all skins, pets, hats unlocked and no ads",
+      "localizedDescription": "Among Us is the hit social deduction game where 4 to 15 players work together to prepare their spaceship for departure, but beware: Impostors among the crew are bent on sabotaging and eliminating everyone. This enhanced build unlocks the full cosmetic collection and removes advertisements so you can jump straight into the action.\n\nAll skins, pets, and hats are unlocked from the start, letting you customize your Crewmate freely without spending or grinding. Ads are completely removed for a cleaner, uninterrupted experience whether you are playing online or with friends.\n\nEnjoy the classic Among Us gameplay with optional roles, custom game settings, and full multiplayer support, now with every cosmetic available and no ad interruptions.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17650.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17655.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17652.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17654.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17651.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17653.jpg"
+      ],
+      "category": "Games",
+      "version": "2026.9.29",
+      "versionDate": "2026-12-17T00:02:48.991+00:00",
+      "versionDescription": "Initial release of the enhanced Among Us build featuring all skins, pets, and hats unlocked, plus ad-free gameplay.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17656.ipa",
+      "size": 770180649,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2026.9.29",
+          "date": "2026-12-17T00:02:48.991+00:00",
+          "localizedDescription": "Initial release of the enhanced Among Us build featuring all skins, pets, and hats unlocked, plus ad-free gameplay.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17656.ipa",
+          "size": 770180649,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Wallpapers - Premium Unlocked",
       "bundleIdentifier": "com.fomas.wallpaperapp",
       "developerName": "FOMICHEV DENIS",
@@ -30875,38 +30907,6 @@
           "localizedDescription": "Version 6.33.1 with all premium features unlocked and general improvements and bug fixes.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11787.ipa",
           "size": 122682984,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Splice - Video Editor & Maker",
-      "bundleIdentifier": "com.path36.SpliceFree",
-      "developerName": "Bending Spoons Operations SPA",
-      "subtitle": "Unlocked Pro video editor with all premium features",
-      "localizedDescription": "Splice is a powerful mobile video editor that brings desktop-level editing to your iPhone and iPad. This enhanced build unlocks all premium features, giving you full access to every tool and effect without a subscription. After launching the app and dismissing the initial subscription prompt, simply close the app from the background and reopen it to activate all unlocked features.\n\nWith Splice, you can trim, cut, and crop clips, adjust exposure, contrast, and saturation, and apply speed ramping for dynamic slow-motion or fast-motion effects. Overlay photos and videos, use masks for creative transitions, remove backgrounds with Chroma Key, and animate clips with the Ken Burns effect. Apply filters, customize background colors, and fine-tune orientation to make your videos truly professional. All premium tools are available immediately, so you can edit like a pro on the go.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11774.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11775.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11779.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11777.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11776.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11778.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.28.76",
-      "versionDate": "2026-12-15T05:34:42.369+00:00",
-      "versionDescription": "This version includes all premium features unlocked. After dismissing the subscription prompt, close and reopen the app to activate full access.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11780.ipa",
-      "size": 99743929,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.28.76",
-          "date": "2026-12-15T05:34:42.369+00:00",
-          "localizedDescription": "This version includes all premium features unlocked. After dismissing the subscription prompt, close and reopen the app to activate full access.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11780.ipa",
-          "size": 99743929,
           "minOSVersion": "15.0"
         }
       ]
