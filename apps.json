@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Little Alchemist Remastered",
+      "bundleIdentifier": "io.monumental.littlealchemist.ios",
+      "developerName": "Monumental, LLC",
+      "subtitle": "Spell-crafting RPG with unlimited gold, gems & coins",
+      "localizedDescription": "Little Alchemist: Remastered is an addictive spell-crafting RPG where you combine elements to discover over 1,300 spells and battle villains to save Little Town. This enhanced build includes a mod menu that makes all of your in-game currencies effectively unlimited.\n\nWith the included hack, your Gold, Gems, Dust, PVP Coins, and Heroic Coins will increase instead of decrease whenever you spend them. That means you can freely upgrade spells, unlock new combinations, and compete in the Arena without ever running out of resources. All the original content remains intact, including hundreds of spell types, event portals, avatar customization, and spell book personalization.\n\nExplore Little Town, master clever combos, and overpower your enemies with an endless supply of resources at your fingertips.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17906.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17908.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17909.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17907.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17910.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17911.jpg"
+      ],
+      "category": "Games",
+      "version": "2.22.96",
+      "versionDate": "2026-12-17T00:24:00.138+00:00",
+      "versionDescription": "Updated to version 2.22.96 with the unlimited currency mod menu active for Gold, Gems, Dust, PVP Coins, and Heroic Coins.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17912.ipa",
+      "size": 177869723,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.22.96",
+          "date": "2026-12-17T00:24:00.138+00:00",
+          "localizedDescription": "Updated to version 2.22.96 with the unlimited currency mod menu active for Gold, Gems, Dust, PVP Coins, and Heroic Coins.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17912.ipa",
+          "size": 177869723,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Elite Auto Brasil: Moto Grau",
       "bundleIdentifier": "com.SoltyGames.EliteAutoBrasil",
       "developerName": "SOLTY GAMES LTDA",
@@ -30875,38 +30907,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11997.ipa",
           "size": 151625232,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "B612 AI Photo & Video Editor",
-      "bundleIdentifier": "com.linecorp.b612",
-      "developerName": "SNOW Corporation",
-      "subtitle": "AI photo & video editor with premium features unlocked",
-      "localizedDescription": "B612 is a powerful all-in-one camera and photo/video editing app that helps you capture and enhance every moment with trendy effects, filters, and AI-powered tools. This enhanced build unlocks premium features, giving you full access to professional AI editing capabilities without restrictions.\n\nWith premium features activated, you can edit photos and videos professionally using advanced AI tools. Enjoy a smarter camera with real-time filters and beauty enhancements, create your own custom filters, and explore daily updated AR effects and seasonal exclusive trends. The app also includes smart beauty recommendations, AR makeup, and a wide range of creative stickers and overlays.\n\nThis version includes all premium editing tools unlocked, allowing you to use AI-driven enhancements, video overlays, animated stickers, text decoration styles, and AI flash models without any limitations. Experience the full potential of B612 with every premium feature available.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11359.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11360.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11361.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11364.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11363.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11362.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "15.5.10",
-      "versionDate": "2026-12-15T06:27:37.344+00:00",
-      "versionDescription": "This version includes the full VIP subscription unlocked, providing access to all premium filters, effects, and editing tools. Enjoy the latest AI-powered features and seasonal content without any restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11990.ipa",
-      "size": 177603893,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "15.5.10",
-          "date": "2026-12-15T06:27:37.344+00:00",
-          "localizedDescription": "This version includes the full VIP subscription unlocked, providing access to all premium filters, effects, and editing tools. Enjoy the latest AI-powered features and seasonal content without any restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11990.ipa",
-          "size": 177603893,
-          "minOSVersion": "16.0"
         }
       ]
     }
