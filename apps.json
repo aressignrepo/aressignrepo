@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "MA 3 – President Simulator",
+      "bundleIdentifier": "com.oxiwyle.modernage3",
+      "developerName": "OXIWYLE LLC",
+      "subtitle": "Unlimited resources, premium unlocked, speed boost & no ads",
+      "localizedDescription": "MA 3 – President Simulator is a real-time strategy game where you take charge as a leader and build your country from the ground up. Manage the economy, form a government, trade with other nations, and expand your civilization through diplomacy or conquest. This enhanced build includes a mod menu that unlocks premium features and removes restrictions for a smoother, faster experience.\n\nWith the mod menu enabled, all resources increase instead of decrease, giving you unlimited everything to invest in infrastructure, military, and research. Premium features are fully unlocked, and you can accelerate building and production timers to speed up your progress. Ads are completely removed so you can play without interruptions. Whether you are planning your next invasion or negotiating trade deals, these tweaks let you focus on strategy and expansion.\n\nKey features include unlimited resources, premium access, speed acceleration, and an ad-free experience. Build plants, mines, and factories, research new technologies, and manage every aspect of your country's development. The mod menu is integrated into the game and can be toggled as needed.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18033.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18031.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18032.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18029.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18030.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18036.jpg"
+      ],
+      "category": "Games",
+      "version": "37",
+      "versionDate": "2026-12-17T00:38:08.825+00:00",
+      "versionDescription": "Initial release of the modded build with unlimited resources, premium unlocked, speed acceleration, and ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18037.ipa",
+      "size": 374524315,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "37",
+          "date": "2026-12-17T00:38:08.825+00:00",
+          "localizedDescription": "Initial release of the modded build with unlimited resources, premium unlocked, speed acceleration, and ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18037.ipa",
+          "size": 374524315,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Yukon: Family Adventure",
       "bundleIdentifier": "com.enixan.yukon.family.adventure",
       "developerName": "ENIXAN LIMITED",
@@ -30873,38 +30905,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12105.ipa",
           "size": 331985617,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Reelshot: Vlog Camera App",
-      "bundleIdentifier": "com.reeltimeapp",
-      "developerName": "Reeltime Apps",
-      "subtitle": "Unlocked vlog camera, editor & AI thumbnail maker",
-      "localizedDescription": "Reelshot is an all-in-one vlog camera and video editor designed for creators who want to film, edit, and publish professional-looking vlogs directly from their iPhone. This enhanced build unlocks the app's premium features, giving you full access to the complete vlogging toolkit without restrictions.\n\nCapture 4K video with cinematic and hyper stabilization, use discreet mode to hold your phone in portrait while shooting landscape, and set timers or shot lengths for hands-free recording. Clips are automatically added to projects so you can quickly create recaps, montages, vlog intros, and previews. Trim hundreds of clips to the same length in a single tap, browse your content history by date, and import photos and videos from your library.\n\nThe unlocked AI tools help you generate professional video covers and thumbnails, while the built-in editor lets you refine transitions and polish your footage for YouTube, TikTok, Reels, and Shorts. Everything is private, intuitive, and ready for effortless vlogging.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12092.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12097.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12095.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12094.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12093.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12096.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.18.68",
-      "versionDate": "2026-12-15T06:57:47.601+00:00",
-      "versionDescription": "This build unlocks all premium features in Reelshot, including the 4K vlog camera, AI video and thumbnail tools, and the full editing suite.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12098.ipa",
-      "size": 184568657,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "3.18.68",
-          "date": "2026-12-15T06:57:47.601+00:00",
-          "localizedDescription": "This build unlocks all premium features in Reelshot, including the 4K vlog camera, AI video and thumbnail tools, and the full editing suite.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12098.ipa",
-          "size": 184568657,
-          "minOSVersion": "15.6"
         }
       ]
     }
