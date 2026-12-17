@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dynamite Blue",
+      "bundleIdentifier": "com.kosmos12.dynamiteblue",
+      "developerName": "Kosmo's12",
+      "subtitle": "Modded RPG with damage multipliers, instant win & unlimited BP",
+      "localizedDescription": "Dynamite Blue is a tactical RPG set in Vierhaven, a city divided into three layers where Jagear technology has reshaped society. Join a small private investigation agency in the Mid Ground as they take on odd jobs that spiral into something much bigger. This enhanced build includes a built-in mod menu that gives you full control over combat and progression.\n\nWith the mod menu, you can scale your attack power and damage resistance using adjustable multipliers, skip straight to victory with Instant Win, and control combat pacing with Battle Speed. You also get Unlimited BP to spend without limits and No Skills Cooldown so you can use abilities freely. These tweaks let you tailor the difficulty to your liking and progress through the story at your own pace.\n\nThe core game features a six-element matchup system where every move can decide the battle, along with Guardian Stone breaks and a colorful cast of characters. Whether you want to breeze through battles or fine-tune your challenge, this modded version puts the power in your hands.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17989.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17992.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17993.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17988.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17990.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17991.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.2",
+      "versionDate": "2026-12-17T00:31:06.417+00:00",
+      "versionDescription": "Initial release of the modded build featuring a full hack menu with damage multipliers, instant win, battle speed control, unlimited BP, and no skills cooldown.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17994.ipa",
+      "size": 153668149,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-17T00:31:06.417+00:00",
+          "localizedDescription": "Initial release of the modded build featuring a full hack menu with damage multipliers, instant win, battle speed control, unlimited BP, and no skills cooldown.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17994.ipa",
+          "size": 153668149,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Dragon City: KamoHacks",
       "bundleIdentifier": "es.socialpoint.dragoncity",
       "developerName": "Socialpoint",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12055.ipa",
           "size": 160649671,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Andalusi AI Design Photo Video",
-      "bundleIdentifier": "com.AppChief.ArabicArt",
-      "developerName": "AppChief Ltd",
-      "subtitle": "Unlocked premium Arabic & bilingual design tools",
-      "localizedDescription": "Andalusi is a creative design app for photos and videos with full Arabic and English support, built for designers, marketers, and content creators. This enhanced build unlocks all premium features, so you can sign in with any account and immediately access the full set of design tools without restrictions.\n\nCreate photo posts, video ads, invitations, and animated stories with Arabic RTL text, stickers, logos, filters, overlays, and animations. Export high-quality images or videos, including transparent PNGs, and use the AI tools to generate logos, flyers, cards, and model mockups. The unlocked build removes feature limits so every premium tool is available from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12042.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12045.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12047.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12043.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12044.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12046.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "10.2",
-      "versionDate": "2026-12-15T06:45:40.5+00:00",
-      "versionDescription": "Version 10.2 includes the unlocked premium feature set, allowing any account to sign in and use all design and AI tools without restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12048.ipa",
-      "size": 79571742,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "10.2",
-          "date": "2026-12-15T06:45:40.5+00:00",
-          "localizedDescription": "Version 10.2 includes the unlocked premium feature set, allowing any account to sign in and use all design and AI tools without restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12048.ipa",
-          "size": 79571742,
-          "minOSVersion": "15.6"
         }
       ]
     }
