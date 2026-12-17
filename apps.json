@@ -12,6 +12,35 @@
   },
   "apps": [
     {
+      "name": "OUTERPLANE - KamoHacks",
+      "bundleIdentifier": "com.smilegate.outerplane.stove.ios",
+      "developerName": "Major Nine Co.,Ltd.",
+      "subtitle": "Tweaked OUTERPLANE with damage and defense multipliers",
+      "localizedDescription": "OUTERPLANE is a turn-based strategy RPG with cinematic skill chains, explosive Burst systems, and high-quality 3D anime heroes. This enhanced build includes a mod menu that adds damage and defense multipliers, letting you boost your attack output and increase your defensive resilience during battles.\n\nThe tweaked IPA injects a custom dylib that provides two adjustable hack features: a Damage Multiplier to amplify the damage you deal, and a Defense Multiplier to improve your survivability. These modifiers are designed to give you greater control over combat encounters while exploring the game's story and events.\n\nAll core gameplay remains intact, including the immersive isekai storyline, character side stories, and regular events. The mod menu is accessible in-game and can be toggled as needed.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17749.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17751.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17750.jpg"
+      ],
+      "category": "Games",
+      "version": "1.4.18",
+      "versionDate": "2026-12-17T00:08:07.673+00:00",
+      "versionDescription": "Initial release of the tweaked build featuring Damage Multiplier and Defense Multiplier hack options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17752.ipa",
+      "size": 76899388,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.4.18",
+          "date": "2026-12-17T00:08:07.673+00:00",
+          "localizedDescription": "Initial release of the tweaked build featuring Damage Multiplier and Defense Multiplier hack options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17752.ipa",
+          "size": 76899388,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Score! Hero - KamoHacks",
       "bundleIdentifier": "com.firsttouch.story",
       "developerName": "First Touch Games Ltd.",
@@ -30875,38 +30904,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11843.ipa",
           "size": 89129294,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Uplens: Photo & Video Editor",
-      "bundleIdentifier": "app.uplens",
-      "developerName": "UPLENS MCHJ",
-      "subtitle": "Unlocked premium photo & video editing with AI retouch",
-      "localizedDescription": "Uplens is a powerful mobile photo and video editor that uses AI to help you perfect selfies and create stunning visuals in just a few taps. This enhanced build unlocks all premium features, giving you full access to the complete editing suite without any restrictions. Simply tap Restore Purchases to activate all unlocked content.\n\nWith the Magic AI Retouch function, you can achieve flawless skin and natural color correction effortlessly. Explore a wide range of vintage presets to give your visuals a unique, nostalgic vibe, and customize each preset to create your own signature style. The app also includes professional-grade editing tools such as contrast, saturation, noise adjustment, and more, making it suitable for both casual users and professional photographers.\n\nThis version provides unlocked access to all premium features, including advanced retouching tools, video editing capabilities, and the full collection of vintage presets. Whether you're editing photos or videos, Uplens delivers a complete, ad-free experience with everything unlocked from the start.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11832.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11833.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11834.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11831.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11835.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11830.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.5.1",
-      "versionDate": "2026-12-15T05:47:10.519+00:00",
-      "versionDescription": "This build includes all premium features unlocked. Tap Restore Purchases to activate full access. Minor bug fixes and performance improvements are also included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11836.ipa",
-      "size": 173535076,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "4.5.1",
-          "date": "2026-12-15T05:47:10.519+00:00",
-          "localizedDescription": "This build includes all premium features unlocked. Tap Restore Purchases to activate full access. Minor bug fixes and performance improvements are also included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11836.ipa",
-          "size": 173535076,
-          "minOSVersion": "16.0"
         }
       ]
     }
