@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "Zombie Streets: GPS AR Shooter",
+      "bundleIdentifier": "com.builditgames.zombiestreets",
+      "developerName": "Frank Slofstra",
+      "subtitle": "GPS AR zombie shooter with unlimited cash, god mode & one-hit kills",
+      "localizedDescription": "Zombie Streets is a GPS-based augmented reality shooter that drops you into a zombie apocalypse mapped onto the real world. Team up with your squad, move through real locations, scavenge supplies, and defend humanity's last safe zones against relentless undead hordes.\n\nThis enhanced build includes a built-in mod menu with three major cheats. Unlimited Currencies lets you spend freely on upgrades, weapons, and supplies without ever running out. God Mode makes you immune to zombie attacks so you can push deeper into dangerous territory. One-Hit Kill eliminates any zombie with a single shot, turning every encounter into a fast-paced power fantasy.\n\nWhether you're clearing streets solo or coordinating with friends, these tweaks remove the grind and let you focus on exploring, upgrading, and surviving the apocalypse on your own terms.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17764.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17762.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17761.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17763.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17760.jpg"
+      ],
+      "category": "Games",
+      "version": "1.0.75",
+      "versionDate": "2026-12-17T00:09:29.53+00:00",
+      "versionDescription": "Version 1.0.75 includes the mod menu with unlimited currencies, god mode, and one-hit kill, plus improved translations and support for additional languages.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17765.ipa",
+      "size": 165026238,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.75",
+          "date": "2026-12-17T00:09:29.53+00:00",
+          "localizedDescription": "Version 1.0.75 includes the mod menu with unlimited currencies, god mode, and one-hit kill, plus improved translations and support for additional languages.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17765.ipa",
+          "size": 165026238,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Mortal Kombat KamoHacks",
       "bundleIdentifier": "com.wb.MK.Brawler2015",
       "developerName": "Warner Bros.",
@@ -30873,37 +30904,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11863.ipa",
           "size": 177958487,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Panorama Video - Music Saver",
-      "bundleIdentifier": "com.rommanventures.panorama.video",
-      "developerName": "Romman Ventures FZCO",
-      "subtitle": "Ad-free video & music saver with unlocked premium features",
-      "localizedDescription": "Panorama Video is a powerful media library app that lets you save, edit, and play songs and videos offline. This enhanced build unlocks all premium features, giving you an ad-free experience and full access to every tool without a subscription.\n\nWith this tweaked version, you can download videos from social media platforms, save music and clips from your device or cloud storage, and organize everything into folders and playlists. Enjoy background playback even with the screen locked, trim and merge clips effortlessly, and use the built-in file manager to rename, move, or delete files. The unique Games Translator feature lets you point your camera at a TV screen to get real-time Arabic translations for games.\n\nThe premium unlock removes all advertisements and opens every feature, including the dark mode and intuitive Arabic interface. Whether you're building an offline music library or editing short videos, Panorama Video delivers a complete, unrestricted media experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11851.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11852.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11855.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11854.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11853.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.6",
-      "versionDate": "2026-12-15T05:52:58.464+00:00",
-      "versionDescription": "This version includes the full premium unlock, removing ads and enabling all features such as social media downloads, background playback, and the Games Translator. Performance improvements and bug fixes are also included.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11856.ipa",
-      "size": 162720244,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.6",
-          "date": "2026-12-15T05:52:58.464+00:00",
-          "localizedDescription": "This version includes the full premium unlock, removing ads and enabling all features such as social media downloads, background playback, and the Games Translator. Performance improvements and bug fixes are also included.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11856.ipa",
-          "size": 162720244,
-          "minOSVersion": "15.0"
         }
       ]
     }
