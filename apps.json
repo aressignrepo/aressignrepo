@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Switching Heroes: Idle RPG",
+      "bundleIdentifier": "com.zilliongames.collectionidle",
+      "developerName": "ZillionGames Inc",
+      "subtitle": "Idle RPG with damage, defense, loot multipliers & no ads",
+      "localizedDescription": "Switching Heroes is an idle RPG where you climb the endless Demon King's Tower, switch between heroes to unleash powerful skill combos, and summon artifact weapons even while away. This enhanced build includes a mod menu that unlocks powerful multipliers and removes ads for a smoother, faster progression experience.\n\nThe mod menu lets you adjust a Damage Multiplier and Defense Multiplier to power through tower floors and boss fights, plus a Loot/Reward Multiplier to boost your gains. For best results, turn the Loot/Reward Multiplier off when spending resources. Ads are also disabled, so gameplay stays uninterrupted.\n\nEnjoy the core hack-and-slash action, hero switching, and artifact collection with these added enhancements.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17928.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17931.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17926.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17927.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17930.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17929.jpg"
+      ],
+      "category": "Games",
+      "version": "5.50",
+      "versionDate": "2026-12-17T00:26:45.752+00:00",
+      "versionDescription": "Initial release of the enhanced build featuring a mod menu with Damage, Defense, and Loot/Reward multipliers plus ad removal.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17932.ipa",
+      "size": 247265505,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "5.50",
+          "date": "2026-12-17T00:26:45.752+00:00",
+          "localizedDescription": "Initial release of the enhanced build featuring a mod menu with Damage, Defense, and Loot/Reward multipliers plus ad removal.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17932.ipa",
+          "size": 247265505,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Instagram KamoHacks",
       "bundleIdentifier": "com.burbn.instagram",
       "developerName": "Instagram, Inc.",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12020.ipa",
           "size": 311859997,
           "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "Captions AI Edits Your Video",
-      "bundleIdentifier": "boomer.Smart-Video",
-      "developerName": "Captions, LLC",
-      "subtitle": "AI video editor with premium features unlocked",
-      "localizedDescription": "Captions is an AI-powered video editor that makes professional-quality editing accessible to everyone. This enhanced build unlocks premium features, giving you full access to AI video editing tools without restrictions. Import videos or generate content from scratch using text-to-video, create AI actors or personal avatars, and let the AI editor handle cuts, B-roll, and sound design automatically.\n\nWith premium features activated, you can use the AI edit feature to automatically refine your videos, describe desired changes to the chat-based editor, and produce polished content effortlessly. The app applies editorial intelligence to cut scenes, overlay B-roll, and integrate sounds based on your video, saving you hours of manual editing.\n\nNote: Features that require points may not work; use the restore purchases option to enable premium capabilities.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09500.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09505.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09501.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09503.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09502.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09504.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "13.47.0",
-      "versionDate": "2026-12-15T06:35:10.009+00:00",
-      "versionDescription": "Version 13.47.0 includes the full Pro unlock with all AI editing features enabled and general bug fixes and improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12013.ipa",
-      "size": 140824693,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "13.47.0",
-          "date": "2026-12-15T06:35:10.009+00:00",
-          "localizedDescription": "Version 13.47.0 includes the full Pro unlock with all AI editing features enabled and general bug fixes and improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12013.ipa",
-          "size": 140824693,
-          "minOSVersion": "16.0"
         }
       ]
     }
