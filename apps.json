@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Minecraft - KamoHacks",
+      "bundleIdentifier": "com.mojang.minecraftpe",
+      "developerName": "Mojang",
+      "subtitle": "Paid Minecraft build with TrollStore sign-in support",
+      "localizedDescription": "Minecraft is the open-world sandbox where you gather resources, craft tools, survive the night, and build anything you can imagine block by block. This KamoHacks build delivers the full paid Minecraft experience with a modified installation flow.\n\nThis version is prepared for TrollStore users, with sign-in support specifically configured for TrollStore environments. It includes the complete Minecraft Bedrock Edition gameplay: Creative mode with unlimited resources, Survival mode with crafting and combat, and cross-platform multiplayer to play with friends.\n\nExplore infinite randomly generated worlds, mine deep underground, start farms, build cities, and face mysterious enemies. The build is based on version 1.26.52 and is intended for users who want a paid App Store game without the standard purchase requirement.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18048.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18049.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18047.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18045.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18050.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18046.jpg"
+      ],
+      "category": "Games",
+      "version": "1.26.52",
+      "versionDate": "2026-12-17T00:40:24.476+00:00",
+      "versionDescription": "Initial KamoHacks release based on Minecraft 1.26.52, with TrollStore sign-in support and the full paid game unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18051.ipa",
+      "size": 722458074,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.26.52",
+          "date": "2026-12-17T00:40:24.476+00:00",
+          "localizedDescription": "Initial KamoHacks release based on Minecraft 1.26.52, with TrollStore sign-in support and the full paid game unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18051.ipa",
+          "size": 722458074,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Subway Surfers KamoHacks",
       "bundleIdentifier": "com.kiloo.subwaysurfers",
       "developerName": "SYBO Games ApS",
@@ -30867,38 +30899,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12141.ipa",
           "size": 16230260,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Mojo AI Video & Reels Editor",
-      "bundleIdentifier": "archery.storify",
-      "developerName": "Archery Inc.",
-      "subtitle": "Premium unlocked AI video editor with templates & effects",
-      "localizedDescription": "Mojo is a powerful AI video and reels editor designed for creating trending social content for Instagram, TikTok, and more. This enhanced build unlocks all premium features, giving you full access to professional editing tools, ready-made templates, and story designs without any subscription or watermark.\n\nWith premium activated, you can explore over 1,200 unique templates, add auto-captions, text effects, filters, and create grids. Resize and share your content to any social platform instantly. The app includes trending templates paired with popular sounds, making it easy to produce professional-quality videos.\n\nEnjoy an ad-free experience with all advanced editing capabilities unlocked, perfect for creators who want to elevate their social media presence.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09615.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09617.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09618.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09619.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09616.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09620.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.286.0",
-      "versionDate": "2026-12-15T07:08:28.212+00:00",
-      "versionDescription": "This update includes bug fixes and general improvements to enhance the Mojo experience, along with all premium features unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12134.ipa",
-      "size": 173260351,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.286.0",
-          "date": "2026-12-15T07:08:28.212+00:00",
-          "localizedDescription": "This update includes bug fixes and general improvements to enhance the Mojo experience, along with all premium features unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12134.ipa",
-          "size": 173260351,
-          "minOSVersion": "16.0"
         }
       ]
     }
