@@ -12,6 +12,70 @@
   },
   "apps": [
     {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Husk",
+      "subtitle": "Android emulator for iOS with JIT support and APK playback",
+      "localizedDescription": "Husk is an Android emulator built for iOS that lets you run Android applications and APK files directly on your iPhone or iPad. This build includes the core emulation engine and supporting libraries needed to boot Android environments on iOS.\n\nThis version bundles the QEMU AArch64 system emulation library, ANGLE graphics translation for rendering Android apps, and a file picker fix to improve importing APK files. JIT compilation is supported for better performance, though a developer certificate is required to enable JIT on iOS. The app is actively maintained, and updates are planned to address lag and stability issues.\n\nNote that running APK files requires enabling JIT, which depends on a valid developer certificate. Performance may vary depending on your device and the Android app being run.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17726.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17729.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17728.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17727.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17730.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17733.jpg"
+      ],
+      "category": "Utilities",
+      "version": "1.1.0",
+      "versionDate": "2026-12-17T00:05:46.599+00:00",
+      "versionDescription": "Initial release of Husk 1.1.0 with QEMU AArch64 emulation, ANGLE graphics support, and a file picker fix. JIT requires a developer certificate to run APK files.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17734.ipa",
+      "size": 57603204,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-17T00:05:46.599+00:00",
+          "localizedDescription": "Initial release of Husk 1.1.0 with QEMU AArch64 emulation, ANGLE graphics support, and a file picker fix. JIT requires a developer certificate to run APK files.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17734.ipa",
+          "size": 57603204,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "OnceWorld KamoHacks",
+      "bundleIdentifier": "work.ponix.onceworld",
+      "developerName": "PONIX LLC",
+      "subtitle": "2D RPG with Damage Multiplier and God Mode",
+      "localizedDescription": "OnceWorld is a nostalgic 2D solo-play RPG that brings back the charm of classic MMOs with easy mobile controls and deep progression. This enhanced build includes a hack menu that adds powerful advantages to your adventure.\n\nThe modded version features a Damage Multiplier to boost your attacks and God Mode to make your character invincible. These cheats let you progress faster, defeat tough enemies effortlessly, and enjoy the game without limits. All original content—leveling, reincarnation, pets, equipment awakening, and arena battles—remains fully playable with these added perks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17740.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17742.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17741.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17739.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17744.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17743.jpg"
+      ],
+      "category": "Games",
+      "version": "3.0.4",
+      "versionDate": "2026-12-17T00:05:46.544+00:00",
+      "versionDescription": "Updated to version 3.0.4 with Damage Multiplier and God Mode hack features included.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17745.ipa",
+      "size": 138943607,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.0.4",
+          "date": "2026-12-17T00:05:46.544+00:00",
+          "localizedDescription": "Updated to version 3.0.4 with Damage Multiplier and God Mode hack features included.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17745.ipa",
+          "size": 138943607,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "LYSSA: Goddess of Rage",
       "bundleIdentifier": "com.panoramik.lyssa",
       "developerName": "Panoramik Games",
@@ -30843,70 +30907,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11822.ipa",
           "size": 108996689,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Jianying - Video Editor & Beat Sync",
-      "bundleIdentifier": "com.mediaeditor.video",
-      "developerName": "Shanghai Jian Ji Software Technology Co., Ltd",
-      "subtitle": "Pro video editing with unlocked premium features",
-      "localizedDescription": "Jianying is a powerful video editing app that lets you create polished videos with clips, filters, subtitles, collages, dubbing, watermarks, stickers, and mirror effects. This enhanced build unlocks the premium features so you can use the full editing toolkit without restrictions.\n\nAll Pro capabilities are available, including advanced filters, multi-layer subtitles, sticker collages, dubbing tools, and beat-synced video templates. The premium unlock is applied through a purchase-and-cancel method, giving you access to the complete feature set.\n\nWhether you are editing for social media or making a short film, Jianying provides a comprehensive set of creative tools in one app.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11809.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11813.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11811.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11814.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11812.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11810.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "5.16.6",
-      "versionDate": "2026-12-15T05:42:23.156+00:00",
-      "versionDescription": "Version 5.16.6 includes unlocked premium features and the full video editing toolkit.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11815.ipa",
-      "size": 132790985,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "5.16.6",
-          "date": "2026-12-15T05:42:23.156+00:00",
-          "localizedDescription": "Version 5.16.6 includes unlocked premium features and the full video editing toolkit.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11815.ipa",
-          "size": 132790985,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Adobe Express: Create Anything",
-      "bundleIdentifier": "com.adobe.post",
-      "developerName": "Adobe Inc.",
-      "subtitle": "Premium unlocked: AI design, video & photo editing",
-      "localizedDescription": "Adobe Express is the quick and easy app for creating on-brand content, from social posts and videos to flyers and logos. This enhanced build unlocks the premium subscription, giving you full access to the complete library of templates, Adobe Stock assets, premium fonts, and advanced AI-powered tools without any cost.\n\nWith the premium features unlocked, you can use Firefly generative AI to create images from text, remove backgrounds in one tap, generate captions automatically, and access exclusive design elements. Enjoy unlimited exports, advanced video editing with transitions and effects, and Photoshop-powered filters. The app is designed for beginners and seasoned creators alike, making it simple to produce high-quality marketing materials and personal projects.\n\nThis version includes all premium benefits, allowing you to explore every feature and asset. Simply sign in with any account, select the top-tier plan, and complete the purchase flow to activate your premium subscription. The app will then be fully unlocked for your use.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11802.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11803.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11805.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11804.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11807.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11806.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "31.3.1",
-      "versionDate": "2026-12-15T05:40:51.443+00:00",
-      "versionDescription": "Version 31.3.1 includes the premium subscription unlock, providing full access to all templates, assets, and AI tools. Sign in with any account and follow the purchase flow to activate the premium features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11808.ipa",
-      "size": 151647176,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "31.3.1",
-          "date": "2026-12-15T05:40:51.443+00:00",
-          "localizedDescription": "Version 31.3.1 includes the premium subscription unlock, providing full access to all templates, assets, and AI tools. Sign in with any account and follow the purchase flow to activate the premium features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11808.ipa",
-          "size": 151647176,
-          "minOSVersion": "18.0"
         }
       ]
     }
