@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Instagram KamoHacks",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Instagram with RyukGram tool and FLEX debugging",
+      "localizedDescription": "Instagram is the social photo and video sharing app where you can post moments, watch Reels, and connect with friends. This enhanced build includes the RyukGram tool, giving you access to additional customization and debugging capabilities not found in the standard app.\n\nWith RyukGram and FLEX integration, you can inspect and modify the app's interface, explore hidden settings, and personalize your Instagram experience. The build also includes NoPluginsPatch and FLEXing for advanced tweaking and runtime inspection. Whether you're a developer or a power user, this version offers deeper control over the app's behavior.\n\nEnjoy all the core Instagram features—Reels, Stories, Direct Messaging, and Explore—with the added flexibility of RyukGram and FLEX tools for a tailored experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18249.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18250.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18251.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18253.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18248.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18252.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "448.0.0",
+      "versionDate": "2026-12-17T01:09:03.733+00:00",
+      "versionDescription": "Initial release of Instagram KamoHacks with RyukGram tool and FLEX integration for enhanced customization and debugging.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18254.ipa",
+      "size": 312314066,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "448.0.0",
+          "date": "2026-12-17T01:09:03.733+00:00",
+          "localizedDescription": "Initial release of Instagram KamoHacks with RyukGram tool and FLEX integration for enhanced customization and debugging.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18254.ipa",
+          "size": 312314066,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Facebook Plus",
       "bundleIdentifier": "com.facebook.Facebook",
       "developerName": "Meta Platforms, Inc.",
@@ -30868,38 +30900,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12334.ipa",
           "size": 60897178,
           "minOSVersion": "15.5"
-        }
-      ]
-    },
-    {
-      "name": "Logo Maker: AI Design Creator",
-      "bundleIdentifier": "com.contentarcade.LogoMaker",
-      "developerName": "CONTENT ARCADE (UK) LTD.",
-      "subtitle": "Create logos with AI, 5000+ templates, unlocked premium",
-      "localizedDescription": "Logo Maker: AI Design Creator lets you design professional logos and brand icons right from your iPhone or iPad, no design skills required. This enhanced build unlocks all premium features, giving you full access to the complete library of templates, icons, backgrounds, and fonts without any subscription or in-app purchase.\n\nWith over 5000 logo templates, 5000 icons across 30+ categories, 100+ backgrounds, 100+ overlays, and 100 typography fonts, you can create a unique brand identity in minutes. Every template is fully editable and customizable, allowing you to add your company name and slogan, flip, rotate, resize, and fine-tune every element. The premium unlock is already applied, so you can explore and export your designs freely.\n\nWhether you're launching a business, refreshing your brand, or creating social media graphics, Logo Maker gives you the tools to produce clean, marketable logos quickly. The app requires iOS 13.0 or later and is optimized for modern devices.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12321.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12325.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12326.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12324.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12323.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12322.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "14.1",
-      "versionDate": "2026-12-15T07:53:53.051+00:00",
-      "versionDescription": "Version 14.1 includes performance improvements and bug fixes, with all premium features unlocked for immediate use.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12327.ipa",
-      "size": 389464959,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "14.1",
-          "date": "2026-12-15T07:53:53.051+00:00",
-          "localizedDescription": "Version 14.1 includes performance improvements and bug fixes, with all premium features unlocked for immediate use.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12327.ipa",
-          "size": 389464959,
-          "minOSVersion": "15.0"
         }
       ]
     }
