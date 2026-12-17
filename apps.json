@@ -12,6 +12,37 @@
   },
   "apps": [
     {
+      "name": "LYSSA: Goddess of Rage",
+      "bundleIdentifier": "com.panoramik.lyssa",
+      "developerName": "Panoramik Games",
+      "subtitle": "Tweaked RPG with unlimited resources and Season Pass unlocked",
+      "localizedDescription": "LYSSA: Goddess of Rage is an epic battle RPG and strategy game that blends action, turn-based combat, and tactical arena battles. This enhanced build includes a mod menu that unlocks unlimited in-game resources and grants full access to the Season Pass, so you can upgrade heroes, evolve abilities, and take on every challenge without grinding.\n\nWith the tweak applied, all in-game resources are at your disposal, letting you collect and evolve hundreds of heroes, equip them with powerful gear, and experiment with combat skill combinations freely. The Season Pass is unlocked, giving you access to all premium seasonal content and rewards from the start.\n\nNavigate diverse battlefields filled with random obstacles, test your strategic skills across distinct arenas, and enjoy the full progression experience with no resource limits.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17715.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17718.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17716.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17717.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17719.jpg"
+      ],
+      "category": "Games",
+      "version": "25.0.0",
+      "versionDate": "2026-12-17T00:05:28.399+00:00",
+      "versionDescription": "Initial tweaked build with unlimited resources and Season Pass unlocked.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17720.ipa",
+      "size": 173210031,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "25.0.0",
+          "date": "2026-12-17T00:05:28.399+00:00",
+          "localizedDescription": "Initial tweaked build with unlimited resources and Season Pass unlocked.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17720.ipa",
+          "size": 173210031,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Wallpics Pro",
       "bundleIdentifier": "com.kyragames.AestheticSadWallppapers",
       "developerName": "IgKnight Technologies Ltd",
@@ -30876,38 +30907,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11808.ipa",
           "size": 151647176,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Remove person - Removex",
-      "bundleIdentifier": "com.rosenburgergames.Removex",
-      "developerName": "Ben Does Apps Ltd",
-      "subtitle": "Remove people from photos with AI, premium unlocked",
-      "localizedDescription": "Removex is a photo editing app that lets you remove unwanted people and objects from your photos using AI. This enhanced build unlocks the premium features, giving you full access to the app's advanced removal tools without restrictions.\n\nWith Removex, you can tap to remove people instead of drawing, making edits quicker and easier. The app uses advanced AI to accurately remove even large foreground subjects while reconstructing the background and preserving original photo quality. You can selectively remove some people while keeping others, move people closer together to fill gaps left after removal, and clean up vacation and group photos. A convenient option lets you select all people to remove and then choose who to exclude, making it easy to clean shots with many background people.\n\nThis version includes all premium features unlocked, so you can enjoy the full power of Removex's AI removal capabilities.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11795.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11797.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11799.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11798.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11800.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11796.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "68",
-      "versionDate": "2026-12-15T05:39:24.626+00:00",
-      "versionDescription": "This build includes all premium features unlocked, providing full access to Removex's AI-powered people and object removal tools.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11801.ipa",
-      "size": 73332817,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "68",
-          "date": "2026-12-15T05:39:24.626+00:00",
-          "localizedDescription": "This build includes all premium features unlocked, providing full access to Removex's AI-powered people and object removal tools.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11801.ipa",
-          "size": 73332817,
-          "minOSVersion": "17.6"
         }
       ]
     }
