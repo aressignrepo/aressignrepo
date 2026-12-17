@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "God Rivals: RPG Roguelike",
+      "bundleIdentifier": "com.gamee.godslayer.rpg.rougelike",
+      "developerName": "Gamee",
+      "subtitle": "Dark fantasy roguelike RPG with god mode, one-hit kills & auto win",
+      "localizedDescription": "God Rivals is a dark fantasy roguelike RPG packed with fast-paced action combat, relentless enemies, powerful bosses, and deep RPG progression. Every run brings new choices, upgrades, and challenges, making each battle feel different from the last.\n\nThis enhanced build includes a full set of gameplay modifications designed to make every run more powerful and rewarding. God Mode prevents damage from enemies, One-Hit Kill defeats any enemy in a single strike, and increased attack speed delivers overwhelming offense. Skill cooldowns are removed so abilities can be used instantly, and Auto Win automatically completes battles.\n\nCurrencies increase instead of decrease for unlimited resources, while the Premium Pass and Royal Pass are unlocked so you can access premium and royal tier rewards and content. These tweaks are built directly into the IPA and work alongside the core roguelike gameplay.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17618.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17616.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17627.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17617.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17622.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17615.jpg"
+      ],
+      "category": "Games",
+      "version": "1.1.24",
+      "versionDate": "2026-12-17T00:00:39.678+00:00",
+      "versionDescription": "Version 1.1.24 includes the full hack feature set: God Mode, One-Hit Kill, increased attack speed, no skill cooldown, Auto Win, unlimited currencies, and unlocked Premium and Royal Passes.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17628.ipa",
+      "size": 512208987,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.1.24",
+          "date": "2026-12-17T00:00:39.678+00:00",
+          "localizedDescription": "Version 1.1.24 includes the full hack feature set: God Mode, One-Hit Kill, increased attack speed, no skill cooldown, Auto Win, unlimited currencies, and unlocked Premium and Royal Passes.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/16-12-2026/FILE-17628.ipa",
+          "size": 512208987,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Toca Boca World",
       "bundleIdentifier": "com.tocaboca.tocalifeworld",
       "developerName": "Toca Boca AB",
@@ -30881,38 +30913,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11738.ipa",
           "size": 184582044,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Forza Football - Live Scores",
-      "bundleIdentifier": "com.footballaddicts.livescoreaddicts",
-      "developerName": "Forza Football AB",
-      "subtitle": "Premium live soccer scores with ad-free coverage",
-      "localizedDescription": "Forza Football delivers fast, reliable live scores, lineups, and match events for soccer leagues and cups worldwide. This enhanced build activates premium features, giving you full access to live coverage of football match results without restrictions.\n\nEnjoy comprehensive match tracking with real-time updates on goals, cards, substitutions, and more. The premium activation unlocks the complete experience, ensuring you stay on top of every game with detailed live coverage and notifications.\n\nFollow your favorite teams and competitions with ease, and never miss a moment of the action with this fully unlocked version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11726.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11730.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11727.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11729.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11728.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11731.jpg"
-      ],
-      "category": "Utilities",
-      "version": "7.1.1",
-      "versionDate": "2026-12-15T05:25:36.59+00:00",
-      "versionDescription": "Premium features activated for full live coverage of football match results.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11732.ipa",
-      "size": 163061385,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "7.1.1",
-          "date": "2026-12-15T05:25:36.59+00:00",
-          "localizedDescription": "Premium features activated for full live coverage of football match results.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11732.ipa",
-          "size": 163061385,
-          "minOSVersion": "16.0"
         }
       ]
     }
