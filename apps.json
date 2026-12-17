@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Duolingo KamoHacks",
+      "bundleIdentifier": "com.duolingo.DuolingoMobile",
+      "developerName": "Duolingo",
+      "subtitle": "Unlimited hearts and premium features unlocked",
+      "localizedDescription": "Duolingo is the fun, free app for learning 40+ languages and chess through quick, bite-sized lessons. This enhanced build unlocks premium features and removes heart limits so you can practice without running out of attempts.\n\nUnlimited Hearts lets you keep learning even after mistakes, and Premium access is enabled for an ad-free experience with additional perks. To activate Unlimited Hearts, open Subscription Settings via the Premium icon or the gear icon, not the heart settings icon. If you encounter an error while starting a language, sign the app with Sideloadly using the same iCloud account as your device.\n\nEnjoy uninterrupted lessons, chess practice, and all the core Duolingo learning tools with these modifications applied.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17874.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17873.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17871.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17876.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17875.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17872.jpg"
+      ],
+      "category": "Education",
+      "version": "7.142.0",
+      "versionDate": "2026-12-17T00:20:41.124+00:00",
+      "versionDescription": "Updated to version 7.142.0 with Unlimited Hearts and Premium features enabled.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17877.ipa",
+      "size": 215159788,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "7.142.0",
+          "date": "2026-12-17T00:20:41.124+00:00",
+          "localizedDescription": "Updated to version 7.142.0 with Unlimited Hearts and Premium features enabled.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17877.ipa",
+          "size": 215159788,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Subway Surfers KamoHacks",
       "bundleIdentifier": "com.kiloo.subwaysurfers",
       "developerName": "SYBO Games",
@@ -30874,38 +30906,6 @@
           "localizedDescription": "Version 2.74.3 includes all official enhancements and fixes, with premium features unlocked and ads removed.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11975.ipa",
           "size": 44636015,
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Amazing Flash Cards",
-      "bundleIdentifier": "com.wegenerlabs.Flash-Cards",
-      "developerName": "Erik Wegener",
-      "subtitle": "Create and study flash cards with AI, audio, and smart modes",
-      "localizedDescription": "Amazing Flash Cards is a powerful flash card creation and study app that helps you learn faster without distractions. This build unlocks the full paid version, giving you access to every premium feature with no ads and no in-app purchases.\n\nCreate cards with an easy-to-use editor, generate them from PDFs, images, and prompts using AI, and enrich them with images and audio. Organize related decks with subdecks, browse and search your collection, and import or export CSV files and ZIP archives to share decks with friends. Study with intelligent modes including Mark Correct/Incorrect, Type Answer, Multiple Choice, and Match Sides, and focus on cards you last marked incorrect. Dark mode and iCloud sync across iPhone, iPad, and Mac keep your study sessions seamless.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11962.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11963.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11964.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11965.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11966.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11967.jpg"
-      ],
-      "category": "Education",
-      "version": "2.17.9",
-      "versionDate": "2026-12-15T06:21:09.513+00:00",
-      "versionDescription": "Version 2.17.9 includes quality enhancements and unlocks the full paid version with all premium features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11968.ipa",
-      "size": 16216011,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2.17.9",
-          "date": "2026-12-15T06:21:09.513+00:00",
-          "localizedDescription": "Version 2.17.9 includes quality enhancements and unlocks the full paid version with all premium features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11968.ipa",
-          "size": 16216011,
           "minOSVersion": "16.0"
         }
       ]
