@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "GunzTower: Pixel Dungeon RPG",
+      "bundleIdentifier": "com.fourdollars.dng",
+      "developerName": "Wemade Play Co.,Ltd.",
+      "subtitle": "Pixel roguelite RPG with damage and defense multipliers",
+      "localizedDescription": "GunzTower is a fast-paced pixel art roguelite action RPG where you dodge, roll, and shoot through ever-changing dungeons. This enhanced build includes a mod menu that adds damage and defense multipliers, letting you boost your firepower and reduce incoming damage for a more forgiving or overpowered run.\n\nStand still to unleash your main fire and roll to strike with sub-weapons while evading bullet hells. Each dungeon entry spins a weapon roulette, changing layouts, monsters, and traps for a fresh challenge every time. Use the damage multiplier to clear stages faster and the defense multiplier to survive tougher encounters.\n\nWhether you want to breeze through stages or experiment with different weapons, the hack features give you direct control over combat difficulty. The game remains easy to learn but hard to master, with thrilling controls and a new experience on every run.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18175.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18172.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18174.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18176.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18171.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18173.jpg"
+      ],
+      "category": "Games",
+      "version": "0.21",
+      "versionDate": "2026-12-17T00:57:54.455+00:00",
+      "versionDescription": "Initial release of the modded build featuring damage and defense multiplier hacks.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18177.ipa",
+      "size": 347442577,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.21",
+          "date": "2026-12-17T00:57:54.455+00:00",
+          "localizedDescription": "Initial release of the modded build featuring damage and defense multiplier hacks.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18177.ipa",
+          "size": 347442577,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "TerraGenesis - Space Settlers",
       "bundleIdentifier": "com.alexanderwinn.TerraGenesis",
       "developerName": "Tilting Point LLC",
@@ -30875,38 +30907,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12243.ipa",
           "size": 135865520,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Stories4U - AI Story Maker",
-      "bundleIdentifier": "com.thmobile.storymaker",
-      "developerName": "MAXLABS COMPANY LIMITED",
-      "subtitle": "AI story maker with all premium features unlocked",
-      "localizedDescription": "Stories4U is an AI-powered story and reel creator that lets you turn photos into animated stories, collages, and social posts using hundreds of templates. This enhanced build unlocks all premium features, so you can access the full template library, AI tools, and advanced editing options without restrictions.\n\nCreate trending stories with 500+ animated templates, add your own photos and text, and customize everything from color palettes to music tracks. Use AI-powered image outlines, background removal, and the Brush tool to draw with stickers and words. Adjust timing with the timeline and preview your edits before exporting birthday shout-outs, travel recaps, or montages. All premium features are unlocked in this version.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12230.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12231.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12232.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12233.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12234.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12235.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.8.1",
-      "versionDate": "2026-12-15T07:32:38.287+00:00",
-      "versionDescription": "Version 1.8.1 includes the new Brush feature, bug fixes from the previous version, and all premium features unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12236.ipa",
-      "size": 122632975,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "1.8.1",
-          "date": "2026-12-15T07:32:38.287+00:00",
-          "localizedDescription": "Version 1.8.1 includes the new Brush feature, bug fixes from the previous version, and all premium features unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12236.ipa",
-          "size": 122632975,
-          "minOSVersion": "16.0"
         }
       ]
     }
