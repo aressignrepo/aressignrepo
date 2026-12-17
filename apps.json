@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "VSCO Pro Unlocked",
+      "bundleIdentifier": "co.visualsupply.cam",
+      "developerName": "Visual Supply Company",
+      "subtitle": "Photo & video editor with all Pro features unlocked",
+      "localizedDescription": "VSCO is a complete photography and video editing platform with professional-grade presets, AI-powered tools, and a creative community. This enhanced build unlocks all VSCO Pro features, giving you full access to the premium editing suite without a subscription.\n\nWith Pro unlocked, you can use the entire library of 200+ photo presets and filters, advanced editing tools like Crop, Fade, and Film X looks, and AI-powered enhancements. Export high-resolution images, access exclusive presets, and enjoy an ad-free editing experience. Note: When installed via sideloading tools like ESign or Scarlet, you may be logged out after closing the app; for the best experience, use TrollStore where the app works without issues.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17801.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17802.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17804.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17806.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17803.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17805.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "461.9.2",
+      "versionDate": "2026-12-17T00:13:30.312+00:00",
+      "versionDescription": "This build unlocks all VSCO Pro features. Note that sideloading with certain tools may cause logout after closing the app; TrollStore installation works reliably.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17807.ipa",
+      "size": 197874336,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "461.9.2",
+          "date": "2026-12-17T00:13:30.312+00:00",
+          "localizedDescription": "This build unlocks all VSCO Pro features. Note that sideloading with certain tools may cause logout after closing the app; TrollStore installation works reliably.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17807.ipa",
+          "size": 197874336,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Cats & Soup: Magic Recipe Hack",
       "bundleIdentifier": "com.hidea.cat.magicrecipe",
       "developerName": "NEOWIZ",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11904.ipa",
           "size": 36028385,
           "minOSVersion": "17"
-        }
-      ]
-    },
-    {
-      "name": "Yan - Glitch Art Photo Editor",
-      "bundleIdentifier": "com.hugo.glitch",
-      "developerName": "Chengdu Yichen Technology Co., Ltd",
-      "subtitle": "Glitch art photo editor with VHS, digicam & Y2K effects",
-      "localizedDescription": "Yan turns your photos into retro glitch art with 28 effects inspired by 90s VHS tapes, 2005 CCD digicams, CRT screens, and Y2K aesthetics. This enhanced build unlocks all Pro features, giving you full access to every effect and export option without restrictions.\n\nApply VHS tracking noise, color bleeds, and date stamps; recreate the bloom and light streaks of a point-and-shoot camera; add scanlines and phosphor glow; or melt your image with datamosh and time warp effects. The new ASCII Wind effect makes characters follow your photo's grain and sway like a breeze, with seamless looping video export and face detection to keep portraits still. All effects work live in the camera or on any photo from your library.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11891.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11892.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11896.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11894.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11893.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11895.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.9.0",
-      "versionDate": "2026-12-15T06:03:01.582+00:00",
-      "versionDescription": "Version 3.9.0 includes the new ASCII Wind Pro effect with seamless looping video export and face detection, plus all Pro features unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11897.ipa",
-      "size": 45369860,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "3.9.0",
-          "date": "2026-12-15T06:03:01.582+00:00",
-          "localizedDescription": "Version 3.9.0 includes the new ASCII Wind Pro effect with seamless looping video export and face detection, plus all Pro features unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11897.ipa",
-          "size": 45369860,
-          "minOSVersion": "17.0"
         }
       ]
     }
