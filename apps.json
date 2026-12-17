@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "UFC: Manager",
+      "bundleIdentifier": "com.rollic.ufcko",
+      "developerName": "Rollic Games",
+      "subtitle": "Unlimited cash, cups & followers in UFC Manager",
+      "localizedDescription": "UFC: Manager lets you build your own UFC team, customize fighters, train them, and climb the leagues toward the top. This enhanced build includes a mod menu that unlocks unlimited resources so you can focus on strategy and progression without grinding.\n\nSpend unlimited cash freely on fighter upgrades and training, compete without cup limits, and instantly build your fighter's reputation with unlimited followers. The mod menu is injected directly into the app and can be toggled as needed.\n\nCreate and customize your athlete team, shape their fighting style, train them to improve, and step into the cage for challenging fights. Rise through the leagues, unlock new challenges, and discover UFC stars as you build a top-notch gym and team.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17981.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17982.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17985.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17986.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17983.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17984.jpg"
+      ],
+      "category": "Games",
+      "version": "0.0.6",
+      "versionDate": "2026-12-17T00:31:39.245+00:00",
+      "versionDescription": "Version 0.0.6 includes the mod menu with unlimited cash, unlimited cup, and unlimited followers.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17987.ipa",
+      "size": 396266415,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.0.6",
+          "date": "2026-12-17T00:31:39.245+00:00",
+          "localizedDescription": "Version 0.0.6 includes the mod menu with unlimited cash, unlimited cup, and unlimited followers.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17987.ipa",
+          "size": 396266415,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Dynamite Blue",
       "bundleIdentifier": "com.kosmos12.dynamiteblue",
       "developerName": "Kosmo's12",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12062.ipa",
           "size": 144548601,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Prisma: Photo Editor, Filters",
-      "bundleIdentifier": "com.prisma-ai.app",
-      "developerName": "Prisma labs, inc.",
-      "subtitle": "Unlocked Prisma with all premium styles and filters",
-      "localizedDescription": "Prisma transforms your photos into captivating digital art with AI-powered filters and styles. This enhanced build unlocks all premium features, giving you full access to the complete library of artistic filters and effects without any restrictions.\n\nWith the premium features unlocked, you can explore over 500 styles, including exclusive Portrait styles designed for selfies, and apply them to your photos in seconds. The tweaked version removes paywalls and subscription requirements, so every filter, style, and editing tool is available immediately upon launch.\n\nEnjoy a seamless creative experience with no ads, no watermarks, and no limitations. Simply pick a photo, choose a style, and let Prisma's AI turn it into a masterpiece.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12049.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12054.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12052.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12051.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12053.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12050.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.8.6",
-      "versionDate": "2026-12-15T06:47:10.965+00:00",
-      "versionDescription": "This version includes all premium features unlocked, providing full access to the complete style library and removing all subscription restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12055.ipa",
-      "size": 160649671,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.8.6",
-          "date": "2026-12-15T06:47:10.965+00:00",
-          "localizedDescription": "This version includes all premium features unlocked, providing full access to the complete style library and removing all subscription restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12055.ipa",
-          "size": 160649671,
-          "minOSVersion": "15.0"
         }
       ]
     }
