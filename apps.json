@@ -12,6 +12,64 @@
   },
   "apps": [
     {
+      "name": "WrapPin",
+      "bundleIdentifier": "com.suversal.wrappin",
+      "developerName": "Suversal",
+      "subtitle": "Spoof your location to anywhere with automatic time zone sync",
+      "localizedDescription": "WrapPin is a location spoofing utility that lets you change your device's location to anywhere in the world. This build provides the core functionality to set a custom location, which also updates the device's date and time to match the selected region.\n\nBecause changing the location affects the system time zone, WrapPin includes a safeguard: disable \"Set Time Zone Automatically\" in Settings > General > Date & Time to prevent the time from changing automatically when you switch locations. For iOS versions that require JIT, you can use AltStore, SideStore, or LiveContainer, or a pairing file from a computer. Jailbroken devices can use TrollStore for a seamless experience.\n\nNote: This app modifies system-level location and time settings. Use responsibly and be aware of potential impacts on apps and games that rely on accurate date and time.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17706.jpg",
+      "screenshotURLs": [],
+      "category": "Utilities",
+      "version": "1.0.17",
+      "versionDate": "2026-12-17T00:02:26.542+00:00",
+      "versionDescription": "Initial release of WrapPin 1.0.17 with location spoofing and automatic time zone adjustment.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17707.ipa",
+      "size": 6091659,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.0.17",
+          "date": "2026-12-17T00:02:26.542+00:00",
+          "localizedDescription": "Initial release of WrapPin 1.0.17 with location spoofing and automatic time zone adjustment.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17707.ipa",
+          "size": 6091659,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
+      "name": "Wallcraft Pro",
+      "bundleIdentifier": "com.wallpaperscraft.wallpapers",
+      "developerName": "VOLKRAFT",
+      "subtitle": "Pro unlocked: HD, 4K & live wallpapers for iPhone",
+      "localizedDescription": "Wallcraft is a premium wallpaper app that delivers high-quality HD, 4K, parallax, and live wallpapers perfectly sized for your iPhone. This enhanced build unlocks all Pro features, giving you full access to the complete wallpaper library without restrictions.\n\nEnjoy exclusive artist-drawn wallpapers, adaptive parallax sizes, and live wallpapers that fit your screen perfectly. With Pro features unlocked, you can browse and download unlimited wallpapers, access premium collections, and personalize your home and lock screens with the best designs available.\n\nWhether you prefer minimal backgrounds, vibrant abstract art, or dynamic live wallpapers, Wallcraft Pro provides a curated selection updated regularly so your device always looks fresh.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17671.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17673.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17676.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17675.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17672.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17674.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "3.41",
+      "versionDate": "2026-12-17T00:02:11.811+00:00",
+      "versionDescription": "Version 3.41 with Pro features unlocked, providing full access to all premium wallpapers and live backgrounds.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17677.ipa",
+      "size": 100804172,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.41",
+          "date": "2026-12-17T00:02:11.811+00:00",
+          "localizedDescription": "Version 3.41 with Pro features unlocked, providing full access to all premium wallpapers and live backgrounds.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17677.ipa",
+          "size": 100804172,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Project Clean Earth - KamoHacks",
       "bundleIdentifier": "com.onenone.ecp",
       "developerName": "1N1",
@@ -30850,70 +30908,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11773.ipa",
           "size": 155258457,
           "minOSVersion": "15.6"
-        }
-      ]
-    },
-    {
-      "name": "Arabic Calligrapher Pro",
-      "bundleIdentifier": "com.3rabapp.arabi",
-      "developerName": "3rabapp LTD",
-      "subtitle": "Write on photos with Arabic & English fonts, share instantly",
-      "localizedDescription": "Arabic Calligrapher Pro is the easiest and most enjoyable way to add beautiful Arabic and English text to your photos. This enhanced build unlocks all premium features, giving you full access to every font, style, and sharing option without restrictions.\n\nChoose from a wide collection of Arabic and English fonts, customize text size and color to match your taste, and save your finished image in high resolution or share it directly from the app to Instagram, Facebook, WhatsApp, Snapchat, and other messaging and photo apps. Perfect for celebrating Eid, Hajj, New Year, Ramadan, or simply sending heartfelt words to friends and family.\n\nWith all features unlocked, you can express yourself freely and create professional-looking images quickly and easily, no design experience needed.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11760.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11762.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11763.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11764.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11761.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11765.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.3",
-      "versionDate": "2026-12-15T05:31:41.366+00:00",
-      "versionDescription": "Version 1.3 includes all premium features unlocked, along with general bug fixes and performance improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11766.ipa",
-      "size": 35719962,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "1.3",
-          "date": "2026-12-15T05:31:41.366+00:00",
-          "localizedDescription": "Version 1.3 includes all premium features unlocked, along with general bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11766.ipa",
-          "size": 35719962,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Photo Background Changer",
-      "bundleIdentifier": "creinnovations.photobackgroundchanger",
-      "developerName": "Pankaj Kumar",
-      "subtitle": "Premium unlocked: replace photo backgrounds with 1000+ HD designs",
-      "localizedDescription": "Photo Background Changer lets you swap out any photo background with over 1,000 high-definition designs, placing yourself on beaches, mountains, gradients, roads, and 3D scenes. This enhanced build unlocks all premium features, so you can use every background category and editing tool without restrictions.\n\nAll Pro options are available from the start, including the full library of HD backgrounds, advanced cutout and erasing tools, and unlimited exports. The purchase-then-cancel unlock has been applied, giving you complete access to the app's premium editing capabilities.\n\nSimply pick a photo, cut out the subject, and apply a new background from a wide range of categories. Whether you want a colorful gradient, a textured backdrop, or a scenic location, the app makes it easy to create realistic composites right on your iPhone.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11748.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11746.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11751.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11747.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11750.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11749.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "8.6",
-      "versionDate": "2026-12-15T05:28:45.752+00:00",
-      "versionDescription": "Version 8.6 includes the full premium unlock, giving access to all background categories and editing tools. Enjoy a smoother photo editing experience with the latest improvements.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11752.ipa",
-      "size": 46004098,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "8.6",
-          "date": "2026-12-15T05:28:45.752+00:00",
-          "localizedDescription": "Version 8.6 includes the full premium unlock, giving access to all background categories and editing tools. Enjoy a smoother photo editing experience with the latest improvements.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11752.ipa",
-          "size": 46004098,
-          "minOSVersion": "15.0"
         }
       ]
     }
