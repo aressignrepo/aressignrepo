@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Facebook Plus",
+      "bundleIdentifier": "com.facebook.Facebook",
+      "developerName": "Meta Platforms, Inc.",
+      "subtitle": "Enhanced Facebook with Facebook Plus tool and unlocked features",
+      "localizedDescription": "Facebook Plus is a tweaked version of the official Facebook app that adds the Facebook Plus tool, giving you access to enhanced features and customization options not available in the standard release. Stay connected with friends, join groups, and explore content while enjoying the extra capabilities built into this modded build.\n\nThe Facebook Plus tool unlocks a range of enhancements designed to improve your browsing and social experience. You can customize your interface, access additional privacy controls, and enjoy a more personalized feed. The tweak also includes options to streamline navigation and reduce interruptions, making it easier to focus on the content you care about.\n\nThis build is based on Facebook version 580.0.0 and includes the FacebookPlus injected library. All core Facebook features remain intact, including Marketplace, Reels, Groups, and Messenger integration, while the added tool provides extra flexibility and control over your app experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18241.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18243.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18242.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18244.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18245.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18246.jpg"
+      ],
+      "category": "Social",
+      "version": "580.0.0",
+      "versionDate": "2026-12-17T01:07:31.28+00:00",
+      "versionDescription": "Initial release of Facebook Plus based on Facebook 580.0.0, featuring the Facebook Plus tool with enhanced customization and unlocked options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18247.ipa",
+      "size": 230935765,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "580.0.0",
+          "date": "2026-12-17T01:07:31.28+00:00",
+          "localizedDescription": "Initial release of Facebook Plus based on Facebook 580.0.0, featuring the Facebook Plus tool with enhanced customization and unlocked options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18247.ipa",
+          "size": 230935765,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Otherworld Mercenary Corps! - KamoHacks",
       "bundleIdentifier": "com.blb.ios.Mercenary",
       "developerName": "Cryptect Inc.",
@@ -30867,38 +30899,6 @@
           "localizedDescription": "Version 14.1 includes performance improvements and bug fixes, with all premium features unlocked for immediate use.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12327.ipa",
           "size": 389464959,
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "JB Filmshop",
-      "bundleIdentifier": "com.jellybus.Filmshop",
-      "developerName": "JellyBus Inc.",
-      "subtitle": "Analog film camera with unlocked premium filters",
-      "localizedDescription": "JB Filmshop brings the charm of analog 35mm film photography to your iPhone. This enhanced build unlocks all premium features, giving you full access to the complete collection of film effects, filters, and editing tools without any restrictions.\n\nCapture photos and videos with authentic 80s and 90s film looks, or import existing media from your library to apply realistic film grain, lens aberrations, faded colors, and print textures. With all premium filters unlocked, you can experiment freely with every available film stock and effect.\n\nEnjoy a streamlined editing experience with no paywalls or locked content. Whether you're shooting new moments or editing old favorites, JB Filmshop delivers the nostalgic aesthetic of classic film cameras right on your device.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12315.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12316.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12317.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12319.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12314.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12318.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.4.6",
-      "versionDate": "2026-12-15T07:51:10.08+00:00",
-      "versionDescription": "Version 1.4.6 includes all premium features unlocked, giving you full access to every film effect and editing tool.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12320.ipa",
-      "size": 46330463,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "1.4.6",
-          "date": "2026-12-15T07:51:10.08+00:00",
-          "localizedDescription": "Version 1.4.6 includes all premium features unlocked, giving you full access to every film effect and editing tool.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12320.ipa",
-          "size": 46330463,
           "minOSVersion": "15.0"
         }
       ]
