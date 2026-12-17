@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "High Seas Hero: KamoHacks",
+      "bundleIdentifier": "com.wwv.global",
+      "developerName": "Century Games Pte. Ltd.",
+      "subtitle": "Tweaked survival RPG with attack, defense, god mode & one-hit kill",
+      "localizedDescription": "High Seas Hero: Dig & Build is a post-apocalyptic survival RPG where you rise as a hero after rising seas and mutants wiped out most of mankind. This enhanced build includes a mod menu with Multiply Attack, Multiply Defense, God Mode, and One Hit Kill to make battles and progression far easier.\n\nUse the tweaks to boost your damage and survivability, survive enemy bullet storms and fierce beasts, and speed up resource farming. Note that if your power is lower than the enemy's, the server-side check may still cause an automatic loss, so the mods are best used for fast farming and easier clears rather than bypassing power requirements.\n\nBeyond the tweaks, the game offers endless weapon upgrades, AFK rewards, legendary crew recruitment, and cabin renovation as you build your base on the high seas.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18126.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18125.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18123.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18127.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18124.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18122.jpg"
+      ],
+      "category": "Games",
+      "version": "1.161911.127067",
+      "versionDate": "2026-12-17T00:49:39.131+00:00",
+      "versionDescription": "Initial release of the tweaked build featuring Multiply Attack, Multiply Defense, God Mode, and One Hit Kill. Best used for fast farming; server-side power checks may still apply.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18128.ipa",
+      "size": 520727335,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1.161911.127067",
+          "date": "2026-12-17T00:49:39.131+00:00",
+          "localizedDescription": "Initial release of the tweaked build featuring Multiply Attack, Multiply Defense, God Mode, and One Hit Kill. Best used for fast farming; server-side power checks may still apply.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18128.ipa",
+          "size": 520727335,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Dead Impact",
       "bundleIdentifier": "games.synthez.zombie.survival.multiplayer",
       "developerName": "SYNTHEZ GAMES LIMITED",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12195.ipa",
           "size": 321987203,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "No Fusion - Powerful Pro Cam",
-      "bundleIdentifier": "com.grey.swiftcamera",
-      "developerName": "Raster Field Co., Ltd.",
-      "subtitle": "Unlock all pro camera features with natural photo processing",
-      "localizedDescription": "No Fusion is a powerful pro camera app that unlocks the full potential of your iPhone camera. It removes over-sharpening to deliver natural-looking photos, and supports Live Photo and Portrait Mode in any format. This enhanced build unlocks all premium features, giving you access to every pro tool and film simulation without restrictions.\n\nWith all features unlocked, you can enjoy manual controls for every setting, multiple built-in film simulation recipes, and advanced Effector parameters. The app also includes a rebuilt grain effect, an improved Quick Slider design, and an optimized iPhone Duo experience. Memory usage has been improved for smoother performance, and various bug fixes ensure a reliable shooting experience.\n\nWhether you're a professional photographer or an enthusiast, No Fusion provides the creative freedom to capture stunning, natural images with complete control over your camera settings.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12182.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12186.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12184.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12183.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12185.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12187.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2.5.63",
-      "versionDate": "2026-12-15T07:21:35.34+00:00",
-      "versionDescription": "This version includes advanced Effector parameters, a rebuilt grain effect, an improved Quick Slider design, and an enhanced iPhone Duo experience. Memory usage has been optimized, and bug fixes and performance improvements have been applied.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12188.ipa",
-      "size": 112029481,
-      "minOSVersion": "16.6",
-      "versions": [
-        {
-          "version": "2.5.63",
-          "date": "2026-12-15T07:21:35.34+00:00",
-          "localizedDescription": "This version includes advanced Effector parameters, a rebuilt grain effect, an improved Quick Slider design, and an enhanced iPhone Duo experience. Memory usage has been optimized, and bug fixes and performance improvements have been applied.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12188.ipa",
-          "size": 112029481,
-          "minOSVersion": "16.6"
         }
       ]
     }
