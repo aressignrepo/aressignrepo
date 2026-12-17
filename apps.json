@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Monster Legends: KamoHacks",
+      "bundleIdentifier": "es.socialpoint.MonsterCity",
+      "developerName": "Socialpoint",
+      "subtitle": "Monster RPG with 1-hit kill, no skill cost & more",
+      "localizedDescription": "Monster Legends is a monster collection and strategy RPG where you breed, evolve, and battle with hundreds of unique monsters. Build your island, grow your roster, and compete in real-time PvP battles. This enhanced build includes a powerful hack menu that gives you an edge in every battle.\n\nThe mod menu adds one-hit kills, the ability to skip enemy turns, guaranteed three-star victories, zero skill cost, and adjustable attack and defense multipliers. These tweaks let you breeze through campaigns, dominate PvP, and experiment with team compositions without resource limits.\n\nWhether you are collecting new species or climbing the competitive ranks, this version removes the grind and puts the fun first. All core features of Monster Legends remain intact, with the hack features accessible through an in-game menu.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17961.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17964.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17966.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17963.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17962.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17965.jpg"
+      ],
+      "category": "Games",
+      "version": "20.3",
+      "versionDate": "2026-12-17T00:28:17.444+00:00",
+      "versionDescription": "Initial release of the KamoHacks mod menu for Monster Legends version 20.3, featuring one-hit kill, skip enemy turn, always three stars, no skill cost, and attack/defense multipliers.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17967.ipa",
+      "size": 144243503,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "20.3",
+          "date": "2026-12-17T00:28:17.444+00:00",
+          "localizedDescription": "Initial release of the KamoHacks mod menu for Monster Legends version 20.3, featuring one-hit kill, skip enemy turn, always three stars, no skill cost, and attack/defense multipliers.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17967.ipa",
+          "size": 144243503,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Earn to Die Rogue - KamoHacks",
       "bundleIdentifier": "com.notdoppler.earntodierogue",
       "developerName": "Not Doppler",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12028.ipa",
           "size": 119241687,
           "minOSVersion": "13.0"
-        }
-      ]
-    },
-    {
-      "name": "VDIT AI Captions & Subtitles",
-      "bundleIdentifier": "me.imgbase.videoday",
-      "developerName": "ImgBase, Inc.",
-      "subtitle": "Premium unlocked AI video editor with captions & subtitles",
-      "localizedDescription": "VDIT is a powerful AI-powered video editor that turns speech into captions and subtitles, then lets you finish the whole video in one app. This enhanced build unlocks premium features, giving you full access to advanced editing tools without restrictions.\n\nWith premium activated, you can use amazing and very powerful features for professional-quality video editing. Create Reels, Shorts, and vlogs with AI Auto Cut, customizable captions, background removal, noise reduction, object tracking, and more. The app supports high-quality edits with strong capabilities, making it easy to produce polished videos.\n\nThis version includes all premium features unlocked, so you can edit videos with high professionalism and quality. Enjoy the full potential of VDIT without any limitations.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-09651.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09660.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09655.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09661.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09657.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-09659.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "5.1.0",
-      "versionDate": "2026-12-15T06:38:35.61+00:00",
-      "versionDescription": "This build includes all premium features unlocked. It also adds AI Templates that turn a photo into a new scene in your chosen style, plus a new Christmas sticker pack for holiday videos.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12021.ipa",
-      "size": 224898378,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "5.1.0",
-          "date": "2026-12-15T06:38:35.61+00:00",
-          "localizedDescription": "This build includes all premium features unlocked. It also adds AI Templates that turn a photo into a new scene in your chosen style, plus a new Christmas sticker pack for holiday videos.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12021.ipa",
-          "size": 224898378,
-          "minOSVersion": "18.0"
         }
       ]
     }
