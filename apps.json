@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Lightroom KamoHacks",
+      "bundleIdentifier": "com.adobe.lrmobilephone",
+      "developerName": "Adobe Inc.",
+      "subtitle": "Unlocked Premium Lightroom photo & video editor",
+      "localizedDescription": "Adobe Lightroom is the powerful AI photo and video editor that helps you create stunning images with one-tap enhancements, adaptive presets, and advanced editing tools. This enhanced build unlocks the full premium experience, giving you access to all paid features without a subscription.\n\nAll in-app purchases are unlocked, including premium presets, advanced healing tools, selective masking, geometry corrections, and AI-powered enhancements. Simply tap any purchase option and cancel the prompt to activate the unlocked features. The app is fully compatible with iOS 18 and later, ensuring smooth performance on modern devices.\n\nEnjoy professional-grade editing with unlocked premium tools, no ads, and no subscription required. Edit photos and videos with precision, apply premium looks, and export in high quality — all with the full feature set available from the start.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17798.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17794.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17797.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17796.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17799.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17795.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "11.6.1",
+      "versionDate": "2026-12-17T00:12:41.425+00:00",
+      "versionDescription": "Initial release of Lightroom KamoHacks based on version 11.6.1. Includes unlocked in-app purchases and full compatibility with iOS 18 and later.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17800.ipa",
+      "size": 206801879,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "11.6.1",
+          "date": "2026-12-17T00:12:41.425+00:00",
+          "localizedDescription": "Initial release of Lightroom KamoHacks based on version 11.6.1. Includes unlocked in-app purchases and full compatibility with iOS 18 and later.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17800.ipa",
+          "size": 206801879,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Mutiny: Pirate Survival RPG - KamoHacks",
       "bundleIdentifier": "com.heliogames.pirates",
       "developerName": "Helio Games",
@@ -30872,38 +30904,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11890.ipa",
           "size": 8923451,
           "minOSVersion": "15"
-        }
-      ]
-    },
-    {
-      "name": "Zawa: AI Video & Social Post",
-      "bundleIdentifier": "com.starii.xdesign",
-      "developerName": "Starii Tech Pty Ltd",
-      "subtitle": "AI photo editing tools with all premium features unlocked",
-      "localizedDescription": "Zawa is an AI-powered creative suite for generating short-form videos, social posts, and carousels from a single prompt or product photo. This enhanced build unlocks the full set of AI image editing tools, giving you unrestricted access to every premium feature without limits.\n\nAll advanced AI editing capabilities are open, including AI photo retouching, background removal, object replacement, style transfer, and image enhancement. You can generate and edit visuals freely, export without restrictions, and use the complete toolkit for creating polished social media content.\n\nWhether you are a content creator, social media manager, or small business owner, this unlocked version lets you explore every AI design tool Zawa offers with no paywalls or feature gates.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11879.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11883.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11884.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11880.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11881.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11882.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.1.0",
-      "versionDate": "2026-12-15T06:00:10.545+00:00",
-      "versionDescription": "Version 3.1.0 includes the complete unlocked AI image editing toolkit with all premium features accessible.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11885.ipa",
-      "size": 113304444,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "3.1.0",
-          "date": "2026-12-15T06:00:10.545+00:00",
-          "localizedDescription": "Version 3.1.0 includes the complete unlocked AI image editing toolkit with all premium features accessible.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11885.ipa",
-          "size": 113304444,
-          "minOSVersion": "15.0"
         }
       ]
     }
