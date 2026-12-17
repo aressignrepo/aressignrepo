@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "The Eminence in Shadow RPG: KamoHacks",
+      "bundleIdentifier": "com.crunchyroll.eminenceinshadowrpg",
+      "developerName": "Crunchyroll Games, LLC",
+      "subtitle": "Anime RPG with damage and defense multiplier mods",
+      "localizedDescription": "The Eminence in Shadow RPG brings the hit anime and light novel series to life as an online fantasy RPG with 3D graphics, anime cutscenes, and story modes supervised by original author Daisuke Aizawa. This enhanced build includes a built-in mod menu that adds damage and defense multipliers, letting you adjust combat strength and survivability to your preference.\n\nUse the damage multiplier to increase your party's attack output and the defense multiplier to reduce incoming damage during battles. These tweaks are designed for players who want to experience the story and events with greater flexibility and less grinding. All core content, including Seven Shadows Chronicles and event stories, remains available alongside the mod options.\n\nWhether you are a longtime fan of the series or discovering it for the first time, this version offers the complete RPG experience with added combat customization through the included hack features.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18026.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18027.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18024.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18022.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18025.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18023.jpg"
+      ],
+      "category": "Games",
+      "version": "4.12.1",
+      "versionDate": "2026-12-17T00:35:11.873+00:00",
+      "versionDescription": "Version 4.12.1 includes the KamoHacks mod with damage and defense multiplier options, along with the latest game content and event updates.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18028.ipa",
+      "size": 151155767,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "4.12.1",
+          "date": "2026-12-17T00:35:11.873+00:00",
+          "localizedDescription": "Version 4.12.1 includes the KamoHacks mod with damage and defense multiplier options, along with the latest game content and event updates.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18028.ipa",
+          "size": 151155767,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Hunters Origin: KamoHacks",
       "bundleIdentifier": "com.hunters.legacy",
       "developerName": "BoomBit, Inc.",
@@ -30873,38 +30905,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12091.ipa",
           "size": 404973136,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Meme Maker Pro: Make Memes",
-      "bundleIdentifier": "com.digitalpalette.mememachine",
-      "developerName": "Digital Palette LLC",
-      "subtitle": "Create funny stickers and memes with all Pro features unlocked.",
-      "localizedDescription": "Meme Maker Pro is a fast, flexible meme, GIF, and collage maker that turns everyday photos, videos, and ideas into shareable posts. Start with popular meme templates, classic layouts, and collage grids, or build from a blank canvas. Add captions, stickers, fonts, cut-outs, and images, then fine-tune your design with simple editing tools. Remove backgrounds with the background eraser, make video memes, export animated GIFs, and save finished creations to your device in seconds.\n\nThis enhanced build unlocks all Pro features without a subscription. Enjoy an ad-free experience, access to premium templates, fonts, stickers, and stock images, plus the background remover and AI image maker. Create funny stickers and memes with no restrictions, and share directly to your favorite apps when your meme is ready.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12078.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12080.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12079.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12081.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12083.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12082.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "16.7",
-      "versionDate": "2026-12-15T06:54:38.029+00:00",
-      "versionDescription": "Version 16.7 includes bug fixes and UI improvements, with all Pro features unlocked.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12084.ipa",
-      "size": 124330695,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "16.7",
-          "date": "2026-12-15T06:54:38.029+00:00",
-          "localizedDescription": "Version 16.7 includes bug fixes and UI improvements, with all Pro features unlocked.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12084.ipa",
-          "size": 124330695,
-          "minOSVersion": "16.0"
         }
       ]
     }
