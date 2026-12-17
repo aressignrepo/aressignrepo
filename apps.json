@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Traffic Racer Pro - KamoHacks",
+      "bundleIdentifier": "com.tojgames.trafficracer",
+      "developerName": "TOJ GAMES LLC",
+      "subtitle": "Endless racing with iGameGod unlimited cash and gold",
+      "localizedDescription": "Traffic Racer Pro is an endless highway racing game where you drive through traffic, upgrade and tune cars, and compete in online multiplayer. This enhanced build includes iGameGod integration, allowing you to use the in-game mod menu to set unlimited cash and gold.\n\nWith iGameGod added, you can unlock and upgrade high-end hypercars, customize rims, tires, spoilers, body parts, vinyls, stickers, and colors without worrying about in-game currency. The game features over 40 realistic cars, including sports, classic, muscle cars, supercars, and hypercars. Upgrade engines, braking, and other performance parts, and enjoy online multiplayer where you can race against real players or drive freely with friends.\n\nThis version also includes player levels, XP, daily tasks, career rewards, a parts-based car upgrade system, manual gearbox and gear ratio tuning, flag customization, and a redesigned menu interface with customizable controls. Improved engine and horn sounds, steering sensitivity, and camera options enhance the driving experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17829.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17832.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17830.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17831.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17833.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17834.jpg"
+      ],
+      "category": "Games",
+      "version": "2.2.1",
+      "versionDate": "2026-12-17T00:16:42.079+00:00",
+      "versionDescription": "This build includes iGameGod integration for unlimited cash and gold, along with the latest game features such as player levels, XP, daily tasks, career rewards, new cars, flag customization, and a redesigned multiplayer environment.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17835.ipa",
+      "size": 433590597,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-12-17T00:16:42.079+00:00",
+          "localizedDescription": "This build includes iGameGod integration for unlimited cash and gold, along with the latest game features such as player levels, XP, daily tasks, career rewards, new cars, flag customization, and a redesigned multiplayer environment.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17835.ipa",
+          "size": 433590597,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "The Posthumous Investigation",
       "bundleIdentifier": "br.com.mothergaia.theposthumousinvestigation",
       "developerName": "Mother Gaia Studio",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11947.ipa",
           "size": 40227190,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "VN: Photo & Video Editor",
-      "bundleIdentifier": "com.frontrow.vlog",
-      "developerName": "Ubiquiti Labs, LLC",
-      "subtitle": "Pro video & photo editor with all premium features unlocked",
-      "localizedDescription": "VN is a professional video and photo editing app that lets you create high-quality content with an intuitive multi-track timeline, beat-synced templates, and powerful creative tools. This enhanced build unlocks all premium features, giving you full access to every tool and effect without any restrictions or watermarks.\n\nWith all features unlocked, you can enjoy advanced editing capabilities such as auto captions with filler word removal, text-to-speech voiceovers, one-tap background removal for videos and photos, and smooth slow motion via frame interpolation. The multi-track timeline supports precise trimming, merging, and layering, while beat-synced templates help you create engaging edits quickly. Additional unlocked tools include a vast library of filters, effects, transitions, and text styles, plus support for high-resolution export and HDR content.\n\nWhether you're a beginner or a professional, VN provides a complete editing suite with no limits. This version removes all paywalls, allowing you to use every premium feature freely and export your projects without watermarks.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11939.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11937.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11934.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11938.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11935.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11936.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2.27.0",
-      "versionDate": "2026-12-15T06:14:54.705+00:00",
-      "versionDescription": "Unlocked all premium features and removed watermarks. Includes the latest editing tools and improvements from version 2.27.0.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11940.ipa",
-      "size": 499040575,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "2.27.0",
-          "date": "2026-12-15T06:14:54.705+00:00",
-          "localizedDescription": "Unlocked all premium features and removed watermarks. Includes the latest editing tools and improvements from version 2.27.0.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11940.ipa",
-          "size": 499040575,
-          "minOSVersion": "16.0"
         }
       ]
     }
