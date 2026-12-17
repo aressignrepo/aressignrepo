@@ -12,6 +12,32 @@
   },
   "apps": [
     {
+      "name": "Power Rangers: Legacy Wars KamoHacks",
+      "bundleIdentifier": "com.nway.powerrangerslegacywars",
+      "developerName": "nWay",
+      "subtitle": "Modded Power Rangers with damage and defense multipliers",
+      "localizedDescription": "Power Rangers: Legacy Wars is a real-time PvP fighting game where you build a team of Rangers and villains and battle opponents in fast-paced matches. This enhanced build includes a dedicated mod menu that adds combat multipliers for a more customizable experience.\n\nUse the Damage Multiplier to increase your attack output and the Defense Multiplier to reduce incoming damage. These tweaks let you adjust the challenge of each fight and experiment with different strategies during battles.\n\nThe mod menu is integrated directly into the game and can be toggled as needed. All core gameplay, characters, and online matchmaking remain intact.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18233.jpg",
+      "screenshotURLs": [],
+      "category": "Games",
+      "version": "3.8.9",
+      "versionDate": "2026-12-17T01:06:26.049+00:00",
+      "versionDescription": "Updated to version 3.8.9 with the KamoHacks mod menu, including Damage Multiplier and Defense Multiplier options.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18234.ipa",
+      "size": 167096966,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "3.8.9",
+          "date": "2026-12-17T01:06:26.049+00:00",
+          "localizedDescription": "Updated to version 3.8.9 with the KamoHacks mod menu, including Damage Multiplier and Defense Multiplier options.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18234.ipa",
+          "size": 167096966,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Angry Birds 2 KamoHacks",
       "bundleIdentifier": "com.rovio.baba",
       "developerName": "Rovio Entertainment Oyj",
@@ -30874,38 +30900,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12306.ipa",
           "size": 129305143,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Foodie - Filter & Film Camera",
-      "bundleIdentifier": "com.linecorp.Foodie",
-      "developerName": "SNOW Corporation",
-      "subtitle": "Premium filters and film camera effects unlocked",
-      "localizedDescription": "Foodie is a photo and video camera app designed for capturing food, lifestyle moments, and everyday scenes with professional-quality filters. This enhanced build unlocks the premium features, giving you full access to the complete filter collection and advanced editing tools without restrictions.\n\nWith the premium features unlocked, you can apply all professional live filters to both photos and videos, use the smart guide for perfect top-down food shots, and edit scenes with detailed adjustments for a film camera look. The app also includes a timer for selfies and batch editing for multiple photos at once, all available without any paywalls.\n\nThis version focuses on delivering the full creative experience: shoot vivid videos with tasteful live filters, transform bland scenes into rich compositions, and enjoy the entire suite of filters and editing options that are normally locked behind a subscription.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12294.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12293.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12297.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12296.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12295.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12298.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "8.5.11",
-      "versionDate": "2026-12-15T07:46:56.642+00:00",
-      "versionDescription": "This build unlocks all premium features, including the full filter collection and advanced editing tools, with no restrictions.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12299.ipa",
-      "size": 130687242,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "8.5.11",
-          "date": "2026-12-15T07:46:56.642+00:00",
-          "localizedDescription": "This build unlocks all premium features, including the full filter collection and advanced editing tools, with no restrictions.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12299.ipa",
-          "size": 130687242,
-          "minOSVersion": "16.0"
         }
       ]
     }
