@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dead Ahead: Roadside",
+      "bundleIdentifier": "com.mobirate.deadaheadgo",
+      "developerName": "ABE Entertainment Limited",
+      "subtitle": "Zombie survival with damage, defense, gold & XP multipliers",
+      "localizedDescription": "Dead Ahead: Roadside is the latest chapter in the legendary Dead Ahead universe, where you guide a lone survivor down zombie-infested highways, making split-second decisions and building powerful perk combinations to stay alive. This enhanced build includes a dedicated mod menu that gives you direct control over the game's core combat and progression systems.\n\nWith the built-in hack features you can activate a Damage Multiplier to boost your weapon output, a Defence Multiplier to strengthen your defenses, God Mode to become invulnerable, a Gold Multiplier to earn currency faster, and an XP Multiplier to level up quicker. Each option can be toggled independently, letting you tailor the difficulty and pace of your runs exactly how you want.\n\nBeyond the mods, the game delivers the full Dead Ahead experience: chill idle progression, random encounters with meaningful choices, unlockable perks and lethal builds, and a ruined world to roam through wrecked cities, highways, and swamps. Every run is a new combination, and with these enhancements you can push deeper than ever before.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17846.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17841.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17842.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17844.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17843.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17847.jpg"
+      ],
+      "category": "Games",
+      "version": "0.8.2950",
+      "versionDate": "2026-12-17T00:15:47.721+00:00",
+      "versionDescription": "Initial release of the enhanced build featuring a mod menu with Damage, Defence, Gold, and XP multipliers plus God Mode. Includes the full Dead Ahead: Roadside gameplay experience.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17849.ipa",
+      "size": 130175272,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.8.2950",
+          "date": "2026-12-17T00:15:47.721+00:00",
+          "localizedDescription": "Initial release of the enhanced build featuring a mod menu with Damage, Defence, Gold, and XP multipliers plus God Mode. Includes the full Dead Ahead: Roadside gameplay experience.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17849.ipa",
+          "size": 130175272,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Yes, Your Grace 2: Snowfall",
       "bundleIdentifier": "com.noodlecake.yesyourgrace2snowfall",
       "developerName": "Noodlecake",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11926.ipa",
           "size": 72616942,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Sketchar: AR Drawing App",
-      "bundleIdentifier": "tech.sketchar.ios",
-      "developerName": "SketchAR",
-      "subtitle": "AR drawing lessons with all premium features unlocked",
-      "localizedDescription": "Sketchar is an AR-powered drawing app that helps you learn to draw, improve your skills, and create impressive artwork. This enhanced build unlocks all premium features, giving you full access to the complete learning experience without restrictions.\n\nWith all features unlocked, you can explore the full library of 550+ drawing lessons, follow personalized AI-driven learning plans, and use the powerful drawing toolset to create art in minutes. The augmented reality drawing mode lets you trace and learn from real-world references, while contests and community features connect you with other artists. The new engine supports up to 200 layers and large canvases, with a customizable brush editor, 26 blend modes, alpha lock, clipping masks, and a new color palette. Additional tools include a light theme, left-hand mode, and a magnifier for precise work.\n\nThis version removes all paywalls, so every course, tool, and advanced feature is available from the start. Whether you are a beginner or a pro, you get the complete Sketchar experience with no subscriptions or in-app purchases required.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11912.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11913.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11916.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11914.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11915.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11917.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "11.1",
-      "versionDate": "2026-12-15T06:07:50.994+00:00",
-      "versionDescription": "Version 11.1 with all premium features unlocked. Includes the new drawing engine with up to 200 layers, a customizable brush editor, 26 blend modes, and a refreshed interface with light theme and left-hand mode.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11918.ipa",
-      "size": 100716989,
-      "minOSVersion": "16.0",
-      "versions": [
-        {
-          "version": "11.1",
-          "date": "2026-12-15T06:07:50.994+00:00",
-          "localizedDescription": "Version 11.1 with all premium features unlocked. Includes the new drawing engine with up to 200 layers, a customizable brush editor, 26 blend modes, and a refreshed interface with light theme and left-hand mode.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11918.ipa",
-          "size": 100716989,
-          "minOSVersion": "16.0"
         }
       ]
     }
