@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Skeleton Heroes: KamoHacks",
+      "bundleIdentifier": "com.edenap.m1",
+      "developerName": "EDENAP d.o.o.",
+      "subtitle": "Unlimited coins, soul coins, mana, and skill cooldown hack",
+      "localizedDescription": "Skeleton Heroes is a strategy game where you gather resources, build and upgrade an undead town, summon powerful heroes, and defend against waves of enemies. This enhanced build includes a mod menu with unlimited coins, unlimited soul coins, unlimited mana, and skill cooldown reduction or reset, allowing you to progress faster and experiment freely.\n\nWith unlimited coins, you can spend freely on buildings and upgrades without worrying about resources. Unlimited soul coins let you summon and level up heroes without limits, while unlimited mana ensures you can cast spells and power abilities instantly. The skill cooldown hack reduces or resets ability cooldowns, giving you more control in battle. These modifications are designed to make gameplay more accessible and enjoyable, whether you want to build a massive settlement or test different hero combinations.\n\nThis version is based on the original Skeleton Heroes game and includes the KamoHacks mod menu. All core features of the game remain intact, including resource gathering, town building, hero summoning, and wave defense. The mod menu is accessible in-game and allows you to toggle each hack on or off as needed. Enjoy a more relaxed and customizable experience with Skeleton Heroes: KamoHacks.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17940.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17942.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17941.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17944.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17943.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17948.jpg"
+      ],
+      "category": "Games",
+      "version": "21.1.29",
+      "versionDate": "2026-12-17T00:26:14.836+00:00",
+      "versionDescription": "Initial release of Skeleton Heroes: KamoHacks based on version 21.1.29. Includes mod menu with unlimited coins, soul coins, mana, and skill cooldown hacks.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17952.ipa",
+      "size": 103207090,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "21.1.29",
+          "date": "2026-12-17T00:26:14.836+00:00",
+          "localizedDescription": "Initial release of Skeleton Heroes: KamoHacks based on version 21.1.29. Includes mod menu with unlimited coins, soul coins, mana, and skill cooldown hacks.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17952.ipa",
+          "size": 103207090,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Shadow Fight 3 - KamoHacks",
       "bundleIdentifier": "com.nekki.shadowfight3",
       "developerName": "Nekki Limited",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12012.ipa",
           "size": 354115141,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Reel Maker",
-      "bundleIdentifier": "co.videobakery.ReelsEditor",
-      "developerName": "Video Bakery Ltd.",
-      "subtitle": "Premium unlocked AI reel editor for Instagram & TikTok",
-      "localizedDescription": "Reel Maker is a powerful video editing app designed for creating Reels and Stories for social media platforms like Instagram and TikTok. This enhanced build unlocks all premium features, giving you full access to AI video tools, beat sync, and advanced editing capabilities without any restrictions.\n\nWith premium activated, you can use AI text-to-video, photo-to-video, talking avatar, audio-to-video, and AI effects to create stunning content. The AI beat sync automatically cuts your clips to the music, and the AI library saves all your creations for easy reuse. Enjoy a seamless editing experience with no watermarks or limitations.\n\nCreate high-quality reels and stories that stand out, gain more likes and followers, and express your ideas with professional-grade tools. Whether you're a content creator or just having fun, this unlocked version gives you everything you need to make a splash on social media.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-10405.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10407.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10410.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10408.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10406.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-10409.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "1.5.3",
-      "versionDate": "2026-12-15T06:31:53.493+00:00",
-      "versionDescription": "This version includes all premium features unlocked, providing full access to AI video tools, beat sync, and the complete music library.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12005.ipa",
-      "size": 56529577,
-      "minOSVersion": "17.0",
-      "versions": [
-        {
-          "version": "1.5.3",
-          "date": "2026-12-15T06:31:53.493+00:00",
-          "localizedDescription": "This version includes all premium features unlocked, providing full access to AI video tools, beat sync, and the complete music library.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12005.ipa",
-          "size": 56529577,
-          "minOSVersion": "17.0"
         }
       ]
     }
