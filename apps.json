@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Dead Impact",
+      "bundleIdentifier": "games.synthez.zombie.survival.multiplayer",
+      "developerName": "SYNTHEZ GAMES LIMITED",
+      "subtitle": "Zombie survival MMORPG with freeze, quick level up & unlimited durability",
+      "localizedDescription": "Dead Impact is a co-op zombie survival MMORPG where you team up with friends to raid dangerous locations, battle zombies and deadly bosses, and scavenge for supplies. This enhanced build adds powerful hacks that let you freeze everything, level up quickly, and craft without item requirements, giving you a major advantage in the post-apocalyptic world.\n\nWith this tweaked version, you can freeze enemies and the environment, require only 1 stat point for upgrades, and enjoy unlimited durability on your weapons and gear. The no craft item requirement means you can build and upgrade without gathering resources, making survival much easier.\n\nWhether you play solo or with friends, these mods let you focus on action and progression without the usual grind. Build your shelter, craft weapons, and upgrade your hero to become an unstoppable survivor.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08767.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08769.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08772.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08770.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08771.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08768.jpg"
+      ],
+      "category": "Games",
+      "version": "0.2.280912",
+      "versionDate": "2026-12-17T00:47:07.47+00:00",
+      "versionDescription": "Initial release of the KamoHacks mod menu featuring Freeze Everything, 1 Stat Point Requirement, Quick Level Up, No Craft Item Requirement, and Unlimited Durability.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18100.ipa",
+      "size": 693901196,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.2.280912",
+          "date": "2026-12-17T00:47:07.47+00:00",
+          "localizedDescription": "Initial release of the KamoHacks mod menu featuring Freeze Everything, 1 Stat Point Requirement, Quick Level Up, No Craft Item Requirement, and Unlimited Durability.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18100.ipa",
+          "size": 693901196,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Pocket Scout FC",
       "bundleIdentifier": "com.EylulGames.PocketScoutFC",
       "developerName": "Mobge Ltd",
@@ -17223,38 +17255,6 @@
           "localizedDescription": "Unlimited coins, unlimited LTM points, and trading unlocked for MADFUT 27.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026-2/FILE-14902.ipa",
           "size": 177868579,
-          "minOSVersion": "10.0"
-        }
-      ]
-    },
-    {
-      "name": "Dead Impact",
-      "bundleIdentifier": "games.synthez.zombie.survival.multiplayer",
-      "developerName": "SYNTHEZ GAMES LIMITED",
-      "subtitle": "Zombie survival MMORPG with freeze, quick level up & unlimited durability",
-      "localizedDescription": "Dead Impact is a co-op zombie survival MMORPG where you team up with friends to raid dangerous locations, battle zombies and deadly bosses, and scavenge for supplies. This enhanced build adds powerful hacks that let you freeze everything, level up quickly, and craft without item requirements, giving you a major advantage in the post-apocalyptic world.\n\nWith this tweaked version, you can freeze enemies and the environment, require only 1 stat point for upgrades, and enjoy unlimited durability on your weapons and gear. The no craft item requirement means you can build and upgrade without gathering resources, making survival much easier.\n\nWhether you play solo or with friends, these mods let you focus on action and progression without the usual grind. Build your shelter, craft weapons, and upgrade your hero to become an unstoppable survivor.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-08767.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08769.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08772.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08770.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08771.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-08768.jpg"
-      ],
-      "category": "Games",
-      "version": "0.2.300622",
-      "versionDate": "2026-12-15T18:14:38.135+00:00",
-      "versionDescription": "Enhanced build with freeze everything, quick level up, no craft requirement, and unlimited durability.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14828.ipa",
-      "size": 743533762,
-      "minOSVersion": "10.0",
-      "versions": [
-        {
-          "version": "0.2.300622",
-          "date": "2026-12-15T18:14:38.135+00:00",
-          "localizedDescription": "Enhanced build with freeze everything, quick level up, no craft requirement, and unlimited durability.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-14828.ipa",
-          "size": 743533762,
           "minOSVersion": "10.0"
         }
       ]
