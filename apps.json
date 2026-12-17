@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "The Walking Dead: Aftermath - KamoHacks",
+      "bundleIdentifier": "com.ares.twd",
+      "developerName": "Ares Interactive, Inc.",
+      "subtitle": "Roguelite survival with damage, defense, god mode & ammo hacks",
+      "localizedDescription": "The Walking Dead: Aftermath is a roguelite survival action RPG set in AMC's The Walking Dead universe, where you lead survivors like Rick Grimes, Daryl Dixon, Michonne, and Negan through swarms of walkers and hostile human enemies. This enhanced build includes a dedicated hack menu that gives you direct control over combat difficulty and resources.\n\nInside the mod menu you can activate God Mode for near-invulnerability, adjust a Damage Multiplier to tear through walker herds and rival survivors, tune a Defence Multiplier to reduce incoming damage, and enable Unlimited Ammo so your weapons never run dry during a run. These toggles let you experiment with different survivor builds, push deeper into roguelite runs, and grow your base camp faster.\n\nThe core game remains intact with random power-ups, a growing survivor roster, and a base camp that strengthens with every run. Whether you want a relaxed survival experience or an overpowered power fantasy, the hack features are available on demand.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17947.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17950.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17949.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17945.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17946.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17951.jpg"
+      ],
+      "category": "Games",
+      "version": "2.2.2",
+      "versionDate": "2026-12-17T00:29:15.79+00:00",
+      "versionDescription": "Version 2.2.2 includes the KamoHacks mod menu with God Mode, Damage Multiplier, Defence Multiplier, and Unlimited Ammo toggles.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17953.ipa",
+      "size": 743775431,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-12-17T00:29:15.79+00:00",
+          "localizedDescription": "Version 2.2.2 includes the KamoHacks mod menu with God Mode, Damage Multiplier, Defence Multiplier, and Unlimited Ammo toggles.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17953.ipa",
+          "size": 743775431,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Facetune Pro",
       "bundleIdentifier": "com.lightricks.Facetune2",
       "developerName": "Lightricks Ltd.",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12041.ipa",
           "size": 145089180,
           "minOSVersion": "16.4"
-        }
-      ]
-    },
-    {
-      "name": "Adobe Fresco: Draw & Paint App",
-      "bundleIdentifier": "com.adobe.fresco.ios",
-      "developerName": "Adobe Inc.",
-      "subtitle": "Professional drawing and painting with unlocked premium features",
-      "localizedDescription": "Adobe Fresco is a professional drawing and painting app built for iPad and iPhone with Apple Pencil Pro compatibility, offering thousands of brushes and powerful creative tools. This enhanced build includes a premium subscription unlock, giving you access to the full suite of features without a paid plan.\n\nTo activate the premium subscription, sign in with any account (switch to the United States region if Adobe is restricted in your area), select the highest-tier plan, tap \"Purchase,\" then \"Cancel,\" and restart the app. Your premium subscription should now be active, unlocking all premium brushes, animation tools, and advanced features.\n\nEnjoy unlimited layers, frame-by-frame animation, motion paths, and the ability to export and share your artwork with multiple presets, including process time-lapses. The app also supports Content Credentials to mark your work as generative AI-free.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12029.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12033.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12034.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12030.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12031.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12032.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "8.2.1",
-      "versionDate": "2026-12-15T06:43:29.364+00:00",
-      "versionDescription": "This version includes the premium subscription unlock method. Sign in with any account, select the highest-tier plan, tap Purchase then Cancel, and restart the app to activate premium features.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12035.ipa",
-      "size": 843332847,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "8.2.1",
-          "date": "2026-12-15T06:43:29.364+00:00",
-          "localizedDescription": "This version includes the premium subscription unlock method. Sign in with any account, select the highest-tier plan, tap Purchase then Cancel, and restart the app to activate premium features.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12035.ipa",
-          "size": 843332847,
-          "minOSVersion": "18.0"
         }
       ]
     }
