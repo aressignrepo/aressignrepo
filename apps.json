@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Mortal Kombat KamoHacks",
+      "bundleIdentifier": "com.wb.MK.Brawler2015",
+      "developerName": "Warner Bros.",
+      "subtitle": "Mortal Kombat with a mod menu for instant kills, swaps, and healing",
+      "localizedDescription": "Mortal Kombat brings the iconic fighting franchise to mobile with 3v3 battles, a massive roster of legendary fighters, and multiple game modes. This enhanced build includes a mod menu that adds powerful combat cheats for players who want to experiment with the game.\n\nThe mod menu lets you instantly kill individual enemy characters, force swap enemy characters, and enable an easy enemy mode for one-hit knockouts. You can also resurrect and heal all players, heal all players, and use a swap hack that allows swapping without waiting for the timer to finish. To trigger these features, enable the desired option and swap your player. Only one feature should be enabled at a time for proper operation.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17664.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17668.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17669.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17667.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17666.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17665.jpg"
+      ],
+      "category": "Games",
+      "version": "7.4.0",
+      "versionDate": "2026-12-17T00:08:21.904+00:00",
+      "versionDescription": "Version 7.4.0 includes the KamoHacks mod menu with instant kill, force swap, easy enemy, healing, and swap hack features.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17670.ipa",
+      "size": 2005780671,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "7.4.0",
+          "date": "2026-12-17T00:08:21.904+00:00",
+          "localizedDescription": "Version 7.4.0 includes the KamoHacks mod menu with instant kill, force swap, easy enemy, healing, and swap hack features.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17670.ipa",
+          "size": 2005780671,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Grand Summoners - KamoHacks",
       "bundleIdentifier": "jp.goodsmile.grandsummonersglobal",
       "developerName": "NextNinja Co., Ltd.",
@@ -30872,38 +30904,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11856.ipa",
           "size": 162720244,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "iColorama S",
-      "bundleIdentifier": "com.talonsodev.fx.iColorama-S",
-      "developerName": "Enrique Garcia",
-      "subtitle": "Unlocked photo art app with 500+ effects and brushes",
-      "localizedDescription": "iColorama S is a powerful photo editing app that transforms your photos into paintings, sketches, and mixed-media art. This enhanced build comes with all premium features unlocked, giving you full access to the complete creative toolkit. If features do not activate automatically, simply use the Restore Purchases option to unlock everything.\n\nExplore over 500 effects, paint by hand with 178 built-in brushes, and use AI masks to apply effects precisely where you want them. Start with one-tap watercolor or cartoon looks, then fine-tune details with brushstrokes, blending, and textures. Import Photoshop brushes (.abr), save your favorites, and let Auto-Paint repaint your photo in painterly or watercolor styles. The app also includes sketch, cartoon, flat-color, hatching, halftone, and mosaic effects, including AI-powered styles, plus color, light, and texture adjustments.\n\nThis version is ideal for artists and photographers who want the full iColorama S experience without restrictions. All premium features are unlocked, so you can enjoy every effect, brush, and tool immediately.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11844.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11849.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11846.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11845.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11848.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11847.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.80",
-      "versionDate": "2026-12-15T05:52:05.15+00:00",
-      "versionDescription": "Version 4.80 includes all premium features unlocked. If features do not activate automatically, use Restore Purchases to unlock them.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11850.ipa",
-      "size": 941524632,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "4.80",
-          "date": "2026-12-15T05:52:05.15+00:00",
-          "localizedDescription": "Version 4.80 includes all premium features unlocked. If features do not activate automatically, use Restore Purchases to unlock them.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11850.ipa",
-          "size": 941524632,
-          "minOSVersion": "17.6"
         }
       ]
     }
