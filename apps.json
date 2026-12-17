@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Instagram KamoHacks",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Instagram with iGformat tools and profile Leaf menu",
+      "localizedDescription": "Instagram is the photo and video sharing app where you connect with friends, discover creators, and share moments through Reels, Stories, and Feed posts. This enhanced build includes the iGformat modification, adding a dedicated Leaf icon inside your profile that opens a menu of extra features and tools.\n\nOnce installed on iOS 16.3 and above, open your profile and tap the Leaf icon to explore the added iGformat options. The tweak integrates directly into the Instagram experience, giving you quick access to the modified capabilities without leaving the app.\n\nAll core Instagram features remain available, including Reels, Stories, Notes, group chats, Close Friends, and personalized content discovery, alongside the added iGformat enhancements.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17920.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17924.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17919.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17921.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17923.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17922.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "445.0.0",
+      "versionDate": "2026-12-17T00:26:22.484+00:00",
+      "versionDescription": "Initial release of Instagram KamoHacks with the iGformat tweak, adding a Leaf icon in your profile to access the included features on iOS 16.3 and above.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17925.ipa",
+      "size": 304123906,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "445.0.0",
+          "date": "2026-12-17T00:26:22.484+00:00",
+          "localizedDescription": "Initial release of Instagram KamoHacks with the iGformat tweak, adding a Leaf icon in your profile to access the included features on iOS 16.3 and above.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17925.ipa",
+          "size": 304123906,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Skeleton Heroes: KamoHacks",
       "bundleIdentifier": "com.edenap.m1",
       "developerName": "EDENAP d.o.o.",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12013.ipa",
           "size": 140824693,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Reels Editor Story Maker BLISK",
-      "bundleIdentifier": "co.creat1ve.app",
-      "developerName": "Creat1ve Sp. z o.o.",
-      "subtitle": "Video editor with unlocked premium effects and filters",
-      "localizedDescription": "BLISK is a fast, private video editor and reel maker that lets you create stunning content in just a few taps. All processing happens locally on your device, so your videos stay private and you can edit offline anytime. This enhanced build unlocks all premium features, giving you full access to the complete library of effects, filters, and editing tools without any restrictions.\n\nWith the premium features unlocked, you can apply hundreds of trending effects like Glitch, VHS, Vintage, Blur, and Old Money to make your content stand out. Design aesthetic videos for Instagram, TikTok, Facebook, Snapchat, and other social platforms with no watermarks. Enjoy the full creative suite with every filter and effect available from the start.\n\nKey highlights include local-only processing for privacy, no watermarks on any export, and a comprehensive collection of video effects and filters. Whether you're making Reels, Stories, or short clips, BLISK provides a streamlined editing experience with all premium tools unlocked.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12006.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12008.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12010.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12007.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12009.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12011.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "2.8.2",
-      "versionDate": "2026-12-15T06:34:27.218+00:00",
-      "versionDescription": "Version 2.8.2 includes all premium features unlocked, providing full access to the complete effects and filter library with no watermarks.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12012.ipa",
-      "size": 354115141,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "2.8.2",
-          "date": "2026-12-15T06:34:27.218+00:00",
-          "localizedDescription": "Version 2.8.2 includes all premium features unlocked, providing full access to the complete effects and filter library with no watermarks.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12012.ipa",
-          "size": 354115141,
-          "minOSVersion": "15.0"
         }
       ]
     }
