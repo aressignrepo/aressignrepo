@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Facetune Pro",
+      "bundleIdentifier": "com.lightricks.Facetune2",
+      "developerName": "Lightricks Ltd.",
+      "subtitle": "Premium photo & video editor with all pro tools unlocked",
+      "localizedDescription": "Facetune is a powerful photo and video editing app that helps you retouch, refine, and transform your images with professional-grade tools. This enhanced build unlocks the full Premium experience, giving you access to every pro editing tool without restrictions.\n\nWith Premium unlocked, you can smooth skin, reshape features, whiten teeth, and apply virtual makeup. Experiment with hairstyles, beards, and hair colors, or adjust lighting and backgrounds for a polished look. All advanced retouching and creative tools are available immediately, so you can edit photos and videos freely and export your best results.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17954.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17955.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17957.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17959.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17958.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17956.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "26.30",
+      "versionDate": "2026-12-17T00:29:04.409+00:00",
+      "versionDescription": "This build includes the Premium unlock, enabling all professional photo and video editing tools in Facetune version 26.30.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17960.ipa",
+      "size": 442561736,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "26.30",
+          "date": "2026-12-17T00:29:04.409+00:00",
+          "localizedDescription": "This build includes the Premium unlock, enabling all professional photo and video editing tools in Facetune version 26.30.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17960.ipa",
+          "size": 442561736,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Monster Legends: KamoHacks",
       "bundleIdentifier": "es.socialpoint.MonsterCity",
       "developerName": "Socialpoint",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12035.ipa",
           "size": 843332847,
           "minOSVersion": "18.0"
-        }
-      ]
-    },
-    {
-      "name": "Node Video",
-      "bundleIdentifier": "com.shallwaystudio.nodevideo",
-      "developerName": "Shallway Studio",
-      "subtitle": "Pro video editor with full subscription unlocked",
-      "localizedDescription": "Node Video is a professional-grade, all-in-one video editing studio designed for creators, bringing advanced tools like 3D camera tracking, optical flow frame interpolation, and AI-powered smart matting directly to your phone. This enhanced build unlocks the full subscription, giving you unrestricted access to every premium feature and tool without any in-app purchases.\n\nWith the full subscription unlocked, you can explore the complete suite of high-end editing capabilities, including advanced compositing, motion graphics, color grading, and AI-driven effects. The app remains 100% offline and ad-free, ensuring a seamless and private creative workflow. Whether you're a seasoned editor or a passionate beginner, this version removes all limitations so you can fully realize your creative vision.\n\nThis build is based on version 9.1.0 and includes the latest improvements, such as the upgraded AI Smart Matting 2.0 and fixes for project and font stability. Enjoy a fully unlocked, professional editing experience with no compromises.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12022.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12024.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12025.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12023.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12027.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12026.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "9.1.0",
-      "versionDate": "2026-12-15T06:39:44.581+00:00",
-      "versionDescription": "This version includes the full subscription unlocked, providing access to all premium features. It also features the upgraded AI Smart Matting 2.0 and fixes for project and font stability.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12028.ipa",
-      "size": 119241687,
-      "minOSVersion": "13.0",
-      "versions": [
-        {
-          "version": "9.1.0",
-          "date": "2026-12-15T06:39:44.581+00:00",
-          "localizedDescription": "This version includes the full subscription unlocked, providing access to all premium features. It also features the upgraded AI Smart Matting 2.0 and fixes for project and font stability.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12028.ipa",
-          "size": 119241687,
-          "minOSVersion": "13.0"
         }
       ]
     }
