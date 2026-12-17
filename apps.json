@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "DCKO: Super Hero Fighting",
+      "bundleIdentifier": "com.dropfake.wb.dcko",
+      "developerName": "Drop Fake Inc.",
+      "subtitle": "2v2 DC fighting game with damage, defense, skill and auto-play mods",
+      "localizedDescription": "DCKO is a 2v2 tag-team DC fighting game where you pick a duo of Super Heroes and Super-Villains, tag between them mid-fight to chain combos and Tag Team Super Moves, and battle in real-time PvP or story missions. This enhanced build includes a mod menu that gives you direct control over the fight.\n\nAmplify your attacks with a Damage Multiplier and reduce incoming harm with a Defense Multiplier. Keep your Skills Always Ready so you can cast without cooldown delays, and remove the Tag Cooldown to swap characters instantly. An Auto Play option lets battles run on their own, making it easy to grind through PvE content or test team compositions.\n\nAll original modes remain intact, including real-time PvP with leaderboards, Rifts, Trials, and a growing roster of DC Legends. The mod menu is designed to be toggled on or off as needed, so you can enjoy the standard challenge or use the multipliers to speed up progression.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18089.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18085.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18086.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18088.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18087.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18090.jpg"
+      ],
+      "category": "Games",
+      "version": "0.2.0",
+      "versionDate": "2026-12-17T00:42:45.704+00:00",
+      "versionDescription": "Initial release of the modded build featuring Damage and Defense Multipliers, Skills Always Ready, No Tag Cooldown, and Auto Play.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18091.ipa",
+      "size": 191757658,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-17T00:42:45.704+00:00",
+          "localizedDescription": "Initial release of the modded build featuring Damage and Defense Multipliers, Skills Always Ready, No Tag Cooldown, and Auto Play.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18091.ipa",
+          "size": 191757658,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Grim Soul: Survival Magic RPG",
       "bundleIdentifier": "fantasy.survival.game.rpg",
       "developerName": "Brickworks Games",
@@ -30872,38 +30904,6 @@
           "localizedDescription": "Version 3.12 includes premium features unlocked and general improvements for a smoother colorization experience.",
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12162.ipa",
           "size": 207232481,
-          "minOSVersion": "17.6"
-        }
-      ]
-    },
-    {
-      "name": "FilmBox by Photomyne",
-      "bundleIdentifier": "com.photomyne.filmbox",
-      "developerName": "Photomyne LTD",
-      "subtitle": "AI film negative scanner with enhanced image clarity and unlocked premium features",
-      "localizedDescription": "FilmBox by Photomyne is an AI-powered negative film scanner that instantly reveals and digitizes your old film negatives. Simply hold a film strip in front of a backlight, and the app automatically inverts colors and enhances the image for stunning results. This enhanced build includes image clarity improvements and all premium features unlocked, so you can scan unlimited negatives without any restrictions.\n\nThis tweaked version delivers sharper, clearer scans through enhanced image processing, making your recovered memories look better than ever. All in-app purchase features are fully unlocked, giving you unlimited access to the app's scanning and enhancement capabilities. Enjoy a seamless, ad-free experience with no need to subscribe or pay for individual scans.\n\nKey features include automatic color inversion, AI-powered image enhancement, voice control for hands-free scanning, and support for both 35mm and other film formats. Whether you're digitizing family archives or professional film collections, FilmBox provides a fast, intuitive, and now completely unlocked solution for bringing your negatives back to life.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12149.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12152.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12153.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12154.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12150.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12151.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.19",
-      "versionDate": "2026-12-15T07:14:15.353+00:00",
-      "versionDescription": "Version 3.19 includes improved image enhancement algorithms for clearer scans and all premium features unlocked for unlimited use.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12155.ipa",
-      "size": 145958988,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "3.19",
-          "date": "2026-12-15T07:14:15.353+00:00",
-          "localizedDescription": "Version 3.19 includes improved image enhancement algorithms for clearer scans and all premium features unlocked for unlimited use.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12155.ipa",
-          "size": 145958988,
           "minOSVersion": "17.6"
         }
       ]
