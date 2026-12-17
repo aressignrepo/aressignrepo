@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Angry Birds 2 KamoHacks",
+      "bundleIdentifier": "com.rovio.baba",
+      "developerName": "Rovio Entertainment Oyj",
+      "subtitle": "Fling birds with frozen currencies and unlimited fun",
+      "localizedDescription": "Angry Birds 2 is the classic slingshot game where you fling birds at piggy towers to rescue eggs. This enhanced build includes a KamoHacks mod that freezes your in-game currencies, so you can upgrade birds, buy power-ups, and progress without worrying about running out of gems or coins.\n\nWith frozen currencies, you can enjoy the game without the usual resource grind. Use your unlimited gems to purchase extra cards, unlock new birds, and tackle multi-stage levels with ease. The mod is injected directly into the game, ensuring a seamless experience.\n\nKey features include the ability to freeze currencies, allowing you to spend without depletion. This lets you focus on strategy and fun, trying out different bird combinations and competing in events. Whether you're a new player or a veteran, this tweaked version offers a more relaxed and enjoyable way to play Angry Birds 2.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18211.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18208.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18209.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18206.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18207.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18210.jpg"
+      ],
+      "category": "Games",
+      "version": "26.6.1",
+      "versionDate": "2026-12-17T01:05:12.511+00:00",
+      "versionDescription": "Updated to version 26.6.1 with the KamoHacks mod featuring frozen currencies for unlimited resources.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18212.ipa",
+      "size": 668289493,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "26.6.1",
+          "date": "2026-12-17T01:05:12.511+00:00",
+          "localizedDescription": "Updated to version 26.6.1 with the KamoHacks mod featuring frozen currencies for unlimited resources.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18212.ipa",
+          "size": 668289493,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Earn to Die Rogue - KamoHacks",
       "bundleIdentifier": "com.notdoppler.earntodierogue",
       "developerName": "Not Doppler",
@@ -30874,38 +30906,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12299.ipa",
           "size": 130687242,
           "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "Presets & Filters - Koloro",
-      "bundleIdentifier": "org.skydomain.foodcamera",
-      "developerName": "Yaling Zha",
-      "subtitle": "Pro filters, overlays & editing tools unlocked",
-      "localizedDescription": "Koloro is a photo and video editing app featuring over 800 professional filters and presets, advanced DNG support, and a wide range of overlay effects. This enhanced build unlocks the premium features through a purchase-then-cancel method, giving you full access to the app's paid content without restrictions.\n\nWith the premium features unlocked, you can explore preset packages covering retro, movie, vintage, ins style, old school camera, Japanese, fresh, foodie, holiday, light leak, blur, black and white, gourmet, Autumn, Wedding, Portrait, Cyberpunk, and more. The app also includes blockbusting overlay effects such as smoke, dust, kirakira, grain, rainbow, plastic, light leak, film, sun blinds, candy, bubble, vintage camera, glitter, shadow, and snowflake. Additionally, you get access to 20+ adjustment tools to enhance your photos and videos, along with custom preset creation and DNG editing capabilities.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12286.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12288.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12290.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12287.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12291.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12289.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "4.5.0",
-      "versionDate": "2026-12-15T07:45:22.756+00:00",
-      "versionDescription": "Version 4.5.0 includes premium features unlocked and general bug fixes.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12292.ipa",
-      "size": 94138122,
-      "minOSVersion": "15.0",
-      "versions": [
-        {
-          "version": "4.5.0",
-          "date": "2026-12-15T07:45:22.756+00:00",
-          "localizedDescription": "Version 4.5.0 includes premium features unlocked and general bug fixes.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12292.ipa",
-          "size": 94138122,
-          "minOSVersion": "15.0"
         }
       ]
     }
