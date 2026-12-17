@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Instagram KamoHacks",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Instagram, Inc.",
+      "subtitle": "Enhanced Instagram with RyukGram tweak tools",
+      "localizedDescription": "Instagram is the social platform for sharing photos, videos, and stories with friends and discovering content from creators. This enhanced build includes the RyukGram tweak, adding a suite of customization and utility tools on top of the standard Instagram experience.\n\nRyukGram provides a mod menu with options to personalize your Instagram app, including media downloading, interface tweaks, and additional controls for managing your feed and stories. The tweak is injected directly into the app, giving you access to these features without needing a separate jailbreak.\n\nThis version is based on Instagram 449.0.0 and includes the RyukGram tool along with a patch to disable unwanted plugins, ensuring a cleaner and more customized experience.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17886.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17889.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17885.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17888.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17887.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17890.jpg"
+      ],
+      "category": "Photo & Video",
+      "version": "449.0.0",
+      "versionDate": "2026-12-17T00:24:12.888+00:00",
+      "versionDescription": "Updated to Instagram 449.0.0 with RyukGram tweak and NoPluginsPatch included for enhanced functionality.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17891.ipa",
+      "size": 282954176,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "449.0.0",
+          "date": "2026-12-17T00:24:12.888+00:00",
+          "localizedDescription": "Updated to Instagram 449.0.0 with RyukGram tweak and NoPluginsPatch included for enhanced functionality.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17891.ipa",
+          "size": 282954176,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Little Alchemist Remastered",
       "bundleIdentifier": "io.monumental.littlealchemist.ios",
       "developerName": "Monumental, LLC",
@@ -30875,38 +30907,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12004.ipa",
           "size": 42106870,
           "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "KineMaster - AI Video Editor",
-      "bundleIdentifier": "com.kinemaster.kios",
-      "developerName": "KineMaster Corporation",
-      "subtitle": "Unlocked premium video editor with AI tools and no watermark",
-      "localizedDescription": "KineMaster is a powerful mobile video editor that lets you create professional-looking videos with AI-powered tools, multi-layer editing, and a vast library of effects. This enhanced build unlocks all premium features, giving you full access to everything KineMaster offers without restrictions.\n\nAll premium features are unlocked, including the removal of watermarks, access to the full asset store with premium overlays, transitions, and effects, and advanced editing tools like chroma key, speed control, and audio ducking. Simply sign in with any account to activate the unlocked features. Enjoy ad-free editing and export your videos in high resolution without limitations.\n\nWith AI Auto Captions, AI Text-to-Speech, AI Magic Removal, AI Magic Mask, AI Noise Removal, and more, you can streamline your workflow and produce stunning content faster. Whether you're a beginner or a pro, this unlocked version gives you the complete KineMaster experience.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11992.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11995.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11994.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11991.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11993.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11996.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "8.3.1",
-      "versionDate": "2026-12-15T06:29:21.403+00:00",
-      "versionDescription": "Version 8.3.1 includes all premium features unlocked. Sign in with any account to activate the full unlocked experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11997.ipa",
-      "size": 151625232,
-      "minOSVersion": "18.0",
-      "versions": [
-        {
-          "version": "8.3.1",
-          "date": "2026-12-15T06:29:21.403+00:00",
-          "localizedDescription": "Version 8.3.1 includes all premium features unlocked. Sign in with any account to activate the full unlocked experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11997.ipa",
-          "size": 151625232,
-          "minOSVersion": "18.0"
         }
       ]
     }
