@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Plants vs. Zombies 2 - KamoHacks",
+      "bundleIdentifier": "com.popcap.ios.PvZ2",
+      "developerName": "PopCap",
+      "subtitle": "Unlimited coins, gems, mints, and sun in PvZ 2",
+      "localizedDescription": "Plants vs. Zombies 2 is the award-winning action-strategy adventure where you defend your brain against hilarious zombies across time. This enhanced build includes KamoHacks modifications that unlock unlimited resources for a more relaxed and customizable experience.\n\nEnjoy unlimited coins, gems, and mints to purchase plants, upgrades, and items without grinding. The unlimited sun feature ensures your sun count increases instead of decreasing, allowing you to deploy plants freely and experiment with different strategies. All core gameplay, levels, and events remain intact, with the added benefit of never running out of essential resources.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-17722.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17731.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17721.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17725.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17723.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-17724.jpg"
+      ],
+      "category": "Games",
+      "version": "1006",
+      "versionDate": "2026-12-17T00:05:59.863+00:00",
+      "versionDescription": "Initial release of the KamoHacks modified build featuring unlimited coins, gems, mints, and sun.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17732.ipa",
+      "size": 142222306,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "1006",
+          "date": "2026-12-17T00:05:59.863+00:00",
+          "localizedDescription": "Initial release of the KamoHacks modified build featuring unlimited coins, gems, mints, and sun.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-17732.ipa",
+          "size": 142222306,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "Husk",
       "bundleIdentifier": "com.husk.app",
       "developerName": "Husk",
@@ -30875,38 +30907,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11829.ipa",
           "size": 129060340,
           "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "Audio Editor - Music Mixer",
-      "bundleIdentifier": "com.hemin.mp3editor",
-      "developerName": "HappyTimes Tech Co., Ltd.",
-      "subtitle": "Unlocked audio editing, mixing, and effects for music and ringtones",
-      "localizedDescription": "Audio Editor - Music Mixer is an easy-to-use audio editing tool for cutting, mixing, and enhancing music files. This enhanced build unlocks all premium features, giving you full access to advanced editing tools without any in-app purchases.\n\nWith the premium features unlocked, you can enjoy professional music clips, seamless merging, and creative mixing of multiple tracks. Apply a variety of audio effects including normalizer, equalizer, and tempo adjustments to perfect your sound. The app also supports powerful import and export methods, including Wi-Fi transfer and direct import from other apps, the album video, and your music library. The denoise function helps clean up recordings for clearer results.\n\nWhether you're a professional musician or a casual user, this unlocked version provides everything you need to create ringtones and edit music effortlessly.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-11816.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11820.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11818.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11817.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11819.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-11821.jpg"
-      ],
-      "category": "Music & Audio",
-      "version": "5.90",
-      "versionDate": "2026-12-15T05:44:00.394+00:00",
-      "versionDescription": "Version 5.90 includes performance improvements, bug fixes, and iPhone Duo support. All premium features are unlocked in this build.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11822.ipa",
-      "size": 108996689,
-      "minOSVersion": "15.6",
-      "versions": [
-        {
-          "version": "5.90",
-          "date": "2026-12-15T05:44:00.394+00:00",
-          "localizedDescription": "Version 5.90 includes performance improvements, bug fixes, and iPhone Duo support. All premium features are unlocked in this build.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-11822.ipa",
-          "size": 108996689,
-          "minOSVersion": "15.6"
         }
       ]
     }
