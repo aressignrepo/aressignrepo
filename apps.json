@@ -12,6 +12,38 @@
   },
   "apps": [
     {
+      "name": "Bleach: Brave Souls - KamoHacks",
+      "bundleIdentifier": "com.klab.bleach",
+      "developerName": "KLab Inc.",
+      "subtitle": "Modded Bleach RPG with God Mode, One Hit Kill & No Cooldowns",
+      "localizedDescription": "Bleach: Brave Souls brings the iconic anime series to life as an action-packed 3D RPG where you control legendary Soul Reapers and unleash their signature moves. This enhanced build includes a dedicated mod menu that transforms the solo experience with powerful gameplay tweaks.\n\nDominate every stage with God Mode so you never take damage, One Hit Kill for instant enemy defeats, and AI No Attack that leaves foes standing idle. Cast abilities freely with No Skill Cooldown and switch between characters instantly with No Swap Cooldown. All modifications are designed for solo play only and are not active in Co-Op mode.\n\nExplore the BLEACH universe with over 100 playable characters, faithful 3D animations, and simple swipe-and-tap controls. Whether you are grinding story missions or testing your favorite characters, this tweaked version gives you full control over the action.",
+      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-18092.jpg",
+      "screenshotURLs": [
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18095.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18094.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18096.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18097.jpg",
+        "https://ipa.aressign.com/apps/staged/screenshots/FILE-18093.jpg"
+      ],
+      "category": "Games",
+      "version": "18.1.1",
+      "versionDate": "2026-12-17T00:43:33.698+00:00",
+      "versionDescription": "Initial release of the modded build featuring AI No Attack, God Mode, One Hit Kill, No Skill Cooldown, and No Swap Cooldown for solo play.",
+      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18098.ipa",
+      "size": 151404993,
+      "minOSVersion": "10.0",
+      "versions": [
+        {
+          "version": "18.1.1",
+          "date": "2026-12-17T00:43:33.698+00:00",
+          "localizedDescription": "Initial release of the modded build featuring AI No Attack, God Mode, One Hit Kill, No Skill Cooldown, and No Swap Cooldown for solo play.",
+          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/17-12-2026/FILE-18098.ipa",
+          "size": 151404993,
+          "minOSVersion": "10.0"
+        }
+      ]
+    },
+    {
       "name": "DCKO: Super Hero Fighting",
       "bundleIdentifier": "com.dropfake.wb.dcko",
       "developerName": "Drop Fake Inc.",
@@ -30873,38 +30905,6 @@
           "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12167.ipa",
           "size": 19816315,
           "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "Colorize - Color to Old Photos",
-      "bundleIdentifier": "com.photomyne.colorise",
-      "developerName": "Photomyne LTD",
-      "subtitle": "Colorize old photos with AI — premium features unlocked",
-      "localizedDescription": "Colorize brings old black-and-white photos back to life with AI-powered colorization. Simply scan a photo or pick one from your library, tap once, and watch monochromatic memories turn into vibrant, full-color images.\n\nThis enhanced build unlocks the premium features. All colorization limits are removed, so you can colorize as many photos as you like without restrictions. When prompted to purchase, simply tap buy and then cancel to activate the unlocked features.\n\nEnjoy unlimited AI colorization, browse your colorized gallery, and preserve your family history in vivid color.",
-      "iconURL": "https://ipa.aressign.com/apps/staged/icon/FILE-12156.jpg",
-      "screenshotURLs": [
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12161.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12159.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12160.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12158.jpg",
-        "https://ipa.aressign.com/apps/staged/screenshots/FILE-12157.jpg"
-      ],
-      "category": "Photo & Video",
-      "version": "3.12",
-      "versionDate": "2026-12-15T07:15:47.592+00:00",
-      "versionDescription": "Version 3.12 includes premium features unlocked and general improvements for a smoother colorization experience.",
-      "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12162.ipa",
-      "size": 207232481,
-      "minOSVersion": "17.6",
-      "versions": [
-        {
-          "version": "3.12",
-          "date": "2026-12-15T07:15:47.592+00:00",
-          "localizedDescription": "Version 3.12 includes premium features unlocked and general improvements for a smoother colorization experience.",
-          "downloadURL": "https://github.com/aressignrepo/aressignrepo/releases/download/15-12-2026/FILE-12162.ipa",
-          "size": 207232481,
-          "minOSVersion": "17.6"
         }
       ]
     }
